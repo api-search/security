@@ -5,7 +5,7 @@ api_specs:
   label: CoinAPI Market Data API
   slug: market-data-api
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/coinapi/asyncapi/coinapi-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/coinapi/refs/heads/main/asyncapi/coinapi-asyncapi.yml
 description: ''
 domains:
 - caa:

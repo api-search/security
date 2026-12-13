@@ -630,6 +630,18 @@ api_specs:
   slug: conduyt-com-tax-rates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/conduyt-com/openapi/conduyt-com-tax-rates-api-openapi.yml
+- filename: conduyt-com-deal-views-api-openapi.yml
+  format: yaml
+  label: Conduyt Deal Views API
+  slug: conduyt-com-deal-views-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduyt-com/openapi/conduyt-com-deal-views-api-openapi.yml
+- filename: conduyt-com-lead-rings-api-openapi.yml
+  format: yaml
+  label: Conduyt Lead Rings API
+  slug: conduyt-com-lead-rings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduyt-com/openapi/conduyt-com-lead-rings-api-openapi.yml
 certification_count: 5
 certifications:
 - SOC 2
@@ -649,7 +661,7 @@ slug: conduyt-com-trust-center
 source_filename: conduyt-com-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-11-17'\nmethod: searched\nprobe: true\nsource: https://conduyt.com/trust/\nurl: https://conduyt.com/trust/\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- FedRAMP\n- GDPR\ncertifications_not_held:\n- PCI DSS\ncertification_quotes:\n  PCI DSS: other certifications? | We do not currently hold ISO 27001, FedRAMP, or PCI DSS certifications.\n    If your procurement process requires one of these spe\nevidence:\n- source: https://conduyt.com/trust/\n  keywords:\n  - soc 2\n  - iso 27001\n  - pci dss\n  - hipaa\n  - fedramp\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-02'\nmethod: searched\nprobe: true\nsource: https://conduyt.com/trust/\nurl: https://conduyt.com/trust/\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- FedRAMP\n- GDPR\ncertifications_not_held:\n- PCI DSS\ncertification_quotes:\n  PCI DSS: other certifications? | We do not currently hold ISO 27001, FedRAMP, or PCI DSS certifications.\n    If your procurement process requires one of these spe\nevidence:\n- source: https://conduyt.com/trust/\n  keywords:\n  - soc 2\n  - iso 27001\n  - pci dss\n  - hipaa\n  - fedramp\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/conduyt-com/security/conduyt-com-trust-center.yml
 summary_line: SOC 2, ISO 27001, HIPAA, FedRAMP, GDPR
 tags:

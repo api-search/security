@@ -33,25 +33,31 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "letsencrypt.org"
-  - 0 issue "sectigo.com"
   - 0 issue "amazon.com"
   - 0 issue "digicert.com"
   - 0 issue "entrust.net"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "sectigo.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: fandango.com
   spf: true
 - caa:
-  - 0 issue "amazonaws.com"
-  - 0 issue "amazontrust.com"
-  - 0 issue "amazon.com"
-  - 0 issue "digicert.com"
   - 0 issue "sectigo.com"
+  - 0 issue "pki.goog"
   - 0 issue "awstrust.com"
+  - 0 issuewild "digicert.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issuewild "pki.goog"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: rottentomatoes.com
   spf: true
@@ -73,7 +79,7 @@ slug: rottentomatoes-domain-security
 source_filename: rottentomatoes-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.fandango.com\n  https: false\n- host: api.rottentomatoes.com\n  https: false\ndomains:\n- domain: fandango.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"entrust.net\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: rottentomatoes.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"awstrust.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.fandango.com\n  https: false\n- host: api.rottentomatoes.com\n  https: false\ndomains:\n- domain: fandango.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"entrust.net\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: rottentomatoes.com\n  dnssec: false\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"awstrust.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/rottentomatoes/security/rottentomatoes-domain-security.yml
 summary_line: DMARC
 tags:

@@ -28,31 +28,37 @@ description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: quarantine
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
-  domain: kaleyra.com
+  domain: tatacommunications.com
   spf: true
 - caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
-  domain: kaleyra.io
+  domain: kaleyra.com
   spf: true
 hosts:
-- cert_expires: Sep 21 08:13:47 2026 GMT
+- cert_expires: Jan 26 08:37:01 2027 GMT
+  host: www.tatacommunications.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb  8 07:23:37 2027 GMT
   host: www.kaleyra.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  2 20:57:05 2026 GMT
+- cert_expires: Jan 29 01:15:01 2027 GMT
   host: developers.kaleyra.io
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Dec 13 23:59:59 2026 GMT
-  host: api.kaleyra.io
   hsts: true
   hsts_max_age: 31536000
   https: true
@@ -63,14 +69,14 @@ layout: security
 method: probed
 name: Kaleyra Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Kaleyra, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Kaleyra, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Kaleyra
 provider_slug: kaleyra
 slug: kaleyra-domain-security
 source_filename: kaleyra-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kaleyra.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 21 08:13:47 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.kaleyra.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 20:57:05 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.kaleyra.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 13 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: kaleyra.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: kaleyra.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tatacommunications.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 08:37:01 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.kaleyra.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 07:23:37 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.kaleyra.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 01:15:01 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: tatacommunications.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: kaleyra.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/kaleyra/security/kaleyra-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -39,6 +39,12 @@ api_specs:
   slug: cloudstudioiot-instance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cloudstudioiot/openapi/cloudstudioiot-instance-api-openapi.yml
+- filename: cloudstudioiot-webhooks-api-openapi.yml
+  format: yaml
+  label: Cloud Studio IoT Webhooks API
+  slug: cloudstudioiot-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudstudioiot/openapi/cloudstudioiot-webhooks-api-openapi.yml
 auth_types:
 - apiKey
 - http

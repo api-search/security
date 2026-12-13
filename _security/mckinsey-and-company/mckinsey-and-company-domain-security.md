@@ -46,7 +46,7 @@ tags:
 - Kubernetes
 - Data Visualization
 - Causal Inference
-- QuantumBlack
+- Quantum Black
 - Lilli
 - Industry Analysis
 ---

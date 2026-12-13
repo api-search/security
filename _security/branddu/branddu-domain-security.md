@@ -35,7 +35,7 @@ tags:
 - Merchandising
 - Promotional Products
 - Procurement
-- MerchTech
+- Merch Tech
 - E-Commerce
 - B2B
 - Shopify

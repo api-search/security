@@ -72,4 +72,12 @@ tags:
 - Public Housing
 - Section 8
 - Income Limits
+- AFFH
+- ArcGIS
+- Equal Opportunity
+- Fair Housing
+- Federal Government
+- Geospatial
+- HUD
+- Open Data
 ---

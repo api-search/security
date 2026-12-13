@@ -34,8 +34,8 @@ source_yaml_url: https://artifacts.apis.io/referna-com/security/referna-com-doma
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- Referral
+- Referrals
 - Tech
-- IndependentExperts
+- Independent Experts
 - Networking
 ---

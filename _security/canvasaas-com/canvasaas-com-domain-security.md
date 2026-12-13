@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Artificial Intelligence
 - Strategic Planning
-- BusinessTools
+- Business Tools
 - Presentation Decks
 - Canvas
 ---

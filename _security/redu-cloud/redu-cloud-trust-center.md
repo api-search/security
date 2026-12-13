@@ -25,9 +25,9 @@ source_yaml_url: https://artifacts.apis.io/redu-cloud/security/redu-cloud-trust-
 summary_line: trust center published
 tags:
 - Cloud
-- Agent
+- Agents
 - Deployment
 - Infrastructure
-- AI
+- Artificial Intelligence
 trust_url: https://redu.cloud/security
 ---

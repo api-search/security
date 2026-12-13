@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/lomnido/security/lomnido-domain-secur
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- ServiceHub
+- Service Hub
 - ITSM
 - Provider Management
 - Collaboration

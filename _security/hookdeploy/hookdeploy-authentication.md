@@ -37,7 +37,7 @@ source_yaml_url: https://artifacts.apis.io/hookdeploy/authentication/hookdeploy-
 summary_line: 1 scheme
 tags:
 - Webhook
-- PrivateInfrastructure
+- Private Infrastructure
 - Security
 - Integration
 - Developer Tools

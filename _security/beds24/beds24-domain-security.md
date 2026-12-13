@@ -52,43 +52,46 @@ description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: beds24.com
   spf: true
 hosts:
-- cert_expires: Oct 11 23:59:59 2026 GMT
+- cert_expires: Feb 14 11:54:42 2027 GMT
   host: beds24.com
   hsts: true
-  hsts_max_age: 31415926
+  hsts_max_age: 15552000
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Oct  4 22:26:31 2026 GMT
+  tls_version: TLSv1.3
+- cert_expires: Jan 31 13:42:59 2027 GMT
   host: wiki.beds24.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 11 23:59:59 2026 GMT
+- cert_expires: Feb 14 11:54:42 2027 GMT
   host: api.beds24.com
   hsts: false
   https: true
-  tls_version: TLSv1.2
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Beds24 Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Beds24, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Beds24, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Beds24
 provider_slug: beds24
 slug: beds24-domain-security
 source_filename: beds24-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: beds24.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 11 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31415926\n- host: wiki.beds24.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 22:26:31 2026 GMT\n  hsts: false\n- host: api.beds24.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 11 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: beds24.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: beds24.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 11:54:42 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: wiki.beds24.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 13:42:59 2027 GMT\n  hsts: false\n- host: api.beds24.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 11:54:42 2027 GMT\n  hsts: false\ndomains:\n- domain: beds24.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/beds24/security/beds24-domain-security.yml
-summary_line: TLSv1.2 · HSTS · DNSSEC · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Vacation Rentals
 - Hotels

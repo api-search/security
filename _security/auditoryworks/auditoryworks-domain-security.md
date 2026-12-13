@@ -33,5 +33,5 @@ tags:
 - Company
 - Audio
 - Developer Tools
-- ImmersiveTech
+- Immersive Tech
 ---

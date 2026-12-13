@@ -31,7 +31,7 @@ summary_line: TLSv1.3
 tags:
 - Artificial Intelligence
 - Agents
-- SharedWorld
+- Shared World
 - MCP
 - Community
 ---

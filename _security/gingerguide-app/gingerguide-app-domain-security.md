@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Travel
 - Artificial Intelligence
-- AudioTours
+- Audio Tours
 - Europe
 - Mobile App
 ---

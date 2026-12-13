@@ -57,7 +57,6 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Game of Thrones
 - ASOIAF
-- A Song of Ice and Fire
 - Books
 - Characters
 - Houses

@@ -34,10 +34,9 @@ summary_line: 2 schemes
 tags:
 - Company
 - AI Crawlers
-- Robots.txt
 - SEO
 - Web Measurement
 - Open Data
-- Llms.txt
+- llms.txt
 - MCP
 ---

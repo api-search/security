@@ -35,6 +35,6 @@ tags:
 - Patient Recruitment
 - Healthcare
 - Blog
-- content-api
+- Content API
 - WordPress
 ---

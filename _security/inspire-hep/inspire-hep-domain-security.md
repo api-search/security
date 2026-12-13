@@ -30,7 +30,7 @@ source_yaml_url: https://artifacts.apis.io/inspire-hep/security/inspire-hep-doma
 summary_line: TLSv1.3
 tags:
 - Company
-- HighEnergyPhysics
+- High Energy Physics
 - Research
 - Data
 - Open Science

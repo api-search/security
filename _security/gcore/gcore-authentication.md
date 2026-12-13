@@ -279,6 +279,90 @@ api_specs:
   slug: gcore-volumes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/gcore/openapi/gcore-volumes-api-openapi.yml
+- filename: gcore-advanced-rules-api-openapi.yml
+  format: yaml
+  label: Gcore Advanced Rules API
+  slug: gcore-advanced-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-advanced-rules-api-openapi.yml
+- filename: gcore-analytics-api-openapi.yml
+  format: yaml
+  label: Gcore Analytics API
+  slug: gcore-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-analytics-api-openapi.yml
+- filename: gcore-api-discovery-api-openapi.yml
+  format: yaml
+  label: Gcore API Discovery API
+  slug: gcore-api-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-api-discovery-api-openapi.yml
+- filename: gcore-custom-page-sets-api-openapi.yml
+  format: yaml
+  label: Gcore Custom Page Sets API
+  slug: gcore-custom-page-sets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-custom-page-sets-api-openapi.yml
+- filename: gcore-custom-rules-api-openapi.yml
+  format: yaml
+  label: Gcore Custom Rules API
+  slug: gcore-custom-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-custom-rules-api-openapi.yml
+- filename: gcore-domains-api-openapi.yml
+  format: yaml
+  label: Gcore Domains API
+  slug: gcore-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-domains-api-openapi.yml
+- filename: gcore-firewall-rules-api-openapi.yml
+  format: yaml
+  label: Gcore Firewall Rules API
+  slug: gcore-firewall-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-firewall-rules-api-openapi.yml
+- filename: gcore-ip-reputation-api-openapi.yml
+  format: yaml
+  label: Gcore IP Reputation API
+  slug: gcore-ip-reputation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-ip-reputation-api-openapi.yml
+- filename: gcore-ip-spotlight-api-openapi.yml
+  format: yaml
+  label: Gcore IP Spotlight API
+  slug: gcore-ip-spotlight-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-ip-spotlight-api-openapi.yml
+- filename: gcore-network-organizations-api-openapi.yml
+  format: yaml
+  label: Gcore Network Organizations API
+  slug: gcore-network-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-network-organizations-api-openapi.yml
+- filename: gcore-policies-api-openapi.yml
+  format: yaml
+  label: Gcore Policies API
+  slug: gcore-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-policies-api-openapi.yml
+- filename: gcore-security-insights-api-openapi.yml
+  format: yaml
+  label: Gcore Security Insights API
+  slug: gcore-security-insights-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-security-insights-api-openapi.yml
+- filename: gcore-tags-api-openapi.yml
+  format: yaml
+  label: Gcore Tags API
+  slug: gcore-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-tags-api-openapi.yml
+- filename: gcore-waap-service-api-openapi.yml
+  format: yaml
+  label: Gcore WAAP Service API
+  slug: gcore-waap-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-waap-service-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

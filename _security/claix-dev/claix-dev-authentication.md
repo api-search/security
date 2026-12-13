@@ -75,6 +75,30 @@ api_specs:
   slug: claix-dev-markdown-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-markdown-api-openapi.yml
+- filename: claix-dev-agents-api-openapi.yml
+  format: yaml
+  label: Claix Agents API
+  slug: claix-dev-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-agents-api-openapi.yml
+- filename: claix-dev-guards-api-openapi.yml
+  format: yaml
+  label: Claix Guards API
+  slug: claix-dev-guards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-guards-api-openapi.yml
+- filename: claix-dev-retrieve-api-openapi.yml
+  format: yaml
+  label: Claix Retrieve API
+  slug: claix-dev-retrieve-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-retrieve-api-openapi.yml
+- filename: claix-dev-routes-api-openapi.yml
+  format: yaml
+  label: Claix Routes API
+  slug: claix-dev-routes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/claix-dev/openapi/claix-dev-routes-api-openapi.yml
 auth_types:
 - apiKey
 - http

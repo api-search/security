@@ -40,6 +40,6 @@ tags:
 - Affiliates
 - Tracking
 - Server-to-Server
-- Geo‑routing
+- Geo Routing
 - Offer Rotation
 ---

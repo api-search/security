@@ -35,6 +35,6 @@ tags:
 - Feed Reader
 - Web Scraping
 - OPML
-- WebSub
+- Web Sub
 - Open Source
 ---

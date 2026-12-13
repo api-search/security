@@ -52,31 +52,39 @@ description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: quarantine
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: true
   domain: aerodatabox.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: false
   domain: api.market
   spf: true
 hosts:
-- cert_expires: Sep  9 09:18:09 2026 GMT
+- cert_expires: Mar  5 13:37:40 2027 GMT
   host: www.aerodatabox.com
-  hsts: false
+  hsts: true
+  hsts_max_age: 2592000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  9 09:18:09 2026 GMT
+- cert_expires: Mar  5 13:37:40 2027 GMT
   host: doc.aerodatabox.com
-  hsts: false
+  hsts: true
+  hsts_max_age: 2592000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 31 00:28:08 2026 GMT
+- cert_expires: Feb 24 03:46:31 2027 GMT
   host: prod.api.market
   hsts: true
-  hsts_max_age: 63072000
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -85,14 +93,14 @@ layout: security
 method: probed
 name: AeroDataBox Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for AeroDataBox, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for AeroDataBox, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
 provider_name: AeroDataBox
 provider_slug: aerodatabox
 slug: aerodatabox-domain-security
 source_filename: aerodatabox-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.aerodatabox.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 09:18:09 2026 GMT\n  hsts: false\n- host: doc.aerodatabox.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 09:18:09 2026 GMT\n  hsts: false\n- host: prod.api.market\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 31 00:28:08 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: aerodatabox.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: api.market\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.aerodatabox.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 13:37:40 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: doc.aerodatabox.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 13:37:40 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: prod.api.market\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 24 03:46:31 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: aerodatabox.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n- domain: api.market\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/aerodatabox/security/aerodatabox-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

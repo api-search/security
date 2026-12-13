@@ -125,7 +125,7 @@ source_yaml_url: https://artifacts.apis.io/klisten-co-kr/authentication/klisten-
 summary_line: 1 scheme
 tags:
 - Artificial Intelligence
-- ToolGuard
+- Tool Guard
 - MCP
 - Policy
 - Prepaid

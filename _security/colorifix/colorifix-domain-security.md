@@ -34,6 +34,6 @@ tags:
 - Company
 - Biotechnology
 - Sustainable Fashion
-- TextileDyeing
+- Textile Dyeing
 - Environmental Tech
 ---

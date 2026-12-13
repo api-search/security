@@ -62,6 +62,72 @@ api_specs:
   slug: fish-audio-phone-numbers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fish-audio/openapi/fish-audio-phone-numbers-api-openapi.yml
+- filename: fish-audio-agent-background-sounds-api-openapi.yml
+  format: yaml
+  label: Fish Audio Agent Background Sounds API
+  slug: fish-audio-agent-background-sounds-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fish-audio/openapi/fish-audio-agent-background-sounds-api-openapi.yml
+- filename: fish-audio-agent-llm-models-api-openapi.yml
+  format: yaml
+  label: Fish Audio Agent LLM Models API
+  slug: fish-audio-agent-llm-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fish-audio/openapi/fish-audio-agent-llm-models-api-openapi.yml
+- filename: fish-audio-audit-logs-api-openapi.yml
+  format: yaml
+  label: Fish Audio Audit Logs API
+  slug: fish-audio-audit-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fish-audio/openapi/fish-audio-audit-logs-api-openapi.yml
+- filename: fish-audio-auth-api-openapi.yml
+  format: yaml
+  label: Fish Audio Auth API
+  slug: fish-audio-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fish-audio/openapi/fish-audio-auth-api-openapi.yml
+- filename: fish-audio-integrations-api-openapi.yml
+  format: yaml
+  label: Fish Audio Integrations API
+  slug: fish-audio-integrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fish-audio/openapi/fish-audio-integrations-api-openapi.yml
+- filename: fish-audio-knowledge-folders-api-openapi.yml
+  format: yaml
+  label: Fish Audio Knowledge Folders API
+  slug: fish-audio-knowledge-folders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fish-audio/openapi/fish-audio-knowledge-folders-api-openapi.yml
+- filename: fish-audio-pronunciation-dictionaries-api-openapi.yml
+  format: yaml
+  label: Fish Audio Pronunciation Dictionaries API
+  slug: fish-audio-pronunciation-dictionaries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fish-audio/openapi/fish-audio-pronunciation-dictionaries-api-openapi.yml
+- filename: fish-audio-templates-api-openapi.yml
+  format: yaml
+  label: Fish Audio Templates API
+  slug: fish-audio-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fish-audio/openapi/fish-audio-templates-api-openapi.yml
+- filename: fish-audio-open-api-api-openapi.yml
+  format: yaml
+  label: Fish Audio Open API
+  slug: fish-audio-open-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fish-audio/openapi/fish-audio-open-api-api-openapi.yml
+- filename: fish-audio-asr-api-openapi.yml
+  format: yaml
+  label: Fish Audio ASR API
+  slug: fish-audio-asr-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fish-audio/openapi/fish-audio-asr-api-openapi.yml
+- filename: fish-audio-tts-api-openapi.yml
+  format: yaml
+  label: Fish Audio TTS API
+  slug: fish-audio-tts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fish-audio/openapi/fish-audio-tts-api-openapi.yml
 auth_types:
 - http
 description: ''

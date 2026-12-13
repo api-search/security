@@ -39,7 +39,7 @@ tags:
 - Reservations
 - Restaurant Booking
 - Hospitality
-- Food and Dining
+- Food & Dining
 - Consumer
 - Malaysia
 ---

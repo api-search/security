@@ -30,7 +30,7 @@ source_yaml_url: https://artifacts.apis.io/beephoton/security/beephoton-domain-s
 summary_line: TLSv1.2 · DNSSEC
 tags:
 - Company
-- PhotonDetection
+- Photon Detection
 - Medical Imaging
 - Industrial
 - Security

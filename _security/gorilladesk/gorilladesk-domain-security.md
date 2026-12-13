@@ -120,6 +120,24 @@ api_specs:
   slug: gorilladesk-taxes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/gorilladesk/openapi/gorilladesk-taxes-api-openapi.yml
+- filename: gorilladesk-notes-api-openapi.yml
+  format: yaml
+  label: GorillaDesk Notes API
+  slug: gorilladesk-notes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gorilladesk/openapi/gorilladesk-notes-api-openapi.yml
+- filename: gorilladesk-phone-types-api-openapi.yml
+  format: yaml
+  label: GorillaDesk Phone Types API
+  slug: gorilladesk-phone-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gorilladesk/openapi/gorilladesk-phone-types-api-openapi.yml
+- filename: gorilladesk-users-api-openapi.yml
+  format: yaml
+  label: GorillaDesk Users API
+  slug: gorilladesk-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gorilladesk/openapi/gorilladesk-users-api-openapi.yml
 description: ''
 domains:
 - caa: []

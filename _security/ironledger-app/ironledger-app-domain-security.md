@@ -42,6 +42,6 @@ tags:
 - Health
 - Workouts
 - Strength Training
-- FreeApp
+- Free App
 - Company
 ---

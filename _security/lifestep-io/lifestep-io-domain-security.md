@@ -46,5 +46,5 @@ tags:
 - Korean
 - E-Learning
 - Video Courses
-- BeginnerFriendly
+- Beginner Friendly
 ---

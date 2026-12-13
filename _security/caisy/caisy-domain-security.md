@@ -40,6 +40,6 @@ tags:
 - GraphQL
 - Headless CMS
 - Content Management
-- content-api
+- Content API
 - Multi-Site
 ---

@@ -86,6 +86,18 @@ api_specs:
   slug: censys-threat-hunting-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/censys/openapi/censys-threat-hunting-api-openapi.yml
+- filename: censys-exposure-management-api-openapi.yml
+  format: yaml
+  label: Censys Exposure Management API
+  slug: censys-exposure-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/censys/openapi/censys-exposure-management-api-openapi.yml
+- filename: censys-supplier-risk-api-openapi.yml
+  format: yaml
+  label: Censys Supplier Risk API
+  slug: censys-supplier-risk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/censys/openapi/censys-supplier-risk-api-openapi.yml
 auth_types:
 - http
 description: ''

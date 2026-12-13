@@ -63,7 +63,7 @@ summary_line: http · 1 scheme
 tags:
 - Insurance
 - Cyber Insurance
-- InsurSec
+- Insur Sec
 - Insurtech
 - Tech E&O
 - Professional Liability

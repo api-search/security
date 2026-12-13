@@ -38,5 +38,5 @@ tags:
 - Packaging
 - Web-to-Print
 - Manufacturing
-- Print Technology
+- PRINTTechnology
 ---

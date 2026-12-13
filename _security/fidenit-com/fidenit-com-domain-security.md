@@ -34,6 +34,6 @@ tags:
 - Automation
 - Content Creation
 - Enterprise Tools
-- DataResearch
+- Data Research
 - Company
 ---

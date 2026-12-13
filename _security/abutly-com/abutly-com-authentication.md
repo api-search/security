@@ -47,6 +47,6 @@ tags:
 - Company
 - Construction
 - Legal Tech
-- PartyWall
+- Party Wall
 - United Kingdom
 ---

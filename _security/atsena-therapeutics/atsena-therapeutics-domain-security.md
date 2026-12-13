@@ -48,6 +48,6 @@ tags:
 - Rare Disease
 - Healthcare
 - Research and Development
-- content-api
+- Content API
 - WordPress
 ---

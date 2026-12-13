@@ -41,13 +41,13 @@ tags:
 - Nutrition
 - Food
 - Nutrients
-- food-composition
+- Food Composition
 - Data
 - Search
 - Sample Data
 - Datasets
-- ai-builders
+- AI Builders
 - Reference Data
 - Open Data
-- keyless-api
+- Keyless API
 ---

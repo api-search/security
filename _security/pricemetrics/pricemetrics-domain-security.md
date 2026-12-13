@@ -5,7 +5,7 @@ api_specs:
   label: PriceMetrics Pricing API
   slug: pricemetrics-pricing-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/pricemetrics/openapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/pricemetrics/refs/heads/main/openapi.yml
 description: ''
 domains:
 - caa: []

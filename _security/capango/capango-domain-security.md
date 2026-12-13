@@ -35,5 +35,5 @@ tags:
 - Hiring
 - Workforce
 - Software-as-a-Service
-- ServiceEconomy
+- Service Economy
 ---

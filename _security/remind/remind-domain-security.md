@@ -43,6 +43,6 @@ tags:
 - OAuth
 - Webhook
 - Share SDK
-- ParentSquare
+- Parent Square
 - Authentication
 ---

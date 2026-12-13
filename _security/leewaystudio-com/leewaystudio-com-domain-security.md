@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Artificial Intelligence
 - Productivity
-- CognitiveLoad
+- Cognitive Load
 - Tools
 - Experiments
 - Community

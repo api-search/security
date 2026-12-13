@@ -33,6 +33,6 @@ tags:
 - Company
 - Reality Capture
 - 3D Scanning
-- AerialSurvey
+- Aerial Survey
 - Construction
 ---

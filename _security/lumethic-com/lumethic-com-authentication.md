@@ -77,9 +77,9 @@ source_yaml: "generated: '2026-11-17'\nmethod: derived\nsource: openapi/lumethic
 source_yaml_url: https://artifacts.apis.io/lumethic-com/authentication/lumethic-com-authentication.yml
 summary_line: apiKey/http · 2 schemes
 tags:
-- PhotoVerification
-- ImageAuthentication
+- Photo Verification
+- Image Authentication
 - AI Detection
-- ForensicAnalysis
-- MediaIntegrity
+- Forensic Analysis
+- Media Integrity
 ---

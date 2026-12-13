@@ -32,7 +32,7 @@ tags:
 - Health
 - Healthcare
 - Mobile Health
-- mHealth
+- M Health
 - Digital Health
 - Health Data
 - Patient Generated Health Data
@@ -44,6 +44,6 @@ tags:
 - JSON Schema
 - IEEE 1752
 - FHIR
-- HealthKit
+- Health Kit
 - Non-Profit
 ---

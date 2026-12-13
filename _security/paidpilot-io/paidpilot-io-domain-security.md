@@ -76,5 +76,6 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Finance
 - Invoicing
+- No Sign Up
 - Privacy
 ---

@@ -41,7 +41,8 @@ source_yaml_url: https://artifacts.apis.io/askyouraudience-ai/authentication/ask
 summary_line: 2 schemes
 tags:
 - Artificial Intelligence
-- AudienceResearch
-- MarketTesting
+- Audience Research
+- Market Testing
+- No Sign Up
 - Digital Twin
 ---

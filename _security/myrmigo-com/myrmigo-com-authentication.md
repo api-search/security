@@ -58,7 +58,7 @@ summary_line: http · 1 scheme
 tags:
 - Artificial Intelligence
 - Automation
-- PrivateBeta
+- Private Beta
 - Navigation
 - Platform
 ---

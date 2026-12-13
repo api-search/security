@@ -31,7 +31,7 @@ summary_line: 0 schemes
 tags:
 - Artificial Intelligence
 - Agent Readiness
-- WebScanning
+- Web Scanning
 - SEO
-- Llms.txt
+- llms.txt
 ---

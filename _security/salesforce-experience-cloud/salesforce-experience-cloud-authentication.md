@@ -182,12 +182,6 @@ api_specs:
   slug: salesforce-experience-cloud-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/salesforce-experience-cloud/openapi/salesforce-experience-cloud-templates-api-openapi.yml
-- filename: salesforce-experience-cloud-themes-api-openapi.yml
-  format: yaml
-  label: Salesforce Experience Cloud Themes API
-  slug: salesforce-experience-cloud-themes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/salesforce-experience-cloud/openapi/salesforce-experience-cloud-themes-api-openapi.yml
 - filename: salesforce-experience-cloud-topics-api-openapi.yml
   format: yaml
   label: Salesforce Experience Cloud Topics API
@@ -212,6 +206,12 @@ api_specs:
   slug: salesforce-experience-cloud-s-objects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/salesforce-experience-cloud/openapi/salesforce-experience-cloud-s-objects-api-openapi.yml
+- filename: salesforce-experience-cloud-themes-api-openapi.yml
+  format: yaml
+  label: Salesforce Experience Cloud Themes API
+  slug: salesforce-experience-cloud-themes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/salesforce-experience-cloud/openapi/salesforce-experience-cloud-themes-api-openapi.yml
 auth_types:
 - http
 - oauth2
@@ -233,42 +233,97 @@ schemes:
   flows:
   - authorizationUrl: https://login.salesforce.com/services/oauth2/authorize
     flow: authorizationCode
-    scopes: 2
+    scopes: 1
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
   sources:
-  - openapi/salesforce-experience-cloud-cms-connect-openapi.yml
-  - openapi/salesforce-experience-cloud-cms-delivery-openapi.yml
-  - openapi/salesforce-experience-cloud-cms-managed-content-openapi.yml
-  - openapi/salesforce-experience-cloud-connect-communities-openapi.yml
-  - openapi/salesforce-experience-cloud-graphql-openapi.yml
-  - openapi/salesforce-experience-cloud-rest-api-openapi.yml
-  - openapi/salesforce-experience-cloud-sites-openapi.yml
-  - openapi/salesforce-experience-cloud-templates-openapi.yml
-  - openapi/salesforce-experience-cloud-user-interface-openapi.yml
+  - openapi/salesforce-experience-cloud-actions-api-openapi.yml
+  - openapi/salesforce-experience-cloud-branding-sets-api-openapi.yml
+  - openapi/salesforce-experience-cloud-channels-api-openapi.yml
+  - openapi/salesforce-experience-cloud-collections-api-openapi.yml
+  - openapi/salesforce-experience-cloud-content-api-openapi.yml
+  - openapi/salesforce-experience-cloud-content-delivery-api-openapi.yml
+  - openapi/salesforce-experience-cloud-content-types-api-openapi.yml
+  - openapi/salesforce-experience-cloud-delivery-channels-api-openapi.yml
+  - openapi/salesforce-experience-cloud-describe-api-openapi.yml
+  - openapi/salesforce-experience-cloud-favorites-api-openapi.yml
+  - openapi/salesforce-experience-cloud-feeds-api-openapi.yml
+  - openapi/salesforce-experience-cloud-folders-api-openapi.yml
+  - openapi/salesforce-experience-cloud-graph-ql-api-openapi.yml
+  - openapi/salesforce-experience-cloud-knowledge-api-openapi.yml
+  - openapi/salesforce-experience-cloud-layouts-api-openapi.yml
+  - openapi/salesforce-experience-cloud-limits-api-openapi.yml
+  - openapi/salesforce-experience-cloud-list-views-api-openapi.yml
+  - openapi/salesforce-experience-cloud-managed-content-api-openapi.yml
+  - openapi/salesforce-experience-cloud-media-api-openapi.yml
+  - openapi/salesforce-experience-cloud-media-delivery-api-openapi.yml
+  - openapi/salesforce-experience-cloud-members-api-openapi.yml
+  - openapi/salesforce-experience-cloud-moderation-api-openapi.yml
+  - openapi/salesforce-experience-cloud-navigation-api-openapi.yml
+  - openapi/salesforce-experience-cloud-object-info-api-openapi.yml
+  - openapi/salesforce-experience-cloud-publish-api-openapi.yml
+  - openapi/salesforce-experience-cloud-query-api-openapi.yml
+  - openapi/salesforce-experience-cloud-records-api-openapi.yml
+  - openapi/salesforce-experience-cloud-resources-api-openapi.yml
+  - openapi/salesforce-experience-cloud-s-objects-api-openapi.yml
+  - openapi/salesforce-experience-cloud-search-api-openapi.yml
+  - openapi/salesforce-experience-cloud-sites-api-openapi.yml
+  - openapi/salesforce-experience-cloud-templates-api-openapi.yml
+  - openapi/salesforce-experience-cloud-themes-api-openapi.yml
+  - openapi/salesforce-experience-cloud-topics-api-openapi.yml
+  - openapi/salesforce-experience-cloud-versions-api-openapi.yml
   type: oauth2
 - bearerFormat: OAuth2
   description: Bearer token obtained through OAuth 2.0 flow
   name: bearerAuth
   scheme: bearer
   sources:
-  - openapi/salesforce-experience-cloud-cms-connect-openapi.yml
-  - openapi/salesforce-experience-cloud-cms-delivery-openapi.yml
-  - openapi/salesforce-experience-cloud-cms-managed-content-openapi.yml
-  - openapi/salesforce-experience-cloud-connect-communities-openapi.yml
-  - openapi/salesforce-experience-cloud-graphql-openapi.yml
-  - openapi/salesforce-experience-cloud-rest-api-openapi.yml
-  - openapi/salesforce-experience-cloud-sites-openapi.yml
-  - openapi/salesforce-experience-cloud-templates-openapi.yml
-  - openapi/salesforce-experience-cloud-user-interface-openapi.yml
+  - openapi/salesforce-experience-cloud-actions-api-openapi.yml
+  - openapi/salesforce-experience-cloud-branding-sets-api-openapi.yml
+  - openapi/salesforce-experience-cloud-channels-api-openapi.yml
+  - openapi/salesforce-experience-cloud-collections-api-openapi.yml
+  - openapi/salesforce-experience-cloud-content-api-openapi.yml
+  - openapi/salesforce-experience-cloud-content-delivery-api-openapi.yml
+  - openapi/salesforce-experience-cloud-content-types-api-openapi.yml
+  - openapi/salesforce-experience-cloud-delivery-channels-api-openapi.yml
+  - openapi/salesforce-experience-cloud-describe-api-openapi.yml
+  - openapi/salesforce-experience-cloud-favorites-api-openapi.yml
+  - openapi/salesforce-experience-cloud-feeds-api-openapi.yml
+  - openapi/salesforce-experience-cloud-folders-api-openapi.yml
+  - openapi/salesforce-experience-cloud-graph-ql-api-openapi.yml
+  - openapi/salesforce-experience-cloud-knowledge-api-openapi.yml
+  - openapi/salesforce-experience-cloud-layouts-api-openapi.yml
+  - openapi/salesforce-experience-cloud-limits-api-openapi.yml
+  - openapi/salesforce-experience-cloud-list-views-api-openapi.yml
+  - openapi/salesforce-experience-cloud-managed-content-api-openapi.yml
+  - openapi/salesforce-experience-cloud-media-api-openapi.yml
+  - openapi/salesforce-experience-cloud-media-delivery-api-openapi.yml
+  - openapi/salesforce-experience-cloud-members-api-openapi.yml
+  - openapi/salesforce-experience-cloud-moderation-api-openapi.yml
+  - openapi/salesforce-experience-cloud-navigation-api-openapi.yml
+  - openapi/salesforce-experience-cloud-object-info-api-openapi.yml
+  - openapi/salesforce-experience-cloud-publish-api-openapi.yml
+  - openapi/salesforce-experience-cloud-query-api-openapi.yml
+  - openapi/salesforce-experience-cloud-records-api-openapi.yml
+  - openapi/salesforce-experience-cloud-resources-api-openapi.yml
+  - openapi/salesforce-experience-cloud-s-objects-api-openapi.yml
+  - openapi/salesforce-experience-cloud-search-api-openapi.yml
+  - openapi/salesforce-experience-cloud-sites-api-openapi.yml
+  - openapi/salesforce-experience-cloud-templates-api-openapi.yml
+  - openapi/salesforce-experience-cloud-themes-api-openapi.yml
+  - openapi/salesforce-experience-cloud-topics-api-openapi.yml
+  - openapi/salesforce-experience-cloud-versions-api-openapi.yml
   type: http
 slug: salesforce-experience-cloud-authentication
 source_filename: salesforce-experience-cloud-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/salesforce-experience-cloud-cms-connect-openapi.yml, openapi/salesforce-experience-cloud-cms-delivery-openapi.yml,\n  openapi/salesforce-experience-cloud-cms-managed-content-openapi.yml, openapi/salesforce-experience-cloud-connect-communities-openapi.yml,\n  openapi/salesforce-experience-cloud-graphql-openapi.yml, openapi/salesforce-experience-cloud-rest-api-openapi.yml,\n  openapi/salesforce-experience-cloud-sites-openapi.yml, openapi/salesforce-experience-cloud-templates-openapi.yml,\n  openapi/salesforce-experience-cloud-user-interface-openapi.yml\nsummary:\n  types:\n  - http\n  - oauth2\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n    scopes: 2\n  description: Salesforce OAuth 2.0 authentication\n\
-  \  sources:\n  - openapi/salesforce-experience-cloud-cms-connect-openapi.yml\n  - openapi/salesforce-experience-cloud-cms-delivery-openapi.yml\n  - openapi/salesforce-experience-cloud-cms-managed-content-openapi.yml\n  - openapi/salesforce-experience-cloud-connect-communities-openapi.yml\n  - openapi/salesforce-experience-cloud-graphql-openapi.yml\n  - openapi/salesforce-experience-cloud-rest-api-openapi.yml\n  - openapi/salesforce-experience-cloud-sites-openapi.yml\n  - openapi/salesforce-experience-cloud-templates-openapi.yml\n  - openapi/salesforce-experience-cloud-user-interface-openapi.yml\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  bearerFormat: OAuth2\n  description: Bearer token obtained through OAuth 2.0 flow\n  sources:\n  - openapi/salesforce-experience-cloud-cms-connect-openapi.yml\n  - openapi/salesforce-experience-cloud-cms-delivery-openapi.yml\n  - openapi/salesforce-experience-cloud-cms-managed-content-openapi.yml\n  - openapi/salesforce-experience-cloud-connect-communities-openapi.yml\n\
-  \  - openapi/salesforce-experience-cloud-graphql-openapi.yml\n  - openapi/salesforce-experience-cloud-rest-api-openapi.yml\n  - openapi/salesforce-experience-cloud-sites-openapi.yml\n  - openapi/salesforce-experience-cloud-templates-openapi.yml\n  - openapi/salesforce-experience-cloud-user-interface-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/salesforce-experience-cloud-actions-api-openapi.yml, openapi/salesforce-experience-cloud-branding-sets-api-openapi.yml,\n  openapi/salesforce-experience-cloud-channels-api-openapi.yml, openapi/salesforce-experience-cloud-collections-api-openapi.yml,\n  openapi/salesforce-experience-cloud-content-api-openapi.yml, openapi/salesforce-experience-cloud-content-delivery-api-openapi.yml,\n  openapi/salesforce-experience-cloud-content-types-api-openapi.yml, openapi/salesforce-experience-cloud-delivery-channels-api-openapi.yml,\n  openapi/salesforce-experience-cloud-describe-api-openapi.yml, openapi/salesforce-experience-cloud-favorites-api-openapi.yml,\n  openapi/salesforce-experience-cloud-feeds-api-openapi.yml, openapi/salesforce-experience-cloud-folders-api-openapi.yml\n  ...\nsummary:\n  types:\n  - http\n  - oauth2\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n\
+  \    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n    scopes: 1\n  description: Salesforce OAuth 2.0 authentication\n  sources:\n  - openapi/salesforce-experience-cloud-actions-api-openapi.yml\n  - openapi/salesforce-experience-cloud-branding-sets-api-openapi.yml\n  - openapi/salesforce-experience-cloud-channels-api-openapi.yml\n  - openapi/salesforce-experience-cloud-collections-api-openapi.yml\n  - openapi/salesforce-experience-cloud-content-api-openapi.yml\n  - openapi/salesforce-experience-cloud-content-delivery-api-openapi.yml\n  - openapi/salesforce-experience-cloud-content-types-api-openapi.yml\n  - openapi/salesforce-experience-cloud-delivery-channels-api-openapi.yml\n  - openapi/salesforce-experience-cloud-describe-api-openapi.yml\n  - openapi/salesforce-experience-cloud-favorites-api-openapi.yml\n  - openapi/salesforce-experience-cloud-feeds-api-openapi.yml\n  - openapi/salesforce-experience-cloud-folders-api-openapi.yml\n\
+  \  - openapi/salesforce-experience-cloud-graph-ql-api-openapi.yml\n  - openapi/salesforce-experience-cloud-knowledge-api-openapi.yml\n  - openapi/salesforce-experience-cloud-layouts-api-openapi.yml\n  - openapi/salesforce-experience-cloud-limits-api-openapi.yml\n  - openapi/salesforce-experience-cloud-list-views-api-openapi.yml\n  - openapi/salesforce-experience-cloud-managed-content-api-openapi.yml\n  - openapi/salesforce-experience-cloud-media-api-openapi.yml\n  - openapi/salesforce-experience-cloud-media-delivery-api-openapi.yml\n  - openapi/salesforce-experience-cloud-members-api-openapi.yml\n  - openapi/salesforce-experience-cloud-moderation-api-openapi.yml\n  - openapi/salesforce-experience-cloud-navigation-api-openapi.yml\n  - openapi/salesforce-experience-cloud-object-info-api-openapi.yml\n  - openapi/salesforce-experience-cloud-publish-api-openapi.yml\n  - openapi/salesforce-experience-cloud-query-api-openapi.yml\n  - openapi/salesforce-experience-cloud-records-api-openapi.yml\n\
+  \  - openapi/salesforce-experience-cloud-resources-api-openapi.yml\n  - openapi/salesforce-experience-cloud-s-objects-api-openapi.yml\n  - openapi/salesforce-experience-cloud-search-api-openapi.yml\n  - openapi/salesforce-experience-cloud-sites-api-openapi.yml\n  - openapi/salesforce-experience-cloud-templates-api-openapi.yml\n  - openapi/salesforce-experience-cloud-themes-api-openapi.yml\n  - openapi/salesforce-experience-cloud-topics-api-openapi.yml\n  - openapi/salesforce-experience-cloud-versions-api-openapi.yml\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  bearerFormat: OAuth2\n  description: Bearer token obtained through OAuth 2.0 flow\n  sources:\n  - openapi/salesforce-experience-cloud-actions-api-openapi.yml\n  - openapi/salesforce-experience-cloud-branding-sets-api-openapi.yml\n  - openapi/salesforce-experience-cloud-channels-api-openapi.yml\n  - openapi/salesforce-experience-cloud-collections-api-openapi.yml\n  - openapi/salesforce-experience-cloud-content-api-openapi.yml\n\
+  \  - openapi/salesforce-experience-cloud-content-delivery-api-openapi.yml\n  - openapi/salesforce-experience-cloud-content-types-api-openapi.yml\n  - openapi/salesforce-experience-cloud-delivery-channels-api-openapi.yml\n  - openapi/salesforce-experience-cloud-describe-api-openapi.yml\n  - openapi/salesforce-experience-cloud-favorites-api-openapi.yml\n  - openapi/salesforce-experience-cloud-feeds-api-openapi.yml\n  - openapi/salesforce-experience-cloud-folders-api-openapi.yml\n  - openapi/salesforce-experience-cloud-graph-ql-api-openapi.yml\n  - openapi/salesforce-experience-cloud-knowledge-api-openapi.yml\n  - openapi/salesforce-experience-cloud-layouts-api-openapi.yml\n  - openapi/salesforce-experience-cloud-limits-api-openapi.yml\n  - openapi/salesforce-experience-cloud-list-views-api-openapi.yml\n  - openapi/salesforce-experience-cloud-managed-content-api-openapi.yml\n  - openapi/salesforce-experience-cloud-media-api-openapi.yml\n  - openapi/salesforce-experience-cloud-media-delivery-api-openapi.yml\n\
+  \  - openapi/salesforce-experience-cloud-members-api-openapi.yml\n  - openapi/salesforce-experience-cloud-moderation-api-openapi.yml\n  - openapi/salesforce-experience-cloud-navigation-api-openapi.yml\n  - openapi/salesforce-experience-cloud-object-info-api-openapi.yml\n  - openapi/salesforce-experience-cloud-publish-api-openapi.yml\n  - openapi/salesforce-experience-cloud-query-api-openapi.yml\n  - openapi/salesforce-experience-cloud-records-api-openapi.yml\n  - openapi/salesforce-experience-cloud-resources-api-openapi.yml\n  - openapi/salesforce-experience-cloud-s-objects-api-openapi.yml\n  - openapi/salesforce-experience-cloud-search-api-openapi.yml\n  - openapi/salesforce-experience-cloud-sites-api-openapi.yml\n  - openapi/salesforce-experience-cloud-templates-api-openapi.yml\n  - openapi/salesforce-experience-cloud-themes-api-openapi.yml\n  - openapi/salesforce-experience-cloud-topics-api-openapi.yml\n  - openapi/salesforce-experience-cloud-versions-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/salesforce-experience-cloud/authentication/salesforce-experience-cloud-authentication.yml
 summary_line: http/oauth2 · 2 schemes
 tags:

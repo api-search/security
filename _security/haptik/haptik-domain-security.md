@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: haptik-openapi-generated.yml
-  format: yaml
-  label: Haptik API
-  slug: haptik-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/haptik/openapi/_ae-authored/haptik-openapi-generated.yml
 - filename: haptik-gccs-ws-api-openapi.yml
   format: yaml
   label: Haptik Gccs Ws API

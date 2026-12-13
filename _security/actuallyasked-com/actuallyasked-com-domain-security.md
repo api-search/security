@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/actuallyasked-com/security/actuallyas
 summary_line: TLSv1.3 · HSTS
 tags:
 - Artificial Intelligence
-- FAQ
+- Faq
 - Shopify
 - Integration
 - Software-as-a-Service

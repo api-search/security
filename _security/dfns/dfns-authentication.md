@@ -167,5 +167,5 @@ tags:
 - Key Management
 - Digital Assets
 - Web3
-- Non-Custodial
+- Non-custodial
 ---

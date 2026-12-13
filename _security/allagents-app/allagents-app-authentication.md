@@ -26,17 +26,59 @@ api_specs:
   slug: allagents-app-operator-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-operator-api-openapi.yml
+- filename: allagents-app-find-api-openapi.yml
+  format: yaml
+  label: allagents Find API
+  slug: allagents-app-find-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-find-api-openapi.yml
+- filename: allagents-app-list-api-openapi.yml
+  format: yaml
+  label: allagents List API
+  slug: allagents-app-list-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-list-api-openapi.yml
+- filename: allagents-app-operations-api-openapi.yml
+  format: yaml
+  label: allagents Operations API
+  slug: allagents-app-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-operations-api-openapi.yml
+- filename: allagents-app-prove-api-openapi.yml
+  format: yaml
+  label: allagents Prove API
+  slug: allagents-app-prove-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-prove-api-openapi.yml
+- filename: allagents-app-reach-api-openapi.yml
+  format: yaml
+  label: allagents Reach API
+  slug: allagents-app-reach-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-reach-api-openapi.yml
+- filename: allagents-app-report-api-openapi.yml
+  format: yaml
+  label: allagents Report API
+  slug: allagents-app-report-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-report-api-openapi.yml
+- filename: allagents-app-trust-api-openapi.yml
+  format: yaml
+  label: allagents Trust API
+  slug: allagents-app-trust-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allagents-app/openapi/allagents-app-trust-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication
 layout: security
 mechanism_count: 3
 method: searched
-name: allagents Authentication
+name: AllAgents Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: allagents declares 4 security scheme(s) across its OpenAPI definitions.
-provider_name: allagents
+overview: AllAgents declares 4 security scheme(s) across its OpenAPI definitions.
+provider_name: AllAgents
 provider_slug: allagents-app
 scheme_count: 4
 schemes:

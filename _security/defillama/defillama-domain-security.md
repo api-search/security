@@ -6,12 +6,6 @@ api_specs:
   slug: defillama-coins-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/defillama/openapi/defillama-coins-api-openapi.yml
-- filename: defillama-fees-api-openapi.yml
-  format: yaml
-  label: DefiLlama Fees API
-  slug: defillama-fees-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/defillama/openapi/defillama-fees-api-openapi.yml
 - filename: defillama-stablecoins-api-openapi.yml
   format: yaml
   label: DefiLlama Stablecoins API
@@ -36,31 +30,145 @@ api_specs:
   slug: defillama-yields-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/defillama/openapi/defillama-yields-api-openapi.yml
+- filename: defillama-dat-api-openapi.yml
+  format: yaml
+  label: DefiLlama DAT API
+  slug: defillama-dat-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-dat-api-openapi.yml
+- filename: defillama-dimensions-api-openapi.yml
+  format: yaml
+  label: DefiLlama Dimensions API
+  slug: defillama-dimensions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-dimensions-api-openapi.yml
+- filename: defillama-equities-api-openapi.yml
+  format: yaml
+  label: DefiLlama Equities API
+  slug: defillama-equities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-equities-api-openapi.yml
+- filename: defillama-etfs-api-openapi.yml
+  format: yaml
+  label: DefiLlama ETFs API
+  slug: defillama-etfs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-etfs-api-openapi.yml
+- filename: defillama-fees-and-revenue-api-openapi.yml
+  format: yaml
+  label: DefiLlama fees and revenue API
+  slug: defillama-fees-and-revenue-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-fees-and-revenue-api-openapi.yml
+- filename: defillama-financial-statements-api-openapi.yml
+  format: yaml
+  label: DefiLlama Financial Statements API
+  slug: defillama-financial-statements-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-financial-statements-api-openapi.yml
+- filename: defillama-forks-api-openapi.yml
+  format: yaml
+  label: DefiLlama Forks API
+  slug: defillama-forks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-forks-api-openapi.yml
+- filename: defillama-main-page-api-openapi.yml
+  format: yaml
+  label: DefiLlama main page API
+  slug: defillama-main-page-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-main-page-api-openapi.yml
+- filename: defillama-meta-api-openapi.yml
+  format: yaml
+  label: DefiLlama Meta API
+  slug: defillama-meta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-meta-api-openapi.yml
+- filename: defillama-narratives-api-openapi.yml
+  format: yaml
+  label: DefiLlama Narratives API
+  slug: defillama-narratives-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-narratives-api-openapi.yml
+- filename: defillama-oracles-api-openapi.yml
+  format: yaml
+  label: DefiLlama Oracles API
+  slug: defillama-oracles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-oracles-api-openapi.yml
+- filename: defillama-perps-api-openapi.yml
+  format: yaml
+  label: DefiLlama Perps API
+  slug: defillama-perps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-perps-api-openapi.yml
+- filename: defillama-pre-ipo-api-openapi.yml
+  format: yaml
+  label: DefiLlama Pre IPO API
+  slug: defillama-pre-ipo-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-pre-ipo-api-openapi.yml
+- filename: defillama-rwa-api-openapi.yml
+  format: yaml
+  label: DefiLlama RWA API
+  slug: defillama-rwa-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-rwa-api-openapi.yml
+- filename: defillama-token-liquidity-api-openapi.yml
+  format: yaml
+  label: DefiLlama token liquidity API
+  slug: defillama-token-liquidity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-token-liquidity-api-openapi.yml
+- filename: defillama-treasury-api-openapi.yml
+  format: yaml
+  label: DefiLlama Treasury API
+  slug: defillama-treasury-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-treasury-api-openapi.yml
+- filename: defillama-unlocks-api-openapi.yml
+  format: yaml
+  label: DefiLlama Unlocks API
+  slug: defillama-unlocks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-unlocks-api-openapi.yml
+- filename: defillama-fees-api-openapi.yml
+  format: yaml
+  label: DefiLlama Fees API
+  slug: defillama-fees-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/defillama/openapi/defillama-fees-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: defillama.com
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: llama.fi
   spf: false
 hosts:
-- cert_expires: Dec 16 15:52:33 2026 GMT
+- cert_expires: Feb 13 23:52:41 2027 GMT
   host: www.defillama.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 16 15:52:33 2026 GMT
+- cert_expires: Feb 13 23:52:41 2027 GMT
   host: defillama.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov 19 21:18:27 2026 GMT
+- cert_expires: Jan 17 22:43:10 2027 GMT
   host: api.llama.fi
   hsts: null
   https: true
@@ -78,7 +186,7 @@ slug: defillama-domain-security
 source_filename: defillama-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.defillama.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 16 15:52:33 2026 GMT\n  hsts: false\n- host: defillama.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 16 15:52:33 2026 GMT\n  hsts: false\n- host: api.llama.fi\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 19 21:18:27 2026 GMT\n  hsts: null\ndomains:\n- domain: defillama.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: llama.fi\n  dnssec: true\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.defillama.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 23:52:41 2027 GMT\n  hsts: false\n- host: defillama.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 23:52:41 2027 GMT\n  hsts: false\n- host: api.llama.fi\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 22:43:10 2027 GMT\n  hsts: null\ndomains:\n- domain: defillama.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: llama.fi\n  dnssec: true\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/defillama/security/defillama-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

@@ -31,7 +31,7 @@ source_yaml: "generated: '2026-08-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/patientfi/security/patientfi-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- healthcare-financing
+- Healthcare Financing
 - Patient Financing
 - Consumer Lending
 - Point of Sale Financing
@@ -42,7 +42,7 @@ tags:
 - Aesthetics
 - Plastic Surgery
 - Med Spa
-- cosmetic-dental
+- Cosmetic Dental
 - Fertility
 - Audiology
 - Practice Management

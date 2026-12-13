@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: runway-avatars-api-openapi.yml
-  format: yaml
-  label: Runway Avatars API
-  slug: runway-avatars-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/runway/openapi/runway-avatars-api-openapi.yml
 - filename: runway-character-performance-api-openapi.yml
   format: yaml
   label: Runway Character Performance API
@@ -38,24 +32,12 @@ api_specs:
   slug: runway-lip-sync-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/runway/openapi/runway-lip-sync-api-openapi.yml
-- filename: runway-realtime-sessions-api-openapi.yml
-  format: yaml
-  label: Runway Realtime Sessions API
-  slug: runway-realtime-sessions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/runway/openapi/runway-realtime-sessions-api-openapi.yml
 - filename: runway-sound-effects-api-openapi.yml
   format: yaml
   label: Runway Sound Effects API
   slug: runway-sound-effects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/runway/openapi/runway-sound-effects-api-openapi.yml
-- filename: runway-tasks-api-openapi.yml
-  format: yaml
-  label: Runway Tasks API
-  slug: runway-tasks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/runway/openapi/runway-tasks-api-openapi.yml
 - filename: runway-text-to-image-api-openapi.yml
   format: yaml
   label: Runway Text to Image API
@@ -68,12 +50,6 @@ api_specs:
   slug: runway-text-to-video-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/runway/openapi/runway-text-to-video-api-openapi.yml
-- filename: runway-uploads-api-openapi.yml
-  format: yaml
-  label: Runway Uploads API
-  slug: runway-uploads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/runway/openapi/runway-uploads-api-openapi.yml
 - filename: runway-video-to-video-api-openapi.yml
   format: yaml
   label: Runway Video to Video API
@@ -86,18 +62,90 @@ api_specs:
   slug: runway-video-upscale-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/runway/openapi/runway-video-upscale-api-openapi.yml
-- filename: runway-organization-api-openapi.yml
-  format: yaml
-  label: Runway Organization API
-  slug: runway-organization-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/runway/openapi/runway-organization-api-openapi.yml
 - filename: runway-text-to-speech-api-openapi.yml
   format: yaml
   label: Runway Text To Speech API
   slug: runway-text-to-speech-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/runway/openapi/runway-text-to-speech-api-openapi.yml
+- filename: runway-avatar-videos-api-openapi.yml
+  format: yaml
+  label: Runway Avatar Videos API
+  slug: runway-avatar-videos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/runway/openapi/runway-avatar-videos-api-openapi.yml
+- filename: runway-knowledge-api-openapi.yml
+  format: yaml
+  label: Runway Knowledge API
+  slug: runway-knowledge-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/runway/openapi/runway-knowledge-api-openapi.yml
+- filename: runway-model-router-api-openapi.yml
+  format: yaml
+  label: Runway Model Router API
+  slug: runway-model-router-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/runway/openapi/runway-model-router-api-openapi.yml
+- filename: runway-recipes-api-openapi.yml
+  format: yaml
+  label: Runway Recipes API
+  slug: runway-recipes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/runway/openapi/runway-recipes-api-openapi.yml
+- filename: runway-start-generating-api-openapi.yml
+  format: yaml
+  label: Runway Start generating API
+  slug: runway-start-generating-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/runway/openapi/runway-start-generating-api-openapi.yml
+- filename: runway-task-management-api-openapi.yml
+  format: yaml
+  label: Runway Task management API
+  slug: runway-task-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/runway/openapi/runway-task-management-api-openapi.yml
+- filename: runway-voices-api-openapi.yml
+  format: yaml
+  label: Runway Voices API
+  slug: runway-voices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/runway/openapi/runway-voices-api-openapi.yml
+- filename: runway-workflows-api-openapi.yml
+  format: yaml
+  label: Runway Workflows API
+  slug: runway-workflows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/runway/openapi/runway-workflows-api-openapi.yml
+- filename: runway-avatars-api-openapi.yml
+  format: yaml
+  label: Runway Avatars API
+  slug: runway-avatars-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/runway/openapi/runway-avatars-api-openapi.yml
+- filename: runway-organization-api-openapi.yml
+  format: yaml
+  label: Runway Organization API
+  slug: runway-organization-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/runway/openapi/runway-organization-api-openapi.yml
+- filename: runway-realtime-sessions-api-openapi.yml
+  format: yaml
+  label: Runway Realtime Sessions API
+  slug: runway-realtime-sessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/runway/openapi/runway-realtime-sessions-api-openapi.yml
+- filename: runway-tasks-api-openapi.yml
+  format: yaml
+  label: Runway Tasks API
+  slug: runway-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/runway/openapi/runway-tasks-api-openapi.yml
+- filename: runway-uploads-api-openapi.yml
+  format: yaml
+  label: Runway Uploads API
+  slug: runway-uploads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/runway/openapi/runway-uploads-api-openapi.yml
 auth_types:
 - http
 description: ''

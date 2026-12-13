@@ -42,7 +42,7 @@ source_yaml_url: https://artifacts.apis.io/amazon-cloudsearch/security/amazon-cl
 summary_line: PCI DSS, HIPAA, FedRAMP, GDPR, FIPS 140
 tags:
 - Amazon Web Services
-- CloudSearch
+- Cloud Search
 - Search
 - Full-Text Search
 - Managed

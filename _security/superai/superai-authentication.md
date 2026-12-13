@@ -179,7 +179,7 @@ tags:
 - Document Processing
 - Workflow Orchestration
 - Automation
-- Human-in-the-Loop
+- Human-in-the-loop
 - Artificial Intelligence
 - REST API
 ---

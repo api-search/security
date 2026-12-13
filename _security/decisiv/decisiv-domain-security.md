@@ -463,12 +463,12 @@ source_yaml_url: https://artifacts.apis.io/decisiv/security/decisiv-domain-secur
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- commercial-vehicle
+- Commercial Vehicle
 - Fleet Management
-- service-relationship-management
+- Service Relationship Management
 - Telematics
 - Asset Management
-- maintenance-and-repair
+- Maintenance and Repair
 - Heavy Duty Trucking
 - Transportation
 - Dealer Management

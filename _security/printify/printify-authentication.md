@@ -38,6 +38,24 @@ api_specs:
   slug: printify-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/printify/openapi/printify-webhooks-api-openapi.yml
+- filename: printify-personalization-api-openapi.yml
+  format: yaml
+  label: Printify Personalization API
+  slug: printify-personalization-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printify/openapi/printify-personalization-api-openapi.yml
+- filename: printify-support-requests-api-openapi.yml
+  format: yaml
+  label: Printify Support Requests API
+  slug: printify-support-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printify/openapi/printify-support-requests-api-openapi.yml
+- filename: printify-v2-catalog-blueprints-api-openapi.yml
+  format: yaml
+  label: Printify V2 Catalog Blueprints API
+  slug: printify-v2-catalog-blueprints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printify/openapi/printify-v2-catalog-blueprints-api-openapi.yml
 auth_types:
 - http
 description: ''

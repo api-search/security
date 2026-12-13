@@ -34,6 +34,6 @@ tags:
 - Company
 - Audience Measurement
 - Media Analytics
-- DataInsights
+- Data Insights
 - Marketing
 ---

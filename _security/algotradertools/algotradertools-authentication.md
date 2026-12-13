@@ -63,7 +63,7 @@ summary_line: 2 schemes
 tags:
 - Trading
 - Cloud
-- MetaTrader
+- Meta Trader
 - Copy Trading
 - Finance
 ---

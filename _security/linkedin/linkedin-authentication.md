@@ -410,6 +410,12 @@ api_specs:
   slug: linkedin-ad-creatives-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/linkedin/openapi/linkedin-ad-creatives-api-openapi.yml
+- filename: linkedin-member-identity-api-openapi.yml
+  format: yaml
+  label: LinkedIn Member Identity API
+  slug: linkedin-member-identity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/linkedin/openapi/linkedin-member-identity-api-openapi.yml
 - filename: linkedin-ad-targeting-entities-api-openapi.yml
   format: yaml
   label: LinkedIn Ad Targeting Entities API

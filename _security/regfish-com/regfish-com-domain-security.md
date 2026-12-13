@@ -44,7 +44,6 @@ tags:
 - Email Hosting
 - Web Hosting
 - DNS
-- API
 - Managed WordPress
 - Agency Plans
 ---

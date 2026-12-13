@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: armature-openapi-generated.yml
+  format: yaml
+  label: Armature API
+  slug: armature-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/armature/openapi/_ae-authored/armature-openapi-generated.yml
 auth_types:
 - oauth2
 - http

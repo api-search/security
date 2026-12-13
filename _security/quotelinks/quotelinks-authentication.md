@@ -41,5 +41,5 @@ tags:
 - SEC
 - Exchange Rates
 - Free
-- no-api-key
+- No API Key
 ---

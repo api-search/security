@@ -120,9 +120,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/sumvid-a
 source_yaml_url: https://artifacts.apis.io/sumvid-app/authentication/sumvid-app-authentication.yml
 summary_line: http · 1 scheme
 tags:
-- AI
-- VideoSummarization
+- Artificial Intelligence
+- Video Summarization
 - Multilingual
-- SaaS
+- Software-as-a-Service
 - Productivity
 ---

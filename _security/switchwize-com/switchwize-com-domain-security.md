@@ -57,8 +57,8 @@ source_yaml_url: https://artifacts.apis.io/switchwize-com/security/switchwize-co
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Finance
-- PersonalFinance
-- RateComparison
-- Savings
-- Mortgages
+- Banking
+- Rates
+- Consumer Tools
+- Financial Technology
 ---

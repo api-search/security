@@ -59,11 +59,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: signal.org
   spf: true
 hosts:
-- cert_expires: Oct  5 17:16:42 2026 GMT
+- cert_expires: Jan 31 18:40:36 2027 GMT
   host: signal.org
   hsts: false
   https: true
@@ -71,7 +74,7 @@ hosts:
 - host: chat.signal.org
   hsts: null
   https: true
-  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)'
+  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)'
 hosts_probed: 2
 kind: domain-security
 layout: security
@@ -85,7 +88,7 @@ slug: signal-domain-security
 source_filename: signal-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: signal.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  5 17:16:42 2026 GMT\n  hsts: false\n- host: chat.signal.org\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get\n    local issuer certificate (_ssl.c:1082)'\n  hsts: null\ndomains:\n- domain: signal.org\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: signal.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 18:40:36 2027 GMT\n  hsts: false\n- host: chat.signal.org\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get\n    local issuer certificate (_ssl.c:1147)'\n  hsts: null\ndomains:\n- domain: signal.org\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/signal/security/signal-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

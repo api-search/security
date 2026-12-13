@@ -37,7 +37,7 @@ tags:
 - Company
 - Recipes
 - Cooking
-- Social-Media
-- Meal-Planning
+- Social Media
+- Meal Planning
 - Tools
 ---

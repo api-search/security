@@ -34,7 +34,7 @@ tags:
 - Company
 - Astrology
 - Vedic
-- LifeMapping
+- Life Mapping
 - Charting
 - Open Source
 ---

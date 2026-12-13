@@ -32,6 +32,6 @@ tags:
 - Artificial Intelligence
 - Indexing
 - Search
-- LowCost
-- NoHallucination
+- Low Cost
+- No Hallucination
 ---

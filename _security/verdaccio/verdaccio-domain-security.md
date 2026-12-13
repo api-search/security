@@ -83,7 +83,7 @@ tags:
 - npm
 - Registry
 - Package Manager
-- private-registry
+- Private Registry
 - Proxy
 - Node.js
 - Open Source

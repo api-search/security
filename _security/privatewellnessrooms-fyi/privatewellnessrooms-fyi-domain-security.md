@@ -101,6 +101,6 @@ tags:
 - Company
 - Wellness
 - Sauna
-- SteamRoom
-- ColdPlunge
+- Steam Room
+- Cold Plunge
 ---

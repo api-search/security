@@ -552,6 +552,48 @@ api_specs:
   slug: nice-work-items-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nice/openapi/nice-work-items-api-openapi.yml
+- filename: nice-channels-api-openapi.yml
+  format: yaml
+  label: NiCE Channels API
+  slug: nice-channels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nice/openapi/nice-channels-api-openapi.yml
+- filename: nice-incontactapi-api-openapi.yml
+  format: yaml
+  label: NiCE Incontactapi API
+  slug: nice-incontactapi-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nice/openapi/nice-incontactapi-api-openapi.yml
+- filename: nice-perform-action-api-openapi.yml
+  format: yaml
+  label: NiCE Perform Action API
+  slug: nice-perform-action-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nice/openapi/nice-perform-action-api-openapi.yml
+- filename: nice-result-api-openapi.yml
+  format: yaml
+  label: NiCE Result API
+  slug: nice-result-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nice/openapi/nice-result-api-openapi.yml
+- filename: nice-segments-api-openapi.yml
+  format: yaml
+  label: NiCE Segments API
+  slug: nice-segments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nice/openapi/nice-segments-api-openapi.yml
+- filename: nice-status-api-openapi.yml
+  format: yaml
+  label: NiCE Status API
+  slug: nice-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nice/openapi/nice-status-api-openapi.yml
+- filename: nice-well-known-api-openapi.yml
+  format: yaml
+  label: NiCE .well Known API
+  slug: nice-well-known-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nice/openapi/nice-well-known-api-openapi.yml
 certification_count: 4
 certifications:
 - SOC 2

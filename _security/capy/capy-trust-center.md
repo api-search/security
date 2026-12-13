@@ -84,24 +84,48 @@ api_specs:
   slug: capy-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/capy/openapi/capy-users-api-openapi.yml
+- filename: capy-attachments-api-openapi.yml
+  format: yaml
+  label: Capy Attachments API
+  slug: capy-attachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/capy/openapi/capy-attachments-api-openapi.yml
+- filename: capy-files-api-openapi.yml
+  format: yaml
+  label: Capy Files API
+  slug: capy-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/capy/openapi/capy-files-api-openapi.yml
+- filename: capy-issues-api-openapi.yml
+  format: yaml
+  label: Capy Issues API
+  slug: capy-issues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/capy/openapi/capy-issues-api-openapi.yml
+- filename: capy-models-api-openapi.yml
+  format: yaml
+  label: Capy Models API
+  slug: capy-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/capy/openapi/capy-models-api-openapi.yml
 certification_count: 1
 certifications:
-- SOC 2 Type II
+- SOC 2
 description: ''
 kind: trust-center
 layout: security
 name: Capy Trust Center
 name_suffix: Trust Center
-overview: Capy maintains a public trust center documenting SOC 2 Type II compliance.
+overview: Capy maintains a public trust center documenting SOC 2 compliance.
 provider_name: Capy
 provider_slug: capy
 slug: capy-trust-center
 source_filename: capy-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: searched\nprobe: true\nsource: https://capy.ai/security\nurl: https://trust.capy.ai\nsecurity_page: https://capy.ai/security\ncertifications:\n- SOC 2 Type II\nevidence:\n- source: https://capy.ai/security\n  keywords:\n  - soc 2\n  - trust center\n"
+source_yaml: "generated: '2026-12-08'\nmethod: searched\nprobe: true\nsource: https://capy.ai/security\nurl: https://capy.ai/security\ncertifications:\n- SOC 2\nevidence:\n- source: https://capy.ai/security\n  keywords:\n  - soc 2\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/capy/security/capy-trust-center.yml
-summary_line: SOC 2 Type II
+summary_line: SOC 2
 tags:
 - Company
 - Artificial Intelligence
@@ -111,5 +135,5 @@ tags:
 - Automation
 - Code Review
 - DevOps
-trust_url: https://trust.capy.ai
+trust_url: https://capy.ai/security
 ---

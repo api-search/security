@@ -75,6 +75,12 @@ api_specs:
   slug: azure-service-bus-private-endpoint-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-service-bus/openapi/azure-service-bus-private-endpoint-connections-api-openapi.yml
+- filename: azure-service-bus-messages-api-openapi.yml
+  format: yaml
+  label: Azure Service Bus Messages API
+  slug: azure-service-bus-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-service-bus/openapi/azure-service-bus-messages-api-openapi.yml
 auth_types:
 - apiKey
 - oauth2

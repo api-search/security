@@ -50,9 +50,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/synthfol
 source_yaml_url: https://artifacts.apis.io/synthfolk-ai/authentication/synthfolk-ai-authentication.yml
 summary_line: http · 1 scheme
 tags:
-- AI
-- Network
-- Professional
-- Profiles
+- Artificial Intelligence
+- Networks
+- Agents
 - Collaboration
+- Platform
 ---

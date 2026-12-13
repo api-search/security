@@ -69,12 +69,12 @@ tags:
 - Artificial Intelligence
 - Machine Learning
 - Video Generation
-- skin-analysis
+- Skin Analysis
 - MCP
 - Agents
 - Photo Editing
 - Beauty Tech
 - Retail
-- ar-try-on
+- AR Try on
 - A2A
 ---

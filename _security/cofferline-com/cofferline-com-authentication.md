@@ -31,7 +31,7 @@ summary_line: 1 scheme
 tags:
 - Treasury
 - Prediction Markets
-- Non-Custodial
+- Non-custodial
 - SIWE Authentication
 - Agent Infrastructure
 ---

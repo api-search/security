@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/navatop-com/security/navatop-com-doma
 summary_line: TLSv1.3 · HSTS
 tags:
 - Tools
-- FreeSoftware
+- Free Software
 - Small Business
 - Vietnam
 - Open Source

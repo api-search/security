@@ -120,12 +120,6 @@ api_specs:
   slug: docker-hub-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-service-api-openapi.yml
-- filename: docker-hub-session-experimental-api-openapi.yml
-  format: yaml
-  label: Docker Hub Session (experimental) API
-  slug: docker-hub-session-experimental-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-session-experimental-api-openapi.yml
 - filename: docker-hub-swarm-api-openapi.yml
   format: yaml
   label: Docker Hub Swarm API
@@ -144,40 +138,55 @@ api_specs:
   slug: docker-hub-task-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-task-api-openapi.yml
-- filename: docker-hub-tasks-api-openapi.yml
-  format: yaml
-  label: Docker Hub Tasks API
-  slug: docker-hub-tasks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-tasks-api-openapi.yml
 - filename: docker-hub-volume-api-openapi.yml
   format: yaml
   label: Docker Hub Volume API
   slug: docker-hub-volume-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-volume-api-openapi.yml
+- filename: docker-hub-session-api-openapi.yml
+  format: yaml
+  label: Docker Hub Session API
+  slug: docker-hub-session-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-session-api-openapi.yml
+- filename: docker-hub-session-experimental-api-openapi.yml
+  format: yaml
+  label: Docker Hub Session (experimental) API
+  slug: docker-hub-session-experimental-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-session-experimental-api-openapi.yml
+- filename: docker-hub-tasks-api-openapi.yml
+  format: yaml
+  label: Docker Hub Tasks API
+  slug: docker-hub-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-tasks-api-openapi.yml
 description: ''
 domains:
 - caa:
+  - 0 iodef "mailto:infra+caa-iodef@docker.com"
+  - 0 issue "amazon.com"
   - 0 issue "comodoca.com"
   - 0 issue "digicert.com"
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog"
-  - 0 issue "sectigo.com"
-  - 0 iodef "mailto:infra+caa-iodef@docker.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: docker.com
   spf: true
 hosts:
-- cert_expires: Oct  4 19:28:21 2026 GMT
+- cert_expires: Jan 30 18:50:40 2027 GMT
   host: hub.docker.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  2 23:59:59 2027 GMT
+- cert_expires: Jun  5 10:01:22 2027 GMT
   host: docs.docker.com
   hsts: true
   hsts_max_age: 31536000
@@ -196,7 +205,7 @@ slug: docker-hub-domain-security
 source_filename: docker-hub-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: hub.docker.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 19:28:21 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.docker.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  2 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: docker.com\n  dnssec: false\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  - 0 iodef \"mailto:infra+caa-iodef@docker.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: hub.docker.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 18:50:40 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.docker.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  5 10:01:22 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: docker.com\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:infra+caa-iodef@docker.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/docker-hub/security/docker-hub-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -204,4 +213,5 @@ tags:
 - DevOps
 - Docker
 - Registry
+- CI/CD
 ---

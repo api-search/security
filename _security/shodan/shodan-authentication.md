@@ -93,6 +93,48 @@ api_specs:
   slug: shodan-utility-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shodan/openapi/shodan-utility-api-openapi.yml
+- filename: shodan-account-methods-api-openapi.yml
+  format: yaml
+  label: Shodan Account Methods API
+  slug: shodan-account-methods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-account-methods-api-openapi.yml
+- filename: shodan-api-status-methods-api-openapi.yml
+  format: yaml
+  label: Shodan API Status Methods API
+  slug: shodan-api-status-methods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-api-status-methods-api-openapi.yml
+- filename: shodan-bulk-data-enterprise-api-openapi.yml
+  format: yaml
+  label: Shodan Bulk Data (Enterprise) API
+  slug: shodan-bulk-data-enterprise-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-bulk-data-enterprise-api-openapi.yml
+- filename: shodan-directory-methods-api-openapi.yml
+  format: yaml
+  label: Shodan Directory Methods API
+  slug: shodan-directory-methods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-directory-methods-api-openapi.yml
+- filename: shodan-dns-methods-api-openapi.yml
+  format: yaml
+  label: Shodan DNS Methods API
+  slug: shodan-dns-methods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-dns-methods-api-openapi.yml
+- filename: shodan-manage-organization-enterprise-api-openapi.yml
+  format: yaml
+  label: Shodan Manage Organization (Enterprise) API
+  slug: shodan-manage-organization-enterprise-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-manage-organization-enterprise-api-openapi.yml
+- filename: shodan-utility-methods-api-openapi.yml
+  format: yaml
+  label: Shodan Utility Methods API
+  slug: shodan-utility-methods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-utility-methods-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

@@ -30,6 +30,12 @@ api_specs:
   slug: google-identity-platform-password-policy-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-identity-platform/openapi/google-identity-platform-password-policy-api-openapi.yml
+- filename: google-identity-platform-openid-connect-api-openapi.yml
+  format: yaml
+  label: Google Identity Platform OpenID Connect API
+  slug: google-identity-platform-openid-connect-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-identity-platform/openapi/google-identity-platform-openid-connect-api-openapi.yml
 description: ''
 domains:
 - caa:

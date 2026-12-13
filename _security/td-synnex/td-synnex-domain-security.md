@@ -65,29 +65,35 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: tdsynnex.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: streamone.cloud
   spf: true
 hosts:
-- cert_expires: Nov 11 11:31:17 2026 GMT
+- cert_expires: May  1 22:41:22 2027 GMT
   host: www.tdsynnex.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 13 11:01:06 2026 GMT
+- cert_expires: Mar  5 21:11:25 2027 GMT
   host: docs.streamone.cloud
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 19 16:53:40 2026 GMT
+- cert_expires: Jan 28 12:46:04 2027 GMT
   host: ion.tdsynnex.com
   hsts: true
   hsts_max_age: 31536000
@@ -106,7 +112,7 @@ slug: td-synnex-domain-security
 source_filename: td-synnex-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tdsynnex.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 11 11:31:17 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.streamone.cloud\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 13 11:01:06 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: ion.tdsynnex.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 19 16:53:40 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: tdsynnex.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: streamone.cloud\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tdsynnex.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May  1 22:41:22 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.streamone.cloud\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 21:11:25 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: ion.tdsynnex.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 12:46:04 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: tdsynnex.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n- domain: streamone.cloud\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/td-synnex/security/td-synnex-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -114,7 +120,7 @@ tags:
 - IT Distribution
 - Cloud
 - Reseller
-- StreamOne
+- Stream One
 - Fortune 100
 - B2B
 ---

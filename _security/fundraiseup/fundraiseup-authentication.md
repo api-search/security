@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: fundraiseup-donations-api-openapi.yml
-  format: yaml
-  label: Fundraise Up Donations API
-  slug: fundraiseup-donations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fundraiseup/openapi/fundraiseup-donations-api-openapi.yml
 - filename: fundraiseup-events-api-openapi.yml
   format: yaml
   label: Fundraise Up Events API
@@ -68,6 +62,18 @@ api_specs:
   slug: fundraiseup-upgrade-links-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fundraiseup/openapi/fundraiseup-upgrade-links-api-openapi.yml
+- filename: fundraiseup-donations-api-openapi.yml
+  format: yaml
+  label: Fundraise Up Donations API
+  slug: fundraiseup-donations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fundraiseup/openapi/fundraiseup-donations-api-openapi.yml
+- filename: fundraiseup-subaccounts-api-openapi.yml
+  format: yaml
+  label: Fundraise Up Subaccounts API
+  slug: fundraiseup-subaccounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fundraiseup/openapi/fundraiseup-subaccounts-api-openapi.yml
 auth_types:
 - http
 description: ''

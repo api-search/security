@@ -35,8 +35,8 @@ source_yaml_url: https://artifacts.apis.io/synergyboat-com/security/synergyboat-
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - Consulting
-- ProductEngineering
-- DataIntelligence
+- Product Engineering
+- Data Intelligence
 ---

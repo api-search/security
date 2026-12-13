@@ -4,16 +4,19 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: reso.org
   spf: true
 hosts:
-- cert_expires: Oct  2 22:32:13 2026 GMT
+- cert_expires: Feb 15 22:50:56 2027 GMT
   host: www.reso.org
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  3 01:45:49 2026 GMT
+- cert_expires: Jan 31 06:02:19 2027 GMT
   host: tools.reso.org
   hsts: false
   https: true
@@ -36,7 +39,7 @@ slug: reso-domain-security
 source_filename: reso-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.reso.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 22:32:13 2026 GMT\n  hsts: false\n- host: tools.reso.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 01:45:49 2026 GMT\n  hsts: false\n- host: services.reso.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: reso.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.reso.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 22:50:56 2027 GMT\n  hsts: false\n- host: tools.reso.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 06:02:19 2027 GMT\n  hsts: false\n- host: services.reso.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: reso.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/reso/security/reso-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

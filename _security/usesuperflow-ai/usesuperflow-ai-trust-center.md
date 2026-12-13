@@ -27,9 +27,9 @@ tags:
 - QA
 - Website Review
 - AI Review Agents
-- Integrations
+- Integration
 - White Label
-- Workflow
+- Workflows
 - Monitoring
 - Accessibility
 trust_url: https://trust.usesuperflow.ai/

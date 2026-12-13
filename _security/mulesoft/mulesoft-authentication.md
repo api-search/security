@@ -39,13 +39,15 @@ schemes:
   name: bearerAuth
   scheme: bearer
   sources:
-  - openapi/mulesoft-anypoint-platform-openapi.yml
+  - openapi/mulesoft-applications-api-openapi.yml
+  - openapi/mulesoft-environments-api-openapi.yml
+  - openapi/mulesoft-organizations-api-openapi.yml
   type: http
 slug: mulesoft-authentication
 source_filename: mulesoft-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/mulesoft-anypoint-platform-openapi.yml\nsummary:\n  types:\n  - http\nschemes:\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  description: Anypoint Platform access token obtained via the Access Management API login endpoint\n    or a connected app OAuth 2.0 flow.\n  sources:\n  - openapi/mulesoft-anypoint-platform-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/mulesoft-applications-api-openapi.yml, openapi/mulesoft-environments-api-openapi.yml,\n  openapi/mulesoft-organizations-api-openapi.yml\nsummary:\n  types:\n  - http\nschemes:\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  description: Anypoint Platform access token obtained via the Access Management API login endpoint\n    or a connected app OAuth 2.0 flow.\n  sources:\n  - openapi/mulesoft-applications-api-openapi.yml\n  - openapi/mulesoft-environments-api-openapi.yml\n  - openapi/mulesoft-organizations-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/mulesoft/authentication/mulesoft-authentication.yml
 summary_line: http · 1 scheme
 tags:

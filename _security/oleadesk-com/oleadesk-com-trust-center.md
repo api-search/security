@@ -23,6 +23,6 @@ tags:
 - Artificial Intelligence
 - Email Automation
 - B2B
-- FoodIndustry
+- Food Industry
 trust_url: https://oleadesk.com/trust
 ---

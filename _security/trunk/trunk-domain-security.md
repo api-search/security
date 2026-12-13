@@ -56,7 +56,7 @@ tags:
 - CI/CD
 - Code Quality
 - Flaky Tests
-- merge-queue
+- Merge Queue
 - Test Analytics
 - Static Analysis
 - Webhook

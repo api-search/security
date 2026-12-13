@@ -46,7 +46,7 @@ summary_line: http/hmac · 2 schemes
 tags:
 - Company
 - Messaging
-- iMessage
+- I Message
 - Communications
 - Webhook
 - CRM Integration

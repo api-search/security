@@ -77,40 +77,52 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: e2b.dev
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: e2b.app
   spf: false
 hosts:
-- cert_expires: Aug 25 05:10:37 2026 GMT
-  host: e2b.dev
+- cert_expires: Mar  3 10:46:38 2027 GMT
+  host: www.e2b.dev
   hsts: true
-  hsts_max_age: 31536000
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  9 14:51:06 2026 GMT
+- cert_expires: Feb 28 05:17:55 2027 GMT
+  host: e2b.dev
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jan 22 18:18:05 2027 GMT
   host: api.e2b.app
   hsts: null
   https: true
   tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: E2B Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for E2B, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for E2B, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: E2B
 provider_slug: e2b-dev
 slug: e2b-dev-domain-security
 source_filename: e2b-dev-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: e2b.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 25 05:10:37 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.e2b.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 14:51:06 2026 GMT\n  hsts: null\ndomains:\n- domain: e2b.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: e2b.app\n  dnssec: true\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.e2b.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 10:46:38 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: e2b.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 05:17:55 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.e2b.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 18:18:05 2027 GMT\n  hsts: null\ndomains:\n- domain: e2b.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: e2b.app\n  dnssec: true\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/e2b-dev/security/e2b-dev-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

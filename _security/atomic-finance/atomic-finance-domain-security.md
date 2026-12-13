@@ -32,7 +32,7 @@ tags:
 - Bitcoin
 - Discreet Log Contracts
 - DLC
-- Non-Custodial
+- Non-custodial
 - Options Trading
 - Open Source
 - Lightning Network

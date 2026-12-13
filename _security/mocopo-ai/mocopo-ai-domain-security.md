@@ -39,8 +39,8 @@ source_yaml_url: https://artifacts.apis.io/mocopo-ai/security/mocopo-ai-domain-s
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Artificial Intelligence
-- TrustNetwork
+- Trust Network
 - MCP
-- ReviewPlatform
+- Review Platform
 - Open Source
 ---

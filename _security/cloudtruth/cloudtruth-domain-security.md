@@ -158,7 +158,7 @@ source_yaml_url: https://artifacts.apis.io/cloudtruth/security/cloudtruth-domain
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- ConfigManagement
+- Config Management
 - DevOps
 - Cloud
 - Security

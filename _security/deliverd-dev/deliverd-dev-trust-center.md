@@ -190,7 +190,7 @@ summary_line: SOC 2, GDPR
 tags:
 - Company
 - AI Agents
-- Human-in-the-Loop
+- Human-in-the-loop
 - Approvals
 - MCP
 - Agent Governance

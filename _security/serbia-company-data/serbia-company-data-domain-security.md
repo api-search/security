@@ -51,7 +51,7 @@ tags:
 - Business Registry
 - Open Data
 - x402
-- base-usdc
+- Base Usdc
 - OpenAPI
 - Financial Statements
 - Pay-per-call

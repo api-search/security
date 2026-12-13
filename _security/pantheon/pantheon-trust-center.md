@@ -5,7 +5,7 @@ api_specs:
   label: Pantheon REST API
   slug: pantheon-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/pantheon/openapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/pantheon/refs/heads/main/openapi.yml
 certification_count: 2
 certifications:
 - SOC 2
@@ -26,7 +26,7 @@ source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: ht
 source_yaml_url: https://artifacts.apis.io/pantheon/security/pantheon-trust-center.yml
 summary_line: SOC 2, GDPR
 tags:
-- WebOps
+- Web Ops
 - WordPress
 - Drupal
 - CMS

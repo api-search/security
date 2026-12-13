@@ -1,0 +1,32 @@
+{%- assign os = include.os -%}
+{%- if os and os.repos.size > 0 -%}
+<section class="provider-section" id="open-source">
+  <h2>Open Source</h2>
+  <p class="section-blurb">What this provider publishes on GitHub that a developer, or an agent working for one, can install and put to work. Each repo is assessed for what it does, how it is invoked, and how modular it is (1 = adopt the whole platform, 5 = a single-purpose unit usable on its own). Install strings are checked against the registry named beside them.</p>
+  {%- assign r = os.rollup -%}
+  <div class="stat-row">
+    <span class="stat-badge"><strong>{{ os.repo_count }}</strong> consumer repos</span>
+    {%- if os.inventory.active_original %}<span class="stat-badge"><strong>{{ os.inventory.active_original }}</strong> active of {{ os.inventory.total_repos }}</span>{% endif -%}
+    {%- if r.granularity_avg %}<span class="stat-badge">Modularity <strong>{{ r.granularity_avg }}</strong>/5</span>{% endif -%}
+    {%- if r.standalone %}<span class="stat-badge"><strong>{{ r.standalone }}</strong> usable standalone</span>{% endif -%}
+    {%- if r.agent_ready_2plus %}<span class="stat-badge"><strong>{{ r.agent_ready_2plus }}</strong> agent-ready</span>{% endif -%}
+    {%- if r.commercially_gated %}<span class="stat-badge"><strong>{{ r.commercially_gated }}</strong> need a commercial license</span>{% endif -%}
+  </div>
+  <table class="table table-sm os-table">
+    <thead><tr><th>Repository</th><th>What it does</th><th>Install / invoke</th><th>Modularity</th></tr></thead>
+    <tbody>
+    {%- for repo in os.repos -%}
+      <tr>
+        <td><a href="{{ repo.url }}" rel="noopener">{{ repo.name }}</a><br><small>{{ repo.role }}{% if repo.license %} · {{ repo.license }}{% endif %}{% if repo.commercial_gate %} · licensed{% endif %}</small></td>
+        <td>{{ repo.summary }}{% if repo.capabilities.size > 0 %}<br><small>{{ repo.capabilities | join: " · " }}</small>{% endif %}</td>
+        <td>{%- for inv in repo.invocation -%}<code>{{ inv.ref }}</code>{% if inv.verified %} <small>({{ inv.verified }})</small>{% endif %}<br>{%- endfor -%}</td>
+        <td>{{ repo.granularity }}/5{% if repo.standalone %}<br><small>standalone</small>{% endif %}</td>
+      </tr>
+    {%- endfor -%}
+    </tbody>
+  </table>
+  {%- if os.repo_count > os.repos.size %}<p><small>Showing the top {{ os.repos.size }} of {{ os.repo_count }} by usefulness. <a href="{{ os.organization }}">See every repository</a>.</small></p>{% endif -%}
+  {%- if os.tools_url %}<p><a href="{{ os.tools_url }}">Every open-source tool {{ page.name }} publishes, with filters &rarr;</a></p>{% endif -%}
+  <p><small>Assessed {{ os.assessed }} against the open-source rubric v{{ os.rubric_version }}. Organization: <a href="{{ os.organization }}">{{ os.organization }}</a>.</small></p>
+</section>
+{%- endif -%}

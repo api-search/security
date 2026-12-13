@@ -5,7 +5,7 @@ api_specs:
   label: KuCoin
   slug: kucoin
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/kucoin/asyncapi/kucoin-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/kucoin/main/asyncapi/kucoin-asyncapi.yml
 description: ''
 domains:
 - caa: []

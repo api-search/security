@@ -33,6 +33,6 @@ tags:
 - Company
 - Fintech
 - Tokenization
-- WealthEducation
+- Wealth Education
 - Blockchain
 ---

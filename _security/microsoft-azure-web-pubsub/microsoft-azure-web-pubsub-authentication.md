@@ -20,6 +20,24 @@ api_specs:
   slug: microsoft-azure-web-pubsub-webpubsub-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-web-pubsub/openapi/microsoft-azure-web-pubsub-webpubsub-api-openapi.yml
+- filename: microsoft-azure-web-pubsub-client-token-api-openapi.yml
+  format: yaml
+  label: Azure Web PubSub Client Token API
+  slug: microsoft-azure-web-pubsub-client-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-web-pubsub/openapi/microsoft-azure-web-pubsub-client-token-api-openapi.yml
+- filename: microsoft-azure-web-pubsub-hub-api-openapi.yml
+  format: yaml
+  label: Azure Web PubSub Hub API
+  slug: microsoft-azure-web-pubsub-hub-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-web-pubsub/openapi/microsoft-azure-web-pubsub-hub-api-openapi.yml
+- filename: microsoft-azure-web-pubsub-permission-api-openapi.yml
+  format: yaml
+  label: Azure Web PubSub Permission API
+  slug: microsoft-azure-web-pubsub-permission-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-web-pubsub/openapi/microsoft-azure-web-pubsub-permission-api-openapi.yml
 auth_types:
 - http
 - oauth2

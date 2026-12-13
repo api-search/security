@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/calesvaut-fr/security/calesvaut-fr-do
 summary_line: TLSv1.3 · DMARC
 tags:
 - Real Estate
-- PricingTool
+- Pricing Tool
 - Transparency
 - French
 - Data Analytics

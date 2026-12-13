@@ -65,6 +65,6 @@ summary_line: apiKey/http · 2 schemes
 tags:
 - Company
 - Email Verification
-- BusinessTools
+- Business Tools
 - EU-hosted
 ---

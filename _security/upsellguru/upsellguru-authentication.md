@@ -82,7 +82,7 @@ slug: upsellguru-authentication
 source_filename: upsellguru-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-11-16'\nmethod: derived\nsource: openapi/upsellguru-openapi.yml\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\nschemes:\n- name: apiKey\n  type: apiKey\n  in: header\n  parameter: X-Api-Key\n  sources:\n  - openapi/upsellguru-openapi.yml\n"
+source_yaml: "generated: '2026-11-17'\nmethod: derived\nsource: openapi/upsellguru-openapi.yml\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\nschemes:\n- name: apiKey\n  type: apiKey\n  in: header\n  parameter: X-Api-Key\n  sources:\n  - openapi/upsellguru-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/upsellguru/authentication/upsellguru-authentication.yml
 summary_line: apiKey · 1 scheme
 tags:

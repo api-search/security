@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: osintverse-com-api-openapi.json
+  format: json
+  label: OSINTverse API API
+  slug: osintverse-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/osintverse-com/openapi/_original/osintverse-com-api-openapi.json
 description: ''
 domains:
 - caa: []
@@ -31,7 +38,8 @@ source_yaml_url: https://artifacts.apis.io/osintverse-com/security/osintverse-co
 summary_line: TLSv1.3 · DMARC
 tags:
 - OSINT
+- Security
 - Investigations
-- Platform
-- Cybersecurity
+- Automation
+- Data
 ---

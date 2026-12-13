@@ -44,7 +44,7 @@ source_yaml: "generated: '2026-10-28'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/stay22/security/stay22-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- TravelTech
+- Travel Tech
 - Affiliate Marketing
 - Software-as-a-Service
 - Event

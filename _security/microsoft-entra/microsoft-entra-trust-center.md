@@ -168,6 +168,30 @@ api_specs:
   slug: microsoft-entra-solutions-backuprestoreroot-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-entra/openapi/microsoft-entra-solutions-backuprestoreroot-api-openapi.yml
+- filename: microsoft-entra-applications-api-openapi.yml
+  format: yaml
+  label: Microsoft Entra Applications API
+  slug: microsoft-entra-applications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-entra/openapi/microsoft-entra-applications-api-openapi.yml
+- filename: microsoft-entra-groups-api-openapi.yml
+  format: yaml
+  label: Microsoft Entra Groups API
+  slug: microsoft-entra-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-entra/openapi/microsoft-entra-groups-api-openapi.yml
+- filename: microsoft-entra-service-principals-api-openapi.yml
+  format: yaml
+  label: Microsoft Entra Service Principals API
+  slug: microsoft-entra-service-principals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-entra/openapi/microsoft-entra-service-principals-api-openapi.yml
+- filename: microsoft-entra-users-api-openapi.yml
+  format: yaml
+  label: Microsoft Entra Users API
+  slug: microsoft-entra-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-entra/openapi/microsoft-entra-users-api-openapi.yml
 certification_count: 1
 certifications:
 - GDPR

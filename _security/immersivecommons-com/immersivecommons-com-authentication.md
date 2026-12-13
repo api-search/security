@@ -322,7 +322,7 @@ summary_line: 1 scheme
 tags:
 - Artificial Intelligence
 - Community
-- PhysicalSpace
+- Physical Space
 - Builder
 - Immersive
 ---

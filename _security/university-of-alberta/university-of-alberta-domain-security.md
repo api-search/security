@@ -47,7 +47,6 @@ tags:
 - Higher Education
 - University
 - Canada
-- U15 Group of Canadian Research Universities
 - Research Data
 - Research Repository
 - Library

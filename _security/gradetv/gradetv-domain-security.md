@@ -324,6 +324,12 @@ api_specs:
   slug: gradetv-vitrine-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/gradetv/openapi/gradetv-vitrine-api-openapi.yml
+- filename: gradetv-gradetv-api-openapi.yml
+  format: yaml
+  label: Grade Grade TV API
+  slug: gradetv-gradetv-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gradetv/openapi/gradetv-gradetv-api-openapi.yml
 description: ''
 domains:
 - caa: []

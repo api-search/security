@@ -69,8 +69,8 @@ source_yaml_url: https://artifacts.apis.io/namesniper-pro/authentication/namesni
 summary_line: http · 1 scheme
 tags:
 - Company
-- UsernameChecker
-- HandleMonitor
+- Username Checker
+- Handle Monitor
 - Social Media
 - Domain Search
 ---

@@ -39,6 +39,6 @@ tags:
 - YouTube
 - Analytics
 - Creator Tools
-- VideoOptimization
+- Video Optimization
 - Company
 ---

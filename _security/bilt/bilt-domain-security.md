@@ -53,7 +53,7 @@ tags:
 - Fintech
 - Loyalty
 - Payments
-- RentRewards
+- Rent Rewards
 - Credit Cards
 - Real Estate
 ---

@@ -353,6 +353,6 @@ tags:
 - Artificial Intelligence
 - Job
 - Subscription
-- CareerBoard
+- Career Board
 - Automation
 ---

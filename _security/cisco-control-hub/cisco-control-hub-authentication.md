@@ -44,6 +44,12 @@ api_specs:
   slug: cisco-control-hub-admin-audit-events-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-control-hub/openapi/cisco-control-hub-admin-audit-events-api-openapi.yml
+- filename: cisco-control-hub-webex-admin-openapi.yml
+  format: yaml
+  label: Webex Admin API
+  slug: cisco-control-hub-webex-admin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-control-hub/openapi/cisco-control-hub-webex-admin-openapi.yml
 auth_types:
 - http
 description: ''
@@ -63,13 +69,19 @@ schemes:
   name: bearerAuth
   scheme: bearer
   sources:
-  - openapi/cisco-control-hub-openapi.yml
+  - openapi/cisco-control-hub-admin-audit-events-api-openapi.yml
+  - openapi/cisco-control-hub-devices-api-openapi.yml
+  - openapi/cisco-control-hub-licenses-api-openapi.yml
+  - openapi/cisco-control-hub-locations-api-openapi.yml
+  - openapi/cisco-control-hub-organizations-api-openapi.yml
+  - openapi/cisco-control-hub-people-api-openapi.yml
+  - openapi/cisco-control-hub-workspaces-api-openapi.yml
   type: http
 slug: cisco-control-hub-authentication
 source_filename: cisco-control-hub-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/cisco-control-hub-openapi.yml\nsummary:\n  types:\n  - http\nschemes:\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  bearerFormat: OAuth2-Access-Token\n  sources:\n  - openapi/cisco-control-hub-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/cisco-control-hub-admin-audit-events-api-openapi.yml, openapi/cisco-control-hub-devices-api-openapi.yml,\n  openapi/cisco-control-hub-licenses-api-openapi.yml, openapi/cisco-control-hub-locations-api-openapi.yml,\n  openapi/cisco-control-hub-organizations-api-openapi.yml, openapi/cisco-control-hub-people-api-openapi.yml,\n  openapi/cisco-control-hub-workspaces-api-openapi.yml\nsummary:\n  types:\n  - http\nschemes:\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  bearerFormat: OAuth2-Access-Token\n  sources:\n  - openapi/cisco-control-hub-admin-audit-events-api-openapi.yml\n  - openapi/cisco-control-hub-devices-api-openapi.yml\n  - openapi/cisco-control-hub-licenses-api-openapi.yml\n  - openapi/cisco-control-hub-locations-api-openapi.yml\n  - openapi/cisco-control-hub-organizations-api-openapi.yml\n  - openapi/cisco-control-hub-people-api-openapi.yml\n  - openapi/cisco-control-hub-workspaces-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/cisco-control-hub/authentication/cisco-control-hub-authentication.yml
 summary_line: http · 1 scheme
 tags:

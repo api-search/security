@@ -83,9 +83,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/spmos-ai/security/spmos-ai-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- AI
+- Artificial Intelligence
 - Memory
 - Governance
 - Enterprise
-- Long-Term
+- Long Term
 ---

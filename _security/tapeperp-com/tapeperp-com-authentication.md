@@ -53,7 +53,7 @@ summary_line: apiKey · 2 schemes
 tags:
 - Analytics
 - Cryptocurrency
-- MarketData
-- RealTime
+- Market Data
+- Real-Time
 - Finance
 ---

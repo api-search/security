@@ -1,9 +1,37 @@
 ---
+api_specs:
+- filename: openapi.json
+  format: json
+  label: SeedVideo AI
+  slug: seedvideo-ai
+  spec_type: OpenAPI
+  url: https://www.seeddance.io/openapi.json
+- filename: seeddance-io-credits-api-openapi.yml
+  format: yaml
+  label: SeedVideo AI Credits API
+  slug: seeddance-io-credits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/seeddance-io/openapi/seeddance-io-credits-api-openapi.yml
+- filename: seeddance-io-tasks-api-openapi.yml
+  format: yaml
+  label: SeedVideo AI Tasks API
+  slug: seeddance-io-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/seeddance-io/openapi/seeddance-io-tasks-api-openapi.yml
+- filename: seeddance-io-video-generation-api-openapi.yml
+  format: yaml
+  label: SeedVideo AI Video generation API
+  slug: seeddance-io-video-generation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/seeddance-io/openapi/seeddance-io-video-generation-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-04'
+    published: false
   dnssec: false
   domain: seeddance.io
   spf: true
@@ -27,7 +55,7 @@ slug: seeddance-io-domain-security
 source_filename: seeddance-io-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.seeddance.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  4 17:26:28 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: seeddance.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.seeddance.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  4 17:26:28 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: seeddance.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-04'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/seeddance-io/security/seeddance-io-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

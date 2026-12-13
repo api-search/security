@@ -32,7 +32,7 @@ slug: capital-new-domain-security
 source_filename: capital-new-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-03'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: capital.new\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  4 00:44:32 2027 GMT\n  hsts: false\ndomains:\n- domain: capital.new\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: capital.new\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  4 00:44:32 2027 GMT\n  hsts: false\ndomains:\n- domain: capital.new\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
 source_yaml_url: https://artifacts.apis.io/capital-new/security/capital-new-domain-security.yml
 summary_line: TLSv1.3
 tags:

@@ -30,7 +30,7 @@ source_yaml_url: https://artifacts.apis.io/culinary-sciences/security/culinary-s
 summary_line: TLSv1.3
 tags:
 - Food Tech
-- RapidChill
+- Rapid Chill
 - Food Processing
 - USA
 - Startups

@@ -53,23 +53,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: airtable.com
   spf: true
 hosts:
-- cert_expires: Sep 10 23:59:59 2026 GMT
-  host: airtable.com
-  hsts: true
-  hsts_max_age: 63072000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Jan  7 23:59:59 2027 GMT
+- cert_expires: May 26 03:23:50 2027 GMT
   host: www.airtable.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec  1 23:59:59 2026 GMT
+- cert_expires: Jan 26 23:59:59 2027 GMT
+  host: airtable.com
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: May  3 23:59:59 2027 GMT
   host: api.airtable.com
   hsts: true
   hsts_max_age: 31536000
@@ -88,7 +91,7 @@ slug: airtable-domain-security
 source_filename: airtable-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: airtable.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 10 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.airtable.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  7 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.airtable.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec  1 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: airtable.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.airtable.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 26 03:23:50 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: airtable.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.airtable.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May  3 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: airtable.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/airtable/security/airtable-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

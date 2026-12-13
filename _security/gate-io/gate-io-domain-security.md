@@ -11,27 +11,33 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: gate.io
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: true
   domain: gate.com
   spf: true
 hosts:
-- cert_expires: Oct  4 01:13:54 2026 GMT
+- cert_expires: Mar  9 01:26:49 2027 GMT
   host: www.gate.io
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  6 00:48:20 2026 GMT
+- cert_expires: Feb 14 06:16:47 2027 GMT
   host: www.gate.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 27 23:59:59 2026 GMT
+- cert_expires: May 30 00:32:56 2027 GMT
   host: api.gateio.ws
   hsts: null
   https: true
@@ -49,7 +55,7 @@ slug: gate-io-domain-security
 source_filename: gate-io-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.gate.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 01:13:54 2026 GMT\n  hsts: null\n- host: www.gate.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 00:48:20 2026 GMT\n  hsts: null\n- host: api.gateio.ws\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 27 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: gate.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: gate.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.gate.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 01:26:49 2027 GMT\n  hsts: null\n- host: www.gate.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 06:16:47 2027 GMT\n  hsts: null\n- host: api.gateio.ws\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 30 00:32:56 2027 GMT\n  hsts: null\ndomains:\n- domain: gate.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: gate.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/gate-io/security/gate-io-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

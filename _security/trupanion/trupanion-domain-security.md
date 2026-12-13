@@ -46,6 +46,6 @@ tags:
 - Insurance
 - Veterinary
 - Insurtech
-- DirectPay
+- Direct Pay
 - Partner API
 ---

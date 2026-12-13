@@ -73,8 +73,8 @@ tags:
 - Cloud Deployment
 - DevOps
 - CI/CD
-- containers-docker
-- edge-hosting
+- Containers Docker
+- Edge Hosting
 - Managed Database
 - AIOps
 - Developer Tools

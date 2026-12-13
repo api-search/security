@@ -158,6 +158,42 @@ api_specs:
   slug: lead-bank-user-credit-transaction-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lead-bank/openapi/lead-bank-user-credit-transaction-api-openapi.yml
+- filename: lead-bank-achv2-api-openapi.yml
+  format: yaml
+  label: Lead Bank AC Hv2 API
+  slug: lead-bank-achv2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lead-bank/openapi/lead-bank-achv2-api-openapi.yml
+- filename: lead-bank-blockchain-deposit-address-beta-api-openapi.yml
+  format: yaml
+  label: Lead Bank Blockchain Deposit Address Beta API
+  slug: lead-bank-blockchain-deposit-address-beta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lead-bank/openapi/lead-bank-blockchain-deposit-address-beta-api-openapi.yml
+- filename: lead-bank-blockchain-payment-beta-api-openapi.yml
+  format: yaml
+  label: Lead Bank Blockchain Payment Beta API
+  slug: lead-bank-blockchain-payment-beta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lead-bank/openapi/lead-bank-blockchain-payment-beta-api-openapi.yml
+- filename: lead-bank-sandbox-api-openapi.yml
+  format: yaml
+  label: Lead Bank Sandbox API
+  slug: lead-bank-sandbox-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lead-bank/openapi/lead-bank-sandbox-api-openapi.yml
+- filename: lead-bank-user-deposit-balance-api-openapi.yml
+  format: yaml
+  label: Lead Bank User Deposit Balance API
+  slug: lead-bank-user-deposit-balance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lead-bank/openapi/lead-bank-user-deposit-balance-api-openapi.yml
+- filename: lead-bank-user-deposit-transaction-api-openapi.yml
+  format: yaml
+  label: Lead Bank User Deposit Transaction API
+  slug: lead-bank-user-deposit-transaction-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lead-bank/openapi/lead-bank-user-deposit-transaction-api-openapi.yml
 auth_types:
 - http
 description: ''

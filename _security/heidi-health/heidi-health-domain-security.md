@@ -60,22 +60,31 @@ api_specs:
   slug: heidi-health-transcription-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/heidi-health/openapi/heidi-health-transcription-api-openapi.yml
+- filename: heidi-health-heidi-api-api-openapi.yml
+  format: yaml
+  label: Heidi Health Heidi API
+  slug: heidi-health-heidi-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/heidi-health/openapi/heidi-health-heidi-api-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: heidihealth.com
   spf: true
 hosts:
-- cert_expires: Sep 11 07:09:17 2026 GMT
+- cert_expires: Jan 11 11:28:37 2027 GMT
   host: www.heidihealth.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 16 23:59:59 2026 GMT
+- cert_expires: Mar 18 23:59:59 2027 GMT
   host: registrar.api.heidihealth.com
   hsts: null
   https: true
@@ -93,7 +102,7 @@ slug: heidi-health-domain-security
 source_filename: heidi-health-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.heidihealth.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 11 07:09:17 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: registrar.api.heidihealth.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 16 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: heidihealth.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.heidihealth.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 11 11:28:37 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: registrar.api.heidihealth.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 18 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: heidihealth.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/heidi-health/security/heidi-health-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

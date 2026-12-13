@@ -59,21 +59,24 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: gitea.com
   spf: true
 hosts:
-- cert_expires: Sep 25 23:44:39 2026 GMT
+- cert_expires: Jan 22 12:26:25 2027 GMT
   host: about.gitea.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 23 23:59:59 2026 GMT
+- cert_expires: Feb 21 00:47:23 2027 GMT
   host: docs.gitea.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 18 23:59:59 2026 GMT
+- cert_expires: May 20 23:59:59 2027 GMT
   host: gitea.com
   hsts: false
   https: true
@@ -91,7 +94,7 @@ slug: gitea-domain-security
 source_filename: gitea-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: about.gitea.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 23:44:39 2026 GMT\n  hsts: false\n- host: docs.gitea.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 23:59:59 2026 GMT\n  hsts: false\n- host: gitea.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 18 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: gitea.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: about.gitea.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 12:26:25 2027 GMT\n  hsts: false\n- host: docs.gitea.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 00:47:23 2027 GMT\n  hsts: false\n- host: gitea.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 20 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: gitea.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/gitea/security/gitea-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

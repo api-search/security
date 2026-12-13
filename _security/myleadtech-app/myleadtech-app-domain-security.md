@@ -94,7 +94,7 @@ tags:
 - HVAC
 - Artificial Intelligence
 - Troubleshooting
-- ServiceManuals
+- Service Manuals
 - Technology
 - Company
 ---

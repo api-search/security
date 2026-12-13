@@ -11,27 +11,30 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: dext.com
   spf: true
 hosts:
-- cert_expires: Oct 22 23:59:59 2026 GMT
+- cert_expires: Mar  9 23:59:59 2027 GMT
   host: dext.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 22 23:59:59 2026 GMT
+- cert_expires: Mar  9 23:59:59 2027 GMT
   host: help.dext.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov 16 23:59:59 2026 GMT
+- cert_expires: Apr 18 23:59:59 2027 GMT
   host: api.precision.dext.com
   hsts: null
   https: true
-  tls_version: TLSv1.2
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -45,7 +48,7 @@ slug: dext-domain-security
 source_filename: dext-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dext.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 22 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: help.dext.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 22 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.precision.dext.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 16 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: dext.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dext.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: help.dext.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.precision.dext.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 18 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: dext.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/dext/security/dext-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -111,6 +111,114 @@ api_specs:
   slug: symphony-util-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/symphony/openapi/symphony-util-api-openapi.yml
+- filename: symphony-admin-api-openapi.yml
+  format: yaml
+  label: Symphony Admin API
+  slug: symphony-admin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-admin-api-openapi.yml
+- filename: symphony-application-api-openapi.yml
+  format: yaml
+  label: Symphony Application API
+  slug: symphony-application-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-application-api-openapi.yml
+- filename: symphony-connection-api-openapi.yml
+  format: yaml
+  label: Symphony Connection API
+  slug: symphony-connection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-connection-api-openapi.yml
+- filename: symphony-disclaimer-api-openapi.yml
+  format: yaml
+  label: Symphony Disclaimer API
+  slug: symphony-disclaimer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-disclaimer-api-openapi.yml
+- filename: symphony-file-ext-api-openapi.yml
+  format: yaml
+  label: Symphony File Ext API
+  slug: symphony-file-ext-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-file-ext-api-openapi.yml
+- filename: symphony-infobarriers-api-openapi.yml
+  format: yaml
+  label: Symphony Info Barriers API
+  slug: symphony-infobarriers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-infobarriers-api-openapi.yml
+- filename: symphony-messagesuppression-api-openapi.yml
+  format: yaml
+  label: Symphony Message Suppression API
+  slug: symphony-messagesuppression-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-messagesuppression-api-openapi.yml
+- filename: symphony-pod-api-openapi.yml
+  format: yaml
+  label: Symphony Pod API
+  slug: symphony-pod-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-pod-api-openapi.yml
+- filename: symphony-presence-api-openapi.yml
+  format: yaml
+  label: Symphony Presence API
+  slug: symphony-presence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-presence-api-openapi.yml
+- filename: symphony-room-membership-api-openapi.yml
+  format: yaml
+  label: Symphony Room Membership API
+  slug: symphony-room-membership-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-room-membership-api-openapi.yml
+- filename: symphony-security-api-openapi.yml
+  format: yaml
+  label: Symphony Security API
+  slug: symphony-security-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-security-api-openapi.yml
+- filename: symphony-session-api-openapi.yml
+  format: yaml
+  label: Symphony Session API
+  slug: symphony-session-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-session-api-openapi.yml
+- filename: symphony-ssoconfiguration-api-openapi.yml
+  format: yaml
+  label: Symphony SSO Configuration API
+  slug: symphony-ssoconfiguration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-ssoconfiguration-api-openapi.yml
+- filename: symphony-streams-api-openapi.yml
+  format: yaml
+  label: Symphony Streams API
+  slug: symphony-streams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-streams-api-openapi.yml
+- filename: symphony-system-api-openapi.yml
+  format: yaml
+  label: Symphony System API
+  slug: symphony-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-system-api-openapi.yml
+- filename: symphony-user-api-openapi.yml
+  format: yaml
+  label: Symphony User API
+  slug: symphony-user-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-user-api-openapi.yml
+- filename: symphony-users-api-openapi.yml
+  format: yaml
+  label: Symphony Users API
+  slug: symphony-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-users-api-openapi.yml
+- filename: symphony-app-entitlement-api-openapi.yml
+  format: yaml
+  label: Symphony App Entitlement API
+  slug: symphony-app-entitlement-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-app-entitlement-api-openapi.yml
 - filename: symphony-audit-trail-api-openapi.yml
   format: yaml
   label: Symphony Audit Trail API

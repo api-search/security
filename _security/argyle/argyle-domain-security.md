@@ -156,28 +156,37 @@ api_specs:
   slug: argyle-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/argyle/openapi/argyle-webhooks-api-openapi.yml
+- filename: argyle-webhook-management-api-openapi.yml
+  format: yaml
+  label: Argyle Webhook management API
+  slug: argyle-webhook-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argyle/openapi/argyle-webhook-management-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: argyle.com
   spf: true
 hosts:
-- cert_expires: Aug 25 11:43:24 2026 GMT
+- cert_expires: Feb 18 17:11:40 2027 GMT
   host: www.argyle.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  2 14:21:38 2026 GMT
+- cert_expires: Jan 28 23:56:11 2027 GMT
   host: docs.argyle.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 19 15:40:12 2026 GMT
+- cert_expires: Feb 12 17:21:40 2027 GMT
   host: api.argyle.com
   hsts: null
   https: true
@@ -195,7 +204,7 @@ slug: argyle-domain-security
 source_filename: argyle-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.argyle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 25 11:43:24 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.argyle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 14:21:38 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.argyle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 19 15:40:12 2026 GMT\n  hsts: null\ndomains:\n- domain: argyle.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.argyle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 17:11:40 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.argyle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 23:56:11 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.argyle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 17:21:40 2027 GMT\n  hsts: null\ndomains:\n- domain: argyle.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/argyle/security/argyle-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
@@ -207,4 +216,6 @@ tags:
 - Employment History
 - Earned Wage Access
 - Direct Deposit
+- Fintech
+- Verification
 ---

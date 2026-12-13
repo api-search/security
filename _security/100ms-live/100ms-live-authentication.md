@@ -81,11 +81,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: 100ms Authentication
+name: 100ms.live Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: 100ms secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: 100ms
+overview: 100ms.live secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: 100ms.live
 provider_slug: 100ms-live
 scheme_count: 1
 schemes:

@@ -42,5 +42,5 @@ tags:
 - Cryptocurrency
 - Yield
 - DeFi
-- AgentEconomy
+- Agent Economy
 ---

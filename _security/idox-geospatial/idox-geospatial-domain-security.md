@@ -35,5 +35,5 @@ tags:
 - Geospatial
 - Mapping
 - Data Analytics
-- LocationInsight
+- Location Insight
 ---

@@ -43,9 +43,9 @@ tags:
 - QA
 - Website Review
 - AI Review Agents
-- Integrations
+- Integration
 - White Label
-- Workflow
+- Workflows
 - Monitoring
 - Accessibility
 ---

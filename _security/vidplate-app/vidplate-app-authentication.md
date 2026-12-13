@@ -50,6 +50,18 @@ api_specs:
   slug: vidplate-app-webhook-endpoints-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vidplate-app/openapi/vidplate-app-webhook-endpoints-api-openapi.yml
+- filename: vidplate-app-media-jobs-api-openapi.yml
+  format: yaml
+  label: VidPlate Media jobs API
+  slug: vidplate-app-media-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vidplate-app/openapi/vidplate-app-media-jobs-api-openapi.yml
+- filename: vidplate-app-print-api-openapi.yml
+  format: yaml
+  label: VidPlate Print API
+  slug: vidplate-app-print-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vidplate-app/openapi/vidplate-app-print-api-openapi.yml
 auth_types:
 - http
 description: ''

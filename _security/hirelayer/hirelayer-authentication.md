@@ -63,5 +63,5 @@ tags:
 - Company
 - Recruiting
 - Resume Parsing
-- CandidateMatching
+- Candidate Matching
 ---

@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/alitheon/security/alitheon-domain-sec
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Authentication
-- Anti‑Counterfeit
+- Anti Counterfeit
 - Asset Management
 - Supply Chain
 - Physical Identity

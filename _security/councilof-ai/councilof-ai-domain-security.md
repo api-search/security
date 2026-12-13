@@ -788,7 +788,7 @@ source_yaml_url: https://artifacts.apis.io/councilof-ai/security/councilof-ai-do
 summary_line: TLSv1.3 · HSTS
 tags:
 - AI Governance
-- AI Measurement
+- AI measurement
 - AI Safety
 - EU AI Act
 - Compliance

@@ -406,5 +406,5 @@ tags:
 - Deployment
 - GPU
 - LLM
-- BentoCloud
+- Bento Cloud
 ---

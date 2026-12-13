@@ -3,6 +3,12 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
+- filename: reviewproof-getingeniousai-com-openapi.yml
+  format: yaml
+  label: ReviewProof API
+  slug: reviewproof-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reviewproof-getingeniousai-com/openapi/reviewproof-getingeniousai-com-openapi.yml
 - filename: reviewproof-getingeniousai-com-app-api-openapi.yml
   format: yaml
   label: ReviewProof (Ingenious AI) App API
@@ -171,6 +177,18 @@ api_specs:
   slug: reviewproof-getingeniousai-com-widget-js-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/reviewproof-getingeniousai-com/openapi/reviewproof-getingeniousai-com-widget-js-api-openapi.yml
+- filename: reviewproof-getingeniousai-com-fake-review-detection-signals-api-openapi.yml
+  format: yaml
+  label: ReviewProof (Ingenious AI) Fake Review Detection Signals API
+  slug: reviewproof-getingeniousai-com-fake-review-detection-signals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reviewproof-getingeniousai-com/openapi/reviewproof-getingeniousai-com-fake-review-detection-signals-api-openapi.yml
+- filename: reviewproof-getingeniousai-com-prove-review-is-real-api-openapi.yml
+  format: yaml
+  label: ReviewProof (Ingenious AI) Prove Review Is Real API
+  slug: reviewproof-getingeniousai-com-prove-review-is-real-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reviewproof-getingeniousai-com/openapi/reviewproof-getingeniousai-com-prove-review-is-real-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

@@ -84,25 +84,23 @@ api_specs:
   slug: accredible-skills-frameworks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/accredible/openapi/accredible-skills-frameworks-api-openapi.yml
-certification_count: 2
-certifications:
-- SOC 2
-- GDPR
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: Accredible Trust Center
 name_suffix: Trust Center
-overview: Accredible maintains a public trust center documenting SOC 2 and GDPR compliance.
+overview: Accredible maintains a public trust center covering its security and compliance posture.
 provider_name: Accredible
 provider_slug: accredible
 slug: accredible-trust-center
 source_filename: accredible-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://www.accredible.com/features\nurl: https://www.accredible.com/features\ncertifications:\n- SOC 2\n- GDPR\nevidence:\n- source: https://www.accredible.com/features\n  keywords:\n  - soc 2\n  - gdpr\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://www.accredible.com/features\nurl: https://www.accredible.com/features\nevidence:\n- source: https://www.accredible.com/features\n  keywords:\n  - soc 2\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/accredible/security/accredible-trust-center.yml
-summary_line: SOC 2, GDPR
+summary_line: trust center published
 tags:
 - Digital Credentials
 - Certificates

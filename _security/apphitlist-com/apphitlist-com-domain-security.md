@@ -35,6 +35,6 @@ tags:
 - Analytics
 - Revenue
 - Market Research
-- IndieDevelopers
+- Indie Developers
 - Advertising
 ---

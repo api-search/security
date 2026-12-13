@@ -33,6 +33,6 @@ tags:
 - Finance
 - Housing
 - India
-- NonBank
+- Non-Bank
 - Insolvency
 ---

@@ -40,7 +40,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - E-Signature
 - Compliance
-- MobileFirst
+- Mobile First
 - Bulk Sending
 - Integration
 - AI-native

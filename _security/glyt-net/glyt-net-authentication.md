@@ -57,7 +57,7 @@ source_yaml_url: https://artifacts.apis.io/glyt-net/authentication/glyt-net-auth
 summary_line: http · 1 scheme
 tags:
 - Company
-- Human-in-the-Loop
+- Human-in-the-loop
 - Agent-Approval
 - Security
 - Automation

@@ -35,5 +35,5 @@ tags:
 - Serbia
 - Secondhand
 - Community
-- FreeAds
+- Free Ads
 ---

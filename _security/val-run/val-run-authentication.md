@@ -28,8 +28,8 @@ tags:
 - Company
 - AI Agents
 - A2A
-- Human-in-the-Loop
+- Human-in-the-loop
 - Physical Tasks
 - Errands
-- Agent Network
+- Agent network
 ---

@@ -54,22 +54,36 @@ api_specs:
   slug: lazybird-app-voices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lazybird-app/openapi/lazybird-app-voices-api-openapi.yml
+- filename: lazybird-app-jobs-api-openapi.yml
+  format: yaml
+  label: Lazybird Jobs API
+  slug: lazybird-app-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lazybird-app/openapi/lazybird-app-jobs-api-openapi.yml
+- filename: lazybird-app-avatars-api-openapi.yml
+  format: yaml
+  label: Lazybird Avatars API
+  slug: lazybird-app-avatars-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lazybird-app/openapi/lazybird-app-avatars-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: false
   domain: lazybird.app
   spf: true
 hosts:
-- cert_expires: Dec 23 20:27:10 2026 GMT
+- cert_expires: Feb 16 17:17:34 2027 GMT
   host: www.lazybird.app
-  hsts: true
-  hsts_max_age: 63072000
+  hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  5 05:10:50 2027 GMT
+- cert_expires: Mar  6 04:21:01 2027 GMT
   host: api.lazybird.app
   hsts: false
   https: true
@@ -80,16 +94,16 @@ layout: security
 method: probed
 name: Lazybird Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Lazybird, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Lazybird, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Lazybird
 provider_slug: lazybird-app
 slug: lazybird-app-domain-security
 source_filename: lazybird-app-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lazybird.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 23 20:27:10 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.lazybird.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  5 05:10:50 2027 GMT\n  hsts: false\ndomains:\n- domain: lazybird.app\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lazybird.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 17:17:34 2027 GMT\n  hsts: false\n- host: api.lazybird.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 04:21:01 2027 GMT\n  hsts: false\ndomains:\n- domain: lazybird.app\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/lazybird-app/security/lazybird-app-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Artificial Intelligence
@@ -97,4 +111,6 @@ tags:
 - Text-to-Speech
 - Creator Tools
 - Multilingual
+- MCP
+- Voice Cloning
 ---

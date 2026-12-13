@@ -45,7 +45,7 @@ tags:
 - Nutrition
 - Artificial Intelligence
 - Health
-- FoodTracking
+- Food Tracking
 - Personalization
 - Company
 ---

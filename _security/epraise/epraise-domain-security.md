@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/epraise/security/epraise-domain-secur
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Education
-- SchoolTech
+- School Tech
 - Rewards
 - Engagement
 - Platform

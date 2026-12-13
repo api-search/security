@@ -312,5 +312,10 @@ tags:
 - Direct Mail
 - Print
 - Address Verification
+- Automation
+- Print Delivery
+- Postal Routing
+- Marketing
+- Compliance
 trust_url: https://www.lob.com/security
 ---

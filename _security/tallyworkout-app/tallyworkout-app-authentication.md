@@ -38,8 +38,8 @@ summary_line: 1 scheme
 tags:
 - Company
 - Fitness
-- AI
+- Artificial Intelligence
 - Mobile
-- Workout
+- Workouts
 - Health
 ---

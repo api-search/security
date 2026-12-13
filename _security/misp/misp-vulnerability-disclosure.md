@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: misp-openapi-generated.yml
-  format: yaml
-  label: MISP API
-  slug: misp-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/misp/openapi/_ae-authored/misp-openapi-generated.yml
 - filename: misp-agent-threat-rule-api-openapi.yml
   format: yaml
   label: MISP Agent Threat Rule API

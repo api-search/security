@@ -188,18 +188,6 @@ api_specs:
   slug: jp-morgan-chase-entity-validation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-entity-validation-api-openapi.yml
-- filename: jp-morgan-chase-health-api-openapi.yml
-  format: yaml
-  label: JPMorgan Chase Health API
-  slug: jp-morgan-chase-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-health-api-openapi.yml
-- filename: jp-morgan-chase-health-check-api-openapi.yml
-  format: yaml
-  label: JPMorgan Chase Health Check API
-  slug: jp-morgan-chase-health-check-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-health-check-api-openapi.yml
 - filename: jp-morgan-chase-merchant-api-openapi.yml
   format: yaml
   label: JPMorgan Chase Merchant API
@@ -290,12 +278,6 @@ api_specs:
   slug: jp-morgan-chase-payment-returns-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-payment-returns-api-openapi.yml
-- filename: jp-morgan-chase-payments-api-openapi.yml
-  format: yaml
-  label: JPMorgan Chase Payments API
-  slug: jp-morgan-chase-payments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-payments-api-openapi.yml
 - filename: jp-morgan-chase-payouts-api-openapi.yml
   format: yaml
   label: JPMorgan Chase Payouts API
@@ -392,28 +374,54 @@ api_specs:
   slug: jp-morgan-chase-banking-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-banking-api-openapi.yml
+- filename: jp-morgan-chase-health-api-openapi.yml
+  format: yaml
+  label: JPMorgan Chase Health API
+  slug: jp-morgan-chase-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-health-api-openapi.yml
+- filename: jp-morgan-chase-health-check-api-openapi.yml
+  format: yaml
+  label: JPMorgan Chase Health Check API
+  slug: jp-morgan-chase-health-check-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-health-check-api-openapi.yml
+- filename: jp-morgan-chase-payments-api-openapi.yml
+  format: yaml
+  label: JPMorgan Chase Payments API
+  slug: jp-morgan-chase-payments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jp-morgan-chase/openapi/jp-morgan-chase-payments-api-openapi.yml
 auth_types: []
-description: 'Authentication for the J.P. Morgan Payments Developer Portal. Access is credential-based and tied to an onboarded client: mTLS transport certificates confirm identity, digital-signature certificates sign POST requests, and OAuth 2.0 issues access tokens.'
+description: ''
 kind: authentication
 layout: security
-mechanism_count: 0
+mechanism_count: 3
 method: searched
 name: JPMorgan Chase Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: JPMorgan Chase declares 0 security scheme(s) across its OpenAPI definitions.
+overview: JPMorgan Chase declares 3 security scheme(s) across its OpenAPI definitions.
 provider_name: JPMorgan Chase
 provider_slug: jp-morgan-chase
-scheme_count: 0
-schemes: []
+scheme_count: 3
+schemes:
+- description: Basic OAuth (Mock), OAuth with signed JWT assertions (Client Testing, Production), Legacy OAuth (Legacy APIs)
+  source: https://developer.payments.jpmorgan.com/api/authentication-oauth-page
+  type: OAuth 2.0
+- description: Transport certificate from an approved CA confirms the identity of the calling host.
+  source: https://developer.payments.jpmorgan.com/api/mtls-with-digital-signature
+  type: mTLS
+- description: Certain requests (typically POST) must be signed with a digital signature certificate.
+  source: https://developer.payments.jpmorgan.com/api/mtls-with-digital-signature
+  type: Digital signature
 slug: jp-morgan-chase-authentication
 source_filename: jp-morgan-chase-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-28'\nmethod: searched\nsource: https://developer.payments.jpmorgan.com/api/authentication\nspecification: API Commons Authentication\nspecificationVersion: '0.1'\nprovider: JPMorgan Chase\nproviderId: jp-morgan-chase\ndescription: 'Authentication for the J.P. Morgan Payments Developer Portal. Access is credential-based\n  and tied to an onboarded client: mTLS transport certificates confirm identity, digital-signature certificates\n  sign POST requests, and OAuth 2.0 issues access tokens.'\nmethods:\n- type: OAuth 2.0\n  variants:\n  - name: Basic OAuth\n    environment: Mock\n    notes: Client secret shared with J.P. Morgan.\n  - name: OAuth with signed JWT assertions\n    environment: Client Testing, Production\n    notes: Public-key cryptography; avoids sharing a client secret.\n  - name: Legacy OAuth\n    environment: Legacy APIs\n    notes: Certificate Signing Request (CSR) based.\n  source: https://developer.payments.jpmorgan.com/api/authentication-oauth-page\n\
-  - type: mTLS\n  notes: Transport certificate from an approved CA confirms the identity of the calling host.\n  source: https://developer.payments.jpmorgan.com/api/mtls-with-digital-signature\n- type: Digital signature\n  notes: Certain requests (typically POST) must be signed with a digital signature certificate.\n  source: https://developer.payments.jpmorgan.com/api/mtls-with-digital-signature\nenvironments:\n- Mock\n- Client Testing\n- Production\ndeclared_security_schemes:\n  BearerAuth:\n  - 3-D Secure API\n  - Account Updater API\n  - Blockchain Deposit Account Balances API\n  - Checkout API\n  - Consumer Profile Management API\n  - Digital Onboarding API\n  - Global Payments\n  - Global Payments API\n  - Notifications API\n  - Product Configuration API\n  - Reporting API\n  - Tokenization API\n  - Wallet Decryption API\n  bearerAuth:\n  - Dispute Management API\n"
+source_yaml: "generated: '2026-07-28'\nmethod: searched\nsource: https://developer.payments.jpmorgan.com/api/authentication\nschemes:\n  - type: OAuth 2.0\n    description: \"Basic OAuth (Mock), OAuth with signed JWT assertions (Client Testing, Production), Legacy OAuth (Legacy APIs)\"\n    source: https://developer.payments.jpmorgan.com/api/authentication-oauth-page\n  - type: mTLS\n    description: \"Transport certificate from an approved CA confirms the identity of the calling host.\"\n    source: https://developer.payments.jpmorgan.com/api/mtls-with-digital-signature\n  - type: Digital signature\n    description: \"Certain requests (typically POST) must be signed with a digital signature certificate.\"\n    source: https://developer.payments.jpmorgan.com/api/mtls-with-digital-signature\n"
 source_yaml_url: https://artifacts.apis.io/jp-morgan-chase/authentication/jp-morgan-chase-authentication.yml
-summary_line: 0 schemes
+summary_line: 3 schemes
 tags:
 - Banking
 - Financial Services

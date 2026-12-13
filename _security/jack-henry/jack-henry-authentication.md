@@ -50,12 +50,6 @@ api_specs:
   slug: jack-henry-bill-payments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-bill-payments-api-openapi.yml
-- filename: jack-henry-cards-api-openapi.yml
-  format: yaml
-  label: Jack Henry & Associates Cards API
-  slug: jack-henry-cards-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-cards-api-openapi.yml
 - filename: jack-henry-consumers-api-openapi.yml
   format: yaml
   label: Jack Henry & Associates Consumers API
@@ -188,12 +182,6 @@ api_specs:
   slug: jack-henry-token-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-token-api-openapi.yml
-- filename: jack-henry-transactions-api-openapi.yml
-  format: yaml
-  label: Jack Henry & Associates Transactions API
-  slug: jack-henry-transactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-transactions-api-openapi.yml
 - filename: jack-henry-transfers-api-openapi.yml
   format: yaml
   label: Jack Henry & Associates Transfers API
@@ -212,24 +200,36 @@ api_specs:
   slug: jack-henry-user-context-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-user-context-api-openapi.yml
-- filename: jack-henry-wire-transfers-api-openapi.yml
-  format: yaml
-  label: Jack Henry & Associates Wire Transfers API
-  slug: jack-henry-wire-transfers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-wire-transfers-api-openapi.yml
 - filename: jack-henry-zelle-api-openapi.yml
   format: yaml
   label: Jack Henry & Associates Zelle API
   slug: jack-henry-zelle-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-zelle-api-openapi.yml
+- filename: jack-henry-cards-api-openapi.yml
+  format: yaml
+  label: Jack Henry & Associates Cards API
+  slug: jack-henry-cards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-cards-api-openapi.yml
+- filename: jack-henry-transactions-api-openapi.yml
+  format: yaml
+  label: Jack Henry & Associates Transactions API
+  slug: jack-henry-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-transactions-api-openapi.yml
 - filename: jack-henry-user-info-api-openapi.yml
   format: yaml
   label: Jack Henry & Associates User Info API
   slug: jack-henry-user-info-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-user-info-api-openapi.yml
+- filename: jack-henry-wire-transfers-api-openapi.yml
+  format: yaml
+  label: Jack Henry & Associates Wire Transfers API
+  slug: jack-henry-wire-transfers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-wire-transfers-api-openapi.yml
 auth_types:
 - http
 - openIdConnect

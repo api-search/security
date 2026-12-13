@@ -142,23 +142,27 @@ description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: quarantine
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: blockaid.io
   spf: true
 hosts:
-- cert_expires: Sep 28 18:35:38 2026 GMT
+- cert_expires: Jan 24 20:02:01 2027 GMT
   host: blockaid.io
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  1 14:11:32 2026 GMT
-  host: api.blockaid.io
-  hsts: null
+- cert_expires: Jan 13 17:42:49 2027 GMT
+  host: docs.blockaid.io
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  9 21:03:31 2026 GMT
-  host: client.blockaid.io
+- cert_expires: Jan 27 14:59:24 2027 GMT
+  host: api.blockaid.io
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -168,16 +172,16 @@ layout: security
 method: probed
 name: Blockaid Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Blockaid, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Blockaid, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Blockaid
 provider_slug: blockaid
 slug: blockaid-domain-security
 source_filename: blockaid-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: blockaid.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 28 18:35:38 2026 GMT\n  hsts: false\n- host: api.blockaid.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  1 14:11:32 2026 GMT\n  hsts: null\n- host: client.blockaid.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 21:03:31 2026 GMT\n  hsts: null\ndomains:\n- domain: blockaid.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: blockaid.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 20:02:01 2027 GMT\n  hsts: false\n- host: docs.blockaid.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 17:42:49 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.blockaid.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 14:59:24 2027 GMT\n  hsts: null\ndomains:\n- domain: blockaid.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/blockaid/security/blockaid-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Fintech

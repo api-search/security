@@ -31,7 +31,7 @@ summary_line: TLSv1.3
 tags:
 - Company
 - Media
-- VideoTemplates
-- StockFootage
+- Video Templates
+- Stock Footage
 - Creative Tools
 ---

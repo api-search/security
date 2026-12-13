@@ -33,5 +33,5 @@ tags:
 - Artificial Intelligence
 - Software-as-a-Service
 - Service Business
-- CustomerReviews
+- Customer Reviews
 ---

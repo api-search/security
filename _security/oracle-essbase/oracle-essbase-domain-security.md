@@ -114,6 +114,258 @@ api_specs:
   slug: oracle-essbase-variables-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-variables-api-openapi.yml
+- filename: oracle-essbase-about-essbase-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase About Essbase API
+  slug: oracle-essbase-about-essbase-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-about-essbase-api-openapi.yml
+- filename: oracle-essbase-aggregate-storage-load-buffers-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Aggregate Storage Load Buffers API
+  slug: oracle-essbase-aggregate-storage-load-buffers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-aggregate-storage-load-buffers-api-openapi.yml
+- filename: oracle-essbase-ai-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase AI API
+  slug: oracle-essbase-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-ai-api-openapi.yml
+- filename: oracle-essbase-application-connections-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Application Connections API
+  slug: oracle-essbase-application-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-application-connections-api-openapi.yml
+- filename: oracle-essbase-application-datasources-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Application Datasources API
+  slug: oracle-essbase-application-datasources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-application-datasources-api-openapi.yml
+- filename: oracle-essbase-application-logs-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Application Logs API
+  slug: oracle-essbase-application-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-application-logs-api-openapi.yml
+- filename: oracle-essbase-application-role-provisioning-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Application Role Provisioning API
+  slug: oracle-essbase-application-role-provisioning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-application-role-provisioning-api-openapi.yml
+- filename: oracle-essbase-application-settings-and-statistics-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Application Settings and Statistics API
+  slug: oracle-essbase-application-settings-and-statistics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-application-settings-and-statistics-api-openapi.yml
+- filename: oracle-essbase-audit-trail-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Audit Trail API
+  slug: oracle-essbase-audit-trail-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-audit-trail-api-openapi.yml
+- filename: oracle-essbase-batch-outline-editing-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Batch Outline Editing API
+  slug: oracle-essbase-batch-outline-editing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-batch-outline-editing-api-openapi.yml
+- filename: oracle-essbase-centralizedurl-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Centralized URL API
+  slug: oracle-essbase-centralizedurl-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-centralizedurl-api-openapi.yml
+- filename: oracle-essbase-database-settings-and-statistics-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Database Settings and Statistics API
+  slug: oracle-essbase-database-settings-and-statistics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-database-settings-and-statistics-api-openapi.yml
+- filename: oracle-essbase-database-size-statistics-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Database Size Statistics API
+  slug: oracle-essbase-database-size-statistics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-database-size-statistics-api-openapi.yml
+- filename: oracle-essbase-drill-through-reports-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Drill Through Reports API
+  slug: oracle-essbase-drill-through-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-drill-through-reports-api-openapi.yml
+- filename: oracle-essbase-email-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Email API
+  slug: oracle-essbase-email-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-email-api-openapi.yml
+- filename: oracle-essbase-execute-mdx-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Execute MDX API
+  slug: oracle-essbase-execute-mdx-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-execute-mdx-api-openapi.yml
+- filename: oracle-essbase-file-scanner-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase File Scanner API
+  slug: oracle-essbase-file-scanner-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-file-scanner-api-openapi.yml
+- filename: oracle-essbase-global-connections-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Global Connections API
+  slug: oracle-essbase-global-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-global-connections-api-openapi.yml
+- filename: oracle-essbase-global-datasources-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Global Datasources API
+  slug: oracle-essbase-global-datasources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-global-datasources-api-openapi.yml
+- filename: oracle-essbase-grid-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Grid API
+  slug: oracle-essbase-grid-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-grid-api-openapi.yml
+- filename: oracle-essbase-grid-preferences-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Grid Preferences API
+  slug: oracle-essbase-grid-preferences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-grid-preferences-api-openapi.yml
+- filename: oracle-essbase-group-provisioning-report-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Group Provisioning Report API
+  slug: oracle-essbase-group-provisioning-report-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-group-provisioning-report-api-openapi.yml
+- filename: oracle-essbase-layouts-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Layouts API
+  slug: oracle-essbase-layouts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-layouts-api-openapi.yml
+- filename: oracle-essbase-location-aliases-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Location Aliases API
+  slug: oracle-essbase-location-aliases-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-location-aliases-api-openapi.yml
+- filename: oracle-essbase-mdx-reports-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase MDX Reports API
+  slug: oracle-essbase-mdx-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-mdx-reports-api-openapi.yml
+- filename: oracle-essbase-outline-viewer-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Outline Viewer API
+  slug: oracle-essbase-outline-viewer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-outline-viewer-api-openapi.yml
+- filename: oracle-essbase-performance-analyzer-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Performance Analyzer API
+  slug: oracle-essbase-performance-analyzer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-performance-analyzer-api-openapi.yml
+- filename: oracle-essbase-platform-service-settings-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Platform Service Settings API
+  slug: oracle-essbase-platform-service-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-platform-service-settings-api-openapi.yml
+- filename: oracle-essbase-preferences-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Preferences API
+  slug: oracle-essbase-preferences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-preferences-api-openapi.yml
+- filename: oracle-essbase-properties-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Properties API
+  slug: oracle-essbase-properties-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-properties-api-openapi.yml
+- filename: oracle-essbase-rocluster-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase RO Cluster API
+  slug: oracle-essbase-rocluster-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-rocluster-api-openapi.yml
+- filename: oracle-essbase-rules-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Rules API
+  slug: oracle-essbase-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-rules-api-openapi.yml
+- filename: oracle-essbase-sandbox-dimension-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Sandbox Dimension API
+  slug: oracle-essbase-sandbox-dimension-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-sandbox-dimension-api-openapi.yml
+- filename: oracle-essbase-scenarios-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Scenarios API
+  slug: oracle-essbase-scenarios-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-scenarios-api-openapi.yml
+- filename: oracle-essbase-server-variables-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Server Variables API
+  slug: oracle-essbase-server-variables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-server-variables-api-openapi.yml
+- filename: oracle-essbase-service-role-provisioning-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Service Role Provisioning API
+  slug: oracle-essbase-service-role-provisioning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-service-role-provisioning-api-openapi.yml
+- filename: oracle-essbase-streaming-data-load-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Streaming Data Load API
+  slug: oracle-essbase-streaming-data-load-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-streaming-data-load-api-openapi.yml
+- filename: oracle-essbase-streaming-dimension-build-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Streaming Dimension Build API
+  slug: oracle-essbase-streaming-dimension-build-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-streaming-dimension-build-api-openapi.yml
+- filename: oracle-essbase-templates-and-utilities-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Templates and Utilities API
+  slug: oracle-essbase-templates-and-utilities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-templates-and-utilities-api-openapi.yml
+- filename: oracle-essbase-urls-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase URLs API
+  slug: oracle-essbase-urls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-urls-api-openapi.yml
+- filename: oracle-essbase-user-provisioning-report-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase User Provisioning Report API
+  slug: oracle-essbase-user-provisioning-report-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-user-provisioning-report-api-openapi.yml
+- filename: oracle-essbase-workbook-utilities-api-openapi.yml
+  format: yaml
+  label: Oracle Essbase Workbook Utilities API
+  slug: oracle-essbase-workbook-utilities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-essbase/openapi/oracle-essbase-workbook-utilities-api-openapi.yml
 description: ''
 domains:
 - caa:

@@ -53,6 +53,6 @@ tags:
 - Developer Tools
 - MCP
 - Agent-Native
-- Llms.txt
+- llms.txt
 - REST API
 ---

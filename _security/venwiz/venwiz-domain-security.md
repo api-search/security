@@ -37,7 +37,7 @@ tags:
 - Industrial
 - Marketplace
 - Vendor Management
-- CapEx
+- Cap EX
 - MRO
 - India
 ---

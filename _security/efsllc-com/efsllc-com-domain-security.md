@@ -31,8 +31,8 @@ source_yaml_url: https://artifacts.apis.io/efsllc-com/security/efsllc-com-domain
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- FleetPayments
+- Fleet Payments
 - WEX
-- CardSolutions
+- Card Solutions
 - Digital Payments
 ---

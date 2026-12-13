@@ -197,26 +197,28 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: helicone.ai
   spf: true
 hosts:
-- cert_expires: Sep 14 20:19:01 2026 GMT
-  host: us.helicone.ai
-  hsts: true
-  hsts_max_age: 63072000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep  5 13:04:00 2026 GMT
+- cert_expires: Mar  2 03:18:19 2027 GMT
   host: www.helicone.ai
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 19 19:59:29 2026 GMT
-  host: docs.helicone.ai
+- cert_expires: Jan 16 00:29:20 2027 GMT
+  host: us.helicone.ai
   hsts: true
   hsts_max_age: 63072000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb 16 09:16:13 2027 GMT
+  host: ai-gateway.helicone.ai
+  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -225,14 +227,14 @@ layout: security
 method: probed
 name: Helicone Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Helicone, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Helicone, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Helicone
 provider_slug: helicone
 slug: helicone-domain-security
 source_filename: helicone-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: us.helicone.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 20:19:01 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.helicone.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  5 13:04:00 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.helicone.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 19 19:59:29 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: helicone.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.helicone.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 03:18:19 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: us.helicone.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 00:29:20 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: ai-gateway.helicone.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 09:16:13 2027 GMT\n  hsts: null\ndomains:\n- domain: helicone.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/helicone/security/helicone-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

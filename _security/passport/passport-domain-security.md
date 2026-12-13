@@ -111,7 +111,7 @@ tags:
 - International Shipping
 - Customs Compliance
 - Landed Cost
-- duties-and-taxes
+- Duties and Taxes
 - Parcel Delivery
 - E-Commerce
 - Merchant of Record

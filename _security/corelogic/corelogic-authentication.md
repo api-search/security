@@ -189,7 +189,7 @@ tags:
 - Mortgage Data
 - MLS
 - OData
-- OneHome
+- One Home
 - Participant Reporting
 - Property Data
 - Real Estate
@@ -198,4 +198,11 @@ tags:
 - RETS
 - Tax Data
 - Trestle
+- United States
+- RESO
+- Property Listings
+- IDX
+- PropTech
+- Data Distribution
+- Listing Syndication
 ---

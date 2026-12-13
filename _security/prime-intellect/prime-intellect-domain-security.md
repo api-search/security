@@ -120,28 +120,79 @@ api_specs:
   slug: prime-intellect-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-user-api-openapi.yml
+- filename: prime-intellect-api-keys-api-openapi.yml
+  format: yaml
+  label: Prime Intellect API Keys API
+  slug: prime-intellect-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-api-keys-api-openapi.yml
+- filename: prime-intellect-clusters-api-openapi.yml
+  format: yaml
+  label: Prime Intellect Clusters API
+  slug: prime-intellect-clusters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-clusters-api-openapi.yml
+- filename: prime-intellect-factory-api-openapi.yml
+  format: yaml
+  label: Prime Intellect Factory API
+  slug: prime-intellect-factory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-factory-api-openapi.yml
+- filename: prime-intellect-factory-k8s-pools-api-openapi.yml
+  format: yaml
+  label: Prime Intellect Factory K8s Pools API
+  slug: prime-intellect-factory-k8s-pools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-factory-k8s-pools-api-openapi.yml
+- filename: prime-intellect-hub-api-openapi.yml
+  format: yaml
+  label: Prime Intellect Hub API
+  slug: prime-intellect-hub-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-hub-api-openapi.yml
+- filename: prime-intellect-metrics-api-openapi.yml
+  format: yaml
+  label: Prime Intellect Metrics API
+  slug: prime-intellect-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-metrics-api-openapi.yml
+- filename: prime-intellect-recipes-api-openapi.yml
+  format: yaml
+  label: Prime Intellect Recipes API
+  slug: prime-intellect-recipes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-recipes-api-openapi.yml
+- filename: prime-intellect-slurm-clusters-api-openapi.yml
+  format: yaml
+  label: Prime Intellect Slurm Clusters API
+  slug: prime-intellect-slurm-clusters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-slurm-clusters-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: primeintellect.ai
   spf: true
 hosts:
-- cert_expires: Oct  2 05:20:38 2026 GMT
+- cert_expires: Feb  5 21:47:16 2027 GMT
   host: www.primeintellect.ai
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  2 17:32:32 2026 GMT
+- cert_expires: Feb  9 13:17:00 2027 GMT
   host: app.primeintellect.ai
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 25 05:48:34 2026 GMT
+- cert_expires: Jan 26 23:02:32 2027 GMT
   host: docs.primeintellect.ai
   hsts: true
   hsts_max_age: 63072000
@@ -160,7 +211,7 @@ slug: prime-intellect-domain-security
 source_filename: prime-intellect-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.primeintellect.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 05:20:38 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: app.primeintellect.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  2 17:32:32 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.primeintellect.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 05:48:34 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: primeintellect.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.primeintellect.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 21:47:16 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: app.primeintellect.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 13:17:00 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.primeintellect.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 23:02:32 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: primeintellect.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/prime-intellect/security/prime-intellect-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

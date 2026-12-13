@@ -47,9 +47,8 @@ source_yaml_url: https://artifacts.apis.io/usetested-com/security/usetested-com-
 summary_line: TLSv1.3 · DMARC
 tags:
 - Directory
-- API
 - Testing
-- On‑chain
+- Onchain
 - Agent Services
 - Machine Payments
 ---

@@ -118,7 +118,7 @@ api_specs:
   url: https://artifacts.apis.io/sonarr/openapi/sonarr-episodefile-api-openapi.yml
 - filename: sonarr-filesystem-api-openapi.yml
   format: yaml
-  label: Sonarr File System API
+  label: Sonarr Filesystem API
   slug: sonarr-filesystem-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sonarr/openapi/sonarr-filesystem-api-openapi.yml

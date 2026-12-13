@@ -20,7 +20,7 @@ tags:
 - Artificial Intelligence
 - Visual Workspace
 - Collaboration
-- DataInsight
+- Data Insight
 - No-Code
 trust_url: https://jeda.ai/security-faq
 ---

@@ -68,12 +68,6 @@ api_specs:
   slug: mef-event-listeners-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-event-listeners-api-openapi.yml
-- filename: mef-events-subscription-api-openapi.yml
-  format: yaml
-  label: MEF events subscription API
-  slug: mef-events-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mef/openapi/mef-events-subscription-api-openapi.yml
 - filename: mef-eventsubscriptionhub-api-openapi.yml
   format: yaml
   label: MEF Event Subscription Hub API
@@ -128,12 +122,6 @@ api_specs:
   slug: mef-modifytestjob-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-modifytestjob-api-openapi.yml
-- filename: mef-notification-listeners-api-openapi.yml
-  format: yaml
-  label: MEF Notification listeners API
-  slug: mef-notification-listeners-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mef/openapi/mef-notification-listeners-api-openapi.yml
 - filename: mef-performancejob-api-openapi.yml
   format: yaml
   label: MEF Performance Job API
@@ -278,12 +266,6 @@ api_specs:
   slug: mef-topic-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-topic-api-openapi.yml
-- filename: mef-trackingrecord-api-openapi.yml
-  format: yaml
-  label: MEF Tracking Record API
-  slug: mef-trackingrecord-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mef/openapi/mef-trackingrecord-api-openapi.yml
 - filename: mef-troubleticket-operations-api-openapi.yml
   format: yaml
   label: MEF troubleTicket operations API
@@ -296,6 +278,18 @@ api_specs:
   slug: mef-workorder-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-workorder-api-openapi.yml
+- filename: mef-events-subscription-api-openapi.yml
+  format: yaml
+  label: MEF events subscription API
+  slug: mef-events-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mef/openapi/mef-events-subscription-api-openapi.yml
+- filename: mef-notification-listeners-api-openapi.yml
+  format: yaml
+  label: MEF Notification listeners API
+  slug: mef-notification-listeners-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mef/openapi/mef-notification-listeners-api-openapi.yml
 - filename: mef-performance-report-api-openapi.yml
   format: yaml
   label: MEF Performance Report API
@@ -320,6 +314,12 @@ api_specs:
   slug: mef-test-result-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-test-result-api-openapi.yml
+- filename: mef-trackingrecord-api-openapi.yml
+  format: yaml
+  label: MEF Tracking Record API
+  slug: mef-trackingrecord-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mef/openapi/mef-trackingrecord-api-openapi.yml
 - filename: mef-trouble-ticket-api-openapi.yml
   format: yaml
   label: MEF Trouble Ticket API

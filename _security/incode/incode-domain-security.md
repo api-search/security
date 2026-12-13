@@ -216,6 +216,12 @@ api_specs:
   slug: incode-videoselfie-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/incode/openapi/incode-videoselfie-api-openapi.yml
+- filename: incode-identity-search-api-openapi.yml
+  format: yaml
+  label: Incode Identity search API
+  slug: incode-identity-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incode/openapi/incode-identity-search-api-openapi.yml
 - filename: incode-anti-fraud-api-openapi.yml
   format: yaml
   label: Incode anti Fraud API
@@ -227,29 +233,35 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: incode.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: incodesmile.com
   spf: false
 hosts:
-- cert_expires: Aug 25 00:12:03 2026 GMT
+- cert_expires: May 19 23:59:59 2027 GMT
   host: incode.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 11 14:27:11 2026 GMT
+- cert_expires: Feb 17 23:59:59 2027 GMT
   host: developer.incode.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 11 23:59:59 2026 GMT
+- cert_expires: Apr  4 23:59:59 2027 GMT
   host: demo-api.incodesmile.com
   hsts: null
   https: true
@@ -267,7 +279,7 @@ slug: incode-domain-security
 source_filename: incode-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: incode.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 25 00:12:03 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.incode.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 11 14:27:11 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: demo-api.incodesmile.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 11 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: incode.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: incodesmile.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: incode.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 19 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.incode.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: demo-api.incodesmile.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  4 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: incode.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: incodesmile.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/incode/security/incode-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

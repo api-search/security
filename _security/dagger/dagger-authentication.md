@@ -65,7 +65,7 @@ source_yaml_url: https://artifacts.apis.io/dagger/authentication/dagger-authenti
 summary_line: http/oidc · 3 schemes
 tags:
 - Build Automation
-- BuildKit
+- Build Kit
 - CI/CD
 - Containers
 - DAG

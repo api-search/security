@@ -26,6 +26,12 @@ api_specs:
   slug: carbone-document-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/carbone/openapi/carbone-document-api-openapi.yml
+- filename: carbone-convert-api-openapi.yml
+  format: yaml
+  label: Carbone Convert API
+  slug: carbone-convert-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/carbone/openapi/carbone-convert-api-openapi.yml
 auth_types:
 - http
 description: ''

@@ -2,6 +2,12 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
+- filename: ip1sms-rcs-api-openapi.yml
+  format: yaml
+  label: RCS API
+  slug: rcs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ip1sms/openapi/ip1sms-rcs-api-openapi.yml
 - filename: ip1sms-openapi-generated.yml
   format: yaml
   label: iP1 SMS API
@@ -14,11 +20,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: searched
-name: iP1 SMS Authentication
+name: iP.1 Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: iP1 SMS declares 1 security scheme(s) across its OpenAPI definitions.
-provider_name: iP1 SMS
+overview: iP.1 declares 1 security scheme(s) across its OpenAPI definitions.
+provider_name: iP.1
 provider_slug: ip1sms
 scheme_count: 1
 schemes:

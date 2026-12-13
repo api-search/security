@@ -35,6 +35,6 @@ tags:
 - Cryptocurrency
 - Analytics
 - Tools
-- OpenData
+- Open Data
 - Community
 ---

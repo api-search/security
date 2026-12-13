@@ -32,7 +32,7 @@ tags:
 - VPN
 - Open Source
 - Docker
-- WireGuard
+- Wire Guard
 - OpenVPN
 - Privacy
 ---

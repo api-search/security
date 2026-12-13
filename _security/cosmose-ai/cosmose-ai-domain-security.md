@@ -120,10 +120,10 @@ source_yaml_url: https://artifacts.apis.io/cosmose-ai/security/cosmose-ai-domain
 summary_line: TLSv1.3 · DMARC
 tags:
 - Retail Intelligence
-- offline-analytics
+- Offline Analytics
 - Location Intelligence
 - AdTech
-- consumer-behavior
+- Consumer Behavior
 - Shopper Analytics
 - Mobile SDK
 - Advertising

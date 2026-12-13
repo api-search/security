@@ -33,11 +33,11 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Platform-as-a-Service
 - Application Hosting
-- bot-hosting
+- Bot Hosting
 - Developer Tools
 - Agent Infrastructure
 - MCP
 - Deployment
 - Serverless
-- always-on
+- Always on
 ---

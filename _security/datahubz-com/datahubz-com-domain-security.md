@@ -35,5 +35,5 @@ tags:
 - Security
 - Software-as-a-Service
 - Automation
-- DataHubz
+- Data Hubz
 ---

@@ -34,7 +34,7 @@ tags:
 - Company
 - Frontier Tech
 - Aerospace
-- SpaceTech
+- Space Tech
 - Launch Vehicles
 - Reusable Rockets
 - Space

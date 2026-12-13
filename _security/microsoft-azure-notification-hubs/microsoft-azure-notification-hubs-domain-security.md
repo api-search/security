@@ -24,6 +24,24 @@ api_specs:
   slug: microsoft-azure-notification-hubs-private-link-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-private-link-api-openapi.yml
+- filename: microsoft-azure-notification-hubs-installations-api-openapi.yml
+  format: yaml
+  label: Azure Notification Hubs Installations API
+  slug: microsoft-azure-notification-hubs-installations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-installations-api-openapi.yml
+- filename: microsoft-azure-notification-hubs-notifications-api-openapi.yml
+  format: yaml
+  label: Azure Notification Hubs Notifications API
+  slug: microsoft-azure-notification-hubs-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-notifications-api-openapi.yml
+- filename: microsoft-azure-notification-hubs-registrations-api-openapi.yml
+  format: yaml
+  label: Azure Notification Hubs Registrations API
+  slug: microsoft-azure-notification-hubs-registrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-notification-hubs/openapi/microsoft-azure-notification-hubs-registrations-api-openapi.yml
 description: ''
 domains:
 - caa:

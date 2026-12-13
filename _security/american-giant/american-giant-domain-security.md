@@ -34,6 +34,6 @@ tags:
 - Company
 - Clothing
 - Activewear
-- AmericanMade
+- American Made
 - E-Commerce
 ---

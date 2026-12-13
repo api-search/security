@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - E-Commerce
 - Parody
-- FakeProducts
+- Fake Products
 - Shopping
 - Dopamine
 ---

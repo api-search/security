@@ -31,8 +31,8 @@ source_yaml_url: https://artifacts.apis.io/manekami-com/security/manekami-com-do
 summary_line: TLSv1.3 · HSTS
 tags:
 - Company
-- DigitalShrine
+- Digital Shrine
 - Creator Tools
-- AlgorithmAnxiety
-- FreeWebApp
+- Algorithm Anxiety
+- Free Web App
 ---

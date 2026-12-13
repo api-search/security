@@ -100,7 +100,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Employee Experience
-- MobileFirst
+- Mobile First
 - Frontline Workers
 - Communications
 ---

@@ -18,12 +18,6 @@ api_specs:
   slug: mux-com-ask-questions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-ask-questions-api-openapi.yml
-- filename: mux-com-assets-api-openapi.yml
-  format: yaml
-  label: Mux Assets API
-  slug: mux-com-assets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mux-com/openapi/mux-com-assets-api-openapi.yml
 - filename: mux-com-captions-and-transcripts-api-openapi.yml
   format: yaml
   label: Mux Captions and Transcripts API
@@ -42,12 +36,6 @@ api_specs:
   slug: mux-com-dimensions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-dimensions-api-openapi.yml
-- filename: mux-com-direct-uploads-api-openapi.yml
-  format: yaml
-  label: Mux Direct Uploads API
-  slug: mux-com-direct-uploads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mux-com/openapi/mux-com-direct-uploads-api-openapi.yml
 - filename: mux-com-drm-configurations-api-openapi.yml
   format: yaml
   label: Mux DRM Configurations API
@@ -102,12 +90,6 @@ api_specs:
   slug: mux-com-jobs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-jobs-api-openapi.yml
-- filename: mux-com-live-streams-api-openapi.yml
-  format: yaml
-  label: Mux Live Streams API
-  slug: mux-com-live-streams-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mux-com/openapi/mux-com-live-streams-api-openapi.yml
 - filename: mux-com-metrics-api-openapi.yml
   format: yaml
   label: Mux Metrics API
@@ -210,40 +192,61 @@ api_specs:
   slug: mux-com-playback-ids-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-playback-ids-api-openapi.yml
-- filename: mux-com-mux-api-api-openapi.yml
+- filename: mux-com-assets-api-openapi.yml
   format: yaml
-  label: Mux API
-  slug: mux-com-mux-api-api
+  label: Mux Assets API
+  slug: mux-com-assets-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/mux-com/openapi/mux-com-mux-api-api-openapi.yml
+  url: https://artifacts.apis.io/mux-com/openapi/mux-com-assets-api-openapi.yml
+- filename: mux-com-direct-uploads-api-openapi.yml
+  format: yaml
+  label: Mux Direct Uploads API
+  slug: mux-com-direct-uploads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mux-com/openapi/mux-com-direct-uploads-api-openapi.yml
+- filename: mux-com-live-streams-api-openapi.yml
+  format: yaml
+  label: Mux Live Streams API
+  slug: mux-com-live-streams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mux-com/openapi/mux-com-live-streams-api-openapi.yml
 - filename: mux-com-realtime-api-openapi.yml
   format: yaml
   label: Mux Realtime API
   slug: mux-com-realtime-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-realtime-api-openapi.yml
+- filename: mux-com-mux-api-api-openapi.yml
+  format: yaml
+  label: Mux Mux API
+  slug: mux-com-mux-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mux-com/openapi/mux-com-mux-api-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: mux.com
   spf: true
 hosts:
-- cert_expires: Aug  8 11:26:30 2026 GMT
+- cert_expires: Feb 10 12:01:46 2027 GMT
   host: www.mux.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 29 23:59:59 2026 GMT
+- cert_expires: Feb 14 23:59:59 2027 GMT
   host: api.mux.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov 26 01:15:15 2026 GMT
-  host: stream.mux.com
+- cert_expires: May 15 13:37:47 2027 GMT
+  host: image.mux.com
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -260,7 +263,7 @@ slug: mux-com-domain-security
 source_filename: mux-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.mux.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  8 11:26:30 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.mux.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 23:59:59 2026 GMT\n  hsts: null\n- host: stream.mux.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 26 01:15:15 2026 GMT\n  hsts: null\ndomains:\n- domain: mux.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.mux.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 12:01:46 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.mux.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 23:59:59 2027 GMT\n  hsts: null\n- host: image.mux.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 15 13:37:47 2027 GMT\n  hsts: null\ndomains:\n- domain: mux.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/mux-com/security/mux-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

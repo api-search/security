@@ -94,13 +94,19 @@ description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: archive.org
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: flowdock.com
   spf: false
@@ -110,9 +116,9 @@ hosts:
   hsts: false
   https: true
   tls_version: TLSv1.3
-- host: api.flowdock.com
-  https: false
 - host: stream.flowdock.com
+  https: false
+- host: api.flowdock.com
   https: false
 hosts_probed: 3
 kind: domain-security
@@ -120,14 +126,14 @@ layout: security
 method: probed
 name: Flowdock (Discontinued) Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Flowdock (Discontinued), probed live across 3 host(s) and 2 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Flowdock (Discontinued), probed live across 3 host(s) and 2 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Flowdock (Discontinued)
 provider_slug: flowdock
 slug: flowdock-domain-security
 source_filename: flowdock-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: web.archive.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 22:02:42 2027 GMT\n  hsts: false\n- host: api.flowdock.com\n  https: false\n- host: stream.flowdock.com\n  https: false\ndomains:\n- domain: archive.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: flowdock.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: web.archive.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 22:02:42 2027 GMT\n  hsts: false\n- host: stream.flowdock.com\n  https: false\n- host: api.flowdock.com\n  https: false\ndomains:\n- domain: archive.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n- domain: flowdock.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/flowdock/security/flowdock-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
@@ -137,4 +143,5 @@ tags:
 - Real-Time Messaging
 - Integration
 - Discontinued
+- Defunct
 ---

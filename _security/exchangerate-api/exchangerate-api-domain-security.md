@@ -60,33 +60,36 @@ api_specs:
   slug: exchangerate-api-latest-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/exchangerate-api/openapi/exchangerate-api-latest-api-openapi.yml
+- filename: exchangerate-api-exchange-rates-api-openapi.yml
+  format: yaml
+  label: ExchangeRate-API Exchange Rates API
+  slug: exchangerate-api-exchange-rates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/exchangerate-api/openapi/exchangerate-api-exchange-rates-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: exchangerate-api.com
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: er-api.com
-  spf: true
 hosts:
-- cert_expires: Sep 14 15:00:24 2026 GMT
+- cert_expires: Jan 10 19:51:14 2027 GMT
   host: www.exchangerate-api.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 14 15:00:24 2026 GMT
+- cert_expires: Jan 10 19:51:14 2027 GMT
   host: v6.exchangerate-api.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 23 03:05:42 2026 GMT
-  host: open.er-api.com
+- cert_expires: Feb 22 13:09:58 2027 GMT
+  host: api.exchangerate-api.com
   hsts: false
   https: true
   tls_version: TLSv1.3
@@ -96,14 +99,14 @@ layout: security
 method: probed
 name: ExchangeRate-API Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for ExchangeRate-API, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for ExchangeRate-API, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: ExchangeRate-API
 provider_slug: exchangerate-api
 slug: exchangerate-api-domain-security
 source_filename: exchangerate-api-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.exchangerate-api.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 15:00:24 2026 GMT\n  hsts: false\n- host: v6.exchangerate-api.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 15:00:24 2026 GMT\n  hsts: false\n- host: open.er-api.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 23 03:05:42 2026 GMT\n  hsts: false\ndomains:\n- domain: exchangerate-api.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: er-api.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.exchangerate-api.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 10 19:51:14 2027 GMT\n  hsts: false\n- host: v6.exchangerate-api.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 10 19:51:14 2027 GMT\n  hsts: false\n- host: api.exchangerate-api.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 13:09:58 2027 GMT\n  hsts: false\ndomains:\n- domain: exchangerate-api.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/exchangerate-api/security/exchangerate-api-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
@@ -111,4 +114,8 @@ tags:
 - Financial Data
 - Currency Conversion
 - Public APIs
+- Forex Data
+- E-Commerce
+- Dashboards
+- Spreadsheets
 ---

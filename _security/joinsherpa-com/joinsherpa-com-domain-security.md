@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/joinsherpa-com/security/joinsherpa-co
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Travel
-- eVisa
+- E Visa
 - Airlines
-- TravelTech
+- Travel Tech
 ---

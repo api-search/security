@@ -209,14 +209,14 @@ source_yaml: "generated: '2026-08-11'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/d-tools/security/d-tools-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- av-integration
+- AV Integration
 - Systems Integration
 - Project Management
 - Estimation
 - Quoting
 - Field Service Management
 - Construction Technology
-- low-voltage
+- Low Voltage
 - Product Catalog
 - ERP Integration
 - Vertical SaaS

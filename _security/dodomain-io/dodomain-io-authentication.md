@@ -45,6 +45,6 @@ summary_line: 2 schemes
 tags:
 - Software-as-a-Service
 - DNS
-- CustomDomain
+- Custom-Domain
 - Integration
 ---

@@ -72,6 +72,6 @@ summary_line: apiKey/http · 3 schemes
 tags:
 - Travel
 - Data
-- TravelFacts
+- Travel Facts
 - Open Data
 ---

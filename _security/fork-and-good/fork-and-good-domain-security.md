@@ -33,7 +33,7 @@ tags:
 - Food Tech
 - Sustainable
 - Biotechnology
-- MeatProduction
+- Meat Production
 - Climate Impact
 - Company
 ---

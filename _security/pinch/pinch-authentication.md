@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: pinch-openapi-generated.yml
-  format: yaml
-  label: Pinch API
-  slug: pinch-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/pinch/openapi/_ae-authored/pinch-openapi-generated.yml
 - filename: pinch-calculate-fees-api-openapi.yml
   format: yaml
   label: Pinch Calculate Fees API

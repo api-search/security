@@ -23,17 +23,20 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: ecoflow.com
   spf: true
 hosts:
-- cert_expires: Dec  5 23:59:59 2026 GMT
+- cert_expires: May 27 23:59:59 2027 GMT
   host: ecoflow.com
   hsts: true
   hsts_max_age: 7889238
   https: true
   tls_version: TLSv1.2
-- cert_expires: Dec  5 23:59:59 2026 GMT
+- cert_expires: May 27 23:59:59 2027 GMT
   host: developer.ecoflow.com
   hsts: false
   https: true
@@ -56,7 +59,7 @@ slug: ecoflow-domain-security
 source_filename: ecoflow-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ecoflow.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec  5 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 7889238\n- host: developer.ecoflow.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  5 23:59:59 2026 GMT\n  hsts: false\n- host: api.ecoflow.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: ecoflow.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ecoflow.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 27 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 7889238\n- host: developer.ecoflow.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 27 23:59:59 2027 GMT\n  hsts: false\n- host: api.ecoflow.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: ecoflow.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ecoflow/security/ecoflow-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:

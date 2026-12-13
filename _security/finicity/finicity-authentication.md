@@ -213,6 +213,18 @@ api_specs:
   slug: finicity-webhook-subscription-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/finicity/openapi/finicity-webhook-subscription-api-openapi.yml
+- filename: finicity-instant-onboarding-api-openapi.yml
+  format: yaml
+  label: Finicity Instant Onboarding API
+  slug: finicity-instant-onboarding-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/finicity/openapi/finicity-instant-onboarding-api-openapi.yml
+- filename: finicity-pay-feedback-api-openapi.yml
+  format: yaml
+  label: Finicity Pay Feedback API
+  slug: finicity-pay-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/finicity/openapi/finicity-pay-feedback-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

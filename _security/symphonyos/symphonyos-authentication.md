@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: symphonyos-openapi-generated.yml
-  format: yaml
-  label: SymphonyOS API
-  slug: symphonyos-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/symphonyos/openapi/_ae-authored/symphonyos-openapi-generated.yml
 - filename: symphonyos-campaigns-api-openapi.yml
   format: yaml
   label: SymphonyOS Campaigns API

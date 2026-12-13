@@ -18,7 +18,7 @@ source_yaml_url: https://artifacts.apis.io/epraise/security/epraise-trust-center
 summary_line: trust center published
 tags:
 - Education
-- SchoolTech
+- School Tech
 - Rewards
 - Engagement
 - Platform

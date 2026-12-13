@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/lawyerd-net/security/lawyerd-net-doma
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Legal Tech
-- ContentRemoval
+- Content Removal
 - Defamation
 - DMCA
 - GDPR

@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: form-bio-openapi-generated.yml
-  format: yaml
-  label: Form Bio API
-  slug: form-bio-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/form-bio/openapi/_ae-authored/form-bio-openapi-generated.yml
 - filename: form-bio-form-bio-api-api-openapi.yml
   format: yaml
   label: Form Bio Form Bio API

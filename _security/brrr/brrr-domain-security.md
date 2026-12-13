@@ -32,7 +32,7 @@ summary_line: TLSv1.2 · DMARC
 tags:
 - Company
 - Fashion Tech
-- CoolingFabric
+- Cooling Fabric
 - Sustainable
-- CustomFabric
+- Custom Fabric
 ---

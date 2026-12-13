@@ -52,7 +52,7 @@ tags:
 - BGAN
 - IsatData Pro
 - Fleet Xpress
-- NexusWave
+- Nexus Wave
 - GMDSS
 - Safety Services
 - NB-NTN

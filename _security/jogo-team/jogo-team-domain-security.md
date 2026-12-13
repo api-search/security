@@ -35,6 +35,6 @@ tags:
 - Matchmaking
 - Community
 - Mobile App
-- PickupGames
+- Pickup Games
 - Platform
 ---

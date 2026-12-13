@@ -107,5 +107,5 @@ tags:
 - Company
 - Health
 - Directory
-- OpioidTreatment
+- Opioid Treatment
 ---

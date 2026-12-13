@@ -152,12 +152,6 @@ api_specs:
   slug: 3gpp-data-reporting-sessions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/3gpp/openapi/3gpp-data-reporting-sessions-api-openapi.yml
-- filename: 3gpp-delivery-via-mbms-operation-api-openapi.yml
-  format: yaml
-  label: 3GPP Delivery via MBMS Operation API
-  slug: 3gpp-delivery-via-mbms-operation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/3gpp/openapi/3gpp-delivery-via-mbms-operation-api-openapi.yml
 - filename: 3gpp-eas-deployment-information-collection-api-openapi.yml
   format: yaml
   label: 3GPP EAS Deployment Information (Collection) API
@@ -320,12 +314,6 @@ api_specs:
   slug: 3gpp-individual-data-reporting-session-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/3gpp/openapi/3gpp-individual-data-reporting-session-api-openapi.yml
-- filename: 3gpp-individual-delivery-via-mbms-resource-operation-api-openapi.yml
-  format: yaml
-  label: 3GPP Individual Delivery via MBMS resource Operation API
-  slug: 3gpp-individual-delivery-via-mbms-resource-operation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/3gpp/openapi/3gpp-individual-delivery-via-mbms-resource-operation-api-openapi.yml
 - filename: 3gpp-individual-eas-deployment-information-api-openapi.yml
   format: yaml
   label: 3GPP Individual EAS Deployment Information API
@@ -854,6 +842,18 @@ api_specs:
   slug: 3gpp-vfl-training-subscriptions-collection-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/3gpp/openapi/3gpp-vfl-training-subscriptions-collection-api-openapi.yml
+- filename: 3gpp-delivery-via-mbms-operation-api-openapi.yml
+  format: yaml
+  label: 3GPP Delivery via MBMS Operation API
+  slug: 3gpp-delivery-via-mbms-operation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/3gpp/openapi/3gpp-delivery-via-mbms-operation-api-openapi.yml
+- filename: 3gpp-individual-delivery-via-mbms-resource-operation-api-openapi.yml
+  format: yaml
+  label: 3GPP Individual Delivery via MBMS resource Operation API
+  slug: 3gpp-individual-delivery-via-mbms-resource-operation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/3gpp/openapi/3gpp-individual-delivery-via-mbms-resource-operation-api-openapi.yml
 - filename: 3gpp-service-profiles-api-openapi.yml
   format: yaml
   label: 3GPP Service Profiles API
@@ -951,12 +951,11 @@ slug: 3gpp-authentication
 source_filename: 3gpp-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: derived\nsource: openapi/3gpp-ts29122-assessionwithqos.yml, openapi/3gpp-ts29122-chargeableparty.yml, openapi/3gpp-ts29122-cpprovisioning.yml,\n  openapi/3gpp-ts29122-devicetriggering.yml, openapi/3gpp-ts29122-ecrcontrol.yml, openapi/3gpp-ts29122-gmdviambmsbymb2.yml,\n  openapi/3gpp-ts29122-gmdviambmsbyxmb.yml, openapi/3gpp-ts29122-monitoringevent.yml, openapi/3gpp-ts29122-msisdnlessmosms.yml,\n  openapi/3gpp-ts29122-nidd.yml, openapi/3gpp-ts29122-npconfiguration.yml, openapi/3gpp-ts29122-pfdmanagement.yml\n  ...\ndocs:\n  capif_security: https://www.3gpp.org/ftp/Specs/archive/29_series/29.222/\n  capif_security_architecture: https://www.3gpp.org/ftp/Specs/archive/33_series/33.122/\n  5g_security_architecture: https://www.3gpp.org/ftp/Specs/archive/33_series/33.501/\n  nrf_access_token: https://www.3gpp.org/ftp/Specs/archive/29_series/29.510/\nnotes:\n- The only security scheme declared anywhere in the 116 OpenAPI documents is oAuth2ClientCredentials,\
-  \ with a deployment\n  supplied {tokenUrl}; 64 of the documents declare it. There are no API keys, no basic auth and no openIdConnect\n  scheme in the estate.\n- Tokens are issued by the NRF (TS 29.510 Nnrf_AccessToken) for 5G core service based interfaces, and by the CAPIF\n  core function (TS 29.222, security architecture in TS 33.122) for northbound APIs consumed by third party application\n  functions.\n- Beyond the token, TS 33.501 and TS 33.122 require TLS between network functions and certificate based mutual authentication\n  on the CAPIF-1e and CAPIF-2e reference points; that is specified in prose and is not expressed as a mutualTLS\n  securityScheme in the OpenAPI.\n- 3GPP itself issues no credentials. The token endpoint, client id and secret all come from the operator or exposure\n  platform that deployed the interface.\nsummary:\n  types:\n  - oauth2\n  oauth2_flows:\n  - clientCredentials\nschemes:\n- name: oAuth2ClientCredentials\n  type: oauth2\n  flows:\n  - flow: clientCredentials\n\
-  \    tokenUrl: '{tokenUrl}'\n    scopes: 0\n  sources:\n  - openapi/3gpp-ts29122-assessionwithqos.yml\n  - openapi/3gpp-ts29122-chargeableparty.yml\n  - openapi/3gpp-ts29122-cpprovisioning.yml\n  - openapi/3gpp-ts29122-devicetriggering.yml\n  - openapi/3gpp-ts29122-ecrcontrol.yml\n  - openapi/3gpp-ts29122-gmdviambmsbymb2.yml\n  - openapi/3gpp-ts29122-gmdviambmsbyxmb.yml\n  - openapi/3gpp-ts29122-monitoringevent.yml\n  - openapi/3gpp-ts29122-msisdnlessmosms.yml\n  - openapi/3gpp-ts29122-nidd.yml\n  - openapi/3gpp-ts29122-npconfiguration.yml\n  - openapi/3gpp-ts29122-pfdmanagement.yml\n  - openapi/3gpp-ts29122-racsparameterprovisioning.yml\n  - openapi/3gpp-ts29122-reportingnetworkstatus.yml\n  - openapi/3gpp-ts29122-resourcemanagementofbdt.yml\n  - openapi/3gpp-ts29222-capif-api-invoker-management-api.yml\n  - openapi/3gpp-ts29512-npcf-smpolicycontrol.yml\n  - openapi/3gpp-ts29514-npcf-policyauthorization.yml\n  - openapi/3gpp-ts29520-nnwdaf-analyticsinfo.yml\n  - openapi/3gpp-ts29520-nnwdaf-eventssubscription.yml\n\
-  \  - openapi/3gpp-ts29522-5glanparameterprovision.yml\n  - openapi/3gpp-ts29522-acsparameterprovision.yml\n  - openapi/3gpp-ts29522-addressingparamprovision.yml\n  - openapi/3gpp-ts29522-aiot.yml\n  - openapi/3gpp-ts29522-akma.yml\n  - openapi/3gpp-ts29522-aminfluence.yml\n  - openapi/3gpp-ts29522-ampolicyauthorization.yml\n  - openapi/3gpp-ts29522-analyticsexposure.yml\n  - openapi/3gpp-ts29522-applyingbdtpolicy.yml\n  - openapi/3gpp-ts29522-asti.yml\n  - openapi/3gpp-ts29522-caginfoparamprovision.yml\n  - openapi/3gpp-ts29522-datareporting.yml\n  - openapi/3gpp-ts29522-datareportingprovisioning.yml\n  - openapi/3gpp-ts29522-dnaimapping.yml\n  - openapi/3gpp-ts29522-easdeployment.yml\n  - openapi/3gpp-ts29522-ecsaddress.yml\n  - openapi/3gpp-ts29522-ecsaddressprovision.yml\n  - openapi/3gpp-ts29522-groupparametersprovisioning.yml\n  - openapi/3gpp-ts29522-imseventexposure.yml\n  - openapi/3gpp-ts29522-imsparamprovision.yml\n  - openapi/3gpp-ts29522-imssessionmanagement.yml\n  - openapi/3gpp-ts29522-iptvconfiguration.yml\n\
-  \  - openapi/3gpp-ts29522-lpiparameterprovision.yml\n  - openapi/3gpp-ts29522-mbsgroupmsgdelivery.yml\n  - openapi/3gpp-ts29522-mbssession.yml\n  - openapi/3gpp-ts29522-mbstmgi.yml\n  - openapi/3gpp-ts29522-mbsuserdataingestsession.yml\n  - openapi/3gpp-ts29522-mbsuserservice.yml\n  - openapi/3gpp-ts29522-memberueselectionassistance.yml\n  - openapi/3gpp-ts29522-molcsnotify.yml\n  - openapi/3gpp-ts29522-mseventexposure.yml\n  - openapi/3gpp-ts29522-niddconfigurationtrigger.yml\n  - openapi/3gpp-ts29522-pdtqpolicynegotiation.yml\n  - openapi/3gpp-ts29522-rslppiparametersprovisioning.yml\n  - openapi/3gpp-ts29522-serviceparameter.yml\n  - openapi/3gpp-ts29522-sliceparamprovision.yml\n  - openapi/3gpp-ts29522-timesyncexposure.yml\n  - openapi/3gpp-ts29522-trafficinfluence.yml\n  - openapi/3gpp-ts29522-uavflightassistance.yml\n  - openapi/3gpp-ts29522-ueaddress.yml\n  - openapi/3gpp-ts29522-ueid.yml\n  - openapi/3gpp-ts29522-vflinference.yml\n  - openapi/3gpp-ts29522-vflnfdiscovery.yml\n \
-  \ - openapi/3gpp-ts29522-vfltraining.yml\n"
+source_yaml: "generated: '2026-07-25'\nmethod: derived\nsource: openapi/3gpp-ts29122-assessionwithqos.yml, openapi/3gpp-ts29122-chargeableparty.yml, openapi/3gpp-ts29122-cpprovisioning.yml,\n  openapi/3gpp-ts29122-devicetriggering.yml, openapi/3gpp-ts29122-ecrcontrol.yml, openapi/3gpp-ts29122-gmdviambmsbymb2.yml,\n  openapi/3gpp-ts29122-gmdviambmsbyxmb.yml, openapi/3gpp-ts29122-monitoringevent.yml, openapi/3gpp-ts29122-msisdnlessmosms.yml,\n  openapi/3gpp-ts29122-nidd.yml, openapi/3gpp-ts29122-npconfiguration.yml, openapi/3gpp-ts29122-pfdmanagement.yml\n  ...\ndocs: null\nnotes:\n- The only security scheme declared anywhere in the 116 OpenAPI documents is oAuth2ClientCredentials, with a deployment\n  supplied {tokenUrl}; 64 of the documents declare it. There are no API keys, no basic auth and no openIdConnect\n  scheme in the estate.\n- Tokens are issued by the NRF (TS 29.510 Nnrf_AccessToken) for 5G core service based interfaces, and by the CAPIF\n  core function (TS 29.222, security architecture\
+  \ in TS 33.122) for northbound APIs consumed by third party application\n  functions.\n- Beyond the token, TS 33.501 and TS 33.122 require TLS between network functions and certificate based mutual authentication\n  on the CAPIF-1e and CAPIF-2e reference points; that is specified in prose and is not expressed as a mutualTLS\n  securityScheme in the OpenAPI.\n- 3GPP itself issues no credentials. The token endpoint, client id and secret all come from the operator or exposure\n  platform that deployed the interface.\nsummary:\n  types:\n  - oauth2\n  oauth2_flows:\n  - clientCredentials\nschemes:\n- name: oAuth2ClientCredentials\n  type: oauth2\n  flows:\n  - flow: clientCredentials\n    tokenUrl: '{tokenUrl}'\n    scopes: 0\n  sources:\n  - openapi/3gpp-ts29122-assessionwithqos.yml\n  - openapi/3gpp-ts29122-chargeableparty.yml\n  - openapi/3gpp-ts29122-cpprovisioning.yml\n  - openapi/3gpp-ts29122-devicetriggering.yml\n  - openapi/3gpp-ts29122-ecrcontrol.yml\n  - openapi/3gpp-ts29122-gmdviambmsbymb2.yml\n\
+  \  - openapi/3gpp-ts29122-gmdviambmsbyxmb.yml\n  - openapi/3gpp-ts29122-monitoringevent.yml\n  - openapi/3gpp-ts29122-msisdnlessmosms.yml\n  - openapi/3gpp-ts29122-nidd.yml\n  - openapi/3gpp-ts29122-npconfiguration.yml\n  - openapi/3gpp-ts29122-pfdmanagement.yml\n  - openapi/3gpp-ts29122-racsparameterprovisioning.yml\n  - openapi/3gpp-ts29122-reportingnetworkstatus.yml\n  - openapi/3gpp-ts29122-resourcemanagementofbdt.yml\n  - openapi/3gpp-ts29222-capif-api-invoker-management-api.yml\n  - openapi/3gpp-ts29512-npcf-smpolicycontrol.yml\n  - openapi/3gpp-ts29514-npcf-policyauthorization.yml\n  - openapi/3gpp-ts29520-nnwdaf-analyticsinfo.yml\n  - openapi/3gpp-ts29520-nnwdaf-eventssubscription.yml\n  - openapi/3gpp-ts29522-5glanparameterprovision.yml\n  - openapi/3gpp-ts29522-acsparameterprovision.yml\n  - openapi/3gpp-ts29522-addressingparamprovision.yml\n  - openapi/3gpp-ts29522-aiot.yml\n  - openapi/3gpp-ts29522-akma.yml\n  - openapi/3gpp-ts29522-aminfluence.yml\n  - openapi/3gpp-ts29522-ampolicyauthorization.yml\n\
+  \  - openapi/3gpp-ts29522-analyticsexposure.yml\n  - openapi/3gpp-ts29522-applyingbdtpolicy.yml\n  - openapi/3gpp-ts29522-asti.yml\n  - openapi/3gpp-ts29522-caginfoparamprovision.yml\n  - openapi/3gpp-ts29522-datareporting.yml\n  - openapi/3gpp-ts29522-datareportingprovisioning.yml\n  - openapi/3gpp-ts29522-dnaimapping.yml\n  - openapi/3gpp-ts29522-easdeployment.yml\n  - openapi/3gpp-ts29522-ecsaddress.yml\n  - openapi/3gpp-ts29522-ecsaddressprovision.yml\n  - openapi/3gpp-ts29522-groupparametersprovisioning.yml\n  - openapi/3gpp-ts29522-imseventexposure.yml\n  - openapi/3gpp-ts29522-imsparamprovision.yml\n  - openapi/3gpp-ts29522-imssessionmanagement.yml\n  - openapi/3gpp-ts29522-iptvconfiguration.yml\n  - openapi/3gpp-ts29522-lpiparameterprovision.yml\n  - openapi/3gpp-ts29522-mbsgroupmsgdelivery.yml\n  - openapi/3gpp-ts29522-mbssession.yml\n  - openapi/3gpp-ts29522-mbstmgi.yml\n  - openapi/3gpp-ts29522-mbsuserdataingestsession.yml\n  - openapi/3gpp-ts29522-mbsuserservice.yml\n  - openapi/3gpp-ts29522-memberueselectionassistance.yml\n\
+  \  - openapi/3gpp-ts29522-molcsnotify.yml\n  - openapi/3gpp-ts29522-mseventexposure.yml\n  - openapi/3gpp-ts29522-niddconfigurationtrigger.yml\n  - openapi/3gpp-ts29522-pdtqpolicynegotiation.yml\n  - openapi/3gpp-ts29522-rslppiparametersprovisioning.yml\n  - openapi/3gpp-ts29522-serviceparameter.yml\n  - openapi/3gpp-ts29522-sliceparamprovision.yml\n  - openapi/3gpp-ts29522-timesyncexposure.yml\n  - openapi/3gpp-ts29522-trafficinfluence.yml\n  - openapi/3gpp-ts29522-uavflightassistance.yml\n  - openapi/3gpp-ts29522-ueaddress.yml\n  - openapi/3gpp-ts29522-ueid.yml\n  - openapi/3gpp-ts29522-vflinference.yml\n  - openapi/3gpp-ts29522-vflnfdiscovery.yml\n  - openapi/3gpp-ts29522-vfltraining.yml\n"
 source_yaml_url: https://artifacts.apis.io/3gpp/authentication/3gpp-authentication.yml
 summary_line: oauth2 · 1 scheme
 tags:

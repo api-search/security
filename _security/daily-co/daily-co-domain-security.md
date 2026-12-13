@@ -81,35 +81,38 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "amazon.com"
-  - 0 issue "amazonaws.com"
   - 0 issue "amazontrust.com"
   - 0 issue "awstrust.com"
   - 0 issue "comodoca.com"
   - 0 issue "digicert.com"
+  - 0 issue "letsencrypt.org"
+  - 0 iodef "mailto:help@daily.co"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: daily.co
   spf: true
 hosts:
-- cert_expires: Sep 22 13:48:52 2026 GMT
+- cert_expires: Jan 23 11:56:43 2027 GMT
   host: www.daily.co
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  9 18:03:59 2026 GMT
+- cert_expires: Mar  6 04:50:31 2027 GMT
   host: docs.daily.co
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan 10 23:59:59 2027 GMT
+- cert_expires: Jun 13 00:15:46 2027 GMT
   host: api.daily.co
   hsts: null
   https: true
-  tls_version: TLSv1.2
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -123,7 +126,7 @@ slug: daily-co-domain-security
 source_filename: daily-co-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.daily.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 22 13:48:52 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.daily.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 18:03:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.daily.co\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 10 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: daily.co\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.daily.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 11:56:43 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.daily.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 04:50:31 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.daily.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 13 00:15:46 2027 GMT\n  hsts: null\ndomains:\n- domain: daily.co\n  dnssec: false\n  caa:\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:help@daily.co\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/daily-co/security/daily-co-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

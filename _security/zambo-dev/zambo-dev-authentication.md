@@ -2,18 +2,6 @@
 anonymous_access: true
 api_key_in: []
 api_specs:
-- filename: zambo-dev-capabilities-api-openapi.yml
-  format: yaml
-  label: zambo-dev Capabilities API
-  slug: zambo-dev-capabilities-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-capabilities-api-openapi.yml
-- filename: zambo-dev-day-pass-api-openapi.yml
-  format: yaml
-  label: zambo-dev Day Pass API
-  slug: zambo-dev-day-pass-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-day-pass-api-openapi.yml
 - filename: zambo-dev-discovery-api-openapi.yml
   format: yaml
   label: zambo-dev Discovery API
@@ -68,17 +56,29 @@ api_specs:
   slug: zambo-dev-zambro-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-zambro-api-openapi.yml
+- filename: zambo-dev-capabilities-api-openapi.yml
+  format: yaml
+  label: Zambo Capabilities API
+  slug: zambo-dev-capabilities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-capabilities-api-openapi.yml
+- filename: zambo-dev-day-pass-api-openapi.yml
+  format: yaml
+  label: Zambo Day Pass API
+  slug: zambo-dev-day-pass-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zambo-dev/openapi/zambo-dev-day-pass-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication
 layout: security
 mechanism_count: 0
 method: searched
-name: zambo-dev Authentication
+name: Zambo Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: zambo-dev declares 1 security scheme(s) across its OpenAPI definitions.
-provider_name: zambo-dev
+overview: Zambo declares 1 security scheme(s) across its OpenAPI definitions.
+provider_name: Zambo
 provider_slug: zambo-dev
 scheme_count: 1
 schemes:

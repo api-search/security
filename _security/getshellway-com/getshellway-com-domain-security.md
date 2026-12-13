@@ -34,5 +34,5 @@ tags:
 - Artificial Intelligence
 - Productivity
 - Developer Tools
-- ChatIntegration
+- Chat Integration
 ---

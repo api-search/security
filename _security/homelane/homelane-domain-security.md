@@ -4,11 +4,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: homelane.com
   spf: true
 hosts:
-- cert_expires: Sep 12 06:10:46 2026 GMT
+- cert_expires: Mar  8 15:09:32 2027 GMT
   host: www.homelane.com
   hsts: true
   hsts_max_age: 0
@@ -27,7 +30,7 @@ slug: homelane-domain-security
 source_filename: homelane-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.homelane.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 06:10:46 2026 GMT\n  hsts: true\n  hsts_max_age: 0\ndomains:\n- domain: homelane.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.homelane.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 15:09:32 2027 GMT\n  hsts: true\n  hsts_max_age: 0\ndomains:\n- domain: homelane.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/homelane/security/homelane-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

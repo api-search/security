@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: admakeai-openapi.yml
+  format: yaml
+  label: AdMakeAI REST API
+  slug: admakeai-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/admakeai/openapi/admakeai-openapi.yml
 auth_types:
 - apiKey
 - http

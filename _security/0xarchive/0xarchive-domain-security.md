@@ -432,39 +432,81 @@ api_specs:
   slug: 0xarchive-webhooks-watched-addresses-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-webhooks-watched-addresses-api-openapi.yml
+- filename: 0xarchive-feedback-api-openapi.yml
+  format: yaml
+  label: 0xArchive Feedback API
+  slug: 0xarchive-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-feedback-api-openapi.yml
+- filename: 0xarchive-hip-3-builder-perps-positioning-api-openapi.yml
+  format: yaml
+  label: 0xArchive HIP-3 Builder Perps - Positioning API
+  slug: 0xarchive-hip-3-builder-perps-positioning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hip-3-builder-perps-positioning-api-openapi.yml
+- filename: 0xarchive-hip-3-builder-perps-trade-intent-api-openapi.yml
+  format: yaml
+  label: 0xArchive HIP-3 Builder Perps - Trade Intent API
+  slug: 0xarchive-hip-3-builder-perps-trade-intent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hip-3-builder-perps-trade-intent-api-openapi.yml
+- filename: 0xarchive-hyperliquid-factors-api-openapi.yml
+  format: yaml
+  label: 0xArchive Hyperliquid - Factors API
+  slug: 0xarchive-hyperliquid-factors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-factors-api-openapi.yml
+- filename: 0xarchive-hyperliquid-positioning-api-openapi.yml
+  format: yaml
+  label: 0xArchive Hyperliquid - Positioning API
+  slug: 0xarchive-hyperliquid-positioning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-positioning-api-openapi.yml
+- filename: 0xarchive-hyperliquid-trade-intent-api-openapi.yml
+  format: yaml
+  label: 0xArchive Hyperliquid - Trade Intent API
+  slug: 0xarchive-hyperliquid-trade-intent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-trade-intent-api-openapi.yml
+- filename: 0xarchive-hyperliquid-usdc-flows-api-openapi.yml
+  format: yaml
+  label: 0xArchive Hyperliquid - USDC Flows API
+  slug: 0xarchive-hyperliquid-usdc-flows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-usdc-flows-api-openapi.yml
+- filename: 0xarchive-sports-odds-api-openapi.yml
+  format: yaml
+  label: 0xArchive Sports Odds API
+  slug: 0xarchive-sports-odds-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-sports-odds-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: false
   domain: 0xarchive.io
   spf: true
 hosts:
-- cert_expires: Oct  3 21:34:14 2026 GMT
+- cert_expires: Feb 21 08:47:58 2027 GMT
+  host: 0xarchive.io
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jan 30 10:39:17 2027 GMT
   host: docs.0xarchive.io
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 17 08:18:05 2026 GMT
+- cert_expires: Feb 15 08:36:03 2027 GMT
   host: api.0xarchive.io
-  hsts: true
-  hsts_max_age: 31536000
-  hsts_note: 'The automated probe recorded hsts: null for this host; a direct HEAD of https://api.0xarchive.io/health on 2026-09-01 returned "strict-transport-security: max-age=31536000; includeSubDomains", so HSTS IS served. The probe''s null is most likely because every path on this host except /health answers 401. Corrected here with the observation that established it.'
-  https: true
-  security_headers_observed:
-  - 'strict-transport-security: max-age=31536000; includeSubDomains'
-  - 'x-content-type-options: nosniff'
-  - 'x-frame-options: DENY'
-  - 'referrer-policy: strict-origin-when-cross-origin'
-  - 'x-xss-protection: 1; mode=block'
-  security_headers_source: HEAD https://api.0xarchive.io/health, 2026-09-01
-  tls_version: TLSv1.3
-- cert_expires: Oct 12 06:51:22 2026 GMT
-  host: mcp.0xarchive.io
-  hsts: true
-  hsts_max_age: 63072000
+  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -473,15 +515,14 @@ layout: security
 method: probed
 name: 0xArchive Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for 0xArchive, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for 0xArchive, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: 0xArchive
 provider_slug: 0xarchive
 slug: 0xarchive-domain-security
 source_filename: 0xarchive-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-01'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: docs.0xarchive.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 21:34:14 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.0xarchive.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 17 08:18:05 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_note: >-\n    The automated probe recorded hsts: null for this host; a direct HEAD of\n    https://api.0xarchive.io/health on 2026-09-01 returned\n    \"strict-transport-security: max-age=31536000; includeSubDomains\", so HSTS IS served. The\n    probe's null is most likely because every path on this host except /health answers 401.\n    Corrected here with the observation that established it.\n  security_headers_observed:\n  - 'strict-transport-security: max-age=31536000; includeSubDomains'\n  - 'x-content-type-options: nosniff'\n  - 'x-frame-options: DENY'\n  - 'referrer-policy:\
-  \ strict-origin-when-cross-origin'\n  - 'x-xss-protection: 1; mode=block'\n  security_headers_source: HEAD https://api.0xarchive.io/health, 2026-09-01\n- host: mcp.0xarchive.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 12 06:51:22 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: 0xarchive.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\nx-pipeline-note: >-\n  The automated probe covered the three hosts named in apis.yml apis[].baseURL and the OpenAPI\n  servers[] block. The apex host 0xarchive.io was probed separately during this pass and is\n  recorded below; it is the host that serves security.txt and the api-catalog.\nextra_hosts:\n- host: 0xarchive.io\n  https: true\n  http_status: 200\n  security_txt: true\n  security_txt_url: https://0xarchive.io/.well-known/security.txt\n  checked: '2026-09-01'\n"
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: 0xarchive.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 08:47:58 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.0xarchive.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 10:39:17 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.0xarchive.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 08:36:03 2027 GMT\n  hsts: null\ndomains:\n- domain: 0xarchive.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/0xarchive/security/0xarchive-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -499,7 +540,7 @@ tags:
 - Prediction Markets
 - WebSocket
 - Streaming
-- historical-replay
+- Historical Replay
 - Parquet
 - Bulk Data
 - MCP

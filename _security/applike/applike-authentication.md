@@ -134,7 +134,7 @@ tags:
 - AdTech
 - Mobile Advertising
 - App Monetization
-- rewarded-advertising
+- Rewarded Advertising
 - Mobile SDK
 - Mobile Analytics
 - Marketing Attribution

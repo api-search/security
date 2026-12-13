@@ -108,7 +108,7 @@ source_yaml_url: https://artifacts.apis.io/myzone/authentication/myzone-authenti
 summary_line: 1 scheme
 tags:
 - Fitness
-- MotivationTechnology
+- Motivation Technology
 - Wearables
 - Gym Management
 - Software-as-a-Service

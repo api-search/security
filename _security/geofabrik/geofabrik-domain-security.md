@@ -16,44 +16,47 @@ description: ''
 domains:
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: geofabrik.de
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: overpass-api.de
   spf: false
 hosts:
-- cert_expires: Sep 21 06:45:43 2026 GMT
+- cert_expires: Jan 17 15:27:58 2027 GMT
   host: www.geofabrik.de
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 21 13:14:23 2026 GMT
-  host: download.geofabrik.de
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Aug 20 05:53:56 2026 GMT
+- cert_expires: Feb 16 14:36:16 2027 GMT
   host: overpass-api.de
   hsts: false
   https: true
   tls_version: TLSv1.3
+- host: nominatim.geofabrik.de
+  https: false
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Geofabrik Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Geofabrik, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Geofabrik, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: Geofabrik
 provider_slug: geofabrik
 slug: geofabrik-domain-security
 source_filename: geofabrik-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.geofabrik.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 21 06:45:43 2026 GMT\n  hsts: false\n- host: download.geofabrik.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 21 13:14:23 2026 GMT\n  hsts: false\n- host: overpass-api.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 20 05:53:56 2026 GMT\n  hsts: false\ndomains:\n- domain: geofabrik.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: overpass-api.de\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.geofabrik.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 15:27:58 2027 GMT\n  hsts: false\n- host: overpass-api.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 14:36:16 2027 GMT\n  hsts: false\n- host: nominatim.geofabrik.de\n  https: false\ndomains:\n- domain: geofabrik.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: overpass-api.de\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/geofabrik/security/geofabrik-domain-security.yml
 summary_line: TLSv1.3
 tags:

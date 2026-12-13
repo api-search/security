@@ -159,8 +159,8 @@ source_yaml_url: https://artifacts.apis.io/usertour-io/authentication/usertour-i
 summary_line: 1 scheme
 tags:
 - Company
-- OpenSource
-- UserOnboarding
-- SaaS
-- DeveloperTools
+- Open Source
+- User Onboarding
+- Software-as-a-Service
+- Developer Tools
 ---

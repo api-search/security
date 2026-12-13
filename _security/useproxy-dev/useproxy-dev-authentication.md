@@ -37,7 +37,7 @@ source_yaml_url: https://artifacts.apis.io/useproxy-dev/authentication/useproxy-
 summary_line: 1 scheme
 tags:
 - Advertising
-- AI
+- Artificial Intelligence
 - Marketing
 - MCP
 - Proxy

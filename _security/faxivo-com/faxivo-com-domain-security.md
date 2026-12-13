@@ -34,7 +34,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
 - Artificial Intelligence
-- AgenticInternet
+- Agentic Internet
 - Services
 - Communications
 ---

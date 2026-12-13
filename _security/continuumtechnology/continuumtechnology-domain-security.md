@@ -34,6 +34,6 @@ tags:
 - IT Consulting
 - Digital Transformation
 - AI Services
-- Data-Platforms
+- Data Platforms
 - Maryland
 ---

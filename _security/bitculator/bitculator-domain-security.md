@@ -129,7 +129,7 @@ source_yaml_url: https://artifacts.apis.io/bitculator/security/bitculator-domain
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Cryptocurrency
-- crypto-market-data
+- Crypto Market Data
 - Blockchain
 - Finance
 - Fintech

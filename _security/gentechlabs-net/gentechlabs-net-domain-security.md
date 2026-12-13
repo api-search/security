@@ -66,7 +66,7 @@ source_yaml: "generated: '2026-11-09'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/gentechlabs-net/security/gentechlabs-net-domain-security.yml
 summary_line: TLSv1.3
 tags:
-- AgentEconomy
+- Agent Economy
 - Blockchain
 - Payments
 - USDC

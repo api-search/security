@@ -33,6 +33,6 @@ tags:
 - Company
 - Energy
 - Cleantech
-- StirlingEngine
-- WasteHeat
+- Stirling Engine
+- Waste Heat
 ---

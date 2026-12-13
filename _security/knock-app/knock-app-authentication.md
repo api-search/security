@@ -20,12 +20,6 @@ api_specs:
   slug: knock-app-api-keys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/knock-app/openapi/knock-app-api-keys-api-openapi.yml
-- filename: knock-app-audiences-api-openapi.yml
-  format: yaml
-  label: Knock Audiences API
-  slug: knock-app-audiences-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/knock-app/openapi/knock-app-audiences-api-openapi.yml
 - filename: knock-app-branches-api-openapi.yml
   format: yaml
   label: Knock Branches API
@@ -86,12 +80,6 @@ api_specs:
   slug: knock-app-feeds-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/knock-app/openapi/knock-app-feeds-api-openapi.yml
-- filename: knock-app-guides-api-openapi.yml
-  format: yaml
-  label: Knock Guides API
-  slug: knock-app-guides-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/knock-app/openapi/knock-app-guides-api-openapi.yml
 - filename: knock-app-integrations-api-openapi.yml
   format: yaml
   label: Knock Integrations API
@@ -188,6 +176,18 @@ api_specs:
   slug: knock-app-workflow-triggers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/knock-app/openapi/knock-app-workflow-triggers-api-openapi.yml
+- filename: knock-app-audiences-api-openapi.yml
+  format: yaml
+  label: Knock Audiences API
+  slug: knock-app-audiences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/knock-app/openapi/knock-app-audiences-api-openapi.yml
+- filename: knock-app-guides-api-openapi.yml
+  format: yaml
+  label: Knock Guides API
+  slug: knock-app-guides-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/knock-app/openapi/knock-app-guides-api-openapi.yml
 - filename: knock-app-workflows-api-openapi.yml
   format: yaml
   label: Knock Workflows API

@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: axflow-openapi-generated.yml
-  format: yaml
-  label: Axflow API
-  slug: axflow-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/axflow/openapi/_ae-authored/axflow-openapi-generated.yml
 - filename: axflow-chat-api-openapi.yml
   format: yaml
   label: Axflow Chat API

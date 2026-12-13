@@ -56,7 +56,6 @@ source_yaml_url: https://artifacts.apis.io/redeal-dev/authentication/redeal-dev-
 summary_line: http · 1 scheme
 tags:
 - Fairness Computation
-- API
 - Sealed‑Bid Auction
 - Shapley Value
 - Verification

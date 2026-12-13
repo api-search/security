@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: deel-com-adjustments-api-openapi.yml
-  format: yaml
-  label: Deel Adjustments API
-  slug: deel-com-adjustments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/deel-com/openapi/deel-com-adjustments-api-openapi.yml
 - filename: deel-com-candidates-api-openapi.yml
   format: yaml
   label: Deel Candidates API
@@ -36,12 +30,6 @@ api_specs:
   slug: deel-com-gp-hiring-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deel-com/openapi/deel-com-gp-hiring-api-openapi.yml
-- filename: deel-com-immigration-api-openapi.yml
-  format: yaml
-  label: Deel Immigration API
-  slug: deel-com-immigration-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/deel-com/openapi/deel-com-immigration-api-openapi.yml
 - filename: deel-com-lookups-api-openapi.yml
   format: yaml
   label: Deel Lookups API
@@ -66,12 +54,6 @@ api_specs:
   slug: deel-com-organizations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deel-com/openapi/deel-com-organizations-api-openapi.yml
-- filename: deel-com-payslips-api-openapi.yml
-  format: yaml
-  label: Deel Payslips API
-  slug: deel-com-payslips-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/deel-com/openapi/deel-com-payslips-api-openapi.yml
 - filename: deel-com-paystubs-api-openapi.yml
   format: yaml
   label: Deel Paystubs API
@@ -84,12 +66,6 @@ api_specs:
   slug: deel-com-people-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deel-com/openapi/deel-com-people-api-openapi.yml
-- filename: deel-com-screenings-api-openapi.yml
-  format: yaml
-  label: Deel Screenings API
-  slug: deel-com-screenings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/deel-com/openapi/deel-com-screenings-api-openapi.yml
 - filename: deel-com-time-tracking-api-openapi.yml
   format: yaml
   label: Deel Time Tracking API
@@ -306,12 +282,6 @@ api_specs:
   slug: deel-com-employeeinformation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deel-com/openapi/deel-com-employeeinformation-api-openapi.yml
-- filename: deel-com-endpoints-api-openapi.yml
-  format: yaml
-  label: Deel Endpoints API
-  slug: deel-com-endpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/deel-com/openapi/deel-com-endpoints-api-openapi.yml
 - filename: deel-com-eor-api-openapi.yml
   format: yaml
   label: Deel Eor API
@@ -714,6 +684,18 @@ api_specs:
   slug: deel-com-workersession-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deel-com/openapi/deel-com-workersession-api-openapi.yml
+- filename: deel-com-adjustments-api-openapi.yml
+  format: yaml
+  label: Deel Adjustments API
+  slug: deel-com-adjustments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deel-com/openapi/deel-com-adjustments-api-openapi.yml
+- filename: deel-com-immigration-api-openapi.yml
+  format: yaml
+  label: Deel Immigration API
+  slug: deel-com-immigration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deel-com/openapi/deel-com-immigration-api-openapi.yml
 - filename: deel-com-legal-entities-api-openapi.yml
   format: yaml
   label: Deel Legal Entities API
@@ -726,45 +708,69 @@ api_specs:
   slug: deel-com-magic-link-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deel-com/openapi/deel-com-magic-link-api-openapi.yml
+- filename: deel-com-payslips-api-openapi.yml
+  format: yaml
+  label: Deel Payslips API
+  slug: deel-com-payslips-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deel-com/openapi/deel-com-payslips-api-openapi.yml
+- filename: deel-com-screenings-api-openapi.yml
+  format: yaml
+  label: Deel Screenings API
+  slug: deel-com-screenings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deel-com/openapi/deel-com-screenings-api-openapi.yml
+- filename: deel-com-endpoints-api-openapi.yml
+  format: yaml
+  label: Deel Endpoints API
+  slug: deel-com-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deel-com/openapi/deel-com-endpoints-api-openapi.yml
 description: ''
 domains:
 - caa:
+  - 0 issue "digicert.com"
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog"
   - 0 issue "sectigo.com"
   - 0 iodef "mailto:security@letsdeel.com"
   - 0 issue "amazon.com"
-  - 0 issue "digicert.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: deel.com
   spf: true
 - caa:
-  - 0 issue "pki.goog"
-  - 0 issue "sectigo.com"
   - 0 issue "amazon.com"
   - 0 issue "digicert.com"
   - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog"
+  - 0 issue "sectigo.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: letsdeel.com
   spf: true
 hosts:
-- cert_expires: Aug 25 11:52:29 2026 GMT
+- cert_expires: Mar  2 16:59:38 2027 GMT
   host: www.deel.com
   hsts: true
   hsts_max_age: 15552000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 22 10:40:25 2026 GMT
+- cert_expires: Jan 28 11:23:51 2027 GMT
   host: developer.deel.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 10 00:38:22 2026 GMT
+- cert_expires: Mar  6 03:51:44 2027 GMT
   host: api.letsdeel.com
   hsts: null
   https: true
@@ -782,8 +788,8 @@ slug: deel-com-domain-security
 source_filename: deel-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.deel.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 25 11:52:29 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: developer.deel.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 22 10:40:25 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.letsdeel.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 10 00:38:22 2026 GMT\n  hsts: null\ndomains:\n- domain: deel.com\n  dnssec: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  - 0 iodef \"mailto:security@letsdeel.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: letsdeel.com\n  dnssec: true\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0\
-  \ issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.deel.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 16:59:38 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: developer.deel.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 11:23:51 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.letsdeel.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 03:51:44 2027 GMT\n  hsts: null\ndomains:\n- domain: deel.com\n  dnssec: true\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  - 0 iodef \"mailto:security@letsdeel.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: letsdeel.com\n  dnssec: true\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n\
+  \  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/deel-com/security/deel-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
@@ -800,4 +806,10 @@ tags:
 - Background Checks
 - Webhook
 - IT
+- Legal
+- Work Visas
+- Legal Services
+- Employment
+- Global Mobility
+- Professional Services
 ---

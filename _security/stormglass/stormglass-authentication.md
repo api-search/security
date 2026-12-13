@@ -45,6 +45,30 @@ api_specs:
   slug: stormglass-weather-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/stormglass/openapi/stormglass-weather-api-openapi.yml
+- filename: stormglass-elevation-bathymetry-api-openapi.yml
+  format: yaml
+  label: Stormglass Elevation & Bathymetry API
+  slug: stormglass-elevation-bathymetry-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stormglass/openapi/stormglass-elevation-bathymetry-api-openapi.yml
+- filename: stormglass-historical-weather-api-openapi.yml
+  format: yaml
+  label: Stormglass Historical Weather API
+  slug: stormglass-historical-weather-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stormglass/openapi/stormglass-historical-weather-api-openapi.yml
+- filename: stormglass-tide-api-openapi.yml
+  format: yaml
+  label: Stormglass Tide API
+  slug: stormglass-tide-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stormglass/openapi/stormglass-tide-api-openapi.yml
+- filename: stormglass-weather-forecast-api-openapi.yml
+  format: yaml
+  label: Stormglass Weather Forecast API
+  slug: stormglass-weather-forecast-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stormglass/openapi/stormglass-weather-forecast-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

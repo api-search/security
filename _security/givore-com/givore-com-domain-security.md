@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Community
 - Sustainability
-- FreeApp
+- Free App
 - Marketplace
 - Sharing
 ---

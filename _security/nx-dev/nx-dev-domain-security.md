@@ -46,12 +46,12 @@ tags:
 - Monorepo
 - Builds
 - Build Systems
-- TaskRunner
+- Task Runner
 - Dependency-Graph
 - Cache
 - Remote Cache
 - CI
-- DistributedExecution
+- Distributed Execution
 - Developer Tools
 - Developer Experience
 - IDE

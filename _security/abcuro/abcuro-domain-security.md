@@ -51,6 +51,6 @@ tags:
 - Life Sciences
 - Drug Development
 - Healthcare
-- content-api
+- Content API
 - WordPress
 ---

@@ -34,11 +34,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: searched
-name: handy Authentication
+name: Handy Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: handy secures its APIs with signed-request across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: handy
+overview: Handy secures its APIs with signed-request across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Handy
 provider_slug: handy
 scheme_count: 1
 schemes:

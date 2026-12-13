@@ -244,7 +244,7 @@ tags:
 - Video Models
 - Music/Audio Generation
 - Generative Media
-- Llms.txt
+- llms.txt
 - Media Processing
 - Image Generation
 - Video Generation

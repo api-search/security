@@ -28,12 +28,24 @@ description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: iitk.ac.in
   spf: true
+- caa: []
+  dmarc: true
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
+  dnssec: false
+  domain: ror.org
+  spf: false
 hosts:
-- cert_expires: Dec  9 23:59:59 2026 GMT
+- cert_expires: Jun 17 23:59:59 2027 GMT
   host: www.iitk.ac.in
   hsts: true
   hsts_max_age: 31536000
@@ -42,21 +54,26 @@ hosts:
 - host: libserv.iitk.ac.in
   hsts: null
   https: true
-  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)'
-hosts_probed: 2
+  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)'
+- cert_expires: Mar  5 22:53:57 2027 GMT
+  host: ror.org
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Indian Institute of Technology Kanpur Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Indian Institute of Technology Kanpur, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Indian Institute of Technology Kanpur, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Indian Institute of Technology Kanpur
 provider_slug: iit-kanpur
 slug: iit-kanpur-domain-security
 source_filename: iit-kanpur-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.iitk.ac.in\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  9 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: libserv.iitk.ac.in\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get\n    local issuer certificate (_ssl.c:1082)'\n  hsts: null\ndomains:\n- domain: iitk.ac.in\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.iitk.ac.in\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 17 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: libserv.iitk.ac.in\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get\n    local issuer certificate (_ssl.c:1147)'\n  hsts: null\n- host: ror.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 22:53:57 2027 GMT\n  hsts: null\ndomains:\n- domain: iitk.ac.in\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: ror.org\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/iit-kanpur/security/iit-kanpur-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

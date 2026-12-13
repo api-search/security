@@ -63,4 +63,12 @@ tags:
 - PDF
 - Project Management
 - Documents
+- Construction Software
+- Collaboration
+- Architecture
+- Engineering
+- General Contractors
+- Subcontractors
+- Document Management
+- Artificial Intelligence
 ---

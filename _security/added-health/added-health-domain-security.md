@@ -34,7 +34,7 @@ tags:
 - Company
 - Healthcare
 - Primary Care
-- ProactiveHealth
+- Proactive Health
 - London
 - Oxford
 ---

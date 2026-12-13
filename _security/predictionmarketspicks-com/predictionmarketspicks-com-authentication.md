@@ -38,7 +38,7 @@ summary_line: 1 scheme
 tags:
 - Company
 - Prediction Markets
-- TradingTools
+- Trading Tools
 - Analytics
 - News
 ---

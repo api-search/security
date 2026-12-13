@@ -546,7 +546,7 @@ tags:
 - Enterprise Workloads
 - MSP
 - Legal Hold
-- GovCloud
+- Gov Cloud
 - MCP
 trust_url: https://security.druva.com/
 ---

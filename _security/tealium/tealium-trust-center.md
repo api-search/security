@@ -63,7 +63,7 @@ tags:
 - Customer Data Platform
 - CDP
 - Tag Management
-- AudienceStream
+- Audience Stream
 - Real-Time Events
 - Visitor Profiles
 - Audience Segmentation

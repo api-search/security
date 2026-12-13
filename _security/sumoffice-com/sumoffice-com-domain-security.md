@@ -34,8 +34,8 @@ source_yaml_url: https://artifacts.apis.io/sumoffice-com/security/sumoffice-com-
 summary_line: TLSv1.3 · DMARC
 tags:
 - Office
-- OnPremise
-- DocumentEngine
+- On-Premises
+- Document Engine
 - Integration
-- SaaS
+- Software-as-a-Service
 ---

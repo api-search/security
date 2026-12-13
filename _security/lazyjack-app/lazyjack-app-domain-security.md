@@ -33,5 +33,5 @@ tags:
 - Maintenance
 - Records
 - Artificial Intelligence
-- FreeBeta
+- Free Beta
 ---

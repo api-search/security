@@ -55,7 +55,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Analytics
 - Cryptocurrency
-- MarketData
-- RealTime
+- Market Data
+- Real-Time
 - Finance
 ---

@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Finance
 - Trading
-- iMessage
+- I Message
 - Zero-fee
 - New York
 ---

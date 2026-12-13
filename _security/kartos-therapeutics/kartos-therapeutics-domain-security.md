@@ -52,5 +52,5 @@ tags:
 - Precision Medicine
 - Clinical Trials
 - Life Sciences
-- content-api
+- Content API
 ---

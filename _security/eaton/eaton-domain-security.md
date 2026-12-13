@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: eaton-rack-pdu-g4-api-openapi.yml
+  format: yaml
+  label: Eaton Rack PDU G4 REST API
+  slug: eaton-rack-pdu-g4-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eaton/openapi/eaton-rack-pdu-g4-api-openapi.yml
 - filename: eaton-authorization-api-openapi.yml
   format: yaml
   label: Eaton Authorization API
@@ -53,6 +59,9 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: false
   domain: eaton.com
   spf: true
@@ -82,7 +91,7 @@ slug: eaton-domain-security
 source_filename: eaton-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: eaton.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 23:59:59 2027 GMT\n  hsts: null\n- host: www.eaton.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 14 23:59:59 2027 GMT\n  hsts: null\n- host: api.em.eaton.com\n  https: false\ndomains:\n- domain: eaton.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: eaton.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 23:59:59 2027 GMT\n  hsts: null\n- host: www.eaton.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 14 23:59:59 2027 GMT\n  hsts: null\n- host: api.em.eaton.com\n  https: false\ndomains:\n- domain: eaton.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/eaton/security/eaton-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

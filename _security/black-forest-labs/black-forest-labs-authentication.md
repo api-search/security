@@ -21,6 +21,18 @@ api_specs:
   slug: black-forest-labs-models-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/black-forest-labs/openapi/black-forest-labs-models-api-openapi.yml
+- filename: black-forest-labs-editing-api-openapi.yml
+  format: yaml
+  label: Black Forest Labs Editing API
+  slug: black-forest-labs-editing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/black-forest-labs/openapi/black-forest-labs-editing-api-openapi.yml
+- filename: black-forest-labs-generation-api-openapi.yml
+  format: yaml
+  label: Black Forest Labs Generation API
+  slug: black-forest-labs-generation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/black-forest-labs/openapi/black-forest-labs-generation-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

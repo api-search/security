@@ -31,7 +31,7 @@ summary_line: TLSv1.3
 tags:
 - Cleaning
 - Artificial Intelligence
-- ApartmentService
+- Apartment Service
 - San Francisco
 - Booking
 ---

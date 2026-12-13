@@ -59,6 +59,6 @@ tags:
 - LLM Monitoring
 - Open Source
 - whylogs
-- LangKit
+- Lang Kit
 - Discontinued
 ---

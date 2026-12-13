@@ -1,34 +1,43 @@
 ---
 api_specs:
-- filename: parcelsapp-account-api-openapi.yml
-  format: yaml
-  label: Parcels App Account API
-  slug: parcelsapp-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/parcelsapp/openapi/parcelsapp-account-api-openapi.yml
-- filename: parcelsapp-tracking-api-openapi.yml
-  format: yaml
-  label: Parcels App Tracking API
-  slug: parcelsapp-tracking-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/parcelsapp/openapi/parcelsapp-tracking-api-openapi.yml
 - filename: parcelsapp-webhooks-api-openapi.yml
   format: yaml
   label: Parcels App Webhooks API
   slug: parcelsapp-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/parcelsapp/openapi/parcelsapp-webhooks-api-openapi.yml
+- filename: parcelsapp-account-api-openapi.yml
+  format: yaml
+  label: Parcels App Account API
+  slug: parcelsapp-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/parcelsapp/openapi/parcelsapp-account-api-openapi.yml
+- filename: parcelsapp-delivery-estimates-api-openapi.yml
+  format: yaml
+  label: Parcels App Delivery Estimates API
+  slug: parcelsapp-delivery-estimates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/parcelsapp/openapi/parcelsapp-delivery-estimates-api-openapi.yml
+- filename: parcelsapp-tracking-api-openapi.yml
+  format: yaml
+  label: Parcels App Tracking API
+  slug: parcelsapp-tracking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/parcelsapp/openapi/parcelsapp-tracking-api-openapi.yml
 description: ''
 domains:
 - caa:
   - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: parcelsapp.com
   spf: true
 hosts:
-- cert_expires: Jul 24 07:48:52 2026 GMT
+- cert_expires: Feb 13 14:19:13 2027 GMT
   host: parcelsapp.com
   hsts: false
   https: true
@@ -46,7 +55,7 @@ slug: parcelsapp-domain-security
 source_filename: parcelsapp-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: parcelsapp.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jul 24 07:48:52 2026 GMT\n  hsts: false\ndomains:\n- domain: parcelsapp.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: parcelsapp.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 13 14:19:13 2027 GMT\n  hsts: false\ndomains:\n- domain: parcelsapp.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/parcelsapp/security/parcelsapp-domain-security.yml
 summary_line: TLSv1.2 · DMARC
 tags:

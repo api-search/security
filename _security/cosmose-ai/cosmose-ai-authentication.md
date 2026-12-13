@@ -116,10 +116,10 @@ source_yaml_url: https://artifacts.apis.io/cosmose-ai/authentication/cosmose-ai-
 summary_line: http · 1 scheme
 tags:
 - Retail Intelligence
-- offline-analytics
+- Offline Analytics
 - Location Intelligence
 - AdTech
-- consumer-behavior
+- Consumer Behavior
 - Shopper Analytics
 - Mobile SDK
 - Advertising

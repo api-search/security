@@ -2,12 +2,24 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
+- filename: authlete-audit-logs-api-openapi.yml
+  format: yaml
+  label: Authlete Audit Logs API
+  slug: authlete-audit-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/authlete/openapi/authlete-audit-logs-api-openapi.yml
 - filename: authlete-authorization-endpoint-api-openapi.yml
   format: yaml
   label: Authlete Authorization Endpoint API
   slug: authlete-authorization-endpoint-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/authlete/openapi/authlete-authorization-endpoint-api-openapi.yml
+- filename: authlete-back-channel-logout-api-openapi.yml
+  format: yaml
+  label: Authlete Back-Channel Logout API
+  slug: authlete-back-channel-logout-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/authlete/openapi/authlete-back-channel-logout-api-openapi.yml
 - filename: authlete-ciba-api-openapi.yml
   format: yaml
   label: Authlete CIBA API

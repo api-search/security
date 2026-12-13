@@ -44,9 +44,9 @@ source_yaml: "generated: '2026-11-07'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/eveoy-com/security/eveoy-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- CustomerPhotos
-- InStoreSampling
-- BuyAndTry
+- Customer Photos
+- In Store Sampling
+- Buy and Try
 - Marketing
 - Retail
 ---

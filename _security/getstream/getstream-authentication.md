@@ -99,6 +99,12 @@ api_specs:
   slug: getstream-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/getstream/openapi/getstream-users-api-openapi.yml
+- filename: getstream-product-chat-api-openapi.yml
+  format: yaml
+  label: Stream Product:chat API
+  slug: getstream-product-chat-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getstream/openapi/getstream-product-chat-api-openapi.yml
 auth_types:
 - apiKey
 - http
@@ -145,4 +151,5 @@ tags:
 - Moderation
 - WebSocket
 - Real-Time
+- SDK
 ---

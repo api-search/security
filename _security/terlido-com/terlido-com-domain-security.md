@@ -1,11 +1,4 @@
 ---
-api_specs:
-- filename: terlido-com-openapi-generated.yml
-  format: yaml
-  label: Terlido API
-  slug: terlido-com-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/terlido-com/openapi/_ae-authored/terlido-com-openapi-generated.yml
 description: ''
 domains:
 - caa: []
@@ -40,9 +33,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/terlido-com/security/terlido-com-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- Company
-- Email
-- Newsletter
-- Cold-Email
-- AI
+- Cold Email
+- Newsletters
+- Outreach
+- Email Deliverability
+- AI Agents
 ---

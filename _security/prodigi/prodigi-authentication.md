@@ -21,6 +21,48 @@ api_specs:
   slug: prodigi-quotes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/prodigi/openapi/prodigi-quotes-api-openapi.yml
+- filename: prodigi-assets-api-openapi.yml
+  format: yaml
+  label: Prodigi Assets API
+  slug: prodigi-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prodigi/openapi/prodigi-assets-api-openapi.yml
+- filename: prodigi-billing-api-openapi.yml
+  format: yaml
+  label: Prodigi Billing API
+  slug: prodigi-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prodigi/openapi/prodigi-billing-api-openapi.yml
+- filename: prodigi-catalogue-api-openapi.yml
+  format: yaml
+  label: Prodigi Catalogue API
+  slug: prodigi-catalogue-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prodigi/openapi/prodigi-catalogue-api-openapi.yml
+- filename: prodigi-configuration-api-openapi.yml
+  format: yaml
+  label: Prodigi Configuration API
+  slug: prodigi-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prodigi/openapi/prodigi-configuration-api-openapi.yml
+- filename: prodigi-sales-channels-api-openapi.yml
+  format: yaml
+  label: Prodigi Sales Channels API
+  slug: prodigi-sales-channels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prodigi/openapi/prodigi-sales-channels-api-openapi.yml
+- filename: prodigi-shipments-api-openapi.yml
+  format: yaml
+  label: Prodigi Shipments API
+  slug: prodigi-shipments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prodigi/openapi/prodigi-shipments-api-openapi.yml
+- filename: prodigi-webhooks-api-openapi.yml
+  format: yaml
+  label: Prodigi Webhooks API
+  slug: prodigi-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prodigi/openapi/prodigi-webhooks-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

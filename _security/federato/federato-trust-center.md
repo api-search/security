@@ -23,7 +23,7 @@ tags:
 - Insurtech
 - Insurance
 - Underwriting
-- RiskOps
+- Risk Ops
 - Policy Lifecycle
 - Artificial Intelligence
 trust_url: https://trust.federato.ai/

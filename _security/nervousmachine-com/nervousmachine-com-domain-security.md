@@ -30,8 +30,8 @@ source_yaml_url: https://artifacts.apis.io/nervousmachine-com/security/nervousma
 summary_line: TLSv1.3
 tags:
 - Artificial Intelligence
-- Trustworthy AI
-- UncertaintyQuantification
+- TrustworthyAI
+- Uncertainty Quantification
 - Data Ingestion
-- InsightGeneration
+- Insight Generation
 ---

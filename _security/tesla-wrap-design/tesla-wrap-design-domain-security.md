@@ -21,10 +21,10 @@ hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
-name: Tesla Wrap Designer Domain Security
+name: Tesla Wraps Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Tesla Wrap Designer, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
-provider_name: Tesla Wrap Designer
+overview: 'Domain security posture for Tesla Wraps, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+provider_name: Tesla Wraps
 provider_slug: tesla-wrap-design
 slug: tesla-wrap-design-domain-security
 source_filename: tesla-wrap-design-domain-security.yml
@@ -34,9 +34,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/tesla-wrap-design/security/tesla-wrap-design-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- Vehicle Wrap Design
-- 3D Preview
-- AI Generator
-- UV Templates
-- Tesla Community
+- Company
+- Design
+- Automotive
+- 3D
+- Artificial Intelligence
 ---

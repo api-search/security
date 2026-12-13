@@ -33,5 +33,5 @@ tags:
 - Artificial Intelligence
 - Industrial Automation
 - Material Handling
-- LiftBot
+- Lift Bot
 ---

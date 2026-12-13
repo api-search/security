@@ -3,18 +3,6 @@ anonymous_access: false
 api_key_in:
 - query
 api_specs:
-- filename: degiro-product-search-api-openapi.yml
-  format: yaml
-  label: DEGIRO Product Search API
-  slug: degiro-product-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/degiro/openapi/degiro-product-search-api-openapi.yml
-- filename: degiro-reporting-api-openapi.yml
-  format: yaml
-  label: DEGIRO Reporting API
-  slug: degiro-reporting-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/degiro/openapi/degiro-reporting-api-openapi.yml
 - filename: degiro-config-api-openapi.yml
   format: yaml
   label: DEGIRO Config API

@@ -87,7 +87,7 @@ source_yaml_url: https://artifacts.apis.io/localselections-com/security/localsel
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- DecisionGames
+- Decision Games
 - Location-based
 - Entertainment
 - Food

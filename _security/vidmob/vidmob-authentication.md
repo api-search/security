@@ -101,7 +101,7 @@ source_yaml_url: https://artifacts.apis.io/vidmob/authentication/vidmob-authenti
 summary_line: apiKey/oauth2 · 2 schemes
 tags:
 - Creative Intelligence
-- creative-data
+- Creative Data
 - Advertising
 - Marketing
 - Media Measurement

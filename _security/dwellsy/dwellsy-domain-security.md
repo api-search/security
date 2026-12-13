@@ -1,4 +1,23 @@
 ---
+api_specs:
+- filename: dwellsy-address-api-openapi.yml
+  format: yaml
+  label: Dwellsy Address API
+  slug: dwellsy-address-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dwellsy/openapi/dwellsy-address-api-openapi.yml
+- filename: dwellsy-history-api-openapi.yml
+  format: yaml
+  label: Dwellsy History API
+  slug: dwellsy-history-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dwellsy/openapi/dwellsy-history-api-openapi.yml
+- filename: dwellsy-pricing-api-openapi.yml
+  format: yaml
+  label: Dwellsy Pricing API
+  slug: dwellsy-pricing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dwellsy/openapi/dwellsy-pricing-api-openapi.yml
 description: ''
 domains:
 - caa:

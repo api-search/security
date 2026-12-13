@@ -3,6 +3,13 @@ anonymous_access: false
 api_key_in:
 - header
 - query
+api_specs:
+- filename: groupme-openapi-generated.yml
+  format: yaml
+  label: GroupMe API
+  slug: groupme-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/groupme/openapi/_ae-authored/groupme-openapi-generated.yml
 auth_types:
 - apiKey
 - oauth2

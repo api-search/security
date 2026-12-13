@@ -110,12 +110,6 @@ api_specs:
   slug: chargebee-cards-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chargebee/openapi/chargebee-cards-api-openapi.yml
-- filename: chargebee-chargebee-api-api-openapi.yml
-  format: yaml
-  label: Chargebee Chargebee API
-  slug: chargebee-chargebee-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chargebee/openapi/chargebee-chargebee-api-api-openapi.yml
 - filename: chargebee-comments-api-openapi.yml
   format: yaml
   label: Chargebee Comments API
@@ -548,12 +542,84 @@ api_specs:
   slug: chargebee-webhook-endpoints-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chargebee/openapi/chargebee-webhook-endpoints-api-openapi.yml
+- filename: chargebee-collections-payment-promises-api-openapi.yml
+  format: yaml
+  label: Chargebee Collections Payment Promises API
+  slug: chargebee-collections-payment-promises-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-collections-payment-promises-api-openapi.yml
+- filename: chargebee-custom-field-configs-api-openapi.yml
+  format: yaml
+  label: Chargebee Custom Field Configs API
+  slug: chargebee-custom-field-configs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-custom-field-configs-api-openapi.yml
+- filename: chargebee-gateway-request-logs-api-openapi.yml
+  format: yaml
+  label: Chargebee Gateway Request Logs API
+  slug: chargebee-gateway-request-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-gateway-request-logs-api-openapi.yml
+- filename: chargebee-gateway-webhook-logs-api-openapi.yml
+  format: yaml
+  label: Chargebee Gateway Webhook Logs API
+  slug: chargebee-gateway-webhook-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-gateway-webhook-logs-api-openapi.yml
+- filename: chargebee-invoice-retry-contexts-api-openapi.yml
+  format: yaml
+  label: Chargebee Invoice Retry Contexts API
+  slug: chargebee-invoice-retry-contexts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-invoice-retry-contexts-api-openapi.yml
+- filename: chargebee-organization-details-api-openapi.yml
+  format: yaml
+  label: Chargebee Organization Details API
+  slug: chargebee-organization-details-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-organization-details-api-openapi.yml
+- filename: chargebee-preferences-api-openapi.yml
+  format: yaml
+  label: Chargebee Preferences API
+  slug: chargebee-preferences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-preferences-api-openapi.yml
+- filename: chargebee-price-ramps-api-openapi.yml
+  format: yaml
+  label: Chargebee Price Ramps API
+  slug: chargebee-price-ramps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-price-ramps-api-openapi.yml
+- filename: chargebee-retry-segments-api-openapi.yml
+  format: yaml
+  label: Chargebee Retry Segments API
+  slug: chargebee-retry-segments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-retry-segments-api-openapi.yml
+- filename: chargebee-site-pc-meta-records-api-openapi.yml
+  format: yaml
+  label: Chargebee Site Pc Meta Records API
+  slug: chargebee-site-pc-meta-records-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-site-pc-meta-records-api-openapi.yml
+- filename: chargebee-tokens-api-openapi.yml
+  format: yaml
+  label: Chargebee Tokens API
+  slug: chargebee-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-tokens-api-openapi.yml
 - filename: chargebee-add-ons-api-openapi.yml
   format: yaml
   label: Chargebee Add Ons API
   slug: chargebee-add-ons-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chargebee/openapi/chargebee-add-ons-api-openapi.yml
+- filename: chargebee-chargebee-api-api-openapi.yml
+  format: yaml
+  label: Chargebee Chargebee API
+  slug: chargebee-chargebee-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-chargebee-api-api-openapi.yml
 auth_types:
 - http
 description: ''

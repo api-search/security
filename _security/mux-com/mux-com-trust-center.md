@@ -18,12 +18,6 @@ api_specs:
   slug: mux-com-ask-questions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-ask-questions-api-openapi.yml
-- filename: mux-com-assets-api-openapi.yml
-  format: yaml
-  label: Mux Assets API
-  slug: mux-com-assets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mux-com/openapi/mux-com-assets-api-openapi.yml
 - filename: mux-com-captions-and-transcripts-api-openapi.yml
   format: yaml
   label: Mux Captions and Transcripts API
@@ -42,12 +36,6 @@ api_specs:
   slug: mux-com-dimensions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-dimensions-api-openapi.yml
-- filename: mux-com-direct-uploads-api-openapi.yml
-  format: yaml
-  label: Mux Direct Uploads API
-  slug: mux-com-direct-uploads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mux-com/openapi/mux-com-direct-uploads-api-openapi.yml
 - filename: mux-com-drm-configurations-api-openapi.yml
   format: yaml
   label: Mux DRM Configurations API
@@ -102,12 +90,6 @@ api_specs:
   slug: mux-com-jobs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-jobs-api-openapi.yml
-- filename: mux-com-live-streams-api-openapi.yml
-  format: yaml
-  label: Mux Live Streams API
-  slug: mux-com-live-streams-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mux-com/openapi/mux-com-live-streams-api-openapi.yml
 - filename: mux-com-metrics-api-openapi.yml
   format: yaml
   label: Mux Metrics API
@@ -210,44 +192,53 @@ api_specs:
   slug: mux-com-playback-ids-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-playback-ids-api-openapi.yml
-- filename: mux-com-mux-api-api-openapi.yml
+- filename: mux-com-assets-api-openapi.yml
   format: yaml
-  label: Mux API
-  slug: mux-com-mux-api-api
+  label: Mux Assets API
+  slug: mux-com-assets-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/mux-com/openapi/mux-com-mux-api-api-openapi.yml
+  url: https://artifacts.apis.io/mux-com/openapi/mux-com-assets-api-openapi.yml
+- filename: mux-com-direct-uploads-api-openapi.yml
+  format: yaml
+  label: Mux Direct Uploads API
+  slug: mux-com-direct-uploads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mux-com/openapi/mux-com-direct-uploads-api-openapi.yml
+- filename: mux-com-live-streams-api-openapi.yml
+  format: yaml
+  label: Mux Live Streams API
+  slug: mux-com-live-streams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mux-com/openapi/mux-com-live-streams-api-openapi.yml
 - filename: mux-com-realtime-api-openapi.yml
   format: yaml
   label: Mux Realtime API
   slug: mux-com-realtime-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mux-com/openapi/mux-com-realtime-api-openapi.yml
-certification_count: 9
-certifications:
-- SOC 2
-- ISO 27001
-- ISO 27017
-- ISO 27018
-- PCI DSS
-- HIPAA
-- FedRAMP
-- GDPR
-- CSA STAR
+- filename: mux-com-mux-api-api-openapi.yml
+  format: yaml
+  label: Mux Mux API
+  slug: mux-com-mux-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mux-com/openapi/mux-com-mux-api-api-openapi.yml
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: Mux Trust Center
 name_suffix: Trust Center
-overview: Mux maintains a public trust center documenting SOC 2, ISO 27001, ISO 27017, ISO 27018, PCI DSS, HIPAA, FedRAMP, GDPR, and CSA STAR compliance.
+overview: Mux maintains a public trust center covering its security and compliance posture.
 provider_name: Mux
 provider_slug: mux-com
 slug: mux-com-trust-center
 source_filename: mux-com-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://trust.mux.com/\nurl: https://trust.mux.com/\ncertifications:\n- SOC 2\n- ISO 27001\n- ISO 27017\n- ISO 27018\n- PCI DSS\n- HIPAA\n- FedRAMP\n- GDPR\n- CSA STAR\nevidence:\n- source: https://trust.mux.com/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - pci-dss\n  - hipaa\n  - fedramp\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-10'\nmethod: searched\nprobe: true\nsource: https://trust.mux.com/\nurl: https://trust.mux.com/\nevidence:\n- source: https://trust.mux.com/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - pci-dss\n  - hipaa\n  - fedramp\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/mux-com/security/mux-com-trust-center.yml
-summary_line: SOC 2, ISO 27001, ISO 27017, ISO 27018, PCI DSS, HIPAA, FedRAMP, GDPR, CSA STAR
+summary_line: trust center published
 tags:
 - Video Infrastructure
 - Video Streaming

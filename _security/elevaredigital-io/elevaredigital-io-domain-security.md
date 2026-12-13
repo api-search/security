@@ -34,6 +34,6 @@ tags:
 - Education
 - Faith
 - Finance
-- CareerTech
+- Career Tech
 - New Jersey
 ---

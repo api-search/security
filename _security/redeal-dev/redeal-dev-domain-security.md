@@ -59,7 +59,6 @@ source_yaml_url: https://artifacts.apis.io/redeal-dev/security/redeal-dev-domain
 summary_line: TLSv1.3 · HSTS
 tags:
 - Fairness Computation
-- API
 - Sealed‑Bid Auction
 - Shapley Value
 - Verification

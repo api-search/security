@@ -83,16 +83,19 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: opendental.com
   spf: true
 hosts:
-- cert_expires: Aug 19 14:50:23 2026 GMT
+- cert_expires: Jan  4 13:21:11 2027 GMT
   host: www.opendental.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 19 14:50:23 2026 GMT
+- cert_expires: Jan  4 13:21:11 2027 GMT
   host: api.opendental.com
   hsts: false
   https: true
@@ -110,7 +113,7 @@ slug: opendental-domain-security
 source_filename: opendental-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.opendental.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 19 14:50:23 2026 GMT\n  hsts: false\n- host: api.opendental.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 19 14:50:23 2026 GMT\n  hsts: false\ndomains:\n- domain: opendental.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.opendental.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  4 13:21:11 2027 GMT\n  hsts: false\n- host: api.opendental.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  4 13:21:11 2027 GMT\n  hsts: false\ndomains:\n- domain: opendental.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/opendental/security/opendental-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

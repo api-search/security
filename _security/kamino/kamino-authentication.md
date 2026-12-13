@@ -236,7 +236,7 @@ description: ''
 kind: authentication
 layout: security
 mechanism_count: 0
-method: searched
+method: none
 name: Kamino Authentication
 name_suffix: Authentication
 oauth_flows: []
@@ -249,7 +249,7 @@ slug: kamino-authentication
 source_filename: kamino-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: searched\nsource: https://api.kamino.finance/openapi/json ; https://kamino.com/build/api-reference/introduction\ndocs: https://kamino.com/build/api-reference/introduction\nsummary:\n  types:\n  - none\n  api_key_in: []\n  oauth2_flows: []\nnote: 'The Kamino Public API declares no securitySchemes in its OpenAPI: read/data\n  and unsigned-transaction-building endpoints are open. Requests are RATE-LIMITED\n  for unauthenticated users; API keys for higher limits are granted on request. A\n  small number of routes return 401 when elevated access is required. Transactions\n  are returned UNSIGNED and must be signed client-side with the user''s Solana wallet\n  — Kamino never holds keys.'\nschemes: []\n"
+source_yaml: "generated: '2026-07-19'\nmethod: none\nsummary:\n  types:\n    - none\n  api_key_in: []\n  oauth2_flows: []\nnote: \"The Kamino Public API declares no securitySchemes in its OpenAPI: read/data and unsigned-transaction-building endpoints are open. Requests are RATE-LIMITED for unauthenticated users; API keys for higher limits are granted on request. A small number of routes return 401 when elevated access is required. Transactions are returned UNSIGNED and must be signed client-side with the user's Solana wallet — Kamino never holds keys.\"\nschemes: []\n"
 source_yaml_url: https://artifacts.apis.io/kamino/authentication/kamino-authentication.yml
 summary_line: none · 0 schemes
 tags:

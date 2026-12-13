@@ -6,6 +6,12 @@ api_specs:
   slug: databutler-dev-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/databutler-dev/openapi/_ae-authored/databutler-dev-openapi-generated.yml
+- filename: databutler-dev-f-api-openapi.yml
+  format: yaml
+  label: databutler-dev F API
+  slug: databutler-dev-f-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/databutler-dev/openapi/databutler-dev-f-api-openapi.yml
 description: ''
 domains:
 - caa:

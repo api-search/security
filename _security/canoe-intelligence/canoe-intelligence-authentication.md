@@ -115,7 +115,7 @@ tags:
 - Document Automation
 - Data Extraction
 - Fund Administration
-- capital-calls
+- Capital Calls
 - k-1-tax-documents
 - Portfolio Reporting
 - Financial Services

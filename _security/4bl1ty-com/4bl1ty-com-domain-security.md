@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Marketplace
 - Artificial Intelligence
-- Human-in-the-Loop
+- Human-in-the-loop
 - Task Automation
 - France
 ---

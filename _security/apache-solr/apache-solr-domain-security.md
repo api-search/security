@@ -70,7 +70,7 @@ tags:
 - Full-Text Search
 - Lucene
 - Search
-- SolrCloud
+- Solr Cloud
 - Open Source
 - Java
 ---

@@ -23,11 +23,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: true
   domain: mulesoft.com
   spf: true
 hosts:
-- cert_expires: Jan  1 23:59:59 2027 GMT
+- cert_expires: May 20 12:07:28 2027 GMT
   host: mulesoft.com
   hsts: true
   hsts_max_age: 63072000
@@ -39,7 +42,7 @@ hosts:
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.2
-- cert_expires: Jan 31 23:59:59 2027 GMT
+- cert_expires: Apr  7 23:59:59 2027 GMT
   host: docs.mulesoft.com
   hsts: true
   hsts_max_age: 31536000
@@ -58,7 +61,7 @@ slug: mulesoft-domain-security
 source_filename: mulesoft-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-03'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: mulesoft.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  1 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.mulesoft.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 19 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.mulesoft.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: mulesoft.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: mulesoft.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 20 12:07:28 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.mulesoft.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 19 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.mulesoft.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  7 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: mulesoft.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/mulesoft/security/mulesoft-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

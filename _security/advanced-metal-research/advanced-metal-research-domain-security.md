@@ -1,13 +1,29 @@
 ---
+api_specs:
+- filename: advanced-metal-research-apis-openapi-generated.yml
+  format: yaml
+  label: Advanced Metal Research apis API
+  slug: apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/advanced-metal-research/openapi/_ae-authored/advanced-metal-research-apis-openapi-generated.yml
+- filename: advanced-metal-research-reference-openapi-generated.yml
+  format: yaml
+  label: Advanced Metal Research reference API
+  slug: reference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/advanced-metal-research/openapi/_ae-authored/advanced-metal-research-reference-openapi-generated.yml
 description: ''
 domains:
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: advancedmetalresearch.com
   spf: false
 hosts:
-- cert_expires: Oct  3 20:34:19 2026 GMT
+- cert_expires: Jan 29 23:46:06 2027 GMT
   host: advancedmetalresearch.com
   hsts: false
   https: true
@@ -25,7 +41,7 @@ slug: advanced-metal-research-domain-security
 source_filename: advanced-metal-research-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: advancedmetalresearch.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 20:34:19 2026 GMT\n  hsts: false\ndomains:\n- domain: advancedmetalresearch.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: advancedmetalresearch.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 23:46:06 2027 GMT\n  hsts: false\ndomains:\n- domain: advancedmetalresearch.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/advanced-metal-research/security/advanced-metal-research-domain-security.yml
 summary_line: TLSv1.3
 tags:

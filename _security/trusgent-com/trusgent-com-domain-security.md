@@ -89,10 +89,10 @@ source_yaml: "generated: '2026-11-27'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/trusgent-com/security/trusgent-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- identity
-- trust layer
+- Identity
+- TrustLayer
 - AI verification
-- agent infrastructure
-- open API
+- Agent Infrastructure
+- OpenAPI
 - portable identifier
 ---

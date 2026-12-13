@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/redcat/security/redcat-domain-securit
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:
 - Hospitality
-- RestaurantTech
+- Restaurant Tech
 - Ordering
 - Loyalty
 - Delivery

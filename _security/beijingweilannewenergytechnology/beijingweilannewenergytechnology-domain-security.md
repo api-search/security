@@ -33,6 +33,6 @@ tags:
 - Company
 - Battery
 - Energy
-- SolidState
+- Solid-State
 - China
 ---

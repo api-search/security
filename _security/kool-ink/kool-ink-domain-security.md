@@ -40,5 +40,6 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - URL Shortening
 - Free
+- No Sign Up
 - Creator Earnings
 ---

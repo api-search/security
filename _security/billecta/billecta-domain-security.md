@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: billecta-openapi-generated.yml
-  format: yaml
-  label: Billecta API
-  slug: billecta-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/billecta/openapi/_ae-authored/billecta-openapi-generated.yml
 - filename: billecta-accounting-api-openapi.yml
   format: yaml
   label: Billecta Accounting API

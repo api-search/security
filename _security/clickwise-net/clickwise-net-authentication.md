@@ -155,7 +155,7 @@ tags:
 - Affiliate Marketing
 - Affiliate Network
 - Performance Marketing
-- tracked-links
+- Tracked Links
 - Publishers
 - E-Commerce
 - MCP

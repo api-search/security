@@ -235,7 +235,7 @@ summary_line: apiKey/http · 2 schemes
 tags:
 - Company
 - Gaming
-- prediction-games
+- Prediction Games
 - Audience Engagement
 - Gamification
 - Media and Entertainment

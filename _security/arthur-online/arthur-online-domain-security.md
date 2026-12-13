@@ -6,42 +6,12 @@ api_specs:
   slug: arthur-online-applicant-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-applicant-api-openapi.yml
-- filename: arthur-online-applicants-api-openapi.yml
-  format: yaml
-  label: Arthur Online Applicants API
-  slug: arthur-online-applicants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-applicants-api-openapi.yml
-- filename: arthur-online-assets-api-openapi.yml
-  format: yaml
-  label: Arthur Online Assets API
-  slug: arthur-online-assets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-assets-api-openapi.yml
-- filename: arthur-online-assigned-managers-api-openapi.yml
-  format: yaml
-  label: Arthur Online Assigned Managers API
-  slug: arthur-online-assigned-managers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-assigned-managers-api-openapi.yml
-- filename: arthur-online-certificates-api-openapi.yml
-  format: yaml
-  label: Arthur Online Certificates API
-  slug: arthur-online-certificates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-certificates-api-openapi.yml
 - filename: arthur-online-contractor-invoices-api-openapi.yml
   format: yaml
   label: Arthur Online Contractor Invoices API
   slug: arthur-online-contractor-invoices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-contractor-invoices-api-openapi.yml
-- filename: arthur-online-conversations-api-openapi.yml
-  format: yaml
-  label: Arthur Online Conversations API
-  slug: arthur-online-conversations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-conversations-api-openapi.yml
 - filename: arthur-online-credit-checks-api-openapi.yml
   format: yaml
   label: Arthur Online Credit Checks API
@@ -54,12 +24,6 @@ api_specs:
   slug: arthur-online-entities-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-entities-api-openapi.yml
-- filename: arthur-online-general-information-api-openapi.yml
-  format: yaml
-  label: Arthur Online General Information API
-  slug: arthur-online-general-information-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-general-information-api-openapi.yml
 - filename: arthur-online-invite-api-openapi.yml
   format: yaml
   label: Arthur Online Invite API
@@ -72,12 +36,6 @@ api_specs:
   slug: arthur-online-messages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-messages-api-openapi.yml
-- filename: arthur-online-notes-api-openapi.yml
-  format: yaml
-  label: Arthur Online Notes API
-  slug: arthur-online-notes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-notes-api-openapi.yml
 - filename: arthur-online-offers-api-openapi.yml
   format: yaml
   label: Arthur Online Offers API
@@ -108,12 +66,6 @@ api_specs:
   slug: arthur-online-readings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-readings-api-openapi.yml
-- filename: arthur-online-recurrings-api-openapi.yml
-  format: yaml
-  label: Arthur Online Recurrings API
-  slug: arthur-online-recurrings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-recurrings-api-openapi.yml
 - filename: arthur-online-register-deposit-api-openapi.yml
   format: yaml
   label: Arthur Online Register Deposit API
@@ -126,18 +78,72 @@ api_specs:
   slug: arthur-online-subtasks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-subtasks-api-openapi.yml
-- filename: arthur-online-tags-api-openapi.yml
-  format: yaml
-  label: Arthur Online Tags API
-  slug: arthur-online-tags-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-tags-api-openapi.yml
 - filename: arthur-online-task-api-openapi.yml
   format: yaml
   label: Arthur Online Task API
   slug: arthur-online-task-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-task-api-openapi.yml
+- filename: arthur-online-types-api-openapi.yml
+  format: yaml
+  label: Arthur Online Types API
+  slug: arthur-online-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-types-api-openapi.yml
+- filename: arthur-online-applicants-api-openapi.yml
+  format: yaml
+  label: Arthur Online Applicants API
+  slug: arthur-online-applicants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-applicants-api-openapi.yml
+- filename: arthur-online-assets-api-openapi.yml
+  format: yaml
+  label: Arthur Online Assets API
+  slug: arthur-online-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-assets-api-openapi.yml
+- filename: arthur-online-assigned-managers-api-openapi.yml
+  format: yaml
+  label: Arthur Online Assigned Managers API
+  slug: arthur-online-assigned-managers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-assigned-managers-api-openapi.yml
+- filename: arthur-online-certificates-api-openapi.yml
+  format: yaml
+  label: Arthur Online Certificates API
+  slug: arthur-online-certificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-certificates-api-openapi.yml
+- filename: arthur-online-conversations-api-openapi.yml
+  format: yaml
+  label: Arthur Online Conversations API
+  slug: arthur-online-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-conversations-api-openapi.yml
+- filename: arthur-online-general-information-api-openapi.yml
+  format: yaml
+  label: Arthur Online General Information API
+  slug: arthur-online-general-information-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-general-information-api-openapi.yml
+- filename: arthur-online-notes-api-openapi.yml
+  format: yaml
+  label: Arthur Online Notes API
+  slug: arthur-online-notes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-notes-api-openapi.yml
+- filename: arthur-online-recurrings-api-openapi.yml
+  format: yaml
+  label: Arthur Online Recurrings API
+  slug: arthur-online-recurrings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-recurrings-api-openapi.yml
+- filename: arthur-online-tags-api-openapi.yml
+  format: yaml
+  label: Arthur Online Tags API
+  slug: arthur-online-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-tags-api-openapi.yml
 - filename: arthur-online-tasks-api-openapi.yml
   format: yaml
   label: Arthur Online Tasks API
@@ -162,12 +168,6 @@ api_specs:
   slug: arthur-online-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-transactions-api-openapi.yml
-- filename: arthur-online-types-api-openapi.yml
-  format: yaml
-  label: Arthur Online Types API
-  slug: arthur-online-types-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-types-api-openapi.yml
 - filename: arthur-online-units-api-openapi.yml
   format: yaml
   label: Arthur Online Units API
@@ -197,22 +197,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: arthuronline.co.uk
   spf: true
 hosts:
-- cert_expires: Oct  3 21:16:39 2026 GMT
+- cert_expires: Jan 28 22:36:25 2027 GMT
   host: www.arthuronline.co.uk
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  3 19:13:50 2026 GMT
+- cert_expires: Jan 30 05:17:32 2027 GMT
   host: developer.arthuronline.co.uk
-  hsts: null
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  3 19:13:50 2026 GMT
+- cert_expires: Jan 30 05:17:32 2027 GMT
   host: api.arthuronline.co.uk
   hsts: null
   https: true
@@ -223,14 +227,14 @@ layout: security
 method: probed
 name: Arthur Online Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Arthur Online, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Arthur Online, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Arthur Online
 provider_slug: arthur-online
 slug: arthur-online-domain-security
 source_filename: arthur-online-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.arthuronline.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 21:16:39 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.arthuronline.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 19:13:50 2026 GMT\n  hsts: null\n- host: api.arthuronline.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 19:13:50 2026 GMT\n  hsts: null\ndomains:\n- domain: arthuronline.co.uk\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.arthuronline.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 22:36:25 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.arthuronline.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 05:17:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.arthuronline.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 05:17:32 2027 GMT\n  hsts: null\ndomains:\n- domain: arthuronline.co.uk\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/arthur-online/security/arthur-online-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

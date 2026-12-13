@@ -94,7 +94,7 @@ source_yaml: "generated: '2026-09-13'\nmethod: searched\nsource: >-\n  https://p
 source_yaml_url: https://artifacts.apis.io/arakel/authentication/arakel-authentication.yml
 summary_line: 1 scheme
 tags:
-- machine-evidence
+- Machine Evidence
 - Compliance
 - Sanctions Screening
 - OFAC
@@ -103,7 +103,7 @@ tags:
 - FDA-recalls
 - Federal Spending
 - Federal Register
-- counterparty-due-diligence
+- Counterparty Due Diligence
 - Agent-Native
 - x402
 - Pay-per-call

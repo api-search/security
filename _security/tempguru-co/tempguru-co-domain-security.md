@@ -1,4 +1,35 @@
 ---
+api_specs:
+- filename: tempguru-co-compliance-api-openapi.yml
+  format: yaml
+  label: TempGuru Compliance API
+  slug: tempguru-co-compliance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tempguru-co/openapi/tempguru-co-compliance-api-openapi.yml
+- filename: tempguru-co-discovery-api-openapi.yml
+  format: yaml
+  label: TempGuru Discovery API
+  slug: tempguru-co-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tempguru-co/openapi/tempguru-co-discovery-api-openapi.yml
+- filename: tempguru-co-operational-api-openapi.yml
+  format: yaml
+  label: TempGuru Operational API
+  slug: tempguru-co-operational-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tempguru-co/openapi/tempguru-co-operational-api-openapi.yml
+- filename: tempguru-co-planning-api-openapi.yml
+  format: yaml
+  label: TempGuru Planning API
+  slug: tempguru-co-planning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tempguru-co/openapi/tempguru-co-planning-api-openapi.yml
+- filename: tempguru-co-quote-submission-api-openapi.yml
+  format: yaml
+  label: TempGuru Quote Submission API
+  slug: tempguru-co-quote-submission-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tempguru-co/openapi/tempguru-co-quote-submission-api-openapi.yml
 description: ''
 domains:
 - caa: []
@@ -35,8 +66,8 @@ source_yaml_url: https://artifacts.apis.io/tempguru-co/security/tempguru-co-doma
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Staffing
-- EventManagement
+- Event Management
 - US
 - Canada
-- Workforce
+- Marketplace
 ---

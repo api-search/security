@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: gatherhq-com-openapi.json
+  format: json
+  label: Gather Agent Ratings API
+  slug: gather-agent-ratings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gatherhq-com/openapi/gatherhq-com-openapi.json
 - filename: gatherhq-com-agents-api-openapi.yml
   format: yaml
   label: Gather Agents API
@@ -59,11 +65,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: true
   domain: gatherhq.com
   spf: true
 hosts:
-- cert_expires: Nov 26 17:55:26 2026 GMT
+- cert_expires: Jan 27 23:05:29 2027 GMT
   host: www.gatherhq.com
   hsts: true
   hsts_max_age: 63072000
@@ -82,7 +91,7 @@ slug: gatherhq-com-domain-security
 source_filename: gatherhq-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-29'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.gatherhq.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 26 17:55:26 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: gatherhq.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.gatherhq.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 23:05:29 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: gatherhq.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/gatherhq-com/security/gatherhq-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

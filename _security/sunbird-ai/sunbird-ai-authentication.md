@@ -38,8 +38,8 @@ source_yaml: "generated: '2026-11-25'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/sunbird-ai/authentication/sunbird-ai-authentication.yml
 summary_line: 1 scheme
 tags:
-- AI
-- Non-profit
+- Artificial Intelligence
+- Non-Profit
 - Social Impact
 - Uganda
 - Machine Learning

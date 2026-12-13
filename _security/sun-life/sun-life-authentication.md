@@ -203,7 +203,7 @@ tags:
 - Provider Directory
 - Interoperability
 - CMS-9115-F
-- DentaQuest
+- Denta Quest
 - SMART on FHIR
 - Dental Benefits
 ---

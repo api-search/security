@@ -35,31 +35,37 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: personio.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: personio.de
   spf: true
 hosts:
-- cert_expires: Dec 30 19:45:15 2026 GMT
+- cert_expires: Mar  2 15:44:23 2027 GMT
   host: www.personio.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov 18 22:54:47 2026 GMT
+- cert_expires: Jan 16 23:18:15 2027 GMT
   host: developer.personio.de
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Apr  7 23:59:59 2027 GMT
+- cert_expires: Jun  2 15:26:42 2027 GMT
   host: api.personio.de
   hsts: true
-  hsts_max_age: 31540000
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -75,7 +81,7 @@ slug: personio-domain-security
 source_filename: personio-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.personio.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 19:45:15 2026 GMT\n  hsts: null\n- host: developer.personio.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 18 22:54:47 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.personio.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  7 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31540000\ndomains:\n- domain: personio.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: personio.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.personio.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 15:44:23 2027 GMT\n  hsts: null\n- host: developer.personio.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 23:18:15 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.personio.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  2 15:26:42 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: personio.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: personio.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/personio/security/personio-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

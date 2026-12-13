@@ -38,5 +38,5 @@ tags:
 - Financial Services
 - Shopee
 - Garena
-- SeaMoney
+- Sea Money
 ---

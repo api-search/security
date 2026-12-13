@@ -32,6 +32,6 @@ tags:
 - Artificial Intelligence
 - Chatbots
 - Open Source
-- RolePlaying
+- Role Playing
 - Community
 ---

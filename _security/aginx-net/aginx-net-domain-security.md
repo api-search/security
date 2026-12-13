@@ -32,6 +32,6 @@ tags:
 - Company
 - Open Source
 - Infrastructure
-- Agent Network
+- Agent network
 - API Platform
 ---

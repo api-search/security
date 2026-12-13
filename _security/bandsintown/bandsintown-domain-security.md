@@ -17,21 +17,24 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: bandsintown.com
   spf: true
 hosts:
-- cert_expires: Aug 12 17:58:07 2026 GMT
+- cert_expires: Feb  5 19:33:28 2027 GMT
   host: www.bandsintown.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  7 23:59:59 2027 GMT
+- cert_expires: Jun 10 02:41:06 2027 GMT
   host: help.artists.bandsintown.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  5 23:59:59 2027 GMT
+- cert_expires: Jun  8 23:59:59 2027 GMT
   host: rest.bandsintown.com
   hsts: null
   https: true
@@ -49,7 +52,7 @@ slug: bandsintown-domain-security
 source_filename: bandsintown-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bandsintown.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 12 17:58:07 2026 GMT\n  hsts: null\n- host: help.artists.bandsintown.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  7 23:59:59 2027 GMT\n  hsts: false\n- host: rest.bandsintown.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  5 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: bandsintown.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bandsintown.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 19:33:28 2027 GMT\n  hsts: null\n- host: help.artists.bandsintown.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 10 02:41:06 2027 GMT\n  hsts: false\n- host: rest.bandsintown.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  8 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: bandsintown.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bandsintown/security/bandsintown-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -177,7 +177,7 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Artificial Intelligence
 - Animation
-- GameDev
+- Game Dev
 - Sprite
 - Software-as-a-Service
 ---

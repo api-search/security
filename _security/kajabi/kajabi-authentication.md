@@ -128,6 +128,12 @@ api_specs:
   slug: kajabi-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kajabi/openapi/kajabi-webhooks-api-openapi.yml
+- filename: kajabi-course-progress-api-openapi.yml
+  format: yaml
+  label: Kajabi Course Progress API
+  slug: kajabi-course-progress-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kajabi/openapi/kajabi-course-progress-api-openapi.yml
 auth_types:
 - http
 description: ''

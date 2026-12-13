@@ -36,6 +36,5 @@ tags:
 - Data
 - Verification
 - Industry
-- API
 - Platform
 ---

@@ -94,20 +94,31 @@ description: ''
 domains:
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: dp.tech
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: bohrium.com
   spf: true
 hosts:
-- cert_expires: Nov 29 09:23:25 2026 GMT
+- cert_expires: Jun  9 23:59:59 2027 GMT
   host: dp.tech
   hsts: true
   hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.2
+- cert_expires: Jun  9 23:59:59 2027 GMT
+  host: bohrium-doc.dp.tech
+  hsts: false
   https: true
   tls_version: TLSv1.2
 - cert_expires: Jan 18 23:59:59 2027 GMT
@@ -115,20 +126,20 @@ hosts:
   hsts: false
   https: true
   tls_version: TLSv1.2
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: DP Technology (Bohrium) Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for DP Technology (Bohrium), probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for DP Technology (Bohrium), probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: DP Technology (Bohrium)
 provider_slug: dp
 slug: dp-domain-security
 source_filename: dp-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dp.tech\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 29 09:23:25 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: open.bohrium.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 18 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: dp.tech\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: bohrium.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dp.tech\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jun  9 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: bohrium-doc.dp.tech\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jun  9 23:59:59 2027 GMT\n  hsts: false\n- host: open.bohrium.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 18 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: dp.tech\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: bohrium.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/dp/security/dp-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:

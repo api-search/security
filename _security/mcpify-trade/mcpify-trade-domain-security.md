@@ -35,5 +35,5 @@ tags:
 - Trading
 - DeFi
 - Artificial Intelligence
-- Non-Custodial
+- Non-custodial
 ---

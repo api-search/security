@@ -60,6 +60,12 @@ api_specs:
   slug: civitai-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/civitai/openapi/civitai-workflows-api-openapi.yml
+- filename: civitai-recipes-api-openapi.yml
+  format: yaml
+  label: Civitai Recipes API
+  slug: civitai-recipes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/civitai/openapi/civitai-recipes-api-openapi.yml
 - filename: civitai-model-versions-api-openapi.yml
   format: yaml
   label: Civitai Model Versions API
@@ -71,23 +77,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: civitai.com
   spf: true
 hosts:
-- cert_expires: Oct  4 12:15:38 2026 GMT
+- cert_expires: Feb 17 16:02:51 2027 GMT
+  host: www.civitai.com
+  hsts: false
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb 28 17:28:32 2027 GMT
   host: civitai.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 24 08:35:56 2026 GMT
+- cert_expires: Feb 17 16:02:51 2027 GMT
   host: developer.civitai.com
   hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct  7 21:36:04 2026 GMT
-  host: orchestration.civitai.com
-  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -103,7 +112,7 @@ slug: civitai-domain-security
 source_filename: civitai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: civitai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 12:15:38 2026 GMT\n  hsts: false\n- host: developer.civitai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 24 08:35:56 2026 GMT\n  hsts: false\n- host: orchestration.civitai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 21:36:04 2026 GMT\n  hsts: null\ndomains:\n- domain: civitai.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.civitai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 16:02:51 2027 GMT\n  hsts: false\n- host: civitai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 17:28:32 2027 GMT\n  hsts: false\n- host: developer.civitai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 16:02:51 2027 GMT\n  hsts: false\ndomains:\n- domain: civitai.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/civitai/security/civitai-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

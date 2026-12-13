@@ -86,6 +86,6 @@ tags:
 - Monetization
 - Accessibility
 - oEmbed
-- embeddable-player
+- Embeddable Player
 - Advertising
 ---

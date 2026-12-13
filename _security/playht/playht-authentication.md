@@ -8,13 +8,13 @@ api_specs:
   label: PlayAI Text-to-Speech API
   slug: tts-api
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/playht/asyncapi/playht-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/playht/refs/heads/main/asyncapi/playht-asyncapi.yml
 - filename: playht-asyncapi.yml
   format: yaml
   label: PlayAI Voice Agents API
   slug: agents-api
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/playht/asyncapi/playht-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/playht/refs/heads/main/asyncapi/playht-asyncapi.yml
 - filename: playht-agents-api-openapi.yml
   format: yaml
   label: PlayHT Agents API
@@ -93,9 +93,9 @@ tags:
 - Voice Cloning
 - Voice Agents
 - Streaming
-- PlayDialog
+- Play Dialog
 - Play 3.0
-- PlayNote
+- Play Note
 - Multilingual
 - Real-Time
 - Defunct

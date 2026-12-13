@@ -14,12 +14,6 @@ api_specs:
   slug: slack-access-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/slack/openapi/slack-access-api-openapi.yml
-- filename: slack-add-api-openapi.yml
-  format: yaml
-  label: Slack Add API
-  slug: slack-add-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/slack/openapi/slack-add-api-openapi.yml
 - filename: slack-administrative-api-openapi.yml
   format: yaml
   label: Slack Administrative API
@@ -128,12 +122,6 @@ api_specs:
   slug: slack-create-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/slack/openapi/slack-create-api-openapi.yml
-- filename: slack-deletes-api-openapi.yml
-  format: yaml
-  label: Slack Deletes API
-  slug: slack-deletes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/slack/openapi/slack-deletes-api-openapi.yml
 - filename: slack-disables-api-openapi.yml
   format: yaml
   label: Slack Disables API
@@ -176,12 +164,6 @@ api_specs:
   slug: slack-files-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/slack/openapi/slack-files-api-openapi.yml
-- filename: slack-get-api-openapi.yml
-  format: yaml
-  label: Slack Get API
-  slug: slack-get-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/slack/openapi/slack-get-api-openapi.yml
 - filename: slack-groups-api-openapi.yml
   format: yaml
   label: Slack Groups API
@@ -200,12 +182,6 @@ api_specs:
   slug: slack-pins-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/slack/openapi/slack-pins-api-openapi.yml
-- filename: slack-post-api-openapi.yml
-  format: yaml
-  label: Slack Post API
-  slug: slack-post-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/slack/openapi/slack-post-api-openapi.yml
 - filename: slack-reactions-api-openapi.yml
   format: yaml
   label: Slack Reactions API
@@ -248,6 +224,30 @@ api_specs:
   slug: slack-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/slack/openapi/slack-workflows-api-openapi.yml
+- filename: slack-add-api-openapi.yml
+  format: yaml
+  label: Slack Add API
+  slug: slack-add-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/slack/openapi/slack-add-api-openapi.yml
+- filename: slack-deletes-api-openapi.yml
+  format: yaml
+  label: Slack Deletes API
+  slug: slack-deletes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/slack/openapi/slack-deletes-api-openapi.yml
+- filename: slack-get-api-openapi.yml
+  format: yaml
+  label: Slack Get API
+  slug: slack-get-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/slack/openapi/slack-get-api-openapi.yml
+- filename: slack-post-api-openapi.yml
+  format: yaml
+  label: Slack Post API
+  slug: slack-post-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/slack/openapi/slack-post-api-openapi.yml
 - filename: slack-user-groups-api-openapi.yml
   format: yaml
   label: Slack User Groups API

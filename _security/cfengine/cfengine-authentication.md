@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: cfengine-openapi-generated.yml
-  format: yaml
-  label: Cfengine API
-  slug: cfengine-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cfengine/openapi/_ae-authored/cfengine-openapi-generated.yml
 - filename: cfengine-ai-api-openapi.yml
   format: yaml
   label: Cfengine AI API

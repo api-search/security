@@ -8,30 +8,12 @@ api_specs:
   slug: 1password-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/1password/openapi/1password-accounts-api-openapi.yml
-- filename: 1password-activity-api-openapi.yml
-  format: yaml
-  label: 1Password Activity API
-  slug: 1password-activity-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/1password/openapi/1password-activity-api-openapi.yml
 - filename: 1password-audit-events-api-openapi.yml
   format: yaml
   label: 1Password Audit Events API
   slug: 1password-audit-events-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/1password/openapi/1password-audit-events-api-openapi.yml
-- filename: 1password-files-api-openapi.yml
-  format: yaml
-  label: 1Password Files API
-  slug: 1password-files-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/1password/openapi/1password-files-api-openapi.yml
-- filename: 1password-health-api-openapi.yml
-  format: yaml
-  label: 1Password Health API
-  slug: 1password-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/1password/openapi/1password-health-api-openapi.yml
 - filename: 1password-introspection-api-openapi.yml
   format: yaml
   label: 1Password Introspection API
@@ -44,30 +26,12 @@ api_specs:
   slug: 1password-item-usages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/1password/openapi/1password-item-usages-api-openapi.yml
-- filename: 1password-items-api-openapi.yml
-  format: yaml
-  label: 1Password Items API
-  slug: 1password-items-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/1password/openapi/1password-items-api-openapi.yml
-- filename: 1password-metrics-api-openapi.yml
-  format: yaml
-  label: 1Password Metrics API
-  slug: 1password-metrics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/1password/openapi/1password-metrics-api-openapi.yml
 - filename: 1password-sign-in-attempts-api-openapi.yml
   format: yaml
   label: 1Password Sign-In Attempts API
   slug: 1password-sign-in-attempts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/1password/openapi/1password-sign-in-attempts-api-openapi.yml
-- filename: 1password-vaults-api-openapi.yml
-  format: yaml
-  label: 1Password Vaults API
-  slug: 1password-vaults-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/1password/openapi/1password-vaults-api-openapi.yml
 - filename: 1password-applications-api-openapi.yml
   format: yaml
   label: 1Password Applications API
@@ -122,6 +86,42 @@ api_specs:
   slug: 1password-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/1password/openapi/1password-workflows-api-openapi.yml
+- filename: 1password-activity-api-openapi.yml
+  format: yaml
+  label: 1Password Activity API
+  slug: 1password-activity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/1password/openapi/1password-activity-api-openapi.yml
+- filename: 1password-files-api-openapi.yml
+  format: yaml
+  label: 1Password Files API
+  slug: 1password-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/1password/openapi/1password-files-api-openapi.yml
+- filename: 1password-health-api-openapi.yml
+  format: yaml
+  label: 1Password Health API
+  slug: 1password-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/1password/openapi/1password-health-api-openapi.yml
+- filename: 1password-items-api-openapi.yml
+  format: yaml
+  label: 1Password Items API
+  slug: 1password-items-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/1password/openapi/1password-items-api-openapi.yml
+- filename: 1password-metrics-api-openapi.yml
+  format: yaml
+  label: 1Password Metrics API
+  slug: 1password-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/1password/openapi/1password-metrics-api-openapi.yml
+- filename: 1password-vaults-api-openapi.yml
+  format: yaml
+  label: 1Password Vaults API
+  slug: 1password-vaults-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/1password/openapi/1password-vaults-api-openapi.yml
 auth_types:
 - http
 description: ''

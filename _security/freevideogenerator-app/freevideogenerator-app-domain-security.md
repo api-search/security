@@ -34,6 +34,6 @@ tags:
 - Artificial Intelligence
 - Video
 - Generation
-- FreeCredits
+- Free Credits
 - Creator Tools
 ---

@@ -30,7 +30,7 @@ source_yaml: "generated: '2026-09-29'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/blinker/security/blinker-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- AutoWarranty
+- Auto Warranty
 - Call Center
 - Software-as-a-Service
 - Platform

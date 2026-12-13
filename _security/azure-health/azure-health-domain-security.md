@@ -66,6 +66,18 @@ api_specs:
   slug: azure-health-private-endpoint-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-health/openapi/azure-health-private-endpoint-connections-api-openapi.yml
+- filename: azure-health-deid-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Health Data Services Deid API
+  slug: azure-health-deid-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-health/openapi/azure-health-deid-api-openapi.yml
+- filename: azure-health-jobs-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Health Data Services Jobs API
+  slug: azure-health-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-health/openapi/azure-health-jobs-api-openapi.yml
 description: ''
 domains:
 - caa:

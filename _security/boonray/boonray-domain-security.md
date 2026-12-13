@@ -32,7 +32,7 @@ summary_line: TLSv1.2 · HSTS
 tags:
 - Company
 - Autonomous Driving
-- MiningTech
-- SmartCars
+- Mining Tech
+- Smart Cars
 - New Energy
 ---

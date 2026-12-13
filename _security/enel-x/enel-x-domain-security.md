@@ -42,8 +42,8 @@ tags:
 - EV Charging
 - Electrification
 - E-Mobility
-- JuiceBox
-- JuiceNet
+- Juice Box
+- Juice Net
 - Enel X Way
 - VPP Connect
 - oADR

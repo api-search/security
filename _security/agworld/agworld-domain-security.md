@@ -4,17 +4,23 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: false
   domain: agworld.com
   spf: true
-- caa:
-  - ;; connection timed out; no servers could be reached
-  dmarc: false
+- caa: []
+  dmarc: true
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: false
   domain: greenbook.net
   spf: true
 hosts:
-- cert_expires: Jan 27 21:35:07 2027 GMT
+- cert_expires: Feb 23 04:34:07 2027 GMT
   host: www.agworld.com
   hsts: true
   hsts_max_age: 31536000
@@ -25,7 +31,7 @@ hosts:
   hsts: null
   https: true
   tls_version: TLSv1.2
-- cert_expires: Feb 14 15:54:13 2027 GMT
+- cert_expires: Jun 11 03:03:35 2027 GMT
   host: greenbook.net
   hsts: false
   https: true
@@ -43,7 +49,7 @@ slug: agworld-domain-security
 source_filename: agworld-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.agworld.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 21:35:07 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: my.agworld.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 29 23:59:59 2027 GMT\n  hsts: null\n- host: greenbook.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 15:54:13 2027 GMT\n  hsts: false\ndomains:\n- domain: agworld.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: greenbook.net\n  dnssec: false\n  caa:\n  - ;; connection timed out; no servers could be reached\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.agworld.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 04:34:07 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: my.agworld.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 29 23:59:59 2027 GMT\n  hsts: null\n- host: greenbook.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 11 03:03:35 2027 GMT\n  hsts: false\ndomains:\n- domain: agworld.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n- domain: greenbook.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/agworld/security/agworld-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -30,7 +30,7 @@ source_yaml_url: https://artifacts.apis.io/atomiccss-dev/security/atomiccss-dev-
 summary_line: TLSv1.3
 tags:
 - CSS
-- utility-first
+- Utility First
 - Framework
 - atomic
 - Open Source

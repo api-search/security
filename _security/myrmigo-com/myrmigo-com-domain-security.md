@@ -60,7 +60,7 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Artificial Intelligence
 - Automation
-- PrivateBeta
+- Private Beta
 - Navigation
 - Platform
 ---

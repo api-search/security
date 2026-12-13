@@ -1,4 +1,35 @@
 ---
+api_specs:
+- filename: a2ainfrastructure-com-audit-api-openapi.yml
+  format: yaml
+  label: A2A Infrastructure Audit API
+  slug: a2ainfrastructure-com-audit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/a2ainfrastructure-com/openapi/a2ainfrastructure-com-audit-api-openapi.yml
+- filename: a2ainfrastructure-com-docs-api-openapi.yml
+  format: yaml
+  label: A2A Infrastructure Docs API
+  slug: a2ainfrastructure-com-docs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/a2ainfrastructure-com/openapi/a2ainfrastructure-com-docs-api-openapi.yml
+- filename: a2ainfrastructure-com-evaluate-api-openapi.yml
+  format: yaml
+  label: A2A Infrastructure Evaluate API
+  slug: a2ainfrastructure-com-evaluate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/a2ainfrastructure-com/openapi/a2ainfrastructure-com-evaluate-api-openapi.yml
+- filename: a2ainfrastructure-com-signup-api-openapi.yml
+  format: yaml
+  label: A2A Infrastructure Signup API
+  slug: a2ainfrastructure-com-signup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/a2ainfrastructure-com/openapi/a2ainfrastructure-com-signup-api-openapi.yml
+- filename: a2ainfrastructure-com-usage-api-openapi.yml
+  format: yaml
+  label: A2A Infrastructure Usage API
+  slug: a2ainfrastructure-com-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/a2ainfrastructure-com/openapi/a2ainfrastructure-com-usage-api-openapi.yml
 certification_count: 5
 certifications:
 - SOC 2

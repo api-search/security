@@ -2,53 +2,59 @@
 anonymous_access: true
 api_key_in: []
 api_specs:
-- filename: mailsenpai-account-api-openapi.yml
-  format: yaml
-  label: SMTP Senpai (MailSenpai) Account API
-  slug: mailsenpai-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-account-api-openapi.yml
 - filename: mailsenpai-log-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Log API
+  label: SMTP Senpai Log API
   slug: mailsenpai-log-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-log-api-openapi.yml
 - filename: mailsenpai-sending-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Sending API
+  label: SMTP Senpai Sending API
   slug: mailsenpai-sending-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-sending-api-openapi.yml
 - filename: mailsenpai-suppression-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Suppression API
+  label: SMTP Senpai Suppression API
   slug: mailsenpai-suppression-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-suppression-api-openapi.yml
 - filename: mailsenpai-webhooks-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Webhooks API
+  label: SMTP Senpai Webhooks API
   slug: mailsenpai-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-webhooks-api-openapi.yml
 - filename: mailsenpai-website-forms-api-openapi.yml
   format: yaml
-  label: SMTP Senpai (MailSenpai) Website forms API
+  label: SMTP Senpai Website forms API
   slug: mailsenpai-website-forms-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-website-forms-api-openapi.yml
+- filename: mailsenpai-account-api-openapi.yml
+  format: yaml
+  label: MailSenpai Account API
+  slug: mailsenpai-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-account-api-openapi.yml
+- filename: mailsenpai-smtp-senpai-api-api-openapi.yml
+  format: yaml
+  label: MailSenpai SMTP Senpai API
+  slug: mailsenpai-smtp-senpai-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-smtp-senpai-api-api-openapi.yml
 auth_types: []
 description: Authentication methods as published by the provider, per surface. The transactional REST API, the SMTP relay, the public diagnostic APIs and the marketing-platform MCP server each authenticate differently.
 kind: authentication
 layout: security
 mechanism_count: 3
 method: searched
-name: SMTP Senpai (MailSenpai) Authentication
+name: MailSenpai Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: SMTP Senpai (MailSenpai) declares 4 security scheme(s) across its OpenAPI definitions.
-provider_name: SMTP Senpai (MailSenpai)
+overview: MailSenpai declares 4 security scheme(s) across its OpenAPI definitions.
+provider_name: MailSenpai
 provider_slug: mailsenpai
 scheme_count: 4
 schemes:
@@ -85,8 +91,8 @@ source_yaml_url: https://artifacts.apis.io/mailsenpai/authentication/mailsenpai-
 summary_line: 4 schemes
 tags:
 - Email Marketing
-- B2B outreach
 - SMTP relay
 - Artificial Intelligence
 - Newsletter platform
+- Transactional Email
 ---

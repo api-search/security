@@ -55,6 +55,6 @@ tags:
 - IBM
 - Jakarta EE
 - Java
-- MicroProfile
+- Micro Profile
 - Microservices
 ---

@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: castoredc-metadata-api-openapi.yml
-  format: yaml
-  label: Castor Metadata API
-  slug: castoredc-metadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/castoredc/openapi/castoredc-metadata-api-openapi.yml
 - filename: castoredc-beta-api-openapi.yml
   format: yaml
   label: Castor Beta API
@@ -272,6 +266,12 @@ api_specs:
   slug: castoredc-visit-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/castoredc/openapi/castoredc-visit-api-openapi.yml
+- filename: castoredc-metadata-api-openapi.yml
+  format: yaml
+  label: Castor Metadata API
+  slug: castoredc-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/castoredc/openapi/castoredc-metadata-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

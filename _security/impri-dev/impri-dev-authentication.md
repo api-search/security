@@ -73,7 +73,7 @@ source_yaml_url: https://artifacts.apis.io/impri-dev/authentication/impri-dev-au
 summary_line: 1 scheme
 tags:
 - Artificial Intelligence
-- Human-in-the-Loop
+- Human-in-the-loop
 - Approval
 - Automation
 - Software-as-a-Service

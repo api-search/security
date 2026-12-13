@@ -32,6 +32,24 @@ api_specs:
   slug: audit-domains-sales-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-sales-api-openapi.yml
+- filename: audit-domains-domains-api-openapi.yml
+  format: yaml
+  label: audit.domains Domains API
+  slug: audit-domains-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-domains-api-openapi.yml
+- filename: audit-domains-expiring-api-openapi.yml
+  format: yaml
+  label: audit.domains Expiring Domains API
+  slug: audit-domains-expiring-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-expiring-api-openapi.yml
+- filename: audit-domains-agent-api-openapi.yml
+  format: yaml
+  label: audit.domains Agent Rail API
+  slug: audit-domains-agent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audit-domains/openapi/audit-domains-agent-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication
@@ -66,4 +84,8 @@ tags:
 - Valuation
 - Analytics
 - Portfolio
+- Domain Appraisal
+- Marketplace
+- Valuation Tools
+- Verifiable Certificates
 ---

@@ -42,7 +42,7 @@ source_yaml: "generated: '2026-11-18'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/moddable-games/security/moddable-games-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC
 tags:
-- BoardGame
+- Board Game
 - Open Source
 - Community
 - CC0

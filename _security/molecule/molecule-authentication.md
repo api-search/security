@@ -66,7 +66,7 @@ source_yaml_url: https://artifacts.apis.io/molecule/authentication/molecule-auth
 summary_line: apiKey/http/custom · 4 schemes
 tags:
 - Company
-- DeSci
+- DE Sci
 - Decentralized Science
 - Blockchain
 - Web3

@@ -55,7 +55,7 @@ source_yaml_url: https://artifacts.apis.io/dagger/security/dagger-domain-securit
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Build Automation
-- BuildKit
+- Build Kit
 - CI/CD
 - Containers
 - DAG

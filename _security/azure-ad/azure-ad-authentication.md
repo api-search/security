@@ -334,7 +334,7 @@ api_specs:
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-admin-peopleadminsettings-api-openapi.yml
 - filename: azure-ad-agreements-agreement-api-openapi.yml
   format: yaml
-  label: Microsoft Entra ID (formerly Azure AD) Agreements.agreement API
+  label: Microsoft Entra ID (formerly Azure AD) Agreements agreement API
   slug: azure-ad-agreements-agreement-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-agreements-agreement-api-openapi.yml
@@ -418,7 +418,7 @@ api_specs:
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-contracts-contract-actions-api-openapi.yml
 - filename: azure-ad-contracts-contract-api-openapi.yml
   format: yaml
-  label: Microsoft Entra ID (formerly Azure AD) Contracts.contract API
+  label: Microsoft Entra ID (formerly Azure AD) Contracts contract API
   slug: azure-ad-contracts-contract-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-contracts-contract-api-openapi.yml
@@ -442,7 +442,7 @@ api_specs:
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-devices-device-actions-api-openapi.yml
 - filename: azure-ad-devices-device-api-openapi.yml
   format: yaml
-  label: Microsoft Entra ID (formerly Azure AD) Devices.device API
+  label: Microsoft Entra ID (formerly Azure AD) Devices device API
   slug: azure-ad-devices-device-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-devices-device-api-openapi.yml
@@ -460,7 +460,7 @@ api_specs:
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-devices-directoryobject-api-openapi.yml
 - filename: azure-ad-devices-extension-api-openapi.yml
   format: yaml
-  label: Microsoft Entra ID (formerly Azure AD) Devices.extension API
+  label: Microsoft Entra ID (formerly Azure AD) Devices extension API
   slug: azure-ad-devices-extension-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-devices-extension-api-openapi.yml
@@ -484,7 +484,7 @@ api_specs:
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-domains-domain-actions-api-openapi.yml
 - filename: azure-ad-domains-domain-api-openapi.yml
   format: yaml
-  label: Microsoft Entra ID (formerly Azure AD) Domains.domain API
+  label: Microsoft Entra ID (formerly Azure AD) Domains domain API
   slug: azure-ad-domains-domain-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-domains-domain-api-openapi.yml
@@ -664,13 +664,13 @@ api_specs:
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-invitations-directoryobject-api-openapi.yml
 - filename: azure-ad-invitations-invitation-api-openapi.yml
   format: yaml
-  label: Microsoft Entra ID (formerly Azure AD) Invitations.invitation API
+  label: Microsoft Entra ID (formerly Azure AD) Invitations invitation API
   slug: azure-ad-invitations-invitation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-invitations-invitation-api-openapi.yml
 - filename: azure-ad-invitations-user-api-openapi.yml
   format: yaml
-  label: Microsoft Entra ID (formerly Azure AD) Invitations.user API
+  label: Microsoft Entra ID (formerly Azure AD) Invitations user API
   slug: azure-ad-invitations-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-invitations-user-api-openapi.yml
@@ -688,7 +688,7 @@ api_specs:
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-organization-certificatebasedauthconfiguration-api-openapi.yml
 - filename: azure-ad-organization-extension-api-openapi.yml
   format: yaml
-  label: Microsoft Entra ID (formerly Azure AD) Organization.extension API
+  label: Microsoft Entra ID (formerly Azure AD) Organization extension API
   slug: azure-ad-organization-extension-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-organization-extension-api-openapi.yml
@@ -700,7 +700,7 @@ api_specs:
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-organization-organization-actions-api-openapi.yml
 - filename: azure-ad-organization-organization-api-openapi.yml
   format: yaml
-  label: Microsoft Entra ID (formerly Azure AD) Organization.organization API
+  label: Microsoft Entra ID (formerly Azure AD) Organization organization API
   slug: azure-ad-organization-organization-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-organization-organization-api-openapi.yml
@@ -724,7 +724,7 @@ api_specs:
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-subscriptions-subscription-actions-api-openapi.yml
 - filename: azure-ad-subscriptions-subscription-api-openapi.yml
   format: yaml
-  label: Microsoft Entra ID (formerly Azure AD) Subscriptions.subscription API
+  label: Microsoft Entra ID (formerly Azure AD) Subscriptions subscription API
   slug: azure-ad-subscriptions-subscription-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ad/openapi/azure-ad-subscriptions-subscription-api-openapi.yml

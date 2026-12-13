@@ -45,7 +45,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Database
 - Analytics
-- gpu-acceleration
+- Gpu Acceleration
 - Real-Time Analytics
 - Vector Search
 - Graph Analytics

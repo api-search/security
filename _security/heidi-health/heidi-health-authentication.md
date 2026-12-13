@@ -63,6 +63,12 @@ api_specs:
   slug: heidi-health-transcription-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/heidi-health/openapi/heidi-health-transcription-api-openapi.yml
+- filename: heidi-health-heidi-api-api-openapi.yml
+  format: yaml
+  label: Heidi Health Heidi API
+  slug: heidi-health-heidi-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/heidi-health/openapi/heidi-health-heidi-api-api-openapi.yml
 auth_types:
 - apiKey
 - http

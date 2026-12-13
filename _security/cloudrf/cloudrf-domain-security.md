@@ -47,17 +47,20 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: cloudrf.com
   spf: true
 hosts:
-- cert_expires: Aug 15 00:38:08 2026 GMT
+- cert_expires: Feb 10 21:52:41 2027 GMT
   host: cloudrf.com
   hsts: true
   hsts_max_age: 31557600
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 30 22:07:12 2026 GMT
+- cert_expires: Jan 17 08:29:17 2027 GMT
   host: api.cloudrf.com
   hsts: false
   https: true
@@ -77,7 +80,7 @@ slug: cloudrf-domain-security
 source_filename: cloudrf-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cloudrf.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 15 00:38:08 2026 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: api.cloudrf.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 22:07:12 2026 GMT\n  hsts: false\n- host: dev.cloudrf.com\n  https: false\ndomains:\n- domain: cloudrf.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cloudrf.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 21:52:41 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: api.cloudrf.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 08:29:17 2027 GMT\n  hsts: false\n- host: dev.cloudrf.com\n  https: false\ndomains:\n- domain: cloudrf.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cloudrf/security/cloudrf-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

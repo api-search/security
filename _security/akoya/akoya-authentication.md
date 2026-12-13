@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: akoya-openapi-generated.yml
+  format: yaml
+  label: Akoya API
+  slug: akoya-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akoya/openapi/_ae-authored/akoya-openapi-generated.yml
 auth_types:
 - oauth2
 description: ''

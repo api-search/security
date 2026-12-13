@@ -40,5 +40,5 @@ tags:
 - Logistics
 - Infrastructure
 - Sustainability
-- Charging as a Service
+- Charging-as-a-Service
 ---

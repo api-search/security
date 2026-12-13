@@ -66,12 +66,6 @@ api_specs:
   slug: mef-event-listeners-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-event-listeners-api-openapi.yml
-- filename: mef-events-subscription-api-openapi.yml
-  format: yaml
-  label: MEF events subscription API
-  slug: mef-events-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mef/openapi/mef-events-subscription-api-openapi.yml
 - filename: mef-eventsubscriptionhub-api-openapi.yml
   format: yaml
   label: MEF Event Subscription Hub API
@@ -126,12 +120,6 @@ api_specs:
   slug: mef-modifytestjob-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-modifytestjob-api-openapi.yml
-- filename: mef-notification-listeners-api-openapi.yml
-  format: yaml
-  label: MEF Notification listeners API
-  slug: mef-notification-listeners-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mef/openapi/mef-notification-listeners-api-openapi.yml
 - filename: mef-performancejob-api-openapi.yml
   format: yaml
   label: MEF Performance Job API
@@ -276,12 +264,6 @@ api_specs:
   slug: mef-topic-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-topic-api-openapi.yml
-- filename: mef-trackingrecord-api-openapi.yml
-  format: yaml
-  label: MEF Tracking Record API
-  slug: mef-trackingrecord-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mef/openapi/mef-trackingrecord-api-openapi.yml
 - filename: mef-troubleticket-operations-api-openapi.yml
   format: yaml
   label: MEF troubleTicket operations API
@@ -294,6 +276,18 @@ api_specs:
   slug: mef-workorder-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-workorder-api-openapi.yml
+- filename: mef-events-subscription-api-openapi.yml
+  format: yaml
+  label: MEF events subscription API
+  slug: mef-events-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mef/openapi/mef-events-subscription-api-openapi.yml
+- filename: mef-notification-listeners-api-openapi.yml
+  format: yaml
+  label: MEF Notification listeners API
+  slug: mef-notification-listeners-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mef/openapi/mef-notification-listeners-api-openapi.yml
 - filename: mef-performance-report-api-openapi.yml
   format: yaml
   label: MEF Performance Report API
@@ -318,6 +312,12 @@ api_specs:
   slug: mef-test-result-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mef/openapi/mef-test-result-api-openapi.yml
+- filename: mef-trackingrecord-api-openapi.yml
+  format: yaml
+  label: MEF Tracking Record API
+  slug: mef-trackingrecord-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mef/openapi/mef-trackingrecord-api-openapi.yml
 - filename: mef-trouble-ticket-api-openapi.yml
   format: yaml
   label: MEF Trouble Ticket API
@@ -329,11 +329,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: mplify.net
   spf: true
 hosts:
-- cert_expires: Sep 14 13:56:46 2026 GMT
+- cert_expires: Jan 30 10:38:39 2027 GMT
   host: www.mplify.net
   hsts: false
   https: true
@@ -351,7 +354,7 @@ slug: mef-domain-security
 source_filename: mef-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.mplify.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 13:56:46 2026 GMT\n  hsts: false\ndomains:\n- domain: mplify.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.mplify.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 10:38:39 2027 GMT\n  hsts: false\ndomains:\n- domain: mplify.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/mef/security/mef-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

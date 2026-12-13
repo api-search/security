@@ -8,6 +8,18 @@ api_specs:
   slug: amber-electric-amber-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amber-electric/openapi/amber-electric-amber-api-openapi.yml
+- filename: amber-electric-sites-api-openapi.yml
+  format: yaml
+  label: Amber Electric Sites API
+  slug: amber-electric-sites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amber-electric/openapi/amber-electric-sites-api-openapi.yml
+- filename: amber-electric-state-api-openapi.yml
+  format: yaml
+  label: Amber Electric State API
+  slug: amber-electric-state-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amber-electric/openapi/amber-electric-state-api-openapi.yml
 auth_types:
 - http
 - openIdConnect

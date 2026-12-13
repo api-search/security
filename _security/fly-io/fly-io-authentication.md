@@ -81,6 +81,12 @@ api_specs:
   slug: fly-io-tls-certificates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fly-io/openapi/fly-io-tls-certificates-api-openapi.yml
+- filename: fly-io-mpp-api-openapi.yml
+  format: yaml
+  label: Fly Io Mpp API
+  slug: fly-io-mpp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fly-io/openapi/fly-io-mpp-api-openapi.yml
 auth_types:
 - apiKey
 - http

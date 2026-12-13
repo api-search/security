@@ -184,6 +184,6 @@ summary_line: http · 1 scheme
 tags:
 - Email
 - Hosting
-- CustomDomain
+- Custom-Domain
 - MCP
 ---

@@ -121,10 +121,10 @@ certifications:
 description: ''
 kind: trust-center
 layout: security
-name: Nacelle Trust Center
+name: Nacelle Delta Trust Center
 name_suffix: Trust Center
-overview: Nacelle maintains a public trust center documenting SOC 2 and GDPR compliance.
-provider_name: Nacelle
+overview: Nacelle Delta maintains a public trust center documenting SOC 2 and GDPR compliance.
+provider_name: Nacelle Delta
 provider_slug: nacelle
 slug: nacelle-trust-center
 source_filename: nacelle-trust-center.yml

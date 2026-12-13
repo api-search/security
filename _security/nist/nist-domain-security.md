@@ -23,23 +23,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: true
   domain: nist.gov
   spf: true
 hosts:
-- cert_expires: Sep 30 12:26:14 2026 GMT
+- cert_expires: Jan 20 08:12:29 2027 GMT
+  host: www.nist.gov
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jan 26 11:24:38 2027 GMT
   host: nvd.nist.gov
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  6 14:16:22 2026 GMT
-  host: services.nvd.nist.gov
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep 20 12:36:06 2026 GMT
+- cert_expires: Jan 16 12:23:45 2027 GMT
   host: webbook.nist.gov
   hsts: true
   hsts_max_age: 63072000
@@ -58,7 +61,7 @@ slug: nist-domain-security
 source_filename: nist-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: nvd.nist.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 12:26:14 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: services.nvd.nist.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 14:16:22 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: webbook.nist.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 12:36:06 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: nist.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.nist.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 08:12:29 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: nvd.nist.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 11:24:38 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: webbook.nist.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 12:23:45 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: nist.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/nist/security/nist-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

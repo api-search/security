@@ -174,6 +174,12 @@ api_specs:
   slug: microsoft-azure-express-route-expressroute-circuits-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-express-route/openapi/microsoft-azure-express-route-expressroute-circuits-api-openapi.yml
+- filename: microsoft-azure-express-route-operations-api-openapi.yml
+  format: yaml
+  label: Azure ExpressRoute Operations API
+  slug: microsoft-azure-express-route-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-express-route/openapi/microsoft-azure-express-route-operations-api-openapi.yml
 certification_count: 1
 certifications:
 - GDPR
@@ -193,7 +199,7 @@ source_yaml: "generated: '2026-11-05'\nmethod: searched\nprobe: true\nsource: ht
 source_yaml_url: https://artifacts.apis.io/microsoft-azure-express-route/security/microsoft-azure-express-route-trust-center.yml
 summary_line: GDPR
 tags:
-- ExpressRoute
+- Express Route
 - Hybrid Network
 - Private Connectivity
 - WAN

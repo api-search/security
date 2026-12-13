@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: live-nation-openapi-generated.yml
-  format: yaml
-  label: Live Nation API
-  slug: live-nation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/live-nation/openapi/_ae-authored/live-nation-openapi-generated.yml
 - filename: live-nation-bookings-api-openapi.yml
   format: yaml
   label: Live Nation Bookings API

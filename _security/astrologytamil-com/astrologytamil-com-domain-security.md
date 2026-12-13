@@ -32,6 +32,6 @@ tags:
 - Astrology
 - Tamil
 - Horoscope
-- BirthChart
+- Birth Chart
 - Compatibility
 ---

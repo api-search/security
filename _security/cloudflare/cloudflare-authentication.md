@@ -849,24 +849,12 @@ api_specs:
   slug: cloudflare-argo-analytics-for-zone-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-argo-analytics-for-zone-api-openapi.yml
-- filename: cloudflare-argo-smart-routing-api-openapi.yml
-  format: yaml
-  label: Cloudflare Argo Smart Routing API
-  slug: cloudflare-argo-smart-routing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-argo-smart-routing-api-openapi.yml
 - filename: cloudflare-art-analytics-api-openapi.yml
   format: yaml
   label: Cloudflare ART Analytics API
   slug: cloudflare-art-analytics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-art-analytics-api-openapi.yml
-- filename: cloudflare-artifacts-api-openapi.yml
-  format: yaml
-  label: Cloudflare Artifacts API
-  slug: cloudflare-artifacts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-artifacts-api-openapi.yml
 - filename: cloudflare-asn-intelligence-api-openapi.yml
   format: yaml
   label: Cloudflare ASN Intelligence API
@@ -2943,12 +2931,6 @@ api_specs:
   slug: cloudflare-secondary-dns-tsig-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-secondary-dns-tsig-api-openapi.yml
-- filename: cloudflare-secrets-store-api-openapi.yml
-  format: yaml
-  label: Cloudflare Secrets Store API
-  slug: cloudflare-secrets-store-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-secrets-store-api-openapi.yml
 - filename: cloudflare-security-center-audit-log-api-openapi.yml
   format: yaml
   label: Cloudflare Security Center Audit Log API
@@ -3357,12 +3339,6 @@ api_specs:
   slug: cloudflare-waf-rules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-waf-rules-api-openapi.yml
-- filename: cloudflare-waiting-room-api-openapi.yml
-  format: yaml
-  label: Cloudflare Waiting Room API
-  slug: cloudflare-waiting-room-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-waiting-room-api-openapi.yml
 - filename: cloudflare-warp-change-events-api-openapi.yml
   format: yaml
   label: Cloudflare WARP Change Events API
@@ -3375,12 +3351,6 @@ api_specs:
   slug: cloudflare-warp-teams-device-api-other-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-warp-teams-device-api-other-api-openapi.yml
-- filename: cloudflare-web-analytics-api-openapi.yml
-  format: yaml
-  label: Cloudflare Web Analytics API
-  slug: cloudflare-web-analytics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-web-analytics-api-openapi.yml
 - filename: cloudflare-web3-hostname-api-openapi.yml
   format: yaml
   label: Cloudflare Web3 Hostname API
@@ -3459,12 +3429,6 @@ api_specs:
   slug: cloudflare-workers-ai-finetune-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-workers-ai-finetune-api-openapi.yml
-- filename: cloudflare-workers-for-platforms-api-openapi.yml
-  format: yaml
-  label: Cloudflare Workers for Platforms API
-  slug: cloudflare-workers-for-platforms-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-workers-for-platforms-api-openapi.yml
 - filename: cloudflare-workers-k2-other-api-openapi.yml
   format: yaml
   label: Cloudflare Workers K2 Other API
@@ -3489,18 +3453,6 @@ api_specs:
   slug: cloudflare-workers-smart-placement-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-workers-smart-placement-api-openapi.yml
-- filename: cloudflare-workflows-api-openapi.yml
-  format: yaml
-  label: Cloudflare Workflows API
-  slug: cloudflare-workflows-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-workflows-api-openapi.yml
-- filename: cloudflare-zaraz-api-openapi.yml
-  format: yaml
-  label: Cloudflare Zaraz API
-  slug: cloudflare-zaraz-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-zaraz-api-openapi.yml
 - filename: cloudflare-zero-trust-accounts-api-openapi.yml
   format: yaml
   label: Cloudflare Zero Trust accounts API
@@ -3771,6 +3723,18 @@ api_specs:
   slug: cloudflare-organization-members-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-organization-members-api-openapi.yml
+- filename: cloudflare-ai-gateway-gateways-api-openapi.yml
+  format: yaml
+  label: Cloudflare AI Gateway Gateways API
+  slug: cloudflare-ai-gateway-gateways-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-ai-gateway-gateways-api-openapi.yml
+- filename: cloudflare-ai-gateway-logs-api-openapi.yml
+  format: yaml
+  label: Cloudflare AI Gateway Logs API
+  slug: cloudflare-ai-gateway-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudflare/openapi/cloudflare-ai-gateway-logs-api-openapi.yml
 auth_types:
 - apiKey
 - http
@@ -3856,4 +3820,9 @@ tags:
 - Web Performance
 - Cloudflare
 - A2A
+- LLM
+- Observability
+- Caching
+- Rate Limiting
+- Workers AI
 ---

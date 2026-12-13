@@ -300,35 +300,115 @@ api_specs:
   slug: conduit-zircuit-mainnet-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/conduit/openapi/conduit-zircuit-mainnet-api-openapi.yml
+- filename: conduit-base-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Base Mainnet API
+  slug: conduit-base-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-base-mainnet-api-openapi.yml
+- filename: conduit-base-sepolia-api-openapi.yml
+  format: yaml
+  label: Conduit Base Sepolia API
+  slug: conduit-base-sepolia-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-base-sepolia-api-openapi.yml
+- filename: conduit-dia-testnet-ywxw5ybu5j-api-openapi.yml
+  format: yaml
+  label: Conduit Dia Testnet Ywxw5ybu5j API
+  slug: conduit-dia-testnet-ywxw5ybu5j-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-dia-testnet-ywxw5ybu5j-api-openapi.yml
+- filename: conduit-elysium-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Elysium Mainnet API
+  slug: conduit-elysium-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-elysium-mainnet-api-openapi.yml
+- filename: conduit-ethereum-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Ethereum Mainnet API
+  slug: conduit-ethereum-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-ethereum-mainnet-api-openapi.yml
+- filename: conduit-ethereum-sepolia-api-openapi.yml
+  format: yaml
+  label: Conduit Ethereum Sepolia API
+  slug: conduit-ethereum-sepolia-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-ethereum-sepolia-api-openapi.yml
+- filename: conduit-gensyn-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Gensyn Mainnet API
+  slug: conduit-gensyn-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-gensyn-mainnet-api-openapi.yml
+- filename: conduit-json-rpc-reference-api-openapi.yml
+  format: yaml
+  label: Conduit JSON RPC Reference API
+  slug: conduit-json-rpc-reference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-json-rpc-reference-api-openapi.yml
+- filename: conduit-robinhood-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Robinhood Mainnet API
+  slug: conduit-robinhood-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-robinhood-mainnet-api-openapi.yml
+- filename: conduit-robinhood-testnet-api-openapi.yml
+  format: yaml
+  label: Conduit Robinhood Testnet API
+  slug: conduit-robinhood-testnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-robinhood-testnet-api-openapi.yml
+- filename: conduit-aevo-mainnet-prod-0-api-openapi.yml
+  format: yaml
+  label: Conduit Aevo Mainnet Prod 0 API
+  slug: conduit-aevo-mainnet-prod-0-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-aevo-mainnet-prod-0-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: conduit.xyz
   spf: true
 hosts:
-- cert_expires: Sep  6 00:16:30 2026 GMT
+- cert_expires: Mar  4 23:03:48 2027 GMT
   host: conduit.xyz
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: Jan 25 22:14:36 2027 GMT
+  host: docs.conduit.xyz
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb 10 06:04:19 2027 GMT
+  host: mpp.conduit.xyz
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Conduit Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Conduit, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Conduit, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Conduit
 provider_slug: conduit
 slug: conduit-domain-security
 source_filename: conduit-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: conduit.xyz\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 00:16:30 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: conduit.xyz\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: conduit.xyz\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 23:03:48 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.conduit.xyz\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 22:14:36 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: mpp.conduit.xyz\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 06:04:19 2027 GMT\n  hsts: null\ndomains:\n- domain: conduit.xyz\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/conduit/security/conduit-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

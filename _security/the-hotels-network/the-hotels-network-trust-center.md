@@ -19,7 +19,7 @@ source_yaml: "generated: '2026-11-16'\nmethod: searched\nprobe: true\nsource: ht
 source_yaml_url: https://artifacts.apis.io/the-hotels-network/security/the-hotels-network-trust-center.yml
 summary_line: SOC 2, GDPR
 tags:
-- HotelTech
+- Hotel Tech
 - Artificial Intelligence
 - Direct Booking
 - Hospitality

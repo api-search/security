@@ -46,7 +46,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Artificial Intelligence
 - Knowledge Base
-- BusinessTools
+- Business Tools
 - Collaboration
 - Software-as-a-Service
 ---

@@ -24,6 +24,18 @@ api_specs:
   slug: lancedb-transaction-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lancedb/openapi/lancedb-transaction-api-openapi.yml
+- filename: lancedb-data-api-openapi.yml
+  format: yaml
+  label: LanceDB Data API
+  slug: lancedb-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lancedb/openapi/lancedb-data-api-openapi.yml
+- filename: lancedb-tables-api-openapi.yml
+  format: yaml
+  label: LanceDB Tables API
+  slug: lancedb-tables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lancedb/openapi/lancedb-tables-api-openapi.yml
 certification_count: 3
 certifications:
 - SOC 2
@@ -41,7 +53,7 @@ slug: lancedb-trust-center
 source_filename: lancedb-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://trust.lancedb.com/\nurl: https://trust.lancedb.com/\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://trust.lancedb.com/\n  keywords:\n  - soc 2\n  - hipaa\n  - trust center\n  - compliance certification\n  - gdpr\n"
+source_yaml: "generated: '2026-12-10'\nmethod: searched\nprobe: true\nsource: https://trust.lancedb.com/\nurl: https://trust.lancedb.com/\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://trust.lancedb.com/\n  keywords:\n  - soc 2\n  - hipaa\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/lancedb/security/lancedb-trust-center.yml
 summary_line: SOC 2, HIPAA, GDPR
 tags:

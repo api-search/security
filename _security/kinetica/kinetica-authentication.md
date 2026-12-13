@@ -86,7 +86,7 @@ summary_line: http/oauth2 · 4 schemes
 tags:
 - Database
 - Analytics
-- gpu-acceleration
+- Gpu Acceleration
 - Real-Time Analytics
 - Vector Search
 - Graph Analytics

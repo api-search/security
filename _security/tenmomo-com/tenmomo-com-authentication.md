@@ -45,16 +45,19 @@ schemes:
   name: bearerAuth
   scheme: bearer
   sources:
-  - openapi/tenmomo-com-openapi.json
+  - openapi/tenmomo-com-openapi.yml
   type: http
 slug: tenmomo-com-authentication
 source_filename: tenmomo-com-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-11-26'\nmethod: derived\nsource: openapi/tenmomo-com-openapi.json\nsummary:\n  types:\n  - http\nschemes:\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  description: Tenmomo API key (sk-tm-...). Get one at https://tenmomo.com/dashboard#ai-credits\n  sources:\n  - openapi/tenmomo-com-openapi.json\n"
+source_yaml: "generated: '2026-11-27'\nmethod: derived\nsource: openapi/tenmomo-com-openapi.yml\nsummary:\n  types:\n  - http\nschemes:\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  description: Tenmomo API key (sk-tm-...). Get one at https://tenmomo.com/dashboard#ai-credits\n  sources:\n  - openapi/tenmomo-com-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/tenmomo-com/authentication/tenmomo-com-authentication.yml
 summary_line: http · 1 scheme
 tags:
-- Coupon Codes
 - Cashback
+- Coupons
+- Shopping
+- Deals
+- E-Commerce
 ---

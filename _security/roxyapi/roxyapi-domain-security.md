@@ -159,7 +159,7 @@ tags:
 - Human Design
 - Forecast
 - Biorhythm
-- I-Ching
+- iching
 - Crystals
 - Dreams
 - Angel Numbers
@@ -172,7 +172,7 @@ tags:
 - Wellness
 - MCP Server
 - OpenAPI
-- Llms.txt
+- llms.txt
 - Agent-Native
 - A2A
 ---

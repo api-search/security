@@ -50,6 +50,12 @@ api_specs:
   slug: narrareach-com-stats-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/narrareach-com/openapi/narrareach-com-stats-api-openapi.yml
+- filename: narrareach-com-saved-posts-api-openapi.yml
+  format: yaml
+  label: Narrareach Saved Posts API
+  slug: narrareach-com-saved-posts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/narrareach-com/openapi/narrareach-com-saved-posts-api-openapi.yml
 - filename: narrareach-com-topics-api-openapi.yml
   format: yaml
   label: Narrareach Topics API

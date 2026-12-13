@@ -5,7 +5,7 @@ api_specs:
   label: ChartMogul Webhooks
   slug: webhooks
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/chartmogul/openapi/chartmogul-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/chartmogul/refs/heads/main/openapi/chartmogul-asyncapi.yml
 - filename: chartmogul-account-api-openapi.yml
   format: yaml
   label: ChartMogul Account API

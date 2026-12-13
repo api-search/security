@@ -35,9 +35,9 @@ source_yaml_url: https://artifacts.apis.io/talktoaleksandra-com/security/talktoa
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Psychology
-- OnlineConsultation
+- Online Consultation
 - Russian
 - Netherlands
-- MentalHealth
+- Mental Health
 - Company
 ---

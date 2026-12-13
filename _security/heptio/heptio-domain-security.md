@@ -4,6 +4,9 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: heptio.com
   spf: true
@@ -23,7 +26,7 @@ slug: heptio-domain-security
 source_filename: heptio-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.heptio.com\n  https: false\ndomains:\n- domain: heptio.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.heptio.com\n  https: false\ndomains:\n- domain: heptio.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/heptio/security/heptio-domain-security.yml
 summary_line: DMARC
 tags:

@@ -116,7 +116,7 @@ summary_line: 1 scheme
 tags:
 - Citations
 - Bibliography
-- WritingTool
+- Writing Tool
 - Academic
 - Productivity
 ---

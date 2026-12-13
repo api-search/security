@@ -107,22 +107,25 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: chartmetric.com
   spf: true
 hosts:
-- cert_expires: Oct  5 21:43:16 2026 GMT
+- cert_expires: Feb  6 06:53:03 2027 GMT
   host: www.chartmetric.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  3 15:59:42 2026 GMT
+- cert_expires: Feb 13 22:10:15 2027 GMT
   host: apidocs.chartmetric.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 10 23:59:59 2026 GMT
+- cert_expires: Mar 12 23:59:59 2027 GMT
   host: api.chartmetric.com
   hsts: false
   https: true
@@ -140,7 +143,7 @@ slug: chartmetric-domain-security
 source_filename: chartmetric-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.chartmetric.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  5 21:43:16 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: apidocs.chartmetric.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 15:59:42 2026 GMT\n  hsts: false\n- host: api.chartmetric.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 10 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: chartmetric.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.chartmetric.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 06:53:03 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: apidocs.chartmetric.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 22:10:15 2027 GMT\n  hsts: false\n- host: api.chartmetric.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: chartmetric.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/chartmetric/security/chartmetric-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

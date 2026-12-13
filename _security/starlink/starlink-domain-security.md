@@ -81,34 +81,40 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "letsencrypt.org"
   - 0 issue "globalsign.com"
   - 0 issue "digicert.com"
+  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: starlink.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: readme.io
   spf: true
 hosts:
-- cert_expires: Oct  1 11:38:18 2026 GMT
+- cert_expires: Jan 29 14:21:18 2027 GMT
   host: www.starlink.com
   hsts: true
   hsts_max_age: 31557600
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  9 13:12:37 2026 GMT
+- cert_expires: Feb  4 18:12:49 2027 GMT
   host: starlink.readme.io
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  1 11:38:18 2026 GMT
+- cert_expires: Jan 29 14:21:18 2027 GMT
   host: starlink.com
   hsts: true
   hsts_max_age: 31557600
@@ -127,7 +133,7 @@ slug: starlink-domain-security
 source_filename: starlink-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.starlink.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  1 11:38:18 2026 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: starlink.readme.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 13:12:37 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: starlink.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  1 11:38:18 2026 GMT\n  hsts: true\n  hsts_max_age: 31557600\ndomains:\n- domain: starlink.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: readme.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.starlink.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 14:21:18 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: starlink.readme.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 18:12:49 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: starlink.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 14:21:18 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\ndomains:\n- domain: starlink.com\n  dnssec: false\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n- domain: readme.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/starlink/security/starlink-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

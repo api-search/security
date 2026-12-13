@@ -33,6 +33,6 @@ tags:
 - Advertising
 - Influencer Marketing
 - Telegram
-- BloggerAds
+- Blogger Ads
 - Russian
 ---

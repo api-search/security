@@ -53,6 +53,9 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: riotgames.com
   spf: true
@@ -63,13 +66,13 @@ hosts:
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.2
-- cert_expires: Nov 21 05:49:40 2026 GMT
+- cert_expires: Jun  5 20:18:00 2027 GMT
   host: developer.riotgames.com
   hsts: false
   https: true
   tls_version: TLSv1.2
-- cert_expires: Nov 21 05:54:17 2026 GMT
-  host: na1.api.riotgames.com
+- cert_expires: Jun  5 18:40:49 2027 GMT
+  host: na.api.riotgames.com
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -86,7 +89,7 @@ slug: riot-games-domain-security
 source_filename: riot-games-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.riotgames.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan  2 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.riotgames.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 21 05:49:40 2026 GMT\n  hsts: false\n- host: na1.api.riotgames.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 21 05:54:17 2026 GMT\n  hsts: null\ndomains:\n- domain: riotgames.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.riotgames.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan  2 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.riotgames.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jun  5 20:18:00 2027 GMT\n  hsts: false\n- host: na.api.riotgames.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  5 18:40:49 2027 GMT\n  hsts: null\ndomains:\n- domain: riotgames.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/riot-games/security/riot-games-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:

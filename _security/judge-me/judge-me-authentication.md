@@ -1,7 +1,6 @@
 ---
 anonymous_access: false
-api_key_in:
-- query
+api_key_in: []
 api_specs:
 - filename: judge-me-products-api-openapi.yml
   format: yaml
@@ -27,42 +26,80 @@ api_specs:
   slug: judge-me-widgets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/judge-me/openapi/judge-me-widgets-api-openapi.yml
-auth_types:
-- apiKey
+- filename: judge-me-main-widgets-api-openapi.yml
+  format: yaml
+  label: Judge.me Main Widgets API
+  slug: judge-me-main-widgets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-main-widgets-api-openapi.yml
+- filename: judge-me-other-widgets-api-openapi.yml
+  format: yaml
+  label: Judge.me Other Widgets API
+  slug: judge-me-other-widgets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-other-widgets-api-openapi.yml
+- filename: judge-me-private-replies-api-openapi.yml
+  format: yaml
+  label: Judge.me Private Replies API
+  slug: judge-me-private-replies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-private-replies-api-openapi.yml
+- filename: judge-me-replies-api-openapi.yml
+  format: yaml
+  label: Judge.me Replies API
+  slug: judge-me-replies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-replies-api-openapi.yml
+- filename: judge-me-reviewers-api-openapi.yml
+  format: yaml
+  label: Judge.me Reviewers API
+  slug: judge-me-reviewers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-reviewers-api-openapi.yml
+- filename: judge-me-settings-api-openapi.yml
+  format: yaml
+  label: Judge.me Settings API
+  slug: judge-me-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-settings-api-openapi.yml
+- filename: judge-me-shops-api-openapi.yml
+  format: yaml
+  label: Judge.me Shops API
+  slug: judge-me-shops-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-shops-api-openapi.yml
+- filename: judge-me-webhooks-api-openapi.yml
+  format: yaml
+  label: Judge.me Webhooks API
+  slug: judge-me-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/judge-me/openapi/judge-me-webhooks-api-openapi.yml
+auth_types: []
 description: ''
 kind: authentication
 layout: security
-mechanism_count: 2
-method: derived
+mechanism_count: 1
+method: searched
 name: Judge.me Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Judge.me secures its APIs with apiKey across 2 declared security schemes, as derived from its OpenAPI definitions.
+overview: Judge.me declares 1 security scheme(s) across its OpenAPI definitions.
 provider_name: Judge.me
 provider_slug: judge-me
-scheme_count: 2
+scheme_count: 1
 schemes:
-- description: Public or private Judge.me API token passed as a query parameter.
-  in: query
-  name: apiToken
-  parameter: api_token
-  sources:
-  - openapi/judge-me-openapi.yml
-  type: apiKey
-- description: The store's myshopify.com domain passed as a query parameter.
-  in: query
-  name: shopDomain
-  parameter: shop_domain
-  sources:
-  - openapi/judge-me-openapi.yml
-  type: apiKey
+- authorizationUrl: https://app.judge.me/oauth/authorize
+  flow: authorizationCode
+  scopes: {}
+  tokenUrl: https://judge.me/oauth/token
+  type: oauth2
 slug: judge-me-authentication
 source_filename: judge-me-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/judge-me-openapi.yml\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - query\nschemes:\n- name: apiToken\n  type: apiKey\n  in: query\n  parameter: api_token\n  description: Public or private Judge.me API token passed as a query parameter.\n  sources:\n  - openapi/judge-me-openapi.yml\n- name: shopDomain\n  type: apiKey\n  in: query\n  parameter: shop_domain\n  description: The store's myshopify.com domain passed as a query parameter.\n  sources:\n  - openapi/judge-me-openapi.yml\n"
+source_yaml: "generated: '2026-12-10'\nmethod: searched\nsource: https://judge.me/help/en/articles/8283047-setting-up-oauth\nschemes:\n  - type: oauth2\n    flow: authorizationCode\n    authorizationUrl: https://app.judge.me/oauth/authorize\n    tokenUrl: https://judge.me/oauth/token\n    scopes: {}\n"
 source_yaml_url: https://artifacts.apis.io/judge-me/authentication/judge-me-authentication.yml
-summary_line: apiKey · 2 schemes
+summary_line: 1 scheme
 tags:
 - Reviews
 - E-Commerce

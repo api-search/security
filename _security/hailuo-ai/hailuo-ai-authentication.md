@@ -39,11 +39,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Hailuo AI / MiniMax Authentication
+name: MiniMax AI Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Hailuo AI / MiniMax secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: Hailuo AI / MiniMax
+overview: MiniMax AI secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: MiniMax AI
 provider_slug: hailuo-ai
 scheme_count: 1
 schemes:

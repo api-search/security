@@ -738,12 +738,6 @@ api_specs:
   slug: docusign-favoritetemplates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docusign/openapi/docusign-favoritetemplates-api-openapi.yml
-- filename: docusign-notary-api-openapi.yml
-  format: yaml
-  label: Docusign Notary API
-  slug: docusign-notary-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/docusign/openapi/docusign-notary-api-openapi.yml
 - filename: docusign-notaryjurisdiction-api-openapi.yml
   format: yaml
   label: Docusign Notary Jurisdiction API
@@ -762,6 +756,36 @@ api_specs:
   slug: docusign-tabsblob-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docusign/openapi/docusign-tabsblob-api-openapi.yml
+- filename: docusign-billing-api-openapi.yml
+  format: yaml
+  label: Docusign Billing API
+  slug: docusign-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docusign/openapi/docusign-billing-api-openapi.yml
+- filename: docusign-connect-api-openapi.yml
+  format: yaml
+  label: Docusign Connect API
+  slug: docusign-connect-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docusign/openapi/docusign-connect-api-openapi.yml
+- filename: docusign-diagnostics-api-openapi.yml
+  format: yaml
+  label: Docusign Diagnostics API
+  slug: docusign-diagnostics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docusign/openapi/docusign-diagnostics-api-openapi.yml
+- filename: docusign-trustserviceproviders-api-openapi.yml
+  format: yaml
+  label: Docusign Trust Service Providers API
+  slug: docusign-trustserviceproviders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docusign/openapi/docusign-trustserviceproviders-api-openapi.yml
+- filename: docusign-uncategorized-api-openapi.yml
+  format: yaml
+  label: Docusign Uncategorized API
+  slug: docusign-uncategorized-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docusign/openapi/docusign-uncategorized-api-openapi.yml
 - filename: docusign-billing-plans-api-openapi.yml
   format: yaml
   label: Docusign Billing Plans API
@@ -863,22 +887,34 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: docusign.com
   spf: true
 - caa:
-  - 0 issue "digicert.com"
   - 0 iodef "mailto:traffic@docusign.com"
+  - 0 issue "digicert.com"
   - 0 issue "letsencrypt.org"
-  - 0 issue "amazon.com"
   - 0 issue "globalsign.com"
+  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: docusign.net
   spf: true
 hosts:
-- cert_expires: Oct  6 23:59:59 2026 GMT
+- cert_expires: Jan 24 23:59:59 2027 GMT
+  host: www.docusign.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb  2 22:17:02 2027 GMT
   host: developers.docusign.com
   hsts: true
   hsts_max_age: 63072000
@@ -890,25 +926,21 @@ hosts:
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Feb 23 23:59:59 2027 GMT
-  host: api-d.docusign.net
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Docusign Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Docusign, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Docusign, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Docusign
 provider_slug: docusign
 slug: docusign-domain-security
 source_filename: docusign-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developers.docusign.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: demo.docusign.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  4 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api-d.docusign.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: docusign.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: docusign.net\n  dnssec: true\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 iodef \"mailto:traffic@docusign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"globalsign.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.docusign.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.docusign.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 22:17:02 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: demo.docusign.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  4 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: docusign.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: docusign.net\n  dnssec: true\n  caa:\n  - 0 iodef \"mailto:traffic@docusign.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy:\
+  \ reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/docusign/security/docusign-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

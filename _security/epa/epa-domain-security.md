@@ -186,6 +186,12 @@ api_specs:
   slug: epa-detailed-facility-report-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/epa/openapi/epa-detailed-facility-report-api-openapi.yml
+- filename: epa-echo-clean-water-act-api-openapi.yml
+  format: yaml
+  label: EPA ECHO Clean Water Act (CWA) Wastewater Facility Search API
+  slug: epa-echo-clean-water-act-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/epa/openapi/epa-echo-clean-water-act-api-openapi.yml
 - filename: epa-effluent-charts-api-openapi.yml
   format: yaml
   label: EPA — U.S. Environmental Protection Agency Effluent Charts API
@@ -767,6 +773,9 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: true
   domain: epa.gov
   spf: true
@@ -801,7 +810,7 @@ slug: epa-domain-security
 source_filename: epa-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.epa.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 24 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: frsqueryprd-api.epa.gov\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 18 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: data.epa.gov\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr 24 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: epa.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.epa.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 24 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: frsqueryprd-api.epa.gov\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 18 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: data.epa.gov\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr 24 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: epa.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/epa/security/epa-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

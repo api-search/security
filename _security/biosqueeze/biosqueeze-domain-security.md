@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/biosqueeze/security/biosqueeze-domain
 summary_line: TLSv1.3 · DMARC
 tags:
 - Biomineralization
-- SubsurfaceEngineering
+- Subsurface Engineering
 - Energy
 - Defense
 - Mining

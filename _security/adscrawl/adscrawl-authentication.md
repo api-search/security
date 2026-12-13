@@ -57,7 +57,7 @@ summary_line: 2 schemes
 tags:
 - Company
 - Browser Automation
-- WebDataExtraction
+- Web Data Extraction
 - Playwright
 - Puppeteer
 - Chrome DevTools Protocol

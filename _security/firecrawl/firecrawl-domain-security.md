@@ -60,28 +60,85 @@ api_specs:
   slug: firecrawl-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/firecrawl/openapi/firecrawl-search-api-openapi.yml
+- filename: firecrawl-developer-api-openapi.yml
+  format: yaml
+  label: Firecrawl Developer API
+  slug: firecrawl-developer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/firecrawl/openapi/firecrawl-developer-api-openapi.yml
+- filename: firecrawl-feedback-api-openapi.yml
+  format: yaml
+  label: Firecrawl Feedback API
+  slug: firecrawl-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/firecrawl/openapi/firecrawl-feedback-api-openapi.yml
+- filename: firecrawl-government-api-openapi.yml
+  format: yaml
+  label: Firecrawl Government API
+  slug: firecrawl-government-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/firecrawl/openapi/firecrawl-government-api-openapi.yml
+- filename: firecrawl-interact-api-openapi.yml
+  format: yaml
+  label: Firecrawl Interact API
+  slug: firecrawl-interact-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/firecrawl/openapi/firecrawl-interact-api-openapi.yml
+- filename: firecrawl-llms-txt-api-openapi.yml
+  format: yaml
+  label: Firecrawl LLMs.txt API
+  slug: firecrawl-llms-txt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/firecrawl/openapi/firecrawl-llms-txt-api-openapi.yml
+- filename: firecrawl-monitoring-api-openapi.yml
+  format: yaml
+  label: Firecrawl Monitoring API
+  slug: firecrawl-monitoring-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/firecrawl/openapi/firecrawl-monitoring-api-openapi.yml
+- filename: firecrawl-research-api-openapi.yml
+  format: yaml
+  label: Firecrawl Research API
+  slug: firecrawl-research-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/firecrawl/openapi/firecrawl-research-api-openapi.yml
+- filename: firecrawl-support-api-openapi.yml
+  format: yaml
+  label: Firecrawl Support API
+  slug: firecrawl-support-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/firecrawl/openapi/firecrawl-support-api-openapi.yml
+- filename: firecrawl-threat-protection-api-openapi.yml
+  format: yaml
+  label: Firecrawl Threat Protection API
+  slug: firecrawl-threat-protection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/firecrawl/openapi/firecrawl-threat-protection-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: firecrawl.dev
   spf: true
 hosts:
-- cert_expires: Sep 26 07:15:35 2026 GMT
+- cert_expires: Jan 30 02:24:24 2027 GMT
   host: www.firecrawl.dev
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 18 15:35:03 2026 GMT
+- cert_expires: Jan 14 15:15:34 2027 GMT
   host: docs.firecrawl.dev
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 18 16:26:41 2026 GMT
+- cert_expires: Feb 14 13:32:17 2027 GMT
   host: api.firecrawl.dev
   hsts: false
   https: true
@@ -99,7 +156,7 @@ slug: firecrawl-domain-security
 source_filename: firecrawl-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.firecrawl.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 07:15:35 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.firecrawl.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 15:35:03 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.firecrawl.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 18 16:26:41 2026 GMT\n  hsts: false\ndomains:\n- domain: firecrawl.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.firecrawl.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 02:24:24 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.firecrawl.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 15:15:34 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.firecrawl.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 13:32:17 2027 GMT\n  hsts: false\ndomains:\n- domain: firecrawl.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/firecrawl/security/firecrawl-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -44,7 +44,7 @@ summary_line: 2 schemes
 tags:
 - Tokenized Stocks
 - Crypto Trading
-- Self‑custody
+- Self-Custody
 - API Access
 - Institutional Gateway
 - On‑chain Liquidity

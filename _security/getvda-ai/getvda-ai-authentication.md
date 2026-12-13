@@ -301,5 +301,5 @@ tags:
 - MCP
 - x402
 - EU AI Act
-- Human-in-the-Loop
+- Human-in-the-loop
 ---

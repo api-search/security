@@ -58,8 +58,8 @@ source_yaml_url: https://artifacts.apis.io/mystars-faas-fulfilment-api/authentic
 summary_line: apiKey · 1 scheme
 tags:
 - Telegram
-- telegram-stars
-- telegram-premium
+- Telegram Stars
+- Telegram Premium
 - Payments
 - Cryptocurrency
 - TON
@@ -68,6 +68,6 @@ tags:
 - Fintech
 - Fulfilment
 - Digital Goods
-- Non-Custodial
+- Non-custodial
 - NoKYC
 ---

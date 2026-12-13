@@ -171,6 +171,6 @@ summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Artificial Intelligence
 - Open Data
-- WebScanning
+- Web Scanning
 - Indexing
 ---

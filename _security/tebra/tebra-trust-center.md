@@ -158,6 +158,6 @@ tags:
 - Medical Billing
 - Patient Engagement
 - Kareo
-- PatientPop
+- Patient Pop
 trust_url: https://www.tebra.com/security
 ---

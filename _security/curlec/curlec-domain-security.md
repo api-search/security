@@ -185,23 +185,29 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: curlec.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: razorpay.com
   spf: true
 hosts:
-- cert_expires: Sep 17 23:59:59 2026 GMT
+- cert_expires: Feb  2 23:59:59 2027 GMT
   host: curlec.com
   hsts: true
   hsts_max_age: 315360000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov  9 23:59:59 2026 GMT
+- cert_expires: Mar 27 23:59:59 2027 GMT
   host: api.razorpay.com
   hsts: null
   https: true
@@ -219,7 +225,7 @@ slug: curlec-domain-security
 source_filename: curlec-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: curlec.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 17 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 315360000\n- host: api.razorpay.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  9 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: curlec.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: razorpay.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: curlec.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 315360000\n- host: api.razorpay.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 27 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: curlec.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: razorpay.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/curlec/security/curlec-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -231,7 +237,7 @@ tags:
 - Direct Debit
 - Fintech
 - Malaysia
-- DuitNow
+- Duit Now
 - FPX
 - Webhook
 - Razorpay

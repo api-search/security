@@ -89,7 +89,7 @@ tags:
 - Sales Engagement
 - Marketing Automation
 - CRM Integration
-- eGifts
+- E Gifts
 - Swag and Merchandise
 - Fulfillment
 - Employee Recognition

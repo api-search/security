@@ -38,7 +38,7 @@ summary_line: 1 scheme
 tags:
 - Artificial Intelligence
 - Customer Research
-- InterviewAutomation
+- Interview Automation
 - Market Insights
 - Software-as-a-Service
 ---

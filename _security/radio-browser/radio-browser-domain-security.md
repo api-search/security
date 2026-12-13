@@ -27,30 +27,33 @@ api_specs:
 description: ''
 domains:
 - caa:
+  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
   - 0 issuewild "letsencrypt.org"
   - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
   - 0 issuewild "ssl.com"
   - 0 issue "comodoca.com"
   - 0 issue "digicert.com; cansignhttpexchanges=yes"
-  - 0 issue "letsencrypt.org"
   dmarc: false
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: radio-browser.info
   spf: false
 hosts:
-- cert_expires: Oct  2 04:33:48 2026 GMT
+- cert_expires: Jan 30 02:53:47 2027 GMT
   host: www.radio-browser.info
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 29 23:03:43 2026 GMT
+- cert_expires: Feb 25 20:33:40 2027 GMT
   host: api.radio-browser.info
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 23 19:24:46 2026 GMT
+- cert_expires: Feb 19 16:33:55 2027 GMT
   host: de1.api.radio-browser.info
   hsts: null
   https: true
@@ -68,7 +71,7 @@ slug: radio-browser-domain-security
 source_filename: radio-browser-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.radio-browser.info\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 04:33:48 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.radio-browser.info\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 29 23:03:43 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: de1.api.radio-browser.info\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 23 19:24:46 2026 GMT\n  hsts: null\ndomains:\n- domain: radio-browser.info\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.radio-browser.info\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 02:53:47 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.radio-browser.info\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 20:33:40 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: de1.api.radio-browser.info\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 16:33:55 2027 GMT\n  hsts: null\ndomains:\n- domain: radio-browser.info\n  dnssec: false\n  caa:\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/radio-browser/security/radio-browser-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:

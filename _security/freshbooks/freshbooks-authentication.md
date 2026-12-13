@@ -13,7 +13,7 @@ api_specs:
   label: FreshBooks Webhooks (Callbacks API)
   slug: freshbooks-webhooks
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/freshbooks/asyncapi/freshbooks-webhooks-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/freshbooks/refs/heads/main/asyncapi/freshbooks-webhooks-asyncapi.yml
 - filename: freshbooks-auth-api-openapi.yml
   format: yaml
   label: FreshBooks Auth API

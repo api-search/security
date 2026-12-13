@@ -428,6 +428,12 @@ api_specs:
   slug: microsoft-azure-backup-recovery-points-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-backup/openapi/microsoft-azure-backup-recovery-points-api-openapi.yml
+- filename: microsoft-azure-backup-vaults-api-openapi.yml
+  format: yaml
+  label: Azure Backup Vaults API
+  slug: microsoft-azure-backup-vaults-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-backup/openapi/microsoft-azure-backup-vaults-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

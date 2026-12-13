@@ -5,7 +5,7 @@ api_specs:
   label: Etsy Open API v3 Webhooks
   slug: webhooks
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/etsy/asyncapi/etsy-webhooks-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/etsy/refs/heads/main/asyncapi/etsy-webhooks-asyncapi.yml
 - filename: etsy-buyertaxonomy-api-openapi.yml
   format: yaml
   label: Etsy BuyerTaxonomy API
@@ -173,21 +173,24 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: etsy.com
   spf: true
 hosts:
-- cert_expires: Dec  5 15:09:44 2026 GMT
+- cert_expires: May  8 14:14:06 2027 GMT
   host: www.etsy.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 13 13:10:28 2026 GMT
+- cert_expires: Jan 25 08:38:53 2027 GMT
   host: developers.etsy.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec  5 15:09:44 2026 GMT
+- cert_expires: May  8 14:14:06 2027 GMT
   host: openapi.etsy.com
   hsts: true
   hsts_max_age: 631138520
@@ -206,7 +209,7 @@ slug: etsy-domain-security
 source_filename: etsy-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.etsy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  5 15:09:44 2026 GMT\n  hsts: null\n- host: developers.etsy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 13 13:10:28 2026 GMT\n  hsts: false\n- host: openapi.etsy.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec  5 15:09:44 2026 GMT\n  hsts: true\n  hsts_max_age: 631138520\ndomains:\n- domain: etsy.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.etsy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May  8 14:14:06 2027 GMT\n  hsts: null\n- host: developers.etsy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 08:38:53 2027 GMT\n  hsts: false\n- host: openapi.etsy.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May  8 14:14:06 2027 GMT\n  hsts: true\n  hsts_max_age: 631138520\ndomains:\n- domain: etsy.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/etsy/security/etsy-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

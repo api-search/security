@@ -28,6 +28,60 @@ api_specs:
   slug: openchargemap-profile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-profile-api-openapi.yml
+- filename: openchargemap-cdrs-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Cdrs Controller API
+  slug: openchargemap-cdrs-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-cdrs-controller-api-openapi.yml
+- filename: openchargemap-charging-profiles-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Charging Profiles Controller API
+  slug: openchargemap-charging-profiles-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-charging-profiles-controller-api-openapi.yml
+- filename: openchargemap-commands-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Commands Controller API
+  slug: openchargemap-commands-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-commands-controller-api-openapi.yml
+- filename: openchargemap-credentials-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Credentials Controller API
+  slug: openchargemap-credentials-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-credentials-controller-api-openapi.yml
+- filename: openchargemap-locations-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Locations Controller API
+  slug: openchargemap-locations-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-locations-controller-api-openapi.yml
+- filename: openchargemap-sessions-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Sessions Controller API
+  slug: openchargemap-sessions-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-sessions-controller-api-openapi.yml
+- filename: openchargemap-tariffs-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Tariffs Controller API
+  slug: openchargemap-tariffs-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-tariffs-controller-api-openapi.yml
+- filename: openchargemap-tokens-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Tokens Controller API
+  slug: openchargemap-tokens-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-tokens-controller-api-openapi.yml
+- filename: openchargemap-versions-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Versions Controller API
+  slug: openchargemap-versions-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-versions-controller-api-openapi.yml
 - filename: openchargemap-open-api-api-openapi.yml
   format: yaml
   label: Open Charge Map Open API

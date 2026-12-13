@@ -33,6 +33,6 @@ tags:
 - Car Sharing
 - Mobility
 - Daimler
-- ShareNow
+- Share Now
 - Europe
 ---

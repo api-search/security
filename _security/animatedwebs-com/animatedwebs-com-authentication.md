@@ -29,8 +29,8 @@ source_yaml: 'generated: ''2026-11-01''
 source_yaml_url: https://artifacts.apis.io/animatedwebs-com/authentication/animatedwebs-com-authentication.yml
 summary_line: 0 schemes
 tags:
-- AnimatedWebs
-- WebTemplates
+- Animated Webs
+- Web Templates
 - Animation
 - Artificial Intelligence
 - ThreeJS

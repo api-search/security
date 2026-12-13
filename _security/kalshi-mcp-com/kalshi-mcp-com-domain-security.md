@@ -39,5 +39,5 @@ tags:
 - Finance
 - Artificial Intelligence
 - Prediction Markets
-- Non-Custodial
+- Non-custodial
 ---

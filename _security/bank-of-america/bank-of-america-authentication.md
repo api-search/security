@@ -81,7 +81,7 @@ tags:
 - Finance
 - Payments
 - Treasury
-- CashPro
+- Cash Pro
 - Fortune 100
 - Consumer Banking
 ---

@@ -33,6 +33,6 @@ tags:
 - Company
 - Artificial Intelligence
 - Creative Platform
-- NodeBased
+- Node Based
 - Studio
 ---

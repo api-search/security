@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: metabind-ai-bindjs-openapi.json
+- filename: bindjs_openapi.json
   format: json
-  label: OpenAPI Plant Store Bindjs API
-  slug: openapi-plant-store-bindjs-api
+  label: Metabind API
+  slug: metabind-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/metabind-ai/openapi/_original/metabind-ai-bindjs-openapi.json
+  url: https://artifacts.apis.io/metabind-ai/openapi/bindjs_openapi.json
 description: ''
 domains:
 - caa: []
@@ -38,10 +38,10 @@ source_yaml: "generated: '2026-10-30'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/metabind-ai/security/metabind-ai-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- Company
 - Artificial Intelligence
-- MCP
-- Agents
 - Platform
-- Integration
+- UI
+- Agents
+- Interactive
+- Component Kit
 ---

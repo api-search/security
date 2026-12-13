@@ -86,6 +86,6 @@ tags:
 - Machine Learning
 - Semiconductors
 - Data Center
-- llm-serving
+- Llm Serving
 - Model Hosting
 ---

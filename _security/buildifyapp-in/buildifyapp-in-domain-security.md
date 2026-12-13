@@ -34,6 +34,6 @@ tags:
 - Artificial Intelligence
 - Production
 - Regulated
-- SoloEngineer
+- Solo Engineer
 - Cloud
 ---

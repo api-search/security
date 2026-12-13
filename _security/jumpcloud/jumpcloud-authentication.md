@@ -435,6 +435,120 @@ api_specs:
   slug: jumpcloud-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-workflows-api-openapi.yml
+- filename: jumpcloud-access-certification-api-openapi.yml
+  format: yaml
+  label: JumpCloud Access Certification API
+  slug: jumpcloud-access-certification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-access-certification-api-openapi.yml
+- filename: jumpcloud-durt-api-openapi.yml
+  format: yaml
+  label: JumpCloud Durt API
+  slug: jumpcloud-durt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-durt-api-openapi.yml
+- filename: jumpcloud-g-suite-import-api-openapi.yml
+  format: yaml
+  label: JumpCloud G Suite Import API
+  slug: jumpcloud-g-suite-import-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-g-suite-import-api-openapi.yml
+- filename: jumpcloud-go-api-openapi.yml
+  format: yaml
+  label: JumpCloud Go API
+  slug: jumpcloud-go-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-go-api-openapi.yml
+- filename: jumpcloud-identity-providers-api-openapi.yml
+  format: yaml
+  label: JumpCloud Identity Providers API
+  slug: jumpcloud-identity-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-identity-providers-api-openapi.yml
+- filename: jumpcloud-office-365-import-api-openapi.yml
+  format: yaml
+  label: JumpCloud Office 365 Import API
+  slug: jumpcloud-office-365-import-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-office-365-import-api-openapi.yml
+- filename: jumpcloud-passwordmanageritem-api-openapi.yml
+  format: yaml
+  label: JumpCloud Password Manager Item API
+  slug: jumpcloud-passwordmanageritem-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-passwordmanageritem-api-openapi.yml
+- filename: jumpcloud-policy-group-associations-api-openapi.yml
+  format: yaml
+  label: JumpCloud Policy Group Associations API
+  slug: jumpcloud-policy-group-associations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-policy-group-associations-api-openapi.yml
+- filename: jumpcloud-policy-group-members-membership-api-openapi.yml
+  format: yaml
+  label: JumpCloud Policy Group Members & Membership API
+  slug: jumpcloud-policy-group-members-membership-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-policy-group-members-membership-api-openapi.yml
+- filename: jumpcloud-policy-group-templates-api-openapi.yml
+  format: yaml
+  label: JumpCloud Policy Group Templates API
+  slug: jumpcloud-policy-group-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-policy-group-templates-api-openapi.yml
+- filename: jumpcloud-policytemplates-api-openapi.yml
+  format: yaml
+  label: JumpCloud Policytemplates API
+  slug: jumpcloud-policytemplates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-policytemplates-api-openapi.yml
+- filename: jumpcloud-radius-servers-api-openapi.yml
+  format: yaml
+  label: JumpCloud RADIUS Servers API
+  slug: jumpcloud-radius-servers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-radius-servers-api-openapi.yml
+- filename: jumpcloud-rules-api-openapi.yml
+  format: yaml
+  label: JumpCloud Rules API
+  slug: jumpcloud-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-rules-api-openapi.yml
+- filename: jumpcloud-search-api-openapi.yml
+  format: yaml
+  label: JumpCloud Search API
+  slug: jumpcloud-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-search-api-openapi.yml
+- filename: jumpcloud-system-group-associations-api-openapi.yml
+  format: yaml
+  label: JumpCloud System Group Associations API
+  slug: jumpcloud-system-group-associations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-system-group-associations-api-openapi.yml
+- filename: jumpcloud-system-group-members-membership-api-openapi.yml
+  format: yaml
+  label: JumpCloud System Group Members & Membership API
+  slug: jumpcloud-system-group-members-membership-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-system-group-members-membership-api-openapi.yml
+- filename: jumpcloud-translation-rules-api-openapi.yml
+  format: yaml
+  label: JumpCloud Translation Rules API
+  slug: jumpcloud-translation-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-translation-rules-api-openapi.yml
+- filename: jumpcloud-user-group-associations-api-openapi.yml
+  format: yaml
+  label: JumpCloud User Group Associations API
+  slug: jumpcloud-user-group-associations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-user-group-associations-api-openapi.yml
+- filename: jumpcloud-user-group-members-membership-api-openapi.yml
+  format: yaml
+  label: JumpCloud User Group Members & Membership API
+  slug: jumpcloud-user-group-members-membership-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-user-group-members-membership-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

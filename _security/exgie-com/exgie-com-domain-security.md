@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - E-Commerce
-- amazon-integration
+- Amazon Integration
 - Logistics
 - Artificial Intelligence
 - Startups

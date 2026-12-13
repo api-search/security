@@ -39,5 +39,5 @@ tags:
 - Bookkeeping
 - Travel
 - Canadian
-- AI-assistants
+- AI Assistant
 ---

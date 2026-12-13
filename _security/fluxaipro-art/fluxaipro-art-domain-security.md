@@ -22,11 +22,14 @@ description: ''
 domains:
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: false
   domain: fluxaipro.art
   spf: true
 hosts:
-- cert_expires: Dec 15 05:30:28 2026 GMT
+- cert_expires: Feb 12 06:03:36 2027 GMT
   host: fluxaipro.art
   hsts: false
   https: true
@@ -44,7 +47,7 @@ slug: fluxaipro-art-domain-security
 source_filename: fluxaipro-art-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: fluxaipro.art\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 15 05:30:28 2026 GMT\n  hsts: false\ndomains:\n- domain: fluxaipro.art\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: fluxaipro.art\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 06:03:36 2027 GMT\n  hsts: false\ndomains:\n- domain: fluxaipro.art\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/fluxaipro-art/security/fluxaipro-art-domain-security.yml
 summary_line: TLSv1.3
 tags:

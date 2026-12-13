@@ -54,7 +54,7 @@ tags:
 - Music Licensing
 - Sync Licensing
 - Music Metadata
-- audio-tagging
+- Audio Tagging
 - Semantic Search
 - Machine Learning
 - Media

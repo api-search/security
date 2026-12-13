@@ -132,7 +132,7 @@ slug: obeliskgate-com-authentication
 source_filename: obeliskgate-com-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-11-19'\nmethod: derived\nsource: openapi/obeliskgate-com-openapi.json\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - cookie\nschemes:\n- name: sessionCookie\n  type: apiKey\n  in: cookie\n  parameter: obelisk_session\n  description: obelisk_session cookie OR body.token\n  sources:\n  - openapi/obeliskgate-com-openapi.json\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  description: 'OIDC access token (Authorization: Bearer). Operations marked x-obelisk-auth:\"owner\"\n    additionally require: session + org owner/admin.'\n  sources:\n  - openapi/obeliskgate-com-openapi.json\n"
+source_yaml: "generated: '2026-11-20'\nmethod: derived\nsource: openapi/obeliskgate-com-openapi.json\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - cookie\nschemes:\n- name: sessionCookie\n  type: apiKey\n  in: cookie\n  parameter: obelisk_session\n  description: obelisk_session cookie OR body.token\n  sources:\n  - openapi/obeliskgate-com-openapi.json\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  description: 'OIDC access token (Authorization: Bearer). Operations marked x-obelisk-auth:\"owner\"\n    additionally require: session + org owner/admin.'\n  sources:\n  - openapi/obeliskgate-com-openapi.json\n"
 source_yaml_url: https://artifacts.apis.io/obeliskgate-com/authentication/obeliskgate-com-authentication.yml
 summary_line: apiKey/http · 2 schemes
 tags:

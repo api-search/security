@@ -26,7 +26,7 @@ slug: joinposter-com-domain-security
 source_filename: joinposter-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: joinposter.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 20:13:26 2027 GMT\n  hsts: null\ndomains:\n- domain: joinposter.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-11-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: joinposter.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 20:13:26 2027 GMT\n  hsts: null\ndomains:\n- domain: joinposter.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
 source_yaml_url: https://artifacts.apis.io/joinposter-com/security/joinposter-com-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

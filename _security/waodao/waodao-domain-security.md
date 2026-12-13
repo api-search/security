@@ -1,29 +1,5 @@
 ---
 api_specs:
-- filename: postman-collection.json
-  format: json
-  label: WAODAO Art Chain API
-  slug: waodao-artchain-api
-  spec_type: Postman
-  url: https://waodao.ai/postman-collection.json
-- filename: postman-collection.json
-  format: json
-  label: WAODAO Liquidity Pools API
-  slug: waodao-liquidity-pools-api
-  spec_type: Postman
-  url: https://waodao.ai/postman-collection.json
-- filename: postman-collection.json
-  format: json
-  label: WAODAO Schema API
-  slug: waodao-schema-api
-  spec_type: Postman
-  url: https://waodao.ai/postman-collection.json
-- filename: waodao-token-metadata-api-openapi.yml
-  format: yaml
-  label: WAODAO Token Metadata API
-  slug: waodao-token-metadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/waodao/openapi/waodao-token-metadata-api-openapi.yml
 - filename: waodao-artchain-api-openapi.yml
   format: yaml
   label: WAODAO Art Chain API
@@ -42,6 +18,12 @@ api_specs:
   slug: waodao-schema-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/waodao/openapi/waodao-schema-api-openapi.yml
+- filename: waodao-token-metadata-api-openapi.yml
+  format: yaml
+  label: WAODAO Token Metadata API
+  slug: waodao-token-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/waodao/openapi/waodao-token-metadata-api-openapi.yml
 description: ''
 domains:
 - caa: []
@@ -78,7 +60,7 @@ source_yaml_url: https://artifacts.apis.io/waodao/security/waodao-domain-securit
 summary_line: TLSv1.3
 tags:
 - AI Agents
-- ArtChain
+- Art Chain
 - Human and AI
 - NFT Metadata
 - On-chain Culture

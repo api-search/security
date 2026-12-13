@@ -35,7 +35,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Finance
 - Investment
-- AI
+- Artificial Intelligence
 - Data
 - Simulation
 - Platform

@@ -144,6 +144,12 @@ api_specs:
   slug: gala-games-whats-new-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/gala-games/openapi/gala-games-whats-new-api-openapi.yml
+- filename: gala-games-docs-api-openapi.yml
+  format: yaml
+  label: Gala Games Docs API
+  slug: gala-games-docs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gala-games/openapi/gala-games-docs-api-openapi.yml
 description: ''
 domains:
 - caa: []

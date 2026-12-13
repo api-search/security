@@ -36,7 +36,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
 - Telephony
-- SaaS
+- Software-as-a-Service
 - Business Services
 - Netherlands
 ---

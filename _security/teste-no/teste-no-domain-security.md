@@ -1,11 +1,4 @@
 ---
-api_specs:
-- filename: teste-no-openapi-generated.yml
-  format: yaml
-  label: Teste.no API
-  slug: teste-no-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/teste-no/openapi/_ae-authored/teste-no-openapi-generated.yml
 description: ''
 domains:
 - caa: []
@@ -47,6 +40,5 @@ tags:
 - Performance
 - SEO
 - Accessibility
-- E‑commerce
-- API
+- E-Commerce
 ---

@@ -35,7 +35,7 @@ tags:
 - Stocks
 - Stock Market
 - Options
-- options market
+- Options Market
 - Trading
 - Quotes
 - Market Data

@@ -422,7 +422,7 @@ source_yaml: "generated: '2026-11-13'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/kagura-ai-com/security/kagura-ai-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- Shared-Memory
+- Shared Memory
 - AI Agents
 - Cloud Platform
 - Dashboards

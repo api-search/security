@@ -62,12 +62,6 @@ api_specs:
   slug: nhs-england-messages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nhs-england/openapi/nhs-england-messages-api-openapi.yml
-- filename: nhs-england-metadata-api-openapi.yml
-  format: yaml
-  label: NHS England Metadata API
-  slug: nhs-england-metadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/nhs-england/openapi/nhs-england-metadata-api-openapi.yml
 - filename: nhs-england-organisation-api-openapi.yml
   format: yaml
   label: NHS England Organisation API
@@ -116,6 +110,36 @@ api_specs:
   slug: nhs-england-valueset-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nhs-england/openapi/nhs-england-valueset-api-openapi.yml
+- filename: nhs-england-data-api-openapi.yml
+  format: yaml
+  label: NHS England Data API
+  slug: nhs-england-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nhs-england/openapi/nhs-england-data-api-openapi.yml
+- filename: nhs-england-letter-api-openapi.yml
+  format: yaml
+  label: NHS England Letter API
+  slug: nhs-england-letter-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nhs-england/openapi/nhs-england-letter-api-openapi.yml
+- filename: nhs-england-mi-api-openapi.yml
+  format: yaml
+  label: NHS England Mi API
+  slug: nhs-england-mi-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nhs-england/openapi/nhs-england-mi-api-openapi.yml
+- filename: nhs-england-status-api-openapi.yml
+  format: yaml
+  label: NHS England Status API
+  slug: nhs-england-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nhs-england/openapi/nhs-england-status-api-openapi.yml
+- filename: nhs-england-metadata-api-openapi.yml
+  format: yaml
+  label: NHS England Metadata API
+  slug: nhs-england-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nhs-england/openapi/nhs-england-metadata-api-openapi.yml
 auth_types:
 - http
 description: ''

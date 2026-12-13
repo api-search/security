@@ -1254,6 +1254,78 @@ api_specs:
   slug: mist-ai-utilities-wi-fi-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-utilities-wi-fi-api-openapi.yml
+- filename: mist-ai-orgs-devices-aoscx-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs Devices - AOSCX API
+  slug: mist-ai-orgs-devices-aoscx-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-devices-aoscx-api-openapi.yml
+- filename: mist-ai-orgs-devices-edgeconnect-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs Devices - EdgeConnect API
+  slug: mist-ai-orgs-devices-edgeconnect-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-devices-edgeconnect-api-openapi.yml
+- filename: mist-ai-orgs-nac-fingerprints-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs NAC Fingerprints API
+  slug: mist-ai-orgs-nac-fingerprints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-nac-fingerprints-api-openapi.yml
+- filename: mist-ai-orgs-oauth2-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs OAuth2 API
+  slug: mist-ai-orgs-oauth2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-oauth2-api-openapi.yml
+- filename: mist-ai-orgs-security-zones-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs Security Zones API
+  slug: mist-ai-orgs-security-zones-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-security-zones-api-openapi.yml
+- filename: mist-ai-orgs-stats-marvis-clients-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs Stats - Marvis Clients API
+  slug: mist-ai-orgs-stats-marvis-clients-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-stats-marvis-clients-api-openapi.yml
+- filename: mist-ai-orgs-stats-vtep-peers-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs Stats - VTEP Peers API
+  slug: mist-ai-orgs-stats-vtep-peers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-stats-vtep-peers-api-openapi.yml
+- filename: mist-ai-orgs-zone-policies-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs Zone Policies API
+  slug: mist-ai-orgs-zone-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-zone-policies-api-openapi.yml
+- filename: mist-ai-sites-marvis-configs-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Sites Marvis Configs API
+  slug: mist-ai-sites-marvis-configs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-sites-marvis-configs-api-openapi.yml
+- filename: mist-ai-sites-security-zones-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Sites Security Zones API
+  slug: mist-ai-sites-security-zones-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-sites-security-zones-api-openapi.yml
+- filename: mist-ai-sites-stats-vtep-peers-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Sites Stats - VTEP Peers API
+  slug: mist-ai-sites-stats-vtep-peers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-sites-stats-vtep-peers-api-openapi.yml
+- filename: mist-ai-sites-zone-policies-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Sites Zone Policies API
+  slug: mist-ai-sites-zone-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-sites-zone-policies-api-openapi.yml
 - filename: mist-ai-mist-api-api-openapi.yml
   format: yaml
   label: Juniper Mist AI Mist API
@@ -1263,41 +1335,46 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com"
-  - 0 issue "letsencrypt.org"
-  - 0 iodef "mailto:certs@mistsys.com"
-  - 0 issue "amazonaws.com"
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: mist.com
-  spf: true
-- caa:
+  - 128 issue "amazon.com"
   - 128 issue "ZScaler.com"
   - 128 issue "digicert.com"
   - 128 issue "letsencrypt.org"
   - 128 issue "sectigo.com"
-  - 128 issue "amazon.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: juniper.net
   spf: true
+- caa:
+  - 0 issue "letsencrypt.org"
+  - 0 iodef "mailto:certs@mistsys.com"
+  - 0 issue "amazonaws.com"
+  - 0 issue "comodoca.com"
+  - 0 issue "digicert.com"
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
+  dnssec: false
+  domain: mist.com
+  spf: true
 hosts:
+- cert_expires: Apr 25 23:59:59 2027 GMT
+  host: www.juniper.net
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
 - cert_expires: Mar 20 23:59:59 2027 GMT
   host: www.mist.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 14 23:59:59 2026 GMT
-  host: www.juniper.net
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 25 23:59:59 2026 GMT
+- cert_expires: Mar 12 23:59:59 2027 GMT
   host: api.mist.com
   hsts: null
   https: true
@@ -1308,15 +1385,15 @@ layout: security
 method: probed
 name: Juniper Mist AI Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Juniper Mist AI, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Juniper Mist AI, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Juniper Mist AI
 provider_slug: mist-ai
 slug: mist-ai-domain-security
 source_filename: mist-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.mist.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 20 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.juniper.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 14 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.mist.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 25 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: mist.com\n  dnssec: false\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:certs@mistsys.com\"\n  - 0 issue \"amazonaws.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: juniper.net\n  dnssec: false\n  caa:\n  - 128 issue \"ZScaler.com\"\n  - 128 issue \"digicert.com\"\n  - 128 issue \"letsencrypt.org\"\n  - 128 issue \"sectigo.com\"\n  - 128 issue \"amazon.com\"\
-  \n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.juniper.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 25 23:59:59 2027 GMT\n  hsts: null\n- host: www.mist.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 20 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.mist.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: juniper.net\n  dnssec: false\n  caa:\n  - 128 issue \"amazon.com\"\n  - 128 issue \"ZScaler.com\"\n  - 128 issue \"digicert.com\"\n  - 128 issue \"letsencrypt.org\"\n  - 128 issue \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: mist.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:certs@mistsys.com\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"comodoca.com\"\
+  \n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/mist-ai/security/mist-ai-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

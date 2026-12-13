@@ -42,21 +42,48 @@ api_specs:
   slug: stormglass-weather-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/stormglass/openapi/stormglass-weather-api-openapi.yml
+- filename: stormglass-elevation-bathymetry-api-openapi.yml
+  format: yaml
+  label: Stormglass Elevation & Bathymetry API
+  slug: stormglass-elevation-bathymetry-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stormglass/openapi/stormglass-elevation-bathymetry-api-openapi.yml
+- filename: stormglass-historical-weather-api-openapi.yml
+  format: yaml
+  label: Stormglass Historical Weather API
+  slug: stormglass-historical-weather-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stormglass/openapi/stormglass-historical-weather-api-openapi.yml
+- filename: stormglass-tide-api-openapi.yml
+  format: yaml
+  label: Stormglass Tide API
+  slug: stormglass-tide-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stormglass/openapi/stormglass-tide-api-openapi.yml
+- filename: stormglass-weather-forecast-api-openapi.yml
+  format: yaml
+  label: Stormglass Weather Forecast API
+  slug: stormglass-weather-forecast-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stormglass/openapi/stormglass-weather-forecast-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: false
   domain: stormglass.io
   spf: true
 hosts:
-- cert_expires: Aug 25 10:06:21 2026 GMT
+- cert_expires: Feb 22 12:05:35 2027 GMT
   host: stormglass.io
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 20 23:06:18 2026 GMT
+- cert_expires: Feb 17 23:06:14 2027 GMT
   host: api.stormglass.io
   hsts: null
   https: true
@@ -74,7 +101,7 @@ slug: stormglass-domain-security
 source_filename: stormglass-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: stormglass.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 25 10:06:21 2026 GMT\n  hsts: false\n- host: api.stormglass.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 23:06:18 2026 GMT\n  hsts: null\ndomains:\n- domain: stormglass.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: stormglass.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 12:05:35 2027 GMT\n  hsts: false\n- host: api.stormglass.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 23:06:14 2027 GMT\n  hsts: null\ndomains:\n- domain: stormglass.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/stormglass/security/stormglass-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

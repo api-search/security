@@ -37,6 +37,6 @@ tags:
 - Fuel Efficiency
 - Sustainability
 - Hardware
-- TruckWings
+- Truck Wings
 - Telematics
 ---

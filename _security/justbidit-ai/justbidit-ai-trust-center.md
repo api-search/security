@@ -19,7 +19,7 @@ source_yaml_url: https://artifacts.apis.io/justbidit-ai/security/justbidit-ai-tr
 summary_line: GDPR
 tags:
 - Marketplace
-- ReverseAuction
+- Reverse Auction
 - Services
 - Artificial Intelligence
 - Consumer

@@ -34,6 +34,6 @@ tags:
 - DeFi
 - Decentralized Exchange
 - Multi-Chain
-- SwapKit
+- Swap Kit
 - Cryptocurrency
 ---

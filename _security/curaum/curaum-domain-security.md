@@ -31,7 +31,7 @@ summary_line: TLSv1.2
 tags:
 - Healthcare
 - IoMT
-- DentalTech
+- Dental Tech
 - Sleep Health
 - Korean
 ---

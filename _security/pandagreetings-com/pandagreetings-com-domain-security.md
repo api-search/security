@@ -35,5 +35,5 @@ tags:
 - E‑cards
 - Customization
 - AI Integration
-- GroupCards
+- Group Cards
 ---

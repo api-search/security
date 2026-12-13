@@ -90,7 +90,7 @@ summary_line: 2 schemes
 tags:
 - Finance
 - Cryptocurrency
-- AtomicSwap
-- Non-Custodial
+- Atomic Swap
+- Non-custodial
 - Cross-Chain
 ---

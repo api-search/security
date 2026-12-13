@@ -1,4 +1,35 @@
 ---
+api_specs:
+- filename: songbrain-ai-about-api-openapi.yml
+  format: yaml
+  label: songbrain-ai About API
+  slug: songbrain-ai-about-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/songbrain-ai/openapi/songbrain-ai-about-api-openapi.yml
+- filename: songbrain-ai-account-api-openapi.yml
+  format: yaml
+  label: songbrain-ai Account API
+  slug: songbrain-ai-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/songbrain-ai/openapi/songbrain-ai-account-api-openapi.yml
+- filename: songbrain-ai-examples-no-key-api-openapi.yml
+  format: yaml
+  label: songbrain-ai Examples (no key) API
+  slug: songbrain-ai-examples-no-key-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/songbrain-ai/openapi/songbrain-ai-examples-no-key-api-openapi.yml
+- filename: songbrain-ai-songs-api-openapi.yml
+  format: yaml
+  label: songbrain-ai Songs API
+  slug: songbrain-ai-songs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/songbrain-ai/openapi/songbrain-ai-songs-api-openapi.yml
+- filename: songbrain-ai-webhooks-api-openapi.yml
+  format: yaml
+  label: songbrain-ai Webhooks API
+  slug: songbrain-ai-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/songbrain-ai/openapi/songbrain-ai-webhooks-api-openapi.yml
 description: ''
 domains:
 - caa: []

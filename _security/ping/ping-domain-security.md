@@ -47,7 +47,7 @@ tags:
 - Split Settlement
 - WeChat Pay
 - Alipay
-- UnionPay
+- Union Pay
 - China
 - Payouts
 ---

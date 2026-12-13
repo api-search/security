@@ -46,7 +46,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Home Improvement
 - DIY
-- MaterialsCalculator
+- Materials Calculator
 - United Kingdom
 - Construction
 ---

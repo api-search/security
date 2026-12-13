@@ -44,7 +44,7 @@ source_yaml_url: https://artifacts.apis.io/barvinca-com/authentication/barvinca-
 summary_line: 2 schemes
 tags:
 - Company
-- BulkUserManagement
+- Bulk User Management
 - Autodesk
 - BIM360
 - Automation

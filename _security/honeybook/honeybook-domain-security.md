@@ -24,28 +24,73 @@ api_specs:
   slug: honeybook-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/honeybook/openapi/honeybook-workspaces-api-openapi.yml
+- filename: honeybook-companies-api-openapi.yml
+  format: yaml
+  label: HoneyBook Companies API
+  slug: honeybook-companies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-companies-api-openapi.yml
+- filename: honeybook-event-types-api-openapi.yml
+  format: yaml
+  label: HoneyBook Event types API
+  slug: honeybook-event-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-event-types-api-openapi.yml
+- filename: honeybook-inquiries-api-openapi.yml
+  format: yaml
+  label: HoneyBook Inquiries API
+  slug: honeybook-inquiries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-inquiries-api-openapi.yml
+- filename: honeybook-projecttypes-api-openapi.yml
+  format: yaml
+  label: HoneyBook Project Types API
+  slug: honeybook-projecttypes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-projecttypes-api-openapi.yml
+- filename: honeybook-webhooks-api-openapi.yml
+  format: yaml
+  label: HoneyBook Webhooks API
+  slug: honeybook-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-webhooks-api-openapi.yml
+- filename: honeybook-custom-fields-api-openapi.yml
+  format: yaml
+  label: HoneyBook Custom Fields API
+  slug: honeybook-custom-fields-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-custom-fields-api-openapi.yml
+- filename: honeybook-lead-sources-api-openapi.yml
+  format: yaml
+  label: HoneyBook Lead Sources API
+  slug: honeybook-lead-sources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-lead-sources-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: true
   domain: honeybook.com
   spf: true
 hosts:
-- cert_expires: Nov 12 16:33:10 2026 GMT
+- cert_expires: Jan 10 17:02:39 2027 GMT
   host: www.honeybook.com
   hsts: true
   hsts_max_age: 15552000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 17 07:12:24 2026 GMT
+- cert_expires: Feb 14 17:01:35 2027 GMT
   host: help.honeybook.com
   hsts: true
   hsts_max_age: 15552000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 20 03:36:07 2026 GMT
+- cert_expires: Feb 17 09:36:21 2027 GMT
   host: api.honeybook.com
   hsts: true
   hsts_max_age: 15552000
@@ -64,7 +109,7 @@ slug: honeybook-domain-security
 source_filename: honeybook-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.honeybook.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 12 16:33:10 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: help.honeybook.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 17 07:12:24 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.honeybook.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 20 03:36:07 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: honeybook.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.honeybook.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 10 17:02:39 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: help.honeybook.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 17:01:35 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.honeybook.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 09:36:21 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: honeybook.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/honeybook/security/honeybook-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

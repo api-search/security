@@ -52,7 +52,7 @@ summary_line: 0 schemes
 tags:
 - Food
 - Nutrition
-- food-composition
+- Food Composition
 - Health
 - Open Data
 - Government

@@ -52,6 +52,6 @@ tags:
 - B2B
 - Sales
 - Marketing
-- AccountMonitoring
+- Account Monitoring
 - Buying Signals
 ---

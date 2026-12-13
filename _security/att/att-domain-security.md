@@ -96,30 +96,12 @@ api_specs:
   slug: att-network-metrics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/att/openapi/att-network-metrics-api-openapi.yml
-- filename: att-number-verification-api-openapi.yml
-  format: yaml
-  label: AT&T Number Verification API
-  slug: att-number-verification-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/att/openapi/att-number-verification-api-openapi.yml
 - filename: att-qod-sessions-api-openapi.yml
   format: yaml
   label: AT&T Quality on Demand API
   slug: att-qod-sessions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/att/openapi/att-qod-sessions-api-openapi.yml
-- filename: att-sim-swap-api-openapi.yml
-  format: yaml
-  label: AT&T SIM Swap API
-  slug: att-sim-swap-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/att/openapi/att-sim-swap-api-openapi.yml
-- filename: att-threat-detection-api-openapi.yml
-  format: yaml
-  label: AT&T Threat Detection API
-  slug: att-threat-detection-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/att/openapi/att-threat-detection-api-openapi.yml
 - filename: att-threat-subscriptions-api-openapi.yml
   format: yaml
   label: AT&T Threat Subscriptions API
@@ -156,52 +138,73 @@ api_specs:
   slug: att-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/att/openapi/att-oauth-api-openapi.yml
+- filename: att-chatgptapps-api-openapi.yml
+  format: yaml
+  label: AT&T Chatgptapps API
+  slug: att-chatgptapps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/att/openapi/att-chatgptapps-api-openapi.yml
+- filename: att-number-verification-api-openapi.yml
+  format: yaml
+  label: AT&T Number Verification API
+  slug: att-number-verification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/att/openapi/att-number-verification-api-openapi.yml
+- filename: att-sim-swap-api-openapi.yml
+  format: yaml
+  label: AT&T SIM Swap API
+  slug: att-sim-swap-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/att/openapi/att-sim-swap-api-openapi.yml
+- filename: att-threat-detection-api-openapi.yml
+  format: yaml
+  label: AT&T Threat Detection API
+  slug: att-threat-detection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/att/openapi/att-threat-detection-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: att.com
   spf: true
 hosts:
-- cert_expires: Feb  6 23:59:59 2027 GMT
-  host: api.att.com
+- cert_expires: Apr 15 23:59:59 2027 GMT
+  host: www.att.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 16 23:59:59 2026 GMT
+- cert_expires: Apr 15 23:59:59 2027 GMT
   host: developer.att.com
   hsts: true
   hsts_max_age: 15768000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 16 23:59:59 2026 GMT
+- cert_expires: Apr 15 23:59:59 2027 GMT
   host: devex-web.att.com
   hsts: true
   hsts_max_age: 86400
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 16 23:59:59 2026 GMT
-  host: www.att.com
-  hsts: true
-  hsts_max_age: 15768000
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 4
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: AT&T Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for AT&T, probed live across 4 host(s) and 1 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for AT&T, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: AT&T
 provider_slug: att
 slug: att-domain-security
 source_filename: att-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: api.att.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 23:59:59 2027 GMT\n  hsts: null\n- host: developer.att.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 16 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 15768000\n- host: devex-web.att.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 16 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 86400\n- host: www.att.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 16 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 15768000\ndomains:\n- domain: att.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.att.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 15 23:59:59 2027 GMT\n  hsts: null\n- host: developer.att.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 15 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 15768000\n- host: devex-web.att.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 15 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 86400\ndomains:\n- domain: att.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/att/security/att-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

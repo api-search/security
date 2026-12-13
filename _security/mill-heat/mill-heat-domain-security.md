@@ -33,6 +33,6 @@ tags:
 - Company
 - Heating
 - IoT
-- ScandinavianDesign
+- Scandinavian Design
 - Energy Efficiency
 ---

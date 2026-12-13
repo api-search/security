@@ -6,6 +6,12 @@ api_specs:
   slug: nmi-payments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nmi/openapi/nmi-payments-api-openapi.yml
+- filename: nmi-payments-api-openapi.yml
+  format: yaml
+  label: NMI Payments Sign-Up API
+  slug: nmi-signup-payments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nmi/openapi/nmi-payments-api-openapi.yml
 - filename: nmi-affiliates-api-openapi.yml
   format: yaml
   label: NMI Affiliates API
@@ -90,12 +96,6 @@ api_specs:
   slug: nmi-marketplace-app-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nmi/openapi/nmi-marketplace-app-api-openapi.yml
-- filename: nmi-merchants-api-openapi.yml
-  format: yaml
-  label: NMI Merchants API
-  slug: nmi-merchants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/nmi/openapi/nmi-merchants-api-openapi.yml
 - filename: nmi-packages-api-openapi.yml
   format: yaml
   label: NMI Packages API
@@ -120,12 +120,6 @@ api_specs:
   slug: nmi-products-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nmi/openapi/nmi-products-api-openapi.yml
-- filename: nmi-settlement-time-api-openapi.yml
-  format: yaml
-  label: NMI Settlement Time API
-  slug: nmi-settlement-time-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/nmi/openapi/nmi-settlement-time-api-openapi.yml
 - filename: nmi-subscriptions-api-openapi.yml
   format: yaml
   label: NMI Subscriptions API
@@ -138,12 +132,6 @@ api_specs:
   slug: nmi-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nmi/openapi/nmi-transactions-api-openapi.yml
-- filename: nmi-users-api-openapi.yml
-  format: yaml
-  label: NMI Users API
-  slug: nmi-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/nmi/openapi/nmi-users-api-openapi.yml
 - filename: nmi-webhook-events-api-openapi.yml
   format: yaml
   label: NMI Webhook Events API
@@ -156,22 +144,51 @@ api_specs:
   slug: nmi-webhook-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nmi/openapi/nmi-webhook-subscriptions-api-openapi.yml
+- filename: nmi-merchants-api-openapi.yml
+  format: yaml
+  label: NMI Merchants API
+  slug: nmi-merchants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nmi/openapi/nmi-merchants-api-openapi.yml
+- filename: nmi-settlement-time-api-openapi.yml
+  format: yaml
+  label: NMI Settlement Time API
+  slug: nmi-settlement-time-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nmi/openapi/nmi-settlement-time-api-openapi.yml
+- filename: nmi-users-api-openapi.yml
+  format: yaml
+  label: NMI Users API
+  slug: nmi-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nmi/openapi/nmi-users-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: nmi.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: networkmerchants.com
   spf: true
 hosts:
-- cert_expires: Sep 12 00:27:41 2026 GMT
+- cert_expires: Jan 25 08:44:11 2027 GMT
+  host: nmi.com
+  hsts: false
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Mar  8 02:08:03 2027 GMT
   host: docs.nmi.com
   hsts: true
   hsts_max_age: 31536000
@@ -183,26 +200,20 @@ hosts:
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  4 23:40:09 2026 GMT
-  host: support.nmi.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: NMI Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for NMI, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for NMI, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: NMI
 provider_slug: nmi
 slug: nmi-domain-security
 source_filename: nmi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: docs.nmi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 00:27:41 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: secure.networkmerchants.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: support.nmi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  4 23:40:09 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: nmi.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: networkmerchants.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: nmi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 08:44:11 2027 GMT\n  hsts: false\n- host: docs.nmi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 02:08:03 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: secure.networkmerchants.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: nmi.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n- domain: networkmerchants.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/nmi/security/nmi-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

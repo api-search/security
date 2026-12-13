@@ -41,7 +41,7 @@ tags:
 - Cobots
 - Industrial Automation
 - Manufacturing
-- PolyScope
+- Poly Scope
 - PolyScopeX
 - URCaps
 - URScript

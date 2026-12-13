@@ -285,7 +285,7 @@ tags:
 - T-Systems
 - T-Mobile
 - Magenta
-- MagentaBusiness
+- Magenta Business
 - API Gateway
 - Open Source
 - Germany

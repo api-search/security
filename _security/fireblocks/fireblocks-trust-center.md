@@ -372,6 +372,318 @@ api_specs:
   slug: fireblocks-workspace-status-beta-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-workspace-status-beta-api-openapi.yml
+- filename: fireblocks-dynamic-adminactions-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Admin Actions API
+  slug: fireblocks-dynamic-adminactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-adminactions-api-openapi.yml
+- filename: fireblocks-dynamic-analytics-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Analytics API
+  slug: fireblocks-dynamic-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-analytics-api-openapi.yml
+- filename: fireblocks-dynamic-authorizedclients-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Authorized Clients API
+  slug: fireblocks-dynamic-authorizedclients-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-authorizedclients-api-openapi.yml
+- filename: fireblocks-dynamic-businessaccounts-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Business Accounts API
+  slug: fireblocks-dynamic-businessaccounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-businessaccounts-api-openapi.yml
+- filename: fireblocks-dynamic-captcha-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Captcha API
+  slug: fireblocks-dynamic-captcha-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-captcha-api-openapi.yml
+- filename: fireblocks-dynamic-chainalysis-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Chainalysis API
+  slug: fireblocks-dynamic-chainalysis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-chainalysis-api-openapi.yml
+- filename: fireblocks-dynamic-chains-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Chains API
+  slug: fireblocks-dynamic-chains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-chains-api-openapi.yml
+- filename: fireblocks-dynamic-checkout-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Checkout API
+  slug: fireblocks-dynamic-checkout-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-checkout-api-openapi.yml
+- filename: fireblocks-dynamic-clientgrant-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Client Grant API
+  slug: fireblocks-dynamic-clientgrant-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-clientgrant-api-openapi.yml
+- filename: fireblocks-dynamic-custom-fields-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Custom Fields API
+  slug: fireblocks-dynamic-custom-fields-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-custom-fields-api-openapi.yml
+- filename: fireblocks-dynamic-custom-networks-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Custom Networks API
+  slug: fireblocks-dynamic-custom-networks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-custom-networks-api-openapi.yml
+- filename: fireblocks-dynamic-deeplinkurls-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Deeplink URLs API
+  slug: fireblocks-dynamic-deeplinkurls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-deeplinkurls-api-openapi.yml
+- filename: fireblocks-dynamic-environments-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Environments API
+  slug: fireblocks-dynamic-environments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-environments-api-openapi.yml
+- filename: fireblocks-dynamic-events-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Events API
+  slug: fireblocks-dynamic-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-events-api-openapi.yml
+- filename: fireblocks-dynamic-exchanges-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Exchanges API
+  slug: fireblocks-dynamic-exchanges-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-exchanges-api-openapi.yml
+- filename: fireblocks-dynamic-exports-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Exports API
+  slug: fireblocks-dynamic-exports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-exports-api-openapi.yml
+- filename: fireblocks-dynamic-externaljwt-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic External JWT API
+  slug: fireblocks-dynamic-externaljwt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-externaljwt-api-openapi.yml
+- filename: fireblocks-dynamic-flowanalytics-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Flow Analytics API
+  slug: fireblocks-dynamic-flowanalytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-flowanalytics-api-openapi.yml
+- filename: fireblocks-dynamic-gasless-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Gasless API
+  slug: fireblocks-dynamic-gasless-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-gasless-api-openapi.yml
+- filename: fireblocks-dynamic-gates-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Gates API
+  slug: fireblocks-dynamic-gates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-gates-api-openapi.yml
+- filename: fireblocks-dynamic-globalwalletaccesscontrol-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Global Wallet Access Control API
+  slug: fireblocks-dynamic-globalwalletaccesscontrol-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-globalwalletaccesscontrol-api-openapi.yml
+- filename: fireblocks-dynamic-globalwalletconnections-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Global Wallet Connections API
+  slug: fireblocks-dynamic-globalwalletconnections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-globalwalletconnections-api-openapi.yml
+- filename: fireblocks-dynamic-globalwallets-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Global Wallets API
+  slug: fireblocks-dynamic-globalwallets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-globalwallets-api-openapi.yml
+- filename: fireblocks-dynamic-invites-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Invites API
+  slug: fireblocks-dynamic-invites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-invites-api-openapi.yml
+- filename: fireblocks-dynamic-kyb-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Kyb API
+  slug: fireblocks-dynamic-kyb-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-kyb-api-openapi.yml
+- filename: fireblocks-dynamic-members-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Members API
+  slug: fireblocks-dynamic-members-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-members-api-openapi.yml
+- filename: fireblocks-dynamic-mfa-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Mfa API
+  slug: fireblocks-dynamic-mfa-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-mfa-api-openapi.yml
+- filename: fireblocks-dynamic-nameservices-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Name Services API
+  slug: fireblocks-dynamic-nameservices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-nameservices-api-openapi.yml
+- filename: fireblocks-dynamic-organizations-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Organizations API
+  slug: fireblocks-dynamic-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-organizations-api-openapi.yml
+- filename: fireblocks-dynamic-organizationsettings-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Organization Settings API
+  slug: fireblocks-dynamic-organizationsettings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-organizationsettings-api-openapi.yml
+- filename: fireblocks-dynamic-origins-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Origins API
+  slug: fireblocks-dynamic-origins-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-origins-api-openapi.yml
+- filename: fireblocks-dynamic-projects-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Projects API
+  slug: fireblocks-dynamic-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-projects-api-openapi.yml
+- filename: fireblocks-dynamic-providers-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Providers API
+  slug: fireblocks-dynamic-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-providers-api-openapi.yml
+- filename: fireblocks-dynamic-screeningpolicies-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Screening Policies API
+  slug: fireblocks-dynamic-screeningpolicies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-screeningpolicies-api-openapi.yml
+- filename: fireblocks-dynamic-sdk-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic SDK API
+  slug: fireblocks-dynamic-sdk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-sdk-api-openapi.yml
+- filename: fireblocks-dynamic-sdk-views-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic SDK Views API
+  slug: fireblocks-dynamic-sdk-views-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-sdk-views-api-openapi.yml
+- filename: fireblocks-dynamic-server-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Server API
+  slug: fireblocks-dynamic-server-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-server-api-openapi.yml
+- filename: fireblocks-dynamic-sessions-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Sessions API
+  slug: fireblocks-dynamic-sessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-sessions-api-openapi.yml
+- filename: fireblocks-dynamic-testaccount-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Test Account API
+  slug: fireblocks-dynamic-testaccount-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-testaccount-api-openapi.yml
+- filename: fireblocks-dynamic-tokens-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Tokens API
+  slug: fireblocks-dynamic-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-tokens-api-openapi.yml
+- filename: fireblocks-dynamic-users-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Users API
+  slug: fireblocks-dynamic-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-users-api-openapi.yml
+- filename: fireblocks-dynamic-visits-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Visits API
+  slug: fireblocks-dynamic-visits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-visits-api-openapi.yml
+- filename: fireblocks-dynamic-waas-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Waas API
+  slug: fireblocks-dynamic-waas-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-waas-api-openapi.yml
+- filename: fireblocks-dynamic-walletconnect-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Wallet Connect API
+  slug: fireblocks-dynamic-walletconnect-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-walletconnect-api-openapi.yml
+- filename: fireblocks-dynamic-wallets-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Wallets API
+  slug: fireblocks-dynamic-wallets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-wallets-api-openapi.yml
+- filename: fireblocks-dynamic-webhooks-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Webhooks API
+  slug: fireblocks-dynamic-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-webhooks-api-openapi.yml
+- filename: fireblocks-dynamic-yield-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Yield API
+  slug: fireblocks-dynamic-yield-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-yield-api-openapi.yml
+- filename: fireblocks-dynamic-zendesk-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Zendesk API
+  slug: fireblocks-dynamic-zendesk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-zendesk-api-openapi.yml
+- filename: fireblocks-dynamic-allow-lists-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Allow Lists API
+  slug: fireblocks-dynamic-allow-lists-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-allow-lists-api-openapi.yml
+- filename: fireblocks-dynamic-custom-hostnames-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic Custom Hostnames API
+  slug: fireblocks-dynamic-custom-hostnames-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-custom-hostnames-api-openapi.yml
+- filename: fireblocks-dynamic-mfa-settings-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic MFA Settings API
+  slug: fireblocks-dynamic-mfa-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-mfa-settings-api-openapi.yml
+- filename: fireblocks-dynamic-user-api-tokens-api-openapi.yml
+  format: yaml
+  label: Fireblocks Dynamic User API Tokens API
+  slug: fireblocks-dynamic-user-api-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fireblocks/openapi/fireblocks-dynamic-user-api-tokens-api-openapi.yml
 certification_count: 4
 certifications:
 - SOC 2
@@ -400,5 +712,12 @@ tags:
 - Transaction
 - Tokenization
 - Stablecoins
+- Web3
+- Authentication
+- Embedded Wallets
+- Wallets
+- MPC
+- Onboarding
+- Cryptocurrency
 trust_url: https://trust.fireblocks.com/
 ---

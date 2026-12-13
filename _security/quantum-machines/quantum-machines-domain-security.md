@@ -62,7 +62,7 @@ tags:
 - QOP
 - Quantum Orchestration Platform
 - Pulse Processing Unit
-- Real Time Feedback
+- Real-time feedback
 - Arbitrary Waveform Generation
 - Superconducting Qubits
 - Trapped Ions

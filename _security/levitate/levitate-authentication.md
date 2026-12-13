@@ -54,7 +54,7 @@ source_yaml: "generated: '2026-08-25'\nmethod: derived\nsource: openapi/levitate
 source_yaml_url: https://artifacts.apis.io/levitate/authentication/levitate-authentication.yml
 summary_line: oauth2 · 1 scheme
 tags:
-- relationship-marketing
+- Relationship Marketing
 - CRM
 - Email Marketing
 - Contacts

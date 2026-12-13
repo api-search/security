@@ -35,5 +35,5 @@ tags:
 - Research
 - Collaboration
 - Document Automation
-- AcademicTools
+- Academic Tools
 ---

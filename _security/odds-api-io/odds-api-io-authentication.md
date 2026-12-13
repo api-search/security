@@ -86,6 +86,12 @@ api_specs:
   slug: odds-api-io-value-bets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/odds-api-io/openapi/odds-api-io-value-bets-api-openapi.yml
+- filename: odds-api-io-same-game-parlays-api-openapi.yml
+  format: yaml
+  label: Odds-API.io Same Game Parlays API
+  slug: odds-api-io-same-game-parlays-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/odds-api-io/openapi/odds-api-io-same-game-parlays-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication

@@ -33,6 +33,6 @@ tags:
 - Fintech
 - Automation
 - Data Sync
-- BusinessTools
+- Business Tools
 - Integration
 ---

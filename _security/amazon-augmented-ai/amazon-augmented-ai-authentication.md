@@ -40,7 +40,7 @@ source_yaml_url: https://artifacts.apis.io/amazon-augmented-ai/authentication/am
 summary_line: apiKey · 1 scheme
 tags:
 - Amazon Augmented AI
-- Human-in-the-Loop
+- Human-in-the-loop
 - Machine Learning
 - AI Review
 - Amazon Web Services

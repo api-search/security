@@ -47,9 +47,8 @@ source_yaml: "generated: '2026-11-26'\nmethod: searched\nsource: https://docs.ta
 source_yaml_url: https://artifacts.apis.io/talarion-com/authentication/talarion-com-authentication.yml
 summary_line: 2 schemes
 tags:
-- AI
+- Artificial Intelligence
 - Search
-- KnowledgeBase
+- Knowledge Base
 - LLM
-- API
 ---

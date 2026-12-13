@@ -28,7 +28,7 @@ summary_line: 1 scheme
 tags:
 - Company
 - Artificial Intelligence
-- KnowledgeDiscovery
+- Knowledge Discovery
 - Platform
-- SelfImproving
+- Self Improving
 ---

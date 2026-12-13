@@ -25,56 +25,59 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hyperpay/openapi/hyperpay-registrations-api-openapi.yml
 description: ''
-domains: []
+domains:
+- caa: []
+  dmarc: true
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
+  dnssec: false
+  domain: hyperpay.com
+  spf: true
+- caa: []
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
+  dnssec: true
+  domain: oppwa.com
+  spf: true
 hosts:
 - cert_expires: Mar 26 23:59:59 2027 GMT
   host: www.hyperpay.com
   hsts: false
-  http_status: 200
   https: true
-- host: hyperpay.com
-  http_status: 301
+  tls_version: TLSv1.3
+- cert_expires: May 16 21:58:02 2027 GMT
+  host: hyperpay.docs.oppwa.com
+  hsts: true
+  hsts_max_age: 31536000
   https: true
-  note: Redirects to www.hyperpay.com.
-- cert_expires: Aug 11 00:52:34 2026 GMT
+  tls_version: TLSv1.3
+- cert_expires: Mar  8 22:56:39 2027 GMT
   host: eu-prod.oppwa.com
   hsts: true
-  hsts_include_subdomains: true
   hsts_max_age: 63072000
-  hsts_preload: true
-  http_status: 200
   https: true
-  note: Production (live) API host of the ACI / OPPWA platform HyperPay runs on.
-- cert_expires: Aug 11 00:52:34 2026 GMT
-  host: test.oppwa.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 63072000
-  hsts_preload: true
-  http_status: 200
-  https: true
-  note: Integration / test API host.
-- host: hyperpay.docs.oppwa.com
-  http_status: 200
-  https: true
-  note: Developer documentation portal.
-hosts_probed: 5
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: HyperPay Domain Security
 name_suffix: Domain Security
-overview: Domain security posture for HyperPay, probed live across 5 host(s) and 0 registrable domain(s). 5 host(s) serve HTTPS; 2 advertise HSTS.
+overview: 'Domain security posture for HyperPay, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: HyperPay
 provider_slug: hyperpay
 slug: hyperpay-domain-security
 source_filename: hyperpay-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.hyperpay.com\n  https: true\n  http_status: 200\n  cert_expires: Mar 26 23:59:59 2027 GMT\n  hsts: false\n- host: hyperpay.com\n  https: true\n  http_status: 301\n  note: Redirects to www.hyperpay.com.\n- host: eu-prod.oppwa.com\n  https: true\n  http_status: 200\n  cert_expires: Aug 11 00:52:34 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  note: Production (live) API host of the ACI / OPPWA platform HyperPay runs on.\n- host: test.oppwa.com\n  https: true\n  http_status: 200\n  cert_expires: Aug 11 00:52:34 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  note: Integration / test API host.\n- host: hyperpay.docs.oppwa.com\n  https: true\n  http_status: 200\n  note: Developer documentation portal.\nnotes: >-\n  API traffic terminates on\
-  \ the ACI / OPPWA hosts (eu-prod.oppwa.com live,\n  test.oppwa.com test), which enforce HSTS with a two-year max-age, subdomain\n  inclusion, and preload. All payment operations require TLS. HyperPay is a\n  PCI-DSS Level 1 certified payment service provider; using the COPYandPAY widget\n  keeps raw card data off the merchant server, while Server-to-Server requires the\n  merchant to hold PCI-DSS scope.\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.hyperpay.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 26 23:59:59 2027 GMT\n  hsts: false\n- host: hyperpay.docs.oppwa.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 16 21:58:02 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: eu-prod.oppwa.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 22:56:39 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: hyperpay.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: oppwa.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/hyperpay/security/hyperpay-domain-security.yml
-summary_line: HSTS
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Payments
 - Payment Gateway

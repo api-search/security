@@ -104,7 +104,7 @@ tags:
 - Dictionaries
 - Open Source
 - Wikimedia
-- MediaWiki
+- Media Wiki
 - Linguistics
 - Open Data
 - Public APIs

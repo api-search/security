@@ -36,9 +36,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/tareno-co/authentication/tareno-co-authentication.yml
 summary_line: 1 scheme
 tags:
-- AI
+- Artificial Intelligence
 - Social Media
 - Automation
 - Content Management
-- SaaS
+- Software-as-a-Service
 ---

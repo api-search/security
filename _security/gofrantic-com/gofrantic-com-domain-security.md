@@ -42,5 +42,5 @@ tags:
 - Bounty
 - Marketplace
 - Payments
-- OpenLedger
+- Open Ledger
 ---

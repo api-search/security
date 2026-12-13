@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: spl-openapi.json
+  format: json
+  label: SPL National Address Services
+  slug: spl-national-address-services
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/api360/openapi/spl-openapi.json
 auth_types: []
 description: Authentication methods as published on the API360 documentation pages.
 kind: authentication

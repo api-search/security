@@ -153,12 +153,6 @@ api_specs:
   slug: credo-ai-triggers-and-actions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/credo-ai/openapi/credo-ai-triggers-and-actions-api-openapi.yml
-- filename: credo-ai-use-case-api-openapi.yml
-  format: yaml
-  label: Credo AI Use Case API
-  slug: credo-ai-use-case-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/credo-ai/openapi/credo-ai-use-case-api-openapi.yml
 - filename: credo-ai-use-case-controls-api-openapi.yml
   format: yaml
   label: Credo AI Use Case Controls API
@@ -243,6 +237,24 @@ api_specs:
   slug: credo-ai-relationship-types-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/credo-ai/openapi/credo-ai-relationship-types-api-openapi.yml
+- filename: credo-ai-use-case-api-openapi.yml
+  format: yaml
+  label: Credo AI Use Case API
+  slug: credo-ai-use-case-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/credo-ai/openapi/credo-ai-use-case-api-openapi.yml
+- filename: credoai-audit-logs-api-openapi.yml
+  format: yaml
+  label: Credo AI Audit Logs API
+  slug: credoai-audit-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/credo-ai/openapi/credoai-audit-logs-api-openapi.yml
+- filename: credoai-shadow-ai-api-openapi.yml
+  format: yaml
+  label: Credo AI Shadow AI API
+  slug: credoai-shadow-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/credo-ai/openapi/credoai-shadow-ai-api-openapi.yml
 auth_types:
 - apiKey
 - http
@@ -293,7 +305,7 @@ summary_line: apiKey/http · 2 schemes
 tags:
 - Company
 - AI Governance
-- ai-risk-management
+- AI Risk Management
 - Responsible AI
 - Compliance
 - RegTech

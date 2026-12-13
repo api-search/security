@@ -77,5 +77,5 @@ tags:
 - QR Codes
 - Barcodes
 - Analytics
-- Dynamic links
+- Dynamic Links
 ---

@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/ebbcarbon/security/ebbcarbon-domain-s
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Climate Tech
-- WaterSecurity
+- Water Security
 - Carbon Removal
 - Desalination
 - Cleantech

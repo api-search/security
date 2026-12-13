@@ -61,15 +61,15 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Travel
 - Hospitality
-- accommodation-data
-- hotel-api
+- Accommodation Data
+- Hotel API
 - Vacation Rentals
 - Short-Term Rental
 - Airbnb
 - Booking.com
 - Vrbo
-- google-hotels
-- cross-ota-price-comparison
+- Google Hotels
+- Cross Ota Price Comparison
 - Availability
 - Reviews
 - REST

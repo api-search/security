@@ -62,7 +62,7 @@ source_yaml_url: https://artifacts.apis.io/crawlgraph/security/crawlgraph-domain
 summary_line: TLSv1.3 · HSTS
 tags:
 - SEO
-- backlink-intelligence
+- Backlink Intelligence
 - MarTech
 - Competitive Intelligence
 - Web Data

@@ -3,6 +3,48 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
+- filename: apyhub-e-commerce-quick-tools-api-openapi.yml
+  format: yaml
+  label: ApyHub E-commerce Quick Tools API
+  slug: apyhub-e-commerce-quick-tools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apyhub/openapi/apyhub-e-commerce-quick-tools-api-openapi.yml
+- filename: apyhub-file-security-api-openapi.yml
+  format: yaml
+  label: ApyHub File Security API
+  slug: apyhub-file-security-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apyhub/openapi/apyhub-file-security-api-openapi.yml
+- filename: apyhub-standard-data-api-openapi.yml
+  format: yaml
+  label: ApyHub Standard Data API
+  slug: apyhub-standard-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apyhub/openapi/apyhub-standard-data-api-openapi.yml
+- filename: apyhub-convert-api-openapi.yml
+  format: yaml
+  label: ApyHub Convert API
+  slug: apyhub-convert-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apyhub/openapi/apyhub-convert-api-openapi.yml
+- filename: apyhub-currency-api-openapi.yml
+  format: yaml
+  label: ApyHub Currency API
+  slug: apyhub-currency-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apyhub/openapi/apyhub-currency-api-openapi.yml
+- filename: apyhub-extract-api-openapi.yml
+  format: yaml
+  label: ApyHub Extract API
+  slug: apyhub-extract-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apyhub/openapi/apyhub-extract-api-openapi.yml
+- filename: apyhub-generate-api-openapi.yml
+  format: yaml
+  label: ApyHub Generate API
+  slug: apyhub-generate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apyhub/openapi/apyhub-generate-api-openapi.yml
 - filename: apyhub-artificial-intelligence-api-openapi.yml
   format: yaml
   label: ApyHub Artificial Intelligence API
@@ -39,12 +81,6 @@ api_specs:
   slug: apyhub-developer-tools-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apyhub/openapi/apyhub-developer-tools-api-openapi.yml
-- filename: apyhub-e-commerce-quick-tools-api-openapi.yml
-  format: yaml
-  label: ApyHub E-commerce Quick Tools API
-  slug: apyhub-e-commerce-quick-tools-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apyhub/openapi/apyhub-e-commerce-quick-tools-api-openapi.yml
 - filename: apyhub-file-conversion-api-openapi.yml
   format: yaml
   label: ApyHub File Conversion API
@@ -57,12 +93,6 @@ api_specs:
   slug: apyhub-file-manipulation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apyhub/openapi/apyhub-file-manipulation-api-openapi.yml
-- filename: apyhub-file-security-api-openapi.yml
-  format: yaml
-  label: ApyHub File Security API
-  slug: apyhub-file-security-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apyhub/openapi/apyhub-file-security-api-openapi.yml
 - filename: apyhub-finance-api-openapi.yml
   format: yaml
   label: ApyHub Finance API
@@ -105,42 +135,12 @@ api_specs:
   slug: apyhub-smart-generation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apyhub/openapi/apyhub-smart-generation-api-openapi.yml
-- filename: apyhub-standard-data-api-openapi.yml
-  format: yaml
-  label: ApyHub Standard Data API
-  slug: apyhub-standard-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apyhub/openapi/apyhub-standard-data-api-openapi.yml
 - filename: apyhub-uncategorized-api-openapi.yml
   format: yaml
   label: ApyHub Uncategorized API
   slug: apyhub-uncategorized-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apyhub/openapi/apyhub-uncategorized-api-openapi.yml
-- filename: apyhub-convert-api-openapi.yml
-  format: yaml
-  label: ApyHub Convert API
-  slug: apyhub-convert-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apyhub/openapi/apyhub-convert-api-openapi.yml
-- filename: apyhub-currency-api-openapi.yml
-  format: yaml
-  label: ApyHub Currency API
-  slug: apyhub-currency-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apyhub/openapi/apyhub-currency-api-openapi.yml
-- filename: apyhub-extract-api-openapi.yml
-  format: yaml
-  label: ApyHub Extract API
-  slug: apyhub-extract-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apyhub/openapi/apyhub-extract-api-openapi.yml
-- filename: apyhub-generate-api-openapi.yml
-  format: yaml
-  label: ApyHub Generate API
-  slug: apyhub-generate-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apyhub/openapi/apyhub-generate-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

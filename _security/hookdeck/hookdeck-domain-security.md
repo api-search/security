@@ -126,40 +126,97 @@ api_specs:
   slug: hookdeck-topics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-topics-api-openapi.yml
+- filename: hookdeck-api-keys-api-openapi.yml
+  format: yaml
+  label: Hookdeck API Keys API
+  slug: hookdeck-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-api-keys-api-openapi.yml
+- filename: hookdeck-bulk-cancel-events-api-openapi.yml
+  format: yaml
+  label: Hookdeck Bulk cancel events API
+  slug: hookdeck-bulk-cancel-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-bulk-cancel-events-api-openapi.yml
+- filename: hookdeck-bulk-replay-requests-api-openapi.yml
+  format: yaml
+  label: Hookdeck Bulk replay requests API
+  slug: hookdeck-bulk-replay-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-bulk-replay-requests-api-openapi.yml
+- filename: hookdeck-bulk-retry-events-api-openapi.yml
+  format: yaml
+  label: Hookdeck Bulk retry events API
+  slug: hookdeck-bulk-retry-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-bulk-retry-events-api-openapi.yml
+- filename: hookdeck-bulk-retry-ignored-events-api-openapi.yml
+  format: yaml
+  label: Hookdeck Bulk retry ignored events API
+  slug: hookdeck-bulk-retry-ignored-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-bulk-retry-ignored-events-api-openapi.yml
+- filename: hookdeck-bulk-retry-requests-api-openapi.yml
+  format: yaml
+  label: Hookdeck Bulk retry requests API
+  slug: hookdeck-bulk-retry-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-bulk-retry-requests-api-openapi.yml
+- filename: hookdeck-organizations-api-openapi.yml
+  format: yaml
+  label: Hookdeck Organizations API
+  slug: hookdeck-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-organizations-api-openapi.yml
+- filename: hookdeck-projects-api-openapi.yml
+  format: yaml
+  label: Hookdeck Projects API
+  slug: hookdeck-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-projects-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: quarantine
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: hookdeck.com
   spf: true
 hosts:
-- cert_expires: Sep 24 19:39:58 2026 GMT
+- cert_expires: Jan 24 19:24:44 2027 GMT
+  host: www.hookdeck.com
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jan 28 16:23:56 2027 GMT
   host: hookdeck.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  3 20:24:33 2026 GMT
+- cert_expires: Feb 28 07:30:38 2027 GMT
   host: api.hookdeck.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Hookdeck Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Hookdeck, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Hookdeck, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Hookdeck
 provider_slug: hookdeck
 slug: hookdeck-domain-security
 source_filename: hookdeck-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: hookdeck.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 24 19:39:58 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.hookdeck.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  3 20:24:33 2026 GMT\n  hsts: null\ndomains:\n- domain: hookdeck.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.hookdeck.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 19:24:44 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: hookdeck.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 16:23:56 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.hookdeck.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 07:30:38 2027 GMT\n  hsts: null\ndomains:\n- domain: hookdeck.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/hookdeck/security/hookdeck-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -33,5 +33,5 @@ tags:
 - Sales pages
 - Email Automation
 - Course Delivery
-- BusinessTools
+- Business Tools
 ---

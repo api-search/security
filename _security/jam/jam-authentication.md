@@ -2,6 +2,37 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: jam-discovery-api-openapi.yml
+  format: yaml
+  label: Jam Discovery API
+  slug: jam-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jam/openapi/jam-discovery-api-openapi.yml
+- filename: jam-health-api-openapi.yml
+  format: yaml
+  label: Jam Health API
+  slug: jam-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jam/openapi/jam-health-api-openapi.yml
+- filename: jam-identity-api-openapi.yml
+  format: yaml
+  label: Jam Identity API
+  slug: jam-identity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jam/openapi/jam-identity-api-openapi.yml
+- filename: jam-oauth-api-openapi.yml
+  format: yaml
+  label: Jam OAuth API
+  slug: jam-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jam/openapi/jam-oauth-api-openapi.yml
+- filename: jam-openapi-json-api-openapi.yml
+  format: yaml
+  label: Jam Openapi.json API
+  slug: jam-openapi-json-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jam/openapi/jam-openapi-json-api-openapi.yml
 auth_types:
 - oauth2
 - http

@@ -60,22 +60,42 @@ api_specs:
   slug: smklog-com-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/smklog-com/openapi/smklog-com-webhooks-api-openapi.yml
+- filename: smklog-com-checkout-api-openapi.yml
+  format: yaml
+  label: SMKlog Checkout API
+  slug: smklog-com-checkout-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/smklog-com/openapi/smklog-com-checkout-api-openapi.yml
+- filename: smklog-com-quotes-api-openapi.yml
+  format: yaml
+  label: SMKlog Quotes API
+  slug: smklog-com-quotes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/smklog-com/openapi/smklog-com-quotes-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    agents: []
+    checked: '2026-12-07'
+    index:
+    - alpn:
+      - h2
+      target: quote-api.smklog.com
+    published: true
   dnssec: true
   domain: smklog.com
   spf: true
 hosts:
-- cert_expires: Nov 20 02:45:24 2026 GMT
+- cert_expires: Jan 18 05:56:18 2027 GMT
   host: smklog.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 18 21:27:59 2026 GMT
+- cert_expires: Feb 16 11:01:49 2027 GMT
   host: quote-api.smklog.com
   hsts: false
   https: true
@@ -93,7 +113,7 @@ slug: smklog-com-domain-security
 source_filename: smklog-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: smklog.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 20 02:45:24 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: quote-api.smklog.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 18 21:27:59 2026 GMT\n  hsts: false\ndomains:\n- domain: smklog.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: smklog.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 05:56:18 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: quote-api.smklog.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 11:01:49 2027 GMT\n  hsts: false\ndomains:\n- domain: smklog.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: true\n    index:\n    - target: quote-api.smklog.com\n      alpn:\n      - h2\n    agents: []\n"
 source_yaml_url: https://artifacts.apis.io/smklog-com/security/smklog-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
@@ -101,7 +121,7 @@ tags:
 - Shipping
 - Logistics
 - Parcel Shipping
-- shipping-rates
+- Shipping Rates
 - Shipping Labels
 - E-Commerce
 - Agents

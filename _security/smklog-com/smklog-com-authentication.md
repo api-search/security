@@ -62,6 +62,18 @@ api_specs:
   slug: smklog-com-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/smklog-com/openapi/smklog-com-webhooks-api-openapi.yml
+- filename: smklog-com-checkout-api-openapi.yml
+  format: yaml
+  label: SMKlog Checkout API
+  slug: smklog-com-checkout-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/smklog-com/openapi/smklog-com-checkout-api-openapi.yml
+- filename: smklog-com-quotes-api-openapi.yml
+  format: yaml
+  label: SMKlog Quotes API
+  slug: smklog-com-quotes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/smklog-com/openapi/smklog-com-quotes-api-openapi.yml
 auth_types:
 - none
 - oauth2
@@ -121,7 +133,7 @@ tags:
 - Shipping
 - Logistics
 - Parcel Shipping
-- shipping-rates
+- Shipping Rates
 - Shipping Labels
 - E-Commerce
 - Agents

@@ -119,6 +119,6 @@ tags:
 - Browser Agents
 - payments (QR)
 - Agent Readiness
-- Llms.txt
+- llms.txt
 - capability tokens
 ---

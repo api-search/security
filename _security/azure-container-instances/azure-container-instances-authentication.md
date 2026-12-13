@@ -20,6 +20,12 @@ api_specs:
   slug: azure-container-instances-sandboxgroups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-container-instances/openapi/azure-container-instances-sandboxgroups-api-openapi.yml
+- filename: azure-container-instances-container-groups-api-openapi.yml
+  format: yaml
+  label: Azure Container Instances Container Groups API
+  slug: azure-container-instances-container-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-container-instances/openapi/azure-container-instances-container-groups-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

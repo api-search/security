@@ -65,22 +65,25 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: lambda.ai
   spf: true
 hosts:
-- cert_expires: Sep 25 02:35:14 2026 GMT
+- cert_expires: Mar  2 12:58:11 2027 GMT
   host: lambda.ai
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  6 06:14:15 2026 GMT
+- cert_expires: Mar  2 12:58:11 2027 GMT
   host: cloud.lambda.ai
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 29 06:00:59 2026 GMT
+- cert_expires: Dec 25 09:05:32 2026 GMT
   host: docs.lambda.ai
   hsts: false
   https: true
@@ -98,7 +101,7 @@ slug: lambda-labs-domain-security
 source_filename: lambda-labs-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: lambda.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 02:35:14 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: cloud.lambda.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 06:14:15 2026 GMT\n  hsts: null\n- host: docs.lambda.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 29 06:00:59 2026 GMT\n  hsts: false\ndomains:\n- domain: lambda.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: lambda.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 12:58:11 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: cloud.lambda.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 12:58:11 2027 GMT\n  hsts: null\n- host: docs.lambda.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 25 09:05:32 2026 GMT\n  hsts: false\ndomains:\n- domain: lambda.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/lambda-labs/security/lambda-labs-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -31,8 +31,8 @@ source_yaml_url: https://artifacts.apis.io/buyandship/security/buyandship-domain
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- ParcelForwarding
-- GlobalShopping
+- Parcel Forwarding
+- Global Shopping
 - Hong Kong
 - E-Commerce
 ---

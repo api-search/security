@@ -32,6 +32,6 @@ tags:
 - Company
 - Cloud Computing
 - Big Data
-- EducationTech
-- MediaSolutions
+- Education Tech
+- Media Solutions
 ---

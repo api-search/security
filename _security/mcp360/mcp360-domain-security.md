@@ -274,7 +274,7 @@ tags:
 - Unified API
 - API Gateway
 - No-Code
-- Llms.txt
+- llms.txt
 - SEO
 - Search
 - SERP

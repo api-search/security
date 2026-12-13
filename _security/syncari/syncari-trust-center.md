@@ -29,7 +29,7 @@ summary_line: SOC 2 Type II, HIPAA, GDPR, CCPA, Standard Contractual Clauses (SC
 tags:
 - Company
 - Master Data Management
-- data-unification
+- Data Unification
 - Data Integration
 - iPaaS
 - Data Quality

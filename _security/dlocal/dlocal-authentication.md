@@ -3,12 +3,6 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: dlocal-payouts-api-openapi.yml
-  format: yaml
-  label: dLocal Payouts API
-  slug: dlocal-payouts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dlocal/openapi/dlocal-payouts-api-openapi.yml
 - filename: dlocal-accounts-api-openapi.yml
   format: yaml
   label: dLocal Accounts API
@@ -33,12 +27,6 @@ api_specs:
   slug: dlocal-chargebacks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dlocal/openapi/dlocal-chargebacks-api-openapi.yml
-- filename: dlocal-currency-api-openapi.yml
-  format: yaml
-  label: dLocal Currency API
-  slug: dlocal-currency-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dlocal/openapi/dlocal-currency-api-openapi.yml
 - filename: dlocal-documents-api-openapi.yml
   format: yaml
   label: dLocal Documents API
@@ -93,6 +81,12 @@ api_specs:
   slug: dlocal-verifications-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dlocal/openapi/dlocal-verifications-api-openapi.yml
+- filename: dlocal-currency-api-openapi.yml
+  format: yaml
+  label: dLocal Currency API
+  slug: dlocal-currency-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dlocal/openapi/dlocal-currency-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

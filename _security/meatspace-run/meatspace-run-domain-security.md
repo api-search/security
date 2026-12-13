@@ -63,6 +63,6 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - Artificial Intelligence
-- Human-in-the-Loop
+- Human-in-the-loop
 - Automation
 ---

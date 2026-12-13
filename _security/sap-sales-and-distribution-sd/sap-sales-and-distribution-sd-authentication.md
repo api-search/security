@@ -298,23 +298,52 @@ schemes:
 - name: basicAuth
   scheme: basic
   sources:
-  - openapi/sap-sd-billing-document-openapi.yml
-  - openapi/sap-sd-credit-management-openapi.yml
-  - openapi/sap-sd-credit-memo-request-openapi.yml
-  - openapi/sap-sd-customer-master-data-openapi.yml
-  - openapi/sap-sd-customer-material-openapi.yml
-  - openapi/sap-sd-customer-return-openapi.yml
-  - openapi/sap-sd-customer-returns-delivery-openapi.yml
-  - openapi/sap-sd-debit-memo-request-openapi.yml
-  - openapi/sap-sd-inbound-delivery-openapi.yml
-  - openapi/sap-sd-material-master-openapi.yml
-  - openapi/sap-sd-outbound-delivery-openapi.yml
-  - openapi/sap-sd-pricing-openapi.yml
-  - openapi/sap-sd-sales-contract-openapi.yml
-  - openapi/sap-sd-sales-inquiry-openapi.yml
-  - openapi/sap-sd-sales-order-openapi.yml
-  - openapi/sap-sd-sales-quotation-openapi.yml
-  - openapi/sap-sd-sales-scheduling-agreement-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-billing-document-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-billing-document-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-billing-document-partner-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-business-partner-address-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-business-partner-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-condition-record-validity-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-credit-account-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-credit-exposure-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-credit-limit-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-credit-memo-request-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-credit-memo-request-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-customer-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-customer-material-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-customer-return-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-customer-return-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-customer-sales-area-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-debit-memo-request-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-debit-memo-request-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-inbound-delivery-header-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-inbound-delivery-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-outbound-delivery-header-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-outbound-delivery-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-outbound-delivery-partner-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-pricing-condition-record-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-product-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-product-description-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-product-plant-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-product-sales-delivery-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-returns-delivery-header-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-returns-delivery-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-contract-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-contract-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-inquiry-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-inquiry-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-order-header-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-order-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-order-partner-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-order-pricing-element-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-order-schedule-line-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-order-text-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-quotation-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-quotation-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-quotation-partner-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-schedule-line-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-scheduling-agreement-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-scheduling-agreement-item-api-openapi.yml
   type: http
 - flows:
   - flow: clientCredentials
@@ -322,31 +351,66 @@ schemes:
     tokenUrl: https://{tenant}.authentication.{landscape}.hana.ondemand.com/oauth/token
   name: oauth2
   sources:
-  - openapi/sap-sd-billing-document-openapi.yml
-  - openapi/sap-sd-credit-management-openapi.yml
-  - openapi/sap-sd-credit-memo-request-openapi.yml
-  - openapi/sap-sd-customer-master-data-openapi.yml
-  - openapi/sap-sd-customer-material-openapi.yml
-  - openapi/sap-sd-customer-return-openapi.yml
-  - openapi/sap-sd-customer-returns-delivery-openapi.yml
-  - openapi/sap-sd-debit-memo-request-openapi.yml
-  - openapi/sap-sd-inbound-delivery-openapi.yml
-  - openapi/sap-sd-material-master-openapi.yml
-  - openapi/sap-sd-outbound-delivery-openapi.yml
-  - openapi/sap-sd-pricing-openapi.yml
-  - openapi/sap-sd-sales-contract-openapi.yml
-  - openapi/sap-sd-sales-inquiry-openapi.yml
-  - openapi/sap-sd-sales-order-openapi.yml
-  - openapi/sap-sd-sales-quotation-openapi.yml
-  - openapi/sap-sd-sales-scheduling-agreement-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-billing-document-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-billing-document-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-billing-document-partner-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-business-partner-address-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-business-partner-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-condition-record-validity-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-credit-account-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-credit-exposure-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-credit-limit-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-credit-memo-request-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-credit-memo-request-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-customer-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-customer-material-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-customer-return-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-customer-return-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-customer-sales-area-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-debit-memo-request-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-debit-memo-request-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-inbound-delivery-header-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-inbound-delivery-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-outbound-delivery-header-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-outbound-delivery-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-outbound-delivery-partner-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-pricing-condition-record-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-product-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-product-description-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-product-plant-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-product-sales-delivery-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-returns-delivery-header-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-returns-delivery-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-contract-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-contract-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-inquiry-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-inquiry-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-order-header-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-order-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-order-partner-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-order-pricing-element-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-order-schedule-line-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-order-text-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-quotation-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-quotation-item-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-sales-quotation-partner-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-schedule-line-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-scheduling-agreement-api-openapi.yml
+  - openapi/sap-sales-and-distribution-sd-scheduling-agreement-item-api-openapi.yml
   type: oauth2
 slug: sap-sales-and-distribution-sd-authentication
 source_filename: sap-sales-and-distribution-sd-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/sap-sd-billing-document-openapi.yml, openapi/sap-sd-credit-management-openapi.yml,\n  openapi/sap-sd-credit-memo-request-openapi.yml, openapi/sap-sd-customer-master-data-openapi.yml,\n  openapi/sap-sd-customer-material-openapi.yml, openapi/sap-sd-customer-return-openapi.yml,\n  openapi/sap-sd-customer-returns-delivery-openapi.yml, openapi/sap-sd-debit-memo-request-openapi.yml,\n  openapi/sap-sd-inbound-delivery-openapi.yml, openapi/sap-sd-material-master-openapi.yml, openapi/sap-sd-outbound-delivery-openapi.yml,\n  openapi/sap-sd-pricing-openapi.yml ...\nsummary:\n  types:\n  - http\n  - oauth2\n  oauth2_flows:\n  - clientCredentials\nschemes:\n- name: basicAuth\n  type: http\n  scheme: basic\n  sources:\n  - openapi/sap-sd-billing-document-openapi.yml\n  - openapi/sap-sd-credit-management-openapi.yml\n  - openapi/sap-sd-credit-memo-request-openapi.yml\n  - openapi/sap-sd-customer-master-data-openapi.yml\n  - openapi/sap-sd-customer-material-openapi.yml\n\
-  \  - openapi/sap-sd-customer-return-openapi.yml\n  - openapi/sap-sd-customer-returns-delivery-openapi.yml\n  - openapi/sap-sd-debit-memo-request-openapi.yml\n  - openapi/sap-sd-inbound-delivery-openapi.yml\n  - openapi/sap-sd-material-master-openapi.yml\n  - openapi/sap-sd-outbound-delivery-openapi.yml\n  - openapi/sap-sd-pricing-openapi.yml\n  - openapi/sap-sd-sales-contract-openapi.yml\n  - openapi/sap-sd-sales-inquiry-openapi.yml\n  - openapi/sap-sd-sales-order-openapi.yml\n  - openapi/sap-sd-sales-quotation-openapi.yml\n  - openapi/sap-sd-sales-scheduling-agreement-openapi.yml\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: clientCredentials\n    tokenUrl: https://{tenant}.authentication.{landscape}.hana.ondemand.com/oauth/token\n    scopes: 1\n  sources:\n  - openapi/sap-sd-billing-document-openapi.yml\n  - openapi/sap-sd-credit-management-openapi.yml\n  - openapi/sap-sd-credit-memo-request-openapi.yml\n  - openapi/sap-sd-customer-master-data-openapi.yml\n  - openapi/sap-sd-customer-material-openapi.yml\n\
-  \  - openapi/sap-sd-customer-return-openapi.yml\n  - openapi/sap-sd-customer-returns-delivery-openapi.yml\n  - openapi/sap-sd-debit-memo-request-openapi.yml\n  - openapi/sap-sd-inbound-delivery-openapi.yml\n  - openapi/sap-sd-material-master-openapi.yml\n  - openapi/sap-sd-outbound-delivery-openapi.yml\n  - openapi/sap-sd-pricing-openapi.yml\n  - openapi/sap-sd-sales-contract-openapi.yml\n  - openapi/sap-sd-sales-inquiry-openapi.yml\n  - openapi/sap-sd-sales-order-openapi.yml\n  - openapi/sap-sd-sales-quotation-openapi.yml\n  - openapi/sap-sd-sales-scheduling-agreement-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/sap-sales-and-distribution-sd-billing-document-api-openapi.yml, openapi/sap-sales-and-distribution-sd-billing-document-item-api-openapi.yml,\n  openapi/sap-sales-and-distribution-sd-billing-document-partner-api-openapi.yml, openapi/sap-sales-and-distribution-sd-business-partner-address-api-openapi.yml,\n  openapi/sap-sales-and-distribution-sd-business-partner-api-openapi.yml, openapi/sap-sales-and-distribution-sd-condition-record-validity-api-openapi.yml,\n  openapi/sap-sales-and-distribution-sd-credit-account-api-openapi.yml, openapi/sap-sales-and-distribution-sd-credit-exposure-api-openapi.yml,\n  openapi/sap-sales-and-distribution-sd-credit-limit-api-openapi.yml, openapi/sap-sales-and-distribution-sd-credit-memo-request-api-openapi.yml,\n  openapi/sap-sales-and-distribution-sd-credit-memo-request-item-api-openapi.yml, openapi/sap-sales-and-distribution-sd-customer-api-openapi.yml\n  ...\nsummary:\n  types:\n  - http\n\
+  \  - oauth2\n  oauth2_flows:\n  - clientCredentials\nschemes:\n- name: basicAuth\n  type: http\n  scheme: basic\n  sources:\n  - openapi/sap-sales-and-distribution-sd-billing-document-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-billing-document-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-billing-document-partner-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-business-partner-address-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-business-partner-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-condition-record-validity-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-credit-account-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-credit-exposure-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-credit-limit-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-credit-memo-request-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-credit-memo-request-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-customer-api-openapi.yml\n\
+  \  - openapi/sap-sales-and-distribution-sd-customer-material-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-customer-return-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-customer-return-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-customer-sales-area-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-debit-memo-request-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-debit-memo-request-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-inbound-delivery-header-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-inbound-delivery-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-outbound-delivery-header-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-outbound-delivery-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-outbound-delivery-partner-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-pricing-condition-record-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-product-api-openapi.yml\n\
+  \  - openapi/sap-sales-and-distribution-sd-product-description-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-product-plant-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-product-sales-delivery-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-returns-delivery-header-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-returns-delivery-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-contract-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-contract-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-inquiry-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-inquiry-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-order-header-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-order-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-order-partner-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-order-pricing-element-api-openapi.yml\n\
+  \  - openapi/sap-sales-and-distribution-sd-sales-order-schedule-line-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-order-text-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-quotation-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-quotation-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-quotation-partner-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-schedule-line-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-scheduling-agreement-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-scheduling-agreement-item-api-openapi.yml\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: clientCredentials\n    tokenUrl: https://{tenant}.authentication.{landscape}.hana.ondemand.com/oauth/token\n    scopes: 1\n  sources:\n  - openapi/sap-sales-and-distribution-sd-billing-document-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-billing-document-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-billing-document-partner-api-openapi.yml\n\
+  \  - openapi/sap-sales-and-distribution-sd-business-partner-address-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-business-partner-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-condition-record-validity-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-credit-account-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-credit-exposure-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-credit-limit-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-credit-memo-request-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-credit-memo-request-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-customer-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-customer-material-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-customer-return-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-customer-return-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-customer-sales-area-api-openapi.yml\n\
+  \  - openapi/sap-sales-and-distribution-sd-debit-memo-request-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-debit-memo-request-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-inbound-delivery-header-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-inbound-delivery-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-outbound-delivery-header-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-outbound-delivery-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-outbound-delivery-partner-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-pricing-condition-record-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-product-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-product-description-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-product-plant-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-product-sales-delivery-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-returns-delivery-header-api-openapi.yml\n\
+  \  - openapi/sap-sales-and-distribution-sd-returns-delivery-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-contract-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-contract-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-inquiry-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-inquiry-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-order-header-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-order-item-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-order-partner-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-order-pricing-element-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-order-schedule-line-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-order-text-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-quotation-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-sales-quotation-item-api-openapi.yml\n\
+  \  - openapi/sap-sales-and-distribution-sd-sales-quotation-partner-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-schedule-line-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-scheduling-agreement-api-openapi.yml\n  - openapi/sap-sales-and-distribution-sd-scheduling-agreement-item-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/sap-sales-and-distribution-sd/authentication/sap-sales-and-distribution-sd-authentication.yml
 summary_line: http/oauth2 · 2 schemes
 tags:

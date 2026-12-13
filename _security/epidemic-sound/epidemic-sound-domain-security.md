@@ -59,22 +59,25 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: epidemicsound.com
   spf: true
 hosts:
-- cert_expires: Sep 25 18:42:48 2026 GMT
+- cert_expires: Jan 23 16:53:12 2027 GMT
   host: www.epidemicsound.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 16 23:17:32 2026 GMT
+- cert_expires: Feb 12 20:21:09 2027 GMT
   host: developers.epidemicsound.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 16 23:17:32 2026 GMT
+- cert_expires: Feb 12 20:21:09 2027 GMT
   host: partner-content-api.epidemicsound.com
   hsts: null
   https: true
@@ -92,7 +95,7 @@ slug: epidemic-sound-domain-security
 source_filename: epidemic-sound-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.epidemicsound.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 18:42:48 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.epidemicsound.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 16 23:17:32 2026 GMT\n  hsts: false\n- host: partner-content-api.epidemicsound.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 16 23:17:32 2026 GMT\n  hsts: null\ndomains:\n- domain: epidemicsound.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.epidemicsound.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 16:53:12 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.epidemicsound.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 20:21:09 2027 GMT\n  hsts: false\n- host: partner-content-api.epidemicsound.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 20:21:09 2027 GMT\n  hsts: null\ndomains:\n- domain: epidemicsound.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/epidemic-sound/security/epidemic-sound-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

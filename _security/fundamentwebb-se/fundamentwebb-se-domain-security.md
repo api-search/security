@@ -49,7 +49,7 @@ source_yaml: "generated: '2026-11-09'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/fundamentwebb-se/security/fundamentwebb-se-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- WebAgency
+- Web Agency
 - Web Design
 - Small Business
 - Sweden

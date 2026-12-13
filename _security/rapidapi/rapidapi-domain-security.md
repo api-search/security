@@ -174,6 +174,42 @@ api_specs:
   slug: rapidapi-graph-ql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-graph-ql-api-openapi.yml
+- filename: access-file-extractor.postman_collection.json
+  format: json
+  label: Access File Extractor by Flamingo APIs
+  slug: flamingo-apis-access-file-extractor
+  spec_type: Postman
+  url: https://raw.githubusercontent.com/israeldi/flamingo-api-examples/main/postman/access-file-extractor.postman_collection.json
+- filename: openapi.json
+  format: json
+  label: CreativePack by Flamingo APIs
+  slug: flamingo-apis-creativepack
+  spec_type: OpenAPI
+  url: https://creativepack.flamingoapis.synology.me:8443/openapi.json
+- filename: patterncopy-pdf.postman_collection.json
+  format: json
+  label: PatternCopy PDF by Flamingo APIs
+  slug: flamingo-apis-patterncopy-pdf
+  spec_type: Postman
+  url: https://raw.githubusercontent.com/israeldi/flamingo-api-examples/main/postman/patterncopy-pdf.postman_collection.json
+- filename: shelfrelay-onix.postman_collection.json
+  format: json
+  label: ShelfRelay ONIX by Flamingo APIs
+  slug: flamingo-apis-shelfrelay-onix
+  spec_type: Postman
+  url: https://raw.githubusercontent.com/israeldi/flamingo-api-examples/main/postman/shelfrelay-onix.postman_collection.json
+- filename: calcreceipt.postman_collection.json
+  format: json
+  label: CalcReceipt by Flamingo APIs
+  slug: flamingo-apis-calcreceipt
+  spec_type: Postman
+  url: https://raw.githubusercontent.com/israeldi/flamingo-api-examples/main/postman/calcreceipt.postman_collection.json
+- filename: archiveproof.postman_collection.json
+  format: json
+  label: ArchiveProof by Flamingo APIs
+  slug: flamingo-apis-archiveproof
+  spec_type: Postman
+  url: https://raw.githubusercontent.com/israeldi/flamingo-api-examples/main/postman/archiveproof.postman_collection.json
 description: ''
 domains:
 - caa: []

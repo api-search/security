@@ -51,7 +51,6 @@ tags:
 - Decentralized Exchange
 - MEV
 - Ethereum
-- Uniswap V4
 - JSON-RPC
 - Blockchain
 - Trading

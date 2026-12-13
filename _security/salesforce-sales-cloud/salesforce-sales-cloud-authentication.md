@@ -280,32 +280,83 @@ schemes:
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
   sources:
-  - openapi/salesforce-sales-cloud-analytics-api-openapi.yml
-  - openapi/salesforce-sales-cloud-apex-rest-api-openapi.yml
-  - openapi/salesforce-sales-cloud-bulk-api-openapi.yml
-  - openapi/salesforce-sales-cloud-change-data-capture-api-openapi.yml
-  - openapi/salesforce-sales-cloud-composite-api-openapi.yml
-  - openapi/salesforce-sales-cloud-connect-api-openapi.yml
-  - openapi/salesforce-sales-cloud-graphql-api-openapi.yml
-  - openapi/salesforce-sales-cloud-platform-events-api-openapi.yml
-  - openapi/salesforce-sales-cloud-tooling-api-openapi.yml
-  - openapi/salesforce-sales-cloud-ui-api-openapi.yml
+  - openapi/salesforce-sales-cloud-change-events-api-openapi.yml
+  - openapi/salesforce-sales-cloud-communities-api-openapi.yml
+  - openapi/salesforce-sales-cloud-completions-api-openapi.yml
+  - openapi/salesforce-sales-cloud-custom-endpoints-api-openapi.yml
+  - openapi/salesforce-sales-cloud-dashboards-api-openapi.yml
+  - openapi/salesforce-sales-cloud-event-schema-api-openapi.yml
+  - openapi/salesforce-sales-cloud-execute-anonymous-api-openapi.yml
+  - openapi/salesforce-sales-cloud-feed-items-api-openapi.yml
+  - openapi/salesforce-sales-cloud-feeds-api-openapi.yml
+  - openapi/salesforce-sales-cloud-files-api-openapi.yml
+  - openapi/salesforce-sales-cloud-groups-api-openapi.yml
+  - openapi/salesforce-sales-cloud-ingest-data-api-openapi.yml
+  - openapi/salesforce-sales-cloud-ingest-jobs-api-openapi.yml
+  - openapi/salesforce-sales-cloud-layouts-api-openapi.yml
+  - openapi/salesforce-sales-cloud-list-views-api-openapi.yml
+  - openapi/salesforce-sales-cloud-lookups-api-openapi.yml
+  - openapi/salesforce-sales-cloud-object-info-api-openapi.yml
+  - openapi/salesforce-sales-cloud-picklist-values-api-openapi.yml
+  - openapi/salesforce-sales-cloud-query-jobs-api-openapi.yml
+  - openapi/salesforce-sales-cloud-query-results-api-openapi.yml
+  - openapi/salesforce-sales-cloud-record-ui-api-openapi.yml
+  - openapi/salesforce-sales-cloud-records-api-openapi.yml
+  - openapi/salesforce-sales-cloud-report-instances-api-openapi.yml
+  - openapi/salesforce-sales-cloud-report-types-api-openapi.yml
+  - openapi/salesforce-sales-cloud-reports-api-openapi.yml
+  - openapi/salesforce-sales-cloud-run-tests-api-openapi.yml
+  - openapi/salesforce-sales-cloud-tooling-query-api-openapi.yml
+  - openapi/salesforce-sales-cloud-tooling-sobject-describe-api-openapi.yml
+  - openapi/salesforce-sales-cloud-tooling-sobjects-api-openapi.yml
+  - openapi/salesforce-sales-cloud-users-api-openapi.yml
   type: oauth2
 - bearerFormat: OAuth 2.0 Access Token
   name: bearerAuth
   scheme: bearer
   sources:
-  - openapi/salesforce-sales-cloud-analytics-api-openapi.yml
-  - openapi/salesforce-sales-cloud-apex-rest-api-openapi.yml
-  - openapi/salesforce-sales-cloud-bulk-api-openapi.yml
-  - openapi/salesforce-sales-cloud-change-data-capture-api-openapi.yml
-  - openapi/salesforce-sales-cloud-composite-api-openapi.yml
-  - openapi/salesforce-sales-cloud-connect-api-openapi.yml
-  - openapi/salesforce-sales-cloud-graphql-api-openapi.yml
-  - openapi/salesforce-sales-cloud-platform-events-api-openapi.yml
-  - openapi/salesforce-sales-cloud-rest-api-openapi.yml
-  - openapi/salesforce-sales-cloud-tooling-api-openapi.yml
-  - openapi/salesforce-sales-cloud-ui-api-openapi.yml
+  - openapi/salesforce-sales-cloud-change-events-api-openapi.yml
+  - openapi/salesforce-sales-cloud-communities-api-openapi.yml
+  - openapi/salesforce-sales-cloud-completions-api-openapi.yml
+  - openapi/salesforce-sales-cloud-custom-endpoints-api-openapi.yml
+  - openapi/salesforce-sales-cloud-dashboards-api-openapi.yml
+  - openapi/salesforce-sales-cloud-event-schema-api-openapi.yml
+  - openapi/salesforce-sales-cloud-execute-anonymous-api-openapi.yml
+  - openapi/salesforce-sales-cloud-feed-items-api-openapi.yml
+  - openapi/salesforce-sales-cloud-feeds-api-openapi.yml
+  - openapi/salesforce-sales-cloud-files-api-openapi.yml
+  - openapi/salesforce-sales-cloud-groups-api-openapi.yml
+  - openapi/salesforce-sales-cloud-ingest-data-api-openapi.yml
+  - openapi/salesforce-sales-cloud-ingest-jobs-api-openapi.yml
+  - openapi/salesforce-sales-cloud-layouts-api-openapi.yml
+  - openapi/salesforce-sales-cloud-limits-api-openapi.yml
+  - openapi/salesforce-sales-cloud-list-views-api-openapi.yml
+  - openapi/salesforce-sales-cloud-lookups-api-openapi.yml
+  - openapi/salesforce-sales-cloud-object-info-api-openapi.yml
+  - openapi/salesforce-sales-cloud-picklist-values-api-openapi.yml
+  - openapi/salesforce-sales-cloud-process-approvals-api-openapi.yml
+  - openapi/salesforce-sales-cloud-query-api-openapi.yml
+  - openapi/salesforce-sales-cloud-query-jobs-api-openapi.yml
+  - openapi/salesforce-sales-cloud-query-results-api-openapi.yml
+  - openapi/salesforce-sales-cloud-recently-viewed-api-openapi.yml
+  - openapi/salesforce-sales-cloud-record-ui-api-openapi.yml
+  - openapi/salesforce-sales-cloud-records-api-openapi.yml
+  - openapi/salesforce-sales-cloud-report-instances-api-openapi.yml
+  - openapi/salesforce-sales-cloud-report-types-api-openapi.yml
+  - openapi/salesforce-sales-cloud-reports-api-openapi.yml
+  - openapi/salesforce-sales-cloud-resources-api-openapi.yml
+  - openapi/salesforce-sales-cloud-run-tests-api-openapi.yml
+  - openapi/salesforce-sales-cloud-search-api-openapi.yml
+  - openapi/salesforce-sales-cloud-sobject-api-openapi.yml
+  - openapi/salesforce-sales-cloud-sobject-collections-api-openapi.yml
+  - openapi/salesforce-sales-cloud-sobject-describe-api-openapi.yml
+  - openapi/salesforce-sales-cloud-sobject-rows-api-openapi.yml
+  - openapi/salesforce-sales-cloud-tabs-api-openapi.yml
+  - openapi/salesforce-sales-cloud-themes-api-openapi.yml
+  - openapi/salesforce-sales-cloud-tooling-query-api-openapi.yml
+  - openapi/salesforce-sales-cloud-tooling-sobject-describe-api-openapi.yml
+  - openapi/salesforce-sales-cloud-tooling-sobjects-api-openapi.yml
+  - openapi/salesforce-sales-cloud-users-api-openapi.yml
   type: http
 - description: Salesforce OAuth 2.0 authentication
   flows:
@@ -318,15 +369,30 @@ schemes:
     tokenUrl: https://login.salesforce.com/services/oauth2/token
   name: oauth2
   sources:
-  - openapi/salesforce-sales-cloud-rest-api-openapi.yml
+  - openapi/salesforce-sales-cloud-limits-api-openapi.yml
+  - openapi/salesforce-sales-cloud-process-approvals-api-openapi.yml
+  - openapi/salesforce-sales-cloud-query-api-openapi.yml
+  - openapi/salesforce-sales-cloud-recently-viewed-api-openapi.yml
+  - openapi/salesforce-sales-cloud-resources-api-openapi.yml
+  - openapi/salesforce-sales-cloud-search-api-openapi.yml
+  - openapi/salesforce-sales-cloud-sobject-api-openapi.yml
+  - openapi/salesforce-sales-cloud-sobject-collections-api-openapi.yml
+  - openapi/salesforce-sales-cloud-sobject-describe-api-openapi.yml
+  - openapi/salesforce-sales-cloud-sobject-rows-api-openapi.yml
+  - openapi/salesforce-sales-cloud-tabs-api-openapi.yml
+  - openapi/salesforce-sales-cloud-themes-api-openapi.yml
   type: oauth2
 slug: salesforce-sales-cloud-authentication
 source_filename: salesforce-sales-cloud-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/salesforce-sales-cloud-analytics-api-openapi.yml, openapi/salesforce-sales-cloud-apex-rest-api-openapi.yml,\n  openapi/salesforce-sales-cloud-bulk-api-openapi.yml, openapi/salesforce-sales-cloud-change-data-capture-api-openapi.yml,\n  openapi/salesforce-sales-cloud-composite-api-openapi.yml, openapi/salesforce-sales-cloud-connect-api-openapi.yml,\n  openapi/salesforce-sales-cloud-graphql-api-openapi.yml, openapi/salesforce-sales-cloud-platform-events-api-openapi.yml,\n  openapi/salesforce-sales-cloud-rest-api-openapi.yml, openapi/salesforce-sales-cloud-tooling-api-openapi.yml,\n  openapi/salesforce-sales-cloud-ui-api-openapi.yml\nsummary:\n  types:\n  - http\n  - oauth2\n  oauth2_flows:\n  - authorizationCode\n  - clientCredentials\nschemes:\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n\
-  \    scopes: 1\n  description: Salesforce OAuth 2.0 authentication\n  sources:\n  - openapi/salesforce-sales-cloud-analytics-api-openapi.yml\n  - openapi/salesforce-sales-cloud-apex-rest-api-openapi.yml\n  - openapi/salesforce-sales-cloud-bulk-api-openapi.yml\n  - openapi/salesforce-sales-cloud-change-data-capture-api-openapi.yml\n  - openapi/salesforce-sales-cloud-composite-api-openapi.yml\n  - openapi/salesforce-sales-cloud-connect-api-openapi.yml\n  - openapi/salesforce-sales-cloud-graphql-api-openapi.yml\n  - openapi/salesforce-sales-cloud-platform-events-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tooling-api-openapi.yml\n  - openapi/salesforce-sales-cloud-ui-api-openapi.yml\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  bearerFormat: OAuth 2.0 Access Token\n  sources:\n  - openapi/salesforce-sales-cloud-analytics-api-openapi.yml\n  - openapi/salesforce-sales-cloud-apex-rest-api-openapi.yml\n  - openapi/salesforce-sales-cloud-bulk-api-openapi.yml\n  - openapi/salesforce-sales-cloud-change-data-capture-api-openapi.yml\n\
-  \  - openapi/salesforce-sales-cloud-composite-api-openapi.yml\n  - openapi/salesforce-sales-cloud-connect-api-openapi.yml\n  - openapi/salesforce-sales-cloud-graphql-api-openapi.yml\n  - openapi/salesforce-sales-cloud-platform-events-api-openapi.yml\n  - openapi/salesforce-sales-cloud-rest-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tooling-api-openapi.yml\n  - openapi/salesforce-sales-cloud-ui-api-openapi.yml\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n    scopes: 3\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n    scopes: 1\n  description: Salesforce OAuth 2.0 authentication\n  sources:\n  - openapi/salesforce-sales-cloud-rest-api-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/salesforce-sales-cloud-change-events-api-openapi.yml, openapi/salesforce-sales-cloud-communities-api-openapi.yml,\n  openapi/salesforce-sales-cloud-completions-api-openapi.yml, openapi/salesforce-sales-cloud-custom-endpoints-api-openapi.yml,\n  openapi/salesforce-sales-cloud-dashboards-api-openapi.yml, openapi/salesforce-sales-cloud-event-schema-api-openapi.yml,\n  openapi/salesforce-sales-cloud-execute-anonymous-api-openapi.yml, openapi/salesforce-sales-cloud-feed-items-api-openapi.yml,\n  openapi/salesforce-sales-cloud-feeds-api-openapi.yml, openapi/salesforce-sales-cloud-files-api-openapi.yml,\n  openapi/salesforce-sales-cloud-groups-api-openapi.yml, openapi/salesforce-sales-cloud-ingest-data-api-openapi.yml\n  ...\nsummary:\n  types:\n  - http\n  - oauth2\n  oauth2_flows:\n  - authorizationCode\n  - clientCredentials\nschemes:\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl:\
+  \ https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n    scopes: 1\n  description: Salesforce OAuth 2.0 authentication\n  sources:\n  - openapi/salesforce-sales-cloud-change-events-api-openapi.yml\n  - openapi/salesforce-sales-cloud-communities-api-openapi.yml\n  - openapi/salesforce-sales-cloud-completions-api-openapi.yml\n  - openapi/salesforce-sales-cloud-custom-endpoints-api-openapi.yml\n  - openapi/salesforce-sales-cloud-dashboards-api-openapi.yml\n  - openapi/salesforce-sales-cloud-event-schema-api-openapi.yml\n  - openapi/salesforce-sales-cloud-execute-anonymous-api-openapi.yml\n  - openapi/salesforce-sales-cloud-feed-items-api-openapi.yml\n  - openapi/salesforce-sales-cloud-feeds-api-openapi.yml\n  - openapi/salesforce-sales-cloud-files-api-openapi.yml\n  - openapi/salesforce-sales-cloud-groups-api-openapi.yml\n  - openapi/salesforce-sales-cloud-ingest-data-api-openapi.yml\n  - openapi/salesforce-sales-cloud-ingest-jobs-api-openapi.yml\n\
+  \  - openapi/salesforce-sales-cloud-layouts-api-openapi.yml\n  - openapi/salesforce-sales-cloud-list-views-api-openapi.yml\n  - openapi/salesforce-sales-cloud-lookups-api-openapi.yml\n  - openapi/salesforce-sales-cloud-object-info-api-openapi.yml\n  - openapi/salesforce-sales-cloud-picklist-values-api-openapi.yml\n  - openapi/salesforce-sales-cloud-query-jobs-api-openapi.yml\n  - openapi/salesforce-sales-cloud-query-results-api-openapi.yml\n  - openapi/salesforce-sales-cloud-record-ui-api-openapi.yml\n  - openapi/salesforce-sales-cloud-records-api-openapi.yml\n  - openapi/salesforce-sales-cloud-report-instances-api-openapi.yml\n  - openapi/salesforce-sales-cloud-report-types-api-openapi.yml\n  - openapi/salesforce-sales-cloud-reports-api-openapi.yml\n  - openapi/salesforce-sales-cloud-run-tests-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tooling-query-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tooling-sobject-describe-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tooling-sobjects-api-openapi.yml\n\
+  \  - openapi/salesforce-sales-cloud-users-api-openapi.yml\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  bearerFormat: OAuth 2.0 Access Token\n  sources:\n  - openapi/salesforce-sales-cloud-change-events-api-openapi.yml\n  - openapi/salesforce-sales-cloud-communities-api-openapi.yml\n  - openapi/salesforce-sales-cloud-completions-api-openapi.yml\n  - openapi/salesforce-sales-cloud-custom-endpoints-api-openapi.yml\n  - openapi/salesforce-sales-cloud-dashboards-api-openapi.yml\n  - openapi/salesforce-sales-cloud-event-schema-api-openapi.yml\n  - openapi/salesforce-sales-cloud-execute-anonymous-api-openapi.yml\n  - openapi/salesforce-sales-cloud-feed-items-api-openapi.yml\n  - openapi/salesforce-sales-cloud-feeds-api-openapi.yml\n  - openapi/salesforce-sales-cloud-files-api-openapi.yml\n  - openapi/salesforce-sales-cloud-groups-api-openapi.yml\n  - openapi/salesforce-sales-cloud-ingest-data-api-openapi.yml\n  - openapi/salesforce-sales-cloud-ingest-jobs-api-openapi.yml\n  - openapi/salesforce-sales-cloud-layouts-api-openapi.yml\n\
+  \  - openapi/salesforce-sales-cloud-limits-api-openapi.yml\n  - openapi/salesforce-sales-cloud-list-views-api-openapi.yml\n  - openapi/salesforce-sales-cloud-lookups-api-openapi.yml\n  - openapi/salesforce-sales-cloud-object-info-api-openapi.yml\n  - openapi/salesforce-sales-cloud-picklist-values-api-openapi.yml\n  - openapi/salesforce-sales-cloud-process-approvals-api-openapi.yml\n  - openapi/salesforce-sales-cloud-query-api-openapi.yml\n  - openapi/salesforce-sales-cloud-query-jobs-api-openapi.yml\n  - openapi/salesforce-sales-cloud-query-results-api-openapi.yml\n  - openapi/salesforce-sales-cloud-recently-viewed-api-openapi.yml\n  - openapi/salesforce-sales-cloud-record-ui-api-openapi.yml\n  - openapi/salesforce-sales-cloud-records-api-openapi.yml\n  - openapi/salesforce-sales-cloud-report-instances-api-openapi.yml\n  - openapi/salesforce-sales-cloud-report-types-api-openapi.yml\n  - openapi/salesforce-sales-cloud-reports-api-openapi.yml\n  - openapi/salesforce-sales-cloud-resources-api-openapi.yml\n\
+  \  - openapi/salesforce-sales-cloud-run-tests-api-openapi.yml\n  - openapi/salesforce-sales-cloud-search-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-collections-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-describe-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-rows-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tabs-api-openapi.yml\n  - openapi/salesforce-sales-cloud-themes-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tooling-query-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tooling-sobject-describe-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tooling-sobjects-api-openapi.yml\n  - openapi/salesforce-sales-cloud-users-api-openapi.yml\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://login.salesforce.com/services/oauth2/authorize\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n    scopes:\
+  \ 3\n  - flow: clientCredentials\n    tokenUrl: https://login.salesforce.com/services/oauth2/token\n    scopes: 1\n  description: Salesforce OAuth 2.0 authentication\n  sources:\n  - openapi/salesforce-sales-cloud-limits-api-openapi.yml\n  - openapi/salesforce-sales-cloud-process-approvals-api-openapi.yml\n  - openapi/salesforce-sales-cloud-query-api-openapi.yml\n  - openapi/salesforce-sales-cloud-recently-viewed-api-openapi.yml\n  - openapi/salesforce-sales-cloud-resources-api-openapi.yml\n  - openapi/salesforce-sales-cloud-search-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-collections-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-describe-api-openapi.yml\n  - openapi/salesforce-sales-cloud-sobject-rows-api-openapi.yml\n  - openapi/salesforce-sales-cloud-tabs-api-openapi.yml\n  - openapi/salesforce-sales-cloud-themes-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/salesforce-sales-cloud/authentication/salesforce-sales-cloud-authentication.yml
 summary_line: http/oauth2 · 3 schemes
 tags:

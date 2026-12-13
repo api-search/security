@@ -174,6 +174,12 @@ api_specs:
   slug: microsoft-azure-express-route-expressroute-circuits-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-express-route/openapi/microsoft-azure-express-route-expressroute-circuits-api-openapi.yml
+- filename: microsoft-azure-express-route-operations-api-openapi.yml
+  format: yaml
+  label: Azure ExpressRoute Operations API
+  slug: microsoft-azure-express-route-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-express-route/openapi/microsoft-azure-express-route-operations-api-openapi.yml
 description: ''
 domains:
 - caa:
@@ -225,7 +231,7 @@ source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/microsoft-azure-express-route/security/microsoft-azure-express-route-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- ExpressRoute
+- Express Route
 - Hybrid Network
 - Private Connectivity
 - WAN

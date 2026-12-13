@@ -78,12 +78,6 @@ api_specs:
   slug: jfrog-experiments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jfrog/openapi/jfrog-experiments-api-openapi.yml
-- filename: jfrog-groups-api-openapi.yml
-  format: yaml
-  label: JFrog Groups API
-  slug: jfrog-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jfrog/openapi/jfrog-groups-api-openapi.yml
 - filename: jfrog-ignore-rules-api-openapi.yml
   format: yaml
   label: JFrog Ignore Rules API
@@ -138,12 +132,6 @@ api_specs:
   slug: jfrog-packages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jfrog/openapi/jfrog-packages-api-openapi.yml
-- filename: jfrog-permissions-api-openapi.yml
-  format: yaml
-  label: JFrog Permissions API
-  slug: jfrog-permissions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jfrog/openapi/jfrog-permissions-api-openapi.yml
 - filename: jfrog-pipeline-sources-api-openapi.yml
   format: yaml
   label: JFrog Pipeline Sources API
@@ -156,18 +144,6 @@ api_specs:
   slug: jfrog-pipelines-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jfrog/openapi/jfrog-pipelines-api-openapi.yml
-- filename: jfrog-policies-api-openapi.yml
-  format: yaml
-  label: JFrog Policies API
-  slug: jfrog-policies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jfrog/openapi/jfrog-policies-api-openapi.yml
-- filename: jfrog-projects-api-openapi.yml
-  format: yaml
-  label: JFrog Projects API
-  slug: jfrog-projects-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jfrog/openapi/jfrog-projects-api-openapi.yml
 - filename: jfrog-promotion-api-openapi.yml
   format: yaml
   label: JFrog Promotion API
@@ -252,12 +228,6 @@ api_specs:
   slug: jfrog-summary-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jfrog/openapi/jfrog-summary-api-openapi.yml
-- filename: jfrog-system-api-openapi.yml
-  format: yaml
-  label: JFrog System API
-  slug: jfrog-system-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jfrog/openapi/jfrog-system-api-openapi.yml
 - filename: jfrog-system-configuration-api-openapi.yml
   format: yaml
   label: JFrog System & Configuration API
@@ -276,12 +246,6 @@ api_specs:
   slug: jfrog-updates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jfrog/openapi/jfrog-updates-api-openapi.yml
-- filename: jfrog-users-api-openapi.yml
-  format: yaml
-  label: JFrog Users API
-  slug: jfrog-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jfrog/openapi/jfrog-users-api-openapi.yml
 - filename: jfrog-verification-api-openapi.yml
   format: yaml
   label: JFrog Verification API
@@ -318,22 +282,64 @@ api_specs:
   slug: jfrog-graph-ql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jfrog/openapi/jfrog-graph-ql-api-openapi.yml
+- filename: jfrog-groups-api-openapi.yml
+  format: yaml
+  label: JFrog Groups API
+  slug: jfrog-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jfrog/openapi/jfrog-groups-api-openapi.yml
+- filename: jfrog-permissions-api-openapi.yml
+  format: yaml
+  label: JFrog Permissions API
+  slug: jfrog-permissions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jfrog/openapi/jfrog-permissions-api-openapi.yml
+- filename: jfrog-policies-api-openapi.yml
+  format: yaml
+  label: JFrog Policies API
+  slug: jfrog-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jfrog/openapi/jfrog-policies-api-openapi.yml
+- filename: jfrog-projects-api-openapi.yml
+  format: yaml
+  label: JFrog Projects API
+  slug: jfrog-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jfrog/openapi/jfrog-projects-api-openapi.yml
+- filename: jfrog-system-api-openapi.yml
+  format: yaml
+  label: JFrog System API
+  slug: jfrog-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jfrog/openapi/jfrog-system-api-openapi.yml
+- filename: jfrog-users-api-openapi.yml
+  format: yaml
+  label: JFrog Users API
+  slug: jfrog-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jfrog/openapi/jfrog-users-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: jfrog.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: jfrog.io
   spf: true
 hosts:
-- cert_expires: Jan 19 23:59:59 2027 GMT
+- cert_expires: Jun 22 09:41:47 2027 GMT
   host: jfrog.com
   hsts: true
   hsts_max_age: 31536000
@@ -341,7 +347,8 @@ hosts:
   tls_version: TLSv1.3
 - cert_expires: Feb 17 23:59:59 2027 GMT
   host: myserver.jfrog.io
-  hsts: null
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.2
 - cert_expires: Feb 16 23:59:59 2027 GMT
@@ -355,14 +362,14 @@ layout: security
 method: probed
 name: JFrog Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for JFrog, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for JFrog, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: JFrog
 provider_slug: jfrog
 slug: jfrog-domain-security
 source_filename: jfrog-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-03'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: jfrog.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: myserver.jfrog.io\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 17 23:59:59 2027 GMT\n  hsts: null\n- host: api.connect.jfrog.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: jfrog.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: jfrog.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: jfrog.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 22 09:41:47 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: myserver.jfrog.io\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 17 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.connect.jfrog.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: jfrog.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: jfrog.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/jfrog/security/jfrog-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -59,7 +59,7 @@ source_yaml_url: https://artifacts.apis.io/cardealscore-com/security/cardealscor
 summary_line: TLSv1.3 · HSTS
 tags:
 - Company
-- UsedCar
+- Used Car
 - Artificial Intelligence
 - Pricing
 - MCP

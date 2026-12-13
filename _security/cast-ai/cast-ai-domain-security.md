@@ -107,23 +107,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: cast.ai
   spf: true
 hosts:
-- cert_expires: Sep  6 09:05:05 2026 GMT
+- cert_expires: Mar  4 15:48:41 2027 GMT
   host: cast.ai
   hsts: true
   hsts_max_age: 15552000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  1 00:22:33 2026 GMT
+- cert_expires: Feb 25 02:48:26 2027 GMT
   host: docs.cast.ai
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  6 08:22:34 2026 GMT
+- cert_expires: Mar  2 08:42:25 2027 GMT
   host: api.cast.ai
   hsts: null
   https: true
@@ -141,7 +144,7 @@ slug: cast-ai-domain-security
 source_filename: cast-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cast.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 09:05:05 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: docs.cast.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  1 00:22:33 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.cast.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 08:22:34 2026 GMT\n  hsts: null\ndomains:\n- domain: cast.ai\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cast.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 15:48:41 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: docs.cast.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 02:48:26 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.cast.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 08:42:25 2027 GMT\n  hsts: null\ndomains:\n- domain: cast.ai\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cast-ai/security/cast-ai-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

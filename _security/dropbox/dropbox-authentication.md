@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: dropbox-account-api-openapi.yml
-  format: yaml
-  label: Dropbox Account API
-  slug: dropbox-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-account-api-openapi.yml
 - filename: dropbox-auth-api-openapi.yml
   format: yaml
   label: Dropbox Auth API
@@ -32,18 +26,6 @@ api_specs:
   slug: dropbox-embedded-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dropbox/openapi/dropbox-embedded-api-openapi.yml
-- filename: dropbox-file-properties-api-openapi.yml
-  format: yaml
-  label: Dropbox File_properties API
-  slug: dropbox-file-properties-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-file-properties-api-openapi.yml
-- filename: dropbox-file-requests-api-openapi.yml
-  format: yaml
-  label: Dropbox File_requests API
-  slug: dropbox-file-requests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-file-requests-api-openapi.yml
 - filename: dropbox-files-api-openapi.yml
   format: yaml
   label: Dropbox Files API
@@ -62,72 +44,6 @@ api_specs:
   slug: dropbox-sharing-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dropbox/openapi/dropbox-sharing-api-openapi.yml
-- filename: dropbox-team-api-openapi.yml
-  format: yaml
-  label: Dropbox Team API
-  slug: dropbox-team-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-api-openapi.yml
-- filename: dropbox-team-devices-api-openapi.yml
-  format: yaml
-  label: Dropbox Team > Devices API
-  slug: dropbox-team-devices-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-devices-api-openapi.yml
-- filename: dropbox-team-groups-api-openapi.yml
-  format: yaml
-  label: Dropbox Team > Groups API
-  slug: dropbox-team-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-groups-api-openapi.yml
-- filename: dropbox-team-legal-holds-api-openapi.yml
-  format: yaml
-  label: Dropbox Team > Legal_holds API
-  slug: dropbox-team-legal-holds-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-legal-holds-api-openapi.yml
-- filename: dropbox-team-linked-apps-api-openapi.yml
-  format: yaml
-  label: Dropbox Team > Linked_apps API
-  slug: dropbox-team-linked-apps-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-linked-apps-api-openapi.yml
-- filename: dropbox-team-log-api-openapi.yml
-  format: yaml
-  label: Dropbox Team_log API
-  slug: dropbox-team-log-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-log-api-openapi.yml
-- filename: dropbox-team-member-space-limits-api-openapi.yml
-  format: yaml
-  label: Dropbox Team > Member_space_limits API
-  slug: dropbox-team-member-space-limits-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-member-space-limits-api-openapi.yml
-- filename: dropbox-team-members-api-openapi.yml
-  format: yaml
-  label: Dropbox Team > Members API
-  slug: dropbox-team-members-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-members-api-openapi.yml
-- filename: dropbox-team-namespaces-api-openapi.yml
-  format: yaml
-  label: Dropbox Team > Namespaces API
-  slug: dropbox-team-namespaces-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-namespaces-api-openapi.yml
-- filename: dropbox-team-reports-api-openapi.yml
-  format: yaml
-  label: Dropbox Team > Reports API
-  slug: dropbox-team-reports-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-reports-api-openapi.yml
-- filename: dropbox-team-team-folder-api-openapi.yml
-  format: yaml
-  label: Dropbox Team > Team_folder API
-  slug: dropbox-team-team-folder-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-team-folder-api-openapi.yml
 - filename: dropbox-template-api-openapi.yml
   format: yaml
   label: Dropbox Template API
@@ -146,12 +62,6 @@ api_specs:
   slug: dropbox-callbacks-and-events-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dropbox/openapi/dropbox-callbacks-and-events-api-openapi.yml
-- filename: dropbox-api-reference-api-openapi.yml
-  format: yaml
-  label: Dropbox API Reference API
-  slug: dropbox-api-reference-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dropbox/openapi/dropbox-api-reference-api-openapi.yml
 - filename: dropbox-apiapp-api-openapi.yml
   format: yaml
   label: Dropbox API App API
@@ -194,6 +104,168 @@ api_specs:
   slug: dropbox-unclaimeddraft-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dropbox/openapi/dropbox-unclaimeddraft-api-openapi.yml
+- filename: dropbox-authdeprecated-api-openapi.yml
+  format: yaml
+  label: Dropbox Auth Deprecated API
+  slug: dropbox-authdeprecated-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-authdeprecated-api-openapi.yml
+- filename: dropbox-fileproperties-api-openapi.yml
+  format: yaml
+  label: Dropbox File Properties API
+  slug: dropbox-fileproperties-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-fileproperties-api-openapi.yml
+- filename: dropbox-filepropertiesteam-api-openapi.yml
+  format: yaml
+  label: Dropbox File Properties Team API
+  slug: dropbox-filepropertiesteam-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-filepropertiesteam-api-openapi.yml
+- filename: dropbox-filerequests-api-openapi.yml
+  format: yaml
+  label: Dropbox File Requests API
+  slug: dropbox-filerequests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-filerequests-api-openapi.yml
+- filename: dropbox-filesdeprecated-api-openapi.yml
+  format: yaml
+  label: Dropbox Files Deprecated API
+  slug: dropbox-filesdeprecated-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-filesdeprecated-api-openapi.yml
+- filename: dropbox-openid-api-openapi.yml
+  format: yaml
+  label: Dropbox OpenID API
+  slug: dropbox-openid-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-openid-api-openapi.yml
+- filename: dropbox-paper-api-openapi.yml
+  format: yaml
+  label: Dropbox Paper API
+  slug: dropbox-paper-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-paper-api-openapi.yml
+- filename: dropbox-paperdeprecated-api-openapi.yml
+  format: yaml
+  label: Dropbox Paper Deprecated API
+  slug: dropbox-paperdeprecated-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-paperdeprecated-api-openapi.yml
+- filename: dropbox-sharingdeprecated-api-openapi.yml
+  format: yaml
+  label: Dropbox Sharing Deprecated API
+  slug: dropbox-sharingdeprecated-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-sharingdeprecated-api-openapi.yml
+- filename: dropbox-teamlogteam-api-openapi.yml
+  format: yaml
+  label: Dropbox Team Log Team API
+  slug: dropbox-teamlogteam-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-teamlogteam-api-openapi.yml
+- filename: dropbox-teamteam-api-openapi.yml
+  format: yaml
+  label: Dropbox Team Team API
+  slug: dropbox-teamteam-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-teamteam-api-openapi.yml
+- filename: dropbox-teamteamdeprecated-api-openapi.yml
+  format: yaml
+  label: Dropbox Team Team Deprecated API
+  slug: dropbox-teamteamdeprecated-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-teamteamdeprecated-api-openapi.yml
+- filename: dropbox-account-api-openapi.yml
+  format: yaml
+  label: Dropbox Account API
+  slug: dropbox-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-account-api-openapi.yml
+- filename: dropbox-team-api-openapi.yml
+  format: yaml
+  label: Dropbox Team API
+  slug: dropbox-team-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-api-openapi.yml
+- filename: dropbox-api-reference-api-openapi.yml
+  format: yaml
+  label: Dropbox API Reference API
+  slug: dropbox-api-reference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-api-reference-api-openapi.yml
+- filename: dropbox-file-properties-api-openapi.yml
+  format: yaml
+  label: Dropbox File Properties API
+  slug: dropbox-file-properties-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-file-properties-api-openapi.yml
+- filename: dropbox-file-requests-api-openapi.yml
+  format: yaml
+  label: Dropbox File Requests API
+  slug: dropbox-file-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-file-requests-api-openapi.yml
+- filename: dropbox-team-devices-api-openapi.yml
+  format: yaml
+  label: Dropbox Team > Devices API
+  slug: dropbox-team-devices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-devices-api-openapi.yml
+- filename: dropbox-team-groups-api-openapi.yml
+  format: yaml
+  label: Dropbox Team > Groups API
+  slug: dropbox-team-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-groups-api-openapi.yml
+- filename: dropbox-team-legal-holds-api-openapi.yml
+  format: yaml
+  label: Dropbox Team > Legal_holds API
+  slug: dropbox-team-legal-holds-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-legal-holds-api-openapi.yml
+- filename: dropbox-team-linked-apps-api-openapi.yml
+  format: yaml
+  label: Dropbox Team > Linked_apps API
+  slug: dropbox-team-linked-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-linked-apps-api-openapi.yml
+- filename: dropbox-team-log-api-openapi.yml
+  format: yaml
+  label: Dropbox Team Log API
+  slug: dropbox-team-log-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-log-api-openapi.yml
+- filename: dropbox-team-member-space-limits-api-openapi.yml
+  format: yaml
+  label: Dropbox Team > Member_space_limits API
+  slug: dropbox-team-member-space-limits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-member-space-limits-api-openapi.yml
+- filename: dropbox-team-members-api-openapi.yml
+  format: yaml
+  label: Dropbox Team Members API
+  slug: dropbox-team-members-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-members-api-openapi.yml
+- filename: dropbox-team-namespaces-api-openapi.yml
+  format: yaml
+  label: Dropbox Team > Namespaces API
+  slug: dropbox-team-namespaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-namespaces-api-openapi.yml
+- filename: dropbox-team-reports-api-openapi.yml
+  format: yaml
+  label: Dropbox Team > Reports API
+  slug: dropbox-team-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-reports-api-openapi.yml
+- filename: dropbox-team-team-folder-api-openapi.yml
+  format: yaml
+  label: Dropbox Team > Team_folder API
+  slug: dropbox-team-team-folder-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dropbox/openapi/dropbox-team-team-folder-api-openapi.yml
 auth_types:
 - http
 description: ''

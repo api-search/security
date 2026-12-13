@@ -73,7 +73,7 @@ tags:
 - AMS
 - Membership Management
 - Chambers of Commerce
-- ChamberMaster
+- Chamber Master
 - Member Directory
 - Event
 - Billing

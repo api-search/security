@@ -69,7 +69,7 @@ slug: farpy-com-domain-security
 source_filename: farpy-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: farpy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 01:35:20 2027 GMT\n  hsts: false\ndomains:\n- domain: farpy.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-11-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: farpy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 01:35:20 2027 GMT\n  hsts: false\ndomains:\n- domain: farpy.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
 source_yaml_url: https://artifacts.apis.io/farpy-com/security/farpy-com-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

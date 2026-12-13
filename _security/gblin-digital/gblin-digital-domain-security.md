@@ -44,6 +44,6 @@ tags:
 - DeFi
 - Cryptocurrency
 - Tokens
-- BaseNetwork
+- Base-Network
 - Finance
 ---

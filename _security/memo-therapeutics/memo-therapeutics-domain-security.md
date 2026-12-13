@@ -43,5 +43,5 @@ tags:
 - Clinical Trials
 - Life Sciences
 - Switzerland
-- content-api
+- Content API
 ---

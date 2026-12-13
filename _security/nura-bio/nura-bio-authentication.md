@@ -47,5 +47,5 @@ tags:
 - Clinical Trials
 - Rare Disease
 - Small Molecule Therapeutics
-- content-api
+- Content API
 ---

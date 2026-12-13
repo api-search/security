@@ -61,7 +61,7 @@ tags:
 - Artificial Intelligence
 - AI Agents
 - Agent Hosting
-- OpenClaw
+- Open Claw
 - Personal Assistant
 - Automation
 - Managed Hosting

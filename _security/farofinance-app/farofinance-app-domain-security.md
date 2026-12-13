@@ -1,11 +1,71 @@
 ---
 api_specs:
-- filename: farofinance-app-api-openapi.json
-  format: json
-  label: Faro Api API
-  slug: faro-api-api
+- filename: farofinance-app-alerts-api-openapi.yml
+  format: yaml
+  label: Faro Alerts API
+  slug: farofinance-app-alerts-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/farofinance-app/openapi/_original/farofinance-app-api-openapi.json
+  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-alerts-api-openapi.yml
+- filename: farofinance-app-attestations-api-openapi.yml
+  format: yaml
+  label: Faro Attestations API
+  slug: farofinance-app-attestations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-attestations-api-openapi.yml
+- filename: farofinance-app-credentials-api-openapi.yml
+  format: yaml
+  label: Faro Credentials API
+  slug: farofinance-app-credentials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-credentials-api-openapi.yml
+- filename: farofinance-app-dashboard-api-openapi.yml
+  format: yaml
+  label: Faro Dashboard API
+  slug: farofinance-app-dashboard-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-dashboard-api-openapi.yml
+- filename: farofinance-app-keys-api-openapi.yml
+  format: yaml
+  label: Faro Keys API
+  slug: farofinance-app-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-keys-api-openapi.yml
+- filename: farofinance-app-receipts-api-openapi.yml
+  format: yaml
+  label: Faro Receipts API
+  slug: farofinance-app-receipts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-receipts-api-openapi.yml
+- filename: farofinance-app-reports-api-openapi.yml
+  format: yaml
+  label: Faro Reports API
+  slug: farofinance-app-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-reports-api-openapi.yml
+- filename: farofinance-app-suite-api-openapi.yml
+  format: yaml
+  label: Faro Suite API
+  slug: farofinance-app-suite-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-suite-api-openapi.yml
+- filename: farofinance-app-system-api-openapi.yml
+  format: yaml
+  label: Faro System API
+  slug: farofinance-app-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-system-api-openapi.yml
+- filename: farofinance-app-verify-api-openapi.yml
+  format: yaml
+  label: Faro Verify API
+  slug: farofinance-app-verify-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-verify-api-openapi.yml
+- filename: farofinance-app-webhooks-api-openapi.yml
+  format: yaml
+  label: Faro Webhooks API
+  slug: farofinance-app-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/farofinance-app/openapi/farofinance-app-webhooks-api-openapi.yml
 description: ''
 domains:
 - caa:
@@ -32,7 +92,7 @@ slug: farofinance-app-domain-security
 source_filename: farofinance-app-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: farofinance.app\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch,\n    certificate is not valid for ''farofinance'\n  hsts: null\ndomains:\n- domain: farofinance.app\n  dnssec: true\n  caa:\n  - t37m4jt6.up.railway.app.\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: farofinance.app\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch,\n    certificate is not valid for ''farofinance'\n  hsts: null\ndomains:\n- domain: farofinance.app\n  dnssec: true\n  caa:\n  - t37m4jt6.up.railway.app.\n  spf: false\n  dmarc: false\n"
 source_yaml_url: https://artifacts.apis.io/farofinance-app/security/farofinance-app-domain-security.yml
 summary_line: DNSSEC
 tags:

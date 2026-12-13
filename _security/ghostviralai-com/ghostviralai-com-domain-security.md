@@ -34,7 +34,7 @@ tags:
 - Artificial Intelligence
 - Video Generation
 - Marketing
-- StockFootage
+- Stock Footage
 - Social Media
 - Automation
 ---

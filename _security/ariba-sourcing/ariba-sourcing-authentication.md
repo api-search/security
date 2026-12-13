@@ -43,13 +43,15 @@ schemes:
     tokenUrl: https://api.ariba.com/v2/oauth/token
   name: OAuth2
   sources:
-  - openapi/ariba-sourcing-external-approval-api.yaml
+  - openapi/ariba-sourcing-approval-tasks-api-openapi.yml
+  - openapi/ariba-sourcing-documents-api-openapi.yml
+  - openapi/ariba-sourcing-groups-api-openapi.yml
   type: oauth2
 slug: ariba-sourcing-authentication
 source_filename: ariba-sourcing-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/ariba-sourcing-external-approval-api.yaml\nsummary:\n  types:\n  - oauth2\n  oauth2_flows:\n  - clientCredentials\nschemes:\n- name: OAuth2\n  type: oauth2\n  flows:\n  - flow: clientCredentials\n    tokenUrl: https://api.ariba.com/v2/oauth/token\n    scopes: 0\n  description: OAuth 2.0 authentication. Obtain access token from https://api.ariba.com/v2/oauth/token\n    using client credentials.\n  sources:\n  - openapi/ariba-sourcing-external-approval-api.yaml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/ariba-sourcing-approval-tasks-api-openapi.yml, openapi/ariba-sourcing-documents-api-openapi.yml,\n  openapi/ariba-sourcing-groups-api-openapi.yml\nsummary:\n  types:\n  - oauth2\n  oauth2_flows:\n  - clientCredentials\nschemes:\n- name: OAuth2\n  type: oauth2\n  flows:\n  - flow: clientCredentials\n    tokenUrl: https://api.ariba.com/v2/oauth/token\n    scopes: 0\n  description: OAuth 2.0 authentication. Obtain access token from https://api.ariba.com/v2/oauth/token\n    using client credentials.\n  sources:\n  - openapi/ariba-sourcing-approval-tasks-api-openapi.yml\n  - openapi/ariba-sourcing-documents-api-openapi.yml\n  - openapi/ariba-sourcing-groups-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/ariba-sourcing/authentication/ariba-sourcing-authentication.yml
 summary_line: oauth2 · 1 scheme
 tags:

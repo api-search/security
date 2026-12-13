@@ -36,36 +36,12 @@ api_specs:
   slug: facebook-campaigns-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/facebook/openapi/facebook-campaigns-api-openapi.yml
-- filename: facebook-comments-api-openapi.yml
-  format: yaml
-  label: Facebook Comments API
-  slug: facebook-comments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/facebook/openapi/facebook-comments-api-openapi.yml
 - filename: facebook-conversations-api-openapi.yml
   format: yaml
   label: Facebook Conversations API
   slug: facebook-conversations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/facebook/openapi/facebook-conversations-api-openapi.yml
-- filename: facebook-insights-api-openapi.yml
-  format: yaml
-  label: Facebook Insights API
-  slug: facebook-insights-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/facebook/openapi/facebook-insights-api-openapi.yml
-- filename: facebook-media-api-openapi.yml
-  format: yaml
-  label: Facebook Media API
-  slug: facebook-media-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/facebook/openapi/facebook-media-api-openapi.yml
-- filename: facebook-messages-api-openapi.yml
-  format: yaml
-  label: Facebook Messages API
-  slug: facebook-messages-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/facebook/openapi/facebook-messages-api-openapi.yml
 - filename: facebook-pages-api-openapi.yml
   format: yaml
   label: Facebook Pages API
@@ -96,12 +72,6 @@ api_specs:
   slug: facebook-profile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/facebook/openapi/facebook-profile-api-openapi.yml
-- filename: facebook-publishing-api-openapi.yml
-  format: yaml
-  label: Facebook Publishing API
-  slug: facebook-publishing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/facebook/openapi/facebook-publishing-api-openapi.yml
 - filename: facebook-replies-api-openapi.yml
   format: yaml
   label: Facebook Replies API
@@ -120,22 +90,55 @@ api_specs:
   slug: facebook-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/facebook/openapi/facebook-templates-api-openapi.yml
+- filename: facebook-comments-api-openapi.yml
+  format: yaml
+  label: Facebook Comments API
+  slug: facebook-comments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/facebook/openapi/facebook-comments-api-openapi.yml
+- filename: facebook-insights-api-openapi.yml
+  format: yaml
+  label: Facebook Insights API
+  slug: facebook-insights-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/facebook/openapi/facebook-insights-api-openapi.yml
+- filename: facebook-media-api-openapi.yml
+  format: yaml
+  label: Facebook Media API
+  slug: facebook-media-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/facebook/openapi/facebook-media-api-openapi.yml
+- filename: facebook-messages-api-openapi.yml
+  format: yaml
+  label: Facebook Messages API
+  slug: facebook-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/facebook/openapi/facebook-messages-api-openapi.yml
 - filename: facebook-users-api-openapi.yml
   format: yaml
   label: Facebook Users API
   slug: facebook-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/facebook/openapi/facebook-users-api-openapi.yml
+- filename: facebook-publishing-api-openapi.yml
+  format: yaml
+  label: Facebook Publishing API
+  slug: facebook-publishing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/facebook/openapi/facebook-publishing-api-openapi.yml
 description: ''
 domains:
 - caa:
   - 0 issue "digicert.com; account=271b0beda0771d006aa3a6c11b05187d456d6c239b46cb5241196095b09c92af"
   dmarc: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: threads.net
   spf: true
 hosts:
-- cert_expires: Jul 19 23:59:59 2026 GMT
+- cert_expires: Dec 16 23:59:59 2026 GMT
   host: graph.threads.net
   hsts: null
   https: true
@@ -153,7 +156,7 @@ slug: facebook-domain-security
 source_filename: facebook-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: graph.threads.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jul 19 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: threads.net\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com; account=271b0beda0771d006aa3a6c11b05187d456d6c239b46cb5241196095b09c92af\"\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: graph.threads.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 16 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: threads.net\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com; account=271b0beda0771d006aa3a6c11b05187d456d6c239b46cb5241196095b09c92af\"\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/facebook/security/facebook-domain-security.yml
 summary_line: TLSv1.3
 tags:

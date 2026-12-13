@@ -2,12 +2,24 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: 530amodel-com-api-openapi.json
-  format: json
-  label: 530A Model public API API
-  slug: 530a-model-public-api-api
+- filename: 530amodel-com-project-api-openapi.yml
+  format: yaml
+  label: 530A Model Project API
+  slug: 530amodel-com-project-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/530amodel-com/openapi/_original/530amodel-com-api-openapi.json
+  url: https://artifacts.apis.io/530amodel-com/openapi/530amodel-com-project-api-openapi.yml
+- filename: 530amodel-com-returns-api-openapi.yml
+  format: yaml
+  label: 530A Model Returns API
+  slug: 530amodel-com-returns-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/530amodel-com/openapi/530amodel-com-returns-api-openapi.yml
+- filename: 530amodel-com-rules-api-openapi.yml
+  format: yaml
+  label: 530A Model Rules API
+  slug: 530amodel-com-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/530amodel-com/openapi/530amodel-com-rules-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication
@@ -40,5 +52,5 @@ tags:
 - Education
 - Open Source
 - Calculator
-- PublicGood
+- Public Good
 ---

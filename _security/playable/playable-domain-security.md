@@ -75,8 +75,8 @@ source_yaml_url: https://artifacts.apis.io/playable/security/playable-domain-sec
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- marketing-gamification
-- interactive-marketing
+- Marketing Gamification
+- Interactive Marketing
 - Campaign Management
 - Zero-Party Data
 - Lead Generation

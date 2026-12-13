@@ -23,47 +23,42 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: true
   domain: salesforce.com
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: sfdc.sh
-  spf: true
 hosts:
-- cert_expires: Oct 10 23:59:59 2026 GMT
+- cert_expires: Feb 26 23:59:59 2027 GMT
+  host: www.salesforce.com
+  hsts: true
+  hsts_max_age: 86400
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Apr 23 23:59:59 2027 GMT
   host: developer.salesforce.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Mar  8 23:59:59 2027 GMT
-  host: runtime-api-na-west.prod.chatbots.sfdc.sh
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Feb 28 23:59:59 2027 GMT
-  host: runtime-api-na-east.prod.chatbots.sfdc.sh
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
+- host: yourinstance.salesforce.com
+  https: false
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Salesforce Service Cloud APIs Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Salesforce Service Cloud APIs, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Salesforce Service Cloud APIs, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Salesforce Service Cloud APIs
 provider_slug: service-cloud
 slug: service-cloud-domain-security
 source_filename: service-cloud-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.salesforce.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 10 23:59:59 2026 GMT\n  hsts: null\n- host: runtime-api-na-west.prod.chatbots.sfdc.sh\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 23:59:59 2027 GMT\n  hsts: null\n- host: runtime-api-na-east.prod.chatbots.sfdc.sh\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: salesforce.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: sfdc.sh\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.salesforce.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 86400\n- host: developer.salesforce.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 23 23:59:59 2027 GMT\n  hsts: null\n- host: yourinstance.salesforce.com\n  https: false\ndomains:\n- domain: salesforce.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/service-cloud/security/service-cloud-domain-security.yml
-summary_line: TLSv1.3 · DNSSEC · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Cloud
 - CRM

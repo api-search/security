@@ -32,6 +32,6 @@ tags:
 - Marketplace
 - Decentralized
 - Payments
-- ObserverProtocol
+- Observer Protocol
 - Agents
 ---

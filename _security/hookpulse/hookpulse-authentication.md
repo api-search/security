@@ -194,6 +194,18 @@ api_specs:
   slug: hookpulse-vitrine-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hookpulse/openapi/hookpulse-vitrine-api-openapi.yml
+- filename: hookpulse-newsletter-api-openapi.yml
+  format: yaml
+  label: HookPulse Newsletter API
+  slug: hookpulse-newsletter-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookpulse/openapi/hookpulse-newsletter-api-openapi.yml
+- filename: hookpulse-x402-api-openapi.yml
+  format: yaml
+  label: HookPulse X402 API
+  slug: hookpulse-x402-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookpulse/openapi/hookpulse-x402-api-openapi.yml
 auth_types:
 - http
 description: ''

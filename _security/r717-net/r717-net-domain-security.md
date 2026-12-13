@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/r717-net/security/r717-net-domain-sec
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- ProcessSafety
+- Process Safety
 - Software
 - Compliance
 - Industrial

@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: brite-payments-openapi-generated.yml
-  format: yaml
-  label: Brite Payments API
-  slug: brite-payments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/brite-payments/openapi/_ae-authored/brite-payments-openapi-generated.yml
 - filename: brite-payments-assets-api-openapi.yml
   format: yaml
   label: Brite Payments Assets API

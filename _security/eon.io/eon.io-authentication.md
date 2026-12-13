@@ -1,0 +1,338 @@
+---
+anonymous_access: false
+api_key_in: []
+api_specs:
+- filename: eon.io-access-requests-api-openapi.yml
+  format: yaml
+  label: Eon.io Access Requests API
+  slug: eon.io-access-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-access-requests-api-openapi.yml
+- filename: eon.io-action-approvals-api-openapi.yml
+  format: yaml
+  label: Eon.io Action Approvals API
+  slug: eon.io-action-approvals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-action-approvals-api-openapi.yml
+- filename: eon.io-admin-api-openapi.yml
+  format: yaml
+  label: Eon.io Admin API
+  slug: eon.io-admin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-admin-api-openapi.yml
+- filename: eon.io-affiliates-api-openapi.yml
+  format: yaml
+  label: Eon.io Affiliates API
+  slug: eon.io-affiliates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-affiliates-api-openapi.yml
+- filename: eon.io-auth-api-openapi.yml
+  format: yaml
+  label: Eon.io Auth API
+  slug: eon.io-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-auth-api-openapi.yml
+- filename: eon.io-backup-policies-api-openapi.yml
+  format: yaml
+  label: Eon.io Backup Policies API
+  slug: eon.io-backup-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-backup-policies-api-openapi.yml
+- filename: eon.io-backupposturecontrols-api-openapi.yml
+  format: yaml
+  label: Eon.io Backup Posture Controls API
+  slug: eon.io-backupposturecontrols-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-backupposturecontrols-api-openapi.yml
+- filename: eon.io-backups-api-openapi.yml
+  format: yaml
+  label: Eon.io Backups API
+  slug: eon.io-backups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-backups-api-openapi.yml
+- filename: eon.io-billing-api-openapi.yml
+  format: yaml
+  label: Eon.io Billing API
+  slug: eon.io-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-billing-api-openapi.yml
+- filename: eon.io-cli-api-openapi.yml
+  format: yaml
+  label: Eon.io Cli API
+  slug: eon.io-cli-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-cli-api-openapi.yml
+- filename: eon.io-connected-accounts-api-openapi.yml
+  format: yaml
+  label: Eon.io Connected Accounts API
+  slug: eon.io-connected-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-connected-accounts-api-openapi.yml
+- filename: eon.io-connectors-api-openapi.yml
+  format: yaml
+  label: Eon.io Connectors API
+  slug: eon.io-connectors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-connectors-api-openapi.yml
+- filename: eon.io-console-api-openapi.yml
+  format: yaml
+  label: Eon.io Console API
+  slug: eon.io-console-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-console-api-openapi.yml
+- filename: eon.io-console-link-api-openapi.yml
+  format: yaml
+  label: Eon.io Console Link API
+  slug: eon.io-console-link-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-console-link-api-openapi.yml
+- filename: eon.io-coupons-api-openapi.yml
+  format: yaml
+  label: Eon.io Coupons API
+  slug: eon.io-coupons-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-coupons-api-openapi.yml
+- filename: eon.io-dashboard-api-openapi.yml
+  format: yaml
+  label: Eon.io Dashboard API
+  slug: eon.io-dashboard-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-dashboard-api-openapi.yml
+- filename: eon.io-database-snapshots-api-openapi.yml
+  format: yaml
+  label: Eon.io Database Snapshots API
+  slug: eon.io-database-snapshots-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-database-snapshots-api-openapi.yml
+- filename: eon.io-datasets-api-openapi.yml
+  format: yaml
+  label: Eon.io Datasets API
+  slug: eon.io-datasets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-datasets-api-openapi.yml
+- filename: eon.io-design-partners-api-openapi.yml
+  format: yaml
+  label: Eon.io Design Partners API
+  slug: eon.io-design-partners-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-design-partners-api-openapi.yml
+- filename: eon.io-education-api-openapi.yml
+  format: yaml
+  label: Eon.io Education API
+  slug: eon.io-education-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-education-api-openapi.yml
+- filename: eon.io-estimate-api-openapi.yml
+  format: yaml
+  label: Eon.io Estimate API
+  slug: eon.io-estimate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-estimate-api-openapi.yml
+- filename: eon.io-feedback-api-openapi.yml
+  format: yaml
+  label: Eon.io Feedback API
+  slug: eon.io-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-feedback-api-openapi.yml
+- filename: eon.io-finding-exclusions-api-openapi.yml
+  format: yaml
+  label: Eon.io Finding Exclusions API
+  slug: eon.io-finding-exclusions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-finding-exclusions-api-openapi.yml
+- filename: eon.io-front-doors-api-openapi.yml
+  format: yaml
+  label: Eon.io Front Doors API
+  slug: eon.io-front-doors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-front-doors-api-openapi.yml
+- filename: eon.io-healthz-api-openapi.yml
+  format: yaml
+  label: Eon.io Healthz API
+  slug: eon.io-healthz-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-healthz-api-openapi.yml
+- filename: eon.io-iam-api-openapi.yml
+  format: yaml
+  label: Eon.io Iam API
+  slug: eon.io-iam-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-iam-api-openapi.yml
+- filename: eon.io-industries-api-openapi.yml
+  format: yaml
+  label: Eon.io Industries API
+  slug: eon.io-industries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-industries-api-openapi.yml
+- filename: eon.io-invites-api-openapi.yml
+  format: yaml
+  label: Eon.io Invites API
+  slug: eon.io-invites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-invites-api-openapi.yml
+- filename: eon.io-jobs-api-openapi.yml
+  format: yaml
+  label: Eon.io Jobs API
+  slug: eon.io-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-jobs-api-openapi.yml
+- filename: eon.io-login-api-openapi.yml
+  format: yaml
+  label: Eon.io Login API
+  slug: eon.io-login-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-login-api-openapi.yml
+- filename: eon.io-logout-api-openapi.yml
+  format: yaml
+  label: Eon.io Logout API
+  slug: eon.io-logout-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-logout-api-openapi.yml
+- filename: eon.io-love-api-openapi.yml
+  format: yaml
+  label: Eon.io Love API
+  slug: eon.io-love-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-love-api-openapi.yml
+- filename: eon.io-me-api-openapi.yml
+  format: yaml
+  label: Eon.io Me API
+  slug: eon.io-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-me-api-openapi.yml
+- filename: eon.io-oauth-api-openapi.yml
+  format: yaml
+  label: Eon.io OAuth API
+  slug: eon.io-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-oauth-api-openapi.yml
+- filename: eon.io-options-api-openapi.yml
+  format: yaml
+  label: Eon.io Options API
+  slug: eon.io-options-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-options-api-openapi.yml
+- filename: eon.io-projects-api-openapi.yml
+  format: yaml
+  label: Eon.io Projects API
+  slug: eon.io-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-projects-api-openapi.yml
+- filename: eon.io-quota-api-openapi.yml
+  format: yaml
+  label: Eon.io Quota API
+  slug: eon.io-quota-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-quota-api-openapi.yml
+- filename: eon.io-referrals-api-openapi.yml
+  format: yaml
+  label: Eon.io Referrals API
+  slug: eon.io-referrals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-referrals-api-openapi.yml
+- filename: eon.io-resources-api-openapi.yml
+  format: yaml
+  label: Eon.io Resources API
+  slug: eon.io-resources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-resources-api-openapi.yml
+- filename: eon.io-restoretemplates-api-openapi.yml
+  format: yaml
+  label: Eon.io Restore Templates API
+  slug: eon.io-restoretemplates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-restoretemplates-api-openapi.yml
+- filename: eon.io-rules-api-openapi.yml
+  format: yaml
+  label: Eon.io Rules API
+  slug: eon.io-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-rules-api-openapi.yml
+- filename: eon.io-signup-api-openapi.yml
+  format: yaml
+  label: Eon.io Signup API
+  slug: eon.io-signup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-signup-api-openapi.yml
+- filename: eon.io-sizes-api-openapi.yml
+  format: yaml
+  label: Eon.io Sizes API
+  slug: eon.io-sizes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-sizes-api-openapi.yml
+- filename: eon.io-snapshots-api-openapi.yml
+  format: yaml
+  label: Eon.io Snapshots API
+  slug: eon.io-snapshots-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-snapshots-api-openapi.yml
+- filename: eon.io-telemetry-api-openapi.yml
+  format: yaml
+  label: Eon.io Telemetry API
+  slug: eon.io-telemetry-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-telemetry-api-openapi.yml
+- filename: eon.io-terms-api-openapi.yml
+  format: yaml
+  label: Eon.io Terms API
+  slug: eon.io-terms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-terms-api-openapi.yml
+- filename: eon.io-token-api-openapi.yml
+  format: yaml
+  label: Eon.io Token API
+  slug: eon.io-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-token-api-openapi.yml
+- filename: eon.io-usage-api-openapi.yml
+  format: yaml
+  label: Eon.io Usage API
+  slug: eon.io-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-usage-api-openapi.yml
+- filename: eon.io-vaults-api-openapi.yml
+  format: yaml
+  label: Eon.io Vaults API
+  slug: eon.io-vaults-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-vaults-api-openapi.yml
+- filename: eon.io-well-known-api-openapi.yml
+  format: yaml
+  label: Eon.io .well Known API
+  slug: eon.io-well-known-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eon.io/openapi/eon.io-well-known-api-openapi.yml
+auth_types:
+- http
+description: ''
+kind: authentication
+layout: security
+mechanism_count: 1
+method: derived
+name: Eon.io Authentication
+name_suffix: Authentication
+oauth_flows: []
+overview: Eon.io secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Eon.io
+provider_slug: eon.io
+scheme_count: 1
+schemes:
+- name: ApiKeyAuth
+  scheme: bearer
+  sources:
+  - openapi/docs-openapi.json
+  type: http
+slug: eon.io-authentication
+source_filename: eon.io-authentication.yml
+source_heading: Authentication Profile
+source_url: ''
+source_yaml: "generated: '2026-12-01'\nmethod: derived\nsource: openapi/docs-openapi.json\nsummary:\n  types:\n  - http\nschemes:\n- name: ApiKeyAuth\n  type: http\n  scheme: bearer\n  sources:\n  - openapi/docs-openapi.json\n"
+source_yaml_url: https://artifacts.apis.io/eon.io/authentication/eon.io-authentication.yml
+summary_line: http · 1 scheme
+tags:
+- Data
+- Cloud
+- Backup
+- Artificial Intelligence
+- Security
+---

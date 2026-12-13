@@ -47,9 +47,9 @@ source_yaml: "generated: '2026-11-07'\nmethod: derived\nsource: openapi/eveoy-co
 source_yaml_url: https://artifacts.apis.io/eveoy-com/authentication/eveoy-com-authentication.yml
 summary_line: oauth2 · 1 scheme
 tags:
-- CustomerPhotos
-- InStoreSampling
-- BuyAndTry
+- Customer Photos
+- In Store Sampling
+- Buy and Try
 - Marketing
 - Retail
 ---

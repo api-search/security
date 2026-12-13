@@ -40,6 +40,6 @@ tags:
 - Linux Desktop
 - Persistent Browser
 - Credential Vault
-- Pay‑per‑minute
+- Pay-per-minute
 - SaaS Platform
 ---

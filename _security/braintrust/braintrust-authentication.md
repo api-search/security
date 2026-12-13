@@ -158,6 +158,18 @@ api_specs:
   slug: braintrust-projectgroups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/braintrust/openapi/braintrust-projectgroups-api-openapi.yml
+- filename: braintrust-customcolumns-api-openapi.yml
+  format: yaml
+  label: Braintrust Custom Columns API
+  slug: braintrust-customcolumns-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/braintrust/openapi/braintrust-customcolumns-api-openapi.yml
+- filename: braintrust-ingest-keys-api-openapi.yml
+  format: yaml
+  label: Braintrust Ingest keys API
+  slug: braintrust-ingest-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/braintrust/openapi/braintrust-ingest-keys-api-openapi.yml
 - filename: braintrust-api-keys-api-openapi.yml
   format: yaml
   label: Braintrust API Keys API

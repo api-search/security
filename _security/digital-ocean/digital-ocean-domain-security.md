@@ -372,6 +372,174 @@ api_specs:
   slug: digital-ocean-vpc-nat-gateways-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-vpc-nat-gateways-api-openapi.yml
+- filename: digital-ocean-1-click-applications-api-openapi.yml
+  format: yaml
+  label: Digital Ocean 1-Click Applications API
+  slug: digital-ocean-1-click-applications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-1-click-applications-api-openapi.yml
+- filename: digital-ocean-action-gateway-data-plane-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Action Gateway Data Plane API
+  slug: digital-ocean-action-gateway-data-plane-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-action-gateway-data-plane-api-openapi.yml
+- filename: digital-ocean-agent-inference-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Agent Inference API
+  slug: digital-ocean-agent-inference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-agent-inference-api-openapi.yml
+- filename: digital-ocean-agent-platform-api-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Agent Platform API
+  slug: digital-ocean-agent-platform-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-agent-platform-api-api-openapi.yml
+- filename: digital-ocean-batch-inference-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Batch Inference API
+  slug: digital-ocean-batch-inference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-batch-inference-api-openapi.yml
+- filename: digital-ocean-block-storage-actions-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Block Storage Actions API
+  slug: digital-ocean-block-storage-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-block-storage-actions-api-openapi.yml
+- filename: digital-ocean-cdn-endpoints-api-openapi.yml
+  format: yaml
+  label: Digital Ocean CDN Endpoints API
+  slug: digital-ocean-cdn-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-cdn-endpoints-api-openapi.yml
+- filename: digital-ocean-container-registries-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Container Registries API
+  slug: digital-ocean-container-registries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-container-registries-api-openapi.yml
+- filename: digital-ocean-container-registry-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Container Registry API
+  slug: digital-ocean-container-registry-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-container-registry-api-openapi.yml
+- filename: digital-ocean-dedicated-inference-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Dedicated Inference API
+  slug: digital-ocean-dedicated-inference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-dedicated-inference-api-openapi.yml
+- filename: digital-ocean-domain-records-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Domain Records API
+  slug: digital-ocean-domain-records-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-domain-records-api-openapi.yml
+- filename: digital-ocean-droplet-actions-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Droplet Actions API
+  slug: digital-ocean-droplet-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-droplet-actions-api-openapi.yml
+- filename: digital-ocean-droplet-autoscale-pools-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Droplet Autoscale Pools API
+  slug: digital-ocean-droplet-autoscale-pools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-droplet-autoscale-pools-api-openapi.yml
+- filename: digital-ocean-floating-ip-actions-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Floating IP Actions API
+  slug: digital-ocean-floating-ip-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-floating-ip-actions-api-openapi.yml
+- filename: digital-ocean-harness-runtime-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Harness Runtime API
+  slug: digital-ocean-harness-runtime-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-harness-runtime-api-openapi.yml
+- filename: digital-ocean-harness-runtime-workspaces-public-preview-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Harness Runtime Workspaces [Public Preview] API
+  slug: digital-ocean-harness-runtime-workspaces-public-preview-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-harness-runtime-workspaces-public-preview-api-openapi.yml
+- filename: digital-ocean-image-actions-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Image Actions API
+  slug: digital-ocean-image-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-image-actions-api-openapi.yml
+- filename: digital-ocean-nfs-actions-api-openapi.yml
+  format: yaml
+  label: Digital Ocean NFS Actions API
+  slug: digital-ocean-nfs-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-nfs-actions-api-openapi.yml
+- filename: digital-ocean-project-resources-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Project Resources API
+  slug: digital-ocean-project-resources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-project-resources-api-openapi.yml
+- filename: digital-ocean-reserved-ip-actions-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Reserved IP Actions API
+  slug: digital-ocean-reserved-ip-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-reserved-ip-actions-api-openapi.yml
+- filename: digital-ocean-reserved-ipv6-actions-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Reserved IPv6 Actions API
+  slug: digital-ocean-reserved-ipv6-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-reserved-ipv6-actions-api-openapi.yml
+- filename: digital-ocean-sandboxes-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Sandboxes API
+  slug: digital-ocean-sandboxes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-sandboxes-api-openapi.yml
+- filename: digital-ocean-serverless-inference-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Serverless Inference API
+  slug: digital-ocean-serverless-inference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-serverless-inference-api-openapi.yml
+- filename: digital-ocean-spaces-keys-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Spaces Keys API
+  slug: digital-ocean-spaces-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-spaces-keys-api-openapi.yml
+- filename: digital-ocean-ssh-keys-api-openapi.yml
+  format: yaml
+  label: Digital Ocean SSH Keys API
+  slug: digital-ocean-ssh-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-ssh-keys-api-openapi.yml
+- filename: digital-ocean-vpc-routes-public-preview-api-openapi.yml
+  format: yaml
+  label: Digital Ocean VPC Routes [Public Preview] API
+  slug: digital-ocean-vpc-routes-public-preview-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-vpc-routes-public-preview-api-openapi.yml
+- filename: digital-ocean-vpc-subnets-public-preview-api-openapi.yml
+  format: yaml
+  label: Digital Ocean VPC Subnets [Public Preview] API
+  slug: digital-ocean-vpc-subnets-public-preview-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-vpc-subnets-public-preview-api-openapi.yml
+- filename: digital-ocean-blockstorage-api-openapi.yml
+  format: yaml
+  label: Digital Ocean Blockstorage API
+  slug: digital-ocean-blockstorage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/digital-ocean/openapi/digital-ocean-blockstorage-api-openapi.yml
 - filename: digital-ocean-chat-completions-api-openapi.yml
   format: yaml
   label: Digital Ocean Chat Completions API
@@ -381,42 +549,50 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
-  - 0 issue "globalsign.com"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
   - 0 issue "ssl.com"
+  - 0 issuewild "comodoca.com"
+  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
+  - 0 issuewild "globalsign.com"
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: digitalocean.com
   spf: true
 hosts:
-- cert_expires: Sep 25 14:26:22 2026 GMT
+- cert_expires: Feb  7 05:39:57 2027 GMT
+  host: www.digitalocean.com
+  hsts: false
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb  7 05:39:57 2027 GMT
   host: docs.digitalocean.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 25 14:26:22 2026 GMT
+- cert_expires: Feb  7 05:39:57 2027 GMT
   host: api.digitalocean.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Digital Ocean Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Digital Ocean, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Digital Ocean, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Digital Ocean
 provider_slug: digital-ocean
 slug: digital-ocean-domain-security
 source_filename: digital-ocean-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: docs.digitalocean.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 14:26:22 2026 GMT\n  hsts: false\n- host: api.digitalocean.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 14:26:22 2026 GMT\n  hsts: false\ndomains:\n- domain: digitalocean.com\n  dnssec: false\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.digitalocean.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 05:39:57 2027 GMT\n  hsts: false\n- host: docs.digitalocean.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 05:39:57 2027 GMT\n  hsts: false\n- host: api.digitalocean.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 05:39:57 2027 GMT\n  hsts: false\ndomains:\n- domain: digitalocean.com\n  dnssec: false\n  caa:\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"globalsign.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/digital-ocean/security/digital-ocean-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
@@ -424,4 +600,7 @@ tags:
 - Compute
 - Servers
 - Infrastructure
+- Hosting
+- Platform
+- DevOps
 ---

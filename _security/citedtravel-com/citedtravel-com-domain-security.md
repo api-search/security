@@ -64,6 +64,6 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Travel
 - Data
-- TravelFacts
+- Travel Facts
 - Open Data
 ---

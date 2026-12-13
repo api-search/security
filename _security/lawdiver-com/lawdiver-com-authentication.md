@@ -2,6 +2,12 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
+- filename: lawdiver-com-openapi.yml
+  format: yaml
+  label: LawDiver API
+  slug: lawdiver-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lawdiver-com/openapi/lawdiver-com-openapi.yml
 - filename: lawdiver-com-openapi-generated.yml
   format: yaml
   label: LawDiver API
@@ -50,4 +56,7 @@ tags:
 - Legal Tech
 - Legal Research
 - Free
+- Case Law
+- Citations
+- MCP
 ---

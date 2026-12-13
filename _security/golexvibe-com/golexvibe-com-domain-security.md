@@ -35,6 +35,6 @@ tags:
 - Compliance
 - Privacy
 - Terms of Service
-- CookieBanner
+- Cookie Banner
 - AIRegulation
 ---

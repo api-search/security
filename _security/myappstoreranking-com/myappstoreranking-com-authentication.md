@@ -30,7 +30,7 @@ source_yaml: "generated: '2026-11-18'\nmethod: derived\nsource: openapi/myappsto
 source_yaml_url: https://artifacts.apis.io/myappstoreranking-com/authentication/myappstoreranking-com-authentication.yml
 summary_line: http · 1 scheme
 tags:
-- AppRanking
+- App Ranking
 - Mobile Analytics
 - Competitor Intelligence
 - Artificial Intelligence

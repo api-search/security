@@ -468,6 +468,90 @@ api_specs:
   slug: bird-whatsapp-suppressions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bird/openapi/bird-whatsapp-suppressions-api-openapi.yml
+- filename: bird-access-restrictions-api-openapi.yml
+  format: yaml
+  label: Bird Access Restrictions API
+  slug: bird-access-restrictions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-access-restrictions-api-openapi.yml
+- filename: bird-asset-uploads-api-openapi.yml
+  format: yaml
+  label: Bird Asset Uploads API
+  slug: bird-asset-uploads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-asset-uploads-api-openapi.yml
+- filename: bird-attachments-api-openapi.yml
+  format: yaml
+  label: Bird Attachments API
+  slug: bird-attachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-attachments-api-openapi.yml
+- filename: bird-billing-api-openapi.yml
+  format: yaml
+  label: Bird Billing API
+  slug: bird-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-billing-api-openapi.yml
+- filename: bird-compliance-api-openapi.yml
+  format: yaml
+  label: Bird Compliance API
+  slug: bird-compliance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-compliance-api-openapi.yml
+- filename: bird-email-blocks-api-openapi.yml
+  format: yaml
+  label: Bird Email Blocks API
+  slug: bird-email-blocks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-email-blocks-api-openapi.yml
+- filename: bird-email-seeding-api-openapi.yml
+  format: yaml
+  label: Bird Email Seeding API
+  slug: bird-email-seeding-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-email-seeding-api-openapi.yml
+- filename: bird-labels-api-openapi.yml
+  format: yaml
+  label: Bird Labels API
+  slug: bird-labels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-labels-api-openapi.yml
+- filename: bird-quotas-api-openapi.yml
+  format: yaml
+  label: Bird Quotas API
+  slug: bird-quotas-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-quotas-api-openapi.yml
+- filename: bird-rate-limits-api-openapi.yml
+  format: yaml
+  label: Bird Rate Limits API
+  slug: bird-rate-limits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-rate-limits-api-openapi.yml
+- filename: bird-sms-messaging-profiles-api-openapi.yml
+  format: yaml
+  label: Bird Sms Messaging Profiles API
+  slug: bird-sms-messaging-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-sms-messaging-profiles-api-openapi.yml
+- filename: bird-sms-senders-api-openapi.yml
+  format: yaml
+  label: Bird Sms Senders API
+  slug: bird-sms-senders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-sms-senders-api-openapi.yml
+- filename: bird-voice-ring-groups-api-openapi.yml
+  format: yaml
+  label: Bird Voice Ring Groups API
+  slug: bird-voice-ring-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-voice-ring-groups-api-openapi.yml
+- filename: bird-whatsapp-conversations-api-openapi.yml
+  format: yaml
+  label: Bird Whatsapp Conversations API
+  slug: bird-whatsapp-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-whatsapp-conversations-api-openapi.yml
 - filename: bird-language-detection-api-openapi.yml
   format: yaml
   label: Bird Language Detection API
@@ -483,31 +567,34 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "digicert.com"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog"
-  - 0 issue "sectigo.com"
-  - 0 issue "trust-provider.com"
   - 0 issue "usertrust.com"
+  - 0 issue "amazon.com"
+  - 0 issue "amazonaws.com"
+  - 0 issue "amazontrust.com"
+  - 0 issue "awstrust.com"
+  - 0 issue "digicert.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: bird.com
   spf: true
 hosts:
-- cert_expires: Dec 31 23:59:59 2026 GMT
+- cert_expires: Jun  3 05:08:09 2027 GMT
   host: bird.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  3 13:26:11 2026 GMT
+- cert_expires: Mar 13 23:59:59 2027 GMT
   host: docs.bird.com
   hsts: true
-  hsts_max_age: 31536000
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  9 23:59:59 2026 GMT
+- cert_expires: Feb 24 23:59:59 2027 GMT
   host: api.bird.com
   hsts: null
   https: true
@@ -525,7 +612,7 @@ slug: bird-domain-security
 source_filename: bird-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bird.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 31 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.bird.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 13:26:11 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.bird.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: bird.com\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"trust-provider.com\"\n  - 0 issue \"usertrust.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bird.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  3 05:08:09 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.bird.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.bird.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 24 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: bird.com\n  dnssec: false\n  caa:\n  - 0 issue \"usertrust.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bird/security/bird-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -44,5 +44,5 @@ tags:
 - Retrosynthesis
 - Pharma.AI
 - Chemistry42
-- PandaOmics
+- Panda Omics
 ---

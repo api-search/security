@@ -6,12 +6,6 @@ api_specs:
   slug: smartrecruiters-applications-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/smartrecruiters/openapi/smartrecruiters-applications-api-openapi.yml
-- filename: smartrecruiters-candidates-api-openapi.yml
-  format: yaml
-  label: SmartRecruiters Candidates API
-  slug: smartrecruiters-candidates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/smartrecruiters/openapi/smartrecruiters-candidates-api-openapi.yml
 - filename: smartrecruiters-jobs-api-openapi.yml
   format: yaml
   label: SmartRecruiters Jobs API
@@ -30,6 +24,12 @@ api_specs:
   slug: smartrecruiters-teams-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/smartrecruiters/openapi/smartrecruiters-teams-api-openapi.yml
+- filename: smartrecruiters-candidates-api-openapi.yml
+  format: yaml
+  label: SmartRecruiters Candidates API
+  slug: smartrecruiters-candidates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/smartrecruiters/openapi/smartrecruiters-candidates-api-openapi.yml
 certification_count: 3
 certifications:
 - SOC 2

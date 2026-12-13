@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: crowdsmart-openapi-generated.yml
-  format: yaml
-  label: CrowdSmart API
-  slug: crowdsmart-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crowdsmart/openapi/_ae-authored/crowdsmart-openapi-generated.yml
 - filename: crowdsmart-agents-api-openapi.yml
   format: yaml
   label: CrowdSmart Agents API

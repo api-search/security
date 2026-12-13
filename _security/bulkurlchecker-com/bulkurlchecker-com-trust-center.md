@@ -231,7 +231,7 @@ source_yaml_url: https://artifacts.apis.io/bulkurlchecker-com/security/bulkurlch
 summary_line: PCI DSS, GDPR
 tags:
 - Bulk URL Checker
-- Link Checking
+- Link-checking
 - SEO Tools
 - API Service
 - Automation

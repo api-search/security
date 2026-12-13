@@ -34,7 +34,7 @@ source_yaml_url: https://artifacts.apis.io/certifikit-ai/security/certifikit-ai-
 summary_line: TLSv1.3 · HSTS
 tags:
 - COI tracking
-- Contractor tools
+- Contractor Tools
 - Property Management
 - Compliance Software
 ---

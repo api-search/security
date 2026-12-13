@@ -40,13 +40,13 @@ tags:
 - Medical Devices
 - Ophthalmology
 - Biologics
-- vision-correction
-- corneal-allograft
+- Vision Correction
+- Corneal Allograft
 - Presbyopia
 - hyperopia
-- refractive-surgery
-- tissue-processing
+- Refractive Surgery
+- Tissue Processing
 - Life Sciences
 - Clinical Trials
-- content-api
+- Content API
 ---

@@ -33,7 +33,7 @@ tags:
 - Company
 - Artificial Intelligence
 - Construction
-- FieldTech
+- Field Tech
 - Automation
 - Data Capture
 ---

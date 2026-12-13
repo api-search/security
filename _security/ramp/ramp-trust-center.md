@@ -66,6 +66,36 @@ api_specs:
   slug: ramp-vendors-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ramp/openapi/ramp-vendors-api-openapi.yml
+- filename: ramp-health-api-openapi.yml
+  format: yaml
+  label: Ramp Health API
+  slug: ramp-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ramp/openapi/ramp-health-api-openapi.yml
+- filename: ramp-legacy-api-openapi.yml
+  format: yaml
+  label: Ramp Legacy API
+  slug: ramp-legacy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ramp/openapi/ramp-legacy-api-openapi.yml
+- filename: ramp-oauth-api-openapi.yml
+  format: yaml
+  label: Ramp OAuth API
+  slug: ramp-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ramp/openapi/ramp-oauth-api-openapi.yml
+- filename: ramp-ramp-data-api-openapi.yml
+  format: yaml
+  label: Ramp Ramp Data API
+  slug: ramp-ramp-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ramp/openapi/ramp-ramp-data-api-openapi.yml
+- filename: ramp-register-api-openapi.yml
+  format: yaml
+  label: Ramp Register API
+  slug: ramp-register-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ramp/openapi/ramp-register-api-openapi.yml
 certification_count: 4
 certifications:
 - SOC 2

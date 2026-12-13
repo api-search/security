@@ -96,7 +96,7 @@ tags:
 - iPaaS
 - Embedded Integrations
 - Workflows
-- ActionKit
+- Action Kit
 - Managed Sync
 - AI Agents
 ---

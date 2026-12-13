@@ -1,0 +1,73 @@
+---
+api_specs:
+- filename: peerpush-com-alternatives-api-openapi.yml
+  format: yaml
+  label: PeerPush Alternatives API
+  slug: peerpush-com-alternatives-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/peerpush-com/openapi/peerpush-com-alternatives-api-openapi.yml
+- filename: peerpush-com-compare-api-openapi.yml
+  format: yaml
+  label: PeerPush Compare API
+  slug: peerpush-com-compare-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/peerpush-com/openapi/peerpush-com-compare-api-openapi.yml
+- filename: peerpush-com-discovery-api-openapi.yml
+  format: yaml
+  label: PeerPush Discovery API
+  slug: peerpush-com-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/peerpush-com/openapi/peerpush-com-discovery-api-openapi.yml
+- filename: peerpush-com-products-api-openapi.yml
+  format: yaml
+  label: PeerPush Products API
+  slug: peerpush-com-products-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/peerpush-com/openapi/peerpush-com-products-api-openapi.yml
+- filename: peerpush-com-taxonomy-api-openapi.yml
+  format: yaml
+  label: PeerPush Taxonomy API
+  slug: peerpush-com-taxonomy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/peerpush-com/openapi/peerpush-com-taxonomy-api-openapi.yml
+description: ''
+domains:
+- caa: []
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-20'
+    published: false
+  dnssec: false
+  domain: peerpush.com
+  spf: true
+hosts:
+- cert_expires: Dec 29 23:13:04 2026 GMT
+  host: peerpush.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 1
+kind: domain-security
+layout: security
+method: probed
+name: PeerPush Domain Security
+name_suffix: Domain Security
+overview: 'Domain security posture for PeerPush, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+provider_name: PeerPush
+provider_slug: peerpush-com
+slug: peerpush-com-domain-security
+source_filename: peerpush-com-domain-security.yml
+source_heading: Domain Security
+source_url: ''
+source_yaml: "generated: '2026-11-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: peerpush.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 29 23:13:04 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: peerpush.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-20'\n    published: false\n"
+source_yaml_url: https://artifacts.apis.io/peerpush-com/security/peerpush-com-domain-security.yml
+summary_line: TLSv1.3 · HSTS · DMARC
+tags:
+- Discovery
+- Artificial Intelligence
+- Directory
+- Platform
+- Community
+---

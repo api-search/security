@@ -40,5 +40,5 @@ tags:
 - Cryptocurrency
 - Web3
 - Open Source
-- Non-Custodial
+- Non-custodial
 ---

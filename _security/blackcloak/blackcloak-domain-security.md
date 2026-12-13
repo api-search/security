@@ -33,6 +33,6 @@ tags:
 - Security
 - Cybersecurity
 - Executive Protection
-- PersonalSafety
+- Personal Safety
 - Digital Identity
 ---

@@ -34,5 +34,5 @@ tags:
 - Company
 - Open Source
 - Privacy
-- TwitterAlternative
+- Twitter Alternative
 ---

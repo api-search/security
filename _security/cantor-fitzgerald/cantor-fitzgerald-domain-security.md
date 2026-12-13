@@ -4,32 +4,38 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: cantor.com
   spf: true
 - caa:
-  - 0 issue "entrust.net"
   - 0 issue "letsencrypt.org"
+  - 0 issue "digicert.com"
   - 0 issuewild ";"
   - 0 iodef "mailto:CAIssues@sec.gov"
-  - 0 issue "digicert.com"
+  - 0 issue "entrust.net"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: sec.gov
   spf: true
 hosts:
-- cert_expires: Dec 16 23:59:59 2026 GMT
+- cert_expires: Feb  3 04:38:02 2027 GMT
   host: www.cantor.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 11 23:59:59 2026 GMT
+- cert_expires: Apr 29 23:59:59 2027 GMT
   host: www.sec.gov
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 30 12:38:45 2026 GMT
+- cert_expires: Jan 26 16:25:14 2027 GMT
   host: www.bgcgroup.com
   hsts: false
   https: true
@@ -47,7 +53,7 @@ slug: cantor-fitzgerald-domain-security
 source_filename: cantor-fitzgerald-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cantor.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 16 23:59:59 2026 GMT\n  hsts: null\n- host: www.sec.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 11 23:59:59 2026 GMT\n  hsts: null\n- host: www.bgcgroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 12:38:45 2026 GMT\n  hsts: false\ndomains:\n- domain: cantor.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: sec.gov\n  dnssec: true\n  caa:\n  - 0 issue \"entrust.net\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \";\"\n  - 0 iodef \"mailto:CAIssues@sec.gov\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cantor.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 04:38:02 2027 GMT\n  hsts: null\n- host: www.sec.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 29 23:59:59 2027 GMT\n  hsts: null\n- host: www.bgcgroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 16:25:14 2027 GMT\n  hsts: false\ndomains:\n- domain: cantor.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: sec.gov\n  dnssec: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issuewild \";\"\n  - 0 iodef \"mailto:CAIssues@sec.gov\"\n  - 0 issue \"entrust.net\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cantor-fitzgerald/security/cantor-fitzgerald-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

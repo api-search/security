@@ -97,6 +97,6 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Business
 - Software-as-a-Service
-- ServiceIndustry
+- Service Industry
 - Artificial Intelligence
 ---

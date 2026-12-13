@@ -3,12 +3,6 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: channelape-openapi-generated.yml
-  format: yaml
-  label: ChannelApe API
-  slug: channelape-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/channelape/openapi/_ae-authored/channelape-openapi-generated.yml
 - filename: channelape-0b2d6f2b-4676-40b4-9588-2a4c93f6b250-api-openapi.yml
   format: yaml
   label: ChannelApe 0B2D6F2B 4676 40B4 9588 2A4C93F6B250 API

@@ -112,7 +112,7 @@ source_yaml_url: https://artifacts.apis.io/cqnce-app/security/cqnce-app-trust-ce
 summary_line: SOC 2, ISO 27001, GDPR
 tags:
 - Company
-- Human-in-the-Loop
+- Human-in-the-loop
 - Approvals
 - Authorization
 - AI Agents

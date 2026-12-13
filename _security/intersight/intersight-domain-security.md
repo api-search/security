@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: intersight-aaa-api-openapi.yml
-  format: yaml
-  label: Cisco Intersight Aaa API
-  slug: intersight-aaa-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-aaa-api-openapi.yml
 - filename: intersight-access-api-openapi.yml
   format: yaml
   label: Cisco Intersight Access API
@@ -30,12 +24,6 @@ api_specs:
   slug: intersight-appliance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-appliance-api-openapi.yml
-- filename: intersight-asset-api-openapi.yml
-  format: yaml
-  label: Cisco Intersight Asset API
-  slug: intersight-asset-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-asset-api-openapi.yml
 - filename: intersight-auditd-api-openapi.yml
   format: yaml
   label: Cisco Intersight Auditd API
@@ -60,12 +48,6 @@ api_specs:
   slug: intersight-bulk-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-bulk-api-openapi.yml
-- filename: intersight-capability-api-openapi.yml
-  format: yaml
-  label: Cisco Intersight Capability API
-  slug: intersight-capability-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-capability-api-openapi.yml
 - filename: intersight-catalystsdwan-api-openapi.yml
   format: yaml
   label: Cisco Intersight Catalystsdwan API
@@ -156,12 +138,6 @@ api_specs:
   slug: intersight-energy-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-energy-api-openapi.yml
-- filename: intersight-equipment-api-openapi.yml
-  format: yaml
-  label: Cisco Intersight Equipment API
-  slug: intersight-equipment-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-equipment-api-openapi.yml
 - filename: intersight-ether-api-openapi.yml
   format: yaml
   label: Cisco Intersight Ether API
@@ -198,12 +174,6 @@ api_specs:
   slug: intersight-fcpool-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-fcpool-api-openapi.yml
-- filename: intersight-feedback-api-openapi.yml
-  format: yaml
-  label: Cisco Intersight Feedback API
-  slug: intersight-feedback-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-feedback-api-openapi.yml
 - filename: intersight-firmware-api-openapi.yml
   format: yaml
   label: Cisco Intersight Firmware API
@@ -252,12 +222,6 @@ api_specs:
   slug: intersight-iaas-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-iaas-api-openapi.yml
-- filename: intersight-iam-api-openapi.yml
-  format: yaml
-  label: Cisco Intersight Iam API
-  slug: intersight-iam-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-iam-api-openapi.yml
 - filename: intersight-inventory-api-openapi.yml
   format: yaml
   label: Cisco Intersight Inventory API
@@ -288,12 +252,6 @@ api_specs:
   slug: intersight-kvm-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-kvm-api-openapi.yml
-- filename: intersight-license-api-openapi.yml
-  format: yaml
-  label: Cisco Intersight License API
-  slug: intersight-license-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-license-api-openapi.yml
 - filename: intersight-ls-api-openapi.yml
   format: yaml
   label: Cisco Intersight Ls API
@@ -324,12 +282,6 @@ api_specs:
   slug: intersight-meraki-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-meraki-api-openapi.yml
-- filename: intersight-meta-api-openapi.yml
-  format: yaml
-  label: Cisco Intersight Meta API
-  slug: intersight-meta-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-meta-api-openapi.yml
 - filename: intersight-metrics-api-openapi.yml
   format: yaml
   label: Cisco Intersight Metrics API
@@ -372,30 +324,12 @@ api_specs:
   slug: intersight-niatelemetry-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-niatelemetry-api-openapi.yml
-- filename: intersight-notification-api-openapi.yml
-  format: yaml
-  label: Cisco Intersight Notification API
-  slug: intersight-notification-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-notification-api-openapi.yml
 - filename: intersight-ntp-api-openapi.yml
   format: yaml
   label: Cisco Intersight Ntp API
   slug: intersight-ntp-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-ntp-api-openapi.yml
-- filename: intersight-oprs-api-openapi.yml
-  format: yaml
-  label: Cisco Intersight Oprs API
-  slug: intersight-oprs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-oprs-api-openapi.yml
-- filename: intersight-organization-api-openapi.yml
-  format: yaml
-  label: Cisco Intersight Organization API
-  slug: intersight-organization-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-organization-api-openapi.yml
 - filename: intersight-os-api-openapi.yml
   format: yaml
   label: Cisco Intersight Os API
@@ -450,12 +384,6 @@ api_specs:
   slug: intersight-recovery-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-recovery-api-openapi.yml
-- filename: intersight-resource-api-openapi.yml
-  format: yaml
-  label: Cisco Intersight Resource API
-  slug: intersight-resource-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-resource-api-openapi.yml
 - filename: intersight-resourcepool-api-openapi.yml
   format: yaml
   label: Cisco Intersight Resourcepool API
@@ -564,12 +492,6 @@ api_specs:
   slug: intersight-tam-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-tam-api-openapi.yml
-- filename: intersight-task-api-openapi.yml
-  format: yaml
-  label: Cisco Intersight Task API
-  slug: intersight-task-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-task-api-openapi.yml
 - filename: intersight-techsupportmanagement-api-openapi.yml
   format: yaml
   label: Cisco Intersight Techsupportmanagement API
@@ -666,24 +588,78 @@ api_specs:
   slug: intersight-workload-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-workload-api-openapi.yml
-- filename: intersight-oauth-api-openapi.yml
+- filename: intersight-aaa-api-openapi.yml
   format: yaml
-  label: Cisco Intersight OAUTH API
-  slug: intersight-oauth-api
+  label: Cisco Intersight Aaa API
+  slug: intersight-aaa-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/intersight/openapi/intersight-oauth-api-openapi.yml
+  url: https://artifacts.apis.io/intersight/openapi/intersight-aaa-api-openapi.yml
+- filename: intersight-asset-api-openapi.yml
+  format: yaml
+  label: Cisco Intersight Asset API
+  slug: intersight-asset-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intersight/openapi/intersight-asset-api-openapi.yml
+- filename: intersight-capability-api-openapi.yml
+  format: yaml
+  label: Cisco Intersight Capability API
+  slug: intersight-capability-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intersight/openapi/intersight-capability-api-openapi.yml
 - filename: intersight-certificate-management-api-openapi.yml
   format: yaml
   label: Cisco Intersight certificate management API
   slug: intersight-certificate-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-certificate-management-api-openapi.yml
+- filename: intersight-equipment-api-openapi.yml
+  format: yaml
+  label: Cisco Intersight Equipment API
+  slug: intersight-equipment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intersight/openapi/intersight-equipment-api-openapi.yml
+- filename: intersight-feedback-api-openapi.yml
+  format: yaml
+  label: Cisco Intersight Feedback API
+  slug: intersight-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intersight/openapi/intersight-feedback-api-openapi.yml
+- filename: intersight-iam-api-openapi.yml
+  format: yaml
+  label: Cisco Intersight IAM API
+  slug: intersight-iam-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intersight/openapi/intersight-iam-api-openapi.yml
 - filename: intersight-ip-pool-api-openapi.yml
   format: yaml
   label: Cisco Intersight IP Pool API
   slug: intersight-ip-pool-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-ip-pool-api-openapi.yml
+- filename: intersight-license-api-openapi.yml
+  format: yaml
+  label: Cisco Intersight License API
+  slug: intersight-license-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intersight/openapi/intersight-license-api-openapi.yml
+- filename: intersight-meta-api-openapi.yml
+  format: yaml
+  label: Cisco Intersight Meta API
+  slug: intersight-meta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intersight/openapi/intersight-meta-api-openapi.yml
+- filename: intersight-notification-api-openapi.yml
+  format: yaml
+  label: Cisco Intersight Notification API
+  slug: intersight-notification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intersight/openapi/intersight-notification-api-openapi.yml
+- filename: intersight-oauth-api-openapi.yml
+  format: yaml
+  label: Cisco Intersight OAuth API
+  slug: intersight-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intersight/openapi/intersight-oauth-api-openapi.yml
 - filename: intersight-on-prem-api-openapi.yml
   format: yaml
   label: Cisco Intersight On Prem API
@@ -696,12 +672,36 @@ api_specs:
   slug: intersight-open-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-open-api-api-openapi.yml
+- filename: intersight-oprs-api-openapi.yml
+  format: yaml
+  label: Cisco Intersight Oprs API
+  slug: intersight-oprs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intersight/openapi/intersight-oprs-api-openapi.yml
+- filename: intersight-organization-api-openapi.yml
+  format: yaml
+  label: Cisco Intersight Organization API
+  slug: intersight-organization-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intersight/openapi/intersight-organization-api-openapi.yml
 - filename: intersight-partner-integration-api-openapi.yml
   format: yaml
   label: Cisco Intersight Partner Integration API
   slug: intersight-partner-integration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/intersight/openapi/intersight-partner-integration-api-openapi.yml
+- filename: intersight-resource-api-openapi.yml
+  format: yaml
+  label: Cisco Intersight Resource API
+  slug: intersight-resource-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intersight/openapi/intersight-resource-api-openapi.yml
+- filename: intersight-task-api-openapi.yml
+  format: yaml
+  label: Cisco Intersight Task API
+  slug: intersight-task-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/intersight/openapi/intersight-task-api-openapi.yml
 description: ''
 domains:
 - caa: []

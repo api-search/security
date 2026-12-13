@@ -40,7 +40,7 @@ source_yaml_url: https://artifacts.apis.io/boardrepo-com/authentication/boardrep
 summary_line: 1 scheme
 tags:
 - Hardware
-- KiCad
+- KI Cad
 - Collaboration
 - Open Source
 - Design

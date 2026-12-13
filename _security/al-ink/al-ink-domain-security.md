@@ -33,5 +33,6 @@ tags:
 - Artificial Intelligence
 - Automation
 - Public-Page
+- No Sign Up
 - Link-Service
 ---

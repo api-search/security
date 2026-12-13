@@ -1,7 +1,6 @@
 ---
 anonymous_access: false
-api_key_in:
-- header
+api_key_in: []
 api_specs:
 - filename: ashby-api-key-api-openapi.yml
   format: yaml
@@ -327,54 +326,30 @@ api_specs:
   slug: ashby-webhook-payloads-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ashby/openapi/ashby-webhook-payloads-api-openapi.yml
-auth_types:
-- apiKey
-- http
+auth_types: []
 description: ''
 kind: authentication
 layout: security
-mechanism_count: 2
-method: derived
+mechanism_count: 1
+method: searched
 name: Ashby Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Ashby secures its APIs with apiKey and http across 2 declared security schemes, as derived from its OpenAPI definitions.
+overview: Ashby declares 1 security scheme(s) across its OpenAPI definitions.
 provider_name: Ashby
 provider_slug: ashby
-scheme_count: 2
+scheme_count: 1
 schemes:
-- description: "Use HTTP Basic Auth to authenticate with our API. You must send your API key with every request. \nPut your API key as the basic auth username and leave the password blank."
-  name: BasicAuth
+- description: Use HTTP Basic Auth with API key as username and empty password.
   scheme: basic
-  sources:
-  - openapi/ashby-api-openapi.json
-  - openapi/ashby-assessments-partner-openapi.json
   type: http
-- description: '[Optional] If you provide a secret token when configuring your webhook, this will be used to create a digest of the JSON payload sent with each webhook request.
-
-    The digest will be included in the request under the `Ashby-Signature` http header.
-
-
-    It will look like this:
-
-    `Ashby-Signature: sha256=f3124911d2956f10aa3a49c43a88bdf13bba846e94f0ae2bd7c034f90239bd04`
-
-
-    The part before the = indicates the al'
-  in: header
-  name: WebhookSignature
-  parameter: Ashby-Signature
-  sources:
-  - openapi/ashby-api-openapi.json
-  type: apiKey
 slug: ashby-authentication
 source_filename: ashby-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/ashby-api-openapi.json, openapi/ashby-assessments-partner-openapi.json\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - header\nschemes:\n- name: BasicAuth\n  type: http\n  scheme: basic\n  description: \"Use HTTP Basic Auth to authenticate with our API. You must send your API key\\\n    \\ with every request. \\nPut your API key as the basic auth username and leave the password\\\n    \\ blank.\"\n  sources:\n  - openapi/ashby-api-openapi.json\n  - openapi/ashby-assessments-partner-openapi.json\n- name: WebhookSignature\n  type: apiKey\n  in: header\n  parameter: Ashby-Signature\n  description: |-\n    [Optional] If you provide a secret token when configuring your webhook, this will be used to create a digest of the JSON payload sent with each webhook request.\n    The digest will be included in the request under the `Ashby-Signature` http header.\n\n    It will look like this:\n    `Ashby-Signature: sha256=f3124911d2956f10aa3a49c43a88bdf13bba846e94f0ae2bd7c034f90239bd04`\n\
-  \n    The part before the = indicates the al\n  sources:\n  - openapi/ashby-api-openapi.json\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nsource: https://developers.ashbyhq.com/docs/authentication\nschemes:\n  - type: http\n    scheme: basic\n    description: Use HTTP Basic Auth with API key as username and empty password.\n"
 source_yaml_url: https://artifacts.apis.io/ashby/authentication/ashby-authentication.yml
-summary_line: apiKey/http · 2 schemes
+summary_line: 1 scheme
 tags:
 - Human Resources
 - Applicant Tracking

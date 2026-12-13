@@ -257,6 +257,6 @@ tags:
 - Trading
 - Finance
 - Software
-- SystematicTrading
-- EdgeFramework
+- Systematic Trading
+- Edge Framework
 ---

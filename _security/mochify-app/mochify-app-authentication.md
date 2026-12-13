@@ -68,5 +68,5 @@ tags:
 - Video Compression
 - PDF compression
 - Artificial Intelligence
-- PrivacyFocused
+- Privacy-Focused
 ---

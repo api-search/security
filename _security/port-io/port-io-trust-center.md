@@ -108,6 +108,42 @@ api_specs:
   slug: port-io-webhook-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/port-io/openapi/port-io-webhook-api-openapi.yml
+- filename: port-io-billing-api-openapi.yml
+  format: yaml
+  label: Port Billing API
+  slug: port-io-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/port-io/openapi/port-io-billing-api-openapi.yml
+- filename: port-io-catalog-auto-discovery-api-openapi.yml
+  format: yaml
+  label: Port Catalog auto discovery API
+  slug: port-io-catalog-auto-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/port-io/openapi/port-io-catalog-auto-discovery-api-openapi.yml
+- filename: port-io-llm-management-api-openapi.yml
+  format: yaml
+  label: Port LLM management API
+  slug: port-io-llm-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/port-io/openapi/port-io-llm-management-api-openapi.yml
+- filename: port-io-mcp-connectors-api-openapi.yml
+  format: yaml
+  label: Port MCP Connectors API
+  slug: port-io-mcp-connectors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/port-io/openapi/port-io-mcp-connectors-api-openapi.yml
+- filename: port-io-plugin-api-openapi.yml
+  format: yaml
+  label: Port Plugin API
+  slug: port-io-plugin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/port-io/openapi/port-io-plugin-api-openapi.yml
+- filename: port-io-workflows-api-openapi.yml
+  format: yaml
+  label: Port Workflows API
+  slug: port-io-workflows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/port-io/openapi/port-io-workflows-api-openapi.yml
 certification_count: 3
 certifications:
 - SOC 2

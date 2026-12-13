@@ -103,7 +103,7 @@ tags:
 - Tenants
 - Reservations
 - Payments
-- SiteLink
+- Site Link
 - storEDGE
 - SpareFoot
 ---

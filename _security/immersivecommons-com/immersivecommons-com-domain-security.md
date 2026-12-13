@@ -225,7 +225,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC
 tags:
 - Artificial Intelligence
 - Community
-- PhysicalSpace
+- Physical Space
 - Builder
 - Immersive
 ---

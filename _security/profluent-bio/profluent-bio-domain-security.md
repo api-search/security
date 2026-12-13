@@ -39,7 +39,7 @@ tags:
 - Gene Editing
 - CRISPR
 - OpenCRISPR
-- ProGen
+- Pro Gen
 - ProseLM
 - Bioinformatics
 - Therapeutics

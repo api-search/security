@@ -192,12 +192,6 @@ api_specs:
   slug: stytch-otp-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/stytch/openapi/stytch-otp-api-openapi.yml
-- filename: stytch-password-api-openapi.yml
-  format: yaml
-  label: Stytch Password API
-  slug: stytch-password-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/stytch/openapi/stytch-password-api-openapi.yml
 - filename: stytch-passwords-api-openapi.yml
   format: yaml
   label: Stytch Passwords API
@@ -240,12 +234,6 @@ api_specs:
   slug: stytch-secret-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/stytch/openapi/stytch-secret-api-openapi.yml
-- filename: stytch-session-api-openapi.yml
-  format: yaml
-  label: Stytch Session API
-  slug: stytch-session-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/stytch/openapi/stytch-session-api-openapi.yml
 - filename: stytch-sso-api-openapi.yml
   format: yaml
   label: Stytch SSO API
@@ -282,16 +270,31 @@ api_specs:
   slug: stytch-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/stytch/openapi/stytch-oauth-api-openapi.yml
+- filename: stytch-password-api-openapi.yml
+  format: yaml
+  label: Stytch Password API
+  slug: stytch-password-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stytch/openapi/stytch-password-api-openapi.yml
+- filename: stytch-session-api-openapi.yml
+  format: yaml
+  label: Stytch Session API
+  slug: stytch-session-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stytch/openapi/stytch-session-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: stytch.com
   spf: true
 hosts:
-- cert_expires: Dec  2 23:59:59 2026 GMT
+- cert_expires: Apr 19 23:59:59 2027 GMT
   host: stytch.com
   hsts: true
   hsts_max_age: 63072000
@@ -299,8 +302,8 @@ hosts:
   tls_version: TLSv1.3
 - host: app.stytch.com
   https: false
-- cert_expires: Oct  7 23:59:59 2026 GMT
-  host: api.stytch.com
+- cert_expires: Apr 12 23:59:59 2027 GMT
+  host: management.stytch.com
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -317,7 +320,7 @@ slug: stytch-domain-security
 source_filename: stytch-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: stytch.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  2 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: app.stytch.com\n  https: false\n- host: api.stytch.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: stytch.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: stytch.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 19 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: app.stytch.com\n  https: false\n- host: management.stytch.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 12 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: stytch.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/stytch/security/stytch-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

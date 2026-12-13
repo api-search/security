@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/emergingtechcenter-com/security/emerg
 summary_line: TLSv1.3 · HSTS
 tags:
 - Arizona
-- EmergingTech
+- Emerging‑tech
 - Community
 - Event
 - Education

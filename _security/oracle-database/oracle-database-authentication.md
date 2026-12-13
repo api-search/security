@@ -44,12 +44,6 @@ api_specs:
   slug: oracle-database-data-dictionary-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-database/openapi/oracle-database-data-dictionary-api-openapi.yml
-- filename: oracle-database-data-guard-api-openapi.yml
-  format: yaml
-  label: Oracle Database Data Guard API
-  slug: oracle-database-data-guard-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-database/openapi/oracle-database-data-guard-api-openapi.yml
 - filename: oracle-database-data-pump-api-openapi.yml
   format: yaml
   label: Oracle Database Data Pump API
@@ -122,12 +116,6 @@ api_specs:
   slug: oracle-database-performance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-database/openapi/oracle-database-performance-api-openapi.yml
-- filename: oracle-database-pluggable-databases-api-openapi.yml
-  format: yaml
-  label: Oracle Database Pluggable Databases API
-  slug: oracle-database-pluggable-databases-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-database/openapi/oracle-database-pluggable-databases-api-openapi.yml
 - filename: oracle-database-queries-api-openapi.yml
   format: yaml
   label: Oracle Database Queries API
@@ -230,6 +218,18 @@ api_specs:
   slug: oracle-database-vector-database-vector-tables-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-database/openapi/oracle-database-vector-database-vector-tables-api-openapi.yml
+- filename: oracle-database-data-guard-api-openapi.yml
+  format: yaml
+  label: Oracle Database Data Guard API
+  slug: oracle-database-data-guard-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-database/openapi/oracle-database-data-guard-api-openapi.yml
+- filename: oracle-database-pluggable-databases-api-openapi.yml
+  format: yaml
+  label: Oracle Database Pluggable Databases API
+  slug: oracle-database-pluggable-databases-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-database/openapi/oracle-database-pluggable-databases-api-openapi.yml
 auth_types:
 - http
 - oauth2

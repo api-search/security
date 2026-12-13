@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/avitide/security/avitide-domain-secur
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Bioprocessing
-- DownstreamProcessing
+- Downstream Processing
 - Chromatography
 - Filtration
 - Biopharma

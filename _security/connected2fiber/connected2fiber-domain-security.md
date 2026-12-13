@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: connected2fiber-openapi-generated.yml
-  format: yaml
-  label: Connected2fiber API
-  slug: connected2fiber-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/connected2fiber/openapi/_ae-authored/connected2fiber-openapi-generated.yml
 - filename: connected2fiber-address-api-openapi.yml
   format: yaml
   label: Connected2fiber Address API

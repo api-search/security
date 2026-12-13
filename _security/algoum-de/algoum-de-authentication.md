@@ -4,28 +4,34 @@ api_key_in: []
 api_specs:
 - filename: algoum-de-common-api-openapi.yml
   format: yaml
-  label: algoum-de Common API
+  label: Algoum Common API
   slug: algoum-de-common-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/algoum-de/openapi/algoum-de-common-api-openapi.yml
 - filename: algoum-de-events-api-openapi.yml
   format: yaml
-  label: algoum-de Events API
+  label: Algoum Events API
   slug: algoum-de-events-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/algoum-de/openapi/algoum-de-events-api-openapi.yml
 - filename: algoum-de-insider-api-openapi.yml
   format: yaml
-  label: algoum-de Insider API
+  label: Algoum Insider API
   slug: algoum-de-insider-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/algoum-de/openapi/algoum-de-insider-api-openapi.yml
 - filename: algoum-de-institutional-api-openapi.yml
   format: yaml
-  label: algoum-de Institutional API
+  label: Algoum Institutional API
   slug: algoum-de-institutional-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/algoum-de/openapi/algoum-de-institutional-api-openapi.yml
+- filename: algoum-de-ownership-api-openapi.yml
+  format: yaml
+  label: Algoum Ownership API
+  slug: algoum-de-ownership-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/algoum-de/openapi/algoum-de-ownership-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication
@@ -56,4 +62,7 @@ tags:
 - Finance
 - SEC
 - Insider Trading
+- Institutional Holdings
+- Material Events
+- Beneficial Ownership
 ---

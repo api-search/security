@@ -86,6 +86,6 @@ source_yaml_url: https://artifacts.apis.io/astraluno-com/security/astraluno-com-
 summary_line: TLSv1.3 · HSTS · DNSSEC
 tags:
 - Astrology
-- BirthChart
+- Birth Chart
 - Horoscope
 ---

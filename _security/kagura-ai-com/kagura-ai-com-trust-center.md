@@ -410,7 +410,7 @@ source_yaml: "generated: '2026-11-13'\nmethod: searched\nprobe: true\nsource: ht
 source_yaml_url: https://artifacts.apis.io/kagura-ai-com/security/kagura-ai-com-trust-center.yml
 summary_line: SOC 2, ISO 27001
 tags:
-- Shared-Memory
+- Shared Memory
 - AI Agents
 - Cloud Platform
 - Dashboards

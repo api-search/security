@@ -126,46 +126,110 @@ api_specs:
   slug: cashfree-transfers-v2-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cashfree/openapi/cashfree-transfers-v2-api-openapi.yml
+- filename: cashfree-customers-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Customers API
+  slug: cashfree-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-customers-api-openapi.yml
+- filename: cashfree-downtime-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Downtime API
+  slug: cashfree-downtime-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-downtime-api-openapi.yml
+- filename: cashfree-intellisense-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Intellisense API
+  slug: cashfree-intellisense-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-intellisense-api-openapi.yml
+- filename: cashfree-offers-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Offers API
+  slug: cashfree-offers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-offers-api-openapi.yml
+- filename: cashfree-pg-reconciliation-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments PG Reconciliation API
+  slug: cashfree-pg-reconciliation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-pg-reconciliation-api-openapi.yml
+- filename: cashfree-reconciliation-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Reconciliation API
+  slug: cashfree-reconciliation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-reconciliation-api-openapi.yml
+- filename: cashfree-softpos-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Soft POS API
+  slug: cashfree-softpos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-softpos-api-openapi.yml
+- filename: cashfree-subscription-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Subscription API
+  slug: cashfree-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-subscription-api-openapi.yml
+- filename: cashfree-token-vault-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Token Vault API
+  slug: cashfree-token-vault-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-token-vault-api-openapi.yml
+- filename: cashfree-utilities-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Utilities API
+  slug: cashfree-utilities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-utilities-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
+  dnssec: true
   domain: cashfree.com
   spf: true
 hosts:
-- cert_expires: Oct 27 23:59:59 2026 GMT
+- cert_expires: Apr 30 23:59:59 2027 GMT
   host: www.cashfree.com
-  hsts: false
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 27 23:59:59 2026 GMT
+- cert_expires: Apr 30 23:59:59 2027 GMT
   host: api.cashfree.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 27 23:59:59 2026 GMT
-  host: payout-api.cashfree.com
+- cert_expires: Apr 30 23:59:59 2027 GMT
+  host: sandbox.cashfree.com
   hsts: null
   https: true
-  tls_version: TLSv1.2
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Cashfree Payments Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Cashfree Payments, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Cashfree Payments, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
 provider_name: Cashfree Payments
 provider_slug: cashfree
 slug: cashfree-domain-security
 source_filename: cashfree-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cashfree.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 27 23:59:59 2026 GMT\n  hsts: false\n- host: api.cashfree.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 27 23:59:59 2026 GMT\n  hsts: null\n- host: payout-api.cashfree.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 27 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: cashfree.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cashfree.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 30 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.cashfree.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 30 23:59:59 2027 GMT\n  hsts: null\n- host: sandbox.cashfree.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 30 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: cashfree.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cashfree/security/cashfree-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Payments
 - Payouts

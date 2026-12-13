@@ -159,40 +159,52 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "digicert.com"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "amazon.com"
-  - 0 issuewild "comodoca.com"
   - 0 issuewild "digicert.com"
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
+  - 0 iodef "mailto:security@coins.ph"
+  - 0 issue "amazon.com"
+  - 0 issue "comodoca.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: coins.ph
   spf: true
 hosts:
-- cert_expires: Sep  3 04:31:49 2026 GMT
+- cert_expires: Feb 27 08:09:49 2027 GMT
   host: coins.ph
-  hsts: true
-  hsts_max_age: 15552000
+  hsts: null
   https: true
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: Feb  6 04:10:54 2027 GMT
+  host: api.docs.coins.ph
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jan 29 19:29:58 2027 GMT
+  host: api.pro.coins.ph
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Coins.ph Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Coins.ph, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Coins.ph, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Coins.ph
 provider_slug: coinsph
 slug: coinsph-domain-security
 source_filename: coinsph-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: coins.ph\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  3 04:31:49 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: coins.ph\n  dnssec: true\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: coins.ph\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 08:09:49 2027 GMT\n  hsts: null\n- host: api.docs.coins.ph\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 04:10:54 2027 GMT\n  hsts: null\n- host: api.pro.coins.ph\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 19:29:58 2027 GMT\n  hsts: null\ndomains:\n- domain: coins.ph\n  dnssec: true\n  caa:\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 iodef \"mailto:security@coins.ph\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"comodoca.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/coinsph/security/coinsph-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
+summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Company
 - Cryptocurrency

@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/justdisco-com/security/justdisco-com-
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- EventTech
+- Event Tech
 - Audience Engagement
 - Real-Time Analytics
 - Ticketing

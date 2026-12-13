@@ -123,6 +123,30 @@ api_specs:
   slug: deepgram-variables-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deepgram/openapi/deepgram-variables-api-openapi.yml
+- filename: deepgram-invitations-api-openapi.yml
+  format: yaml
+  label: Deepgram Invitations API
+  slug: deepgram-invitations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deepgram/openapi/deepgram-invitations-api-openapi.yml
+- filename: deepgram-pre-recorded-api-openapi.yml
+  format: yaml
+  label: Deepgram Pre Recorded API
+  slug: deepgram-pre-recorded-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deepgram/openapi/deepgram-pre-recorded-api-openapi.yml
+- filename: deepgram-text-intelligence-api-openapi.yml
+  format: yaml
+  label: Deepgram Text Intelligence API
+  slug: deepgram-text-intelligence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deepgram/openapi/deepgram-text-intelligence-api-openapi.yml
+- filename: deepgram-text-to-speech-api-openapi.yml
+  format: yaml
+  label: Deepgram Text To Speech API
+  slug: deepgram-text-to-speech-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deepgram/openapi/deepgram-text-to-speech-api-openapi.yml
 auth_types:
 - apiKey
 - http

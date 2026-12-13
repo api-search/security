@@ -1,11 +1,4 @@
 ---
-api_specs:
-- filename: termal-in-openapi-generated.yml
-  format: yaml
-  label: Termalin API
-  slug: termal-in-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/termal-in/openapi/_ae-authored/termal-in-openapi-generated.yml
 description: ''
 domains:
 - caa: []
@@ -42,11 +35,9 @@ source_yaml_url: https://artifacts.apis.io/termal-in/security/termal-in-domain-s
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - SSH
-- MCP server
-- Agent-native
-- Remote desktop
-- Server monitoring
+- Remote Access
+- Database Client
+- Server Monitoring
+- Remote Desktop
 - Backup
-- Database client
-- SFTP
 ---

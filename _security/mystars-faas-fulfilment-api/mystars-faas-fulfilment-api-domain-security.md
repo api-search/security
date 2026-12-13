@@ -61,8 +61,8 @@ source_yaml_url: https://artifacts.apis.io/mystars-faas-fulfilment-api/security/
 summary_line: TLSv1.3 · HSTS
 tags:
 - Telegram
-- telegram-stars
-- telegram-premium
+- Telegram Stars
+- Telegram Premium
 - Payments
 - Cryptocurrency
 - TON
@@ -71,6 +71,6 @@ tags:
 - Fintech
 - Fulfilment
 - Digital Goods
-- Non-Custodial
+- Non-custodial
 - NoKYC
 ---

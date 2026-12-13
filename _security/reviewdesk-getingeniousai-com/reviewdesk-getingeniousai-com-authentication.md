@@ -201,6 +201,18 @@ api_specs:
   slug: reviewdesk-getingeniousai-com-usage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/reviewdesk-getingeniousai-com/openapi/reviewdesk-getingeniousai-com-usage-api-openapi.yml
+- filename: reviewdesk-getingeniousai-com-defence-packs-api-openapi.yml
+  format: yaml
+  label: ReviewDesk (Ingenious AI) Defence Packs API
+  slug: reviewdesk-getingeniousai-com-defence-packs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reviewdesk-getingeniousai-com/openapi/reviewdesk-getingeniousai-com-defence-packs-api-openapi.yml
+- filename: reviewdesk-getingeniousai-com-review-decisions-api-openapi.yml
+  format: yaml
+  label: ReviewDesk (Ingenious AI) Review Decisions API
+  slug: reviewdesk-getingeniousai-com-review-decisions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reviewdesk-getingeniousai-com/openapi/reviewdesk-getingeniousai-com-review-decisions-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

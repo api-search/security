@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: cloudshare-openapi-generated.yml
-  format: yaml
-  label: Cloudshare API
-  slug: cloudshare-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cloudshare/openapi/_ae-authored/cloudshare-openapi-generated.yml
 - filename: cloudshare-class-api-openapi.yml
   format: yaml
   label: Cloudshare Class API

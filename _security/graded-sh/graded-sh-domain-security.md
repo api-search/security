@@ -42,5 +42,5 @@ tags:
 - Payments
 - Gateways
 - API-Index
-- AgentEconomy
+- Agent Economy
 ---

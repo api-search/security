@@ -32,7 +32,7 @@ tags:
 - Search
 - Music
 - Ableton
-- MaxForLive
+- Max for Live
 - Catalog
 - Company
 ---

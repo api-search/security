@@ -43,7 +43,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Master Data Management
-- data-unification
+- Data Unification
 - Data Integration
 - iPaaS
 - Data Quality

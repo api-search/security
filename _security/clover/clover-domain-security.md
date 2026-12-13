@@ -59,25 +59,28 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: clover.com
   spf: true
 hosts:
-- cert_expires: Dec 31 23:59:59 2026 GMT
+- cert_expires: May 14 23:59:59 2027 GMT
   host: www.clover.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.2
-- cert_expires: Aug 26 12:47:22 2026 GMT
+- cert_expires: Feb 20 03:17:40 2027 GMT
   host: docs.clover.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 24 23:59:59 2026 GMT
-  host: api.clover.com
-  hsts: false
+- cert_expires: Apr  9 23:59:59 2027 GMT
+  host: scl.clover.com
+  hsts: null
   https: true
   tls_version: TLSv1.2
 hosts_probed: 3
@@ -93,7 +96,7 @@ slug: clover-domain-security
 source_filename: clover-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.clover.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 31 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.clover.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 26 12:47:22 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.clover.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 24 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: clover.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.clover.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 14 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.clover.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 03:17:40 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: scl.clover.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr  9 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: clover.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/clover/security/clover-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:

@@ -58,7 +58,6 @@ tags:
 - Energy And Commodities
 - Equity Derivatives
 - Credit Derivatives
-- Futures > Exchange
 - SOFR
 - US Treasuries
 - Post-Trade

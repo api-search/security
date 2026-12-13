@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Insurance
 - Home Insurance
-- InsureTech
+- Insure Tech
 - Property Data
 - Underwriting
 - Claims

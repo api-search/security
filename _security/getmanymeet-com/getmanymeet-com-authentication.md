@@ -37,5 +37,5 @@ tags:
 - Sales
 - Marketing Automation
 - Zoom Integration
-- ManyMeet
+- Many Meet
 ---

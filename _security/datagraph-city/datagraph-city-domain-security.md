@@ -149,5 +149,5 @@ tags:
 - Artificial Intelligence
 - MCP
 - Graph RAG
-- PrivateBeta
+- Private Beta
 ---

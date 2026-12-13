@@ -40,7 +40,7 @@ slug: bubble-trust-center
 source_filename: bubble-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://bubble.io/security\nurl: https://bubble.io/security\ncertifications:\n- SOC 2\n- GDPR\nevidence:\n- source: https://bubble.io/security\n  keywords:\n  - soc 2\n  - gdpr\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://bubble.io/security\nurl: https://bubble.io/security\ncertifications:\n- SOC 2\n- GDPR\nevidence:\n- source: https://bubble.io/security\n  keywords:\n  - soc 2\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/bubble/security/bubble-trust-center.yml
 summary_line: SOC 2, GDPR
 tags:

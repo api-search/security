@@ -37,6 +37,6 @@ tags:
 - Minecraft
 - Wiki
 - Community
-- Dimension
-- Guide
+- Lore
+- Guides
 ---

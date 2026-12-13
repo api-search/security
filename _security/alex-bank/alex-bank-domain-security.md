@@ -47,23 +47,29 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: alex.bank
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: alex.com.au
   spf: true
 hosts:
-- cert_expires: Sep 14 07:16:58 2026 GMT
+- cert_expires: Jan 10 20:40:50 2027 GMT
   host: www.alex.bank
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  7 06:03:10 2026 GMT
+- cert_expires: Jan 26 16:42:54 2027 GMT
   host: public.cdr.alex.com.au
   hsts: null
   https: true
@@ -81,7 +87,7 @@ slug: alex-bank-domain-security
 source_filename: alex-bank-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.alex.bank\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 07:16:58 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: public.cdr.alex.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 06:03:10 2026 GMT\n  hsts: null\ndomains:\n- domain: alex.bank\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: alex.com.au\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.alex.bank\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 10 20:40:50 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: public.cdr.alex.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 16:42:54 2027 GMT\n  hsts: null\ndomains:\n- domain: alex.bank\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: alex.com.au\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/alex-bank/security/alex-bank-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

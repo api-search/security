@@ -48,13 +48,14 @@ schemes:
 slug: oceanalt-com-authentication
 source_filename: oceanalt-com-authentication.yml
 source_heading: Authentication Profile
-source_url: https://oceanalt.com/zh/api-keys
-source_yaml: "generated: '2026-11-19'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://oceanalt.com/zh/api-keys\nsources:\n- https://oceanalt.com/zh/api-keys\ndescription: Authentication schemes for OceanAlt API\nschemes:\n- type: apiKey\n  name: authorization\n  evidence: '带上密钥调用 curl -X POST \"https://oceanalt.com/api/decide\" \\ -H \"authorization: Bearer $OCEANALT_API_KEY\" \\ -H \"content-type: application/json\"\n    \\ -d ''{\"to\":\"0x0000000000000000000000000000000000000000\",\"amountUsdc\":25}'''\n  location: header\n  header: authorization\ndocs: https://oceanalt.com/zh/api-keys\n"
+source_url: https://oceanalt.com/en/api-keys
+source_yaml: "generated: '2026-11-19'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://oceanalt.com/en/api-keys\nsources:\n- https://oceanalt.com/en/api-keys\ndescription: Authentication schemes for OceanAlt API\nschemes:\n- type: apiKey\n  name: authorization\n  evidence: '带上密钥调用 curl -X POST \"https://oceanalt.com/api/decide\" \\ -H \"authorization: Bearer $OCEANALT_API_KEY\" \\ -H \"content-type: application/json\"\n    \\ -d ''{\"to\":\"0x0000000000000000000000000000000000000000\",\"amountUsdc\":25}'''\n  location: header\n  header: authorization\ndocs: https://oceanalt.com/en/api-keys\n"
 source_yaml_url: https://artifacts.apis.io/oceanalt-com/authentication/oceanalt-com-authentication.yml
 summary_line: 1 scheme
 tags:
 - Compliance
 - Risk Screening
-- Investigations
+- Payments
+- AI Agents
 - Developer Tools
 ---

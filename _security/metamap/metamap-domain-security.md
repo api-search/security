@@ -110,7 +110,7 @@ tags:
 - Document Verification
 - Face Matching
 - Liveness
-- GovCheck
+- Gov Check
 - Watchlist
 - Background Checks
 - Credit Check

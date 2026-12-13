@@ -42,5 +42,5 @@ tags:
 - Cryptocurrency
 - Market Data
 - Web App
-- EdgeDepth
+- Edge Depth
 ---

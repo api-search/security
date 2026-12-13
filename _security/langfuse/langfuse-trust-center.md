@@ -198,6 +198,30 @@ api_specs:
   slug: langfuse-unstableskills-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/langfuse/openapi/langfuse-unstableskills-api-openapi.yml
+- filename: langfuse-organizationmodels-api-openapi.yml
+  format: yaml
+  label: Langfuse Organization Models API
+  slug: langfuse-organizationmodels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/langfuse/openapi/langfuse-organizationmodels-api-openapi.yml
+- filename: langfuse-skills-api-openapi.yml
+  format: yaml
+  label: Langfuse Skills API
+  slug: langfuse-skills-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/langfuse/openapi/langfuse-skills-api-openapi.yml
+- filename: langfuse-unstablebillableunits-api-openapi.yml
+  format: yaml
+  label: Langfuse Unstable Billable Units API
+  slug: langfuse-unstablebillableunits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/langfuse/openapi/langfuse-unstablebillableunits-api-openapi.yml
+- filename: langfuse-unstabletopics-api-openapi.yml
+  format: yaml
+  label: Langfuse Unstable Topics API
+  slug: langfuse-unstabletopics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/langfuse/openapi/langfuse-unstabletopics-api-openapi.yml
 - filename: langfuse-annotation-queues-api-openapi.yml
   format: yaml
   label: Langfuse Annotation Queues API
@@ -228,7 +252,7 @@ slug: langfuse-trust-center
 source_filename: langfuse-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://langfuse.com/security\nurl: https://langfuse.com/security\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- GDPR\nevidence:\n- source: https://langfuse.com/security\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - hipaa\n  - gdpr\n"
+source_yaml: "generated: '2026-12-10'\nmethod: searched\nprobe: true\nsource: https://langfuse.com/security\nurl: https://langfuse.com/security\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- GDPR\nevidence:\n- source: https://langfuse.com/security\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - hipaa\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/langfuse/security/langfuse-trust-center.yml
 summary_line: SOC 2, ISO 27001, HIPAA, GDPR
 tags:

@@ -34,6 +34,6 @@ tags:
 - Legal Tech
 - Open Data
 - Non-Profit
-- FrenchLaw
+- French Law
 - Artificial Intelligence
 ---

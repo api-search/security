@@ -296,12 +296,12 @@ source_yaml: "generated: '2026-08-01'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/hyperlabs/security/hyperlabs-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- signal-integrity
+- Signal Integrity
 - Test and Measurement
 - Electronic Components
 - Instrumentation
-- time-domain-reflectometry
-- high-speed-digital
+- Time Domain Reflectometry
+- High Speed Digital
 - Datacom
 - Hardware
 - gRPC

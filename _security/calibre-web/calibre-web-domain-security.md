@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/calibre-web/security/calibre-web-doma
 summary_line: TLSv1.3 · DMARC
 tags:
 - Open Source
-- eBook
+- E‑book
 - Library
 - Web App
 - Python

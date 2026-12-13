@@ -71,5 +71,5 @@ tags:
 - Recurring Payments
 - Subscription
 - Refunds
-- Non-Custodial
+- Non-custodial
 ---

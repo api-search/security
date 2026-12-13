@@ -36,7 +36,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - GovCon
 - Artificial Intelligence
-- SecureWorkspace
-- VeteranOwned
-- MinorityOwned
+- Secure Workspace
+- Veteran Owned
+- Minority Owned
 ---

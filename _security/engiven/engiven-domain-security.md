@@ -31,8 +31,8 @@ source_yaml: "generated: '2026-11-16'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/engiven/security/engiven-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- NonprofitTech
-- CryptoDonations
+- Nonprofit Tech
+- Crypto Donations
 - Stock Donations
 - Enterprise Software
 - Financial Compliance

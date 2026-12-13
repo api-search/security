@@ -29,6 +29,6 @@ tags:
 - Company
 - Semiconductors
 - Manufacturing
-- WideBandgap
+- Wide Bandgap
 - China
 ---

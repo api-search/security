@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: sovos-openapi-generated.yml
-  format: yaml
-  label: Sovos API
-  slug: sovos-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sovos/openapi/_ae-authored/sovos-openapi-generated.yml
 - filename: sovos-configurations-api-openapi.yml
   format: yaml
   label: Sovos Configurations API

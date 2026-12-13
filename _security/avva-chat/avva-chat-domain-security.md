@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/avva-chat/security/avva-chat-domain-s
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Artificial Intelligence
-- DecisionModel
+- Decision-Model
 - Expertise
 - Platform
 - Barcelona

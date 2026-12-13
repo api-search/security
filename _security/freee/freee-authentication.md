@@ -74,6 +74,180 @@ api_specs:
   slug: freee-wallet-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/freee/openapi/freee-wallet-transactions-api-openapi.yml
+- filename: freee-account-groups-api-openapi.yml
+  format: yaml
+  label: freee Account groups API
+  slug: freee-account-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-account-groups-api-openapi.yml
+- filename: freee-approval-flow-routes-api-openapi.yml
+  format: yaml
+  label: freee Approval flow routes API
+  slug: freee-approval-flow-routes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-approval-flow-routes-api-openapi.yml
+- filename: freee-approval-requests-api-openapi.yml
+  format: yaml
+  label: freee Approval requests API
+  slug: freee-approval-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-approval-requests-api-openapi.yml
+- filename: freee-banks-api-openapi.yml
+  format: yaml
+  label: freee Banks API
+  slug: freee-banks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-banks-api-openapi.yml
+- filename: freee-expense-application-amount-calculations-api-openapi.yml
+  format: yaml
+  label: freee Expense application amount calculations API
+  slug: freee-expense-application-amount-calculations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-expense-application-amount-calculations-api-openapi.yml
+- filename: freee-expense-application-currencies-api-openapi.yml
+  format: yaml
+  label: freee Expense application currencies API
+  slug: freee-expense-application-currencies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-expense-application-currencies-api-openapi.yml
+- filename: freee-expense-application-forms-api-openapi.yml
+  format: yaml
+  label: freee Expense application forms API
+  slug: freee-expense-application-forms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-expense-application-forms-api-openapi.yml
+- filename: freee-expense-application-line-templates-api-openapi.yml
+  format: yaml
+  label: freee Expense application line templates API
+  slug: freee-expense-application-line-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-expense-application-line-templates-api-openapi.yml
+- filename: freee-expense-applications-api-openapi.yml
+  format: yaml
+  label: freee Expense applications API
+  slug: freee-expense-applications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-expense-applications-api-openapi.yml
+- filename: freee-fixed-assets-api-openapi.yml
+  format: yaml
+  label: freee Fixed assets API
+  slug: freee-fixed-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-fixed-assets-api-openapi.yml
+- filename: freee-general-ledgers-api-openapi.yml
+  format: yaml
+  label: freee General ledgers API
+  slug: freee-general-ledgers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-general-ledgers-api-openapi.yml
+- filename: freee-items-api-openapi.yml
+  format: yaml
+  label: freee Items API
+  slug: freee-items-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-items-api-openapi.yml
+- filename: freee-manualjournals-api-openapi.yml
+  format: yaml
+  label: freee Manual Journals API
+  slug: freee-manualjournals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-manualjournals-api-openapi.yml
+- filename: freee-payment-requests-api-openapi.yml
+  format: yaml
+  label: freee Payment requests API
+  slug: freee-payment-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-payment-requests-api-openapi.yml
+- filename: freee-payments-api-openapi.yml
+  format: yaml
+  label: freee Payments API
+  slug: freee-payments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-payments-api-openapi.yml
+- filename: freee-purchase-requests-api-openapi.yml
+  format: yaml
+  label: freee Purchase requests API
+  slug: freee-purchase-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-purchase-requests-api-openapi.yml
+- filename: freee-quotations-api-openapi.yml
+  format: yaml
+  label: freee Quotations API
+  slug: freee-quotations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-quotations-api-openapi.yml
+- filename: freee-receipts-api-openapi.yml
+  format: yaml
+  label: freee Receipts API
+  slug: freee-receipts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-receipts-api-openapi.yml
+- filename: freee-renews-api-openapi.yml
+  format: yaml
+  label: freee Renews API
+  slug: freee-renews-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-renews-api-openapi.yml
+- filename: freee-sections-api-openapi.yml
+  format: yaml
+  label: freee Sections API
+  slug: freee-sections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-sections-api-openapi.yml
+- filename: freee-segment-tags-api-openapi.yml
+  format: yaml
+  label: freee Segment tags API
+  slug: freee-segment-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-segment-tags-api-openapi.yml
+- filename: freee-selectables-api-openapi.yml
+  format: yaml
+  label: freee Selectables API
+  slug: freee-selectables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-selectables-api-openapi.yml
+- filename: freee-tags-api-openapi.yml
+  format: yaml
+  label: freee Tags API
+  slug: freee-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-tags-api-openapi.yml
+- filename: freee-transfers-api-openapi.yml
+  format: yaml
+  label: freee Transfers API
+  slug: freee-transfers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-transfers-api-openapi.yml
+- filename: freee-trial-balance-api-openapi.yml
+  format: yaml
+  label: freee Trial balance API
+  slug: freee-trial-balance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-trial-balance-api-openapi.yml
+- filename: freee-user-matchers-api-openapi.yml
+  format: yaml
+  label: freee User matchers API
+  slug: freee-user-matchers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-user-matchers-api-openapi.yml
+- filename: freee-users-api-openapi.yml
+  format: yaml
+  label: freee Users API
+  slug: freee-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-users-api-openapi.yml
+- filename: freee-wallet-txns-api-openapi.yml
+  format: yaml
+  label: freee Wallet txns API
+  slug: freee-wallet-txns-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-wallet-txns-api-openapi.yml
+- filename: freee-walletables-api-openapi.yml
+  format: yaml
+  label: freee Walletables API
+  slug: freee-walletables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freee/openapi/freee-walletables-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

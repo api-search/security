@@ -77,5 +77,5 @@ tags:
 - Sustainability
 - Web Hosting
 - Quebec
-- GreenTech
+- Green Tech
 ---

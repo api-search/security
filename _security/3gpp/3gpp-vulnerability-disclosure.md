@@ -150,12 +150,6 @@ api_specs:
   slug: 3gpp-data-reporting-sessions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/3gpp/openapi/3gpp-data-reporting-sessions-api-openapi.yml
-- filename: 3gpp-delivery-via-mbms-operation-api-openapi.yml
-  format: yaml
-  label: 3GPP Delivery via MBMS Operation API
-  slug: 3gpp-delivery-via-mbms-operation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/3gpp/openapi/3gpp-delivery-via-mbms-operation-api-openapi.yml
 - filename: 3gpp-eas-deployment-information-collection-api-openapi.yml
   format: yaml
   label: 3GPP EAS Deployment Information (Collection) API
@@ -318,12 +312,6 @@ api_specs:
   slug: 3gpp-individual-data-reporting-session-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/3gpp/openapi/3gpp-individual-data-reporting-session-api-openapi.yml
-- filename: 3gpp-individual-delivery-via-mbms-resource-operation-api-openapi.yml
-  format: yaml
-  label: 3GPP Individual Delivery via MBMS resource Operation API
-  slug: 3gpp-individual-delivery-via-mbms-resource-operation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/3gpp/openapi/3gpp-individual-delivery-via-mbms-resource-operation-api-openapi.yml
 - filename: 3gpp-individual-eas-deployment-information-api-openapi.yml
   format: yaml
   label: 3GPP Individual EAS Deployment Information API
@@ -852,6 +840,18 @@ api_specs:
   slug: 3gpp-vfl-training-subscriptions-collection-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/3gpp/openapi/3gpp-vfl-training-subscriptions-collection-api-openapi.yml
+- filename: 3gpp-delivery-via-mbms-operation-api-openapi.yml
+  format: yaml
+  label: 3GPP Delivery via MBMS Operation API
+  slug: 3gpp-delivery-via-mbms-operation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/3gpp/openapi/3gpp-delivery-via-mbms-operation-api-openapi.yml
+- filename: 3gpp-individual-delivery-via-mbms-resource-operation-api-openapi.yml
+  format: yaml
+  label: 3GPP Individual Delivery via MBMS resource Operation API
+  slug: 3gpp-individual-delivery-via-mbms-resource-operation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/3gpp/openapi/3gpp-individual-delivery-via-mbms-resource-operation-api-openapi.yml
 - filename: 3gpp-service-profiles-api-openapi.yml
   format: yaml
   label: 3GPP Service Profiles API

@@ -86,7 +86,7 @@ tags:
 - Artificial Intelligence
 - Music
 - Video Generation
-- Live Performance
+- Live-Performance
 - Audio Reactive Visuals
 - MCP
 ---

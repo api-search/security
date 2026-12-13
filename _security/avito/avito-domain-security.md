@@ -311,23 +311,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: avito.ru
   spf: true
 hosts:
-- cert_expires: Jan  3 15:33:41 2027 GMT
+- cert_expires: Jan 24 10:59:13 2027 GMT
   host: www.avito.ru
-  hsts: false
+  hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  3 15:33:41 2027 GMT
+- cert_expires: Jan 24 10:59:13 2027 GMT
   host: developers.avito.ru
-  hsts: false
+  hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  3 15:33:41 2027 GMT
+- cert_expires: Jan 24 10:59:13 2027 GMT
   host: api.avito.ru
-  hsts: false
+  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -343,7 +346,7 @@ slug: avito-domain-security
 source_filename: avito-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.avito.ru\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  3 15:33:41 2027 GMT\n  hsts: false\n- host: developers.avito.ru\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  3 15:33:41 2027 GMT\n  hsts: false\n- host: api.avito.ru\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  3 15:33:41 2027 GMT\n  hsts: false\ndomains:\n- domain: avito.ru\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.avito.ru\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 10:59:13 2027 GMT\n  hsts: null\n- host: developers.avito.ru\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 10:59:13 2027 GMT\n  hsts: null\n- host: api.avito.ru\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 10:59:13 2027 GMT\n  hsts: null\ndomains:\n- domain: avito.ru\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/avito/security/avito-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

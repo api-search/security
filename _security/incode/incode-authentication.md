@@ -219,6 +219,12 @@ api_specs:
   slug: incode-videoselfie-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/incode/openapi/incode-videoselfie-api-openapi.yml
+- filename: incode-identity-search-api-openapi.yml
+  format: yaml
+  label: Incode Identity search API
+  slug: incode-identity-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incode/openapi/incode-identity-search-api-openapi.yml
 - filename: incode-anti-fraud-api-openapi.yml
   format: yaml
   label: Incode anti Fraud API

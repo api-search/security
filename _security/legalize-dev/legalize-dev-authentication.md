@@ -78,7 +78,7 @@ source_yaml: "generated: '2026-11-15'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/legalize-dev/authentication/legalize-dev-authentication.yml
 summary_line: 1 scheme
 tags:
-- OpenLegislation
+- Open Legislation
 - Open Source
 - Data
 - Transparency

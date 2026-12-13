@@ -1,0 +1,36 @@
+---
+description: ''
+domains:
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-03'
+    published: false
+  dnssec: false
+  domain: hh-healthcare.com
+  spf: false
+hosts:
+- cert_expires: Feb  8 05:10:15 2027 GMT
+  host: hh-healthcare.com
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 1
+kind: domain-security
+layout: security
+method: probed
+name: Huihemedical Domain Security
+name_suffix: Domain Security
+overview: 'Domain security posture for Huihemedical, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+provider_name: Huihemedical
+provider_slug: huihemedical
+slug: huihemedical-domain-security
+source_filename: huihemedical-domain-security.yml
+source_heading: Domain Security
+source_url: ''
+source_yaml: "generated: '2026-12-03'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: hh-healthcare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 05:10:15 2027 GMT\n  hsts: null\ndomains:\n- domain: hh-healthcare.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-03'\n    published: false\n"
+source_yaml_url: https://artifacts.apis.io/huihemedical/security/huihemedical-domain-security.yml
+summary_line: TLSv1.3
+tags:
+- Company
+---

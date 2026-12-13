@@ -39,7 +39,7 @@ source_yaml_url: https://artifacts.apis.io/boardrepo-com/security/boardrepo-com-
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Hardware
-- KiCad
+- KI Cad
 - Collaboration
 - Open Source
 - Design

@@ -40,6 +40,6 @@ tags:
 - Company
 - Housing
 - Remote Work
-- FlexibleLease
+- Flexible Lease
 - Apartments
 ---

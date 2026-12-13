@@ -176,6 +176,12 @@ api_specs:
   slug: microsoft-azure-express-route-expressroute-circuits-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-express-route/openapi/microsoft-azure-express-route-expressroute-circuits-api-openapi.yml
+- filename: microsoft-azure-express-route-operations-api-openapi.yml
+  format: yaml
+  label: Azure ExpressRoute Operations API
+  slug: microsoft-azure-express-route-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-express-route/openapi/microsoft-azure-express-route-operations-api-openapi.yml
 auth_types:
 - oauth2
 description: ''
@@ -210,7 +216,7 @@ source_yaml: "generated: '2026-11-05'\nmethod: derived\nsource: openapi/_superse
 source_yaml_url: https://artifacts.apis.io/microsoft-azure-express-route/authentication/microsoft-azure-express-route-authentication.yml
 summary_line: oauth2 · 1 scheme
 tags:
-- ExpressRoute
+- Express Route
 - Hybrid Network
 - Private Connectivity
 - WAN

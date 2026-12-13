@@ -108,31 +108,70 @@ api_specs:
   slug: amika-sandboxservices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amika/openapi/amika-sandboxservices-api-openapi.yml
+- filename: amika-cloud-accounts-api-openapi.yml
+  format: yaml
+  label: Amika Cloud accounts API
+  slug: amika-cloud-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amika/openapi/amika-cloud-accounts-api-openapi.yml
+- filename: amika-command-runs-api-openapi.yml
+  format: yaml
+  label: Amika Command runs API
+  slug: amika-command-runs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amika/openapi/amika-command-runs-api-openapi.yml
+- filename: amika-iam-api-openapi.yml
+  format: yaml
+  label: Amika IAM API
+  slug: amika-iam-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amika/openapi/amika-iam-api-openapi.yml
+- filename: amika-job-runs-api-openapi.yml
+  format: yaml
+  label: Amika Job runs API
+  slug: amika-job-runs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amika/openapi/amika-job-runs-api-openapi.yml
+- filename: amika-jobs-api-openapi.yml
+  format: yaml
+  label: Amika Jobs API
+  slug: amika-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amika/openapi/amika-jobs-api-openapi.yml
+- filename: amika-rigs-sandboxes-api-openapi.yml
+  format: yaml
+  label: Amika Rigs (sandboxes) API
+  slug: amika-rigs-sandboxes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amika/openapi/amika-rigs-sandboxes-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: amika.dev
   spf: true
 hosts:
-- cert_expires: Sep 19 10:14:27 2026 GMT
+- cert_expires: Jan 22 21:59:52 2027 GMT
   host: www.amika.dev
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  4 07:04:45 2026 GMT
+- cert_expires: Feb  5 22:10:38 2027 GMT
   host: docs.amika.dev
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  1 05:01:21 2026 GMT
+- cert_expires: Jan 15 15:38:04 2027 GMT
   host: app.amika.dev
   hsts: true
-  hsts_max_age: 63072000
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -148,7 +187,7 @@ slug: amika-domain-security
 source_filename: amika-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.amika.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 19 10:14:27 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.amika.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 07:04:45 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: app.amika.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  1 05:01:21 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: amika.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.amika.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 21:59:52 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.amika.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 22:10:38 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: app.amika.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 15:38:04 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: amika.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/amika/security/amika-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -160,5 +199,5 @@ tags:
 - Infrastructure
 - CI/CD
 - Automation
-- SoftwareFactory
+- Software Factory
 ---

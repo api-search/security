@@ -73,7 +73,7 @@ tags:
 - 3D
 - Spatial Computing
 - Computer Vision
-- depth-estimation
+- Depth Estimation
 - Image Processing
 - Video Processing
 - Generative AI

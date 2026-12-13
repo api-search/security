@@ -38,7 +38,7 @@ source_yaml_url: https://artifacts.apis.io/opuslumiere-com/security/opuslumiere-
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Photography
-- FineArt
+- Fine Art
 - London
 - Boutique
 - Family

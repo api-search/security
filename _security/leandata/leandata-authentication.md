@@ -182,5 +182,5 @@ tags:
 - Signal Orchestration
 - Go-To-Market
 - CRM
-- AppExchange
+- App Exchange
 ---

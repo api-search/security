@@ -38,7 +38,7 @@ tags:
 - Ad Mediation
 - In-App Bidding
 - User Acquisition
-- LevelPlay
+- Level Play
 - Offerwall
 - Programmatic
 - SKAdNetwork

@@ -42,8 +42,8 @@ source_yaml_url: https://artifacts.apis.io/sydium-com/security/sydium-com-domain
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Social Media
-- AI
-- SaaS
+- Artificial Intelligence
 - Marketing
 - Automation
+- Software-as-a-Service
 ---

@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - File Transfer
-- SecureData
+- Secure Data
 - Enterprise
 - Compliance
 - Cloud

@@ -75,6 +75,6 @@ tags:
 - Publishing
 - Literature
 - French
-- AI-Generated
+- AI-generated
 - Independent
 ---

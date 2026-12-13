@@ -3,18 +3,30 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: agilis-dating-events-api-openapi.yml
-  format: yaml
-  label: Agilis Dating Ltd Events API
-  slug: agilis-dating-events-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agilis-dating/openapi/agilis-dating-events-api-openapi.yml
 - filename: agilis-dating-offers-api-openapi.yml
   format: yaml
-  label: Agilis Dating Ltd Offers API
+  label: 'Agilis Advertising API: Offers'
   slug: agilis-dating-offers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agilis-dating/openapi/agilis-dating-offers-api-openapi.yml
+- filename: agilis-dating-events-api-openapi.yml
+  format: yaml
+  label: 'Agilis Advertising API: Events'
+  slug: agilis-dating-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agilis-dating/openapi/agilis-dating-events-api-openapi.yml
+- filename: agilis-dating-webhooks-api-openapi.yml
+  format: yaml
+  label: 'Agilis Advertising API: Webhooks'
+  slug: agilis-dating-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agilis-dating/openapi/agilis-dating-webhooks-api-openapi.yml
+- filename: agilis-dating-reference-api-openapi.yml
+  format: yaml
+  label: 'Agilis Advertising API: Reference'
+  slug: agilis-dating-reference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agilis-dating/openapi/agilis-dating-reference-api-openapi.yml
 auth_types:
 - apiKey
 description: ''
@@ -22,11 +34,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Agilis Dating Ltd Authentication
+name: Agilis Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Agilis Dating Ltd secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: Agilis Dating Ltd
+overview: Agilis secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Agilis
 provider_slug: agilis-dating
 scheme_count: 1
 schemes:
@@ -49,4 +61,8 @@ tags:
 - Advertising
 - Free
 - United Kingdom
+- Advertising API
+- Webhook
+- MCP
+- SDK
 ---

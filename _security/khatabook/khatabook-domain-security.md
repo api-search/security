@@ -47,7 +47,7 @@ tags:
 - UPI
 - QR Payments
 - Payment Reminders
-- CashBook
+- Cash Book
 - Pagarbook
 - Biz Analyst
 - Tally Mobility

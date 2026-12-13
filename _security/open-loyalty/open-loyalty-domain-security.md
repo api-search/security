@@ -45,25 +45,27 @@ api_specs:
 description: ''
 domains:
 - caa:
+  - 0 issue "ssl.com"
+  - 0 issuewild "amazon.com"
+  - 0 issuewild "comodoca.com"
   - 0 issuewild "digicert.com"
   - 0 issuewild "letsencrypt.org"
   - 0 issue "amazon.com"
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com"
-  - 0 issue "letsencrypt.org"
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: openloyalty.io
   spf: true
 hosts:
-- cert_expires: Aug 15 01:24:47 2026 GMT
+- cert_expires: Feb 22 11:09:06 2027 GMT
   host: www.openloyalty.io
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  2 20:41:43 2026 GMT
+- cert_expires: Jan 28 23:08:48 2027 GMT
   host: docs.openloyalty.io
   hsts: false
   https: true
@@ -76,16 +78,16 @@ layout: security
 method: probed
 name: Open Loyalty Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Open Loyalty, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Open Loyalty, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Open Loyalty
 provider_slug: open-loyalty
 slug: open-loyalty-domain-security
 source_filename: open-loyalty-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.openloyalty.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 15 01:24:47 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.openloyalty.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 20:41:43 2026 GMT\n  hsts: false\n- host: your-instance.openloyalty.io\n  https: false\ndomains:\n- domain: openloyalty.io\n  dnssec: false\n  caa:\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.openloyalty.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 11:09:06 2027 GMT\n  hsts: false\n- host: docs.openloyalty.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 23:08:48 2027 GMT\n  hsts: false\n- host: your-instance.openloyalty.io\n  https: false\ndomains:\n- domain: openloyalty.io\n  dnssec: false\n  caa:\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/open-loyalty/security/open-loyalty-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Loyalty
 - Gamification

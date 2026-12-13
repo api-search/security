@@ -206,12 +206,6 @@ api_specs:
   slug: orangelogic-rotatesecret-22p-v1-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/orangelogic/openapi/orangelogic-rotatesecret-22p-v1-api-openapi.yml
-- filename: orangelogic-search-api-openapi.yml
-  format: yaml
-  label: Orange Logic Search API
-  slug: orangelogic-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/orangelogic/openapi/orangelogic-search-api-openapi.yml
 - filename: orangelogic-transaction-api-openapi.yml
   format: yaml
   label: Orange Logic Transaction API

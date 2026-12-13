@@ -30,8 +30,8 @@ source_yaml: "generated: '2026-11-04'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/customs-dog/security/customs-dog-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- Pet travel
+- Pet Travel
 - Border crossing
 - Customs
-- Travel app
+- Travel App
 ---

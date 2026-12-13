@@ -345,5 +345,5 @@ tags:
 - Yard Management
 - Warehouse
 - 4PL
-- FreightTech
+- Freight Tech
 ---

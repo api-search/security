@@ -10,14 +10,14 @@ kind: authentication
 layout: security
 mechanism_count: 4
 method: searched
-name: Aduna Authentication
+name: Aduna Global Authentication
 name_suffix: Authentication
 oauth_flows:
 - authorizationCode
 - urn:ietf:params:oauth:grant-type:jwt-bearer
 - ciba
-overview: Aduna secures its APIs with oauth2, openIdConnect, and http across 4 declared security schemes, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode, urn:ietf:params:oauth:grant-type:jwt-bearer, and ciba flow(s).
-provider_name: Aduna
+overview: Aduna Global secures its APIs with oauth2, openIdConnect, and http across 4 declared security schemes, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode, urn:ietf:params:oauth:grant-type:jwt-bearer, and ciba flow(s).
+provider_name: Aduna Global
 provider_slug: aduna
 scheme_count: 4
 schemes:

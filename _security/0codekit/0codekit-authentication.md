@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: 0codekit-openapi-generated.yml
-  format: yaml
-  label: 0CodeKit API
-  slug: 0codekit-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/0codekit/openapi/_ae-authored/0codekit-openapi-generated.yml
 - filename: 0codekit-ai-api-openapi.yml
   format: yaml
   label: relyon AI API

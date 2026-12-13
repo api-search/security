@@ -129,6 +129,36 @@ api_specs:
   slug: getemboss-ai-well-known-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/getemboss-ai/openapi/getemboss-ai-well-known-api-openapi.yml
+- filename: getemboss-ai-account-api-openapi.yml
+  format: yaml
+  label: Emboss Account API
+  slug: getemboss-ai-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getemboss-ai/openapi/getemboss-ai-account-api-openapi.yml
+- filename: getemboss-ai-administration-api-openapi.yml
+  format: yaml
+  label: Emboss Administration API
+  slug: getemboss-ai-administration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getemboss-ai/openapi/getemboss-ai-administration-api-openapi.yml
+- filename: getemboss-ai-discovery-api-openapi.yml
+  format: yaml
+  label: Emboss Discovery API
+  slug: getemboss-ai-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getemboss-ai/openapi/getemboss-ai-discovery-api-openapi.yml
+- filename: getemboss-ai-filling-api-openapi.yml
+  format: yaml
+  label: Emboss Filling API
+  slug: getemboss-ai-filling-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getemboss-ai/openapi/getemboss-ai-filling-api-openapi.yml
+- filename: getemboss-ai-pay-per-call-api-openapi.yml
+  format: yaml
+  label: Emboss Pay per call API
+  slug: getemboss-ai-pay-per-call-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getemboss-ai/openapi/getemboss-ai-pay-per-call-api-openapi.yml
 auth_types:
 - http
 - oauth2

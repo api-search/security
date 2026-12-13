@@ -77,7 +77,7 @@ slug: lambda-labs-trust-center
 source_filename: lambda-labs-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://trust.lambda.ai/\nurl: https://trust.lambda.ai/\ncertifications:\n- SOC 2\n- ISO 27001\n- ISO 27017\nevidence:\n- source: https://trust.lambda.ai/\n  keywords:\n  - soc 2\n  - iso/iec 27001\n"
+source_yaml: "generated: '2026-12-10'\nmethod: searched\nprobe: true\nsource: https://trust.lambda.com/\nurl: https://trust.lambda.com/\ncertifications:\n- SOC 2\n- ISO 27001\n- ISO 27017\nevidence:\n- source: https://trust.lambda.com/\n  keywords:\n  - soc 2\n  - iso/iec 27001\n"
 source_yaml_url: https://artifacts.apis.io/lambda-labs/security/lambda-labs-trust-center.yml
 summary_line: SOC 2, ISO 27001, ISO 27017
 tags:
@@ -89,5 +89,5 @@ tags:
 - Inference
 - Machine Learning
 - Real-Time
-trust_url: https://trust.lambda.ai/
+trust_url: https://trust.lambda.com/
 ---

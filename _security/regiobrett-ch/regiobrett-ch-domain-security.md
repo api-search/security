@@ -35,7 +35,7 @@ source_yaml_url: https://artifacts.apis.io/regiobrett-ch/security/regiobrett-ch-
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
-- DigitalPinboard
+- Digital Pinboard
 - Community
 - Switzerland
 - Ostschweiz

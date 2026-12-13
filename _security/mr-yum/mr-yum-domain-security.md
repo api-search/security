@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/mr-yum/security/mr-yum-domain-securit
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Hospitality
-- RestaurantTech
+- Restaurant Tech
 - Software-as-a-Service
 - Ordering
 - Loyalty

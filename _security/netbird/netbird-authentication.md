@@ -237,6 +237,18 @@ api_specs:
   slug: netbird-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/netbird/openapi/netbird-users-api-openapi.yml
+- filename: netbird-agent-network-api-openapi.yml
+  format: yaml
+  label: NetBird Agent Network API
+  slug: netbird-agent-network-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/netbird/openapi/netbird-agent-network-api-openapi.yml
+- filename: netbird-self-hosted-proxies-api-openapi.yml
+  format: yaml
+  label: NetBird Self-Hosted Proxies API
+  slug: netbird-self-hosted-proxies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/netbird/openapi/netbird-self-hosted-proxies-api-openapi.yml
 auth_types:
 - apiKey
 - http
@@ -278,6 +290,6 @@ tags:
 - VPN
 - Zero Trust
 - Open Source
-- WireGuard
+- Wire Guard
 - Security
 ---

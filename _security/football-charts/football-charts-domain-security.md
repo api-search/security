@@ -63,7 +63,7 @@ tags:
 - Standings
 - Fixtures
 - Predictions
-- probability-models
+- Probability Models
 - MonteCarlo
 - MCP
 - Agent-Native

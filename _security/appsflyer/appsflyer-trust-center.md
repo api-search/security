@@ -396,6 +396,186 @@ api_specs:
   slug: appsflyer-url-validation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-url-validation-api-openapi.yml
+- filename: appsflyer-create-onelink-link-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Create Onelink Link API
+  slug: appsflyer-create-onelink-link-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-create-onelink-link-api-openapi.yml
+- filename: appsflyer-discover-onelink-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Discover Onelink API
+  slug: appsflyer-discover-onelink-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-discover-onelink-api-openapi.yml
+- filename: appsflyer-fetch-aggregated-data-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Fetch Aggregated Data API
+  slug: appsflyer-fetch-aggregated-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-fetch-aggregated-data-api-openapi.yml
+- filename: appsflyer-get-active-adrevenue-integrations-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get Active Adrevenue Integrations API
+  slug: appsflyer-get-active-adrevenue-integrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-active-adrevenue-integrations-api-openapi.yml
+- filename: appsflyer-get-active-cost-integrations-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get Active Cost Integrations API
+  slug: appsflyer-get-active-cost-integrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-active-cost-integrations-api-openapi.yml
+- filename: appsflyer-get-app-settings-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get App Settings API
+  slug: appsflyer-get-app-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-app-settings-api-openapi.yml
+- filename: appsflyer-get-apps-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get Apps API
+  slug: appsflyer-get-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-apps-api-openapi.yml
+- filename: appsflyer-get-audience-connections-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get Audience Connections API
+  slug: appsflyer-get-audience-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-audience-connections-api-openapi.yml
+- filename: appsflyer-get-creative-performance-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get Creative Performance API
+  slug: appsflyer-get-creative-performance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-creative-performance-api-openapi.yml
+- filename: appsflyer-get-onelink-details-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get Onelink Details API
+  slug: appsflyer-get-onelink-details-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-onelink-details-api-openapi.yml
+- filename: appsflyer-get-onelink-template-links-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get Onelink Template Links API
+  slug: appsflyer-get-onelink-template-links-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-onelink-template-links-api-openapi.yml
+- filename: appsflyer-get-onelink-templates-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get Onelink Templates API
+  slug: appsflyer-get-onelink-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-onelink-templates-api-openapi.yml
+- filename: appsflyer-get-p360-available-filters-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get P360 Available Filters API
+  slug: appsflyer-get-p360-available-filters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-p360-available-filters-api-openapi.yml
+- filename: appsflyer-get-p360-breakdown-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get P360 Breakdown API
+  slug: appsflyer-get-p360-breakdown-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-p360-breakdown-api-openapi.yml
+- filename: appsflyer-get-p360-kpis-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get P360 Kpis API
+  slug: appsflyer-get-p360-kpis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-p360-kpis-api-openapi.yml
+- filename: appsflyer-get-p360-over-time-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get P360 Over Time API
+  slug: appsflyer-get-p360-over-time-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-p360-over-time-api-openapi.yml
+- filename: appsflyer-get-p360-top-fraud-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get P360 Top Fraud API
+  slug: appsflyer-get-p360-top-fraud-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-p360-top-fraud-api-openapi.yml
+- filename: appsflyer-get-public-knowledge-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get Public Knowledge API
+  slug: appsflyer-get-public-knowledge-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-public-knowledge-api-openapi.yml
+- filename: appsflyer-get-smart-banner-performance-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get Smart Banner Performance API
+  slug: appsflyer-get-smart-banner-performance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-smart-banner-performance-api-openapi.yml
+- filename: appsflyer-get-users-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Get Users API
+  slug: appsflyer-get-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-get-users-api-openapi.yml
+- filename: appsflyer-incrementality-get-experiment-results-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Incrementality Get Experiment Results API
+  slug: appsflyer-incrementality-get-experiment-results-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-incrementality-get-experiment-results-api-openapi.yml
+- filename: appsflyer-incrementality-list-experiments-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Incrementality List Experiments API
+  slug: appsflyer-incrementality-list-experiments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-incrementality-list-experiments-api-openapi.yml
+- filename: appsflyer-list-active-audiences-api-openapi.yml
+  format: yaml
+  label: AppsFlyer List Active Audiences API
+  slug: appsflyer-list-active-audiences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-list-active-audiences-api-openapi.yml
+- filename: appsflyer-list-adrevenue-supported-media-sources-api-openapi.yml
+  format: yaml
+  label: AppsFlyer List Adrevenue Supported Media Sources API
+  slug: appsflyer-list-adrevenue-supported-media-sources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-list-adrevenue-supported-media-sources-api-openapi.yml
+- filename: appsflyer-list-audiences-connections-api-openapi.yml
+  format: yaml
+  label: AppsFlyer List Audiences Connections API
+  slug: appsflyer-list-audiences-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-list-audiences-connections-api-openapi.yml
+- filename: appsflyer-list-cost-connections-api-openapi.yml
+  format: yaml
+  label: AppsFlyer List Cost Connections API
+  slug: appsflyer-list-cost-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-list-cost-connections-api-openapi.yml
+- filename: appsflyer-list-cost-supported-media-sources-api-openapi.yml
+  format: yaml
+  label: AppsFlyer List Cost Supported Media Sources API
+  slug: appsflyer-list-cost-supported-media-sources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-list-cost-supported-media-sources-api-openapi.yml
+- filename: appsflyer-list-smart-banners-api-openapi.yml
+  format: yaml
+  label: AppsFlyer List Smart Banners API
+  slug: appsflyer-list-smart-banners-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-list-smart-banners-api-openapi.yml
+- filename: appsflyer-reasoning-search-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Reasoning Search API
+  slug: appsflyer-reasoning-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-reasoning-search-api-openapi.yml
+- filename: appsflyer-skan-get-app-data-api-openapi.yml
+  format: yaml
+  label: AppsFlyer Skan Get App Data API
+  slug: appsflyer-skan-get-app-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appsflyer/openapi/appsflyer-skan-get-app-data-api-openapi.yml
 certification_count: 10
 certifications:
 - SOC 2

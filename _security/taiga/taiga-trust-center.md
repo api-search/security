@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: taiga-openapi-generated.yml
+  format: yaml
+  label: Taiga API
+  slug: taiga-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/taiga/openapi/_ae-authored/taiga-openapi-generated.yml
 certification_count: 3
 certifications:
 - SOC 2

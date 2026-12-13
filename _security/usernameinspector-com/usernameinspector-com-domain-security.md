@@ -36,7 +36,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - username availability
 - selling platforms
-- reseller tools
+- Reseller Tools
 - bulk checking
-- marketplace
+- Marketplace
 ---

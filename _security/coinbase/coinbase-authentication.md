@@ -261,6 +261,138 @@ api_specs:
   slug: coinbase-x402-facilitator-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/coinbase/openapi/coinbase-x402-facilitator-api-openapi.yml
+- filename: coinbase-account-management-api-openapi.yml
+  format: yaml
+  label: Coinbase Account Management API
+  slug: coinbase-account-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-account-management-api-openapi.yml
+- filename: coinbase-advanced-transfer-api-openapi.yml
+  format: yaml
+  label: Coinbase Advanced Transfer API
+  slug: coinbase-advanced-transfer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-advanced-transfer-api-openapi.yml
+- filename: coinbase-api-key-management-api-openapi.yml
+  format: yaml
+  label: Coinbase API Key Management API
+  slug: coinbase-api-key-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-api-key-management-api-openapi.yml
+- filename: coinbase-authentication-api-openapi.yml
+  format: yaml
+  label: Coinbase Authentication API
+  slug: coinbase-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-authentication-api-openapi.yml
+- filename: coinbase-combo-books-api-openapi.yml
+  format: yaml
+  label: Coinbase Combo Books API
+  slug: coinbase-combo-books-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-combo-books-api-openapi.yml
+- filename: coinbase-commission-api-openapi.yml
+  format: yaml
+  label: Coinbase Commission API
+  slug: coinbase-commission-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-commission-api-openapi.yml
+- filename: coinbase-financing-api-openapi.yml
+  format: yaml
+  label: Coinbase Financing API
+  slug: coinbase-financing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-financing-api-openapi.yml
+- filename: coinbase-futures-api-openapi.yml
+  format: yaml
+  label: Coinbase Futures API
+  slug: coinbase-futures-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-futures-api-openapi.yml
+- filename: coinbase-invoice-api-openapi.yml
+  format: yaml
+  label: Coinbase Invoice API
+  slug: coinbase-invoice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-invoice-api-openapi.yml
+- filename: coinbase-market-data-api-openapi.yml
+  format: yaml
+  label: Coinbase Market Data API
+  slug: coinbase-market-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-market-data-api-openapi.yml
+- filename: coinbase-onchain-address-book-api-openapi.yml
+  format: yaml
+  label: Coinbase Onchain Address Book API
+  slug: coinbase-onchain-address-book-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-onchain-address-book-api-openapi.yml
+- filename: coinbase-positions-api-openapi.yml
+  format: yaml
+  label: Coinbase Positions API
+  slug: coinbase-positions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-positions-api-openapi.yml
+- filename: coinbase-products-api-openapi.yml
+  format: yaml
+  label: Coinbase Products API
+  slug: coinbase-products-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-products-api-openapi.yml
+- filename: coinbase-session-management-api-openapi.yml
+  format: yaml
+  label: Coinbase Session Management API
+  slug: coinbase-session-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-session-management-api-openapi.yml
+- filename: coinbase-staking-api-openapi.yml
+  format: yaml
+  label: Coinbase Staking API
+  slug: coinbase-staking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-staking-api-openapi.yml
+- filename: coinbase-subscription-management-api-openapi.yml
+  format: yaml
+  label: Coinbase Subscription Management API
+  slug: coinbase-subscription-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-subscription-management-api-openapi.yml
+- filename: coinbase-supporting-api-openapi.yml
+  format: yaml
+  label: Coinbase Supporting API
+  slug: coinbase-supporting-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-supporting-api-openapi.yml
+- filename: coinbase-trading-api-openapi.yml
+  format: yaml
+  label: Coinbase Trading API
+  slug: coinbase-trading-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-trading-api-openapi.yml
+- filename: coinbase-travel-rule-api-openapi.yml
+  format: yaml
+  label: Coinbase Travel Rule API
+  slug: coinbase-travel-rule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-travel-rule-api-openapi.yml
+- filename: coinbase-wallet-api-openapi.yml
+  format: yaml
+  label: Coinbase Wallet API
+  slug: coinbase-wallet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-wallet-api-openapi.yml
+- filename: coinbase-lend-api-openapi.yml
+  format: yaml
+  label: Coinbase Lend API
+  slug: coinbase-lend-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-lend-api-openapi.yml
+- filename: coinbase-onramp-app2app-api-openapi.yml
+  format: yaml
+  label: Coinbase Onramp (App2App) API
+  slug: coinbase-onramp-app2app-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinbase/openapi/coinbase-onramp-app2app-api-openapi.yml
 auth_types:
 - apiKey
 - http

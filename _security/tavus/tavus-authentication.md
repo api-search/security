@@ -69,6 +69,60 @@ api_specs:
   slug: tavus-voices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tavus/openapi/tavus-voices-api-openapi.yml
+- filename: tavus-connectors-api-openapi.yml
+  format: yaml
+  label: Tavus Connectors API
+  slug: tavus-connectors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tavus/openapi/tavus-connectors-api-openapi.yml
+- filename: tavus-content-verification-api-openapi.yml
+  format: yaml
+  label: Tavus Content Verification API
+  slug: tavus-content-verification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tavus/openapi/tavus-content-verification-api-openapi.yml
+- filename: tavus-deployments-api-openapi.yml
+  format: yaml
+  label: Tavus Deployments API
+  slug: tavus-deployments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tavus/openapi/tavus-deployments-api-openapi.yml
+- filename: tavus-faces-api-openapi.yml
+  format: yaml
+  label: Tavus Faces API
+  slug: tavus-faces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tavus/openapi/tavus-faces-api-openapi.yml
+- filename: tavus-memory-stores-api-openapi.yml
+  format: yaml
+  label: Tavus Memory Stores API
+  slug: tavus-memory-stores-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tavus/openapi/tavus-memory-stores-api-openapi.yml
+- filename: tavus-pal-tools-api-openapi.yml
+  format: yaml
+  label: Tavus PAL Tools API
+  slug: tavus-pal-tools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tavus/openapi/tavus-pal-tools-api-openapi.yml
+- filename: tavus-pals-api-openapi.yml
+  format: yaml
+  label: Tavus PALs API
+  slug: tavus-pals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tavus/openapi/tavus-pals-api-openapi.yml
+- filename: tavus-skills-api-openapi.yml
+  format: yaml
+  label: Tavus Skills API
+  slug: tavus-skills-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tavus/openapi/tavus-skills-api-openapi.yml
+- filename: tavus-tools-api-openapi.yml
+  format: yaml
+  label: Tavus Tools API
+  slug: tavus-tools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tavus/openapi/tavus-tools-api-openapi.yml
 - filename: tavus-lip-sync-api-openapi.yml
   format: yaml
   label: Tavus Lip Sync API

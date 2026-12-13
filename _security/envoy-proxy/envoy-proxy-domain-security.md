@@ -108,6 +108,12 @@ api_specs:
   slug: envoy-proxy-statistics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/envoy-proxy/openapi/envoy-proxy-statistics-api-openapi.yml
+- filename: envoy-proxy-chat-completions-api-openapi.yml
+  format: yaml
+  label: Envoy Proxy Chat Completions API
+  slug: envoy-proxy-chat-completions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/envoy-proxy/openapi/envoy-proxy-chat-completions-api-openapi.yml
 description: ''
 domains:
 - caa: []
@@ -141,4 +147,8 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Gateways
 - Proxies
+- Cloud-Native
+- Load Balancing
+- Proxy
+- Service Mesh
 ---

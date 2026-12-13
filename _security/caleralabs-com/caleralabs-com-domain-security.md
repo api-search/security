@@ -42,8 +42,8 @@ tags:
 - Memory
 - LLM
 - Infrastructure
-- FinanceSec
-- PatentSec
+- Finance Sec
+- Patent Sec
 - ICX
 - Company
 ---

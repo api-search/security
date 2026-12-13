@@ -203,7 +203,7 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Payments
 - Fintech
-- PayNow
+- Pay Now
 - Southeast Asia
 - Small Business
 ---

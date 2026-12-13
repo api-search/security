@@ -2,12 +2,30 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: pops4-com-well-known-openapi.json
-  format: json
-  label: Edgar & Edgarette SEC Filing Boards .well-known API
-  slug: edgar-edgarette-sec-filing-boards-well-known-api
+- filename: pops4-com-boards-api-openapi.yml
+  format: yaml
+  label: pops4-com Boards API
+  slug: pops4-com-boards-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/pops4-com/openapi/_original/pops4-com-well-known-openapi.json
+  url: https://artifacts.apis.io/pops4-com/openapi/pops4-com-boards-api-openapi.yml
+- filename: pops4-com-companies-api-openapi.yml
+  format: yaml
+  label: pops4-com Companies API
+  slug: pops4-com-companies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pops4-com/openapi/pops4-com-companies-api-openapi.yml
+- filename: pops4-com-ledger-api-openapi.yml
+  format: yaml
+  label: pops4-com Ledger API
+  slug: pops4-com-ledger-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pops4-com/openapi/pops4-com-ledger-api-openapi.yml
+- filename: pops4-com-status-api-openapi.yml
+  format: yaml
+  label: pops4-com Status API
+  slug: pops4-com-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pops4-com/openapi/pops4-com-status-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication

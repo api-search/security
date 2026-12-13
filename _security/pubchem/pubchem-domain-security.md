@@ -21,38 +21,42 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issuewild "identrust.com"
-  - 0 issuewild "letsencrypt.org"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "digicert.com"
-  - 0 issue "amazon.com"
-  - 0 issue "sectigo.com"
+  - ;; connection timed out; no servers could be reached
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: nih.gov
-  spf: true
+  spf: false
 hosts:
-- cert_expires: Sep 26 14:06:42 2026 GMT
+- cert_expires: Feb 18 12:58:28 2027 GMT
+  host: www.nih.gov
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Mar 14 16:31:19 2027 GMT
   host: pubchem.ncbi.nlm.nih.gov
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-hosts_probed: 1
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: PubChem Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for PubChem, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for PubChem, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF absent, DMARC present (p=reject).'
 provider_name: PubChem
 provider_slug: pubchem
 slug: pubchem-domain-security
 source_filename: pubchem-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: pubchem.ncbi.nlm.nih.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 14:06:42 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: nih.gov\n  dnssec: true\n  caa:\n  - 0 issuewild \"identrust.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.nih.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 12:58:28 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: pubchem.ncbi.nlm.nih.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 16:31:19 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: nih.gov\n  dnssec: true\n  caa:\n  - ;; connection timed out; no servers could be reached\n  spf: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/pubchem/security/pubchem-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

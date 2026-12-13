@@ -42,14 +42,14 @@ summary_line: 1 scheme
 tags:
 - Threat Intelligence
 - IP Reputation
-- abuse-database
+- Abuse Database
 - Cybersecurity
 - OSINT
 - Network Security
-- sysadmin-tools
+- Sysadmin Tools
 - Blacklist
-- abuse-reporting
-- ip-blocklist
+- Abuse Reporting
+- IP Blocklist
 - IP Intelligence
 - Threat Feeds
 ---

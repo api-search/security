@@ -38,6 +38,108 @@ api_specs:
   slug: notion-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/notion/openapi/notion-users-api-openapi.yml
+- filename: notion-agent-skills-api-openapi.yml
+  format: yaml
+  label: Notion Agent Skills API
+  slug: notion-agent-skills-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-agent-skills-api-openapi.yml
+- filename: notion-agents-api-openapi.yml
+  format: yaml
+  label: Notion Agents API
+  slug: notion-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-agents-api-openapi.yml
+- filename: notion-async-tasks-api-openapi.yml
+  format: yaml
+  label: Notion Async tasks API
+  slug: notion-async-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-async-tasks-api-openapi.yml
+- filename: notion-comment-webhooks-api-openapi.yml
+  format: yaml
+  label: Notion Comment webhooks API
+  slug: notion-comment-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-comment-webhooks-api-openapi.yml
+- filename: notion-custom-block-definitions-api-openapi.yml
+  format: yaml
+  label: Notion Custom block definitions API
+  slug: notion-custom-block-definitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-custom-block-definitions-api-openapi.yml
+- filename: notion-custom-emojis-api-openapi.yml
+  format: yaml
+  label: Notion Custom emojis API
+  slug: notion-custom-emojis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-custom-emojis-api-openapi.yml
+- filename: notion-data-source-webhooks-api-openapi.yml
+  format: yaml
+  label: Notion Data source webhooks API
+  slug: notion-data-source-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-data-source-webhooks-api-openapi.yml
+- filename: notion-data-sources-api-openapi.yml
+  format: yaml
+  label: Notion Data sources API
+  slug: notion-data-sources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-data-sources-api-openapi.yml
+- filename: notion-database-webhooks-api-openapi.yml
+  format: yaml
+  label: Notion Database webhooks API
+  slug: notion-database-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-database-webhooks-api-openapi.yml
+- filename: notion-file-upload-webhooks-api-openapi.yml
+  format: yaml
+  label: Notion File upload webhooks API
+  slug: notion-file-upload-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-file-upload-webhooks-api-openapi.yml
+- filename: notion-file-uploads-api-openapi.yml
+  format: yaml
+  label: Notion File uploads API
+  slug: notion-file-uploads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-file-uploads-api-openapi.yml
+- filename: notion-meeting-notes-api-openapi.yml
+  format: yaml
+  label: Notion Meeting notes API
+  slug: notion-meeting-notes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-meeting-notes-api-openapi.yml
+- filename: notion-oauth-api-openapi.yml
+  format: yaml
+  label: Notion OAuth API
+  slug: notion-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-oauth-api-openapi.yml
+- filename: notion-page-webhooks-api-openapi.yml
+  format: yaml
+  label: Notion Page webhooks API
+  slug: notion-page-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-page-webhooks-api-openapi.yml
+- filename: notion-sessions-api-openapi.yml
+  format: yaml
+  label: Notion Sessions API
+  slug: notion-sessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-sessions-api-openapi.yml
+- filename: notion-view-webhooks-api-openapi.yml
+  format: yaml
+  label: Notion View webhooks API
+  slug: notion-view-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-view-webhooks-api-openapi.yml
+- filename: notion-views-api-openapi.yml
+  format: yaml
+  label: Notion Views API
+  slug: notion-views-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-views-api-openapi.yml
 auth_types:
 - http
 - oauth2

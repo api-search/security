@@ -35,5 +35,5 @@ tags:
 - Research
 - Technology
 - Systematic
-- MarketModels
+- Market Models
 ---

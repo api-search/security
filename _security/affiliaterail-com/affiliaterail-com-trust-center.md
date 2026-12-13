@@ -173,7 +173,7 @@ tags:
 - Software-as-a-Service
 - Marketing
 - Payments
-- AffiliateSoftware
+- Affiliate Software
 - Company
 trust_url: https://affiliaterail.com/security
 ---

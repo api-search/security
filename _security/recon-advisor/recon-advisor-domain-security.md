@@ -31,8 +31,8 @@ source_yaml_url: https://artifacts.apis.io/recon-advisor/security/recon-advisor-
 summary_line: TLSv1.3 · DMARC
 tags:
 - Automotive
-- DealerTech
-- VehicleReconditioning
+- Dealer Tech
+- Vehicle Reconditioning
 - Software-as-a-Service
 - AutoIPacket
 ---

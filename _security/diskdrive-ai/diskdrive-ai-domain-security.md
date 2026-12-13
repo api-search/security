@@ -33,5 +33,5 @@ tags:
 - Storage
 - Privacy
 - Subscription
-- DataOwnership
+- Data Ownership
 ---

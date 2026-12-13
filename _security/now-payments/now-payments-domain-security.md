@@ -52,18 +52,21 @@ description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: quarantine
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: nowpayments.io
   spf: true
 hosts:
-- cert_expires: Aug 11 21:04:54 2026 GMT
+- cert_expires: Feb  4 23:17:30 2027 GMT
   host: nowpayments.io
   hsts: true
   hsts_max_age: 15768000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 11 21:04:54 2026 GMT
+- cert_expires: Feb  4 23:17:30 2027 GMT
   host: api.nowpayments.io
   hsts: null
   https: true
@@ -76,14 +79,14 @@ layout: security
 method: probed
 name: NOWPayments Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for NOWPayments, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for NOWPayments, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: NOWPayments
 provider_slug: now-payments
 slug: now-payments-domain-security
 source_filename: now-payments-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: nowpayments.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 11 21:04:54 2026 GMT\n  hsts: true\n  hsts_max_age: 15768000\n- host: api.nowpayments.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 11 21:04:54 2026 GMT\n  hsts: null\n- host: api.sandbox.nowpayments.io\n  https: false\ndomains:\n- domain: nowpayments.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: nowpayments.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 23:17:30 2027 GMT\n  hsts: true\n  hsts_max_age: 15768000\n- host: api.nowpayments.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 23:17:30 2027 GMT\n  hsts: null\n- host: api.sandbox.nowpayments.io\n  https: false\ndomains:\n- domain: nowpayments.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/now-payments/security/now-payments-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

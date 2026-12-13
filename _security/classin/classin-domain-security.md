@@ -35,5 +35,5 @@ tags:
 - Education
 - Learning
 - Software-as-a-Service
-- HybridLearning
+- Hybrid Learning
 ---

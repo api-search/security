@@ -35,5 +35,5 @@ tags:
 - Clinical Trials
 - Breast Cancer
 - Prostate Cancer
-- Solid tumors
+- Solid Tumors
 ---

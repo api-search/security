@@ -168,7 +168,7 @@ summary_line: 2 schemes
 tags:
 - Company
 - Artificial Intelligence
-- BrandIndex
+- Brand Index
 - Data API
 - Platform
 ---

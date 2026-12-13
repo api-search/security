@@ -58,6 +58,6 @@ tags:
 - Cryptocurrency
 - USDC
 - XRP Ledger
-- Llms.txt
+- llms.txt
 - JSON Schema
 ---

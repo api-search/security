@@ -48,6 +48,90 @@ api_specs:
   slug: filevine-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/filevine/openapi/filevine-webhooks-api-openapi.yml
+- filename: filevine-adminmetrics-api-openapi.yml
+  format: yaml
+  label: Filevine Admin Metrics API
+  slug: filevine-adminmetrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-adminmetrics-api-openapi.yml
+- filename: filevine-apitier-api-openapi.yml
+  format: yaml
+  label: Filevine API Tier API
+  slug: filevine-apitier-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-apitier-api-openapi.yml
+- filename: filevine-bucketconfiguration-api-openapi.yml
+  format: yaml
+  label: Filevine Bucket Configuration API
+  slug: filevine-bucketconfiguration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-bucketconfiguration-api-openapi.yml
+- filename: filevine-client-api-openapi.yml
+  format: yaml
+  label: Filevine Client API
+  slug: filevine-client-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-client-api-openapi.yml
+- filename: filevine-corsorigin-api-openapi.yml
+  format: yaml
+  label: Filevine Cors Origin API
+  slug: filevine-corsorigin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-corsorigin-api-openapi.yml
+- filename: filevine-metrics-api-openapi.yml
+  format: yaml
+  label: Filevine Metrics API
+  slug: filevine-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-metrics-api-openapi.yml
+- filename: filevine-oauthprotectedresource-api-openapi.yml
+  format: yaml
+  label: Filevine O Auth Protected Resource API
+  slug: filevine-oauthprotectedresource-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-oauthprotectedresource-api-openapi.yml
+- filename: filevine-quotas-api-openapi.yml
+  format: yaml
+  label: Filevine Quotas API
+  slug: filevine-quotas-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-quotas-api-openapi.yml
+- filename: filevine-recordmetric-api-openapi.yml
+  format: yaml
+  label: Filevine Record Metric API
+  slug: filevine-recordmetric-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-recordmetric-api-openapi.yml
+- filename: filevine-routing-api-openapi.yml
+  format: yaml
+  label: Filevine Routing API
+  slug: filevine-routing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-routing-api-openapi.yml
+- filename: filevine-scheduledqueries-api-openapi.yml
+  format: yaml
+  label: Filevine Scheduled Queries API
+  slug: filevine-scheduledqueries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-scheduledqueries-api-openapi.yml
+- filename: filevine-shard-api-openapi.yml
+  format: yaml
+  label: Filevine Shard API
+  slug: filevine-shard-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-shard-api-openapi.yml
+- filename: filevine-tenant-api-openapi.yml
+  format: yaml
+  label: Filevine Tenant API
+  slug: filevine-tenant-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-tenant-api-openapi.yml
+- filename: filevine-tenantratelimit-api-openapi.yml
+  format: yaml
+  label: Filevine Tenant Rate Limit API
+  slug: filevine-tenantratelimit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/filevine/openapi/filevine-tenantratelimit-api-openapi.yml
 - filename: filevine-time-entries-api-openapi.yml
   format: yaml
   label: Filevine Time Entries API

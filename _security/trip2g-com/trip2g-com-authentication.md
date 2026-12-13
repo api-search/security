@@ -46,8 +46,8 @@ source_yaml_url: https://artifacts.apis.io/trip2g-com/authentication/trip2g-com-
 summary_line: 2 schemes
 tags:
 - Knowledge
-- OpenSource
-- AI
-- SelfHosted
+- Open Source
+- Artificial Intelligence
+- Self-Hosted
 - Markdown
 ---

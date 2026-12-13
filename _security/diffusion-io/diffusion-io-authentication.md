@@ -30,7 +30,7 @@ source_yaml_url: https://artifacts.apis.io/diffusion-io/authentication/diffusion
 summary_line: 0 schemes
 tags:
 - Enterprise
-- SoftwareFactory
+- Software Factory
 - Artificial Intelligence
 - Automation
 - Platform

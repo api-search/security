@@ -77,5 +77,5 @@ tags:
 - Pediatrics
 - Epilepsy
 - Life Sciences
-- content-api
+- Content API
 ---

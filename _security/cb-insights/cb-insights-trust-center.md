@@ -93,14 +93,14 @@ summary_line: SOC 2 Type II, GDPR, CCPA, EU AI Act (deployer obligations)
 tags:
 - Company
 - Market Intelligence
-- private-company-data
+- Private Company Data
 - Venture Capital
 - Funding Data
-- investor-data
+- Investor Data
 - Company Data
 - People Data
-- BusinessRelationships
-- predictive-scoring
+- Business Relationships
+- Predictive Scoring
 - MCP
 - Agent-Native
 - Data Enrichment

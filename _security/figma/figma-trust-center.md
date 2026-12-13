@@ -114,6 +114,12 @@ api_specs:
   slug: figma-o-embed-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/figma/openapi/figma-o-embed-api-openapi.yml
+- filename: figma-keys-api-openapi.yml
+  format: yaml
+  label: Figma Keys API
+  slug: figma-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/figma/openapi/figma-keys-api-openapi.yml
 certification_count: 10
 certifications:
 - SOC 2 Type II

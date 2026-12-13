@@ -38,7 +38,7 @@ source_yaml_url: https://artifacts.apis.io/hookdeploy/security/hookdeploy-domain
 summary_line: TLSv1.3 · DMARC
 tags:
 - Webhook
-- PrivateInfrastructure
+- Private Infrastructure
 - Security
 - Integration
 - Developer Tools

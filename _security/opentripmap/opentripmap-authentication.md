@@ -3,12 +3,6 @@ anonymous_access: false
 api_key_in:
 - query
 api_specs:
-- filename: opentripmap-geographic-coordinates-of-populated-place-api-openapi.yml
-  format: yaml
-  label: OpenTripMap Geographic coordinates of populated place API
-  slug: opentripmap-geographic-coordinates-of-populated-place-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/opentripmap/openapi/opentripmap-geographic-coordinates-of-populated-place-api-openapi.yml
 - filename: opentripmap-object-properties-api-openapi.yml
   format: yaml
   label: OpenTripMap Object properties API
@@ -21,6 +15,12 @@ api_specs:
   slug: opentripmap-objects-list-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/opentripmap/openapi/opentripmap-objects-list-api-openapi.yml
+- filename: opentripmap-geographic-coordinates-of-populated-place-api-openapi.yml
+  format: yaml
+  label: OpenTripMap Geographic coordinates of populated place API
+  slug: opentripmap-geographic-coordinates-of-populated-place-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opentripmap/openapi/opentripmap-geographic-coordinates-of-populated-place-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

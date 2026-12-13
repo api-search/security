@@ -39,7 +39,7 @@ summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Media
 - Open Source
-- FreeSoftware
+- Free Software
 - Community
 - Streaming
 - Company

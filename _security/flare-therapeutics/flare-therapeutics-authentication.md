@@ -31,9 +31,9 @@ tags:
 - Pharmaceuticals
 - Oncology
 - Precision Medicine
-- transcription-factors
+- Transcription Factors
 - Drug Discovery
 - Clinical Trials
 - Life Sciences
-- content-api
+- Content API
 ---

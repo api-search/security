@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: parloa-openapi-generated.yml
+  format: yaml
+  label: Parloa API
+  slug: parloa-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/parloa/openapi/_ae-authored/parloa-openapi-generated.yml
 certification_count: 5
 certifications:
 - SOC 2

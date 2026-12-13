@@ -62,5 +62,5 @@ tags:
 - Microsoft
 - NuGet
 - Package Management
-- WinGet
+- Win Get
 ---

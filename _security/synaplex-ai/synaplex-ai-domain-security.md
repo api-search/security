@@ -33,8 +33,8 @@ source_yaml_url: https://artifacts.apis.io/synaplex-ai/security/synaplex-ai-doma
 summary_line: TLSv1.3
 tags:
 - Company
-- Knowledge
+- Discovery
 - Research
-- Platform
-- OpenData
+- Open Data
+- Knowledge
 ---

@@ -33,6 +33,6 @@ tags:
 - Company
 - Open Source
 - Vehicle Maintenance
-- FuelTracking
+- Fuel Tracking
 - Self-Hosted
 ---

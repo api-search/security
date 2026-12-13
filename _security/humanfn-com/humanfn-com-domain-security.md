@@ -33,7 +33,7 @@ tags:
 - Artificial Intelligence
 - Services
 - Legal
-- OnSite
+- On-site
 - Automation
 - Platform
 ---

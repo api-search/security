@@ -176,7 +176,7 @@ summary_line: 0 schemes
 tags:
 - Artificial Intelligence
 - Animation
-- GameDev
+- Game Dev
 - Sprite
 - Software-as-a-Service
 ---

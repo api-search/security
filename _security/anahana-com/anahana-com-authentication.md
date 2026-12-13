@@ -61,7 +61,7 @@ source_yaml: "generated: '2026-11-01'\nmethod: searched\nsource: https://www.ana
 source_yaml_url: https://artifacts.apis.io/anahana-com/authentication/anahana-com-authentication.yml
 summary_line: 2 schemes
 tags:
-- SpiritualWellness
+- Spiritual Wellness
 - Personal Growth
 - Astrology
 - Meditation

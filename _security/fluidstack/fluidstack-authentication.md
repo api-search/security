@@ -86,7 +86,7 @@ tags:
 - Slurm
 - Bare Metal
 - NVIDIA
-- InfiniBand
+- Infini Band
 - Data Center
 - Model Training
 ---

@@ -92,6 +92,6 @@ tags:
 - Signal Orchestration
 - Go-To-Market
 - CRM
-- AppExchange
+- App Exchange
 trust_url: https://trust.leandata.com/
 ---

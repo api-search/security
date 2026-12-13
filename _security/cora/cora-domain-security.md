@@ -48,12 +48,6 @@ api_specs:
   slug: cora-issuer-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cora/openapi/cora-issuer-api-openapi.yml
-- filename: cora-notifica-es-api-openapi.yml
-  format: yaml
-  label: Cora Notificações API
-  slug: cora-notifica-es-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cora/openapi/cora-notifica-es-api-openapi.yml
 - filename: cora-notifications-api-openapi.yml
   format: yaml
   label: Cora Notifications API
@@ -89,23 +83,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: true
   domain: cora.com.br
   spf: true
 hosts:
-- cert_expires: Aug 24 09:11:55 2026 GMT
+- cert_expires: Jan 21 18:48:11 2027 GMT
   host: www.cora.com.br
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  6 21:22:53 2026 GMT
+- cert_expires: Mar  2 20:46:43 2027 GMT
   host: developers.cora.com.br
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 16 23:59:59 2026 GMT
+- cert_expires: Feb 13 23:59:59 2027 GMT
   host: matls-clients.api.cora.com.br
   hsts: null
   https: true
@@ -123,7 +120,7 @@ slug: cora-domain-security
 source_filename: cora-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cora.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 24 09:11:55 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.cora.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 21:22:53 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: matls-clients.api.cora.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 16 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: cora.com.br\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cora.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 18:48:11 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.cora.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 20:46:43 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: matls-clients.api.cora.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: cora.com.br\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cora/security/cora-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

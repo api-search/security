@@ -53,7 +53,7 @@ tags:
 - GraphQL
 - IOLTA
 - Law
-- LawTech
+- Law Tech
 - Legal
 - Legal Tech
 - Payments

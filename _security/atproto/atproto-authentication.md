@@ -55,7 +55,7 @@ api_specs:
   label: AT Protocol Relay & Firehose
   slug: relay-firehose
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/at-protocol/asyncapi/at-protocol-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/at-protocol/refs/heads/main/asyncapi/at-protocol-asyncapi.yml
 auth_types:
 - http
 description: ''

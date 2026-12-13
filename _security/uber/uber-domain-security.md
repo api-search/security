@@ -162,4 +162,16 @@ tags:
 - Delivery
 - Logistics
 - Mobility
+- Grocery Delivery
+- On-Demand Delivery
+- Last Mile Delivery
+- Consumer App
+- E-Commerce
+- Marketplace
+- Latin America
+- Chile
+- Mexico
+- Uber
+- Uber Eats
+- Retail
 ---

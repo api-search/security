@@ -480,6 +480,36 @@ api_specs:
   slug: cal-com-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cal-com/openapi/cal-com-workflows-api-openapi.yml
+- filename: cal-com-contacts-api-openapi.yml
+  format: yaml
+  label: Cal.com Contacts API
+  slug: cal-com-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cal-com/openapi/cal-com-contacts-api-openapi.yml
+- filename: cal-com-discover-api-openapi.yml
+  format: yaml
+  label: Cal.com Discover API
+  slug: cal-com-discover-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cal-com/openapi/cal-com-discover-api-openapi.yml
+- filename: cal-com-event-type-sequences-api-openapi.yml
+  format: yaml
+  label: Cal.com Event Type Sequences API
+  slug: cal-com-event-type-sequences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cal-com/openapi/cal-com-event-type-sequences-api-openapi.yml
+- filename: cal-com-feedback-api-openapi.yml
+  format: yaml
+  label: Cal.com Feedback API
+  slug: cal-com-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cal-com/openapi/cal-com-feedback-api-openapi.yml
+- filename: cal-com-orgs-teams-event-type-sequences-api-openapi.yml
+  format: yaml
+  label: Cal.com Orgs / Teams / Event Type Sequences API
+  slug: cal-com-orgs-teams-event-type-sequences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cal-com/openapi/cal-com-orgs-teams-event-type-sequences-api-openapi.yml
 - filename: cal-com-allow-lists-api-openapi.yml
   format: yaml
   label: Cal.com Allow Lists API
@@ -489,25 +519,28 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
-  - 0 issue "sectigo.com"
   - 0 issue "ssl.com"
   - 0 issue "www.digicert.com"
   - 0 issuewild "comodoca.com"
   - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: cal.com
   spf: true
 hosts:
-- cert_expires: Sep 14 15:26:52 2026 GMT
+- cert_expires: Mar  7 16:48:30 2027 GMT
   host: cal.com
   hsts: true
-  hsts_max_age: 31536000
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 19 12:46:41 2026 GMT
+- cert_expires: Jan 15 16:21:32 2027 GMT
   host: api.cal.com
   hsts: true
   hsts_max_age: 15552000
@@ -526,7 +559,7 @@ slug: cal-com-domain-security
 source_filename: cal-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cal.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 15:26:52 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.cal.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 19 12:46:41 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: cal.com\n  dnssec: true\n  caa:\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"ssl.com\"\n  - 0 issue \"www.digicert.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cal.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 16:48:30 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.cal.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 16:21:32 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: cal.com\n  dnssec: true\n  caa:\n  - 0 issue \"ssl.com\"\n  - 0 issue \"www.digicert.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cal-com/security/cal-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

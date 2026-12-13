@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Job Search
 - Artificial Intelligence
-- InterviewGuarantee
+- Interview Guarantee
 - Career Coaching
 - White Label
 ---

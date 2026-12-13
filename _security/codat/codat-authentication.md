@@ -63,12 +63,6 @@ api_specs:
   slug: codat-connection-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/codat/openapi/codat-connection-management-api-openapi.yml
-- filename: codat-connections-api-openapi.yml
-  format: yaml
-  label: Codat Connections API
-  slug: codat-connections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/codat/openapi/codat-connections-api-openapi.yml
 - filename: codat-custom-data-type-api-openapi.yml
   format: yaml
   label: Codat Custom data type API
@@ -183,18 +177,342 @@ api_specs:
   slug: codat-supplemental-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/codat/openapi/codat-supplemental-data-api-openapi.yml
-- filename: codat-transactions-api-openapi.yml
-  format: yaml
-  label: Codat Transactions API
-  slug: codat-transactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/codat/openapi/codat-transactions-api-openapi.yml
 - filename: codat-webhooks-api-openapi.yml
   format: yaml
   label: Codat Webhooks API
   slug: codat-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/codat/openapi/codat-webhooks-api-openapi.yml
+- filename: codat-accounts-api-openapi.yml
+  format: yaml
+  label: Codat Accounts API
+  slug: codat-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-accounts-api-openapi.yml
+- filename: codat-accounttransactions-api-openapi.yml
+  format: yaml
+  label: Codat Account Transactions API
+  slug: codat-accounttransactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-accounttransactions-api-openapi.yml
+- filename: codat-assess-api-openapi.yml
+  format: yaml
+  label: Codat Assess API
+  slug: codat-assess-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-assess-api-openapi.yml
+- filename: codat-bankingaccountbalances-api-openapi.yml
+  format: yaml
+  label: Codat Banking Account Balances API
+  slug: codat-bankingaccountbalances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-bankingaccountbalances-api-openapi.yml
+- filename: codat-bankingaccounts-api-openapi.yml
+  format: yaml
+  label: Codat Banking Accounts API
+  slug: codat-bankingaccounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-bankingaccounts-api-openapi.yml
+- filename: codat-bankingtransactioncategories-api-openapi.yml
+  format: yaml
+  label: Codat Banking Transaction Categories API
+  slug: codat-bankingtransactioncategories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-bankingtransactioncategories-api-openapi.yml
+- filename: codat-bankingtransactions-api-openapi.yml
+  format: yaml
+  label: Codat Banking Transactions API
+  slug: codat-bankingtransactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-bankingtransactions-api-openapi.yml
+- filename: codat-billcreditnotes-api-openapi.yml
+  format: yaml
+  label: Codat Bill Credit Notes API
+  slug: codat-billcreditnotes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-billcreditnotes-api-openapi.yml
+- filename: codat-billpayments-api-openapi.yml
+  format: yaml
+  label: Codat Bill Payments API
+  slug: codat-billpayments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-billpayments-api-openapi.yml
+- filename: codat-bills-api-openapi.yml
+  format: yaml
+  label: Codat Bills API
+  slug: codat-bills-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-bills-api-openapi.yml
+- filename: codat-commercecustomers-api-openapi.yml
+  format: yaml
+  label: Codat Commerce Customers API
+  slug: codat-commercecustomers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-commercecustomers-api-openapi.yml
+- filename: codat-commercedisputes-api-openapi.yml
+  format: yaml
+  label: Codat Commerce Disputes API
+  slug: codat-commercedisputes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-commercedisputes-api-openapi.yml
+- filename: codat-commerceinfo-api-openapi.yml
+  format: yaml
+  label: Codat Commerce Info API
+  slug: codat-commerceinfo-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-commerceinfo-api-openapi.yml
+- filename: codat-commercelocations-api-openapi.yml
+  format: yaml
+  label: Codat Commerce Locations API
+  slug: codat-commercelocations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-commercelocations-api-openapi.yml
+- filename: codat-commerceorders-api-openapi.yml
+  format: yaml
+  label: Codat Commerce Orders API
+  slug: codat-commerceorders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-commerceorders-api-openapi.yml
+- filename: codat-commercepaymentmethods-api-openapi.yml
+  format: yaml
+  label: Codat Commerce Payment Methods API
+  slug: codat-commercepaymentmethods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-commercepaymentmethods-api-openapi.yml
+- filename: codat-commercepayments-api-openapi.yml
+  format: yaml
+  label: Codat Commerce Payments API
+  slug: codat-commercepayments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-commercepayments-api-openapi.yml
+- filename: codat-commerceproductcategories-api-openapi.yml
+  format: yaml
+  label: Codat Commerce Product Categories API
+  slug: codat-commerceproductcategories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-commerceproductcategories-api-openapi.yml
+- filename: codat-commerceproducts-api-openapi.yml
+  format: yaml
+  label: Codat Commerce Products API
+  slug: codat-commerceproducts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-commerceproducts-api-openapi.yml
+- filename: codat-commercetransactions-api-openapi.yml
+  format: yaml
+  label: Codat Commerce Transactions API
+  slug: codat-commercetransactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-commercetransactions-api-openapi.yml
+- filename: codat-connection-api-openapi.yml
+  format: yaml
+  label: Codat Connection API
+  slug: codat-connection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-connection-api-openapi.yml
+- filename: codat-creditnotes-api-openapi.yml
+  format: yaml
+  label: Codat Credit Notes API
+  slug: codat-creditnotes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-creditnotes-api-openapi.yml
+- filename: codat-customers-api-openapi.yml
+  format: yaml
+  label: Codat Customers API
+  slug: codat-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-customers-api-openapi.yml
+- filename: codat-data-api-openapi.yml
+  format: yaml
+  label: Codat Data API
+  slug: codat-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-data-api-openapi.yml
+- filename: codat-datasetlogs-api-openapi.yml
+  format: yaml
+  label: Codat Dataset Logs API
+  slug: codat-datasetlogs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-datasetlogs-api-openapi.yml
+- filename: codat-datastatus-api-openapi.yml
+  format: yaml
+  label: Codat Data Status API
+  slug: codat-datastatus-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-datastatus-api-openapi.yml
+- filename: codat-directcosts-api-openapi.yml
+  format: yaml
+  label: Codat Direct Costs API
+  slug: codat-directcosts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-directcosts-api-openapi.yml
+- filename: codat-directincomes-api-openapi.yml
+  format: yaml
+  label: Codat Direct Incomes API
+  slug: codat-directincomes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-directincomes-api-openapi.yml
+- filename: codat-downstreamservicesstatus-api-openapi.yml
+  format: yaml
+  label: Codat Downstream Services Status API
+  slug: codat-downstreamservicesstatus-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-downstreamservicesstatus-api-openapi.yml
+- filename: codat-employees-api-openapi.yml
+  format: yaml
+  label: Codat Employees API
+  slug: codat-employees-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-employees-api-openapi.yml
+- filename: codat-files-api-openapi.yml
+  format: yaml
+  label: Codat Files API
+  slug: codat-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-files-api-openapi.yml
+- filename: codat-financials-api-openapi.yml
+  format: yaml
+  label: Codat Financials API
+  slug: codat-financials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-financials-api-openapi.yml
+- filename: codat-info-api-openapi.yml
+  format: yaml
+  label: Codat Info API
+  slug: codat-info-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-info-api-openapi.yml
+- filename: codat-invoices-api-openapi.yml
+  format: yaml
+  label: Codat Invoices API
+  slug: codat-invoices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-invoices-api-openapi.yml
+- filename: codat-itemreceipts-api-openapi.yml
+  format: yaml
+  label: Codat Item Receipts API
+  slug: codat-itemreceipts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-itemreceipts-api-openapi.yml
+- filename: codat-items-api-openapi.yml
+  format: yaml
+  label: Codat Items API
+  slug: codat-items-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-items-api-openapi.yml
+- filename: codat-journals-api-openapi.yml
+  format: yaml
+  label: Codat Journals API
+  slug: codat-journals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-journals-api-openapi.yml
+- filename: codat-payments-api-openapi.yml
+  format: yaml
+  label: Codat Payments API
+  slug: codat-payments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-payments-api-openapi.yml
+- filename: codat-products-api-openapi.yml
+  format: yaml
+  label: Codat Products API
+  slug: codat-products-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-products-api-openapi.yml
+- filename: codat-profile-api-openapi.yml
+  format: yaml
+  label: Codat Profile API
+  slug: codat-profile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-profile-api-openapi.yml
+- filename: codat-push-api-openapi.yml
+  format: yaml
+  label: Codat Push API
+  slug: codat-push-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-push-api-openapi.yml
+- filename: codat-reports-api-openapi.yml
+  format: yaml
+  label: Codat Reports API
+  slug: codat-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-reports-api-openapi.yml
+- filename: codat-rules-api-openapi.yml
+  format: yaml
+  label: Codat Rules API
+  slug: codat-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-rules-api-openapi.yml
+- filename: codat-suppliers-api-openapi.yml
+  format: yaml
+  label: Codat Suppliers API
+  slug: codat-suppliers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-suppliers-api-openapi.yml
+- filename: codat-taxrates-api-openapi.yml
+  format: yaml
+  label: Codat Tax Rates API
+  slug: codat-taxrates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-taxrates-api-openapi.yml
+- filename: codat-trackingcategories-api-openapi.yml
+  format: yaml
+  label: Codat Tracking Categories API
+  slug: codat-trackingcategories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-trackingcategories-api-openapi.yml
+- filename: codat-transfers-api-openapi.yml
+  format: yaml
+  label: Codat Transfers API
+  slug: codat-transfers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-transfers-api-openapi.yml
+- filename: codat-webjobsstatus-api-openapi.yml
+  format: yaml
+  label: Codat Web Jobs Status API
+  slug: codat-webjobsstatus-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-webjobsstatus-api-openapi.yml
+- filename: codat-connections-api-openapi.yml
+  format: yaml
+  label: Codat Connections API
+  slug: codat-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-connections-api-openapi.yml
+- filename: codat-data-types-api-openapi.yml
+  format: yaml
+  label: Codat Data Types API
+  slug: codat-data-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-data-types-api-openapi.yml
+- filename: codat-journal-entries-api-openapi.yml
+  format: yaml
+  label: Codat Journal Entries API
+  slug: codat-journal-entries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-journal-entries-api-openapi.yml
+- filename: codat-payment-methods-api-openapi.yml
+  format: yaml
+  label: Codat Payment Methods API
+  slug: codat-payment-methods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-payment-methods-api-openapi.yml
+- filename: codat-purchase-orders-api-openapi.yml
+  format: yaml
+  label: Codat Purchase Orders API
+  slug: codat-purchase-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-purchase-orders-api-openapi.yml
+- filename: codat-sales-orders-api-openapi.yml
+  format: yaml
+  label: Codat Sales Orders API
+  slug: codat-sales-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-sales-orders-api-openapi.yml
+- filename: codat-transactions-api-openapi.yml
+  format: yaml
+  label: Codat Transactions API
+  slug: codat-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/codat/openapi/codat-transactions-api-openapi.yml
 - filename: codat-bank-feeds-api-openapi.yml
   format: yaml
   label: Codat Bank Feeds API
@@ -248,4 +566,7 @@ tags:
 - Unified API
 - Accounting
 - Integration
+- Financial Data
+- Banking
+- Payments
 ---

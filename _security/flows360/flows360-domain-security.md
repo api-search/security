@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: flows360-openapi-generated.yml
-  format: yaml
-  label: Flows360 API
-  slug: flows360-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/flows360/openapi/_ae-authored/flows360-openapi-generated.yml
 - filename: flows360-purchase-orders-api-openapi.yml
   format: yaml
   label: Flows360 Purchase Orders API

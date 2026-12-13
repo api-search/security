@@ -216,6 +216,12 @@ api_specs:
   slug: incode-videoselfie-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/incode/openapi/incode-videoselfie-api-openapi.yml
+- filename: incode-identity-search-api-openapi.yml
+  format: yaml
+  label: Incode Identity search API
+  slug: incode-identity-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incode/openapi/incode-identity-search-api-openapi.yml
 - filename: incode-anti-fraud-api-openapi.yml
   format: yaml
   label: Incode anti Fraud API
@@ -240,7 +246,7 @@ slug: incode-trust-center
 source_filename: incode-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://trust.incode.com/\nurl: https://trust.incode.com/\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- FedRAMP\nevidence:\n- source: https://trust.incode.com/\n  keywords:\n  - soc 2\n  - iso/iec 27001\n  - hipaa\n  - fedramp\n  - trust center\n"
+source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://trust.incode.com/\nurl: https://trust.incode.com/\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- FedRAMP\nevidence:\n- source: https://trust.incode.com/\n  keywords:\n  - soc 2\n  - soc2\n  - iso/iec 27001\n  - hipaa\n  - fedramp\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/incode/security/incode-trust-center.yml
 summary_line: SOC 2, ISO 27001, HIPAA, FedRAMP
 tags:

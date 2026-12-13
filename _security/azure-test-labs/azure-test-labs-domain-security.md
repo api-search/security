@@ -150,6 +150,12 @@ api_specs:
   slug: azure-test-labs-virtual-networks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-test-labs/openapi/azure-test-labs-virtual-networks-api-openapi.yml
+- filename: azure-test-labs-provideroperations-api-openapi.yml
+  format: yaml
+  label: Azure DevTest Labs Provider Operations API
+  slug: azure-test-labs-provideroperations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-test-labs/openapi/azure-test-labs-provideroperations-api-openapi.yml
 description: ''
 domains:
 - caa:

@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Artificial Intelligence
-- DataReview
+- Data Review
 - Engineering
 - Software-as-a-Service
 ---

@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: chronoloq-openapi-generated.yml
-  format: yaml
-  label: Chronoloq API
-  slug: chronoloq-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chronoloq/openapi/_ae-authored/chronoloq-openapi-generated.yml
 - filename: chronoloq-scans-api-openapi.yml
   format: yaml
   label: Chronoloq Scans API

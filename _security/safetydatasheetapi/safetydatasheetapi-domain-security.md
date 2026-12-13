@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: safetydatasheetapi-v1-api-openapi.yml
+  format: yaml
+  label: SafetyDataSheetAPI v1 API
+  slug: safetydatasheetapi-v1-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/safetydatasheetapi/openapi/safetydatasheetapi-v1-api-openapi.yml
 - filename: safetydatasheetapi-account-api-openapi.yml
   format: yaml
   label: SafetyDataSheetAPI Account API
@@ -29,6 +35,9 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-04'
+    published: false
   dnssec: false
   domain: safetydatasheetapi.com
   spf: true
@@ -52,20 +61,20 @@ slug: safetydatasheetapi-domain-security
 source_filename: safetydatasheetapi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: safetydatasheetapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 20:42:43 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: safetydatasheetapi.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: safetydatasheetapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 20:42:43 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: safetydatasheetapi.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-04'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/safetydatasheetapi/security/safetydatasheetapi-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Safety Data Sheets
 - msds
-- ghs-classification
-- chemical-compliance
+- Ghs Classification
+- Chemical Compliance
 - EHS
 - Regulatory Compliance
 - Document Extraction
 - OCR
-- pdf-to-json
-- data-normalization
+- Pdf to Json
+- Data Normalization
 - ERP Integration
 - PLM
 - Supply Chain

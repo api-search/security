@@ -91,6 +91,6 @@ tags:
 - Finance
 - Data
 - Artificial Intelligence
-- QuantitativeTools
+- Quantitative Tools
 - Developer API
 ---

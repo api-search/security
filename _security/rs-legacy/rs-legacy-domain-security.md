@@ -34,5 +34,5 @@ tags:
 - Consumer Electronics
 - Retail
 - Electronics Components
-- RadioShack
+- Radio Shack
 ---

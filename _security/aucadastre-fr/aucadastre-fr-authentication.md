@@ -30,7 +30,7 @@ source_yaml_url: https://artifacts.apis.io/aucadastre-fr/authentication/aucadast
 summary_line: 0 schemes
 tags:
 - Cadastre
-- urbanisme
+- Urbanisme
 - Geospatial
 - France
 - Public Data

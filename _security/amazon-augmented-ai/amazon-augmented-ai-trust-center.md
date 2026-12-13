@@ -30,7 +30,7 @@ source_yaml_url: https://artifacts.apis.io/amazon-augmented-ai/security/amazon-a
 summary_line: PCI DSS, HIPAA, FedRAMP, GDPR, FIPS 140
 tags:
 - Amazon Augmented AI
-- Human-in-the-Loop
+- Human-in-the-loop
 - Machine Learning
 - AI Review
 - Amazon Web Services

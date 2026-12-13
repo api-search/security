@@ -45,6 +45,6 @@ tags:
 - QR Codes
 - Generator
 - Analytics
-- BusinessTools
+- Business Tools
 - Open Source
 ---

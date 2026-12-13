@@ -32,12 +32,12 @@ source_yaml_url: https://artifacts.apis.io/catalog-guard-api/authentication/cata
 summary_line: 0 schemes
 tags:
 - E-Commerce
-- catalog-validation
+- Catalog Validation
 - Shopify
 - Data Quality
 - CSV validation
-- product-data-qa
-- data-preflight
+- Product Data QA
+- Data Preflight
 - Data Validation
 - Retail
 ---

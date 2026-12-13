@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Alpine
 - Hiking
-- MountainHuts
+- Mountain Huts
 - Travel
-- DataDirectory
+- Data Directory
 ---

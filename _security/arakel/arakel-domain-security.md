@@ -84,7 +84,7 @@ source_yaml: "generated: '2026-09-13'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/arakel/security/arakel-domain-security.yml
 summary_line: TLSv1.3
 tags:
-- machine-evidence
+- Machine Evidence
 - Compliance
 - Sanctions Screening
 - OFAC
@@ -93,7 +93,7 @@ tags:
 - FDA-recalls
 - Federal Spending
 - Federal Register
-- counterparty-due-diligence
+- Counterparty Due Diligence
 - Agent-Native
 - x402
 - Pay-per-call

@@ -21,12 +21,6 @@ api_specs:
   slug: vantor-authentication-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vantor/openapi/vantor-authentication-api-openapi.yml
-- filename: vantor-collections-api-openapi.yml
-  format: yaml
-  label: Vantor Collections API
-  slug: vantor-collections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vantor/openapi/vantor-collections-api-openapi.yml
 - filename: vantor-credits-api-openapi.yml
   format: yaml
   label: Vantor Credits API
@@ -147,6 +141,12 @@ api_specs:
   slug: vantor-wmts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vantor/openapi/vantor-wmts-api-openapi.yml
+- filename: vantor-collections-api-openapi.yml
+  format: yaml
+  label: Vantor Collections API
+  slug: vantor-collections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vantor/openapi/vantor-collections-api-openapi.yml
 auth_types:
 - apiKey
 - http

@@ -34,6 +34,6 @@ tags:
 - Company
 - Photography
 - Software-as-a-Service
-- OnlineGallery
+- Online Gallery
 - Client Portal
 ---

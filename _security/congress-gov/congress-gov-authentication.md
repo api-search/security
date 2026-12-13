@@ -3,30 +3,6 @@ anonymous_access: false
 api_key_in:
 - query
 api_specs:
-- filename: congress-gov-amendments-api-openapi.yml
-  format: yaml
-  label: Congress.gov API Amendments API
-  slug: congress-gov-amendments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-amendments-api-openapi.yml
-- filename: congress-gov-bill-api-openapi.yml
-  format: yaml
-  label: Congress.gov API Bill API
-  slug: congress-gov-bill-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-bill-api-openapi.yml
-- filename: congress-gov-bound-congressional-record-api-openapi.yml
-  format: yaml
-  label: Congress.gov API Bound Congressional Record API
-  slug: congress-gov-bound-congressional-record-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-bound-congressional-record-api-openapi.yml
-- filename: congress-gov-committee-api-openapi.yml
-  format: yaml
-  label: Congress.gov API Committee API
-  slug: congress-gov-committee-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-committee-api-openapi.yml
 - filename: congress-gov-committee-meeting-api-openapi.yml
   format: yaml
   label: Congress.gov API Committee Meeting API
@@ -123,6 +99,30 @@ api_specs:
   slug: congress-gov-treaty-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-treaty-api-openapi.yml
+- filename: congress-gov-amendments-api-openapi.yml
+  format: yaml
+  label: Congress.gov API Amendments API
+  slug: congress-gov-amendments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-amendments-api-openapi.yml
+- filename: congress-gov-bill-api-openapi.yml
+  format: yaml
+  label: Congress.gov API Bill API
+  slug: congress-gov-bill-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-bill-api-openapi.yml
+- filename: congress-gov-bound-congressional-record-api-openapi.yml
+  format: yaml
+  label: Congress.gov API Bound Congressional Record API
+  slug: congress-gov-bound-congressional-record-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-bound-congressional-record-api-openapi.yml
+- filename: congress-gov-committee-api-openapi.yml
+  format: yaml
+  label: Congress.gov API Committee API
+  slug: congress-gov-committee-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/congress-gov/openapi/congress-gov-committee-api-openapi.yml
 auth_types:
 - apiKey
 description: ''
@@ -130,11 +130,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Congress.gov API Authentication
+name: Library of Congress Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Congress.gov API secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: Congress.gov API
+overview: Library of Congress secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Library of Congress
 provider_slug: congress-gov
 scheme_count: 1
 schemes:

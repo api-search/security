@@ -90,12 +90,6 @@ api_specs:
   slug: webex-beta-call-settings-for-me-with-userhub-phase1-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-beta-call-settings-for-me-with-userhub-phase1-api-openapi.yml
-- filename: webex-beta-device-call-settings-with-dynamic-device-settings-api-openapi.yml
-  format: yaml
-  label: Webex Beta Device Call Settings With Dynamic Device Settings API
-  slug: webex-beta-device-call-settings-with-dynamic-device-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-beta-device-call-settings-with-dynamic-device-settings-api-openapi.yml
 - filename: webex-beta-settings-features-for-barge-in-api-openapi.yml
   format: yaml
   label: Webex Beta Settings Features For Barge-In API
@@ -276,12 +270,6 @@ api_specs:
   slug: webex-converged-recordings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-converged-recordings-api-openapi.yml
-- filename: webex-data-sources-api-openapi.yml
-  format: yaml
-  label: Webex Data Sources API
-  slug: webex-data-sources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-data-sources-api-openapi.yml
 - filename: webex-dect-devices-settings-api-openapi.yml
   format: yaml
   label: Webex DECT Devices Settings API
@@ -300,30 +288,12 @@ api_specs:
   slug: webex-desktop-profile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-desktop-profile-api-openapi.yml
-- filename: webex-device-call-settings-api-openapi.yml
-  format: yaml
-  label: Webex Device Call Settings API
-  slug: webex-device-call-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-device-call-settings-api-openapi.yml
-- filename: webex-device-call-settings-with-device-dynamic-settings-api-openapi.yml
-  format: yaml
-  label: Webex Device Call Settings With Device Dynamic Settings API
-  slug: webex-device-call-settings-with-device-dynamic-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-device-call-settings-with-device-dynamic-settings-api-openapi.yml
 - filename: webex-device-configurations-api-openapi.yml
   format: yaml
   label: Webex Device Configurations API
   slug: webex-device-configurations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-device-configurations-api-openapi.yml
-- filename: webex-devices-api-openapi.yml
-  format: yaml
-  label: Webex Devices API
-  slug: webex-devices-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-devices-api-openapi.yml
 - filename: webex-dial-number-api-openapi.yml
   format: yaml
   label: Webex Dial Number API
@@ -366,12 +336,6 @@ api_specs:
   slug: webex-estimated-wait-time-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-estimated-wait-time-api-openapi.yml
-- filename: webex-events-api-openapi.yml
-  format: yaml
-  label: Webex Events API
-  slug: webex-events-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-events-api-openapi.yml
 - filename: webex-external-voicemail-api-openapi.yml
   format: yaml
   label: Webex External Voicemail API
@@ -504,12 +468,6 @@ api_specs:
   slug: webex-holiday-list-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-holiday-list-api-openapi.yml
-- filename: webex-hot-desk-api-openapi.yml
-  format: yaml
-  label: Webex Hot Desk API
-  slug: webex-hot-desk-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-hot-desk-api-openapi.yml
 - filename: webex-hybrid-clusters-api-openapi.yml
   format: yaml
   label: Webex Hybrid Clusters API
@@ -606,12 +564,6 @@ api_specs:
   slug: webex-location-call-settings-voicemail-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-location-call-settings-voicemail-api-openapi.yml
-- filename: webex-locations-api-openapi.yml
-  format: yaml
-  label: Webex Locations API
-  slug: webex-locations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-locations-api-openapi.yml
 - filename: webex-meeting-polls-api-openapi.yml
   format: yaml
   label: Webex Meeting Polls API
@@ -624,12 +576,6 @@ api_specs:
   slug: webex-meeting-q-and-a-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-meeting-q-and-a-api-openapi.yml
-- filename: webex-meeting-qualities-api-openapi.yml
-  format: yaml
-  label: Webex Meeting Qualities API
-  slug: webex-meeting-qualities-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-meeting-qualities-api-openapi.yml
 - filename: webex-meetings-api-openapi.yml
   format: yaml
   label: Webex Meetings API
@@ -648,12 +594,6 @@ api_specs:
   slug: webex-memberships-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-memberships-api-openapi.yml
-- filename: webex-messages-api-openapi.yml
-  format: yaml
-  label: Webex Messages API
-  slug: webex-messages-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-messages-api-openapi.yml
 - filename: webex-mode-management-api-openapi.yml
   format: yaml
   label: Webex Mode Management API
@@ -714,24 +654,12 @@ api_specs:
   slug: webex-partner-administrators-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-partner-administrators-api-openapi.yml
-- filename: webex-partner-reports-templates-api-openapi.yml
-  format: yaml
-  label: Webex Partner Reports/Templates API
-  slug: webex-partner-reports-templates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-partner-reports-templates-api-openapi.yml
 - filename: webex-partner-tags-api-openapi.yml
   format: yaml
   label: Webex Partner Tags API
   slug: webex-partner-tags-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-partner-tags-api-openapi.yml
-- filename: webex-people-api-openapi.yml
-  format: yaml
-  label: Webex People API
-  slug: webex-people-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-people-api-openapi.yml
 - filename: webex-preferences-api-openapi.yml
   format: yaml
   label: Webex Preferences API
@@ -756,30 +684,12 @@ api_specs:
   slug: webex-realtime-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-realtime-api-openapi.yml
-- filename: webex-recording-report-api-openapi.yml
-  format: yaml
-  label: Webex Recording Report API
-  slug: webex-recording-report-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-recording-report-api-openapi.yml
-- filename: webex-recordings-api-openapi.yml
-  format: yaml
-  label: Webex Recordings API
-  slug: webex-recordings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-recordings-api-openapi.yml
 - filename: webex-report-templates-api-openapi.yml
   format: yaml
   label: Webex Report Templates API
   slug: webex-report-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-report-templates-api-openapi.yml
-- filename: webex-reports-api-openapi.yml
-  format: yaml
-  label: Webex Reports API
-  slug: webex-reports-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-reports-api-openapi.yml
 - filename: webex-reports-detailed-call-history-api-openapi.yml
   format: yaml
   label: 'Webex Reports: Detailed Call History API'
@@ -876,12 +786,6 @@ api_specs:
   slug: webex-settings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-settings-api-openapi.yml
-- filename: webex-site-api-openapi.yml
-  format: yaml
-  label: Webex Site API
-  slug: webex-site-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-site-api-openapi.yml
 - filename: webex-skill-api-openapi.yml
   format: yaml
   label: Webex Skill API
@@ -996,12 +900,6 @@ api_specs:
   slug: webex-virtual-line-call-settings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-virtual-line-call-settings-api-openapi.yml
-- filename: webex-webhooks-api-openapi.yml
-  format: yaml
-  label: Webex Webhooks API
-  slug: webex-webhooks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-webhooks-api-openapi.yml
 - filename: webex-wholesale-billing-reports-api-openapi.yml
   format: yaml
   label: Webex Wholesale Billing Reports API
@@ -1032,30 +930,12 @@ api_specs:
   slug: webex-workspace-call-settings-2-2-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-workspace-call-settings-2-2-api-openapi.yml
-- filename: webex-workspace-locations-api-openapi.yml
-  format: yaml
-  label: Webex Workspace Locations API
-  slug: webex-workspace-locations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-workspace-locations-api-openapi.yml
-- filename: webex-workspace-metrics-api-openapi.yml
-  format: yaml
-  label: Webex Workspace Metrics API
-  slug: webex-workspace-metrics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-workspace-metrics-api-openapi.yml
 - filename: webex-workspace-personalization-api-openapi.yml
   format: yaml
   label: Webex Workspace Personalization API
   slug: webex-workspace-personalization-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-workspace-personalization-api-openapi.yml
-- filename: webex-workspaces-api-openapi.yml
-  format: yaml
-  label: Webex Workspaces API
-  slug: webex-workspaces-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/webex/openapi/webex-workspaces-api-openapi.yml
 - filename: webex-activities-api-openapi.yml
   format: yaml
   label: Webex Activities API
@@ -1182,6 +1062,126 @@ api_specs:
   slug: webex-webhook-interest-registrations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/webex/openapi/webex-webhook-interest-registrations-api-openapi.yml
+- filename: webex-beta-device-call-settings-with-dynamic-device-settings-api-openapi.yml
+  format: yaml
+  label: Webex Beta Device Call Settings With Dynamic Device Settings API
+  slug: webex-beta-device-call-settings-with-dynamic-device-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-beta-device-call-settings-with-dynamic-device-settings-api-openapi.yml
+- filename: webex-data-sources-api-openapi.yml
+  format: yaml
+  label: Webex Data Sources API
+  slug: webex-data-sources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-data-sources-api-openapi.yml
+- filename: webex-device-call-settings-api-openapi.yml
+  format: yaml
+  label: Webex Device Call Settings API
+  slug: webex-device-call-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-device-call-settings-api-openapi.yml
+- filename: webex-device-call-settings-with-device-dynamic-settings-api-openapi.yml
+  format: yaml
+  label: Webex Device Call Settings With Device Dynamic Settings API
+  slug: webex-device-call-settings-with-device-dynamic-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-device-call-settings-with-device-dynamic-settings-api-openapi.yml
+- filename: webex-devices-api-openapi.yml
+  format: yaml
+  label: Webex Devices API
+  slug: webex-devices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-devices-api-openapi.yml
+- filename: webex-events-api-openapi.yml
+  format: yaml
+  label: Webex Events API
+  slug: webex-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-events-api-openapi.yml
+- filename: webex-hot-desk-api-openapi.yml
+  format: yaml
+  label: Webex Hot Desk API
+  slug: webex-hot-desk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-hot-desk-api-openapi.yml
+- filename: webex-locations-api-openapi.yml
+  format: yaml
+  label: Webex Locations API
+  slug: webex-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-locations-api-openapi.yml
+- filename: webex-meeting-qualities-api-openapi.yml
+  format: yaml
+  label: Webex Meeting Qualities API
+  slug: webex-meeting-qualities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-meeting-qualities-api-openapi.yml
+- filename: webex-messages-api-openapi.yml
+  format: yaml
+  label: Webex Messages API
+  slug: webex-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-messages-api-openapi.yml
+- filename: webex-partner-reports-templates-api-openapi.yml
+  format: yaml
+  label: Webex Partner Reports/Templates API
+  slug: webex-partner-reports-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-partner-reports-templates-api-openapi.yml
+- filename: webex-people-api-openapi.yml
+  format: yaml
+  label: Webex People API
+  slug: webex-people-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-people-api-openapi.yml
+- filename: webex-recording-report-api-openapi.yml
+  format: yaml
+  label: Webex Recording Report API
+  slug: webex-recording-report-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-recording-report-api-openapi.yml
+- filename: webex-recordings-api-openapi.yml
+  format: yaml
+  label: Webex Recordings API
+  slug: webex-recordings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-recordings-api-openapi.yml
+- filename: webex-reports-api-openapi.yml
+  format: yaml
+  label: Webex Reports API
+  slug: webex-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-reports-api-openapi.yml
+- filename: webex-site-api-openapi.yml
+  format: yaml
+  label: Webex Site API
+  slug: webex-site-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-site-api-openapi.yml
+- filename: webex-webhooks-api-openapi.yml
+  format: yaml
+  label: Webex Webhooks API
+  slug: webex-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-webhooks-api-openapi.yml
+- filename: webex-workspace-locations-api-openapi.yml
+  format: yaml
+  label: Webex Workspace Locations API
+  slug: webex-workspace-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-workspace-locations-api-openapi.yml
+- filename: webex-workspace-metrics-api-openapi.yml
+  format: yaml
+  label: Webex Workspace Metrics API
+  slug: webex-workspace-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-workspace-metrics-api-openapi.yml
+- filename: webex-workspaces-api-openapi.yml
+  format: yaml
+  label: Webex Workspaces API
+  slug: webex-workspaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/webex/openapi/webex-workspaces-api-openapi.yml
 - filename: webex-x-api-api-openapi.yml
   format: yaml
   label: Webex x API
@@ -1191,24 +1191,27 @@ api_specs:
 description: ''
 domains:
 - caa:
+  - 0 issue "amazon.com"
+  - 0 issue "digicert.com"
+  - 0 issue "identrust.com"
+  - 128 issuewild "digicert.com"
   - 128 issuewild "identrust.com"
   - 128 iodef "mailto:infosec@cisco.com"
-  - 0 issue "globalsign.com"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog"
-  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: webex.com
   spf: true
 hosts:
-- cert_expires: Mar 23 04:56:58 2027 GMT
+- cert_expires: May 21 04:53:25 2027 GMT
   host: webex.com
   hsts: null
   https: true
   tls_version: TLSv1.2
-- cert_expires: Dec 21 09:08:54 2026 GMT
+- cert_expires: May 22 22:17:28 2027 GMT
   host: developer.webex.com
   hsts: true
   hsts_max_age: 15552000
@@ -1227,7 +1230,7 @@ slug: webex-domain-security
 source_filename: webex-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-03'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: webex.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 23 04:56:58 2027 GMT\n  hsts: null\n- host: developer.webex.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 21 09:08:54 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: webex.com\n  dnssec: false\n  caa:\n  - 128 issuewild \"identrust.com\"\n  - 128 iodef \"mailto:infosec@cisco.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: webex.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 21 04:53:25 2027 GMT\n  hsts: null\n- host: developer.webex.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 22 22:17:28 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: webex.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"identrust.com\"\n  - 128 issuewild \"digicert.com\"\n  - 128 issuewild \"identrust.com\"\n  - 128 iodef \"mailto:infosec@cisco.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/webex/security/webex-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:

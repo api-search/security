@@ -9,12 +9,6 @@ api_specs:
   slug: mcafee-alarms-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mcafee/openapi/mcafee-alarms-api-openapi.yml
-- filename: mcafee-authentication-api-openapi.yml
-  format: yaml
-  label: McAfee (Trellix) Authentication API
-  slug: mcafee-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mcafee/openapi/mcafee-authentication-api-openapi.yml
 - filename: mcafee-cases-api-openapi.yml
   format: yaml
   label: McAfee (Trellix) Cases API
@@ -39,12 +33,6 @@ api_specs:
   slug: mcafee-detections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mcafee/openapi/mcafee-detections-api-openapi.yml
-- filename: mcafee-devices-api-openapi.yml
-  format: yaml
-  label: McAfee (Trellix) Devices API
-  slug: mcafee-devices-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mcafee/openapi/mcafee-devices-api-openapi.yml
 - filename: mcafee-events-api-openapi.yml
   format: yaml
   label: McAfee (Trellix) Events API
@@ -141,6 +129,18 @@ api_specs:
   slug: mcafee-watchlists-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mcafee/openapi/mcafee-watchlists-api-openapi.yml
+- filename: mcafee-authentication-api-openapi.yml
+  format: yaml
+  label: McAfee (Trellix) Authentication API
+  slug: mcafee-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mcafee/openapi/mcafee-authentication-api-openapi.yml
+- filename: mcafee-devices-api-openapi.yml
+  format: yaml
+  label: McAfee (Trellix) Devices API
+  slug: mcafee-devices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mcafee/openapi/mcafee-devices-api-openapi.yml
 - filename: mcafee-rulesets-api-openapi.yml
   format: yaml
   label: McAfee (Trellix) Rulesets API

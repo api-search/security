@@ -31,7 +31,7 @@ source_yaml: "generated: '2026-11-11'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/heynimo-com/security/heynimo-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- website-performance
+- Website Performance
 - speed monitoring
 - performance alerts
 - site audits

@@ -458,6 +458,18 @@ api_specs:
   slug: auth0-rate-limit-policies-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/auth0/openapi/auth0-rate-limit-policies-api-openapi.yml
+- filename: auth0-portals-api-openapi.yml
+  format: yaml
+  label: Auth0 Portals API
+  slug: auth0-portals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auth0/openapi/auth0-portals-api-openapi.yml
+- filename: auth0-workload-identity-issuers-api-openapi.yml
+  format: yaml
+  label: Auth0 Workload Identity Issuers API
+  slug: auth0-workload-identity-issuers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auth0/openapi/auth0-workload-identity-issuers-api-openapi.yml
 auth_types:
 - http
 - oauth2

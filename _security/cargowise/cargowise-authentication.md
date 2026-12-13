@@ -43,7 +43,7 @@ tags:
 - Supply Chain
 - Customs
 - Shipping
-- eAdaptor
+- E Adaptor
 - Universal XML
 - EDI
 - WiseTech Global

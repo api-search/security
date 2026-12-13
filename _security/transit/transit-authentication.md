@@ -81,6 +81,12 @@ api_specs:
   slug: transit-trip-planning-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/transit/openapi/transit-trip-planning-api-openapi.yml
+- filename: transit-v4-api-openapi.yml
+  format: yaml
+  label: Transit API v4
+  slug: transit-api-v4
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/transit/openapi/transit-v4-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

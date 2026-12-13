@@ -21,10 +21,10 @@ hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
-name: TenderHunt AI Domain Security
+name: TenderHunt Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for TenderHunt AI, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=none).'
-provider_name: TenderHunt AI
+overview: 'Domain security posture for TenderHunt, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=none).'
+provider_name: TenderHunt
 provider_slug: tenderhunt-ai
 slug: tenderhunt-ai-domain-security
 source_filename: tenderhunt-ai-domain-security.yml
@@ -34,9 +34,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/tenderhunt-ai/security/tenderhunt-ai-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:
-- Company
-- AI
+- Artificial Intelligence
 - Procurement
 - Belarus
-- Government
+- Tender Search
+- Chatbots
 ---

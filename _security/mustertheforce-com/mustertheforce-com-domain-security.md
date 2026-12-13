@@ -35,5 +35,5 @@ tags:
 - Marketplace
 - Freelancing
 - Hiring
-- GigPlatform
+- Gig Platform
 ---

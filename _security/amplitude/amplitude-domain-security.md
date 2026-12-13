@@ -180,45 +180,55 @@ api_specs:
   slug: amplitude-flags-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amplitude/openapi/amplitude-flags-api-openapi.yml
+- filename: amplitude-events-api-openapi.yml
+  format: yaml
+  label: Amplitude Events API
+  slug: amplitude-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amplitude/openapi/amplitude-events-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: amplitude.com
   spf: true
 hosts:
-- cert_expires: Dec 30 23:59:59 2026 GMT
+- cert_expires: May 17 23:59:59 2027 GMT
+  host: www.amplitude.com
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  tls_version: TLSv1.2
+- cert_expires: May 17 23:59:59 2027 GMT
   host: amplitude.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.2
-- cert_expires: Dec 30 23:59:59 2026 GMT
+- cert_expires: May 17 23:59:59 2027 GMT
   host: api2.amplitude.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 30 23:59:59 2026 GMT
-  host: profile-api.amplitude.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Amplitude Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Amplitude, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Amplitude, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.2); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Amplitude
 provider_slug: amplitude
 slug: amplitude-domain-security
 source_filename: amplitude-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: amplitude.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 30 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api2.amplitude.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 23:59:59 2026 GMT\n  hsts: null\n- host: profile-api.amplitude.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 30 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: amplitude.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.amplitude.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 17 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: amplitude.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 17 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api2.amplitude.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 17 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: amplitude.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/amplitude/security/amplitude-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:
@@ -228,4 +238,6 @@ tags:
 - Feature Flags
 - Product Analytics
 - User Behavior
+- Technology
+- Data
 ---

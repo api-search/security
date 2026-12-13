@@ -88,6 +88,54 @@ api_specs:
   slug: xquik-api-support-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-support-api-openapi.yml
+- filename: xquik-api-agent-discovery-api-openapi.yml
+  format: yaml
+  label: Xquik Agent Discovery API
+  slug: xquik-api-agent-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-agent-discovery-api-openapi.yml
+- filename: xquik-api-activity-api-openapi.yml
+  format: yaml
+  label: Xquik Activity API
+  slug: xquik-api-activity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-activity-api-openapi.yml
+- filename: xquik-api-jobs-api-openapi.yml
+  format: yaml
+  label: Xquik Jobs API
+  slug: xquik-api-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-jobs-api-openapi.yml
+- filename: xquik-api-broadcasts-api-openapi.yml
+  format: yaml
+  label: Xquik Broadcasts API
+  slug: xquik-api-broadcasts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-broadcasts-api-openapi.yml
+- filename: xquik-api-community-notes-api-openapi.yml
+  format: yaml
+  label: Xquik Community Notes API
+  slug: xquik-api-community-notes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-community-notes-api-openapi.yml
+- filename: xquik-api-spaces-api-openapi.yml
+  format: yaml
+  label: Xquik Spaces API
+  slug: xquik-api-spaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-spaces-api-openapi.yml
+- filename: xquik-api-sports-api-openapi.yml
+  format: yaml
+  label: Xquik Sports API
+  slug: xquik-api-sports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-sports-api-openapi.yml
+- filename: xquik-api-analysis-api-openapi.yml
+  format: yaml
+  label: Xquik Analysis API
+  slug: xquik-api-analysis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-analysis-api-openapi.yml
 - filename: xquik-api-trends-api-openapi.yml
   format: yaml
   label: Xquik Trends API
@@ -168,7 +216,7 @@ source_yaml: "generated: '2026-08-13'\nmethod: derived\nsource: openapi/xquik-re
 source_yaml_url: https://artifacts.apis.io/xquik-api/authentication/xquik-api-authentication.yml
 summary_line: apiKey/http · 3 schemes
 tags:
-- social-media-data
+- Social Media Data
 - X / Twitter
 - Social Listening
 - Data Extraction

@@ -98,7 +98,7 @@ source_yaml_url: https://artifacts.apis.io/inngest/security/inngest-trust-center
 summary_line: SOC 2
 tags:
 - AI Agents
-- AgentKit
+- Agent Kit
 - Background Jobs
 - Connect
 - Cron Jobs

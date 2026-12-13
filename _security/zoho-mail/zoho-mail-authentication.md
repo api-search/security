@@ -49,13 +49,16 @@ schemes:
     tokenUrl: https://accounts.zoho.com/oauth/v2/token
   name: OAuth2
   sources:
-  - openapi/openapi.json
+  - openapi/zoho-mail-accounts-api-openapi.yml
+  - openapi/zoho-mail-folders-api-openapi.yml
+  - openapi/zoho-mail-messages-api-openapi.yml
+  - openapi/zoho-mail-organization-api-openapi.yml
   type: oauth2
 slug: zoho-mail-authentication
 source_filename: zoho-mail-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/openapi.json\nsummary:\n  types:\n  - oauth2\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: OAuth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\n    scopes: 11\n  sources:\n  - openapi/openapi.json\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/zoho-mail-accounts-api-openapi.yml, openapi/zoho-mail-folders-api-openapi.yml,\n  openapi/zoho-mail-messages-api-openapi.yml, openapi/zoho-mail-organization-api-openapi.yml\nsummary:\n  types:\n  - oauth2\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: OAuth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\n    scopes: 11\n  sources:\n  - openapi/zoho-mail-accounts-api-openapi.yml\n  - openapi/zoho-mail-folders-api-openapi.yml\n  - openapi/zoho-mail-messages-api-openapi.yml\n  - openapi/zoho-mail-organization-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/zoho-mail/authentication/zoho-mail-authentication.yml
 summary_line: oauth2 · 1 scheme
 tags:

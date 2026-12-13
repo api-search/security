@@ -100,7 +100,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Developer Relations
 - Community Intelligence
-- DevRel
+- Dev Rel
 - Community Management
 - Member Tracking
 - Community Analytics

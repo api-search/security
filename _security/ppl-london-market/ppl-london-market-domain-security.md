@@ -12,18 +12,6 @@ api_specs:
   slug: ppl-london-market-document-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-document-api-openapi.yml
-- filename: ppl-london-market-health-api-openapi.yml
-  format: yaml
-  label: PPL Health API
-  slug: ppl-london-market-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-health-api-openapi.yml
-- filename: ppl-london-market-negotiation-api-openapi.yml
-  format: yaml
-  label: PPL Negotiation API
-  slug: ppl-london-market-negotiation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-negotiation-api-openapi.yml
 - filename: ppl-london-market-notification-api-openapi.yml
   format: yaml
   label: PPL Notification API
@@ -72,9 +60,21 @@ api_specs:
   slug: ppl-london-market-transaction-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-transaction-api-openapi.yml
+- filename: ppl-london-market-health-api-openapi.yml
+  format: yaml
+  label: Placing Platform Limited Health API
+  slug: ppl-london-market-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-health-api-openapi.yml
+- filename: ppl-london-market-negotiation-api-openapi.yml
+  format: yaml
+  label: Placing Platform Limited Negotiation API
+  slug: ppl-london-market-negotiation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-negotiation-api-openapi.yml
 - filename: ppl-london-market-version-api-openapi.yml
   format: yaml
-  label: PPL Version API
+  label: Placing Platform Limited Version API
   slug: ppl-london-market-version-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-version-api-openapi.yml
@@ -83,28 +83,33 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: placingplatformlimited.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: pplnextgen.com
   spf: true
 hosts:
-- cert_expires: Sep  3 14:24:46 2026 GMT
-  host: placingplatformlimited.com
-  hsts: false
+- host: placingplatformlimited.com
+  hsts: null
   https: true
-  tls_version: TLSv1.3
-- cert_expires: Nov  5 23:59:59 2026 GMT
+  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1147)'
+- cert_expires: Feb 28 23:59:59 2027 GMT
   host: developer.pplnextgen.com
   hsts: true
-  hsts_max_age: 2592000
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec  2 23:59:59 2026 GMT
+- cert_expires: Jun  2 11:03:20 2027 GMT
   host: api.londonmarketgroup.co.uk
   hsts: null
   https: true
@@ -113,16 +118,16 @@ hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
-name: PPL Domain Security
+name: Placing Platform Limited Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for PPL, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
-provider_name: PPL
+overview: 'Domain security posture for Placing Platform Limited, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+provider_name: Placing Platform Limited
 provider_slug: ppl-london-market
 slug: ppl-london-market-domain-security
 source_filename: ppl-london-market-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: placingplatformlimited.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  3 14:24:46 2026 GMT\n  hsts: false\n- host: developer.pplnextgen.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  5 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: api.londonmarketgroup.co.uk\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec  2 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: placingplatformlimited.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: pplnextgen.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: placingplatformlimited.com\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has\n    expired (_ssl.c:1147)'\n  hsts: null\n- host: developer.pplnextgen.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.londonmarketgroup.co.uk\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jun  2 11:03:20 2027 GMT\n  hsts: null\ndomains:\n- domain: placingplatformlimited.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: pplnextgen.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ppl-london-market/security/ppl-london-market-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

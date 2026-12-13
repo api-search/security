@@ -37,8 +37,8 @@ source_yaml_url: https://artifacts.apis.io/redu-cloud/authentication/redu-cloud-
 summary_line: 1 scheme
 tags:
 - Cloud
-- Agent
+- Agents
 - Deployment
 - Infrastructure
-- AI
+- Artificial Intelligence
 ---

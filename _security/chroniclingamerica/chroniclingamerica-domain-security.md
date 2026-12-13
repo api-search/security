@@ -41,11 +41,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: loc.gov
   spf: true
 hosts:
-- cert_expires: Sep 13 04:56:11 2026 GMT
+- cert_expires: Jan  9 21:03:49 2027 GMT
   host: chroniclingamerica.loc.gov
   hsts: null
   https: true
@@ -63,7 +66,7 @@ slug: chroniclingamerica-domain-security
 source_filename: chroniclingamerica-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: chroniclingamerica.loc.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 13 04:56:11 2026 GMT\n  hsts: null\ndomains:\n- domain: loc.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: chroniclingamerica.loc.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  9 21:03:49 2027 GMT\n  hsts: null\ndomains:\n- domain: loc.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/chroniclingamerica/security/chroniclingamerica-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

@@ -76,7 +76,7 @@ api_specs:
   url: https://artifacts.apis.io/apaleo/openapi/apaleo-types-api-openapi.yml
 - filename: apaleo-payment-account-api-openapi.yml
   format: yaml
-  label: apaleo Payment Account API
+  label: Apaleo Payment Account API
   slug: apaleo-payment-account-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apaleo/openapi/apaleo-payment-account-api-openapi.yml
@@ -87,13 +87,13 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: apaleo Authentication
+name: Apaleo Authentication
 name_suffix: Authentication
 oauth_flows:
 - authorizationCode
 - clientCredentials
-overview: apaleo secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode and clientCredentials flow(s).
-provider_name: apaleo
+overview: Apaleo secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode and clientCredentials flow(s).
+provider_name: Apaleo
 provider_slug: apaleo
 scheme_count: 1
 schemes:

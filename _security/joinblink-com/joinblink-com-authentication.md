@@ -98,7 +98,7 @@ summary_line: 1 scheme
 tags:
 - Company
 - Employee Experience
-- MobileFirst
+- Mobile First
 - Frontline Workers
 - Communications
 ---

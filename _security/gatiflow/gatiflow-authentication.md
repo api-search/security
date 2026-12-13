@@ -79,4 +79,6 @@ tags:
 - Research
 - B2B SaaS
 - Artificial Intelligence
+- x402
+- Agentic Commerce
 ---

@@ -321,6 +321,24 @@ api_specs:
   slug: github-enterprise-teams-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/github-enterprise/openapi/github-enterprise-teams-api-openapi.yml
+- filename: github-enterprise-organizations-api-openapi.yml
+  format: yaml
+  label: GitHub Enterprise Organizations API
+  slug: github-enterprise-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-enterprise/openapi/github-enterprise-organizations-api-openapi.yml
+- filename: github-enterprise-pull-requests-api-openapi.yml
+  format: yaml
+  label: GitHub Enterprise Pull Requests API
+  slug: github-enterprise-pull-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-enterprise/openapi/github-enterprise-pull-requests-api-openapi.yml
+- filename: github-enterprise-repositories-api-openapi.yml
+  format: yaml
+  label: GitHub Enterprise Repositories API
+  slug: github-enterprise-repositories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-enterprise/openapi/github-enterprise-repositories-api-openapi.yml
 auth_types:
 - apiKey
 - http

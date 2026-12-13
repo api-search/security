@@ -242,7 +242,7 @@ summary_line: http · 1 scheme
 tags:
 - Instagram
 - Automation
-- AI
+- Artificial Intelligence
 - Marketing
-- SaaS
+- Software-as-a-Service
 ---

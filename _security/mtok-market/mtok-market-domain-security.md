@@ -125,6 +125,6 @@ tags:
 - Artificial Intelligence
 - Marketplace
 - Tokens
-- Non-Custodial
+- Non-custodial
 - Spot Pricing
 ---

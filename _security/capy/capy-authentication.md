@@ -86,6 +86,30 @@ api_specs:
   slug: capy-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/capy/openapi/capy-users-api-openapi.yml
+- filename: capy-attachments-api-openapi.yml
+  format: yaml
+  label: Capy Attachments API
+  slug: capy-attachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/capy/openapi/capy-attachments-api-openapi.yml
+- filename: capy-files-api-openapi.yml
+  format: yaml
+  label: Capy Files API
+  slug: capy-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/capy/openapi/capy-files-api-openapi.yml
+- filename: capy-issues-api-openapi.yml
+  format: yaml
+  label: Capy Issues API
+  slug: capy-issues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/capy/openapi/capy-issues-api-openapi.yml
+- filename: capy-models-api-openapi.yml
+  format: yaml
+  label: Capy Models API
+  slug: capy-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/capy/openapi/capy-models-api-openapi.yml
 auth_types:
 - http
 description: ''

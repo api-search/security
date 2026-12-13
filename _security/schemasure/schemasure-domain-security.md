@@ -51,7 +51,7 @@ domains:
   domain: schemasure.com
   spf: true
 hosts:
-- cert_expires: Oct 12 11:45:20 2026 GMT
+- cert_expires: Dec 10 14:25:17 2026 GMT
   host: schemasure.com
   hsts: true
   hsts_max_age: 63072000
@@ -70,7 +70,7 @@ slug: schemasure-domain-security
 source_filename: schemasure-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-03'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: schemasure.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 12 11:45:20 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: schemasure.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-11-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: schemasure.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 10 14:25:17 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: schemasure.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
 source_yaml_url: https://artifacts.apis.io/schemasure/security/schemasure-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -81,7 +81,7 @@ tags:
 - Data Cleaning
 - LLM Tooling
 - AI Agents
-- x402-micropayments
+- x402 Micropayments
 - Agent-Native
 - A2A
 - MCP

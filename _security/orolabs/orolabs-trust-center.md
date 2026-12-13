@@ -28,6 +28,6 @@ tags:
 - AI Agents
 - Workflow Automation
 - Enterprise Software
-- ProcureTech
+- Procure Tech
 trust_url: https://www.orolabs.ai/trust
 ---

@@ -34,5 +34,5 @@ tags:
 - Education
 - Technology
 - India
-- CollegeSearch
+- College Search
 ---

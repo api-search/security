@@ -79,7 +79,7 @@ source_yaml: "generated: '2026-11-14'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/lassare-com/security/lassare-com-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- Human-in-the-Loop
+- Human-in-the-loop
 - MCP Protocol
 - Remote agent control
 - Developer Tools

@@ -37,6 +37,6 @@ tags:
 - Software-as-a-Service
 - File Sharing
 - HTML Hosting
-- PrivateLinks
-- NoLogin
+- Private Links
+- No-Login
 ---

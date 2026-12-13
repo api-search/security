@@ -35,7 +35,7 @@ tags:
 - Chiplets
 - Silicon IP
 - Interconnect
-- SerDes
+- Ser Des
 - Artificial Intelligence
 - High Performance Computing
 - Data Center

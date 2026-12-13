@@ -9,24 +9,6 @@ api_specs:
   slug: refinitiv-real-time-websocket-api
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/refinitiv/asyncapi/refinitiv-real-time-websocket-asyncapi.yml
-- filename: refinitiv-news-api-openapi.yml
-  format: yaml
-  label: Refinitiv News API
-  slug: refinitiv-news-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/refinitiv/openapi/refinitiv-news-api-openapi.yml
-- filename: refinitiv-esg-api-openapi.yml
-  format: yaml
-  label: Refinitiv ESG API
-  slug: refinitiv-esg-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/refinitiv/openapi/refinitiv-esg-api-openapi.yml
-- filename: refinitiv-authentication-api-openapi.yml
-  format: yaml
-  label: Refinitiv Authentication API
-  slug: refinitiv-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/refinitiv/openapi/refinitiv-authentication-api-openapi.yml
 - filename: refinitiv-cases-api-openapi.yml
   format: yaml
   label: Refinitiv Cases API
@@ -159,6 +141,12 @@ api_specs:
   slug: refinitiv-verification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/refinitiv/openapi/refinitiv-verification-api-openapi.yml
+- filename: refinitiv-authentication-api-openapi.yml
+  format: yaml
+  label: Refinitiv Authentication API
+  slug: refinitiv-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/refinitiv/openapi/refinitiv-authentication-api-openapi.yml
 auth_types:
 - apiKey
 - http

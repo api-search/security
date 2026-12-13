@@ -83,6 +83,6 @@ source_yaml_url: https://artifacts.apis.io/astraluno-com/authentication/astralun
 summary_line: 0 schemes
 tags:
 - Astrology
-- BirthChart
+- Birth Chart
 - Horoscope
 ---

@@ -2884,6 +2884,6 @@ tags:
 - Verification
 - MCP
 - Bitcoin
-- OpenTimestamps
+- Open Timestamps
 - Merkle
 ---

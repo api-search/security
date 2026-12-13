@@ -36,7 +36,7 @@ source_yaml_url: https://artifacts.apis.io/zerorank-ai/authentication/zerorank-a
 summary_line: 1 scheme
 tags:
 - Artificial Intelligence
-- SearchVisibility
+- Search Visibility
 - Analytics
 - Platform
 - Company

@@ -180,11 +180,11 @@ tags:
 - Social Media
 - Marketing
 - Campaign Management
-- creator-crm
+- Creator Crm
 - Social Analytics
 - Brand Safety
 - Affiliate Marketing
-- creator-payments
+- Creator Payments
 - E-Commerce
 - Reporting
 - Webhook

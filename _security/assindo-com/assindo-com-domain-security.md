@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/assindo-com/security/assindo-com-doma
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Artificial Intelligence
-- PhoneAssistant
+- Phone Assistant
 - Communications
 - Software-as-a-Service
 - Voice

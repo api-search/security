@@ -77,8 +77,8 @@ tags:
 - Market Intelligence
 - App Analytics
 - Google Play
-- apple-app-store
+- Apple App Store
 - Reviews and Ratings
-- download-revenue-estimates
+- Download Revenue Estimates
 - Marketing
 ---

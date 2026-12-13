@@ -5,7 +5,7 @@ api_specs:
   label: Supabase Realtime API
   slug: realtime-api
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/supabase/asyncapi/supabase-realtime-api-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/supabase/refs/heads/main/asyncapi/supabase-realtime-api-asyncapi.yml
 - filename: supabase-admin-api-openapi.yml
   format: yaml
   label: Supabase Admin API
@@ -126,11 +126,70 @@ api_specs:
   slug: supabase-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/supabase/openapi/supabase-oauth-api-openapi.yml
-certification_count: 5
+- filename: supabase-advisors-api-openapi.yml
+  format: yaml
+  label: Supabase Advisors API
+  slug: supabase-advisors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/supabase/openapi/supabase-advisors-api-openapi.yml
+- filename: supabase-analytics-api-openapi.yml
+  format: yaml
+  label: Supabase Analytics API
+  slug: supabase-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/supabase/openapi/supabase-analytics-api-openapi.yml
+- filename: supabase-auth-api-openapi.yml
+  format: yaml
+  label: Supabase Auth API
+  slug: supabase-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/supabase/openapi/supabase-auth-api-openapi.yml
+- filename: supabase-billing-api-openapi.yml
+  format: yaml
+  label: Supabase Billing API
+  slug: supabase-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/supabase/openapi/supabase-billing-api-openapi.yml
+- filename: supabase-edge-functions-api-openapi.yml
+  format: yaml
+  label: Supabase Edge Functions API
+  slug: supabase-edge-functions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/supabase/openapi/supabase-edge-functions-api-openapi.yml
+- filename: supabase-environments-api-openapi.yml
+  format: yaml
+  label: Supabase Environments API
+  slug: supabase-environments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/supabase/openapi/supabase-environments-api-openapi.yml
+- filename: supabase-profile-api-openapi.yml
+  format: yaml
+  label: Supabase Profile API
+  slug: supabase-profile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/supabase/openapi/supabase-profile-api-openapi.yml
+- filename: supabase-realtime-api-openapi.yml
+  format: yaml
+  label: Supabase Realtime API
+  slug: supabase-realtime-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/supabase/openapi/supabase-realtime-api-openapi.yml
+- filename: supabase-rest-api-openapi.yml
+  format: yaml
+  label: Supabase Rest API
+  slug: supabase-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/supabase/openapi/supabase-rest-api-openapi.yml
+- filename: supabase-storage-api-openapi.yml
+  format: yaml
+  label: Supabase Storage API
+  slug: supabase-storage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/supabase/openapi/supabase-storage-api-openapi.yml
+certification_count: 4
 certifications:
 - SOC 2
 - ISO 27001
-- PCI DSS
 - HIPAA
 - GDPR
 description: ''
@@ -138,16 +197,16 @@ kind: trust-center
 layout: security
 name: Supabase Trust Center
 name_suffix: Trust Center
-overview: Supabase maintains a public trust center documenting SOC 2, ISO 27001, PCI DSS, HIPAA, and GDPR compliance.
+overview: Supabase maintains a public trust center documenting SOC 2, ISO 27001, HIPAA, and GDPR compliance.
 provider_name: Supabase
 provider_slug: supabase
 slug: supabase-trust-center
 source_filename: supabase-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://trust.supabase.io/\nurl: https://trust.supabase.io/\ncertifications:\n- SOC 2\n- ISO 27001\n- PCI DSS\n- HIPAA\n- GDPR\nevidence:\n- source: https://trust.supabase.io/\n  keywords:\n  - soc 2\n  - iso/iec 27001\n  - pci dss\n  - hipaa\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-11'\nmethod: searched\nprobe: true\nsource: https://supabase.com/security\nurl: https://supabase.com/security\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- GDPR\nevidence:\n- source: https://supabase.com/security\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - hipaa\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/supabase/security/supabase-trust-center.yml
-summary_line: SOC 2, ISO 27001, PCI DSS, HIPAA, GDPR
+summary_line: SOC 2, ISO 27001, HIPAA, GDPR
 tags:
 - Backend-as-a-Service
 - PostgreSQL
@@ -159,5 +218,5 @@ tags:
 - Database
 - Identity Federation
 - Serverless
-trust_url: https://trust.supabase.io/
+trust_url: https://supabase.com/security
 ---

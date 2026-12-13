@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Artificial Intelligence
 - ERP
-- OperationalControl
+- Operational Control
 - Ontology
-- MicroModels
+- Micro Models
 ---

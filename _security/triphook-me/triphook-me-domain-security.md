@@ -37,6 +37,6 @@ tags:
 - Travel
 - Search
 - Mood
-- Budget
+- Budgets
 - Community
 ---

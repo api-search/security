@@ -30,7 +30,7 @@ source_yaml: "generated: '2026-11-17'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/linkflare-io/security/linkflare-io-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
-- Bookmark manager
+- Bookmark Manager
 - Knowledge Base
 - Wishlist
 - Reading

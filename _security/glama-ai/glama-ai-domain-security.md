@@ -1,45 +1,53 @@
 ---
+api_specs:
+- filename: glama-ai-openapi-generated.yml
+  format: yaml
+  label: Glama API
+  slug: glama-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/glama-ai/openapi/_ae-authored/glama-ai-openapi-generated.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
-  - 0 issue "ssl.com"
-  - 0 issuewild "comodoca.com"
-  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
+- caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: true
   domain: glama.ai
   spf: true
 hosts:
-- cert_expires: Oct  4 21:51:01 2026 GMT
+- cert_expires: Jan 30 22:47:38 2027 GMT
+  host: www.glama.ai
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb 22 08:22:04 2027 GMT
   host: glama.ai
-  hsts: null
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 19 17:48:31 2026 GMT
-  host: gateway.glama.ai
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 2
+- host: gateway.glama.ai
+  https: false
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Glama Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Glama, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Glama, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Glama
 provider_slug: glama-ai
 slug: glama-ai-domain-security
 source_filename: glama-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: glama.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 21:51:01 2026 GMT\n  hsts: null\n- host: gateway.glama.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 19 17:48:31 2026 GMT\n  hsts: false\ndomains:\n- domain: glama.ai\n  dnssec: true\n  caa:\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.glama.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 22:47:38 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: glama.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:22:04 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: gateway.glama.ai\n  https: false\ndomains:\n- domain: glama.ai\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/glama-ai/security/glama-ai-domain-security.yml
-summary_line: TLSv1.3 · DNSSEC · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Artificial Intelligence
 - MCP

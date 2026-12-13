@@ -70,11 +70,11 @@ kind: authentication
 layout: security
 mechanism_count: 2
 method: derived
-name: insumermodel-com Authentication
+name: InsumerAPI Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: insumermodel-com secures its APIs with apiKey across 2 declared security schemes, as derived from its OpenAPI definitions.
-provider_name: insumermodel-com
+overview: InsumerAPI secures its APIs with apiKey across 2 declared security schemes, as derived from its OpenAPI definitions.
+provider_name: InsumerAPI
 provider_slug: insumermodel-com
 scheme_count: 2
 schemes:
@@ -106,4 +106,5 @@ tags:
 - Condition-Based Access
 - Cryptocurrency
 - Developer Tools
+- x402
 ---

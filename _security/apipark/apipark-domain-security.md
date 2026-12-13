@@ -28,32 +28,39 @@ description: ''
 domains:
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: apipark.com
   spf: true
 hosts:
-- cert_expires: Sep  6 04:02:41 2026 GMT
+- cert_expires: Feb 23 07:30:36 2027 GMT
   host: apipark.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- host: api.apipark.com
-  https: false
+- cert_expires: Feb 23 07:30:36 2027 GMT
+  host: api.apipark.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: APIPark Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for APIPark, probed live across 2 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for APIPark, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: APIPark
 provider_slug: apipark
 slug: apipark-domain-security
 source_filename: apipark-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: apipark.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 04:02:41 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.apipark.com\n  https: false\ndomains:\n- domain: apipark.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: apipark.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 07:30:36 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.apipark.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 07:30:36 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: apipark.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/apipark/security/apipark-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:

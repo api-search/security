@@ -1,13 +1,6 @@
 ---
 anonymous_access: false
 api_key_in: []
-api_specs:
-- filename: terlido-com-openapi-generated.yml
-  format: yaml
-  label: Terlido API
-  slug: terlido-com-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/terlido-com/openapi/_ae-authored/terlido-com-openapi-generated.yml
 auth_types: []
 description: Authentication methods as published on Terlido pages
 kind: authentication
@@ -34,9 +27,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/terlido-com/authentication/terlido-com-authentication.yml
 summary_line: 1 scheme
 tags:
-- Company
-- Email
-- Newsletter
-- Cold-Email
-- AI
+- Cold Email
+- Newsletters
+- Outreach
+- Email Deliverability
+- AI Agents
 ---

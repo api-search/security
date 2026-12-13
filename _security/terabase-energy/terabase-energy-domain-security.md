@@ -200,7 +200,7 @@ tags:
 - Photovoltaics
 - Construction Technology
 - Geospatial
-- terrain-analysis
+- Terrain Analysis
 - Climate Tech
 - MCP
 - Energy Storage

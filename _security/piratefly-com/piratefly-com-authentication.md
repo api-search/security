@@ -29,6 +29,6 @@ summary_line: 1 scheme
 tags:
 - Travel
 - Flights
-- Price-Tracking
+- Price Tracking
 - Data Analytics
 ---

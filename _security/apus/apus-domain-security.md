@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Education
 - E-Learning
-- HigherEd
+- Higher ED
 - Veterans
 - Accreditation
 ---

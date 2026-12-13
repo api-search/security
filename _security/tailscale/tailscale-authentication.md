@@ -81,7 +81,7 @@ summary_line: http · 2 schemes
 tags:
 - VPN
 - Mesh Networking
-- WireGuard
+- Wire Guard
 - Zero Trust
 - Networking
 - Identity

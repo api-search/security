@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: evalscope-getingeniousai-com-openapi.yml
+  format: yaml
+  label: EvalScope API
+  slug: evalscope-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/evalscope-getingeniousai-com/openapi/evalscope-getingeniousai-com-openapi.yml
 auth_types: []
 description: Authentication schemes used by EvalEgress as described in its guides.
 kind: authentication

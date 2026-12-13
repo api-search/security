@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Medical Technology
 - Cancer Diagnostics
-- BiopsyImaging
-- RealTimeImaging
+- Biopsy Imaging
+- Real Time Imaging
 - Metabolism
 ---

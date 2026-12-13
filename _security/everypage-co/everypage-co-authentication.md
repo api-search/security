@@ -72,7 +72,7 @@ summary_line: 1 scheme
 tags:
 - PDF
 - Document Sharing
-- ReaderAnalytics
+- Reader Analytics
 - Privacy
 - Software-as-a-Service
 ---

@@ -28,7 +28,7 @@ slug: zentriaflow-com-trust-center
 source_filename: zentriaflow-com-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-11-16'\nmethod: searched\nprobe: true\nsource: https://zentriaflow.com/trust\nurl: https://zentriaflow.com/trust\ncertifications:\n- PCI DSS\n- GDPR\nevidence:\n- source: https://zentriaflow.com/trust\n  keywords:\n  - pci-dss\n  - gdpr\n"
+source_yaml: "generated: '2026-12-04'\nmethod: searched\nprobe: true\nsource: https://zentriaflow.com/trust\nurl: https://zentriaflow.com/trust\ncertifications:\n- PCI DSS\n- GDPR\nevidence:\n- source: https://zentriaflow.com/trust\n  keywords:\n  - pci-dss\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/zentriaflow-com/security/zentriaflow-com-trust-center.yml
 summary_line: PCI DSS, GDPR
 tags:

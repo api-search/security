@@ -32,7 +32,7 @@ slug: hiasynth-co-domain-security
 source_filename: hiasynth-co-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: hiasynth.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 13:45:33 2027 GMT\n  hsts: false\ndomains:\n- domain: hiasynth.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: hiasynth.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 13:45:33 2027 GMT\n  hsts: false\ndomains:\n- domain: hiasynth.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
 source_yaml_url: https://artifacts.apis.io/hiasynth-co/security/hiasynth-co-domain-security.yml
 summary_line: TLSv1.3
 tags:

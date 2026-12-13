@@ -164,4 +164,7 @@ tags:
 - Inspection
 - Project Management
 - Hilti
+- Field Operations
+- API
+- Software
 ---

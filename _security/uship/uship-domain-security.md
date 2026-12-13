@@ -46,11 +46,11 @@ tags:
 - Freight
 - Marketplace
 - Transportation
-- AutoTransport
-- ltl-freight
+- Auto Transport
+- Ltl Freight
 - Last Mile Delivery
 - Shipment Tracking
 - E-Commerce
 - Supply Chain
-- rate-quotes
+- Rate Quotes
 ---

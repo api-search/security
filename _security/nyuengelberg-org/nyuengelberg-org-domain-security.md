@@ -25,7 +25,7 @@ slug: nyuengelberg-org-domain-security
 source_filename: nyuengelberg-org-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: nyuengelberg.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 05:42:52 2027 GMT\n  hsts: false\ndomains:\n- domain: nyuengelberg.org\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: nyuengelberg.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 05:42:52 2027 GMT\n  hsts: false\ndomains:\n- domain: nyuengelberg.org\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
 source_yaml_url: https://artifacts.apis.io/nyuengelberg-org/security/nyuengelberg-org-domain-security.yml
 summary_line: TLSv1.3
 tags:

@@ -104,10 +104,10 @@ source_yaml_url: https://artifacts.apis.io/apibara-tech/security/apibara-tech-do
 summary_line: TLSv1.3 · DMARC
 tags:
 - Automotive
-- vehicle-auction-data
+- Vehicle Auction Data
 - Copart
 - IAAI
-- vin-history
+- Vin History
 - Marketplace
 - REST API
 - Vehicle Auctions

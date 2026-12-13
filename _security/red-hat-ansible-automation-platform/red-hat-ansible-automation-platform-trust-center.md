@@ -774,12 +774,6 @@ api_specs:
   slug: red-hat-ansible-automation-platform-bulk-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-bulk-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-config-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Config API
-  slug: red-hat-ansible-automation-platform-config-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-config-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-constructed-inventories-api-openapi.yml
   format: yaml
   label: Red Hat Ansible Automation Platform Constructed Inventories API
@@ -900,18 +894,6 @@ api_specs:
   slug: red-hat-ansible-automation-platform-contentguards-x509-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-contentguards-x509-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-credential-input-sources-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Credential Input Sources API
-  slug: red-hat-ansible-automation-platform-credential-input-sources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-credential-input-sources-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-credential-types-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Credential Types API
-  slug: red-hat-ansible-automation-platform-credential-types-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-credential-types-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-credentials-api-openapi.yml
   format: yaml
   label: Red Hat Ansible Automation Platform Credentials API
@@ -1032,18 +1014,6 @@ api_specs:
   slug: red-hat-ansible-automation-platform-exporters-pulp-exports-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-exporters-pulp-exports-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-feature-flags-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Feature Flags API
-  slug: red-hat-ansible-automation-platform-feature-flags-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-feature-flags-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-feature-flags-state-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Feature Flags State API
-  slug: red-hat-ansible-automation-platform-feature-flags-state-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-feature-flags-state-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-galaxy-ng-container-distribution-proxy-api-openapi.yml
   format: yaml
   label: 'Red Hat Ansible Automation Platform Galaxy_Ng: Container-Distribution-Proxy API'
@@ -1062,12 +1032,6 @@ api_specs:
   slug: red-hat-ansible-automation-platform-gateway-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-gateway-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-groups-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Groups API
-  slug: red-hat-ansible-automation-platform-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-groups-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-groups-roles-api-openapi.yml
   format: yaml
   label: 'Red Hat Ansible Automation Platform Groups: Roles API'
@@ -1200,12 +1164,6 @@ api_specs:
   slug: red-hat-ansible-automation-platform-labels-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-labels-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-me-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Me API
-  slug: red-hat-ansible-automation-platform-me-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-me-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-mesh-visualizer-api-openapi.yml
   format: yaml
   label: Red Hat Ansible Automation Platform Mesh Visualizer API
@@ -1230,12 +1188,6 @@ api_specs:
   slug: red-hat-ansible-automation-platform-notifications-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-notifications-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-organizations-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Organizations API
-  slug: red-hat-ansible-automation-platform-organizations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-organizations-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-orphans-api-openapi.yml
   format: yaml
   label: Red Hat Ansible Automation Platform Orphans API
@@ -1248,24 +1200,12 @@ api_specs:
   slug: red-hat-ansible-automation-platform-orphans-cleanup-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-orphans-cleanup-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-ping-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Ping API
-  slug: red-hat-ansible-automation-platform-ping-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-ping-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-project-updates-api-openapi.yml
   format: yaml
   label: Red Hat Ansible Automation Platform Project Updates API
   slug: red-hat-ansible-automation-platform-project-updates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-project-updates-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-projects-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Projects API
-  slug: red-hat-ansible-automation-platform-projects-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-projects-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-publications-api-openapi.yml
   format: yaml
   label: Red Hat Ansible Automation Platform Publications API
@@ -1698,48 +1638,6 @@ api_specs:
   slug: red-hat-ansible-automation-platform-repository-versions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-repository-versions-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-role-definitions-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Role Definitions API
-  slug: red-hat-ansible-automation-platform-role-definitions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-role-definitions-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-role-metadata-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Role Metadata API
-  slug: red-hat-ansible-automation-platform-role-metadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-role-metadata-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-role-team-access-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Role Team Access API
-  slug: red-hat-ansible-automation-platform-role-team-access-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-role-team-access-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-role-team-assignments-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Role Team Assignments API
-  slug: red-hat-ansible-automation-platform-role-team-assignments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-role-team-assignments-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-role-user-access-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Role User Access API
-  slug: red-hat-ansible-automation-platform-role-user-access-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-role-user-access-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-role-user-assignments-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Role User Assignments API
-  slug: red-hat-ansible-automation-platform-role-user-assignments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-role-user-assignments-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-roles-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Roles API
-  slug: red-hat-ansible-automation-platform-roles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-roles-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-routes-api-openapi.yml
   format: yaml
   label: Red Hat Ansible Automation Platform Routes API
@@ -1764,12 +1662,6 @@ api_specs:
   slug: red-hat-ansible-automation-platform-service-clusters-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-service-clusters-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-service-index-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Service Index API
-  slug: red-hat-ansible-automation-platform-service-index-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-service-index-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-service-keys-api-openapi.yml
   format: yaml
   label: Red Hat Ansible Automation Platform Service Keys API
@@ -1800,24 +1692,12 @@ api_specs:
   slug: red-hat-ansible-automation-platform-session-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-session-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-settings-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Settings API
-  slug: red-hat-ansible-automation-platform-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-settings-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-signing-services-api-openapi.yml
   format: yaml
   label: Red Hat Ansible Automation Platform Signing Services API
   slug: red-hat-ansible-automation-platform-signing-services-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-signing-services-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-status-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Status API
-  slug: red-hat-ansible-automation-platform-status-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-status-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-system-job-templates-api-openapi.yml
   format: yaml
   label: Red Hat Ansible Automation Platform System Job Templates API
@@ -1848,12 +1728,6 @@ api_specs:
   slug: red-hat-ansible-automation-platform-tasks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-tasks-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-teams-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Teams API
-  slug: red-hat-ansible-automation-platform-teams-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-teams-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-telemetry-api-openapi.yml
   format: yaml
   label: Red Hat Ansible Automation Platform Telemetry API
@@ -1914,12 +1788,6 @@ api_specs:
   slug: red-hat-ansible-automation-platform-upstream-pulps-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-upstream-pulps-api-openapi.yml
-- filename: red-hat-ansible-automation-platform-users-api-openapi.yml
-  format: yaml
-  label: Red Hat Ansible Automation Platform Users API
-  slug: red-hat-ansible-automation-platform-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-users-api-openapi.yml
 - filename: red-hat-ansible-automation-platform-users-roles-api-openapi.yml
   format: yaml
   label: 'Red Hat Ansible Automation Platform Users: Roles API'
@@ -1992,6 +1860,138 @@ api_specs:
   slug: red-hat-ansible-automation-platform-cacertificates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-cacertificates-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-config-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Config API
+  slug: red-hat-ansible-automation-platform-config-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-config-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-credential-input-sources-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Credential Input Sources API
+  slug: red-hat-ansible-automation-platform-credential-input-sources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-credential-input-sources-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-credential-types-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Credential Types API
+  slug: red-hat-ansible-automation-platform-credential-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-credential-types-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-feature-flags-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Feature Flags API
+  slug: red-hat-ansible-automation-platform-feature-flags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-feature-flags-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-feature-flags-state-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Feature Flags State API
+  slug: red-hat-ansible-automation-platform-feature-flags-state-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-feature-flags-state-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-groups-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Groups API
+  slug: red-hat-ansible-automation-platform-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-groups-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-me-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Me API
+  slug: red-hat-ansible-automation-platform-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-me-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-organizations-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Organizations API
+  slug: red-hat-ansible-automation-platform-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-organizations-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-ping-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Ping API
+  slug: red-hat-ansible-automation-platform-ping-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-ping-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-projects-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Projects API
+  slug: red-hat-ansible-automation-platform-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-projects-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-role-definitions-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Role Definitions API
+  slug: red-hat-ansible-automation-platform-role-definitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-role-definitions-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-role-metadata-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Role Metadata API
+  slug: red-hat-ansible-automation-platform-role-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-role-metadata-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-role-team-access-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Role Team Access API
+  slug: red-hat-ansible-automation-platform-role-team-access-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-role-team-access-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-role-team-assignments-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Role Team Assignments API
+  slug: red-hat-ansible-automation-platform-role-team-assignments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-role-team-assignments-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-role-user-access-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Role User Access API
+  slug: red-hat-ansible-automation-platform-role-user-access-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-role-user-access-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-role-user-assignments-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Role User Assignments API
+  slug: red-hat-ansible-automation-platform-role-user-assignments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-role-user-assignments-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-roles-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Roles API
+  slug: red-hat-ansible-automation-platform-roles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-roles-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-service-index-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Service Index API
+  slug: red-hat-ansible-automation-platform-service-index-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-service-index-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-settings-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Settings API
+  slug: red-hat-ansible-automation-platform-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-settings-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-status-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Status API
+  slug: red-hat-ansible-automation-platform-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-status-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-teams-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Teams API
+  slug: red-hat-ansible-automation-platform-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-teams-api-openapi.yml
+- filename: red-hat-ansible-automation-platform-users-api-openapi.yml
+  format: yaml
+  label: Red Hat Ansible Automation Platform Users API
+  slug: red-hat-ansible-automation-platform-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-ansible-automation-platform/openapi/red-hat-ansible-automation-platform-users-api-openapi.yml
 certification_count: 15
 certifications:
 - Common Criteria
@@ -2021,9 +2021,9 @@ slug: red-hat-ansible-automation-platform-trust-center
 source_filename: red-hat-ansible-automation-platform-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-08-29'\nmethod: searched\nsource: https://www.redhat.com/en/trust and https://access.redhat.com/compliance\ndescription: >-\n  Red Hat operates a corporate trust surface and a product compliance catalog covering the\n  portfolio that Ansible Automation Platform belongs to. There is no AAP-specific trust portal;\n  these are Red Hat programs AAP inherits.\ntrust_center:\n  url: https://www.redhat.com/en/trust\n  status: 200\n  hosted_by: self\nproduct_compliance_catalog:\n  url: https://access.redhat.com/compliance\n  status: 200\n  aap_entries: >-\n    The catalog's own product filter lists 9 compliance items under \"Red Hat Ansible Automation\n    Platform Service on AWS\".\ncertifications:\n- name: Common Criteria\n- name: FIPS 140\n- name: ISO/IEC 27001\n- name: ISO/IEC 27018\n- name: ISO 42001\n  note: AI management system\n- name: ISO/SAE 21434\n  note: automotive cybersecurity engineering\n- name: DISA STIG\n- name: HIPAA\n- name: HDS\n  note: French\
-  \ health data hosting\n- name: CIS Benchmarks\n- name: BSI\n- name: CCN-STIC / ENS\n  note: Spanish national security framework\n- name: EU Cyber Resilience Act\n- name: EU AI Act\n- name: Accessibility Conformance Reports (VPAT)\nsecurity_program:\n  disclosure_policy: https://access.redhat.com/security/team/contact/\n  contact: secalert@redhat.com\n  security_txt: https://www.redhat.com/.well-known/security.txt\n  acknowledgments: https://access.redhat.com/articles/66234\n  encryption_key: https://security.access.redhat.com/data/97f5eac4.txt\n  cve_numbering_authority: true\n  csaf_vex_feed: https://security.access.redhat.com/data/csaf/v2/provider-metadata.json\n  security_data_api: https://access.redhat.com/hydra/rest/securitydata/csaf.json\n  bug_bounty: none published\n  rfc2350: https://www.redhat.com/en/trust/RFC-2350\nevidence:\n- url: https://www.redhat.com/en/trust\n  status: 200\n- url: https://access.redhat.com/compliance\n  status: 200\n- url: https://www.redhat.com/.well-known/security.txt\n\
-  \  status: 200\n- url: https://access.redhat.com/hydra/rest/securitydata/csaf.json?package=automation-controller\n  status: 200\n- url: https://access.redhat.com/security/team/contact/\n  status: 200\n"
+source_yaml: "generated: '2026-08-29'\nmethod: searched\nsource: https://www.redhat.com/en/trust and https://access.redhat.com/compliance\ndescription: Red Hat operates a corporate trust surface and a product compliance catalog covering the portfolio that Ansible Automation Platform belongs to. There is no AAP-specific trust portal; these are Red Hat programs AAP inherits.\ntrust_center:\n  url: https://www.redhat.com/en/trust\n  status: 200\n  hosted_by: self\nproduct_compliance_catalog:\n  url: https://access.redhat.com/compliance\n  status: 200\n  aap_entries: The catalog's own product filter lists 9 compliance items under \"Red Hat Ansible Automation Platform Service on AWS\".\ncertifications:\n- Common Criteria\n- FIPS 140\n- ISO/IEC 27001\n- ISO/IEC 27018\n- ISO 42001\n- ISO/SAE 21434\n- DISA STIG\n- HIPAA\n- HDS\n- CIS Benchmarks\n- BSI\n- CCN-STIC / ENS\n- EU Cyber Resilience Act\n- EU AI Act\n- Accessibility Conformance Reports (VPAT)\nsecurity_program:\n  disclosure_policy: https://access.redhat.com/security/team/contact/\n\
+  \  contact: secalert@redhat.com\n  security_txt: https://www.redhat.com/.well-known/security.txt\n  acknowledgments: https://access.redhat.com/articles/66234\n  encryption_key: https://security.access.redhat.com/data/97f5eac4.txt\n  cve_numbering_authority: true\n  csaf_vex_feed: https://security.access.redhat.com/data/csaf/v2/provider-metadata.json\n  security_data_api: https://access.redhat.com/hydra/rest/securitydata/csaf.json\n  bug_bounty: none published\n  rfc2350: https://www.redhat.com/en/trust/RFC-2350\nevidence:\n- url: https://www.redhat.com/en/trust\n  status: 200\n- url: https://access.redhat.com/compliance\n  status: 200\n- url: https://www.redhat.com/.well-known/security.txt\n  status: 200\n- url: https://access.redhat.com/hydra/rest/securitydata/csaf.json?package=automation-controller\n  status: 200\n- url: https://access.redhat.com/security/team/contact/\n  status: 200\ncertification_details:\n- name: Common Criteria\n- name: FIPS 140\n- name: ISO/IEC 27001\n- name: ISO/IEC\
+  \ 27018\n- name: ISO 42001\n  note: AI management system\n- name: ISO/SAE 21434\n  note: automotive cybersecurity engineering\n- name: DISA STIG\n- name: HIPAA\n- name: HDS\n  note: French health data hosting\n- name: CIS Benchmarks\n- name: BSI\n- name: CCN-STIC / ENS\n  note: Spanish national security framework\n- name: EU Cyber Resilience Act\n- name: EU AI Act\n- name: Accessibility Conformance Reports (VPAT)\n"
 source_yaml_url: https://artifacts.apis.io/red-hat-ansible-automation-platform/security/red-hat-ansible-automation-platform-trust-center.yml
 summary_line: Common Criteria, FIPS 140, ISO/IEC 27001, ISO/IEC 27018, ISO 42001, ISO/SAE 21434, DISA STIG, HIPAA, HDS, CIS Benchmarks, BSI, CCN-STIC / ENS, EU Cyber Resilience Act, EU AI Act, Accessibility Conformance Reports (VPAT)
 tags:

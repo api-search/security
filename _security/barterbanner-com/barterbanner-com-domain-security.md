@@ -33,6 +33,6 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Networks
 - Publishing
-- ContentExchange
+- Content Exchange
 - Multi-language
 ---

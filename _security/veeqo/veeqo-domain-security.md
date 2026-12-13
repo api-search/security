@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: veeqo-openapi-generated.yml
-  format: yaml
-  label: Veeqo API
-  slug: veeqo-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/veeqo/openapi/_ae-authored/veeqo-openapi-generated.yml
 - filename: veeqo-current-user-api-openapi.yml
   format: yaml
   label: Veeqo Current User API

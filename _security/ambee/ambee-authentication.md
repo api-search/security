@@ -46,11 +46,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Ambee Authentication
+name: Ambee Inc. Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Ambee secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: Ambee
+overview: Ambee Inc. secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Ambee Inc.
 provider_slug: ambee
 scheme_count: 1
 schemes:

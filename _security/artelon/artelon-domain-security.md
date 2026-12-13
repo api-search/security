@@ -35,5 +35,5 @@ tags:
 - Orthopedic
 - Medical Devices
 - Synthetic Implants
-- FlexBand
+- Flex Band
 ---

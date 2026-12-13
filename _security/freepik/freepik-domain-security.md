@@ -1,23 +1,11 @@
 ---
 api_specs:
-- filename: freepik-resources-api-openapi.yml
-  format: yaml
-  label: Freepik Resources API
-  slug: freepik-resources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/freepik/openapi/freepik-resources-api-openapi.yml
 - filename: freepik-advanced-custom-elements-api-openapi.yml
   format: yaml
   label: Freepik Advanced Custom Elements API
   slug: freepik-advanced-custom-elements-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/freepik/openapi/freepik-advanced-custom-elements-api-openapi.yml
-- filename: freepik-analytics-api-openapi.yml
-  format: yaml
-  label: Freepik Analytics API
-  slug: freepik-analytics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/freepik/openapi/freepik-analytics-api-openapi.yml
 - filename: freepik-audio-isolation-api-openapi.yml
   format: yaml
   label: Freepik Audio Isolation API
@@ -54,12 +42,6 @@ api_specs:
   slug: freepik-flows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/freepik/openapi/freepik-flows-api-openapi.yml
-- filename: freepik-icons-api-openapi.yml
-  format: yaml
-  label: Freepik Icons API
-  slug: freepik-icons-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/freepik/openapi/freepik-icons-api-openapi.yml
 - filename: freepik-ideogram-image-edit-api-openapi.yml
   format: yaml
   label: Freepik Ideogram Image Edit API
@@ -408,56 +390,129 @@ api_specs:
   slug: freepik-video-upscaler-topaz-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/freepik/openapi/freepik-video-upscaler-topaz-api-openapi.yml
-- filename: freepik-videos-api-openapi.yml
-  format: yaml
-  label: Freepik Videos API
-  slug: freepik-videos-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/freepik/openapi/freepik-videos-api-openapi.yml
 - filename: freepik-voiceover-api-openapi.yml
   format: yaml
   label: Freepik Voiceover API
   slug: freepik-voiceover-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/freepik/openapi/freepik-voiceover-api-openapi.yml
+- filename: freepik-api-keys-api-openapi.yml
+  format: yaml
+  label: Freepik API keys API
+  slug: freepik-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-api-keys-api-openapi.yml
+- filename: freepik-audit-logs-api-openapi.yml
+  format: yaml
+  label: Freepik Audit logs API
+  slug: freepik-audit-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-audit-logs-api-openapi.yml
+- filename: freepik-budgets-api-openapi.yml
+  format: yaml
+  label: Freepik Budgets API
+  slug: freepik-budgets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-budgets-api-openapi.yml
+- filename: freepik-groups-api-openapi.yml
+  format: yaml
+  label: Freepik Groups API
+  slug: freepik-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-groups-api-openapi.yml
+- filename: freepik-members-api-openapi.yml
+  format: yaml
+  label: Freepik Members API
+  slug: freepik-members-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-members-api-openapi.yml
+- filename: freepik-permissions-api-openapi.yml
+  format: yaml
+  label: Freepik Permissions API
+  slug: freepik-permissions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-permissions-api-openapi.yml
+- filename: freepik-stock-audio-api-openapi.yml
+  format: yaml
+  label: Freepik Stock audio API
+  slug: freepik-stock-audio-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-stock-audio-api-openapi.yml
+- filename: freepik-video-depth-api-openapi.yml
+  format: yaml
+  label: Freepik Video Depth API
+  slug: freepik-video-depth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-video-depth-api-openapi.yml
+- filename: freepik-analytics-api-openapi.yml
+  format: yaml
+  label: Freepik Analytics API
+  slug: freepik-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-analytics-api-openapi.yml
+- filename: freepik-icons-api-openapi.yml
+  format: yaml
+  label: Freepik Icons API
+  slug: freepik-icons-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-icons-api-openapi.yml
+- filename: freepik-resources-api-openapi.yml
+  format: yaml
+  label: Freepik Resources API
+  slug: freepik-resources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-resources-api-openapi.yml
+- filename: freepik-videos-api-openapi.yml
+  format: yaml
+  label: Freepik Videos API
+  slug: freepik-videos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-videos-api-openapi.yml
 description: ''
 domains:
 - caa:
-  - 0 issue "pki.goog"
-  - 0 issue "letsencrypt.org"
-  - 0 issuewild "digicert.com"
+  - 0 issue "sectigo.com"
   - 0 issuewild "letsencrypt.org"
   - 0 issuewild "pki.goog"
-  - 0 issue "sectigo.com"
+  - 0 issuewild "sectigo.com"
+  - 0 issuewild "digicert.com"
+  - 0 issue "digicert.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: freepik.com
   spf: true
 - caa:
+  - 0 issuewild "certainly.com"
+  - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog"
-  - 0 issuewild "letsencrypt.org"
+  - 0 issue "certainly.com"
   - 0 issue "sectigo.com"
   - 0 issuewild "pki.goog"
-  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: magnific.com
   spf: true
 hosts:
-- cert_expires: Sep  2 01:22:02 2026 GMT
+- cert_expires: Jan 12 00:48:15 2027 GMT
   host: www.freepik.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 23 16:55:11 2026 GMT
+- cert_expires: Mar  4 05:09:24 2027 GMT
   host: docs.freepik.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 11 17:35:09 2026 GMT
+- cert_expires: Jan 21 06:17:26 2027 GMT
   host: api.magnific.com
   hsts: null
   https: true
@@ -475,8 +530,8 @@ slug: freepik-domain-security
 source_filename: freepik-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.freepik.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  2 01:22:02 2026 GMT\n  hsts: null\n- host: docs.freepik.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 23 16:55:11 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.magnific.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 11 17:35:09 2026 GMT\n  hsts: null\ndomains:\n- domain: freepik.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: magnific.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"sectigo.com\"\n  - 0 issuewild \"pki.goog\"\n  - 0 issue \"letsencrypt.org\"\
-  \n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.freepik.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 00:48:15 2027 GMT\n  hsts: null\n- host: docs.freepik.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 05:09:24 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.magnific.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 06:17:26 2027 GMT\n  hsts: null\ndomains:\n- domain: freepik.com\n  dnssec: false\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: magnific.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"certainly.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue\
+  \ \"pki.goog\"\n  - 0 issue \"certainly.com\"\n  - 0 issue \"sectigo.com\"\n  - 0 issuewild \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/freepik/security/freepik-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

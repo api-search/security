@@ -64,6 +64,6 @@ tags:
 - Company
 - Directory
 - Canada
-- SocialGood
+- Social Good
 - Open Data
 ---

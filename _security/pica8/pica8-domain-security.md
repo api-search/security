@@ -124,7 +124,7 @@ tags:
 - Software Defined Networking
 - Network Automation
 - Network Operating System
-- white-box-switching
+- White Box Switching
 - Network Management
 - Campus Networking
 - Data Center Networking

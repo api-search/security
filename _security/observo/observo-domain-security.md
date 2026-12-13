@@ -1,16 +1,25 @@
 ---
 description: ''
 domains:
-- caa: []
-  dmarc: false
+- caa:
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
+  - 0 issuewild "sectigo.com"
+  - 0 issuewild "ssl.com"
+  - 0 iodef "mailto:it@sentinelone.com"
+  - 0 issue "amazon.com"
+  - 0 issue "cloudflare.com"
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
-  domain: observo.ai
+  domain: sentinelone.com
   spf: true
 hosts:
-- cert_expires: Oct 15 07:47:11 2026 GMT
-  host: observo.ai
-  hsts: true
-  hsts_max_age: 31536000
+- cert_expires: Jan 31 13:18:14 2027 GMT
+  host: www.sentinelone.com
+  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 1
@@ -19,16 +28,16 @@ layout: security
 method: probed
 name: Observo Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Observo, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Observo, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Observo
 provider_slug: observo
 slug: observo-domain-security
 source_filename: observo-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: observo.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 15 07:47:11 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: observo.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sentinelone.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 13:18:14 2027 GMT\n  hsts: null\ndomains:\n- domain: sentinelone.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 issuewild \"ssl.com\"\n  - 0 iodef \"mailto:it@sentinelone.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"cloudflare.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/observo/security/observo-domain-security.yml
-summary_line: TLSv1.3 · HSTS
+summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Data Pipeline

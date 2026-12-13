@@ -94,6 +94,12 @@ api_specs:
   slug: microsoft-azure-maps-operations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-operations-api-openapi.yml
+- filename: microsoft-azure-maps-geocoding-api-openapi.yml
+  format: yaml
+  label: Azure Maps Geocoding API
+  slug: microsoft-azure-maps-geocoding-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-maps/openapi/microsoft-azure-maps-geocoding-api-openapi.yml
 auth_types:
 - apiKey
 - oauth2

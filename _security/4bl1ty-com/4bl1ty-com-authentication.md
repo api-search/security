@@ -36,7 +36,7 @@ summary_line: 2 schemes
 tags:
 - Marketplace
 - Artificial Intelligence
-- Human-in-the-Loop
+- Human-in-the-loop
 - Task Automation
 - France
 ---

@@ -66,12 +66,6 @@ api_specs:
   slug: appdynamics-events-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/appdynamics/openapi/appdynamics-events-api-openapi.yml
-- filename: appdynamics-health-rules-api-openapi.yml
-  format: yaml
-  label: AppDynamics Health Rules API
-  slug: appdynamics-health-rules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/appdynamics/openapi/appdynamics-health-rules-api-openapi.yml
 - filename: appdynamics-health-rules-export-import-api-openapi.yml
   format: yaml
   label: AppDynamics Health Rules Export/Import API
@@ -150,6 +144,12 @@ api_specs:
   slug: appdynamics-transaction-detection-export-import-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/appdynamics/openapi/appdynamics-transaction-detection-export-import-api-openapi.yml
+- filename: appdynamics-health-rules-api-openapi.yml
+  format: yaml
+  label: AppDynamics Health Rules API
+  slug: appdynamics-health-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appdynamics/openapi/appdynamics-health-rules-api-openapi.yml
 description: ''
 domains:
 - caa:
@@ -158,48 +158,39 @@ domains:
   - 0 issue "digicert.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: appdynamics.com
   spf: true
-- caa:
-  - 0 issue "letsencrypt.org"
-  - 0 issue "amazon.com"
-  - 128 issuewild "ssl.com"
-  - 0 issue "pki.goog"
-  - 0 issue "digicert.com"
-  - 128 iodef "mailto:infosec@cisco.com"
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: cisco.com
-  spf: true
 hosts:
+- cert_expires: Jun  2 23:59:59 2027 GMT
+  host: appdynamics.com
+  hsts: true
+  hsts_max_age: 31557600
+  https: true
+  tls_version: TLSv1.2
 - host: docs.appdynamics.com
   hsts: null
   https: true
-  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)'
-- cert_expires: Feb 20 00:05:07 2027 GMT
-  host: developer.cisco.com
-  hsts: true
-  hsts_max_age: 15552000
-  https: true
-  tls_version: TLSv1.3
+  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)'
 hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: AppDynamics Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for AppDynamics, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for AppDynamics, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: AppDynamics
 provider_slug: appdynamics
 slug: appdynamics-domain-security
 source_filename: appdynamics-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: docs.appdynamics.com\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get\n    local issuer certificate (_ssl.c:1082)'\n  hsts: null\n- host: developer.cisco.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 00:05:07 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: appdynamics.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 iodef \"mailto:security@appdynamics.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: cisco.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  - 128 issuewild \"ssl.com\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"digicert.com\"\n  - 128 iodef \"mailto:infosec@cisco.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: appdynamics.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jun  2 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: docs.appdynamics.com\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get\n    local issuer certificate (_ssl.c:1147)'\n  hsts: null\ndomains:\n- domain: appdynamics.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 iodef \"mailto:security@appdynamics.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/appdynamics/security/appdynamics-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.2 · HSTS · DMARC
 tags:
 - APM
 - Application Performance Monitoring

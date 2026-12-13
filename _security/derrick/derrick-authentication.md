@@ -55,15 +55,15 @@ tags:
 - Data Enrichment
 - Email Finder
 - Phone Finder
-- company-firmographics
+- Company Firmographics
 - Lead Generation
 - Sales Intelligence
 - CRM Enrichment
 - Tech Stack Detection
 - Email Verification
-- siret-siren-france
+- Siret Siren France
 - MCP Server
-- Llms.txt
+- llms.txt
 - Google Sheets
 - GTM-Tools
 ---

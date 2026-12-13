@@ -33,6 +33,6 @@ tags:
 - Company
 - Health
 - Wellness
-- DigitalCatalogue
+- Digital Catalogue
 - French
 ---

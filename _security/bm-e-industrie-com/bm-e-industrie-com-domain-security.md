@@ -1,0 +1,86 @@
+---
+api_specs:
+- filename: bm-e-industrie-com-alerts-api-openapi.yml
+  format: yaml
+  label: BM Industrie Alerts API
+  slug: bm-e-industrie-com-alerts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bm-e-industrie-com/openapi/bm-e-industrie-com-alerts-api-openapi.yml
+- filename: bm-e-industrie-com-app-api-openapi.yml
+  format: yaml
+  label: BM Industrie App API
+  slug: bm-e-industrie-com-app-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bm-e-industrie-com/openapi/bm-e-industrie-com-app-api-openapi.yml
+- filename: bm-e-industrie-com-app-sign-in-api-openapi.yml
+  format: yaml
+  label: BM Industrie App sign-in API
+  slug: bm-e-industrie-com-app-sign-in-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bm-e-industrie-com/openapi/bm-e-industrie-com-app-sign-in-api-openapi.yml
+- filename: bm-e-industrie-com-devices-api-openapi.yml
+  format: yaml
+  label: BM Industrie Devices API
+  slug: bm-e-industrie-com-devices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bm-e-industrie-com/openapi/bm-e-industrie-com-devices-api-openapi.yml
+- filename: bm-e-industrie-com-positions-api-openapi.yml
+  format: yaml
+  label: BM Industrie Positions API
+  slug: bm-e-industrie-com-positions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bm-e-industrie-com/openapi/bm-e-industrie-com-positions-api-openapi.yml
+- filename: bm-e-industrie-com-tracker-api-openapi.yml
+  format: yaml
+  label: BM Industrie Tracker API
+  slug: bm-e-industrie-com-tracker-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bm-e-industrie-com/openapi/bm-e-industrie-com-tracker-api-openapi.yml
+- filename: bm-e-industrie-com-zones-api-openapi.yml
+  format: yaml
+  label: BM Industrie Zones API
+  slug: bm-e-industrie-com-zones-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bm-e-industrie-com/openapi/bm-e-industrie-com-zones-api-openapi.yml
+description: ''
+domains:
+- caa: []
+  dmarc: true
+  dmarc_policy: quarantine
+  dnssec: false
+  domain: bm-e-industrie.com
+  spf: true
+hosts:
+- cert_expires: Feb 10 22:12:01 2027 GMT
+  host: bm-e-industrie.com
+  hsts: false
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 1
+kind: domain-security
+layout: security
+method: probed
+name: BM Industrie Domain Security
+name_suffix: Domain Security
+overview: 'Domain security posture for BM Industrie, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+provider_name: BM Industrie
+provider_slug: bm-e-industrie-com
+slug: bm-e-industrie-com-domain-security
+source_filename: bm-e-industrie-com-domain-security.yml
+source_heading: Domain Security
+source_url: ''
+source_yaml: "generated: '2026-11-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bm-e-industrie.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 22:12:01 2027 GMT\n  hsts: false\ndomains:\n- domain: bm-e-industrie.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml_url: https://artifacts.apis.io/bm-e-industrie-com/security/bm-e-industrie-com-domain-security.yml
+summary_line: TLSv1.3 · DMARC
+tags:
+- Company
+- Payments
+- Mobile Money
+- Geocoding
+- Maps
+- Identity Verification
+- KYC
+- Fleet Tracking
+- Africa
+- Cameroon
+---

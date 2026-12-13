@@ -108,16 +108,55 @@ api_specs:
   slug: port-io-webhook-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/port-io/openapi/port-io-webhook-api-openapi.yml
+- filename: port-io-billing-api-openapi.yml
+  format: yaml
+  label: Port Billing API
+  slug: port-io-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/port-io/openapi/port-io-billing-api-openapi.yml
+- filename: port-io-catalog-auto-discovery-api-openapi.yml
+  format: yaml
+  label: Port Catalog auto discovery API
+  slug: port-io-catalog-auto-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/port-io/openapi/port-io-catalog-auto-discovery-api-openapi.yml
+- filename: port-io-llm-management-api-openapi.yml
+  format: yaml
+  label: Port LLM management API
+  slug: port-io-llm-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/port-io/openapi/port-io-llm-management-api-openapi.yml
+- filename: port-io-mcp-connectors-api-openapi.yml
+  format: yaml
+  label: Port MCP Connectors API
+  slug: port-io-mcp-connectors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/port-io/openapi/port-io-mcp-connectors-api-openapi.yml
+- filename: port-io-plugin-api-openapi.yml
+  format: yaml
+  label: Port Plugin API
+  slug: port-io-plugin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/port-io/openapi/port-io-plugin-api-openapi.yml
+- filename: port-io-workflows-api-openapi.yml
+  format: yaml
+  label: Port Workflows API
+  slug: port-io-workflows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/port-io/openapi/port-io-workflows-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: port.io
   spf: true
 hosts:
-- cert_expires: Sep 19 15:41:46 2026 GMT
+- cert_expires: Jan 15 16:52:43 2027 GMT
   host: www.port.io
   hsts: true
   hsts_max_age: 31536000
@@ -146,7 +185,7 @@ slug: port-io-domain-security
 source_filename: port-io-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.port.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 19 15:41:46 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.port.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 23:59:59 2026 GMT\n  hsts: false\n- host: api.port.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: port.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.port.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 16:52:43 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.port.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 23:59:59 2026 GMT\n  hsts: false\n- host: api.port.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: port.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/port-io/security/port-io-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

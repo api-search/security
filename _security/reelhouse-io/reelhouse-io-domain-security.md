@@ -34,9 +34,8 @@ source_yaml: "generated: '2026-11-22'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/reelhouse-io/security/reelhouse-io-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- RealEstate
-- VideoMarketing
-- SaaS
-- FreeTool
+- Real Estate
+- Video Marketing
+- Software-as-a-Service
 - Intuzu
 ---

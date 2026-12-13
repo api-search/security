@@ -40,7 +40,7 @@ tags:
 - Composers
 - Music Rights
 - Copyright
-- PRO
+- Pro
 - Collection Societies
 - Music Metadata
 - Catalog Management

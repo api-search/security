@@ -356,8 +356,7 @@ source_yaml_url: https://artifacts.apis.io/trustfabric-ai/authentication/trustfa
 summary_line: 2 schemes
 tags:
 - Payments
-- FinTech
-- API
+- Fintech
 - Platform
-- AgenticEconomy
+- Agentic Economy
 ---

@@ -72,27 +72,36 @@ api_specs:
   slug: decentro-payments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/decentro/openapi/decentro-payments-api-openapi.yml
+- filename: decentro-collections-api-openapi.yml
+  format: yaml
+  label: Decentro Collections API
+  slug: decentro-collections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/decentro/openapi/decentro-collections-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: quarantine
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: decentro.tech
   spf: true
 hosts:
-- cert_expires: Nov 10 23:59:59 2026 GMT
+- cert_expires: May  8 23:59:59 2027 GMT
   host: decentro.tech
-  hsts: true
-  hsts_max_age: 31556926
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Oct  9 01:20:13 2026 GMT
-  host: docs.decentro.tech
-  hsts: null
+  hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov 10 23:59:59 2026 GMT
+- cert_expires: Feb  4 09:24:54 2027 GMT
+  host: docs.decentro.tech
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: May 20 23:59:59 2027 GMT
   host: in.decentro.tech
   hsts: null
   https: true
@@ -103,16 +112,16 @@ layout: security
 method: probed
 name: Decentro Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Decentro, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Decentro, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Decentro
 provider_slug: decentro
 slug: decentro-domain-security
 source_filename: decentro-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: decentro.tech\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 10 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31556926\n- host: docs.decentro.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 01:20:13 2026 GMT\n  hsts: null\n- host: in.decentro.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 10 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: decentro.tech\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: decentro.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May  8 23:59:59 2027 GMT\n  hsts: false\n- host: docs.decentro.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 09:24:54 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: in.decentro.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 20 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: decentro.tech\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/decentro/security/decentro-domain-security.yml
-summary_line: TLSv1.2 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Banking
 - Banking as a Service

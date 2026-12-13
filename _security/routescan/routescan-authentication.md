@@ -2,6 +2,43 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: routescan-avm-api-openapi.yml
+  format: yaml
+  label: Routescan AVM API
+  slug: routescan-avm-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/routescan/openapi/routescan-avm-api-openapi.yml
+- filename: routescan-etherscan-api-openapi.yml
+  format: yaml
+  label: Routescan Etherscan API
+  slug: routescan-etherscan-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/routescan/openapi/routescan-etherscan-api-openapi.yml
+- filename: routescan-evm-api-openapi.yml
+  format: yaml
+  label: Routescan EVM API
+  slug: routescan-evm-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/routescan/openapi/routescan-evm-api-openapi.yml
+- filename: routescan-misc-api-openapi.yml
+  format: yaml
+  label: Routescan Misc API
+  slug: routescan-misc-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/routescan/openapi/routescan-misc-api-openapi.yml
+- filename: routescan-pvm-api-openapi.yml
+  format: yaml
+  label: Routescan PVM API
+  slug: routescan-pvm-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/routescan/openapi/routescan-pvm-api-openapi.yml
+- filename: routescan-staking-api-openapi.yml
+  format: yaml
+  label: Routescan Staking API
+  slug: routescan-staking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/routescan/openapi/routescan-staking-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

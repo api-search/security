@@ -31,8 +31,8 @@ source_yaml_url: https://artifacts.apis.io/gustoqr-com/authentication/gustoqr-co
 summary_line: http · 1 scheme
 tags:
 - QR
-- DigitalMenu
-- RestaurantTech
+- Digital Menu
+- Restaurant Tech
 - Artificial Intelligence
 - Multilingual
 ---

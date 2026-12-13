@@ -45,7 +45,7 @@ source_yaml_url: https://artifacts.apis.io/heretto/security/heretto-domain-secur
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
-- ContentOps
+- Content Ops
 - Documentation
 - Artificial Intelligence
 - Collaboration

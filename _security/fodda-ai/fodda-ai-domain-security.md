@@ -36,18 +36,6 @@ api_specs:
   slug: fodda-ai-copilot-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-copilot-api-openapi.yml
-- filename: fodda-ai-graph-slice-api-openapi.yml
-  format: yaml
-  label: Fodda (PSFK) Graph Slice API
-  slug: fodda-ai-graph-slice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-graph-slice-api-openapi.yml
-- filename: fodda-ai-graphs-api-openapi.yml
-  format: yaml
-  label: Fodda (PSFK) Graphs API
-  slug: fodda-ai-graphs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-graphs-api-openapi.yml
 - filename: fodda-ai-health-api-openapi.yml
   format: yaml
   label: Fodda (PSFK) Health API
@@ -108,28 +96,69 @@ api_specs:
   slug: fodda-ai-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-user-api-openapi.yml
+- filename: fodda-ai-human-agents-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Human Agents API
+  slug: fodda-ai-human-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-human-agents-api-openapi.yml
+- filename: fodda-ai-catalog-okf-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Catalog.okf API
+  slug: fodda-ai-catalog-okf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-catalog-okf-api-openapi.yml
+- filename: fodda-ai-experts-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Experts API
+  slug: fodda-ai-experts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-experts-api-openapi.yml
+- filename: fodda-ai-intelligence-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Intelligence API
+  slug: fodda-ai-intelligence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-intelligence-api-openapi.yml
+- filename: fodda-ai-graph-slice-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Graph Slice API
+  slug: fodda-ai-graph-slice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-graph-slice-api-openapi.yml
+- filename: fodda-ai-graphs-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Graphs API
+  slug: fodda-ai-graphs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-graphs-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: fodda.ai
   spf: false
 hosts:
-- cert_expires: Nov 25 22:07:14 2026 GMT
+- cert_expires: Jan 22 13:04:13 2027 GMT
   host: fodda.ai
-  hsts: false
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov 12 02:15:45 2026 GMT
+- cert_expires: Feb 28 04:59:28 2027 GMT
   host: www.fodda.ai
-  hsts: false
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov  4 19:18:40 2026 GMT
-  host: api.fodda.ai
-  hsts: null
+- cert_expires: Feb 11 03:44:03 2027 GMT
+  host: mcp.fodda.ai
+  hsts: false
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -138,16 +167,16 @@ layout: security
 method: probed
 name: Fodda (PSFK) Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Fodda (PSFK), probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Fodda (PSFK), probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=quarantine).'
 provider_name: Fodda (PSFK)
 provider_slug: fodda-ai
 slug: fodda-ai-domain-security
 source_filename: fodda-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: fodda.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 25 22:07:14 2026 GMT\n  hsts: false\n- host: www.fodda.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 12 02:15:45 2026 GMT\n  hsts: false\n- host: api.fodda.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  4 19:18:40 2026 GMT\n  hsts: null\ndomains:\n- domain: fodda.ai\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: fodda.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 13:04:13 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.fodda.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 04:59:28 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: mcp.fodda.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 03:44:03 2027 GMT\n  hsts: false\ndomains:\n- domain: fodda.ai\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/fodda-ai/security/fodda-ai-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Market Intelligence
 - Trend Research

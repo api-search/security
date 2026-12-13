@@ -125,8 +125,8 @@ source_yaml_url: https://artifacts.apis.io/drillerdb-com/authentication/drillerd
 summary_line: apiKey/oauth2 · 2 schemes
 tags:
 - Water Well
-- DrillingSoftware
-- PumpService
+- Drilling Software
+- Pump Service
 - Project Management
 - Software-as-a-Service
 ---

@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: ownerrez-bookings-api-openapi.yml
-  format: yaml
-  label: OwnerRez Bookings API
-  slug: ownerrez-bookings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-bookings-api-openapi.yml
 - filename: ownerrez-deposits-api-openapi.yml
   format: yaml
   label: OwnerRez Deposits API
@@ -122,6 +116,48 @@ api_specs:
   slug: ownerrez-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-users-api-openapi.yml
+- filename: ownerrez-agreements-api-openapi.yml
+  format: yaml
+  label: OwnerRez Agreements API
+  slug: ownerrez-agreements-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-agreements-api-openapi.yml
+- filename: ownerrez-calendar-api-openapi.yml
+  format: yaml
+  label: OwnerRez Calendar API
+  slug: ownerrez-calendar-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-calendar-api-openapi.yml
+- filename: ownerrez-contacts-api-openapi.yml
+  format: yaml
+  label: OwnerRez Contacts API
+  slug: ownerrez-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-contacts-api-openapi.yml
+- filename: ownerrez-listingsites-api-openapi.yml
+  format: yaml
+  label: OwnerRez Listing Sites API
+  slug: ownerrez-listingsites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-listingsites-api-openapi.yml
+- filename: ownerrez-oauth-api-openapi.yml
+  format: yaml
+  label: OwnerRez OAuth API
+  slug: ownerrez-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-oauth-api-openapi.yml
+- filename: ownerrez-threads-api-openapi.yml
+  format: yaml
+  label: OwnerRez Threads API
+  slug: ownerrez-threads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-threads-api-openapi.yml
+- filename: ownerrez-bookings-api-openapi.yml
+  format: yaml
+  label: OwnerRez Bookings API
+  slug: ownerrez-bookings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-bookings-api-openapi.yml
 - filename: ownerrez-field-definitions-api-openapi.yml
   format: yaml
   label: OwnerRez Field Definitions API

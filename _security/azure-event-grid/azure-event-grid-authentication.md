@@ -135,6 +135,18 @@ api_specs:
   slug: azure-event-grid-topics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-event-grid/openapi/azure-event-grid-topics-api-openapi.yml
+- filename: azure-event-grid-namespace-topics-api-openapi.yml
+  format: yaml
+  label: Azure Event Grid Namespace Topics API
+  slug: azure-event-grid-namespace-topics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-event-grid/openapi/azure-event-grid-namespace-topics-api-openapi.yml
+- filename: azure-event-grid-publish-api-openapi.yml
+  format: yaml
+  label: Azure Event Grid Publish API
+  slug: azure-event-grid-publish-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-event-grid/openapi/azure-event-grid-publish-api-openapi.yml
 auth_types:
 - apiKey
 - oauth2

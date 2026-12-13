@@ -1,21 +1,48 @@
 ---
 api_specs:
+- filename: v2json-catalog-api-openapi.yml
+  format: yaml
+  label: V2JSON (SkyV2X) Catalog API
+  slug: v2json-catalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/v2json/openapi/v2json-catalog-api-openapi.yml
 - filename: v2json-decode-api-openapi.yml
   format: yaml
   label: V2JSON (SkyV2X) Decode API
   slug: v2json-decode-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/v2json/openapi/v2json-decode-api-openapi.yml
+- filename: v2json-encode-api-openapi.yml
+  format: yaml
+  label: V2JSON (SkyV2X) Encode API
+  slug: v2json-encode-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/v2json/openapi/v2json-encode-api-openapi.yml
+- filename: v2json-operations-api-openapi.yml
+  format: yaml
+  label: V2JSON (SkyV2X) Operations API
+  slug: v2json-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/v2json/openapi/v2json-operations-api-openapi.yml
+- filename: v2json-verify-api-openapi.yml
+  format: yaml
+  label: V2JSON (SkyV2X) Verify API
+  slug: v2json-verify-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/v2json/openapi/v2json-verify-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: skyv2x.com
   spf: true
 hosts:
-- cert_expires: Dec 20 20:56:41 2026 GMT
+- cert_expires: Feb 18 23:22:50 2027 GMT
   host: v2json.skyv2x.com
   hsts: true
   hsts_max_age: 31536000
@@ -34,7 +61,7 @@ slug: v2json-domain-security
 source_filename: v2json-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: v2json.skyv2x.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 20 20:56:41 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: skyv2x.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: v2json.skyv2x.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 23:22:50 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: skyv2x.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/v2json/security/v2json-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -43,4 +70,7 @@ tags:
 - ETSI
 - Codec
 - Free
+- Decoder
+- Encoder
+- REST API
 ---

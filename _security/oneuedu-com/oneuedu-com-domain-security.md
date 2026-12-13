@@ -33,6 +33,6 @@ tags:
 - Education
 - Immigration
 - Australia
-- StudentVisa
+- Student Visa
 - Technology
 ---

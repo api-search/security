@@ -2,9 +2,15 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
+- filename: zerobounce-openapi.yml
+  format: yaml
+  label: ZeroBounce Email Validation API
+  slug: email-validation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zerobounce/openapi/zerobounce-openapi.yml
 - filename: zerobounce-validation-api-openapi.yml
   format: yaml
-  label: ZeroBounce Validation API
+  label: ZeroBounce Validate Email Plugin API (legacy)
   slug: zerobounce-validation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zerobounce/openapi/zerobounce-validation-api-openapi.yml

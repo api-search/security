@@ -25,7 +25,7 @@ source_yaml_url: https://artifacts.apis.io/autogenai/security/autogenai-trust-ce
 summary_line: SOC 2, ISO 27001, ISO 27017, ISO 27018, FedRAMP, GDPR, FIPS 140
 tags:
 - Artificial Intelligence
-- ProposalWriting
+- Proposal Writing
 - Enterprise
 - Government
 - Software-as-a-Service

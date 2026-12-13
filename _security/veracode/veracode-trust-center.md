@@ -66,12 +66,6 @@ api_specs:
   slug: veracode-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/veracode/openapi/veracode-users-api-openapi.yml
-- filename: veracode-api-credentials-api-openapi.yml
-  format: yaml
-  label: Veracode API Credentials API
-  slug: veracode-api-credentials-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/veracode/openapi/veracode-api-credentials-api-openapi.yml
 certification_count: 3
 certifications:
 - SOC 2

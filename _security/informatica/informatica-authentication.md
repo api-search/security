@@ -39,6 +39,36 @@ api_specs:
   slug: informatica-schedules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/informatica/openapi/informatica-schedules-api-openapi.yml
+- filename: informatica-job-api-openapi.yml
+  format: yaml
+  label: Informatica Job API
+  slug: informatica-job-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/informatica/openapi/informatica-job-api-openapi.yml
+- filename: informatica-profile-api-openapi.yml
+  format: yaml
+  label: Informatica Profile API
+  slug: informatica-profile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/informatica/openapi/informatica-profile-api-openapi.yml
+- filename: informatica-profile-results-api-openapi.yml
+  format: yaml
+  label: Informatica Profile Results API
+  slug: informatica-profile-results-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/informatica/openapi/informatica-profile-results-api-openapi.yml
+- filename: informatica-query-api-openapi.yml
+  format: yaml
+  label: Informatica Query API
+  slug: informatica-query-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/informatica/openapi/informatica-query-api-openapi.yml
+- filename: informatica-run-management-api-openapi.yml
+  format: yaml
+  label: Informatica Run Management API
+  slug: informatica-run-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/informatica/openapi/informatica-run-management-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

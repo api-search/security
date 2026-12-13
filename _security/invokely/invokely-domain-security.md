@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: invokely-openapi-generated.yml
-  format: yaml
-  label: Invokely API
-  slug: invokely-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/invokely/openapi/_ae-authored/invokely-openapi-generated.yml
 - filename: invokely-rank-api-openapi.yml
   format: yaml
   label: Invokely Rank API

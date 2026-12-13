@@ -42,7 +42,7 @@ summary_line: 1 scheme
 tags:
 - Nutrition
 - Food
-- food-composition
+- Food Composition
 - Nutrients
 - Data
 - Open Data

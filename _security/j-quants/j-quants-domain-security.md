@@ -58,23 +58,28 @@ description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: jpx-jquants.com
   spf: false
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: jquants.com
   spf: false
 hosts:
-- cert_expires: Nov 23 23:59:59 2026 GMT
+- cert_expires: May 26 02:58:16 2027 GMT
   host: jpx-jquants.com
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan 28 23:59:59 2027 GMT
+- cert_expires: Jun 16 00:45:02 2027 GMT
   host: api.jquants.com
   hsts: null
   https: true
@@ -85,19 +90,20 @@ layout: security
 method: probed
 name: J-Quants Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for J-Quants, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=none).'
+overview: 'Domain security posture for J-Quants, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=quarantine).'
 provider_name: J-Quants
 provider_slug: j-quants
 slug: j-quants-domain-security
 source_filename: j-quants-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: jpx-jquants.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 23 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.jquants.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: jpx-jquants.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: none\n- domain: jquants.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: jpx-jquants.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 26 02:58:16 2027 GMT\n  hsts: null\n- host: api.jquants.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 16 00:45:02 2027 GMT\n  hsts: null\ndomains:\n- domain: jpx-jquants.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: jquants.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/j-quants/security/j-quants-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Financial Data
 - Investment
 - Japan
 - Stock Market
+- Data Platform
 ---

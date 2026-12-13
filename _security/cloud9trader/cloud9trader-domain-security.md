@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: cloud9trader-openapi-generated.yml
-  format: yaml
-  label: Cloud9Trader API
-  slug: cloud9trader-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cloud9trader/openapi/_ae-authored/cloud9trader-openapi-generated.yml
 - filename: cloud9trader-cloud9trader-api-api-openapi.yml
   format: yaml
   label: Cloud9trader Cloud9trader API

@@ -26,7 +26,7 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: searched
-name: Hatchable Site Authentication
+name: IntentGuard Authentication
 name_suffix: Authentication
 oauth_flows: []
 overview: IntentGuard declares 1 security scheme(s) across its OpenAPI definitions.

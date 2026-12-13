@@ -210,6 +210,18 @@ api_specs:
   slug: altruist-user-profile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/altruist/openapi/altruist-user-profile-api-openapi.yml
+- filename: altruist-demo-pre-release-api-openapi.yml
+  format: yaml
+  label: Altruist Demo Pre-Release API
+  slug: altruist-demo-pre-release-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altruist/openapi/altruist-demo-pre-release-api-openapi.yml
+- filename: altruist-health-api-openapi.yml
+  format: yaml
+  label: Altruist Health API
+  slug: altruist-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altruist/openapi/altruist-health-api-openapi.yml
 certification_count: 1
 certifications:
 - SOC 2
@@ -225,7 +237,7 @@ slug: altruist-trust-center
 source_filename: altruist-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: searched\nprobe: true\nsource: https://trust.altruist.com/\nurl: https://trust.altruist.com/\ncertifications:\n- SOC 2\nevidence:\n- source: https://trust.altruist.com/\n  keywords:\n  - soc 2\n  - trust center\n  - compliance certification\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://trust.altruist.com/\nurl: https://trust.altruist.com/\ncertifications:\n- SOC 2\nevidence:\n- source: https://trust.altruist.com/\n  keywords:\n  - soc 2\n  - trust center\n  - compliance certification\n"
 source_yaml_url: https://artifacts.apis.io/altruist/security/altruist-trust-center.yml
 summary_line: SOC 2
 tags:

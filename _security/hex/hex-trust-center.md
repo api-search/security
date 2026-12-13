@@ -72,31 +72,32 @@ api_specs:
   slug: hex-suggestions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hex/openapi/hex-suggestions-api-openapi.yml
-certification_count: 8
+certification_count: 9
 certifications:
-- SOC 2 Type II
+- SOC 2
+- ISO 27001
+- ISO 27017
+- ISO 27018
+- PCI DSS
 - HIPAA
-- PCI
+- FedRAMP
 - GDPR
-- CCPA
-- EU-US Data Privacy Framework
-- Swiss-US Data Privacy Framework
-- UK-US Data Privacy Framework
+- CSA STAR
 description: ''
 kind: trust-center
 layout: security
 name: Hex Trust Center
 name_suffix: Trust Center
-overview: Hex maintains a public trust center documenting SOC 2 Type II, HIPAA, PCI, GDPR, CCPA, EU-US Data Privacy Framework, Swiss-US Data Privacy Framework, and UK-US Data Privacy Framework compliance.
+overview: Hex maintains a public trust center documenting SOC 2, ISO 27001, ISO 27017, ISO 27018, PCI DSS, HIPAA, FedRAMP, GDPR, and CSA STAR compliance.
 provider_name: Hex
 provider_slug: hex
 slug: hex-trust-center
 source_filename: hex-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: searched\nprobe: true\nsource: https://trust.hex.tech/\nurl: https://trust.hex.tech/\n# Verified against the live trust center badges (2026-07-19). Only currently-held\n# attestations are listed; ISO 27001 / ISO 27701 are shown as \"coming soon\" and\n# are therefore NOT recorded as held.\ncertifications:\n- SOC 2 Type II\n- HIPAA\n- PCI\n- GDPR\n- CCPA\n- EU-US Data Privacy Framework\n- Swiss-US Data Privacy Framework\n- UK-US Data Privacy Framework\ncoming_soon:\n- ISO 27001\n- ISO 27701\nevidence:\n- source: https://trust.hex.tech/\n  keywords:\n  - soc 2 type ii\n  - hipaa\n  - pci\n  - gdpr\n  - trust center\n"
+source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://trust.hex.tech/\nurl: https://trust.hex.tech/\ncertifications:\n- SOC 2\n- ISO 27001\n- ISO 27017\n- ISO 27018\n- PCI DSS\n- HIPAA\n- FedRAMP\n- GDPR\n- CSA STAR\nevidence:\n- source: https://trust.hex.tech/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - pci dss\n  - hipaa\n  - fedramp\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/hex/security/hex-trust-center.yml
-summary_line: SOC 2 Type II, HIPAA, PCI, GDPR, CCPA, EU-US Data Privacy Framework, Swiss-US Data Privacy Framework, UK-US Data Privacy Framework
+summary_line: SOC 2, ISO 27001, ISO 27017, ISO 27018, PCI DSS, HIPAA, FedRAMP, GDPR, CSA STAR
 tags:
 - Company
 - Analytics

@@ -29,7 +29,7 @@ source_yaml: "generated: '2026-10-13'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/espressif/authentication/espressif-authentication.yml
 summary_line: 1 scheme
 tags:
-- SoCs
+- SO CS
 - Modules
 - Development Kits
 - IoT

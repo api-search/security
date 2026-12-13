@@ -83,7 +83,7 @@ tags:
 - PLM
 - CAD
 - Manufacturing
-- SolidWorks
+- Solid Works
 - CATIA
 - ENOVIA
 - Engineering

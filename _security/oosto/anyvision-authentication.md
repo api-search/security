@@ -49,7 +49,7 @@ tags:
 - Acquired
 - Surveillance
 - Edge AI
-- watchlist-alerting
+- Watchlist Alerting
 - Visitor Management
 - Israel
 ---

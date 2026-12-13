@@ -57,7 +57,7 @@ tags:
 - Insurance Brokerage
 - Fintech
 - Employee Benefits
-- payroll-hr
+- Payroll HR
 - Reinsurance
 - Risk Management
 - Cybersecurity

@@ -123,8 +123,8 @@ source_yaml_url: https://artifacts.apis.io/tripgain-com/authentication/tripgain-
 summary_line: apiKey · 1 scheme
 tags:
 - Travel
-- AI
+- Artificial Intelligence
 - Corporate
-- ExpenseManagement
+- Expense Management
 - Software
 ---

@@ -90,6 +90,18 @@ api_specs:
   slug: deepl-voicetranslatejob-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deepl/openapi/deepl-voicetranslatejob-api-openapi.yml
+- filename: deepl-managestyleprofiles-api-openapi.yml
+  format: yaml
+  label: DeepL Manage Style Profiles API
+  slug: deepl-managestyleprofiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deepl/openapi/deepl-managestyleprofiles-api-openapi.yml
+- filename: deepl-exampledocuments-api-openapi.yml
+  format: yaml
+  label: DeepL Example Documents API
+  slug: deepl-exampledocuments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deepl/openapi/deepl-exampledocuments-api-openapi.yml
 certification_count: 4
 certifications:
 - SOC 2

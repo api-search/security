@@ -6,12 +6,6 @@ api_specs:
   slug: avalara-1099-forms-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-1099-forms-api-openapi.yml
-- filename: avalara-accounts-api-openapi.yml
-  format: yaml
-  label: Avalara Accounts API
-  slug: avalara-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-accounts-api-openapi.yml
 - filename: avalara-addresses-api-openapi.yml
   format: yaml
   label: Avalara Addresses API
@@ -30,12 +24,6 @@ api_specs:
   slug: avalara-attributes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-attributes-api-openapi.yml
-- filename: avalara-authentication-api-openapi.yml
-  format: yaml
-  label: Avalara Authentication API
-  slug: avalara-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-authentication-api-openapi.yml
 - filename: avalara-avafileforms-api-openapi.yml
   format: yaml
   label: Avalara AvaFileForms API
@@ -60,12 +48,6 @@ api_specs:
   slug: avalara-certexpressinvites-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-certexpressinvites-api-openapi.yml
-- filename: avalara-certificates-api-openapi.yml
-  format: yaml
-  label: Avalara Certificates API
-  slug: avalara-certificates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-certificates-api-openapi.yml
 - filename: avalara-classification-api-openapi.yml
   format: yaml
   label: Avalara Classification API
@@ -78,24 +60,6 @@ api_specs:
   slug: avalara-classification-requests-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-classification-requests-api-openapi.yml
-- filename: avalara-companies-api-openapi.yml
-  format: yaml
-  label: Avalara Companies API
-  slug: avalara-companies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-companies-api-openapi.yml
-- filename: avalara-contacts-api-openapi.yml
-  format: yaml
-  label: Avalara Contacts API
-  slug: avalara-contacts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-contacts-api-openapi.yml
-- filename: avalara-customers-api-openapi.yml
-  format: yaml
-  label: Avalara Customers API
-  slug: avalara-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-customers-api-openapi.yml
 - filename: avalara-customization-api-openapi.yml
   format: yaml
   label: Avalara Customization API
@@ -204,12 +168,6 @@ api_specs:
   slug: avalara-licenses-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-licenses-api-openapi.yml
-- filename: avalara-locations-api-openapi.yml
-  format: yaml
-  label: Avalara Locations API
-  slug: avalara-locations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-locations-api-openapi.yml
 - filename: avalara-lookup-api-openapi.yml
   format: yaml
   label: Avalara Lookup API
@@ -318,12 +276,6 @@ api_specs:
   slug: avalara-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-subscriptions-api-openapi.yml
-- filename: avalara-tax-calculation-api-openapi.yml
-  format: yaml
-  label: Avalara Tax Calculation API
-  slug: avalara-tax-calculation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-tax-calculation-api-openapi.yml
 - filename: avalara-tax-determination-api-openapi.yml
   format: yaml
   label: Avalara Tax Determination API
@@ -342,12 +294,6 @@ api_specs:
   slug: avalara-taxcontent-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-taxcontent-api-openapi.yml
-- filename: avalara-transactions-api-openapi.yml
-  format: yaml
-  label: Avalara Transactions API
-  slug: avalara-transactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-transactions-api-openapi.yml
 - filename: avalara-upcs-api-openapi.yml
   format: yaml
   label: Avalara Upcs API
@@ -390,12 +336,60 @@ api_specs:
   slug: avalara-shipping-verification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-shipping-verification-api-openapi.yml
+- filename: avalara-accounts-api-openapi.yml
+  format: yaml
+  label: Avalara Accounts API
+  slug: avalara-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-accounts-api-openapi.yml
+- filename: avalara-authentication-api-openapi.yml
+  format: yaml
+  label: Avalara Authentication API
+  slug: avalara-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-authentication-api-openapi.yml
+- filename: avalara-certificates-api-openapi.yml
+  format: yaml
+  label: Avalara Certificates API
+  slug: avalara-certificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-certificates-api-openapi.yml
+- filename: avalara-companies-api-openapi.yml
+  format: yaml
+  label: Avalara Companies API
+  slug: avalara-companies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-companies-api-openapi.yml
+- filename: avalara-contacts-api-openapi.yml
+  format: yaml
+  label: Avalara Contacts API
+  slug: avalara-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-contacts-api-openapi.yml
+- filename: avalara-customers-api-openapi.yml
+  format: yaml
+  label: Avalara Customers API
+  slug: avalara-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-customers-api-openapi.yml
 - filename: avalara-data-sources-api-openapi.yml
   format: yaml
   label: Avalara Data Sources API
   slug: avalara-data-sources-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-data-sources-api-openapi.yml
+- filename: avalara-locations-api-openapi.yml
+  format: yaml
+  label: Avalara Locations API
+  slug: avalara-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-locations-api-openapi.yml
+- filename: avalara-tax-calculation-api-openapi.yml
+  format: yaml
+  label: Avalara Tax Calculation API
+  slug: avalara-tax-calculation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-tax-calculation-api-openapi.yml
 - filename: avalara-tax-codes-api-openapi.yml
   format: yaml
   label: Avalara Tax Codes API
@@ -408,49 +402,74 @@ api_specs:
   slug: avalara-tax-rules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-tax-rules-api-openapi.yml
+- filename: avalara-transactions-api-openapi.yml
+  format: yaml
+  label: Avalara Transactions API
+  slug: avalara-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-transactions-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: avalara.com
   spf: true
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
+  dnssec: false
+  domain: avatax.com
+  spf: true
 hosts:
+- cert_expires: Jun 21 04:36:18 2027 GMT
+  host: www.avalara.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
 - cert_expires: Mar 11 23:59:59 2027 GMT
   host: developer.avalara.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 27 23:59:59 2026 GMT
-  host: api.avalara.com
+- cert_expires: Jan 30 23:59:59 2027 GMT
+  host: rest.avatax.com
   hsts: null
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Sep 30 23:59:59 2026 GMT
-  host: api.sbx.avalara.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.2
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Avalara Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Avalara, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Avalara, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Avalara
 provider_slug: avalara
 slug: avalara-domain-security
 source_filename: avalara-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.avalara.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 11 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.avalara.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 27 23:59:59 2026 GMT\n  hsts: null\n- host: api.sbx.avalara.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 30 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: avalara.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.avalara.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 21 04:36:18 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.avalara.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 11 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: rest.avatax.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: avalara.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: avatax.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/avalara/security/avalara-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Tax
 - Avalara
 - Accounting
+- Tax Compliance
+- Sales Tax
+- VAT
+- E-Invoicing
+- Accounting Software
+- Enterprise Software
+- Business Licensing
 ---

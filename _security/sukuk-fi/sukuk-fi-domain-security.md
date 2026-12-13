@@ -42,7 +42,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Finance
 - Blockchain
-- IslamicFinance
-- Telecom
-- CreditMarketplace
+- Islamic Finance
+- Telecommunications
+- Credit Marketplace
 ---

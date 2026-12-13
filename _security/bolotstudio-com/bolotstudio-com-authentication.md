@@ -63,7 +63,7 @@ source_yaml_url: https://artifacts.apis.io/bolotstudio-com/authentication/bolots
 summary_line: http · 1 scheme
 tags:
 - Print Shop
-- CustomPrints
+- Custom Prints
 - E-Commerce
 - Photography
 - Aluminium

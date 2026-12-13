@@ -56,7 +56,7 @@ source_yaml_url: https://artifacts.apis.io/doppler/security/doppler-domain-secur
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Secrets Management
-- SecretOps
+- Secret Ops
 - DevOps
 - Configuration Management
 - Security

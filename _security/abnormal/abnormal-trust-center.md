@@ -143,5 +143,10 @@ tags:
 - SOAR
 - Identity
 - Compliance
+- Account Takeover
+- Behavioral AI
+- SaaS Security
+- Phishing
+- BEC
 trust_url: https://security.abnormal.ai/
 ---

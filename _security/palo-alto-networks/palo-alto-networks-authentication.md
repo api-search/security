@@ -5,68 +5,14 @@ api_key_in:
 api_specs:
 - filename: palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
   format: yaml
-  label: Palo Alto Networks AddressGroups API
-  slug: palo-alto-networks-addressgroups-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/palo-alto-networks/asyncapi/palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-- filename: palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-  format: yaml
-  label: Palo Alto Networks CloudAccounts API
-  slug: palo-alto-networks-cloudaccounts-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/palo-alto-networks/asyncapi/palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-- filename: palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-  format: yaml
-  label: Palo Alto Networks DataAssets API
-  slug: palo-alto-networks-dataassets-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/palo-alto-networks/asyncapi/palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-- filename: palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-  format: yaml
-  label: Palo Alto Networks DataPatterns API
-  slug: palo-alto-networks-datapatterns-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/palo-alto-networks/asyncapi/palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-- filename: palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-  format: yaml
   label: Palo Alto Networks IKEGateways API
   slug: palo-alto-networks-ikegateways-api
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/palo-alto-networks/asyncapi/palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
 - filename: palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
   format: yaml
-  label: Palo Alto Networks IPRanges API
-  slug: palo-alto-networks-ipranges-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/palo-alto-networks/asyncapi/palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-- filename: palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-  format: yaml
   label: Palo Alto Networks IPSecTunnels API
   slug: palo-alto-networks-ipsectunnels-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/palo-alto-networks/asyncapi/palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-- filename: palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-  format: yaml
-  label: Palo Alto Networks NATRules API
-  slug: palo-alto-networks-natrules-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/palo-alto-networks/asyncapi/palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-- filename: palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-  format: yaml
-  label: Palo Alto Networks NotificationProfiles API
-  slug: palo-alto-networks-notificationprofiles-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/palo-alto-networks/asyncapi/palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-- filename: palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-  format: yaml
-  label: Palo Alto Networks QoSRules API
-  slug: palo-alto-networks-qosrules-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/palo-alto-networks/asyncapi/palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-- filename: palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
-  format: yaml
-  label: Palo Alto Networks ReleaseNotes API
-  slug: palo-alto-networks-releasenotes-api
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/palo-alto-networks/asyncapi/palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
 - filename: palo-alto-prisma-cloud-webhooks-asyncapi-original.yml
@@ -123,12 +69,6 @@ api_specs:
   slug: palo-alto-networks-added-and-cleared-mappings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-added-and-cleared-mappings-api-openapi.yml
-- filename: palo-alto-networks-addresses-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Addresses API
-  slug: palo-alto-networks-addresses-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-addresses-api-openapi.yml
 - filename: palo-alto-networks-alerts-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Alerts API
@@ -141,96 +81,24 @@ api_specs:
   slug: palo-alto-networks-api-stats-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-api-stats-api-openapi.yml
-- filename: palo-alto-networks-applications-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Applications API
-  slug: palo-alto-networks-applications-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-applications-api-openapi.yml
-- filename: palo-alto-networks-apps-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Apps API
-  slug: palo-alto-networks-apps-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-apps-api-openapi.yml
-- filename: palo-alto-networks-assets-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Assets API
-  slug: palo-alto-networks-assets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-assets-api-openapi.yml
-- filename: palo-alto-networks-catalog-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Catalog API
-  slug: palo-alto-networks-catalog-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-catalog-api-openapi.yml
 - filename: palo-alto-networks-configured-ue-mappings-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Configured UE Mappings API
   slug: palo-alto-networks-configured-ue-mappings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-configured-ue-mappings-api-openapi.yml
-- filename: palo-alto-networks-containers-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Containers API
-  slug: palo-alto-networks-containers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-containers-api-openapi.yml
-- filename: palo-alto-networks-defenders-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Defenders API
-  slug: palo-alto-networks-defenders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-defenders-api-openapi.yml
-- filename: palo-alto-networks-devices-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Devices API
-  slug: palo-alto-networks-devices-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-devices-api-openapi.yml
-- filename: palo-alto-networks-directory-sync-service-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Directory Sync Service API
-  slug: palo-alto-networks-directory-sync-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-directory-sync-service-api-openapi.yml
-- filename: palo-alto-networks-errors-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Errors API
-  slug: palo-alto-networks-errors-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-errors-api-openapi.yml
-- filename: palo-alto-networks-hosts-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Hosts API
-  slug: palo-alto-networks-hosts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-hosts-api-openapi.yml
 - filename: palo-alto-networks-idp-api-openapi.yml
   format: yaml
   label: Palo Alto Networks IDP API
   slug: palo-alto-networks-idp-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-idp-api-openapi.yml
-- filename: palo-alto-networks-images-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Images API
-  slug: palo-alto-networks-images-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-images-api-openapi.yml
 - filename: palo-alto-networks-incidents-by-severity-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Incidents by Severity API
   slug: palo-alto-networks-incidents-by-severity-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-incidents-by-severity-api-openapi.yml
-- filename: palo-alto-networks-integrations-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Integrations API
-  slug: palo-alto-networks-integrations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-integrations-api-openapi.yml
 - filename: palo-alto-networks-interconnect-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Interconnect API
@@ -243,42 +111,18 @@ api_specs:
   slug: palo-alto-networks-ip-pool-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-ip-pool-api-openapi.yml
-- filename: palo-alto-networks-jobs-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Jobs API
-  slug: palo-alto-networks-jobs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-jobs-api-openapi.yml
 - filename: palo-alto-networks-licenses-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Licenses API
   slug: palo-alto-networks-licenses-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-licenses-api-openapi.yml
-- filename: palo-alto-networks-locations-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Locations API
-  slug: palo-alto-networks-locations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-locations-api-openapi.yml
-- filename: palo-alto-networks-log-forwarding-profiles-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Log Forwarding Profiles API
-  slug: palo-alto-networks-log-forwarding-profiles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-log-forwarding-profiles-api-openapi.yml
 - filename: palo-alto-networks-mappings-region-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Mappings Region API
   slug: palo-alto-networks-mappings-region-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-mappings-region-api-openapi.yml
-- filename: palo-alto-networks-mobileagent-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Mobile Agent API
-  slug: palo-alto-networks-mobileagent-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-mobileagent-api-openapi.yml
 - filename: palo-alto-networks-mssp-account-management-api-openapi.yml
   format: yaml
   label: Palo Alto Networks MSSP Account Management API
@@ -315,12 +159,6 @@ api_specs:
   slug: palo-alto-networks-physical-connection-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-physical-connection-api-openapi.yml
-- filename: palo-alto-networks-policies-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Policies API
-  slug: palo-alto-networks-policies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-policies-api-openapi.yml
 - filename: palo-alto-networks-policy-group-lifecycle-endpoints-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Policy Group Lifecycle Endpoints API
@@ -333,12 +171,6 @@ api_specs:
   slug: palo-alto-networks-policy-group-to-tenant-group-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-policy-group-to-tenant-group-management-api-openapi.yml
-- filename: palo-alto-networks-profiles-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Profiles API
-  slug: palo-alto-networks-profiles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-profiles-api-openapi.yml
 - filename: palo-alto-networks-proxy-endpoint-provider-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Proxy Endpoint Provider API
@@ -351,36 +183,6 @@ api_specs:
   slug: palo-alto-networks-registered-ue-mappings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-registered-ue-mappings-api-openapi.yml
-- filename: palo-alto-networks-registry-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Registry API
-  slug: palo-alto-networks-registry-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-registry-api-openapi.yml
-- filename: palo-alto-networks-remote-networks-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Remote Networks API
-  slug: palo-alto-networks-remote-networks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-remote-networks-api-openapi.yml
-- filename: palo-alto-networks-report-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Report API
-  slug: palo-alto-networks-report-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-report-api-openapi.yml
-- filename: palo-alto-networks-reports-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Reports API
-  slug: palo-alto-networks-reports-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-reports-api-openapi.yml
-- filename: palo-alto-networks-repositories-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Repositories API
-  slug: palo-alto-networks-repositories-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-repositories-api-openapi.yml
 - filename: palo-alto-networks-roles-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Roles API
@@ -393,60 +195,12 @@ api_specs:
   slug: palo-alto-networks-saas-instance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-saas-instance-api-openapi.yml
-- filename: palo-alto-networks-scan-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Scan API
-  slug: palo-alto-networks-scan-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-scan-api-openapi.yml
-- filename: palo-alto-networks-scans-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Scans API
-  slug: palo-alto-networks-scans-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-scans-api-openapi.yml
-- filename: palo-alto-networks-search-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Search API
-  slug: palo-alto-networks-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-search-api-openapi.yml
-- filename: palo-alto-networks-services-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Services API
-  slug: palo-alto-networks-services-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-services-api-openapi.yml
-- filename: palo-alto-networks-settings-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Settings API
-  slug: palo-alto-networks-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-settings-api-openapi.yml
-- filename: palo-alto-networks-sites-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Sites API
-  slug: palo-alto-networks-sites-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-sites-api-openapi.yml
 - filename: palo-alto-networks-stack-details-endpoint-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Stack Details Endpoint API
   slug: palo-alto-networks-stack-details-endpoint-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-stack-details-endpoint-api-openapi.yml
-- filename: palo-alto-networks-stats-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Stats API
-  slug: palo-alto-networks-stats-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-stats-api-openapi.yml
-- filename: palo-alto-networks-suppressions-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Suppressions API
-  slug: palo-alto-networks-suppressions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-suppressions-api-openapi.yml
 - filename: palo-alto-networks-tenant-group-lifecycle-endpoints-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Tenant Group Lifecycle Endpoints API
@@ -513,12 +267,6 @@ api_specs:
   slug: palo-alto-networks-user-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-user-management-api-openapi.yml
-- filename: palo-alto-networks-users-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Users API
-  slug: palo-alto-networks-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-users-api-openapi.yml
 - filename: palo-alto-networks-vlan-attachment-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Vlan Attachment API
@@ -669,12 +417,6 @@ api_specs:
   slug: palo-alto-networks-application-filters-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-application-filters-api-openapi.yml
-- filename: palo-alto-networks-application-groups-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Application Groups API
-  slug: palo-alto-networks-application-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-application-groups-api-openapi.yml
 - filename: palo-alto-networks-application-monitor-resource-api-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Application Monitor Resource API
@@ -699,18 +441,6 @@ api_specs:
   slug: palo-alto-networks-archived-assets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-archived-assets-api-openapi.yml
-- filename: palo-alto-networks-asset-explorer-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Asset Explorer API
-  slug: palo-alto-networks-asset-explorer-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-asset-explorer-api-openapi.yml
-- filename: palo-alto-networks-asset-inventory-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Asset Inventory API
-  slug: palo-alto-networks-asset-inventory-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-asset-inventory-api-openapi.yml
 - filename: palo-alto-networks-asset-relationship-definitions-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Asset Relationship Definitions API
@@ -723,12 +453,6 @@ api_specs:
   slug: palo-alto-networks-associaterulestacks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-associaterulestacks-api-openapi.yml
-- filename: palo-alto-networks-audit-logs-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Audit Logs API
-  slug: palo-alto-networks-audit-logs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-audit-logs-api-openapi.yml
 - filename: palo-alto-networks-audits-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Audits API
@@ -831,24 +555,12 @@ api_specs:
   slug: palo-alto-networks-background-jobs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-background-jobs-api-openapi.yml
-- filename: palo-alto-networks-bandwidth-allocations-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Bandwidth Allocations API
-  slug: palo-alto-networks-bandwidth-allocations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-bandwidth-allocations-api-openapi.yml
 - filename: palo-alto-networks-bandwidth-consumption-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Bandwidth Consumption API
   slug: palo-alto-networks-bandwidth-consumption-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-bandwidth-consumption-api-openapi.yml
-- filename: palo-alto-networks-benchmark-monitoring-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Benchmark Monitoring API
-  slug: palo-alto-networks-benchmark-monitoring-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-benchmark-monitoring-api-openapi.yml
 - filename: palo-alto-networks-bgp-address-family-profiles-api-openapi.yml
   format: yaml
   label: Palo Alto Networks BGP Address Family Profiles API
@@ -981,12 +693,6 @@ api_specs:
   slug: palo-alto-networks-certificateobjects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-certificateobjects-api-openapi.yml
-- filename: palo-alto-networks-certificates-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Certificates API
-  slug: palo-alto-networks-certificates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-certificates-api-openapi.yml
 - filename: palo-alto-networks-certs-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Certs API
@@ -1035,42 +741,12 @@ api_specs:
   slug: palo-alto-networks-classification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-classification-api-openapi.yml
-- filename: palo-alto-networks-cloud-accounts-all-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Cloud Accounts (All) API
-  slug: palo-alto-networks-cloud-accounts-all-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-cloud-accounts-all-api-openapi.yml
 - filename: palo-alto-networks-cloud-accounts-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Cloud Accounts API
   slug: palo-alto-networks-cloud-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-cloud-accounts-api-openapi.yml
-- filename: palo-alto-networks-cloud-accounts-aws-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Cloud Accounts (AWS) API
-  slug: palo-alto-networks-cloud-accounts-aws-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-cloud-accounts-aws-api-openapi.yml
-- filename: palo-alto-networks-cloud-accounts-azure-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Cloud Accounts (Azure) API
-  slug: palo-alto-networks-cloud-accounts-azure-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-cloud-accounts-azure-api-openapi.yml
-- filename: palo-alto-networks-cloud-accounts-gcp-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Cloud Accounts (GCP) API
-  slug: palo-alto-networks-cloud-accounts-gcp-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-cloud-accounts-gcp-api-openapi.yml
-- filename: palo-alto-networks-cloud-accounts-oci-and-alibaba-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Cloud Accounts (OCI and Alibaba) API
-  slug: palo-alto-networks-cloud-accounts-oci-and-alibaba-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-cloud-accounts-oci-and-alibaba-api-openapi.yml
 - filename: palo-alto-networks-cloud-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Cloud API
@@ -1107,36 +783,12 @@ api_specs:
   slug: palo-alto-networks-coderepos-ci-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-coderepos-ci-api-openapi.yml
-- filename: palo-alto-networks-collections-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Collections API
-  slug: palo-alto-networks-collections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-collections-api-openapi.yml
 - filename: palo-alto-networks-command-center-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Command Center API
   slug: palo-alto-networks-command-center-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-command-center-api-openapi.yml
-- filename: palo-alto-networks-compliance-analytics-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Compliance Analytics API
-  slug: palo-alto-networks-compliance-analytics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-compliance-analytics-api-openapi.yml
-- filename: palo-alto-networks-compliance-frameworks-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Compliance Frameworks API
-  slug: palo-alto-networks-compliance-frameworks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-compliance-frameworks-api-openapi.yml
-- filename: palo-alto-networks-compliance-posture-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Compliance Posture API
-  slug: palo-alto-networks-compliance-posture-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-compliance-posture-api-openapi.yml
 - filename: palo-alto-networks-compliance-standards-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Compliance Standards API
@@ -1251,24 +903,12 @@ api_specs:
   slug: palo-alto-networks-custom-topic-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-custom-topic-api-openapi.yml
-- filename: palo-alto-networks-customattack-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Custom Attack API
-  slug: palo-alto-networks-customattack-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-customattack-api-openapi.yml
 - filename: palo-alto-networks-customer-app-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Customer App API
   slug: palo-alto-networks-customer-app-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-customer-app-api-openapi.yml
-- filename: palo-alto-networks-dashboard-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Dashboard API
-  slug: palo-alto-networks-dashboard-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-dashboard-api-openapi.yml
 - filename: palo-alto-networks-data-patterns-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Data Patterns API
@@ -1305,12 +945,6 @@ api_specs:
   slug: palo-alto-networks-data-security-onboarding-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-data-security-onboarding-api-openapi.yml
-- filename: palo-alto-networks-data-security-settings-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Data Security Settings API
-  slug: palo-alto-networks-data-security-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-data-security-settings-api-openapi.yml
 - filename: palo-alto-networks-data-type-findings-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Data Type Findings API
@@ -1701,24 +1335,12 @@ api_specs:
   slug: palo-alto-networks-httpsprofiles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-httpsprofiles-api-openapi.yml
-- filename: palo-alto-networks-iam-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks IAM API
-  slug: palo-alto-networks-iam-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-iam-api-openapi.yml
 - filename: palo-alto-networks-iam-idp-api-openapi.yml
   format: yaml
   label: Palo Alto Networks IAM IDP API
   slug: palo-alto-networks-iam-idp-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-iam-idp-api-openapi.yml
-- filename: palo-alto-networks-ike-crypto-profiles-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks IKE Crypto Profiles API
-  slug: palo-alto-networks-ike-crypto-profiles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-ike-crypto-profiles-api-openapi.yml
 - filename: palo-alto-networks-ike-gateway-api-openapi.yml
   format: yaml
   label: Palo Alto Networks IKE Gateway API
@@ -1821,12 +1443,6 @@ api_specs:
   slug: palo-alto-networks-ip-pool-usage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-ip-pool-usage-api-openapi.yml
-- filename: palo-alto-networks-ipsec-crypto-profiles-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks IPSec Crypto Profiles API
-  slug: palo-alto-networks-ipsec-crypto-profiles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-ipsec-crypto-profiles-api-openapi.yml
 - filename: palo-alto-networks-iptag-match-list-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Iptag Match List API
@@ -1863,18 +1479,6 @@ api_specs:
   slug: palo-alto-networks-kerberos-server-profiles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-kerberos-server-profiles-api-openapi.yml
-- filename: palo-alto-networks-labels-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Labels API
-  slug: palo-alto-networks-labels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-labels-api-openapi.yml
-- filename: palo-alto-networks-languages-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Languages API
-  slug: palo-alto-networks-languages-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-languages-api-openapi.yml
 - filename: palo-alto-networks-layer-2-subinterfaces-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Layer 2 Subinterfaces API
@@ -1899,12 +1503,6 @@ api_specs:
   slug: palo-alto-networks-license-resources-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-license-resources-api-api-openapi.yml
-- filename: palo-alto-networks-licensing-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Licensing API
-  slug: palo-alto-networks-licensing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-licensing-api-openapi.yml
 - filename: palo-alto-networks-link-tags-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Link Tags API
@@ -2181,12 +1779,6 @@ api_specs:
   slug: palo-alto-networks-peripherals-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-peripherals-api-openapi.yml
-- filename: palo-alto-networks-permission-groups-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Permission Groups API
-  slug: palo-alto-networks-permission-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-permission-groups-api-openapi.yml
 - filename: palo-alto-networks-permissions-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Permissions API
@@ -2283,12 +1875,6 @@ api_specs:
   slug: palo-alto-networks-regional-and-custom-proxies-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-regional-and-custom-proxies-api-openapi.yml
-- filename: palo-alto-networks-regions-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Regions API
-  slug: palo-alto-networks-regions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-regions-api-openapi.yml
 - filename: palo-alto-networks-remediations-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Remediations API
@@ -2403,12 +1989,6 @@ api_specs:
   slug: palo-alto-networks-sandbox-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-sandbox-api-openapi.yml
-- filename: palo-alto-networks-sbom-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks SBOM API
-  slug: palo-alto-networks-sbom-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-sbom-api-openapi.yml
 - filename: palo-alto-networks-scan-reports-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Scan Reports API
@@ -2427,12 +2007,6 @@ api_specs:
   slug: palo-alto-networks-scep-profiles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-scep-profiles-api-openapi.yml
-- filename: palo-alto-networks-schedules-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Schedules API
-  slug: palo-alto-networks-schedules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-schedules-api-openapi.yml
 - filename: palo-alto-networks-sd-wan-error-correction-profiles-api-openapi.yml
   format: yaml
   label: Palo Alto Networks SD-WAN Error Correction Profiles API
@@ -2667,12 +2241,6 @@ api_specs:
   slug: palo-alto-networks-tag-rules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-tag-rules-api-openapi.yml
-- filename: palo-alto-networks-tags-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Tags API
-  slug: palo-alto-networks-tags-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-tags-api-openapi.yml
 - filename: palo-alto-networks-target-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Target API
@@ -2961,12 +2529,6 @@ api_specs:
   slug: palo-alto-networks-vsatellite-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-vsatellite-api-openapi.yml
-- filename: palo-alto-networks-vulnerabilities-dashboard-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Vulnerabilities Dashboard API
-  slug: palo-alto-networks-vulnerabilities-dashboard-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-vulnerabilities-dashboard-api-openapi.yml
 - filename: palo-alto-networks-vulnerability-protection-profiles-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Vulnerability Protection Profiles API
@@ -2985,12 +2547,6 @@ api_specs:
   slug: palo-alto-networks-waas-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-waas-api-openapi.yml
-- filename: palo-alto-networks-widgets-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Widgets API
-  slug: palo-alto-networks-widgets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-widgets-api-openapi.yml
 - filename: palo-alto-networks-wildcard-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Wildcard API
@@ -3093,18 +2649,6 @@ api_specs:
   slug: palo-alto-networks-attacksurfacerules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-attacksurfacerules-api-openapi.yml
-- filename: palo-alto-networks-audit-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Audit API
-  slug: palo-alto-networks-audit-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-audit-api-openapi.yml
-- filename: palo-alto-networks-authentication-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Authentication API
-  slug: palo-alto-networks-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-authentication-api-openapi.yml
 - filename: palo-alto-networks-bandwidth-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Bandwidth API
@@ -3141,12 +2685,6 @@ api_specs:
   slug: palo-alto-networks-compliance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-compliance-api-openapi.yml
-- filename: palo-alto-networks-configuration-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Configuration API
-  slug: palo-alto-networks-configuration-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-configuration-api-openapi.yml
 - filename: palo-alto-networks-connector-groups-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Connector Groups API
@@ -3189,12 +2727,6 @@ api_specs:
   slug: palo-alto-networks-deployments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-deployments-api-openapi.yml
-- filename: palo-alto-networks-device-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Device API
-  slug: palo-alto-networks-device-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-device-api-openapi.yml
 - filename: palo-alto-networks-domains-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Domains API
@@ -3207,12 +2739,6 @@ api_specs:
   slug: palo-alto-networks-email-destinations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-email-destinations-api-openapi.yml
-- filename: palo-alto-networks-endpoints-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Endpoints API
-  slug: palo-alto-networks-endpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-endpoints-api-openapi.yml
 - filename: palo-alto-networks-entries-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Entries API
@@ -3249,12 +2775,6 @@ api_specs:
   slug: palo-alto-networks-https-destinations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-https-destinations-api-openapi.yml
-- filename: palo-alto-networks-incidents-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Incidents API
-  slug: palo-alto-networks-incidents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-incidents-api-openapi.yml
 - filename: palo-alto-networks-ingestion-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Ingestion API
@@ -3279,12 +2799,6 @@ api_specs:
   slug: palo-alto-networks-metrics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-metrics-api-openapi.yml
-- filename: palo-alto-networks-monitoring-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Monitoring API
-  slug: palo-alto-networks-monitoring-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-monitoring-api-openapi.yml
 - filename: palo-alto-networks-network-slices-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Network Slices API
@@ -3417,12 +2931,6 @@ api_specs:
   slug: palo-alto-networks-tenant-service-groups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-tenant-service-groups-api-openapi.yml
-- filename: palo-alto-networks-tenants-api-openapi.yml
-  format: yaml
-  label: Palo Alto Networks Tenants API
-  slug: palo-alto-networks-tenants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-tenants-api-openapi.yml
 - filename: palo-alto-networks-tests-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Tests API
@@ -3453,12 +2961,12 @@ api_specs:
   slug: palo-alto-networks-waninterfaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-waninterfaces-api-openapi.yml
-- filename: palo-alto-networks-xql-api-openapi.yml
+- filename: palo-alto-networks-addresses-api-openapi.yml
   format: yaml
-  label: Palo Alto Networks XQL API
-  slug: palo-alto-networks-xql-api
+  label: Palo Alto Networks Addresses API
+  slug: palo-alto-networks-addresses-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-xql-api-openapi.yml
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-addresses-api-openapi.yml
 - filename: palo-alto-networks-agent-controller-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Agent Controller API
@@ -3471,24 +2979,258 @@ api_specs:
   slug: palo-alto-networks-application-controller-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-application-controller-api-openapi.yml
+- filename: palo-alto-networks-application-groups-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Application Groups API
+  slug: palo-alto-networks-application-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-application-groups-api-openapi.yml
+- filename: palo-alto-networks-applications-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Applications API
+  slug: palo-alto-networks-applications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-applications-api-openapi.yml
+- filename: palo-alto-networks-apps-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Apps API
+  slug: palo-alto-networks-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-apps-api-openapi.yml
+- filename: palo-alto-networks-asset-explorer-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Asset Explorer API
+  slug: palo-alto-networks-asset-explorer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-asset-explorer-api-openapi.yml
+- filename: palo-alto-networks-asset-inventory-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Asset Inventory API
+  slug: palo-alto-networks-asset-inventory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-asset-inventory-api-openapi.yml
+- filename: palo-alto-networks-assets-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Assets API
+  slug: palo-alto-networks-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-assets-api-openapi.yml
+- filename: palo-alto-networks-audit-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Audit API
+  slug: palo-alto-networks-audit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-audit-api-openapi.yml
+- filename: palo-alto-networks-audit-logs-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Audit Logs API
+  slug: palo-alto-networks-audit-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-audit-logs-api-openapi.yml
 - filename: palo-alto-networks-auth-service-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Auth Service API
   slug: palo-alto-networks-auth-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-auth-service-api-openapi.yml
+- filename: palo-alto-networks-authentication-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Authentication API
+  slug: palo-alto-networks-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-authentication-api-openapi.yml
+- filename: palo-alto-networks-bandwidth-allocations-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Bandwidth Allocations API
+  slug: palo-alto-networks-bandwidth-allocations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-bandwidth-allocations-api-openapi.yml
+- filename: palo-alto-networks-benchmark-monitoring-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Benchmark Monitoring API
+  slug: palo-alto-networks-benchmark-monitoring-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-benchmark-monitoring-api-openapi.yml
+- filename: palo-alto-networks-catalog-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Catalog API
+  slug: palo-alto-networks-catalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-catalog-api-openapi.yml
+- filename: palo-alto-networks-certificates-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Certificates API
+  slug: palo-alto-networks-certificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-certificates-api-openapi.yml
+- filename: palo-alto-networks-cloud-accounts-all-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Cloud Accounts (All) API
+  slug: palo-alto-networks-cloud-accounts-all-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-cloud-accounts-all-api-openapi.yml
+- filename: palo-alto-networks-cloud-accounts-aws-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Cloud Accounts (AWS) API
+  slug: palo-alto-networks-cloud-accounts-aws-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-cloud-accounts-aws-api-openapi.yml
+- filename: palo-alto-networks-cloud-accounts-azure-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Cloud Accounts (Azure) API
+  slug: palo-alto-networks-cloud-accounts-azure-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-cloud-accounts-azure-api-openapi.yml
+- filename: palo-alto-networks-cloud-accounts-gcp-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Cloud Accounts (GCP) API
+  slug: palo-alto-networks-cloud-accounts-gcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-cloud-accounts-gcp-api-openapi.yml
+- filename: palo-alto-networks-cloud-accounts-oci-and-alibaba-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Cloud Accounts (OCI and Alibaba) API
+  slug: palo-alto-networks-cloud-accounts-oci-and-alibaba-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-cloud-accounts-oci-and-alibaba-api-openapi.yml
+- filename: palo-alto-networks-collections-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Collections API
+  slug: palo-alto-networks-collections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-collections-api-openapi.yml
+- filename: palo-alto-networks-compliance-analytics-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Compliance Analytics API
+  slug: palo-alto-networks-compliance-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-compliance-analytics-api-openapi.yml
+- filename: palo-alto-networks-compliance-frameworks-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Compliance Frameworks API
+  slug: palo-alto-networks-compliance-frameworks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-compliance-frameworks-api-openapi.yml
+- filename: palo-alto-networks-compliance-posture-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Compliance Posture API
+  slug: palo-alto-networks-compliance-posture-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-compliance-posture-api-openapi.yml
+- filename: palo-alto-networks-configuration-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Configuration API
+  slug: palo-alto-networks-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-configuration-api-openapi.yml
+- filename: palo-alto-networks-containers-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Containers API
+  slug: palo-alto-networks-containers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-containers-api-openapi.yml
 - filename: palo-alto-networks-custom-roles-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Custom Roles API
   slug: palo-alto-networks-custom-roles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-custom-roles-api-openapi.yml
+- filename: palo-alto-networks-customattack-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Custom Attack API
+  slug: palo-alto-networks-customattack-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-customattack-api-openapi.yml
+- filename: palo-alto-networks-dashboard-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Dashboard API
+  slug: palo-alto-networks-dashboard-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-dashboard-api-openapi.yml
 - filename: palo-alto-networks-data-assets-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Data Assets API
   slug: palo-alto-networks-data-assets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-data-assets-api-openapi.yml
+- filename: palo-alto-networks-data-security-settings-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Data Security Settings API
+  slug: palo-alto-networks-data-security-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-data-security-settings-api-openapi.yml
+- filename: palo-alto-networks-defenders-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Defenders API
+  slug: palo-alto-networks-defenders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-defenders-api-openapi.yml
+- filename: palo-alto-networks-device-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Device API
+  slug: palo-alto-networks-device-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-device-api-openapi.yml
+- filename: palo-alto-networks-devices-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Devices API
+  slug: palo-alto-networks-devices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-devices-api-openapi.yml
+- filename: palo-alto-networks-directory-sync-service-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Directory Sync Service API
+  slug: palo-alto-networks-directory-sync-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-directory-sync-service-api-openapi.yml
+- filename: palo-alto-networks-endpoints-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Endpoints API
+  slug: palo-alto-networks-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-endpoints-api-openapi.yml
+- filename: palo-alto-networks-errors-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Errors API
+  slug: palo-alto-networks-errors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-errors-api-openapi.yml
+- filename: palo-alto-networks-hosts-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Hosts API
+  slug: palo-alto-networks-hosts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-hosts-api-openapi.yml
+- filename: palo-alto-networks-iam-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks IAM API
+  slug: palo-alto-networks-iam-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-iam-api-openapi.yml
+- filename: palo-alto-networks-ike-crypto-profiles-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks IKE Crypto Profiles API
+  slug: palo-alto-networks-ike-crypto-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-ike-crypto-profiles-api-openapi.yml
+- filename: palo-alto-networks-images-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Images API
+  slug: palo-alto-networks-images-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-images-api-openapi.yml
+- filename: palo-alto-networks-incidents-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Incidents API
+  slug: palo-alto-networks-incidents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-incidents-api-openapi.yml
+- filename: palo-alto-networks-integrations-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Integrations API
+  slug: palo-alto-networks-integrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-integrations-api-openapi.yml
 - filename: palo-alto-networks-ip-allowlist-api-openapi.yml
   format: yaml
   label: Palo Alto Networks IP Allowlist API
@@ -3507,42 +3249,246 @@ api_specs:
   slug: palo-alto-networks-ip-sec-tunnels-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-ip-sec-tunnels-api-openapi.yml
+- filename: palo-alto-networks-ipsec-crypto-profiles-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks IPSec Crypto Profiles API
+  slug: palo-alto-networks-ipsec-crypto-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-ipsec-crypto-profiles-api-openapi.yml
+- filename: palo-alto-networks-jobs-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Jobs API
+  slug: palo-alto-networks-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-jobs-api-openapi.yml
+- filename: palo-alto-networks-labels-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Labels API
+  slug: palo-alto-networks-labels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-labels-api-openapi.yml
+- filename: palo-alto-networks-languages-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Languages API
+  slug: palo-alto-networks-languages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-languages-api-openapi.yml
 - filename: palo-alto-networks-license-types-api-openapi.yml
   format: yaml
   label: Palo Alto Networks License Types API
   slug: palo-alto-networks-license-types-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-license-types-api-openapi.yml
+- filename: palo-alto-networks-licensing-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Licensing API
+  slug: palo-alto-networks-licensing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-licensing-api-openapi.yml
+- filename: palo-alto-networks-locations-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Locations API
+  slug: palo-alto-networks-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-locations-api-openapi.yml
+- filename: palo-alto-networks-log-forwarding-profiles-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Log Forwarding Profiles API
+  slug: palo-alto-networks-log-forwarding-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-log-forwarding-profiles-api-openapi.yml
 - filename: palo-alto-networks-manage-api-tokens-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Manage API tokens API
   slug: palo-alto-networks-manage-api-tokens-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-manage-api-tokens-api-openapi.yml
+- filename: palo-alto-networks-mobileagent-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Mobile Agent API
+  slug: palo-alto-networks-mobileagent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-mobileagent-api-openapi.yml
+- filename: palo-alto-networks-monitoring-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Monitoring API
+  slug: palo-alto-networks-monitoring-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-monitoring-api-openapi.yml
 - filename: palo-alto-networks-notification-profiles-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Notification Profiles API
   slug: palo-alto-networks-notification-profiles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-notification-profiles-api-openapi.yml
+- filename: palo-alto-networks-permission-groups-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Permission Groups API
+  slug: palo-alto-networks-permission-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-permission-groups-api-openapi.yml
 - filename: palo-alto-networks-permission-sets-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Permission Sets API
   slug: palo-alto-networks-permission-sets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-permission-sets-api-openapi.yml
+- filename: palo-alto-networks-policies-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Policies API
+  slug: palo-alto-networks-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-policies-api-openapi.yml
+- filename: palo-alto-networks-profiles-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Profiles API
+  slug: palo-alto-networks-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-profiles-api-openapi.yml
+- filename: palo-alto-networks-regions-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Regions API
+  slug: palo-alto-networks-regions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-regions-api-openapi.yml
+- filename: palo-alto-networks-registry-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Registry API
+  slug: palo-alto-networks-registry-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-registry-api-openapi.yml
 - filename: palo-alto-networks-release-notes-api-openapi.yml
   format: yaml
   label: Palo Alto Networks Release Notes API
   slug: palo-alto-networks-release-notes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-release-notes-api-openapi.yml
+- filename: palo-alto-networks-remote-networks-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Remote Networks API
+  slug: palo-alto-networks-remote-networks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-remote-networks-api-openapi.yml
+- filename: palo-alto-networks-report-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Report API
+  slug: palo-alto-networks-report-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-report-api-openapi.yml
+- filename: palo-alto-networks-reports-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Reports API
+  slug: palo-alto-networks-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-reports-api-openapi.yml
+- filename: palo-alto-networks-repositories-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Repositories API
+  slug: palo-alto-networks-repositories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-repositories-api-openapi.yml
+- filename: palo-alto-networks-sbom-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks SBOM API
+  slug: palo-alto-networks-sbom-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-sbom-api-openapi.yml
+- filename: palo-alto-networks-scan-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Scan API
+  slug: palo-alto-networks-scan-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-scan-api-openapi.yml
+- filename: palo-alto-networks-scans-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Scans API
+  slug: palo-alto-networks-scans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-scans-api-openapi.yml
+- filename: palo-alto-networks-schedules-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Schedules API
+  slug: palo-alto-networks-schedules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-schedules-api-openapi.yml
+- filename: palo-alto-networks-search-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Search API
+  slug: palo-alto-networks-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-search-api-openapi.yml
+- filename: palo-alto-networks-services-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Services API
+  slug: palo-alto-networks-services-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-services-api-openapi.yml
+- filename: palo-alto-networks-settings-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Settings API
+  slug: palo-alto-networks-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-settings-api-openapi.yml
+- filename: palo-alto-networks-sites-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Sites API
+  slug: palo-alto-networks-sites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-sites-api-openapi.yml
+- filename: palo-alto-networks-stats-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Stats API
+  slug: palo-alto-networks-stats-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-stats-api-openapi.yml
+- filename: palo-alto-networks-suppressions-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Suppressions API
+  slug: palo-alto-networks-suppressions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-suppressions-api-openapi.yml
+- filename: palo-alto-networks-tags-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Tags API
+  slug: palo-alto-networks-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-tags-api-openapi.yml
+- filename: palo-alto-networks-tenants-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Tenants API
+  slug: palo-alto-networks-tenants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-tenants-api-openapi.yml
 - filename: palo-alto-networks-user-accounts-api-openapi.yml
   format: yaml
   label: Palo Alto Networks User Accounts API
   slug: palo-alto-networks-user-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-user-accounts-api-openapi.yml
+- filename: palo-alto-networks-users-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Users API
+  slug: palo-alto-networks-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-users-api-openapi.yml
+- filename: palo-alto-networks-vulnerabilities-dashboard-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Vulnerabilities Dashboard API
+  slug: palo-alto-networks-vulnerabilities-dashboard-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-vulnerabilities-dashboard-api-openapi.yml
+- filename: palo-alto-networks-widgets-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks Widgets API
+  slug: palo-alto-networks-widgets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-widgets-api-openapi.yml
+- filename: palo-alto-networks-xql-api-openapi.yml
+  format: yaml
+  label: Palo Alto Networks XQL API
+  slug: palo-alto-networks-xql-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/palo-alto-networks/openapi/palo-alto-networks-xql-api-openapi.yml
 auth_types:
 - apiKey
 - http

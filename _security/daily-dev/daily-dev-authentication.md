@@ -123,7 +123,7 @@ summary_line: 2 schemes
 tags:
 - Company
 - Developer Tools
-- NewsAggregator
+- News Aggregator
 - Artificial Intelligence
 - Community
 ---

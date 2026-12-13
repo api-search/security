@@ -99,5 +99,5 @@ tags:
 - Peppol
 - Belgium
 - Software-as-a-Service
-- business-documents
+- Business Documents
 ---

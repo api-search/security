@@ -34,6 +34,6 @@ tags:
 - Data
 - Identity
 - Consultancy
-- SportsTech
+- Sports Tech
 - AdTech
 ---

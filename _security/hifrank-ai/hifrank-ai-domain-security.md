@@ -40,7 +40,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Artificial Intelligence
 - Customer Research
-- InterviewAutomation
+- Interview Automation
 - Market Insights
 - Software-as-a-Service
 ---

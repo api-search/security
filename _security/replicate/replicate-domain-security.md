@@ -66,22 +66,49 @@ api_specs:
   slug: replicate-trainings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/replicate/openapi/replicate-trainings-api-openapi.yml
+- filename: replicate-account-api-openapi.yml
+  format: yaml
+  label: Replicate Account API
+  slug: replicate-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replicate/openapi/replicate-account-api-openapi.yml
+- filename: replicate-files-api-openapi.yml
+  format: yaml
+  label: Replicate Files API
+  slug: replicate-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replicate/openapi/replicate-files-api-openapi.yml
+- filename: replicate-search-api-openapi.yml
+  format: yaml
+  label: Replicate Search API
+  slug: replicate-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replicate/openapi/replicate-search-api-openapi.yml
+- filename: replicate-webhooks-api-openapi.yml
+  format: yaml
+  label: Replicate Webhooks API
+  slug: replicate-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replicate/openapi/replicate-webhooks-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: replicate.com
   spf: true
 hosts:
-- cert_expires: Sep 14 21:44:59 2026 GMT
+- cert_expires: Feb  8 21:55:07 2027 GMT
   host: replicate.com
   hsts: true
   hsts_max_age: 15552000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 21 10:33:07 2026 GMT
+- cert_expires: Feb 14 22:51:27 2027 GMT
   host: api.replicate.com
   hsts: null
   https: true
@@ -99,7 +126,7 @@ slug: replicate-domain-security
 source_filename: replicate-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: replicate.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 21:44:59 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.replicate.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 21 10:33:07 2026 GMT\n  hsts: null\ndomains:\n- domain: replicate.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: replicate.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 21:55:07 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.replicate.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 22:51:27 2027 GMT\n  hsts: null\ndomains:\n- domain: replicate.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/replicate/security/replicate-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

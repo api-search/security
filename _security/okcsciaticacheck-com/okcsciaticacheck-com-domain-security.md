@@ -38,7 +38,7 @@ summary_line: TLSv1.3
 tags:
 - Healthcare
 - Chiropractic
-- BackPain
+- Back Pain
 - Sciatica
 - Oklahoma
 ---

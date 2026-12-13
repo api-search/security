@@ -40,6 +40,6 @@ tags:
 - Artificial Intelligence
 - Agent Readiness
 - MCP
-- Llms.txt
+- llms.txt
 - Payments
 ---

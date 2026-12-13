@@ -67,7 +67,7 @@ tags:
 - Blockchain
 - Tokenization
 - Web3
-- DomainFi
+- Domain FI
 - Marketplace
 - Agentic Commerce
 ---

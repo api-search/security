@@ -69,7 +69,7 @@ summary_line: 2 schemes
 tags:
 - Subscription
 - Payments
-- CreatorEconomy
+- Creator Economy
 - Taiwan
-- SaaS
+- Software-as-a-Service
 ---

@@ -34,6 +34,6 @@ tags:
 - Company
 - Threat Intelligence
 - Cybersecurity
-- threat-feed
+- Threat Feed
 - Malware
 ---

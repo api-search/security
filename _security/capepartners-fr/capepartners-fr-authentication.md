@@ -94,6 +94,12 @@ api_specs:
   slug: capepartners-fr-valuation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/capepartners-fr/openapi/capepartners-fr-valuation-api-openapi.yml
+- filename: capepartners-fr-documents-api-openapi.yml
+  format: yaml
+  label: Cape Partners Documents API
+  slug: capepartners-fr-documents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/capepartners-fr/openapi/capepartners-fr-documents-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

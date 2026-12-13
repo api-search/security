@@ -41,5 +41,5 @@ source_yaml_url: https://artifacts.apis.io/consensus-app/authentication/consensu
 summary_line: 2 schemes
 tags:
 - Artificial Intelligence
-- EducationalApplication
+- Educational Application
 ---

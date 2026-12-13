@@ -546,6 +546,30 @@ api_specs:
   slug: bynder-step-6-or-save-uploaded-file-to-existing-asset-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bynder/openapi/bynder-step-6-or-save-uploaded-file-to-existing-asset-api-openapi.yml
+- filename: bynder-metaproperty-operations-api-openapi.yml
+  format: yaml
+  label: Bynder Metaproperty operations API
+  slug: bynder-metaproperty-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bynder/openapi/bynder-metaproperty-operations-api-openapi.yml
+- filename: bynder-options-v1-api-openapi.yml
+  format: yaml
+  label: Bynder Options V1 API
+  slug: bynder-options-v1-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bynder/openapi/bynder-options-v1-api-openapi.yml
+- filename: bynder-search-api-openapi.yml
+  format: yaml
+  label: Bynder Search API
+  slug: bynder-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bynder/openapi/bynder-search-api-openapi.yml
+- filename: bynder-specific-metaproperty-operations-api-openapi.yml
+  format: yaml
+  label: Bynder Specific metaproperty operations API
+  slug: bynder-specific-metaproperty-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bynder/openapi/bynder-specific-metaproperty-operations-api-openapi.yml
 certification_count: 5
 certifications:
 - SOC 2

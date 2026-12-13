@@ -40,7 +40,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Human-AI
 - Platform
-- FreeDemo
-- NoPayments
+- Free Demo
+- No Payments
 - Open Source
 ---

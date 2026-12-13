@@ -33,7 +33,7 @@ schemes:
   location: header
   name: Bearer JWT
   type: http-bearer
-- evidence: 'Send `Authorization: Bearer <access_token>` on every API request.'
+- evidence: 'Scoped API tokens: long-lived tokens created in the admin dashboard, sent as Bearer tokens.'
   header: Authorization
   location: header
   name: Scoped API tokens
@@ -42,27 +42,26 @@ schemes:
   evidence: 'Run `authorization_code` + PKCE (S256): the user consents at `https://app.syntheticbrew.ai/admin/oauth/consent`, tokens come from `https://app.syntheticbrew.ai/oauth/token`.'
   flows:
   - authorization_code
-  - refresh_token
   how_to_obtain: Dynamic client registration via POST https://app.syntheticbrew.ai/oauth/register
   name: MCP OAuth
   scopes:
   - provision
   - manage
   - offline_access
-  token_url: https://app.syntheticbrew.ai/oauth/token
   type: oauth2
 slug: syntheticbrew-ai-authentication
 source_filename: syntheticbrew-ai-authentication.yml
 source_heading: Authentication Profile
 source_url: https://syntheticbrew.ai/auth.md
-source_yaml: "generated: '2026-11-25'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://syntheticbrew.ai/auth.md\nsources:\n- https://syntheticbrew.ai/auth.md\n- https://syntheticbrew.ai/.well-known/oauth-protected-resource\n- https://app.syntheticbrew.ai/.well-known/oauth-authorization-server\n- https://syntheticbrew.ai/docs/admin/api-keys\ndescription: Authentication methods for SyntheticBrew\nschemes:\n- type: http-bearer\n  name: Bearer JWT\n  evidence: 'Send `Authorization: Bearer <access_token>` on every API request.'\n  location: header\n  header: Authorization\n- type: http-bearer\n  name: Scoped API tokens\n  evidence: 'Send `Authorization: Bearer <access_token>` on every API request.'\n  location: header\n  header: Authorization\n- type: oauth2\n  name: MCP OAuth\n  evidence: 'Run `authorization_code` + PKCE (S256): the user consents at `https://app.syntheticbrew.ai/admin/oauth/consent`, tokens come from\n    `https://app.syntheticbrew.ai/oauth/token`.'\n\
-  \  flows:\n  - authorization_code\n  - refresh_token\n  token_url: https://app.syntheticbrew.ai/oauth/token\n  authorize_url: https://app.syntheticbrew.ai/admin/oauth/consent\n  scopes:\n  - provision\n  - manage\n  - offline_access\n  how_to_obtain: Dynamic client registration via POST https://app.syntheticbrew.ai/oauth/register\ndocs: https://syntheticbrew.ai/auth.md\n"
+source_yaml: "generated: '2026-11-26'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://syntheticbrew.ai/auth.md\nsources:\n- https://syntheticbrew.ai/auth.md\n- https://syntheticbrew.ai/.well-known/oauth-protected-resource\n- https://app.syntheticbrew.ai/.well-known/oauth-authorization-server\n- https://syntheticbrew.ai/docs/admin/api-keys\ndescription: Authentication methods for SyntheticBrew\nschemes:\n- type: http-bearer\n  name: Bearer JWT\n  evidence: 'Send `Authorization: Bearer <access_token>` on every API request.'\n  location: header\n  header: Authorization\n- type: http-bearer\n  name: Scoped API tokens\n  evidence: 'Scoped API tokens: long-lived tokens created in the admin dashboard, sent as Bearer tokens.'\n  location: header\n  header: Authorization\n- type: oauth2\n  name: MCP OAuth\n  evidence: 'Run `authorization_code` + PKCE (S256): the user consents at `https://app.syntheticbrew.ai/admin/oauth/consent`, tokens come from\n    `https://app.syntheticbrew.ai/oauth/token`.'\n\
+  \  flows:\n  - authorization_code\n  authorize_url: https://app.syntheticbrew.ai/admin/oauth/consent\n  scopes:\n  - provision\n  - manage\n  - offline_access\n  how_to_obtain: Dynamic client registration via POST https://app.syntheticbrew.ai/oauth/register\ndocs: https://syntheticbrew.ai/auth.md\n"
 source_yaml_url: https://artifacts.apis.io/syntheticbrew-ai/authentication/syntheticbrew-ai-authentication.yml
 summary_line: 3 schemes
 tags:
-- AI
-- Infrastructure
-- Enterprise
-- Agents
-- NoCode
+- Company
+- Artificial Intelligence
+- Automation
+- Brewing
+- Platform
+- Software-as-a-Service
 ---

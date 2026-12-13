@@ -41,25 +41,28 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: betfair.com
   spf: true
 hosts:
-- cert_expires: Sep 12 16:17:03 2026 GMT
+- cert_expires: Jan  8 17:30:03 2027 GMT
   host: www.betfair.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 14 13:27:23 2026 GMT
-  host: developer.betfair.com
+- cert_expires: Jan 10 13:59:00 2027 GMT
+  host: docs.developer.betfair.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  9 09:28:59 2026 GMT
-  host: api.betfair.com
+- cert_expires: Jun  6 15:25:59 2027 GMT
+  host: stream-api.betfair.com
   hsts: null
   https: true
-  tls_version: TLSv1.3
+  tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -73,7 +76,7 @@ slug: betfair-domain-security
 source_filename: betfair-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.betfair.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 16:17:03 2026 GMT\n  hsts: null\n- host: developer.betfair.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 13:27:23 2026 GMT\n  hsts: null\n- host: api.betfair.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 09:28:59 2026 GMT\n  hsts: null\ndomains:\n- domain: betfair.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.betfair.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  8 17:30:03 2027 GMT\n  hsts: null\n- host: docs.developer.betfair.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 10 13:59:00 2027 GMT\n  hsts: null\n- host: stream-api.betfair.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jun  6 15:25:59 2027 GMT\n  hsts: null\ndomains:\n- domain: betfair.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/betfair/security/betfair-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

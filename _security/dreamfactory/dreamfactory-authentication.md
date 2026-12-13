@@ -8,7 +8,7 @@ api_specs:
   label: DreamFactory System API
   slug: system-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/dreamfactory/openapi/dreamfactory-system-api-openapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/dreamfactory/refs/heads/main/openapi/dreamfactory-system-api-openapi.yml
 - filename: dreamfactory-admin-api-openapi.yml
   format: yaml
   label: DreamFactory Admin API

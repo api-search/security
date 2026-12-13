@@ -354,18 +354,6 @@ api_specs:
   slug: cisco-crosswork-map-or-unmap-devices-to-a-data-gateway-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-crosswork/openapi/cisco-crosswork-map-or-unmap-devices-to-a-data-gateway-api-openapi.yml
-- filename: cisco-crosswork-misc-api-openapi.yml
-  format: yaml
-  label: Cisco Crosswork Misc API
-  slug: cisco-crosswork-misc-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-crosswork/openapi/cisco-crosswork-misc-api-openapi.yml
-- filename: cisco-crosswork-operations-api-openapi.yml
-  format: yaml
-  label: Cisco Crosswork Operations API
-  slug: cisco-crosswork-operations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-crosswork/openapi/cisco-crosswork-operations-api-openapi.yml
 - filename: cisco-crosswork-password-api-openapi.yml
   format: yaml
   label: Cisco Crosswork Password API
@@ -576,6 +564,18 @@ api_specs:
   slug: cisco-crosswork-event-type-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-crosswork/openapi/cisco-crosswork-event-type-api-openapi.yml
+- filename: cisco-crosswork-misc-api-openapi.yml
+  format: yaml
+  label: Cisco Crosswork Misc API
+  slug: cisco-crosswork-misc-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-crosswork/openapi/cisco-crosswork-misc-api-openapi.yml
+- filename: cisco-crosswork-operations-api-openapi.yml
+  format: yaml
+  label: Cisco Crosswork Operations API
+  slug: cisco-crosswork-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-crosswork/openapi/cisco-crosswork-operations-api-openapi.yml
 - filename: cisco-crosswork-public-key-api-openapi.yml
   format: yaml
   label: Cisco Crosswork Public Key API

@@ -44,6 +44,6 @@ tags:
 - Community
 - Brazil
 - Religion
-- DigitalPortal
+- Digital Portal
 - Churches
 ---

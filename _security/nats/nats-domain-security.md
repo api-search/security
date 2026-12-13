@@ -69,24 +69,27 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "letsencrypt.org"
   - 0 issue "digicert.com"
+  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: nats.io
   spf: true
 hosts:
-- cert_expires: Aug 21 00:33:44 2026 GMT
+- cert_expires: Feb 16 22:07:05 2027 GMT
   host: nats.io
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  1 04:30:59 2026 GMT
+- cert_expires: Mar  1 09:38:32 2027 GMT
   host: docs.nats.io
   hsts: true
-  hsts_max_age: 31536000
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
 hosts_probed: 2
@@ -102,7 +105,7 @@ slug: nats-domain-security
 source_filename: nats-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: nats.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 21 00:33:44 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.nats.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  1 04:30:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: nats.io\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: nats.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 22:07:05 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.nats.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 09:38:32 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: nats.io\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/nats/security/nats-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

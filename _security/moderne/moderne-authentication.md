@@ -55,7 +55,7 @@ tags:
 - Automated Refactoring
 - Code Migration
 - Security Patching
-- OpenRewrite
+- Open Rewrite
 - Static Analysis
 - Code Governance
 - DevOps

@@ -87,9 +87,8 @@ source_yaml: "generated: '2026-11-26'\nmethod: derived\nsource: openapi/taparcel
 source_yaml_url: https://artifacts.apis.io/taparcelle-ca/authentication/taparcelle-ca-authentication.yml
 summary_line: apiKey/http · 2 schemes
 tags:
-- RealEstate
-- DataAggregation
+- Real Estate
+- Data Aggregation
 - Quebec
 - Property
-- API
 ---

@@ -194,12 +194,6 @@ api_specs:
   slug: stytch-otp-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/stytch/openapi/stytch-otp-api-openapi.yml
-- filename: stytch-password-api-openapi.yml
-  format: yaml
-  label: Stytch Password API
-  slug: stytch-password-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/stytch/openapi/stytch-password-api-openapi.yml
 - filename: stytch-passwords-api-openapi.yml
   format: yaml
   label: Stytch Passwords API
@@ -242,12 +236,6 @@ api_specs:
   slug: stytch-secret-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/stytch/openapi/stytch-secret-api-openapi.yml
-- filename: stytch-session-api-openapi.yml
-  format: yaml
-  label: Stytch Session API
-  slug: stytch-session-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/stytch/openapi/stytch-session-api-openapi.yml
 - filename: stytch-sso-api-openapi.yml
   format: yaml
   label: Stytch SSO API
@@ -284,6 +272,18 @@ api_specs:
   slug: stytch-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/stytch/openapi/stytch-oauth-api-openapi.yml
+- filename: stytch-password-api-openapi.yml
+  format: yaml
+  label: Stytch Password API
+  slug: stytch-password-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stytch/openapi/stytch-password-api-openapi.yml
+- filename: stytch-session-api-openapi.yml
+  format: yaml
+  label: Stytch Session API
+  slug: stytch-session-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stytch/openapi/stytch-session-api-openapi.yml
 auth_types:
 - http
 description: ''

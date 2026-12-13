@@ -36,6 +36,6 @@ tags:
 - Clinical Trials
 - Life Sciences
 - Drug Development
-- autoimmunity
-- content-api
+- Autoimmunity
+- Content API
 ---

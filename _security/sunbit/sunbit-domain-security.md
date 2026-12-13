@@ -58,6 +58,6 @@ tags:
 - Dental
 - Veterinary
 - Eyewear
-- healthcare-financing
+- Healthcare Financing
 - Embedded Finance
 ---

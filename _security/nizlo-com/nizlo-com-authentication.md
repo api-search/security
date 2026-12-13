@@ -2,10 +2,46 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
+- filename: nizlo-com-alerts-api-openapi.yml
+  format: yaml
+  label: Nizlo Alerts API
+  slug: nizlo-com-alerts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nizlo-com/openapi/nizlo-com-alerts-api-openapi.yml
+- filename: nizlo-com-customers-api-openapi.yml
+  format: yaml
+  label: Nizlo Customers API
+  slug: nizlo-com-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nizlo-com/openapi/nizlo-com-customers-api-openapi.yml
+- filename: nizlo-com-devices-api-openapi.yml
+  format: yaml
+  label: Nizlo Devices API
+  slug: nizlo-com-devices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nizlo-com/openapi/nizlo-com-devices-api-openapi.yml
+- filename: nizlo-com-identity-api-openapi.yml
+  format: yaml
+  label: Nizlo Identity API
+  slug: nizlo-com-identity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nizlo-com/openapi/nizlo-com-identity-api-openapi.yml
+- filename: nizlo-com-public-api-openapi.yml
+  format: yaml
+  label: Nizlo Public API
+  slug: nizlo-com-public-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nizlo-com/openapi/nizlo-com-public-api-openapi.yml
+- filename: nizlo-com-sites-api-openapi.yml
+  format: yaml
+  label: Nizlo Sites API
+  slug: nizlo-com-sites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nizlo-com/openapi/nizlo-com-sites-api-openapi.yml
 - filename: nizlo-com-nizlo-rmm-api-openapi.yml
   format: yaml
-  label: Nizlo RMM API
-  slug: nizlo-rmm-api
+  label: Nizlo Public API
+  slug: nizlo-com-nizlo-rmm-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nizlo-com/openapi/nizlo-com-nizlo-rmm-api-openapi.yml
 auth_types:

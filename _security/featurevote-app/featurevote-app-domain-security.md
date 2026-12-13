@@ -38,5 +38,5 @@ tags:
 - Voting
 - Software-as-a-Service
 - Product Management
-- FeaturePrioritization
+- Feature Prioritization
 ---

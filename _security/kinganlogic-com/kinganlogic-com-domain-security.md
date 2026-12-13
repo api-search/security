@@ -38,7 +38,7 @@ summary_line: TLSv1.3 · DNSSEC
 tags:
 - Artificial Intelligence
 - Decision Infrastructure
-- Applied Intelligence
+- Applied-Intelligence
 - Pattern Intelligence
 - Asset Management
 - Logistics

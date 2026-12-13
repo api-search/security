@@ -88,7 +88,7 @@ summary_line: TLSv1.2 · HSTS · DMARC
 tags:
 - VPN
 - Mesh Networking
-- WireGuard
+- Wire Guard
 - Zero Trust
 - Networking
 - Identity

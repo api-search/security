@@ -94,6 +94,6 @@ tags:
 - Company
 - E-Signature
 - Developer Tools
-- LowCost
+- Low Cost
 trust_url: https://firma.dev/trust
 ---

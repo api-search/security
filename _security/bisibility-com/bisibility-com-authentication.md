@@ -169,7 +169,7 @@ summary_line: 1 scheme
 tags:
 - SEO
 - Open Source
-- KeywordTracking
-- BacklinkMonitoring
+- Keyword Tracking
+- Backlink Monitoring
 - Cloud
 ---

@@ -145,9 +145,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: derived\nsource: openapi/tapetide
 source_yaml_url: https://artifacts.apis.io/tapetide-com/authentication/tapetide-com-authentication.yml
 summary_line: http · 1 scheme
 tags:
-- AI
+- Artificial Intelligence
 - Finance
-- Stock-Market
+- Stock Market
 - Analytics
 - Indian-Market
 ---

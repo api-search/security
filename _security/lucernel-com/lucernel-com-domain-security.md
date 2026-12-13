@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/lucernel-com/security/lucernel-com-do
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Software-as-a-Service
-- iPhone
+- I Phone
 - Web App
 - Independent
 - Tools

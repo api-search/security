@@ -304,12 +304,12 @@ source_yaml: "generated: '2026-08-01'\nmethod: derived\nsource: openapi/hyperlab
 source_yaml_url: https://artifacts.apis.io/hyperlabs/authentication/hyperlabs-authentication.yml
 summary_line: apiKey · 1 scheme
 tags:
-- signal-integrity
+- Signal Integrity
 - Test and Measurement
 - Electronic Components
 - Instrumentation
-- time-domain-reflectometry
-- high-speed-digital
+- Time Domain Reflectometry
+- High Speed Digital
 - Datacom
 - Hardware
 - gRPC

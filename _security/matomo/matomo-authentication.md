@@ -446,7 +446,7 @@ tags:
 - Web Analytics
 - Open Source
 - Privacy
-- DataOwnership
+- Data Ownership
 - Self-Hosted
 - GDPR
 - Tag Management

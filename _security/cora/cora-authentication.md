@@ -50,12 +50,6 @@ api_specs:
   slug: cora-issuer-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cora/openapi/cora-issuer-api-openapi.yml
-- filename: cora-notifica-es-api-openapi.yml
-  format: yaml
-  label: Cora Notificações API
-  slug: cora-notifica-es-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cora/openapi/cora-notifica-es-api-openapi.yml
 - filename: cora-notifications-api-openapi.yml
   format: yaml
   label: Cora Notifications API

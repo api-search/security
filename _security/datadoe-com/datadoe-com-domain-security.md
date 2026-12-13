@@ -38,10 +38,10 @@ source_yaml: "generated: '2026-11-04'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/datadoe-com/security/datadoe-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- DataDoe
+- Data Doe
 - Amazon
 - Artificial Intelligence
 - MCP
-- DataLayer
+- Data Layer
 - Software-as-a-Service
 ---

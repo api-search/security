@@ -60,12 +60,6 @@ api_specs:
   slug: zoho-accounttimeentry-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-accounttimeentry-api-openapi.yml
-- filename: zoho-actions-api-openapi.yml
-  format: yaml
-  label: Zoho Actions API
-  slug: zoho-actions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho/openapi/zoho-actions-api-openapi.yml
 - filename: zoho-activity-api-openapi.yml
   format: yaml
   label: Zoho Activity API
@@ -318,12 +312,6 @@ api_specs:
   slug: zoho-contactprofile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-contactprofile-api-openapi.yml
-- filename: zoho-contacts-api-openapi.yml
-  format: yaml
-  label: Zoho Contacts API
-  slug: zoho-contacts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho/openapi/zoho-contacts-api-openapi.yml
 - filename: zoho-contacttimeentry-api-openapi.yml
   format: yaml
   label: Zoho Contact Time Entry API
@@ -378,12 +366,6 @@ api_specs:
   slug: zoho-data-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-data-apis-api-openapi.yml
-- filename: zoho-deleted-api-openapi.yml
-  format: yaml
-  label: Zoho Deleted API
-  slug: zoho-deleted-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho/openapi/zoho-deleted-api-openapi.yml
 - filename: zoho-department-api-openapi.yml
   format: yaml
   label: Zoho Department API
@@ -420,12 +402,6 @@ api_specs:
   slug: zoho-emailfailurealert-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-emailfailurealert-api-openapi.yml
-- filename: zoho-emails-api-openapi.yml
-  format: yaml
-  label: Zoho Emails API
-  slug: zoho-emails-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho/openapi/zoho-emails-api-openapi.yml
 - filename: zoho-emails-sharing-details-api-openapi.yml
   format: yaml
   label: Zoho Emails Sharing Details API
@@ -606,12 +582,6 @@ api_specs:
   slug: zoho-layouts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-layouts-api-openapi.yml
-- filename: zoho-leads-api-openapi.yml
-  format: yaml
-  label: Zoho Leads API
-  slug: zoho-leads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho/openapi/zoho-leads-api-openapi.yml
 - filename: zoho-license-api-openapi.yml
   format: yaml
   label: Zoho License API
@@ -762,12 +732,6 @@ api_specs:
   slug: zoho-services-s-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-services-s-api-openapi.yml
-- filename: zoho-settings-api-openapi.yml
-  format: yaml
-  label: Zoho Settings API
-  slug: zoho-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho/openapi/zoho-settings-api-openapi.yml
 - filename: zoho-sharing-collaboration-apis-api-openapi.yml
   format: yaml
   label: Zoho Sharing & Collaboration APIs API
@@ -996,6 +960,12 @@ api_specs:
   slug: zoho-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-apis-api-openapi.yml
+- filename: zoho-actions-api-openapi.yml
+  format: yaml
+  label: Zoho Actions API
+  slug: zoho-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho/openapi/zoho-actions-api-openapi.yml
 - filename: zoho-bulk-import-api-openapi.yml
   format: yaml
   label: Zoho Bulk Import API
@@ -1008,12 +978,30 @@ api_specs:
   slug: zoho-business-hour-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-business-hour-api-openapi.yml
+- filename: zoho-contacts-api-openapi.yml
+  format: yaml
+  label: Zoho Contacts API
+  slug: zoho-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho/openapi/zoho-contacts-api-openapi.yml
+- filename: zoho-deleted-api-openapi.yml
+  format: yaml
+  label: Zoho Deleted API
+  slug: zoho-deleted-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho/openapi/zoho-deleted-api-openapi.yml
 - filename: zoho-email-templates-api-openapi.yml
   format: yaml
   label: Zoho Email Templates API
   slug: zoho-email-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-email-templates-api-openapi.yml
+- filename: zoho-emails-api-openapi.yml
+  format: yaml
+  label: Zoho Emails API
+  slug: zoho-emails-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho/openapi/zoho-emails-api-openapi.yml
 - filename: zoho-help-center-api-openapi.yml
   format: yaml
   label: Zoho Help Center API
@@ -1026,12 +1014,24 @@ api_specs:
   slug: zoho-holiday-list-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-holiday-list-api-openapi.yml
+- filename: zoho-leads-api-openapi.yml
+  format: yaml
+  label: Zoho Leads API
+  slug: zoho-leads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho/openapi/zoho-leads-api-openapi.yml
 - filename: zoho-recycle-bin-api-openapi.yml
   format: yaml
   label: Zoho recycle bin API
   slug: zoho-recycle-bin-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-recycle-bin-api-openapi.yml
+- filename: zoho-settings-api-openapi.yml
+  format: yaml
+  label: Zoho Settings API
+  slug: zoho-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho/openapi/zoho-settings-api-openapi.yml
 - filename: zoho-task-comments-api-openapi.yml
   format: yaml
   label: Zoho Task Comments API
@@ -1059,11 +1059,14 @@ api_specs:
 description: ''
 domains:
 - caa:
+  - 0 issue "sectigo.com"
   - 0 issue "digicert.com"
   - 0 issue "letsencrypt.org"
-  - 0 issue "sectigo.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: zoho.com
   spf: true
@@ -1079,7 +1082,7 @@ hosts:
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Apr 16 23:59:59 2027 GMT
+- cert_expires: Apr  1 23:59:59 2027 GMT
   host: workdrive.zoho.com
   hsts: true
   hsts_max_age: 64072000
@@ -1098,7 +1101,7 @@ slug: zoho-domain-security
 source_filename: zoho-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-03'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.zoho.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 25 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 64072000\n- host: projects.zoho.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 16 23:59:59 2027 GMT\n  hsts: null\n- host: workdrive.zoho.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 16 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 64072000\ndomains:\n- domain: zoho.com\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.zoho.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 25 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 64072000\n- host: projects.zoho.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 16 23:59:59 2027 GMT\n  hsts: null\n- host: workdrive.zoho.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  1 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 64072000\ndomains:\n- domain: zoho.com\n  dnssec: false\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/zoho/security/zoho-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

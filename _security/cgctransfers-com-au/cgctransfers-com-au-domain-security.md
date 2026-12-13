@@ -34,6 +34,6 @@ tags:
 - Airport Transfers
 - Private Transport
 - Australia
-- GoldCoast
+- Gold Coast
 - Brisbane
 ---

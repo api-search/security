@@ -78,7 +78,7 @@ summary_line: 3 schemes
 tags:
 - Company
 - Hospitality
-- TravelTech
+- Travel Tech
 - Software-as-a-Service
 - Revenue Management
 ---

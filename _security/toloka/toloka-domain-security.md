@@ -123,7 +123,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Data Labeling
 - Crowdsourcing
-- Human-in-the-Loop
+- Human-in-the-loop
 - Training Data
 - Artificial Intelligence
 ---

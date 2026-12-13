@@ -33,6 +33,6 @@ tags:
 - E-Commerce
 - Collectibles
 - Price Comparison
-- import-duty
+- Import Duty
 - International Shipping
 ---

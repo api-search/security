@@ -28,7 +28,7 @@ summary_line: no transport/DNS hardening detected
 tags:
 - Company
 - Accessibility
-- VideoRemoteInterpreting
+- Video Remote Interpreting
 - Assistive Technology
 - Software-as-a-Service
 ---

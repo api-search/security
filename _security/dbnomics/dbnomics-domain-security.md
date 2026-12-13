@@ -1,17 +1,5 @@
 ---
 api_specs:
-- filename: dbnomics-datasets-api-openapi.yml
-  format: yaml
-  label: DBnomics Datasets API
-  slug: dbnomics-datasets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dbnomics/openapi/dbnomics-datasets-api-openapi.yml
-- filename: dbnomics-providers-api-openapi.yml
-  format: yaml
-  label: DBnomics Providers API
-  slug: dbnomics-providers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dbnomics/openapi/dbnomics-providers-api-openapi.yml
 - filename: dbnomics-search-api-openapi.yml
   format: yaml
   label: DBnomics Search API
@@ -24,21 +12,42 @@ api_specs:
   slug: dbnomics-series-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dbnomics/openapi/dbnomics-series-api-openapi.yml
+- filename: dbnomics-last-updates-api-openapi.yml
+  format: yaml
+  label: DBnomics Last Updates API
+  slug: dbnomics-last-updates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dbnomics/openapi/dbnomics-last-updates-api-openapi.yml
+- filename: dbnomics-datasets-api-openapi.yml
+  format: yaml
+  label: DBnomics Datasets API
+  slug: dbnomics-datasets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dbnomics/openapi/dbnomics-datasets-api-openapi.yml
+- filename: dbnomics-providers-api-openapi.yml
+  format: yaml
+  label: DBnomics Providers API
+  slug: dbnomics-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dbnomics/openapi/dbnomics-providers-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: nomics.world
   spf: true
 hosts:
-- cert_expires: Aug 30 14:31:31 2026 GMT
+- cert_expires: Feb 27 06:57:16 2027 GMT
   host: db.nomics.world
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 20 04:00:17 2026 GMT
+- cert_expires: Feb 17 14:06:34 2027 GMT
   host: api.db.nomics.world
   hsts: null
   https: true
@@ -56,7 +65,7 @@ slug: dbnomics-domain-security
 source_filename: dbnomics-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: db.nomics.world\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 30 14:31:31 2026 GMT\n  hsts: false\n- host: api.db.nomics.world\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 20 04:00:17 2026 GMT\n  hsts: null\ndomains:\n- domain: nomics.world\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: db.nomics.world\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 06:57:16 2027 GMT\n  hsts: false\n- host: api.db.nomics.world\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 14:06:34 2027 GMT\n  hsts: null\ndomains:\n- domain: nomics.world\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/dbnomics/security/dbnomics-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: datia-openapi-generated.yml
-  format: yaml
-  label: Datia API
-  slug: datia-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/datia/openapi/_ae-authored/datia-openapi-generated.yml
 - filename: datia-instruments-api-openapi.yml
   format: yaml
   label: Datia Instruments API

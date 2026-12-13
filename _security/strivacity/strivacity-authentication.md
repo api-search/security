@@ -538,7 +538,7 @@ source_yaml_url: https://artifacts.apis.io/strivacity/authentication/strivacity-
 summary_line: http/oauth2 · 2 schemes
 tags:
 - Identity
-- customer-identity-and-access-management
+- Customer Identity and Access Management
 - CIAM
 - Authentication
 - Authorization

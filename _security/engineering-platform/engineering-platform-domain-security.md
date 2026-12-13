@@ -1926,51 +1926,77 @@ api_specs:
   slug: engineering-platform-web-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/engineering-platform/openapi/engineering-platform-web-search-api-openapi.yml
+- filename: engineering-platform-github-v3-rest-api-api-openapi.yml
+  format: yaml
+  label: APIs.io Engineering Platform GitHub V3 REST API
+  slug: engineering-platform-github-v3-rest-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/engineering-platform/openapi/engineering-platform-github-v3-rest-api-api-openapi.yml
 description: ''
 domains:
-- caa: []
-  dmarc: false
-  dnssec: false
+- caa:
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
+  - 0 issuewild "ssl.com"
+  - 0 iodef "mailto:info@apis.io"
+  - 0 issue "amazon.com"
+  - 0 issue "amazonaws.com"
+  dmarc: true
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
+  dnssec: true
   domain: apis.io
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: amazon.com
   spf: true
 hosts:
-- cert_expires: Jan  3 23:59:59 2027 GMT
+- cert_expires: Jun  6 03:54:24 2027 GMT
+  host: apis.io
+  hsts: false
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jun  6 03:54:24 2027 GMT
   host: developer.apis.io
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec  8 23:59:59 2026 GMT
+- cert_expires: Apr 26 05:01:14 2027 GMT
   host: docs.aws.amazon.com
   hsts: true
   hsts_max_age: 47304000
   https: true
   tls_version: TLSv1.3
-- host: r275xc9bmd.execute-api.us-east-1.amazonaws.com
-  https: false
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: APIs.io Engineering Platform Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for APIs.io Engineering Platform, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for APIs.io Engineering Platform, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
 provider_name: APIs.io Engineering Platform
 provider_slug: engineering-platform
 slug: engineering-platform-domain-security
 source_filename: engineering-platform-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.apis.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  3 23:59:59 2027 GMT\n  hsts: false\n- host: docs.aws.amazon.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  8 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 47304000\n- host: r275xc9bmd.execute-api.us-east-1.amazonaws.com\n  https: false\ndomains:\n- domain: apis.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: amazon.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: apis.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  6 03:54:24 2027 GMT\n  hsts: false\n- host: developer.apis.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  6 03:54:24 2027 GMT\n  hsts: false\n- host: docs.aws.amazon.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 26 05:01:14 2027 GMT\n  hsts: true\n  hsts_max_age: 47304000\ndomains:\n- domain: apis.io\n  dnssec: true\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 iodef \"mailto:info@apis.io\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: amazon.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n\
+  \    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/engineering-platform/security/engineering-platform-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - APIs.io
 - Engineering
 - Platform
+- Infrastructure
+- Cloud
+- Software-as-a-Service
 ---

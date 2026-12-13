@@ -66,5 +66,5 @@ tags:
 - Launchpad
 - Cryptocurrency
 - South Korea
-- Non-Custodial
+- Non-custodial
 ---

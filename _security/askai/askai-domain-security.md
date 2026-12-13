@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: askai-openapi-generated.yml
-  format: yaml
-  label: AskAI API
-  slug: askai-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/askai/openapi/_ae-authored/askai-openapi-generated.yml
 - filename: askai-gptfy-api-api-openapi.yml
   format: yaml
   label: GPTfy GPTfy API

@@ -83,12 +83,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/tablejourney-com/security/tablejourney-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
-- Food Guides
 - Travel
-- Food Tours
-- Cooking Classes
-- Festivals
-- Hotels
-- Restaurants
+- Food
+- Experience
+- Guides
 - Booking
 ---

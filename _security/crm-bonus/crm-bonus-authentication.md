@@ -140,4 +140,6 @@ tags:
 - Data Ingestion
 - Point-of-Sale
 - Loyalty & Incentives
+- Software-as-a-Service
+- Marketing
 ---

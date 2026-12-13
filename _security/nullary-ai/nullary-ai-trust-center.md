@@ -27,7 +27,7 @@ source_yaml_url: https://artifacts.apis.io/nullary-ai/security/nullary-ai-trust-
 summary_line: HIPAA, GDPR
 tags:
 - Drug Discovery
-- Negative results
+- Negative Results
 - MCP Server
 trust_url: https://nullary.ai/security
 ---

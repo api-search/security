@@ -149,6 +149,9 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: false
   domain: agentseo.dev
   spf: true
@@ -178,7 +181,7 @@ slug: agentseo-dev-domain-security
 source_filename: agentseo-dev-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: agentseo.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 14:55:28 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.agentseo.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 23:06:45 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: agentseo.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: agentseo.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 14:55:28 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.agentseo.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 23:06:45 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: agentseo.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/agentseo-dev/security/agentseo-dev-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -186,4 +189,5 @@ tags:
 - Artificial Intelligence
 - Search
 - Developer Tools
+- Automation
 ---

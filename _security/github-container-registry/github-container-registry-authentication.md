@@ -14,6 +14,24 @@ api_specs:
   slug: github-container-registry-packages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/github-container-registry/openapi/github-container-registry-packages-api-openapi.yml
+- filename: github-container-registry-organization-packages-api-openapi.yml
+  format: yaml
+  label: GitHub Container Registry Organization Packages API
+  slug: github-container-registry-organization-packages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-container-registry/openapi/github-container-registry-organization-packages-api-openapi.yml
+- filename: github-container-registry-user-namespace-packages-api-openapi.yml
+  format: yaml
+  label: GitHub Container Registry User Namespace Packages API
+  slug: github-container-registry-user-namespace-packages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-container-registry/openapi/github-container-registry-user-namespace-packages-api-openapi.yml
+- filename: github-container-registry-user-packages-api-openapi.yml
+  format: yaml
+  label: GitHub Container Registry User Packages API
+  slug: github-container-registry-user-packages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-container-registry/openapi/github-container-registry-user-packages-api-openapi.yml
 auth_types:
 - http
 description: ''

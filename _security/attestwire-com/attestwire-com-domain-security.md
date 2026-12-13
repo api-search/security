@@ -86,7 +86,7 @@ source_yaml_url: https://artifacts.apis.io/attestwire-com/security/attestwire-co
 summary_line: TLSv1.3 · HSTS
 tags:
 - Attestwire
-- e-invoice
+- E-invoice
 - Validation
 - XRechnung
 - Peppol

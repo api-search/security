@@ -41,6 +41,6 @@ tags:
 - Conversational AI
 - Training
 - Brand Experience
-- ImmersiveTech
+- Immersive Tech
 - Company
 ---

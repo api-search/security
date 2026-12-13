@@ -1,17 +1,10 @@
 ---
-api_specs:
-- filename: syntology-ai-openapi-generated.yml
-  format: yaml
-  label: Syntology API
-  slug: syntology-ai-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/syntology-ai/openapi/_ae-authored/syntology-ai-openapi-generated.yml
 description: ''
 domains:
 - caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-11-25'
+    checked: '2026-11-26'
     published: false
   dnssec: false
   domain: syntology.ai
@@ -35,13 +28,13 @@ slug: syntology-ai-domain-security
 source_filename: syntology-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: syntology.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 17:20:27 2027 GMT\n  hsts: false\ndomains:\n- domain: syntology.ai\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
+source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: syntology.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 17:20:27 2027 GMT\n  hsts: false\ndomains:\n- domain: syntology.ai\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-11-26'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/syntology-ai/security/syntology-ai-domain-security.yml
 summary_line: TLSv1.3
 tags:
-- AI
+- Artificial Intelligence
 - Ontology
-- GraphAPI
-- OpenData
 - Research
+- Data
+- Graph
 ---

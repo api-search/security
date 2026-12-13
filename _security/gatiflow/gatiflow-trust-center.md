@@ -57,5 +57,7 @@ tags:
 - Research
 - B2B SaaS
 - Artificial Intelligence
+- x402
+- Agentic Commerce
 trust_url: https://gatiflow.io/compliance
 ---

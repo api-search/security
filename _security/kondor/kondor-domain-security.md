@@ -35,6 +35,6 @@ tags:
 - Expert Advisors
 - Finance
 - Fintech
-- MetaTrader
+- Meta Trader
 - Trading
 ---

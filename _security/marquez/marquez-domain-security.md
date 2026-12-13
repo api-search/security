@@ -33,5 +33,5 @@ tags:
 - Open Source
 - Data Lineage
 - Metadata
-- OpenLineage
+- Open Lineage
 ---

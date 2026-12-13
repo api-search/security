@@ -1650,12 +1650,6 @@ api_specs:
   slug: oracle-subscribers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle/openapi/oracle-subscribers-api-openapi.yml
-- filename: oracle-subscription-api-openapi.yml
-  format: yaml
-  label: Oracle Subscription API
-  slug: oracle-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle/openapi/oracle-subscription-api-openapi.yml
 - filename: oracle-suppression-tag-api-openapi.yml
   format: yaml
   label: Oracle ${suppression Tag} API
@@ -1752,12 +1746,6 @@ api_specs:
   slug: oracle-work-request-tag-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle/openapi/oracle-work-request-tag-api-openapi.yml
-- filename: oracle-workrequest-api-openapi.yml
-  format: yaml
-  label: Oracle Work Request API
-  slug: oracle-workrequest-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle/openapi/oracle-workrequest-api-openapi.yml
 - filename: oracle-zpr-api-openapi.yml
   format: yaml
   label: Oracle Zpr API
@@ -1890,6 +1878,12 @@ api_specs:
   slug: oracle-service-catalog-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle/openapi/oracle-service-catalog-api-openapi.yml
+- filename: oracle-subscription-api-openapi.yml
+  format: yaml
+  label: Oracle Subscription API
+  slug: oracle-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle/openapi/oracle-subscription-api-openapi.yml
 - filename: oracle-threat-intel-api-openapi.yml
   format: yaml
   label: Oracle Threat Intel API
@@ -1920,6 +1914,12 @@ api_specs:
   slug: oracle-work-requests-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle/openapi/oracle-work-requests-api-openapi.yml
+- filename: oracle-workrequest-api-openapi.yml
+  format: yaml
+  label: Oracle Work Request API
+  slug: oracle-workrequest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle/openapi/oracle-workrequest-api-openapi.yml
 description: ''
 domains:
 - caa:
@@ -1928,6 +1928,9 @@ domains:
   - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: oracle.com
   spf: true
@@ -1937,8 +1940,8 @@ hosts:
   hsts: true
   hsts_max_age: 31536000
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Jan 20 23:59:59 2027 GMT
+  tls_version: TLSv1.3
+- cert_expires: Jun  8 23:59:59 2027 GMT
   host: developer.oracle.com
   hsts: true
   hsts_max_age: 31536000
@@ -1955,16 +1958,16 @@ layout: security
 method: probed
 name: Oracle Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Oracle, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.2); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Oracle, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Oracle
 provider_slug: oracle
 slug: oracle-domain-security
 source_filename: oracle-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-03'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: oracle.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 19 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.oracle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.oracle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  3 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: oracle.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: oracle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 19 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.oracle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  8 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.oracle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  3 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: oracle.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/oracle/security/oracle-domain-security.yml
-summary_line: TLSv1.2 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Oracle
 - Cloud

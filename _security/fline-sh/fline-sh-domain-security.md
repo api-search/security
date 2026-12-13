@@ -41,5 +41,5 @@ tags:
 - Deployment
 - Artificial Intelligence
 - Cloud
-- PrivateBeta
+- Private Beta
 ---

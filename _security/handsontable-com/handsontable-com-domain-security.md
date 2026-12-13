@@ -46,7 +46,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - JavaScript data grid
 - Spreadsheet component
-- HyperFormula
+- Hyper Formula
 - Developers
 - Finance
 - Design Systems

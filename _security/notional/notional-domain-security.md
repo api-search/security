@@ -52,7 +52,7 @@ tags:
 - Blockchain
 - Ethereum
 - Arbitrum
-- fCash
+- F Cash
 - Liquidity Pools
 - Leveraged Vaults
 - Yield

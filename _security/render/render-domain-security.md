@@ -156,6 +156,60 @@ api_specs:
   slug: render-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/render/openapi/render-workspaces-api-openapi.yml
+- filename: render-agent-api-openapi.yml
+  format: yaml
+  label: Render Agent API
+  slug: render-agent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/render/openapi/render-agent-api-openapi.yml
+- filename: render-articles-md-api-openapi.yml
+  format: yaml
+  label: Render Articles.md API
+  slug: render-articles-md-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/render/openapi/render-articles-md-api-openapi.yml
+- filename: render-blog-md-api-openapi.yml
+  format: yaml
+  label: Render Blog.md API
+  slug: render-blog-md-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/render/openapi/render-blog-md-api-openapi.yml
+- filename: render-docs-api-openapi.yml
+  format: yaml
+  label: Render Docs API
+  slug: render-docs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/render/openapi/render-docs-api-openapi.yml
+- filename: render-llms-full-txt-api-openapi.yml
+  format: yaml
+  label: Render Llms Full.txt API
+  slug: render-llms-full-txt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/render/openapi/render-llms-full-txt-api-openapi.yml
+- filename: render-llms-txt-api-openapi.yml
+  format: yaml
+  label: Render Llms.txt API
+  slug: render-llms-txt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/render/openapi/render-llms-txt-api-openapi.yml
+- filename: render-openapi-json-api-openapi.yml
+  format: yaml
+  label: Render Openapi.json API
+  slug: render-openapi-json-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/render/openapi/render-openapi-json-api-openapi.yml
+- filename: render-status-api-openapi.yml
+  format: yaml
+  label: Render Status API
+  slug: render-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/render/openapi/render-status-api-openapi.yml
+- filename: render-well-known-api-openapi.yml
+  format: yaml
+  label: Render .well Known API
+  slug: render-well-known-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/render/openapi/render-well-known-api-openapi.yml
 description: ''
 domains:
 - caa:
@@ -167,23 +221,26 @@ domains:
   - 0 issue "pki.goog; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: render.com
   spf: true
 hosts:
-- cert_expires: Aug 21 19:26:00 2026 GMT
+- cert_expires: Feb 15 14:12:10 2027 GMT
   host: render.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  6 08:31:38 2026 GMT
+- cert_expires: Feb  1 14:25:00 2027 GMT
   host: dashboard.render.com
   hsts: true
   hsts_max_age: 315360000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 11 01:57:23 2026 GMT
+- cert_expires: Mar  7 12:47:13 2027 GMT
   host: api.render.com
   hsts: null
   https: true
@@ -201,7 +258,7 @@ slug: render-domain-security
 source_filename: render-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: render.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 21 19:26:00 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: dashboard.render.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 08:31:38 2026 GMT\n  hsts: true\n  hsts_max_age: 315360000\n- host: api.render.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 11 01:57:23 2026 GMT\n  hsts: null\ndomains:\n- domain: render.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 iodef \"mailto:security@render.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: render.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 14:12:10 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: dashboard.render.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 14:25:00 2027 GMT\n  hsts: true\n  hsts_max_age: 315360000\n- host: api.render.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 12:47:13 2027 GMT\n  hsts: null\ndomains:\n- domain: render.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 iodef \"mailto:security@render.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/render/security/render-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

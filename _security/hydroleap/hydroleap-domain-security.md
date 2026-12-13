@@ -34,7 +34,7 @@ tags:
 - Water Treatment
 - Wastewater
 - Cleantech
-- GreenTech
+- Green Tech
 - Sustainability
 - Electrochemical
 - Industrial

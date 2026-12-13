@@ -65,7 +65,7 @@ summary_line: SOC 2, ISO 27001, GDPR
 tags:
 - PDF
 - Document Sharing
-- ReaderAnalytics
+- Reader Analytics
 - Privacy
 - Software-as-a-Service
 trust_url: https://everypage.co/security

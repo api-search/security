@@ -36,32 +36,23 @@ api_specs:
   slug: pointclickcare-vitals-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pointclickcare/openapi/pointclickcare-vitals-api-openapi.yml
-certification_count: 9
-certifications:
-- SOC 2
-- ISO 27001
-- ISO 27017
-- ISO 27018
-- PCI DSS
-- HIPAA
-- FedRAMP
-- GDPR
-- CSA STAR
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: PointClickCare Trust Center
 name_suffix: Trust Center
-overview: PointClickCare maintains a public trust center documenting SOC 2, ISO 27001, ISO 27017, ISO 27018, PCI DSS, HIPAA, FedRAMP, GDPR, and CSA STAR compliance.
+overview: PointClickCare maintains a public trust center covering its security and compliance posture.
 provider_name: PointClickCare
 provider_slug: pointclickcare
 slug: pointclickcare-trust-center
 source_filename: pointclickcare-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://trust.pointclickcare.com/\nurl: https://trust.pointclickcare.com/\ncertifications:\n- SOC 2\n- ISO 27001\n- ISO 27017\n- ISO 27018\n- PCI DSS\n- HIPAA\n- FedRAMP\n- GDPR\n- CSA STAR\nevidence:\n- source: https://trust.pointclickcare.com/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - pci-dss\n  - hipaa\n  - fedramp\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-10'\nmethod: searched\nprobe: true\nsource: https://trust.pointclickcare.com/\nurl: https://trust.pointclickcare.com/\nevidence:\n- source: https://trust.pointclickcare.com/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - pci-dss\n  - hipaa\n  - fedramp\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/pointclickcare/security/pointclickcare-trust-center.yml
-summary_line: SOC 2, ISO 27001, ISO 27017, ISO 27018, PCI DSS, HIPAA, FedRAMP, GDPR, CSA STAR
+summary_line: trust center published
 tags:
 - Healthcare
 - Long-Term Care

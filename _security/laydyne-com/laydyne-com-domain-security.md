@@ -39,7 +39,7 @@ source_yaml_url: https://artifacts.apis.io/laydyne-com/security/laydyne-com-doma
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Artificial Intelligence
-- FloorPlan
+- Floor Plan
 - Simulation
 - Space Management
 - Architecture

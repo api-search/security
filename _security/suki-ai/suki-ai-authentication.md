@@ -20,12 +20,6 @@ api_specs:
   slug: suki-ai-authentication-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/suki-ai/openapi/suki-ai-authentication-api-openapi.yml
-- filename: suki-ai-feedback-api-openapi.yml
-  format: yaml
-  label: Suki AI Feedback API
-  slug: suki-ai-feedback-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/suki-ai/openapi/suki-ai-feedback-api-openapi.yml
 - filename: suki-ai-form-filling-content-api-openapi.yml
   format: yaml
   label: Suki AI Form Filling Content API
@@ -56,30 +50,36 @@ api_specs:
   slug: suki-ai-user-preferences-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/suki-ai/openapi/suki-ai-user-preferences-api-openapi.yml
-- filename: suki-ai-content-api-openapi.yml
-  format: yaml
-  label: Suki AI Content API
-  slug: suki-ai-content-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/suki-ai/openapi/suki-ai-content-api-openapi.yml
 - filename: suki-ai-preferences-api-openapi.yml
   format: yaml
   label: Suki AI Preferences API
   slug: suki-ai-preferences-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/suki-ai/openapi/suki-ai-preferences-api-openapi.yml
-- filename: suki-ai-sessions-api-openapi.yml
-  format: yaml
-  label: Suki AI Sessions API
-  slug: suki-ai-sessions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/suki-ai/openapi/suki-ai-sessions-api-openapi.yml
 - filename: suki-ai-templates-api-openapi.yml
   format: yaml
   label: Suki AI Templates API
   slug: suki-ai-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/suki-ai/openapi/suki-ai-templates-api-openapi.yml
+- filename: suki-ai-content-api-openapi.yml
+  format: yaml
+  label: Suki AI Content API
+  slug: suki-ai-content-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/suki-ai/openapi/suki-ai-content-api-openapi.yml
+- filename: suki-ai-feedback-api-openapi.yml
+  format: yaml
+  label: Suki AI Feedback API
+  slug: suki-ai-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/suki-ai/openapi/suki-ai-feedback-api-openapi.yml
+- filename: suki-ai-sessions-api-openapi.yml
+  format: yaml
+  label: Suki AI Sessions API
+  slug: suki-ai-sessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/suki-ai/openapi/suki-ai-sessions-api-openapi.yml
 auth_types:
 - http
 description: ''

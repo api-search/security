@@ -257,6 +257,9 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: kfupm.edu.sa
   spf: true
@@ -267,16 +270,14 @@ hosts:
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Feb  5 08:41:04 2027 GMT
-  host: eprints.kfupm.edu.sa
-  hsts: true
-  hsts_max_age: 63072000
+- cert_expires: Feb 20 06:48:14 2027 GMT
+  host: pure.kfupm.edu.sa
+  hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 27 01:02:33 2026 GMT
-  host: pure.kfupm.edu.sa
-  hsts: true
-  hsts_max_age: 2592000
+- cert_expires: Feb  5 08:41:04 2027 GMT
+  host: sts.kfupm.edu.sa
+  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -285,14 +286,14 @@ layout: security
 method: probed
 name: King Fahd University of Petroleum & Minerals Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for King Fahd University of Petroleum & Minerals, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for King Fahd University of Petroleum & Minerals, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: King Fahd University of Petroleum & Minerals
 provider_slug: kfupm
 slug: kfupm-domain-security
 source_filename: kfupm-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kfupm.edu.sa\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 08:41:04 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: eprints.kfupm.edu.sa\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 08:41:04 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: pure.kfupm.edu.sa\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 27 01:02:33 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: kfupm.edu.sa\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kfupm.edu.sa\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 08:41:04 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: pure.kfupm.edu.sa\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 06:48:14 2027 GMT\n  hsts: null\n- host: sts.kfupm.edu.sa\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 08:41:04 2027 GMT\n  hsts: null\ndomains:\n- domain: kfupm.edu.sa\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/kfupm/security/kfupm-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

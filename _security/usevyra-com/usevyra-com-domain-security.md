@@ -53,9 +53,9 @@ source_yaml: "generated: '2026-11-27'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/usevyra-com/security/usevyra-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- AI
+- Artificial Intelligence
 - Video Editing
-- SaaS
+- Software-as-a-Service
 - Creator Tools
-- Startup
+- Startups
 ---

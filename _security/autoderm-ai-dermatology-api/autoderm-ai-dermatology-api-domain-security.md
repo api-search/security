@@ -72,22 +72,22 @@ source_yaml: "generated: '2026-08-09'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/autoderm-ai-dermatology-api/security/autoderm-ai-dermatology-api-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- dermatology-api
-- ai-dermatology
+- Dermatology API
+- AI Dermatology
 - Medical Imaging
 - Telehealth
-- skin-analysis
+- Skin Analysis
 - REST API
 - OpenAPI
-- Llms.txt
-- ce-marked
+- llms.txt
+- CE Marked
 - White Label
 - Healthcare
 - Medical AI
 - Computer Vision
 - Medical Devices
 - ICD-10
-- image-classification
+- Image Classification
 - Clinical Decision Support
 - triage
 ---

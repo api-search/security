@@ -41,7 +41,7 @@ tags:
 - Open-Weight Models
 - AI Research
 - Foundation Models
-- training-datasets
+- Training Datasets
 - Open Source
 - Generative AI
 - AI Agents

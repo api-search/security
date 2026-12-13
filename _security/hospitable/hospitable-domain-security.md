@@ -47,23 +47,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: true
   domain: hospitable.com
   spf: true
 hosts:
-- cert_expires: Sep 10 00:38:59 2026 GMT
+- cert_expires: Mar  6 04:47:01 2027 GMT
   host: hospitable.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 25 09:46:45 2026 GMT
+- cert_expires: Jan 21 10:37:57 2027 GMT
   host: developer.hospitable.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 17 08:11:58 2026 GMT
+- cert_expires: Feb  3 13:56:38 2027 GMT
   host: public.api.hospitable.com
   hsts: null
   https: true
@@ -81,7 +84,7 @@ slug: hospitable-domain-security
 source_filename: hospitable-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: hospitable.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 10 00:38:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.hospitable.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 09:46:45 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: public.api.hospitable.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 17 08:11:58 2026 GMT\n  hsts: null\ndomains:\n- domain: hospitable.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: hospitable.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 04:47:01 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.hospitable.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 10:37:57 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: public.api.hospitable.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 13:56:38 2027 GMT\n  hsts: null\ndomains:\n- domain: hospitable.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/hospitable/security/hospitable-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

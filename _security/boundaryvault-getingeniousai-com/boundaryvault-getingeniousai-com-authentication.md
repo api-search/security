@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: boundaryvault-getingeniousai-com-openapi.yml
+  format: yaml
+  label: BoundaryVault API
+  slug: boundaryvault-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/boundaryvault-getingeniousai-com/openapi/boundaryvault-getingeniousai-com-openapi.yml
 auth_types:
 - apiKey
 - http

@@ -1,0 +1,40 @@
+---
+description: ''
+domains:
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-11-28'
+    published: false
+  dnssec: false
+  domain: x402image.org
+  spf: false
+hosts:
+- cert_expires: Feb  9 12:02:55 2027 GMT
+  host: x402image.org
+  hsts: false
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 1
+kind: domain-security
+layout: security
+method: probed
+name: x402image Domain Security
+name_suffix: Domain Security
+overview: 'Domain security posture for x402image, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+provider_name: x402image
+provider_slug: x402image-org
+slug: x402image-org-domain-security
+source_filename: x402image-org-domain-security.yml
+source_heading: Domain Security
+source_url: ''
+source_yaml: "generated: '2026-11-28'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: x402image.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 12:02:55 2027 GMT\n  hsts: false\ndomains:\n- domain: x402image.org\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-11-28'\n    published: false\n"
+source_yaml_url: https://artifacts.apis.io/x402image-org/security/x402image-org-domain-security.yml
+summary_line: TLSv1.3
+tags:
+- Image
+- Artificial Intelligence
+- MCP
+- Pay-per-call
+- Automation
+---

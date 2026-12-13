@@ -4,8 +4,8 @@ api_key_in: []
 api_specs:
 - filename: australiawidefirstaid-com-agent-api-openapi.yml
   format: yaml
-  label: Australia Wide First Aid Agent API
-  slug: australia-wide-first-aid-agent-api
+  label: australiawidefirstaid-com Agent API
+  slug: australiawidefirstaid-com-agent-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/australiawidefirstaid-com/openapi/australiawidefirstaid-com-agent-api-openapi.yml
 auth_types: []

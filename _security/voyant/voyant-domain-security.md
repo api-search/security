@@ -635,7 +635,7 @@ tags:
 - Context Management
 - Brand Governance
 - Product Marketing
-- gtm-operations
+- Gtm Operations
 - Marketing Automation
 - Content Generation
 - Competitive Intelligence

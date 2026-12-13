@@ -58,19 +58,30 @@ schemes:
 - name: BasicAuth
   scheme: basic
   sources:
-  - openapi/brocade-openapi.yml
+  - openapi/brocade-chassis-api-openapi.yml
+  - openapi/brocade-interfaces-api-openapi.yml
+  - openapi/brocade-operations-api-openapi.yml
+  - openapi/brocade-session-api-openapi.yml
+  - openapi/brocade-switch-api-openapi.yml
+  - openapi/brocade-zoning-api-openapi.yml
   type: http
 - in: header
   name: SessionToken
   parameter: Authorization
   sources:
-  - openapi/brocade-openapi.yml
+  - openapi/brocade-chassis-api-openapi.yml
+  - openapi/brocade-interfaces-api-openapi.yml
+  - openapi/brocade-operations-api-openapi.yml
+  - openapi/brocade-session-api-openapi.yml
+  - openapi/brocade-switch-api-openapi.yml
+  - openapi/brocade-zoning-api-openapi.yml
   type: apiKey
 slug: brocade-authentication
 source_filename: brocade-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/brocade-openapi.yml\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - header\nschemes:\n- name: BasicAuth\n  type: http\n  scheme: basic\n  sources:\n  - openapi/brocade-openapi.yml\n- name: SessionToken\n  type: apiKey\n  in: header\n  parameter: Authorization\n  sources:\n  - openapi/brocade-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/brocade-chassis-api-openapi.yml, openapi/brocade-interfaces-api-openapi.yml,\n  openapi/brocade-operations-api-openapi.yml, openapi/brocade-session-api-openapi.yml, openapi/brocade-switch-api-openapi.yml,\n  openapi/brocade-zoning-api-openapi.yml\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - header\nschemes:\n- name: BasicAuth\n  type: http\n  scheme: basic\n  sources:\n  - openapi/brocade-chassis-api-openapi.yml\n  - openapi/brocade-interfaces-api-openapi.yml\n  - openapi/brocade-operations-api-openapi.yml\n  - openapi/brocade-session-api-openapi.yml\n  - openapi/brocade-switch-api-openapi.yml\n  - openapi/brocade-zoning-api-openapi.yml\n- name: SessionToken\n  type: apiKey\n  in: header\n  parameter: Authorization\n  sources:\n  - openapi/brocade-chassis-api-openapi.yml\n  - openapi/brocade-interfaces-api-openapi.yml\n  - openapi/brocade-operations-api-openapi.yml\n  - openapi/brocade-session-api-openapi.yml\n\
+  \  - openapi/brocade-switch-api-openapi.yml\n  - openapi/brocade-zoning-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/brocade/authentication/brocade-authentication.yml
 summary_line: apiKey/http · 2 schemes
 tags:

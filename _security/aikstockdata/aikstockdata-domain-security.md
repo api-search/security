@@ -48,6 +48,6 @@ tags:
 - Filings
 - Stocks
 - MCP
-- Llms.txt
+- llms.txt
 - OpenAPI
 ---

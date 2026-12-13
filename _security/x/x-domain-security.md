@@ -138,6 +138,12 @@ api_specs:
   slug: x-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/x/openapi/x-webhooks-api-openapi.yml
+- filename: x-oauth-1-0a-api-openapi.yml
+  format: yaml
+  label: X OAuth 1.0a API
+  slug: x-oauth-1-0a-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/x/openapi/x-oauth-1-0a-api-openapi.yml
 description: 'Domain-level security posture for the hosts X serves its API and developer surface from. Probed by hand rather than by 0-working/probe-domain-security.py: that tool''s shared provider_hosts() helper carries a global EXCLUDE list containing x.com (there to strip social-profile links from other providers'' apis.yml files), so for THIS provider it discards every real host and returns no-hosts. The finding is about our tooling, not about X. Absence of a record below is a real absence, not an unchecked field.'
 domains: []
 hosts:

@@ -35,5 +35,5 @@ tags:
 - Roblox
 - Trading
 - Gaming
-- FairStash
+- Fair Stash
 ---

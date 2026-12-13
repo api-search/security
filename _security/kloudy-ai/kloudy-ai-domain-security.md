@@ -31,8 +31,8 @@ source_yaml_url: https://artifacts.apis.io/kloudy-ai/security/kloudy-ai-domain-s
 summary_line: TLSv1.3 · DMARC
 tags:
 - Artificial Intelligence
-- BotPlatform
+- bot platform
 - Automation
 - Open Source
-- WaterSaving
+- Water Saving
 ---

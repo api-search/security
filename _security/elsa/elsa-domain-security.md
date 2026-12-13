@@ -17,27 +17,33 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: elsaspeak.com
   spf: false
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: elsanow.co
   spf: false
 hosts:
-- cert_expires: Oct  4 07:02:21 2026 GMT
+- cert_expires: Jan 30 06:32:45 2027 GMT
   host: www.elsaspeak.com
   hsts: true
   hsts_max_age: 2592000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  6 14:54:00 2026 GMT
+- cert_expires: Mar  3 03:18:53 2027 GMT
   host: api-external-doc.elsanow.co
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  7 10:25:13 2026 GMT
+- cert_expires: Feb  2 19:15:11 2027 GMT
   host: api.elsanow.io
   hsts: null
   https: true
@@ -55,7 +61,7 @@ slug: elsa-domain-security
 source_filename: elsa-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.elsaspeak.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 07:02:21 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: api-external-doc.elsanow.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 14:54:00 2026 GMT\n  hsts: false\n- host: api.elsanow.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 10:25:13 2026 GMT\n  hsts: null\ndomains:\n- domain: elsaspeak.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: reject\n- domain: elsanow.co\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.elsaspeak.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 06:32:45 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: api-external-doc.elsanow.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 03:18:53 2027 GMT\n  hsts: false\n- host: api.elsanow.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 19:15:11 2027 GMT\n  hsts: null\ndomains:\n- domain: elsaspeak.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: elsanow.co\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/elsa/security/elsa-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

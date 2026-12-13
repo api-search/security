@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: validio-openapi-generated.yml
-  format: yaml
-  label: Validio API
-  slug: validio-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/validio/openapi/_ae-authored/validio-openapi-generated.yml
 - filename: validio-export-api-openapi.yml
   format: yaml
   label: Validio Export API

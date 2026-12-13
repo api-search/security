@@ -1,0 +1,40 @@
+---
+description: ''
+domains:
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-04'
+    published: false
+  dnssec: false
+  domain: jiangjidistillery.com
+  spf: false
+hosts:
+- cert_expires: Feb 26 05:49:52 2027 GMT
+  host: www.jiangjidistillery.com
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 1
+kind: domain-security
+layout: security
+method: probed
+name: Jiangji Distillery Domain Security
+name_suffix: Domain Security
+overview: 'Domain security posture for Jiangji Distillery, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+provider_name: Jiangji Distillery
+provider_slug: jiangji-distillery
+slug: jiangji-distillery-domain-security
+source_filename: jiangji-distillery-domain-security.yml
+source_heading: Domain Security
+source_url: ''
+source_yaml: "generated: '2026-12-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.jiangjidistillery.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 05:49:52 2027 GMT\n  hsts: null\ndomains:\n- domain: jiangjidistillery.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-04'\n    published: false\n"
+source_yaml_url: https://artifacts.apis.io/jiangji-distillery/security/jiangji-distillery-domain-security.yml
+summary_line: TLSv1.3
+tags:
+- Company
+- Spirits
+- Baijiu
+- Liqueur
+- China
+---

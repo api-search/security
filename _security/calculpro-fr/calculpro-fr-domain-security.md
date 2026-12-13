@@ -33,6 +33,6 @@ tags:
 - Construction
 - Engineering
 - Calculators
-- BuildingTools
-- FrenchStandards
+- Building Tools
+- French Standards
 ---

@@ -40,5 +40,5 @@ tags:
 - Agents
 - Marketplace
 - Escrow
-- Early-Access
+- Early Access
 ---

@@ -198,6 +198,12 @@ api_specs:
   slug: microsoft-cognitive-services-private-endpoint-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-cognitive-services/openapi/microsoft-cognitive-services-private-endpoint-connections-api-openapi.yml
+- filename: microsoft-cognitive-services-image-analysis-api-openapi.yml
+  format: yaml
+  label: Microsoft Cognitive Services Image Analysis API
+  slug: microsoft-cognitive-services-image-analysis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-cognitive-services/openapi/microsoft-cognitive-services-image-analysis-api-openapi.yml
 description: ''
 domains:
 - caa:

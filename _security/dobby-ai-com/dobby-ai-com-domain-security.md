@@ -40,7 +40,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Artificial Intelligence
 - Compliance
-- DataPolicy
+- Data Policy
 - Fintech
 - Platform
 ---

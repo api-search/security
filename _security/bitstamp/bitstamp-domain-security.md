@@ -11,16 +11,19 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: bitstamp.net
   spf: true
 hosts:
-- cert_expires: Nov  7 23:59:59 2026 GMT
+- cert_expires: Mar 28 23:59:59 2027 GMT
   host: www.bitstamp.net
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 24 23:59:59 2026 GMT
+- cert_expires: Feb  9 23:59:59 2027 GMT
   host: ws.bitstamp.net
   hsts: null
   https: true
@@ -38,7 +41,7 @@ slug: bitstamp-domain-security
 source_filename: bitstamp-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bitstamp.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  7 23:59:59 2026 GMT\n  hsts: false\n- host: ws.bitstamp.net\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 24 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: bitstamp.net\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bitstamp.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 28 23:59:59 2027 GMT\n  hsts: false\n- host: ws.bitstamp.net\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb  9 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: bitstamp.net\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bitstamp/security/bitstamp-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

@@ -34,6 +34,6 @@ tags:
 - Company
 - Bar
 - Pricing
-- HappyHour
+- Happy Hour
 - Turkey
 ---

@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Swedish
 - Real Estate
-- RentalPricing
+- Rental Pricing
 - Artificial Intelligence
 - Open Source
 ---

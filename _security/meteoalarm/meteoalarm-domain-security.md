@@ -2,11 +2,11 @@
 description: ''
 domains:
 - caa:
-  - 0 issue "letsencrypt.org"
   - 0 issuewild "harica.gr"
   - 0 issue "sectigo.com"
-  - 0 iodef "mailto:noc@geosphere.at"
   - 0 issue "harica.gr"
+  - 0 iodef "mailto:noc@geosphere.at"
+  - 0 issue "letsencrypt.org"
   dmarc: false
   dnssec: false
   domain: meteoalarm.org
@@ -30,12 +30,12 @@ slug: meteoalarm-domain-security
 source_filename: meteoalarm-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: meteoalarm.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 10:06:56 2027 GMT\n  hsts: false\ndomains:\n- domain: meteoalarm.org\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"harica.gr\"\n  - 0 issue \"sectigo.com\"\n  - 0 iodef \"mailto:noc@geosphere.at\"\n  - 0 issue \"harica.gr\"\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: meteoalarm.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 10:06:56 2027 GMT\n  hsts: false\ndomains:\n- domain: meteoalarm.org\n  dnssec: false\n  caa:\n  - 0 issuewild \"harica.gr\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"harica.gr\"\n  - 0 iodef \"mailto:noc@geosphere.at\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: false\n"
 source_yaml_url: https://artifacts.apis.io/meteoalarm/security/meteoalarm-domain-security.yml
 summary_line: TLSv1.3
 tags:
 - Weather
-- EarlyWarning
+- Early Warning
 - Europe
 - Public Service
 - Meteorology

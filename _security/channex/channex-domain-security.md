@@ -179,22 +179,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: channex.io
   spf: true
 hosts:
-- cert_expires: Sep 29 18:54:21 2026 GMT
+- cert_expires: Feb  5 14:38:18 2027 GMT
   host: channex.io
-  hsts: false
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  2 07:01:31 2026 GMT
+- cert_expires: Feb 26 22:34:11 2027 GMT
   host: docs.channex.io
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov  5 23:59:59 2026 GMT
+- cert_expires: Mar 23 23:59:59 2027 GMT
   host: secure.channex.io
   hsts: null
   https: true
@@ -205,14 +209,14 @@ layout: security
 method: probed
 name: Channex Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Channex, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Channex, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Channex
 provider_slug: channex
 slug: channex-domain-security
 source_filename: channex-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: channex.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 18:54:21 2026 GMT\n  hsts: false\n- host: docs.channex.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  2 07:01:31 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: secure.channex.io\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov  5 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: channex.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: channex.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 14:38:18 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.channex.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 22:34:11 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: secure.channex.io\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 23 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: channex.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/channex/security/channex-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -65,7 +65,7 @@ source_yaml_url: https://artifacts.apis.io/google-adsense/authentication/google-
 summary_line: apiKey/oauth2 · 2 schemes
 tags:
 - Ad Units
-- AdSense
+- AD Sense
 - Advertising
 - Monetization
 - Publishers

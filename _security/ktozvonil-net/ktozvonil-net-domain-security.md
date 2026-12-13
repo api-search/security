@@ -64,7 +64,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Telecommunications
 - Spam Detection
-- CommunityReviews
+- Community Reviews
 - Russian
 - Phone Number Lookup
 ---

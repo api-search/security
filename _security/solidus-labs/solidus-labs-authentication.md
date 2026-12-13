@@ -75,12 +75,12 @@ tags:
 - Compliance
 - RegTech
 - Trade Surveillance
-- market-integrity
+- Market Integrity
 - Transaction Monitoring
 - Digital Assets
 - Cryptocurrency
 - Blockchain
-- TokenSecurity
+- Token Security
 - Scam Detection
 - Smart Contracts
 - AML

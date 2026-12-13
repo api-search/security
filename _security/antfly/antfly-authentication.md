@@ -123,6 +123,96 @@ api_specs:
   slug: antfly-api-key-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/antfly/openapi/antfly-api-key-api-openapi.yml
+- filename: antfly-chat-completions-api-openapi.yml
+  format: yaml
+  label: Antfly Chat Completions API
+  slug: antfly-chat-completions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-chat-completions-api-openapi.yml
+- filename: antfly-chunk-api-openapi.yml
+  format: yaml
+  label: Antfly Chunk API
+  slug: antfly-chunk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-chunk-api-openapi.yml
+- filename: antfly-db-api-openapi.yml
+  format: yaml
+  label: Antfly Db API
+  slug: antfly-db-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-db-api-openapi.yml
+- filename: antfly-decisions-api-openapi.yml
+  format: yaml
+  label: Antfly Decisions API
+  slug: antfly-decisions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-decisions-api-openapi.yml
+- filename: antfly-dictate-api-openapi.yml
+  format: yaml
+  label: Antfly Dictate API
+  slug: antfly-dictate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-dictate-api-openapi.yml
+- filename: antfly-embed-api-openapi.yml
+  format: yaml
+  label: Antfly Embed API
+  slug: antfly-embed-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-embed-api-openapi.yml
+- filename: antfly-extract-api-openapi.yml
+  format: yaml
+  label: Antfly Extract API
+  slug: antfly-extract-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-extract-api-openapi.yml
+- filename: antfly-generate-api-openapi.yml
+  format: yaml
+  label: Antfly Generate API
+  slug: antfly-generate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-generate-api-openapi.yml
+- filename: antfly-predict-api-openapi.yml
+  format: yaml
+  label: Antfly Predict API
+  slug: antfly-predict-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-predict-api-openapi.yml
+- filename: antfly-predictors-api-openapi.yml
+  format: yaml
+  label: Antfly Predictors API
+  slug: antfly-predictors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-predictors-api-openapi.yml
+- filename: antfly-read-api-openapi.yml
+  format: yaml
+  label: Antfly Read API
+  slug: antfly-read-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-read-api-openapi.yml
+- filename: antfly-rerank-api-openapi.yml
+  format: yaml
+  label: Antfly Rerank API
+  slug: antfly-rerank-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-rerank-api-openapi.yml
+- filename: antfly-rewrite-api-openapi.yml
+  format: yaml
+  label: Antfly Rewrite API
+  slug: antfly-rewrite-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-rewrite-api-openapi.yml
+- filename: antfly-transcribe-api-openapi.yml
+  format: yaml
+  label: Antfly Transcribe API
+  slug: antfly-transcribe-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-transcribe-api-openapi.yml
+- filename: antfly-transcription-api-openapi.yml
+  format: yaml
+  label: Antfly Transcription API
+  slug: antfly-transcription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/antfly/openapi/antfly-transcription-api-openapi.yml
 auth_types:
 - apiKey
 - http

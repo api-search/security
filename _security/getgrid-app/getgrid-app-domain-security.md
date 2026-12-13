@@ -31,5 +31,5 @@ source_yaml_url: https://artifacts.apis.io/getgrid-app/security/getgrid-app-doma
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Cash Advance
-- PayBoost
+- Pay Boost
 ---

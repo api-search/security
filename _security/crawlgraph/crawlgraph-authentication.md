@@ -71,7 +71,7 @@ source_yaml_url: https://artifacts.apis.io/crawlgraph/authentication/crawlgraph-
 summary_line: http · 1 scheme
 tags:
 - SEO
-- backlink-intelligence
+- Backlink Intelligence
 - MarTech
 - Competitive Intelligence
 - Web Data

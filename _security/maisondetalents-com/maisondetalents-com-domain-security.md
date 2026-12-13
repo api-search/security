@@ -35,5 +35,5 @@ tags:
 - Recruiting
 - Luxury Retail
 - South Korea
-- JobPlatform
+- Job Platform
 ---

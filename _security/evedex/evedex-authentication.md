@@ -844,6 +844,6 @@ tags:
 - Market Data
 - Blockchain
 - Web3
-- arbitrum-layer3
+- Arbitrum layer3
 - Fintech
 ---

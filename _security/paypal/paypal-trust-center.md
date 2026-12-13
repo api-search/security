@@ -108,12 +108,6 @@ api_specs:
   slug: paypal-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/paypal/openapi/paypal-templates-api-openapi.yml
-- filename: paypal-trackers-api-openapi.yml
-  format: yaml
-  label: PayPal Trackers API
-  slug: paypal-trackers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/paypal/openapi/paypal-trackers-api-openapi.yml
 - filename: paypal-trackers-batch-api-openapi.yml
   format: yaml
   label: PayPal Trackers-Batch API
@@ -162,29 +156,35 @@ api_specs:
   slug: paypal-webhooks-lookup-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/paypal/openapi/paypal-webhooks-lookup-api-openapi.yml
+- filename: paypal-trackers-api-openapi.yml
+  format: yaml
+  label: PayPal Trackers API
+  slug: paypal-trackers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paypal/openapi/paypal-trackers-api-openapi.yml
 certification_count: 5
 certifications:
-- PCI DSS
-- PCI P2PE
-- ISO/IEC 27001
-- SOC 1
-- SOC 2 Type II
+- PCI DSS (Level 1 service provider)
+- PCI P2PE (Point-to-point encryption for in-person card acceptance)
+- ISO/IEC 27001 (Information Security Management System certification)
+- SOC 1 (gated)
+- SOC 2 Type II (gated)
 description: PayPal's security & compliance posture, captured from the PayPal Trust Center (paypal-trustcenter.com, powered by SafeBase). PayPal operates as a PCI DSS Level 1 payment provider and maintains ISO/IEC 27001, PCI P2PE, and SOC 1 / SOC 2 reporting; full reports and bridge letters are gated behind Trust Center verification. This is the searched, human-verified fill (the automated probe does not clear the trust.<domain> keyword threshold since PayPal's trust center is on a distinct SafeBase-hosted domain).
 kind: trust-center
 layout: security
 name: PayPal Trust Center
 name_suffix: Trust Center
-overview: PayPal maintains a public trust center documenting PCI DSS, PCI P2PE, ISO/IEC 27001, SOC 1, and SOC 2 Type II compliance.
+overview: PayPal maintains a public trust center documenting PCI DSS (Level 1 service provider), PCI P2PE (Point-to-point encryption for in-person card acceptance), ISO/IEC 27001 (Information Security Management System certification), SOC 1 (gated), and SOC 2 Type II (gated) compliance.
 provider_name: PayPal
 provider_slug: paypal
 slug: paypal-trust-center
 source_filename: paypal-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-14'\nmethod: searched\nprobe: false\nsource: https://www.paypal-trustcenter.com/\nurl: https://www.paypal-trustcenter.com/\ndescription: >-\n  PayPal's security & compliance posture, captured from the PayPal Trust Center\n  (paypal-trustcenter.com, powered by SafeBase). PayPal operates as a PCI DSS\n  Level 1 payment provider and maintains ISO/IEC 27001, PCI P2PE, and SOC 1 /\n  SOC 2 reporting; full reports and bridge letters are gated behind Trust Center\n  verification. This is the searched, human-verified fill (the automated probe\n  does not clear the trust.<domain> keyword threshold since PayPal's trust\n  center is on a distinct SafeBase-hosted domain).\ncertifications:\n  - {name: PCI DSS, level: Level 1 service provider, note: Highest level for payment processors; Attestation of Compliance available.}\n  - {name: PCI P2PE, scope: Point-to-point encryption for in-person card acceptance.}\n  - {name: ISO/IEC 27001, note: Information Security Management\
-  \ System (ISMS) certification.}\n  - {name: SOC 1, availability: gated, note: Report on controls over financial reporting.}\n  - {name: SOC 2 Type II, availability: gated, cadence: annual, note: Report + quarterly bridge letters; also covers Simility (fraud prevention).}\nreport_access:\n  portal: https://www.paypal-trustcenter.com/\n  gating: Reports and bridge letters are downloadable after Trust Center verification (SafeBase NDA/verification flow).\n  cadence: Compliance documentation and bridge letters updated quarterly.\nnotes: >-\n  Venmo (a PayPal service) received PCI DSS certification against the v4.0.1\n  standard per a recent Trust Center update.\nevidence:\n  - {source: https://www.paypal-trustcenter.com/, keywords: [pci dss, pci p2pe, iso/iec 27001, soc 1, soc 2, trust center]}\n"
+source_yaml: "generated: '2026-07-14'\nmethod: searched\nprobe: false\nsource: https://www.paypal-trustcenter.com/\nurl: https://www.paypal-trustcenter.com/\ndescription: >-\n  PayPal's security & compliance posture, captured from the PayPal Trust Center\n  (paypal-trustcenter.com, powered by SafeBase). PayPal operates as a PCI DSS\n  Level 1 payment provider and maintains ISO/IEC 27001, PCI P2PE, and SOC 1 /\n  SOC 2 reporting; full reports and bridge letters are gated behind Trust Center\n  verification. This is the searched, human-verified fill (the automated probe\n  does not clear the trust.<domain> keyword threshold since PayPal's trust\n  center is on a distinct SafeBase-hosted domain).\ncertifications:\n  - \"PCI DSS (Level 1 service provider)\"\n  - \"PCI P2PE (Point-to-point encryption for in-person card acceptance)\"\n  - \"ISO/IEC 27001 (Information Security Management System certification)\"\n  - \"SOC 1 (gated)\"\n  - \"SOC 2 Type II (gated)\"\nreport_access:\n  portal: https://www.paypal-trustcenter.com/\n\
+  \  gating: Reports and bridge letters are downloadable after Trust Center verification (SafeBase NDA/verification flow).\n  cadence: Compliance documentation and bridge letters updated quarterly.\nnotes: >-\n  Venmo (a PayPal service) received PCI DSS certification against the v4.0.1\n  standard per a recent Trust Center update.\nevidence:\n  - {source: https://www.paypal-trustcenter.com/, keywords: [pci dss, pci p2pe, iso/iec 27001, soc 1, soc 2, trust center]}\n"
 source_yaml_url: https://artifacts.apis.io/paypal/security/paypal-trust-center.yml
-summary_line: PCI DSS, PCI P2PE, ISO/IEC 27001, SOC 1, SOC 2 Type II
+summary_line: PCI DSS (Level 1 service provider), PCI P2PE (Point-to-point encryption for in-person card acceptance), ISO/IEC 27001 (Information Security Management System certification), SOC 1 (gated), SOC 2 Type II (gated)
 tags:
 - PayPal
 - Billing

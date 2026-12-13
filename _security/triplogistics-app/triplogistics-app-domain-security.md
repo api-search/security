@@ -34,8 +34,8 @@ source_yaml_url: https://artifacts.apis.io/triplogistics-app/security/triplogist
 summary_line: TLSv1.3 · HSTS
 tags:
 - Travel
-- AI
+- Artificial Intelligence
 - Booking
 - Claude
-- Affiliate
+- Affiliates
 ---

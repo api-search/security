@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Consulting
 - Construction
-- ForensicAnalysis
-- ScheduleDelay
+- Forensic Analysis
+- Schedule Delay
 - Ontario
 ---

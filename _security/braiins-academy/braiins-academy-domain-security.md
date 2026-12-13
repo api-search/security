@@ -157,7 +157,6 @@ tags:
 - Mining Pool
 - Mining Firmware
 - Blockchain
-- Stratum V2
 - Hashrate Marketplace
 - Mining Management
 - ASIC

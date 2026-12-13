@@ -34,5 +34,5 @@ tags:
 - Artificial Intelligence
 - Browser Extension
 - Privacy
-- UserControl
+- User Control
 ---

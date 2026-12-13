@@ -40,7 +40,7 @@ tags:
 - Biotechnology
 - Clinical Trials
 - Immunology
-- inflammation
+- Inflammation
 - Innate Immunity
 - gelsolin
 - Protein Therapeutics
@@ -49,5 +49,5 @@ tags:
 - Rare Disease
 - Drug Development
 - Life Sciences
-- content-api
+- Content API
 ---

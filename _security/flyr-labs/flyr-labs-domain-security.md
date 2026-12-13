@@ -89,9 +89,9 @@ tags:
 - Revenue Management
 - Dynamic Pricing
 - Artificial Intelligence
-- airline-retailing
+- Airline Retailing
 - NDC
-- offer-and-order
+- Offer and Order
 - Hotel Technology
 - Forecasting
 - Cargo

@@ -270,28 +270,67 @@ api_specs:
   slug: cryptoquant-xrp-network-indicator-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-xrp-network-indicator-api-openapi.yml
+- filename: cryptoquant-exchange-flows-api-openapi.yml
+  format: yaml
+  label: CryptoQuant Exchange Flows API
+  slug: cryptoquant-exchange-flows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-exchange-flows-api-openapi.yml
+- filename: cryptoquant-indicator-api-openapi.yml
+  format: yaml
+  label: CryptoQuant Indicator API
+  slug: cryptoquant-indicator-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-indicator-api-openapi.yml
+- filename: cryptoquant-inter-entity-flows-api-openapi.yml
+  format: yaml
+  label: CryptoQuant Inter-Entity Flows API
+  slug: cryptoquant-inter-entity-flows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-inter-entity-flows-api-openapi.yml
+- filename: cryptoquant-market-data-api-openapi.yml
+  format: yaml
+  label: CryptoQuant Market Data API
+  slug: cryptoquant-market-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-market-data-api-openapi.yml
+- filename: cryptoquant-mining-pool-flows-api-openapi.yml
+  format: yaml
+  label: CryptoQuant Mining Pool Flows API
+  slug: cryptoquant-mining-pool-flows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-mining-pool-flows-api-openapi.yml
+- filename: cryptoquant-network-data-api-openapi.yml
+  format: yaml
+  label: CryptoQuant Network Data API
+  slug: cryptoquant-network-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-network-data-api-openapi.yml
 description: ''
 domains:
 - caa:
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
-  - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog; cansignhttpexchanges=yes"
   - 0 issue "ssl.com"
   - 0 issuewild "amazon.com"
+  - 0 issuewild "comodoca.com"
+  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
+  - 0 issuewild "letsencrypt.org"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: cryptoquant.com
   spf: true
 hosts:
-- cert_expires: Aug 21 07:58:39 2026 GMT
+- cert_expires: Feb 14 10:55:41 2027 GMT
   host: cryptoquant.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 21 07:58:39 2026 GMT
+- cert_expires: Feb 14 10:55:41 2027 GMT
   host: api.cryptoquant.com
   hsts: null
   https: true
@@ -309,7 +348,7 @@ slug: cryptoquant-domain-security
 source_filename: cryptoquant-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cryptoquant.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 21 07:58:39 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.cryptoquant.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 21 07:58:39 2026 GMT\n  hsts: null\ndomains:\n- domain: cryptoquant.com\n  dnssec: true\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cryptoquant.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 10:55:41 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.cryptoquant.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 10:55:41 2027 GMT\n  hsts: null\ndomains:\n- domain: cryptoquant.com\n  dnssec: true\n  caa:\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cryptoquant/security/cryptoquant-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

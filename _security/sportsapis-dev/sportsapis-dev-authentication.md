@@ -1,19 +1,12 @@
 ---
-anonymous_access: false
+anonymous_access: true
 api_key_in: []
-api_specs:
-- filename: sportsapis-dev-openapi-generated.yml
-  format: yaml
-  label: SportsAPIs.dev API
-  slug: sportsapis-dev-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sportsapis-dev/openapi/_ae-authored/sportsapis-dev-openapi-generated.yml
 auth_types: []
-description: Authentication uses an API key passed as a query parameter.
+description: No authentication. The MCP server is documented as "Streamable HTTP, no key, read-only" and answered initialize and tools/list anonymously on 2026-12-06; directory.json is a public GET. Replaces a 2026-12-05 file that recorded The Odds API's apiKey query parameter from a guide about a reviewed provider.
 kind: authentication
 layout: security
-mechanism_count: 1
-method: searched
+mechanism_count: 0
+method: probed
 name: SportsAPIs.dev Authentication
 name_suffix: Authentication
 oauth_flows: []
@@ -22,16 +15,13 @@ provider_name: SportsAPIs.dev
 provider_slug: sportsapis-dev
 scheme_count: 1
 schemes:
-- evidence: GET /sports/{sport}/odds ?apiKey={your_api_key}
-  how_to_obtain: Generate your API key in the provider's dashboard after signing up.
-  location: query
-  name: API Key
-  type: apiKey
+- evidence: anonymous initialize + tools/list returned 200 at https://sportsapis.dev/mcp
+  type: none
 slug: sportsapis-dev-authentication
 source_filename: sportsapis-dev-authentication.yml
 source_heading: Authentication Profile
-source_url: https://sportsapis.dev/sports-mcp-servers#sportsapis-mcp
-source_yaml: "generated: '2026-10-18'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://sportsapis.dev/sports-mcp-servers#sportsapis-mcp\nsources:\n- https://sportsapis.dev/sports-mcp-servers#sportsapis-mcp\n- https://sportsapis.dev/guides/getting-started\ndescription: Authentication uses an API key passed as a query parameter.\nschemes:\n- type: apiKey\n  name: API Key\n  evidence: GET /sports/{sport}/odds ?apiKey={your_api_key}\n  location: query\n  how_to_obtain: Generate your API key in the provider's dashboard after signing up.\nnote: No other authentication methods (OAuth, HTTP, etc.) are documented on the provided pages.\ndocs: https://sportsapis.dev/sports-mcp-servers#sportsapis-mcp\n"
+source_url: https://sportsapis.dev/llms.txt
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: https://sportsapis.dev/mcp\nsources:\n- https://sportsapis.dev/llms.txt\n- https://sportsapis.dev/mcp\ndescription: No authentication. The MCP server is documented as \"Streamable HTTP, no key, read-only\" and answered initialize and tools/list anonymously on 2026-12-06; directory.json is a public GET. Replaces a 2026-12-05 file that recorded The Odds API's apiKey query parameter from a guide about a reviewed provider.\nschemes:\n- type: none\n  evidence: anonymous initialize + tools/list returned 200 at https://sportsapis.dev/mcp\ndocs: https://sportsapis.dev/sports-mcp-servers#sportsapis-mcp\n"
 source_yaml_url: https://artifacts.apis.io/sportsapis-dev/authentication/sportsapis-dev-authentication.yml
 summary_line: 1 scheme
 tags:
@@ -40,4 +30,6 @@ tags:
 - Odds
 - Data
 - Gambling
+- Directory
+- MCP
 ---

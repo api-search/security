@@ -37,8 +37,8 @@ source_yaml_url: https://artifacts.apis.io/mailsocket-app/security/mailsocket-ap
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Email
-- DisposableInbox
-- ServiceShutdown
+- Disposable Inbox
+- Service Shutdown
 - Developer Tools
 - Company
 ---

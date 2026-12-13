@@ -2,24 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: jira-issue-comments-api-openapi.yml
-  format: yaml
-  label: Jira Issue Comments API
-  slug: jira-issue-comments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jira/openapi/jira-issue-comments-api-openapi.yml
-- filename: jira-issue-priorities-api-openapi.yml
-  format: yaml
-  label: Jira Issue Priorities API
-  slug: jira-issue-priorities-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jira/openapi/jira-issue-priorities-api-openapi.yml
-- filename: jira-issue-search-api-openapi.yml
-  format: yaml
-  label: Jira Issue Search API
-  slug: jira-issue-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jira/openapi/jira-issue-search-api-openapi.yml
 - filename: jira-issue-statuses-api-openapi.yml
   format: yaml
   label: Jira Issue Statuses API
@@ -32,36 +14,6 @@ api_specs:
   slug: jira-issue-transitions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jira/openapi/jira-issue-transitions-api-openapi.yml
-- filename: jira-issue-types-api-openapi.yml
-  format: yaml
-  label: Jira Issue Types API
-  slug: jira-issue-types-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jira/openapi/jira-issue-types-api-openapi.yml
-- filename: jira-issues-api-openapi.yml
-  format: yaml
-  label: Jira Issues API
-  slug: jira-issues-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jira/openapi/jira-issues-api-openapi.yml
-- filename: jira-projects-api-openapi.yml
-  format: yaml
-  label: Jira Projects API
-  slug: jira-projects-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jira/openapi/jira-projects-api-openapi.yml
-- filename: jira-issue-comments-api-openapi.yml
-  format: yaml
-  label: Atlassian Jira Issue Comments API
-  slug: atlassian-jira-issue-comments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jira/openapi/jira-issue-comments-api-openapi.yml
-- filename: jira-issue-search-api-openapi.yml
-  format: yaml
-  label: Atlassian Jira Issue Search API
-  slug: atlassian-jira-issue-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jira/openapi/jira-issue-search-api-openapi.yml
 - filename: jira-issue-transitions-api-openapi.yml
   format: yaml
   label: Atlassian Jira Issue Transitions API
@@ -74,18 +26,6 @@ api_specs:
   slug: atlassian-jira-issue-worklogs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jira/openapi/jira-issue-worklogs-api-openapi.yml
-- filename: jira-issues-api-openapi.yml
-  format: yaml
-  label: Atlassian Jira Issues API
-  slug: atlassian-jira-issues-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jira/openapi/jira-issues-api-openapi.yml
-- filename: jira-projects-api-openapi.yml
-  format: yaml
-  label: Atlassian Jira Projects API
-  slug: atlassian-jira-projects-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jira/openapi/jira-projects-api-openapi.yml
 - filename: jira-users-api-openapi.yml
   format: yaml
   label: Atlassian Jira Users API
@@ -602,12 +542,6 @@ api_specs:
   slug: jira-request-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jira/openapi/jira-request-api-openapi.yml
-- filename: jira-rest-api-openapi.yml
-  format: yaml
-  label: Jira Rest API
-  slug: jira-rest-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jira/openapi/jira-rest-api-openapi.yml
 - filename: jira-screen-schemes-api-openapi.yml
   format: yaml
   label: Jira Screen schemes API
@@ -752,18 +686,72 @@ api_specs:
   slug: jira-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jira/openapi/jira-workflows-api-openapi.yml
+- filename: jira-agents-api-openapi.yml
+  format: yaml
+  label: Jira Agents API
+  slug: jira-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jira/openapi/jira-agents-api-openapi.yml
+- filename: jira-policies-api-openapi.yml
+  format: yaml
+  label: Jira Policies API
+  slug: jira-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jira/openapi/jira-policies-api-openapi.yml
+- filename: jira-issue-comments-api-openapi.yml
+  format: yaml
+  label: Jira Issue Comments API
+  slug: jira-issue-comments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jira/openapi/jira-issue-comments-api-openapi.yml
+- filename: jira-issue-priorities-api-openapi.yml
+  format: yaml
+  label: Jira Issue Priorities API
+  slug: jira-issue-priorities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jira/openapi/jira-issue-priorities-api-openapi.yml
+- filename: jira-issue-search-api-openapi.yml
+  format: yaml
+  label: Jira Issue Search API
+  slug: jira-issue-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jira/openapi/jira-issue-search-api-openapi.yml
+- filename: jira-issue-types-api-openapi.yml
+  format: yaml
+  label: Jira Issue Types API
+  slug: jira-issue-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jira/openapi/jira-issue-types-api-openapi.yml
+- filename: jira-issues-api-openapi.yml
+  format: yaml
+  label: Jira Issues API
+  slug: jira-issues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jira/openapi/jira-issues-api-openapi.yml
 - filename: jira-knowledge-base-api-openapi.yml
   format: yaml
   label: Jira Knowledge Base API
   slug: jira-knowledge-base-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jira/openapi/jira-knowledge-base-api-openapi.yml
+- filename: jira-projects-api-openapi.yml
+  format: yaml
+  label: Jira Projects API
+  slug: jira-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jira/openapi/jira-projects-api-openapi.yml
 - filename: jira-request-type-api-openapi.yml
   format: yaml
   label: Jira Request Type API
   slug: jira-request-type-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jira/openapi/jira-request-type-api-openapi.yml
+- filename: jira-rest-api-openapi.yml
+  format: yaml
+  label: Jira Rest API
+  slug: jira-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jira/openapi/jira-rest-api-openapi.yml
 auth_types:
 - http
 - oauth2

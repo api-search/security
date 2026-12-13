@@ -58,7 +58,7 @@ tags:
 - Cloud-Native
 - Framework
 - Java
-- MicroProfile
+- Micro Profile
 - Microservices
 - Oracle
 - Reactive

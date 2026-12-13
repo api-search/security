@@ -44,6 +44,24 @@ api_specs:
   slug: akool-video-translation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akool/openapi/akool-video-translation-api-openapi.yml
+- filename: akool-marketplace-run-api-openapi.yml
+  format: yaml
+  label: Akool Marketplace Run API
+  slug: akool-marketplace-run-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akool/openapi/akool-marketplace-run-api-openapi.yml
+- filename: akool-model-hub-client-api-openapi.yml
+  format: yaml
+  label: Akool Model Hub Client API
+  slug: akool-model-hub-client-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akool/openapi/akool-model-hub-client-api-openapi.yml
+- filename: akool-pricing-api-openapi.yml
+  format: yaml
+  label: Akool Pricing API
+  slug: akool-pricing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akool/openapi/akool-pricing-api-openapi.yml
 auth_types:
 - http
 - apiKey

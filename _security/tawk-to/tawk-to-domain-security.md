@@ -34,6 +34,6 @@ tags:
 - Company
 - Live Chat
 - Customer Service
-- FreeSoftware
+- Free Software
 - Developer Tools
 ---

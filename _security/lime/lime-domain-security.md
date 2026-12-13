@@ -41,11 +41,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: li.me
   spf: true
 hosts:
-- cert_expires: Aug 27 18:10:46 2026 GMT
+- cert_expires: Feb 21 09:58:34 2027 GMT
   host: www.li.me
   hsts: null
   https: true
@@ -63,7 +66,7 @@ slug: lime-domain-security
 source_filename: lime-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.li.me\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 27 18:10:46 2026 GMT\n  hsts: null\ndomains:\n- domain: li.me\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.li.me\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 09:58:34 2027 GMT\n  hsts: null\ndomains:\n- domain: li.me\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/lime/security/lime-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

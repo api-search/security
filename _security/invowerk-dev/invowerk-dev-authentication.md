@@ -69,7 +69,7 @@ source_yaml_url: https://artifacts.apis.io/invowerk-dev/authentication/invowerk-
 summary_line: apiKey · 1 scheme
 tags:
 - Invoicing
-- e-invoice
+- E-invoice
 - PDF
 - Germany
 ---

@@ -31,7 +31,7 @@ summary_line: TLSv1.3
 tags:
 - Company
 - Artificial Intelligence
-- DataReview
+- Data Review
 - CI/CD
 - Data Quality
 ---

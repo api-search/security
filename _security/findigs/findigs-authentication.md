@@ -50,10 +50,10 @@ source_yaml: "generated: '2026-08-12'\nmethod: derived\nsource: openapi/findigs-
 source_yaml_url: https://artifacts.apis.io/findigs/authentication/findigs-authentication.yml
 summary_line: apiKey · 1 scheme
 tags:
-- rental-screening
+- Rental Screening
 - Tenant Screening
 - Resident Screening
-- rental-application
+- Rental Application
 - Underwriting
 - Decisioning
 - Identity Verification

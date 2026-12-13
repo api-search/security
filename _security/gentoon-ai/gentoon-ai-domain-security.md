@@ -35,5 +35,5 @@ tags:
 - Webtoon
 - Creative
 - Platform
-- GenToon
+- Gen Toon
 ---

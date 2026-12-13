@@ -54,18 +54,6 @@ api_specs:
   slug: bond-card-restrictions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bond/openapi/bond-card-restrictions-api-openapi.yml
-- filename: bond-cards-api-openapi.yml
-  format: yaml
-  label: Bond Cards API
-  slug: bond-cards-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bond/openapi/bond-cards-api-openapi.yml
-- filename: bond-credit-api-openapi.yml
-  format: yaml
-  label: Bond Credit API
-  slug: bond-credit-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bond/openapi/bond-credit-api-openapi.yml
 - filename: bond-customers-api-openapi.yml
   format: yaml
   label: Bond Customers API
@@ -108,12 +96,6 @@ api_specs:
   slug: bond-transfer-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bond/openapi/bond-transfer-api-openapi.yml
-- filename: bond-webhooks-api-openapi.yml
-  format: yaml
-  label: Bond Webhooks API
-  slug: bond-webhooks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bond/openapi/bond-webhooks-api-openapi.yml
 description: ''
 domains:
 - caa:

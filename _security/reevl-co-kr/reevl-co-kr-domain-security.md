@@ -36,7 +36,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Real Estate
 - Analytics
-- AI
+- Artificial Intelligence
 - South Korea
 - Property Data
 ---

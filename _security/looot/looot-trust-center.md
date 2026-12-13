@@ -590,7 +590,7 @@ slug: looot-trust-center
 source_filename: looot-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-10-05'\nmethod: searched\nprobe: true\nsource: https://looot.ai/security\nurl: https://looot.ai/security\ncertifications: []\nevidence:\n- source: https://looot.ai/security\n  keywords:\n  - soc 2\n  - compliance certification\ncertifications_not_held:\n- SOC 2\ncertification_quotes:\n  SOC 2: What we don&#x27;t claim | looot does not carry SOC 2 or any other third-party compliance certification,\n    and we won&#x27;t\ncertifications_checked:\n  date: '2026-11-11'\n  by: probe-security-programs.classify_certs\n  note: a certification is listed only when the trust page states it as held (roadmap#1133)\n"
+source_yaml: "generated: '2026-12-06'\nmethod: searched\nprobe: true\nsource: https://looot.ai/security\nurl: https://looot.ai/security\ncertifications_not_held:\n- SOC 2\ncertification_quotes:\n  SOC 2: What we don&#x27;t claim | looot does not carry SOC 2 or any other third-party compliance\n    certification, and we won&#x27;t\nevidence:\n- source: https://looot.ai/security\n  keywords:\n  - soc 2\n  - compliance certification\n"
 source_yaml_url: https://artifacts.apis.io/looot/security/looot-trust-center.yml
 summary_line: trust center published
 tags:
@@ -598,5 +598,10 @@ tags:
 - Artificial Intelligence
 - Data
 - Integration
+- Data API
+- AI Agents
+- Email Lookup
+- SEO Tools
+- Automation
 trust_url: https://looot.ai/security
 ---

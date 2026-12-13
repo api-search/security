@@ -3,18 +3,6 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: oddsrelay-account-api-openapi.yml
-  format: yaml
-  label: OddsRelay Account API
-  slug: oddsrelay-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oddsrelay/openapi/oddsrelay-account-api-openapi.yml
-- filename: oddsrelay-discovery-api-openapi.yml
-  format: yaml
-  label: OddsRelay Discovery API
-  slug: oddsrelay-discovery-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oddsrelay/openapi/oddsrelay-discovery-api-openapi.yml
 - filename: oddsrelay-odds-api-openapi.yml
   format: yaml
   label: OddsRelay Odds API
@@ -27,6 +15,24 @@ api_specs:
   slug: oddsrelay-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oddsrelay/openapi/oddsrelay-service-api-openapi.yml
+- filename: oddsrelay-account-api-openapi.yml
+  format: yaml
+  label: OddsRelay Account API
+  slug: oddsrelay-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oddsrelay/openapi/oddsrelay-account-api-openapi.yml
+- filename: oddsrelay-discovery-api-openapi.yml
+  format: yaml
+  label: OddsRelay Discovery API
+  slug: oddsrelay-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oddsrelay/openapi/oddsrelay-discovery-api-openapi.yml
+- filename: oddsrelay-historical-api-openapi.yml
+  format: yaml
+  label: OddsRelay Historical API
+  slug: oddsrelay-historical-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oddsrelay/openapi/oddsrelay-historical-api-openapi.yml
 auth_types:
 - apiKey
 - http

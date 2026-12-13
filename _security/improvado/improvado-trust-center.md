@@ -96,6 +96,12 @@ api_specs:
   slug: improvado-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/improvado/openapi/improvado-workspaces-api-openapi.yml
+- filename: improvado-dashboards-api-openapi.yml
+  format: yaml
+  label: Improvado Dashboards API
+  slug: improvado-dashboards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/improvado/openapi/improvado-dashboards-api-openapi.yml
 certification_count: 3
 certifications:
 - SOC 2
@@ -113,7 +119,7 @@ slug: improvado-trust-center
 source_filename: improvado-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: searched\nprobe: true\nsource: https://trust.improvado.io/\nurl: https://trust.improvado.io/\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://trust.improvado.io/\n  keywords:\n  - soc 2\n  - hipaa\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-06'\nmethod: searched\nprobe: true\nsource: https://trust.improvado.io/\nurl: https://trust.improvado.io/\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://trust.improvado.io/\n  keywords:\n  - soc 2\n  - hipaa\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/improvado/security/improvado-trust-center.yml
 summary_line: SOC 2, HIPAA, GDPR
 tags:

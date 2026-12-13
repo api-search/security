@@ -30,6 +30,6 @@ source_yaml: "generated: '2026-11-13'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/jpfreesoft-com/security/jpfreesoft-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:
-- FreeSoftware
+- Free Software
 - PDF Tools
 ---

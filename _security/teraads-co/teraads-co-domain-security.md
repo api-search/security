@@ -36,10 +36,8 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/teraads-co/security/teraads-co-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:
-- Advertising
-- AI
 - Shopify
-- Marketing
-- Analytics
-- Company
+- Artificial Intelligence
+- Meta Ads
+- Google Ads
 ---

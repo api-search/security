@@ -4,6 +4,9 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: ctrip.com
   spf: true
@@ -27,7 +30,7 @@ slug: ctrip-domain-security
 source_filename: ctrip-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ctrip.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr 12 09:11:55 2027 GMT\n  hsts: true\n  hsts_max_age: 120\ndomains:\n- domain: ctrip.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ctrip.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr 12 09:11:55 2027 GMT\n  hsts: true\n  hsts_max_age: 120\ndomains:\n- domain: ctrip.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ctrip/security/ctrip-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:

@@ -7,7 +7,7 @@ api_specs:
   label: HiveMQ MQTT over WebSocket
   slug: mqtt-websocket
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/hivemq/asyncapi/hivemq-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/hivemq/refs/heads/main/asyncapi/hivemq-asyncapi.yml
 - filename: hivemq-data-hub-api-openapi.yml
   format: yaml
   label: HiveMQ Data Hub API

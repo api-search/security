@@ -85,7 +85,7 @@ tags:
 - Website Auditing
 - Developer Tools
 - Webhook
-- Llms.txt
+- llms.txt
 - A2A
 - MCP
 - Scanning

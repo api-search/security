@@ -48,6 +48,42 @@ api_specs:
   slug: meta-api-shipping
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dpd-group/openapi/dpd-group-shipping-api-openapi.yml
+- filename: dpd-group-courierordertag-api-openapi.yml
+  format: yaml
+  label: DPD Group Courier Order Tag API
+  slug: dpd-group-courierordertag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dpd-group/openapi/dpd-group-courierordertag-api-openapi.yml
+- filename: dpd-group-dropoffpintag-api-openapi.yml
+  format: yaml
+  label: DPD Group Drop Off Pin Tag API
+  slug: dpd-group-dropoffpintag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dpd-group/openapi/dpd-group-dropoffpintag-api-openapi.yml
+- filename: dpd-group-labelsprotocolstag-api-openapi.yml
+  format: yaml
+  label: DPD Group Labels Protocols Tag API
+  slug: dpd-group-labelsprotocolstag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dpd-group/openapi/dpd-group-labelsprotocolstag-api-openapi.yml
+- filename: dpd-group-packagesparcelstag-api-openapi.yml
+  format: yaml
+  label: DPD Group Packages Parcels Tag API
+  slug: dpd-group-packagesparcelstag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dpd-group/openapi/dpd-group-packagesparcelstag-api-openapi.yml
+- filename: dpd-group-postalcodetag-api-openapi.yml
+  format: yaml
+  label: DPD Group Postal Code Tag API
+  slug: dpd-group-postalcodetag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dpd-group/openapi/dpd-group-postalcodetag-api-openapi.yml
+- filename: dpd-group-returnparceltag-api-openapi.yml
+  format: yaml
+  label: DPD Group Return Parcel Tag API
+  slug: dpd-group-returnparceltag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dpd-group/openapi/dpd-group-returnparceltag-api-openapi.yml
 description: ''
 domains:
 - caa: []

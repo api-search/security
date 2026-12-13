@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/aucadastre-fr/security/aucadastre-fr-
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Cadastre
-- urbanisme
+- Urbanisme
 - Geospatial
 - France
 - Public Data

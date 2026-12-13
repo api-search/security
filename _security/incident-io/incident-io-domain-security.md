@@ -552,28 +552,97 @@ api_specs:
   slug: incident-io-workflows-v2-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/incident-io/openapi/incident-io-workflows-v2-api-openapi.yml
+- filename: incident-io-alert-attachments-v2-api-openapi.yml
+  format: yaml
+  label: Incident.io Alert Attachments V2 API
+  slug: incident-io-alert-attachments-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-alert-attachments-v2-api-openapi.yml
+- filename: incident-io-alert-grouping-preferences-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Alert Grouping Preferences V3 API
+  slug: incident-io-alert-grouping-preferences-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-alert-grouping-preferences-v3-api-openapi.yml
+- filename: incident-io-alert-rules-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Alert Rules V3 API
+  slug: incident-io-alert-rules-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-alert-rules-v3-api-openapi.yml
+- filename: incident-io-call-routes-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Call Routes V3 API
+  slug: incident-io-call-routes-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-call-routes-v3-api-openapi.yml
+- filename: incident-io-escalation-path-templates-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Escalation Path Templates V3 API
+  slug: incident-io-escalation-path-templates-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-escalation-path-templates-v3-api-openapi.yml
+- filename: incident-io-escalation-paths-v2-api-openapi.yml
+  format: yaml
+  label: Incident.io Escalation Paths V2 API
+  slug: incident-io-escalation-paths-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-escalation-paths-v2-api-openapi.yml
+- filename: incident-io-escalation-paths-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Escalation Paths V3 API
+  slug: incident-io-escalation-paths-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-escalation-paths-v3-api-openapi.yml
+- filename: incident-io-escalations-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Escalations V3 API
+  slug: incident-io-escalations-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-escalations-v3-api-openapi.yml
+- filename: incident-io-glossary-entries-v2-api-openapi.yml
+  format: yaml
+  label: Incident.io Glossary Entries V2 API
+  slug: incident-io-glossary-entries-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-glossary-entries-v2-api-openapi.yml
+- filename: incident-io-managed-resources-v2-api-openapi.yml
+  format: yaml
+  label: Incident.io Managed Resources V2 API
+  slug: incident-io-managed-resources-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-managed-resources-v2-api-openapi.yml
+- filename: incident-io-team-grouping-preferences-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Team Grouping Preferences V3 API
+  slug: incident-io-team-grouping-preferences-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-team-grouping-preferences-v3-api-openapi.yml
 description: ''
 domains:
 - caa:
+  - 0 issuewild "comodoca.com"
+  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
   - 0 issuewild "letsencrypt.org"
   - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
   - 0 issuewild "ssl.com"
   - 0 iodef "mailto:infrastructure-notifications@incident.io"
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: incident.io
   spf: true
 hosts:
-- cert_expires: Aug 17 09:35:32 2026 GMT
+- cert_expires: Feb 19 00:27:17 2027 GMT
   host: incident.io
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 15 09:27:44 2026 GMT
+- cert_expires: Feb 24 13:51:29 2027 GMT
   host: api.incident.io
   hsts: null
   https: true
@@ -591,7 +660,7 @@ slug: incident-io-domain-security
 source_filename: incident-io-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: incident.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 17 09:35:32 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.incident.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 15 09:27:44 2026 GMT\n  hsts: null\ndomains:\n- domain: incident.io\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 iodef \"mailto:infrastructure-notifications@incident.io\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: incident.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 00:27:17 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.incident.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 24 13:51:29 2027 GMT\n  hsts: null\ndomains:\n- domain: incident.io\n  dnssec: false\n  caa:\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 iodef \"mailto:infrastructure-notifications@incident.io\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/incident-io/security/incident-io-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -599,4 +668,7 @@ tags:
 - Incident Management
 - Monitoring
 - Incident Response
+- Root Cause Analysis
+- Status Pages
+- Software Reliability
 ---

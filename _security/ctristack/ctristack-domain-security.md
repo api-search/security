@@ -38,7 +38,7 @@ source_yaml_url: https://artifacts.apis.io/ctristack/security/ctristack-domain-s
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- PrivateLiquidity
+- Private Liquidity
 - Market Data
 - Investor
 - Trading Platform

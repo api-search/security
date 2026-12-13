@@ -33,6 +33,12 @@ api_specs:
   slug: hotelbeds-transfers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hotelbeds/openapi/hotelbeds-transfers-api-openapi.yml
+- filename: hotelbeds-activities-portfolio-api-openapi.yml
+  format: yaml
+  label: Hotelbeds Activities portfolio API
+  slug: hotelbeds-activities-portfolio-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hotelbeds/openapi/hotelbeds-activities-portfolio-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

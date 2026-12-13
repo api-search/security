@@ -35,4 +35,5 @@ summary_line: 1 scheme
 tags:
 - Social Media
 - Image Generation
+- No Sign Up
 ---

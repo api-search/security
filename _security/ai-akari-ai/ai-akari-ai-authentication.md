@@ -62,7 +62,7 @@ summary_line: 0 schemes
 tags:
 - Artificial Intelligence
 - Music
-- DigitalTown
+- Digital Town
 - Community
 - Japanese
 ---

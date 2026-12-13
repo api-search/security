@@ -31,7 +31,7 @@ summary_line: TLSv1.3
 tags:
 - Hiring
 - Artificial Intelligence
-- JobFit
-- TechnicalRoles
+- Job Fit
+- Technical Roles
 - Careers
 ---

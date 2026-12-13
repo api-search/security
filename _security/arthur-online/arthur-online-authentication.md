@@ -8,42 +8,12 @@ api_specs:
   slug: arthur-online-applicant-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-applicant-api-openapi.yml
-- filename: arthur-online-applicants-api-openapi.yml
-  format: yaml
-  label: Arthur Online Applicants API
-  slug: arthur-online-applicants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-applicants-api-openapi.yml
-- filename: arthur-online-assets-api-openapi.yml
-  format: yaml
-  label: Arthur Online Assets API
-  slug: arthur-online-assets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-assets-api-openapi.yml
-- filename: arthur-online-assigned-managers-api-openapi.yml
-  format: yaml
-  label: Arthur Online Assigned Managers API
-  slug: arthur-online-assigned-managers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-assigned-managers-api-openapi.yml
-- filename: arthur-online-certificates-api-openapi.yml
-  format: yaml
-  label: Arthur Online Certificates API
-  slug: arthur-online-certificates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-certificates-api-openapi.yml
 - filename: arthur-online-contractor-invoices-api-openapi.yml
   format: yaml
   label: Arthur Online Contractor Invoices API
   slug: arthur-online-contractor-invoices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-contractor-invoices-api-openapi.yml
-- filename: arthur-online-conversations-api-openapi.yml
-  format: yaml
-  label: Arthur Online Conversations API
-  slug: arthur-online-conversations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-conversations-api-openapi.yml
 - filename: arthur-online-credit-checks-api-openapi.yml
   format: yaml
   label: Arthur Online Credit Checks API
@@ -56,12 +26,6 @@ api_specs:
   slug: arthur-online-entities-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-entities-api-openapi.yml
-- filename: arthur-online-general-information-api-openapi.yml
-  format: yaml
-  label: Arthur Online General Information API
-  slug: arthur-online-general-information-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-general-information-api-openapi.yml
 - filename: arthur-online-invite-api-openapi.yml
   format: yaml
   label: Arthur Online Invite API
@@ -74,12 +38,6 @@ api_specs:
   slug: arthur-online-messages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-messages-api-openapi.yml
-- filename: arthur-online-notes-api-openapi.yml
-  format: yaml
-  label: Arthur Online Notes API
-  slug: arthur-online-notes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-notes-api-openapi.yml
 - filename: arthur-online-offers-api-openapi.yml
   format: yaml
   label: Arthur Online Offers API
@@ -110,12 +68,6 @@ api_specs:
   slug: arthur-online-readings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-readings-api-openapi.yml
-- filename: arthur-online-recurrings-api-openapi.yml
-  format: yaml
-  label: Arthur Online Recurrings API
-  slug: arthur-online-recurrings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-recurrings-api-openapi.yml
 - filename: arthur-online-register-deposit-api-openapi.yml
   format: yaml
   label: Arthur Online Register Deposit API
@@ -128,18 +80,72 @@ api_specs:
   slug: arthur-online-subtasks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-subtasks-api-openapi.yml
-- filename: arthur-online-tags-api-openapi.yml
-  format: yaml
-  label: Arthur Online Tags API
-  slug: arthur-online-tags-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-tags-api-openapi.yml
 - filename: arthur-online-task-api-openapi.yml
   format: yaml
   label: Arthur Online Task API
   slug: arthur-online-task-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-task-api-openapi.yml
+- filename: arthur-online-types-api-openapi.yml
+  format: yaml
+  label: Arthur Online Types API
+  slug: arthur-online-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-types-api-openapi.yml
+- filename: arthur-online-applicants-api-openapi.yml
+  format: yaml
+  label: Arthur Online Applicants API
+  slug: arthur-online-applicants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-applicants-api-openapi.yml
+- filename: arthur-online-assets-api-openapi.yml
+  format: yaml
+  label: Arthur Online Assets API
+  slug: arthur-online-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-assets-api-openapi.yml
+- filename: arthur-online-assigned-managers-api-openapi.yml
+  format: yaml
+  label: Arthur Online Assigned Managers API
+  slug: arthur-online-assigned-managers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-assigned-managers-api-openapi.yml
+- filename: arthur-online-certificates-api-openapi.yml
+  format: yaml
+  label: Arthur Online Certificates API
+  slug: arthur-online-certificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-certificates-api-openapi.yml
+- filename: arthur-online-conversations-api-openapi.yml
+  format: yaml
+  label: Arthur Online Conversations API
+  slug: arthur-online-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-conversations-api-openapi.yml
+- filename: arthur-online-general-information-api-openapi.yml
+  format: yaml
+  label: Arthur Online General Information API
+  slug: arthur-online-general-information-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-general-information-api-openapi.yml
+- filename: arthur-online-notes-api-openapi.yml
+  format: yaml
+  label: Arthur Online Notes API
+  slug: arthur-online-notes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-notes-api-openapi.yml
+- filename: arthur-online-recurrings-api-openapi.yml
+  format: yaml
+  label: Arthur Online Recurrings API
+  slug: arthur-online-recurrings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-recurrings-api-openapi.yml
+- filename: arthur-online-tags-api-openapi.yml
+  format: yaml
+  label: Arthur Online Tags API
+  slug: arthur-online-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-tags-api-openapi.yml
 - filename: arthur-online-tasks-api-openapi.yml
   format: yaml
   label: Arthur Online Tasks API
@@ -164,12 +170,6 @@ api_specs:
   slug: arthur-online-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-transactions-api-openapi.yml
-- filename: arthur-online-types-api-openapi.yml
-  format: yaml
-  label: Arthur Online Types API
-  slug: arthur-online-types-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arthur-online/openapi/arthur-online-types-api-openapi.yml
 - filename: arthur-online-units-api-openapi.yml
   format: yaml
   label: Arthur Online Units API

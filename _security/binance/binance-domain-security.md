@@ -12,12 +12,6 @@ api_specs:
   slug: spot-websocket-streams
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/binance/asyncapi/binance-spot-websocket-streams-asyncapi.yml
-- filename: binance-account-api-openapi.yml
-  format: yaml
-  label: Binance Account API
-  slug: binance-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/binance/openapi/binance-account-api-openapi.yml
 - filename: binance-assets-api-openapi.yml
   format: yaml
   label: Binance Assets API
@@ -96,12 +90,6 @@ api_specs:
   slug: binance-locked-products-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/binance/openapi/binance-locked-products-api-openapi.yml
-- filename: binance-market-data-api-openapi.yml
-  format: yaml
-  label: Binance Market Data API
-  slug: binance-market-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/binance/openapi/binance-market-data-api-openapi.yml
 - filename: binance-mining-api-openapi.yml
   format: yaml
   label: Binance Mining API
@@ -150,6 +138,144 @@ api_specs:
   slug: binance-sub-account-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/binance/openapi/binance-sub-account-management-api-openapi.yml
+- filename: binance-withdrawals-api-openapi.yml
+  format: yaml
+  label: Binance Withdrawals API
+  slug: binance-withdrawals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-withdrawals-api-openapi.yml
+- filename: binance-blvt-api-openapi.yml
+  format: yaml
+  label: Binance BLVT API
+  slug: binance-blvt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-blvt-api-openapi.yml
+- filename: binance-c2c-api-openapi.yml
+  format: yaml
+  label: Binance C2C API
+  slug: binance-c2c-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-c2c-api-openapi.yml
+- filename: binance-crypto-loans-api-openapi.yml
+  format: yaml
+  label: Binance Crypto Loans API
+  slug: binance-crypto-loans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-crypto-loans-api-openapi.yml
+- filename: binance-dual-investment-api-openapi.yml
+  format: yaml
+  label: Binance Dual Investment API
+  slug: binance-dual-investment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-dual-investment-api-openapi.yml
+- filename: binance-futures-api-openapi.yml
+  format: yaml
+  label: Binance Futures API
+  slug: binance-futures-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-futures-api-openapi.yml
+- filename: binance-isolated-margin-stream-api-openapi.yml
+  format: yaml
+  label: Binance Isolated Margin Stream API
+  slug: binance-isolated-margin-stream-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-isolated-margin-stream-api-openapi.yml
+- filename: binance-margin-api-openapi.yml
+  format: yaml
+  label: Binance Margin API
+  slug: binance-margin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-margin-api-openapi.yml
+- filename: binance-margin-stream-api-openapi.yml
+  format: yaml
+  label: Binance Margin Stream API
+  slug: binance-margin-stream-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-margin-stream-api-openapi.yml
+- filename: binance-market-api-openapi.yml
+  format: yaml
+  label: Binance Market API
+  slug: binance-market-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-market-api-openapi.yml
+- filename: binance-pay-api-openapi.yml
+  format: yaml
+  label: Binance Pay API
+  slug: binance-pay-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-pay-api-openapi.yml
+- filename: binance-portfolio-margin-api-openapi.yml
+  format: yaml
+  label: Binance Portfolio Margin API
+  slug: binance-portfolio-margin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-portfolio-margin-api-openapi.yml
+- filename: binance-rebate-api-openapi.yml
+  format: yaml
+  label: Binance Rebate API
+  slug: binance-rebate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-rebate-api-openapi.yml
+- filename: binance-savings-api-openapi.yml
+  format: yaml
+  label: Binance Savings API
+  slug: binance-savings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-savings-api-openapi.yml
+- filename: binance-simple-earn-api-openapi.yml
+  format: yaml
+  label: Binance Simple Earn API
+  slug: binance-simple-earn-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-simple-earn-api-openapi.yml
+- filename: binance-staking-api-openapi.yml
+  format: yaml
+  label: Binance Staking API
+  slug: binance-staking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-staking-api-openapi.yml
+- filename: binance-stream-api-openapi.yml
+  format: yaml
+  label: Binance Stream API
+  slug: binance-stream-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-stream-api-openapi.yml
+- filename: binance-sub-account-api-openapi.yml
+  format: yaml
+  label: Binance Sub Account API
+  slug: binance-sub-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-sub-account-api-openapi.yml
+- filename: binance-trade-api-openapi.yml
+  format: yaml
+  label: Binance Trade API
+  slug: binance-trade-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-trade-api-openapi.yml
+- filename: binance-vip-loans-api-openapi.yml
+  format: yaml
+  label: Binance VIP Loans API
+  slug: binance-vip-loans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-vip-loans-api-openapi.yml
+- filename: binance-wallet-api-openapi.yml
+  format: yaml
+  label: Binance Wallet API
+  slug: binance-wallet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-wallet-api-openapi.yml
+- filename: binance-account-api-openapi.yml
+  format: yaml
+  label: Binance Account API
+  slug: binance-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-account-api-openapi.yml
+- filename: binance-market-data-api-openapi.yml
+  format: yaml
+  label: Binance Market Data API
+  slug: binance-market-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/binance/openapi/binance-market-data-api-openapi.yml
 - filename: binance-trading-api-openapi.yml
   format: yaml
   label: Binance Trading API
@@ -162,30 +288,27 @@ api_specs:
   slug: binance-user-data-stream-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/binance/openapi/binance-user-data-stream-api-openapi.yml
-- filename: binance-withdrawals-api-openapi.yml
-  format: yaml
-  label: Binance Withdrawals API
-  slug: binance-withdrawals-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/binance/openapi/binance-withdrawals-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: binance.com
   spf: true
 hosts:
 - cert_expires: Jan  9 23:59:59 2027 GMT
-  host: developers.binance.com
-  hsts: true
-  hsts_max_age: 31536000
+  host: binance.com
+  hsts: false
   https: true
   tls_version: TLSv1.3
 - cert_expires: Jan  9 23:59:59 2027 GMT
-  host: api.binance.com
-  hsts: null
+  host: developers.binance.com
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
 - cert_expires: Jan  9 23:59:59 2027 GMT
@@ -206,7 +329,7 @@ slug: binance-domain-security
 source_filename: binance-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developers.binance.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  9 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.binance.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  9 23:59:59 2027 GMT\n  hsts: null\n- host: ws-api.binance.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan  9 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: binance.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: binance.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  9 23:59:59 2027 GMT\n  hsts: false\n- host: developers.binance.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  9 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: ws-api.binance.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan  9 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: binance.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/binance/security/binance-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

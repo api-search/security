@@ -31,5 +31,5 @@ tags:
 - Artificial Intelligence
 - MCP
 - Gateways
-- Human-in-the-Loop
+- Human-in-the-loop
 ---

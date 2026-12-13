@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Artificial Intelligence
 - Mobile
-- AppDesign
+- App Design
 - No-Code
 - Automation
 ---

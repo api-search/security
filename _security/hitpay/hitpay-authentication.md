@@ -187,7 +187,7 @@ summary_line: apiKey · 2 schemes
 tags:
 - Payments
 - Fintech
-- PayNow
+- Pay Now
 - Southeast Asia
 - Small Business
 ---

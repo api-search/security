@@ -39,7 +39,7 @@ source_yaml_url: https://artifacts.apis.io/getsendframe-com/security/getsendfram
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Artificial Intelligence
-- ContentReview
+- Content Review
 - Email Security
 - Software-as-a-Service
 - Productivity

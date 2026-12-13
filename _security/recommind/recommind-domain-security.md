@@ -37,5 +37,5 @@ tags:
 - Information Governance
 - Analytics
 - Machine Learning
-- OpenText
+- Open Text
 ---

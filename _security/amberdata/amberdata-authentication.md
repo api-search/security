@@ -45,12 +45,6 @@ api_specs:
   slug: amberdata-addresses-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amberdata/openapi/amberdata-addresses-api-openapi.yml
-- filename: amberdata-analytics-api-openapi.yml
-  format: yaml
-  label: Amberdata Analytics API
-  slug: amberdata-analytics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amberdata/openapi/amberdata-analytics-api-openapi.yml
 - filename: amberdata-blocks-api-openapi.yml
   format: yaml
   label: Amberdata Blocks API
@@ -75,18 +69,6 @@ api_specs:
   slug: amberdata-depth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amberdata/openapi/amberdata-depth-api-openapi.yml
-- filename: amberdata-dex-api-openapi.yml
-  format: yaml
-  label: Amberdata Dex API
-  slug: amberdata-dex-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amberdata/openapi/amberdata-dex-api-openapi.yml
-- filename: amberdata-exchanges-api-openapi.yml
-  format: yaml
-  label: Amberdata Exchanges API
-  slug: amberdata-exchanges-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amberdata/openapi/amberdata-exchanges-api-openapi.yml
 - filename: amberdata-lending-api-openapi.yml
   format: yaml
   label: Amberdata Lending API
@@ -99,12 +81,6 @@ api_specs:
   slug: amberdata-liquidity-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amberdata/openapi/amberdata-liquidity-api-openapi.yml
-- filename: amberdata-metrics-api-openapi.yml
-  format: yaml
-  label: Amberdata Metrics API
-  slug: amberdata-metrics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amberdata/openapi/amberdata-metrics-api-openapi.yml
 - filename: amberdata-ohlcv-api-openapi.yml
   format: yaml
   label: Amberdata Ohlcv API
@@ -165,12 +141,36 @@ api_specs:
   slug: amberdata-volumes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amberdata/openapi/amberdata-volumes-api-openapi.yml
+- filename: amberdata-analytics-api-openapi.yml
+  format: yaml
+  label: Amberdata Analytics API
+  slug: amberdata-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amberdata/openapi/amberdata-analytics-api-openapi.yml
+- filename: amberdata-dex-api-openapi.yml
+  format: yaml
+  label: Amberdata DEX API
+  slug: amberdata-dex-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amberdata/openapi/amberdata-dex-api-openapi.yml
+- filename: amberdata-exchanges-api-openapi.yml
+  format: yaml
+  label: Amberdata Exchanges API
+  slug: amberdata-exchanges-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amberdata/openapi/amberdata-exchanges-api-openapi.yml
 - filename: amberdata-market-cap-api-openapi.yml
   format: yaml
   label: Amberdata Market Cap API
   slug: amberdata-market-cap-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amberdata/openapi/amberdata-market-cap-api-openapi.yml
+- filename: amberdata-metrics-api-openapi.yml
+  format: yaml
+  label: Amberdata Metrics API
+  slug: amberdata-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amberdata/openapi/amberdata-metrics-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

@@ -60,7 +60,7 @@ tags:
 - Company
 - Logistics
 - Shipping
-- FineArt
+- Fine Art
 - Freight
 - E-Commerce
 - Quotes

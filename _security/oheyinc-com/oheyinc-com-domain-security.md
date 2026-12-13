@@ -35,5 +35,5 @@ tags:
 - Quant Research
 - Stock Signals
 - Market Data
-- TradingTools
+- Trading Tools
 ---

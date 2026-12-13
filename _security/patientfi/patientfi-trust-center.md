@@ -18,7 +18,7 @@ source_yaml: "generated: '2026-08-26'\nmethod: probed\nsource: https://trust.pat
 source_yaml_url: https://artifacts.apis.io/patientfi/security/patientfi-trust-center.yml
 summary_line: trust center published
 tags:
-- healthcare-financing
+- Healthcare Financing
 - Patient Financing
 - Consumer Lending
 - Point of Sale Financing
@@ -29,7 +29,7 @@ tags:
 - Aesthetics
 - Plastic Surgery
 - Med Spa
-- cosmetic-dental
+- Cosmetic Dental
 - Fertility
 - Audiology
 - Practice Management

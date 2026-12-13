@@ -70,17 +70,20 @@ description: ''
 domains:
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: podcastindex.org
   spf: true
 hosts:
-- cert_expires: Aug 18 15:12:09 2026 GMT
+- cert_expires: Feb 11 13:28:53 2027 GMT
   host: podcastindex.org
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 18 15:12:09 2026 GMT
+- cert_expires: Feb 11 13:28:53 2027 GMT
   host: api.podcastindex.org
   hsts: false
   https: true
@@ -98,7 +101,7 @@ slug: podcastindex-domain-security
 source_filename: podcastindex-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: podcastindex.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 18 15:12:09 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.podcastindex.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 18 15:12:09 2026 GMT\n  hsts: false\ndomains:\n- domain: podcastindex.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: podcastindex.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 13:28:53 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.podcastindex.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 13:28:53 2027 GMT\n  hsts: false\ndomains:\n- domain: podcastindex.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/podcastindex/security/podcastindex-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:

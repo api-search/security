@@ -4,11 +4,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: tryastraea.com
   spf: true
 hosts:
-- cert_expires: Sep 29 18:06:57 2026 GMT
+- cert_expires: Jan 26 04:22:55 2027 GMT
   host: www.tryastraea.com
   hsts: false
   https: true
@@ -26,7 +29,7 @@ slug: astraea-domain-security
 source_filename: astraea-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tryastraea.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 18:06:57 2026 GMT\n  hsts: false\ndomains:\n- domain: tryastraea.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tryastraea.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 04:22:55 2027 GMT\n  hsts: false\ndomains:\n- domain: tryastraea.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/astraea/security/astraea-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

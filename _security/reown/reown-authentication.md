@@ -63,8 +63,8 @@ summary_line: apiKey · 1 scheme
 tags:
 - Web3
 - Wallets
-- WalletConnect
-- AppKit
+- Wallet Connect
+- App Kit
 - RPC
 - Real-Time
 ---

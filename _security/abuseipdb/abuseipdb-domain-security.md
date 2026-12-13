@@ -28,21 +28,24 @@ description: ''
 domains:
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: true
   domain: abuseipdb.com
   spf: true
 hosts:
-- cert_expires: Oct  9 04:12:19 2026 GMT
+- cert_expires: Jan 27 22:00:30 2027 GMT
   host: www.abuseipdb.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  9 04:12:19 2026 GMT
+- cert_expires: Jan 19 17:25:53 2027 GMT
   host: docs.abuseipdb.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  9 04:12:19 2026 GMT
+- cert_expires: Jan 27 22:00:30 2027 GMT
   host: api.abuseipdb.com
   hsts: null
   https: true
@@ -60,7 +63,7 @@ slug: abuseipdb-domain-security
 source_filename: abuseipdb-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.abuseipdb.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 04:12:19 2026 GMT\n  hsts: null\n- host: docs.abuseipdb.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 04:12:19 2026 GMT\n  hsts: false\n- host: api.abuseipdb.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 04:12:19 2026 GMT\n  hsts: null\ndomains:\n- domain: abuseipdb.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.abuseipdb.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 22:00:30 2027 GMT\n  hsts: null\n- host: docs.abuseipdb.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 17:25:53 2027 GMT\n  hsts: false\n- host: api.abuseipdb.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 22:00:30 2027 GMT\n  hsts: null\ndomains:\n- domain: abuseipdb.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/abuseipdb/security/abuseipdb-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC
 tags:

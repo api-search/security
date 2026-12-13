@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: onafriq-openapi-generated.yml
+  format: yaml
+  label: Onafriq API
+  slug: onafriq-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/onafriq/openapi/_ae-authored/onafriq-openapi-generated.yml
 certification_count: 2
 certifications:
 - ISO 27001

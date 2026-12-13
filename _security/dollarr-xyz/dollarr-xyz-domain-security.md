@@ -41,6 +41,6 @@ tags:
 - Artificial Intelligence
 - Marketplace
 - Freelance
-- Micro‑tasks
+- Microtasks
 - USDC
 ---

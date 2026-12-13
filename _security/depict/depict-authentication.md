@@ -29,12 +29,6 @@ api_specs:
   slug: depict-brand-features-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/depict/openapi/depict-brand-features-api-openapi.yml
-- filename: depict-collections-api-openapi.yml
-  format: yaml
-  label: Depict Collections API
-  slug: depict-collections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/depict/openapi/depict-collections-api-openapi.yml
 - filename: depict-dashboard-api-openapi.yml
   format: yaml
   label: Depict Dashboard API
@@ -125,12 +119,6 @@ api_specs:
   slug: depict-search-metrics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/depict/openapi/depict-search-metrics-api-openapi.yml
-- filename: depict-settings-api-openapi.yml
-  format: yaml
-  label: Depict Settings API
-  slug: depict-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/depict/openapi/depict-settings-api-openapi.yml
 - filename: depict-shopify-api-openapi.yml
   format: yaml
   label: Depict Shopify API
@@ -197,6 +185,18 @@ api_specs:
   slug: depict-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/depict/openapi/depict-search-api-openapi.yml
+- filename: depict-collections-api-openapi.yml
+  format: yaml
+  label: Depict Collections API
+  slug: depict-collections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/depict/openapi/depict-collections-api-openapi.yml
+- filename: depict-settings-api-openapi.yml
+  format: yaml
+  label: Depict Settings API
+  slug: depict-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/depict/openapi/depict-settings-api-openapi.yml
 auth_types:
 - apiKey
 - http

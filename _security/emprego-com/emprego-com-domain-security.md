@@ -41,5 +41,5 @@ tags:
 - Recruiting
 - Global
 - Multilingual
-- CareerGuides
+- Career Guides
 ---

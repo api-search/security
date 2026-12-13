@@ -46,7 +46,7 @@ source_yaml_url: https://artifacts.apis.io/useproxy-dev/security/useproxy-dev-do
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Advertising
-- AI
+- Artificial Intelligence
 - Marketing
 - MCP
 - Proxy

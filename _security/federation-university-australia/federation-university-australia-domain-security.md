@@ -35,6 +35,6 @@ tags:
 - University
 - Australia
 - Higher Education
-- CooperativeEducation
+- Cooperative Education
 - Company
 ---

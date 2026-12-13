@@ -75,7 +75,7 @@ tags:
 - Market Data
 - Bitcoin
 - Analytics
-- market-phase
+- Market Phase
 - Regime
 - trendvane
 - DaaS

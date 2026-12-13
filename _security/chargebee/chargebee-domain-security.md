@@ -108,12 +108,6 @@ api_specs:
   slug: chargebee-cards-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chargebee/openapi/chargebee-cards-api-openapi.yml
-- filename: chargebee-chargebee-api-api-openapi.yml
-  format: yaml
-  label: Chargebee Chargebee API
-  slug: chargebee-chargebee-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chargebee/openapi/chargebee-chargebee-api-api-openapi.yml
 - filename: chargebee-comments-api-openapi.yml
   format: yaml
   label: Chargebee Comments API
@@ -546,28 +540,103 @@ api_specs:
   slug: chargebee-webhook-endpoints-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chargebee/openapi/chargebee-webhook-endpoints-api-openapi.yml
+- filename: chargebee-collections-payment-promises-api-openapi.yml
+  format: yaml
+  label: Chargebee Collections Payment Promises API
+  slug: chargebee-collections-payment-promises-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-collections-payment-promises-api-openapi.yml
+- filename: chargebee-custom-field-configs-api-openapi.yml
+  format: yaml
+  label: Chargebee Custom Field Configs API
+  slug: chargebee-custom-field-configs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-custom-field-configs-api-openapi.yml
+- filename: chargebee-gateway-request-logs-api-openapi.yml
+  format: yaml
+  label: Chargebee Gateway Request Logs API
+  slug: chargebee-gateway-request-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-gateway-request-logs-api-openapi.yml
+- filename: chargebee-gateway-webhook-logs-api-openapi.yml
+  format: yaml
+  label: Chargebee Gateway Webhook Logs API
+  slug: chargebee-gateway-webhook-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-gateway-webhook-logs-api-openapi.yml
+- filename: chargebee-invoice-retry-contexts-api-openapi.yml
+  format: yaml
+  label: Chargebee Invoice Retry Contexts API
+  slug: chargebee-invoice-retry-contexts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-invoice-retry-contexts-api-openapi.yml
+- filename: chargebee-organization-details-api-openapi.yml
+  format: yaml
+  label: Chargebee Organization Details API
+  slug: chargebee-organization-details-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-organization-details-api-openapi.yml
+- filename: chargebee-preferences-api-openapi.yml
+  format: yaml
+  label: Chargebee Preferences API
+  slug: chargebee-preferences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-preferences-api-openapi.yml
+- filename: chargebee-price-ramps-api-openapi.yml
+  format: yaml
+  label: Chargebee Price Ramps API
+  slug: chargebee-price-ramps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-price-ramps-api-openapi.yml
+- filename: chargebee-retry-segments-api-openapi.yml
+  format: yaml
+  label: Chargebee Retry Segments API
+  slug: chargebee-retry-segments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-retry-segments-api-openapi.yml
+- filename: chargebee-site-pc-meta-records-api-openapi.yml
+  format: yaml
+  label: Chargebee Site Pc Meta Records API
+  slug: chargebee-site-pc-meta-records-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-site-pc-meta-records-api-openapi.yml
+- filename: chargebee-tokens-api-openapi.yml
+  format: yaml
+  label: Chargebee Tokens API
+  slug: chargebee-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-tokens-api-openapi.yml
 - filename: chargebee-add-ons-api-openapi.yml
   format: yaml
   label: Chargebee Add Ons API
   slug: chargebee-add-ons-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chargebee/openapi/chargebee-add-ons-api-openapi.yml
+- filename: chargebee-chargebee-api-api-openapi.yml
+  format: yaml
+  label: Chargebee Chargebee API
+  slug: chargebee-chargebee-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chargebee/openapi/chargebee-chargebee-api-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: quarantine
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: chargebee.com
   spf: true
 hosts:
-- cert_expires: Sep 10 23:59:59 2026 GMT
+- cert_expires: Jan 26 23:59:59 2027 GMT
   host: www.chargebee.com
   hsts: true
-  hsts_max_age: 2592000
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 14 23:59:59 2026 GMT
+- cert_expires: May 17 12:36:57 2027 GMT
   host: apidocs.chargebee.com
   hsts: false
   https: true
@@ -578,14 +647,14 @@ layout: security
 method: probed
 name: Chargebee Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Chargebee, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Chargebee, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Chargebee
 provider_slug: chargebee
 slug: chargebee-domain-security
 source_filename: chargebee-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.chargebee.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 10 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: apidocs.chargebee.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 14 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: chargebee.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.chargebee.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: apidocs.chargebee.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 17 12:36:57 2027 GMT\n  hsts: false\ndomains:\n- domain: chargebee.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/chargebee/security/chargebee-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

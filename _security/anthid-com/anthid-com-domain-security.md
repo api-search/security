@@ -54,6 +54,54 @@ api_specs:
   slug: anthid-com-symbol-time-controls-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-symbol-time-controls-api-openapi.yml
+- filename: anthid-com-accounts-api-openapi.yml
+  format: yaml
+  label: anthid-com Accounts API
+  slug: anthid-com-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-accounts-api-openapi.yml
+- filename: anthid-com-billing-api-openapi.yml
+  format: yaml
+  label: anthid-com Billing API
+  slug: anthid-com-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-billing-api-openapi.yml
+- filename: anthid-com-broker-credentials-api-openapi.yml
+  format: yaml
+  label: anthid-com Broker Credentials API
+  slug: anthid-com-broker-credentials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-broker-credentials-api-openapi.yml
+- filename: anthid-com-connections-api-openapi.yml
+  format: yaml
+  label: anthid-com Connections API
+  slug: anthid-com-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-connections-api-openapi.yml
+- filename: anthid-com-instruments-api-openapi.yml
+  format: yaml
+  label: anthid-com Instruments API
+  slug: anthid-com-instruments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-instruments-api-openapi.yml
+- filename: anthid-com-intents-api-openapi.yml
+  format: yaml
+  label: anthid-com Intents API
+  slug: anthid-com-intents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-intents-api-openapi.yml
+- filename: anthid-com-ledger-api-openapi.yml
+  format: yaml
+  label: anthid-com Ledger API
+  slug: anthid-com-ledger-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-ledger-api-openapi.yml
+- filename: anthid-com-organizations-api-openapi.yml
+  format: yaml
+  label: anthid-com Organizations API
+  slug: anthid-com-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anthid-com/openapi/anthid-com-organizations-api-openapi.yml
 description: ''
 domains:
 - caa: []

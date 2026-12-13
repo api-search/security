@@ -56,7 +56,7 @@ source_yaml_url: https://artifacts.apis.io/kessen-maschinenbau-de/security/kesse
 summary_line: TLSv1.3 · HSTS · DNSSEC
 tags:
 - Manufacturing
-- FoodIndustry
+- Food Industry
 - Machinery
 - Engineering
 - Custom Solutions

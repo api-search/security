@@ -71,6 +71,6 @@ tags:
 - Health
 - Data
 - Privacy
-- PatientRights
+- Patient Rights
 - Index
 ---

@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Treasury
 - Prediction Markets
-- Non-Custodial
+- Non-custodial
 - SIWE Authentication
 - Agent Infrastructure
 ---

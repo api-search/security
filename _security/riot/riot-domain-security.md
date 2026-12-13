@@ -100,9 +100,9 @@ tags:
 - Security Awareness
 - Human Risk Management
 - Phishing Simulation
-- employee-security
+- Employee Security
 - Security Posture Management
-- breach-detection
+- Breach Detection
 - Email Security
 - SaaS Security
 - SCIM

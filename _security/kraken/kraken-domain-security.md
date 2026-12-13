@@ -6,12 +6,6 @@ api_specs:
   slug: kraken-spot-websocket-api-v2
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/kraken/asyncapi/kraken-asyncapi.yml
-- filename: kraken-earn-api-openapi.yml
-  format: yaml
-  label: Kraken Earn API
-  slug: kraken-earn-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kraken/openapi/kraken-earn-api-openapi.yml
 - filename: kraken-account-api-openapi.yml
   format: yaml
   label: Kraken Account API
@@ -54,24 +48,12 @@ api_specs:
   slug: kraken-history-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kraken/openapi/kraken-history-api-openapi.yml
-- filename: kraken-market-data-api-openapi.yml
-  format: yaml
-  label: Kraken Market Data API
-  slug: kraken-market-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kraken/openapi/kraken-market-data-api-openapi.yml
 - filename: kraken-subaccounts-api-openapi.yml
   format: yaml
   label: Kraken Subaccounts API
   slug: kraken-subaccounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kraken/openapi/kraken-subaccounts-api-openapi.yml
-- filename: kraken-trading-api-openapi.yml
-  format: yaml
-  label: Kraken Trading API
-  slug: kraken-trading-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kraken/openapi/kraken-trading-api-openapi.yml
 - filename: kraken-transfers-api-openapi.yml
   format: yaml
   label: Kraken Transfers API
@@ -96,33 +78,50 @@ api_specs:
   slug: kraken-transparency-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kraken/openapi/kraken-transparency-api-openapi.yml
+- filename: kraken-market-data-api-openapi.yml
+  format: yaml
+  label: Kraken Market Data API
+  slug: kraken-market-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kraken/openapi/kraken-market-data-api-openapi.yml
+- filename: kraken-trading-api-openapi.yml
+  format: yaml
+  label: Kraken Trading API
+  slug: kraken-trading-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kraken/openapi/kraken-trading-api-openapi.yml
 description: ''
 domains:
 - caa:
-  - 0 iodef "mailto:certificate-abuse@kraken.com"
-  - 0 issue "amazonaws.com"
-  - 0 issue "digicert.com"
-  - 0 issue "pki.goog"
+  - 0 issue "digicert.com; cansignhttpexchanges=yes"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
+  - 0 issue "ssl.com"
+  - 0 issuewild "comodoca.com"
+  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: kraken.com
   spf: true
 hosts:
-- cert_expires: Sep 28 00:33:58 2026 GMT
+- cert_expires: Jan 24 02:17:17 2027 GMT
   host: www.kraken.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  8 08:05:46 2026 GMT
+- cert_expires: Mar  4 09:09:48 2027 GMT
   host: docs.kraken.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 28 10:41:00 2026 GMT
-  host: api.kraken.com
+- cert_expires: Jan 23 12:57:16 2027 GMT
+  host: ws.kraken.com
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -139,7 +138,7 @@ slug: kraken-domain-security
 source_filename: kraken-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kraken.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 28 00:33:58 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.kraken.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  8 08:05:46 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.kraken.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 28 10:41:00 2026 GMT\n  hsts: null\ndomains:\n- domain: kraken.com\n  dnssec: true\n  caa:\n  - 0 iodef \"mailto:certificate-abuse@kraken.com\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kraken.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 02:17:17 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.kraken.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 09:09:48 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: ws.kraken.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 12:57:16 2027 GMT\n  hsts: null\ndomains:\n- domain: kraken.com\n  dnssec: true\n  caa:\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/kraken/security/kraken-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

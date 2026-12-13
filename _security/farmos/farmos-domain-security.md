@@ -41,11 +41,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: false
   domain: farmos.org
   spf: true
 hosts:
-- cert_expires: Sep 20 19:53:58 2026 GMT
+- cert_expires: Jan 18 18:13:57 2027 GMT
   host: farmos.org
   hsts: true
   hsts_max_age: 31536000
@@ -64,7 +67,7 @@ slug: farmos-domain-security
 source_filename: farmos-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: farmos.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 19:53:58 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: farmos.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: farmos.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 18:13:57 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: farmos.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/farmos/security/farmos-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

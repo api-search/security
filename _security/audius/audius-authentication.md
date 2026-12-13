@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: audius-challenges-api-openapi.yml
-  format: yaml
-  label: Audius Challenges API
-  slug: audius-challenges-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/audius/openapi/audius-challenges-api-openapi.yml
 - filename: audius-cid-data-api-openapi.yml
   format: yaml
   label: Audius Cid Data API
@@ -122,6 +116,24 @@ api_specs:
   slug: audius-wallet-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/audius/openapi/audius-wallet-api-openapi.yml
+- filename: audius-challenges-api-openapi.yml
+  format: yaml
+  label: Audius Challenges API
+  slug: audius-challenges-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audius/openapi/audius-challenges-api-openapi.yml
+- filename: audius-fan-club-api-openapi.yml
+  format: yaml
+  label: Audius Fan Club API
+  slug: audius-fan-club-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audius/openapi/audius-fan-club-api-openapi.yml
+- filename: audius-tracks-api-openapi.yml
+  format: yaml
+  label: Audius Tracks API
+  slug: audius-tracks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audius/openapi/audius-tracks-api-openapi.yml
 auth_types:
 - http
 - oauth2

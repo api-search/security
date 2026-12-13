@@ -45,7 +45,7 @@ source_yaml_url: https://artifacts.apis.io/free-sign-com/security/free-sign-com-
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - E-Signature
-- FreeSoftware
-- BrowserApp
+- Free Software
+- Browser App
 - Open Source
 ---

@@ -116,12 +116,12 @@ api_specs:
   slug: abacatepay-transparents-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/abacatepay/openapi/abacatepay-transparents-api-openapi.yml
-- filename: abacatepay-webhooks-api-openapi.yml
+- filename: abacatepay-subaccounts-api-openapi.yml
   format: yaml
-  label: AbacatePay Webhooks API
-  slug: abacatepay-webhooks-api
+  label: AbacatePay Subaccounts API
+  slug: abacatepay-subaccounts-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/abacatepay/openapi/abacatepay-webhooks-api-openapi.yml
+  url: https://artifacts.apis.io/abacatepay/openapi/abacatepay-subaccounts-api-openapi.yml
 auth_types:
 - http
 description: ''

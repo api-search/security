@@ -34,6 +34,6 @@ tags:
 - Fintech
 - Artificial Intelligence
 - Consumer Finance
-- FeeNegotiation
+- Fee Negotiation
 - Acquired
 ---

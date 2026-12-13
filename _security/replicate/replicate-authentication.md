@@ -68,6 +68,30 @@ api_specs:
   slug: replicate-trainings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/replicate/openapi/replicate-trainings-api-openapi.yml
+- filename: replicate-account-api-openapi.yml
+  format: yaml
+  label: Replicate Account API
+  slug: replicate-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replicate/openapi/replicate-account-api-openapi.yml
+- filename: replicate-files-api-openapi.yml
+  format: yaml
+  label: Replicate Files API
+  slug: replicate-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replicate/openapi/replicate-files-api-openapi.yml
+- filename: replicate-search-api-openapi.yml
+  format: yaml
+  label: Replicate Search API
+  slug: replicate-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replicate/openapi/replicate-search-api-openapi.yml
+- filename: replicate-webhooks-api-openapi.yml
+  format: yaml
+  label: Replicate Webhooks API
+  slug: replicate-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replicate/openapi/replicate-webhooks-api-openapi.yml
 auth_types:
 - http
 description: ''

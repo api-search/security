@@ -36,7 +36,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Accounting
 - Payroll
-- e‑Invoice
+- E-invoice
 - SME Software
 - Marketplace Integration
 ---

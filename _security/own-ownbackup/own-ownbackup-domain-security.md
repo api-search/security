@@ -4,12 +4,15 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
-  domain: ownbackup.com
+  domain: owndata.com
   spf: true
 hosts:
-- cert_expires: Jan 16 23:59:59 2027 GMT
-  host: www.ownbackup.com
+- cert_expires: Jan 20 11:32:03 2027 GMT
+  host: www.owndata.com
   hsts: true
   hsts_max_age: 31536000
   https: true
@@ -27,7 +30,7 @@ slug: own-ownbackup-domain-security
 source_filename: own-ownbackup-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ownbackup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: ownbackup.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.owndata.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 11:32:03 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: owndata.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/own-ownbackup/security/own-ownbackup-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

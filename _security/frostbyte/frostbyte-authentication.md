@@ -4,12 +4,6 @@ api_key_in:
 - header
 - query
 api_specs:
-- filename: frostbyte-agent-infrastructure-api-openapi.yml
-  format: yaml
-  label: Frostbyte Agent Infrastructure API
-  slug: frostbyte-agent-infrastructure-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/frostbyte/openapi/frostbyte-agent-infrastructure-api-openapi.yml
 - filename: frostbyte-communication-api-openapi.yml
   format: yaml
   label: Frostbyte Communication API
@@ -64,6 +58,42 @@ api_specs:
   slug: frostbyte-security-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/frostbyte/openapi/frostbyte-security-api-openapi.yml
+- filename: frostbyte-agent-infrastructure-api-openapi.yml
+  format: yaml
+  label: Frostbyte Agent Infrastructure API
+  slug: frostbyte-agent-infrastructure-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frostbyte/openapi/frostbyte-agent-infrastructure-api-openapi.yml
+- filename: frostbyte-analytics-api-openapi.yml
+  format: yaml
+  label: Frostbyte Analytics API
+  slug: frostbyte-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frostbyte/openapi/frostbyte-analytics-api-openapi.yml
+- filename: frostbyte-auth-api-openapi.yml
+  format: yaml
+  label: Frostbyte Auth API
+  slug: frostbyte-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frostbyte/openapi/frostbyte-auth-api-openapi.yml
+- filename: frostbyte-meta-api-openapi.yml
+  format: yaml
+  label: Frostbyte Meta API
+  slug: frostbyte-meta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frostbyte/openapi/frostbyte-meta-api-openapi.yml
+- filename: frostbyte-payments-api-openapi.yml
+  format: yaml
+  label: Frostbyte Payments API
+  slug: frostbyte-payments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frostbyte/openapi/frostbyte-payments-api-openapi.yml
+- filename: frostbyte-services-api-openapi.yml
+  format: yaml
+  label: Frostbyte Services API
+  slug: frostbyte-services-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frostbyte/openapi/frostbyte-services-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

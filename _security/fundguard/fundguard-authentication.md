@@ -48,13 +48,13 @@ source_yaml: "generated: '2026-08-01'\nmethod: probed\nsource: https://www.fundg
 source_yaml_url: https://artifacts.apis.io/fundguard/authentication/fundguard-authentication.yml
 summary_line: oauth2 · 1 scheme
 tags:
-- investment-accounting
+- Investment Accounting
 - Fund Accounting
 - ibor
-- abor
+- Abor
 - NAV
 - Asset Management
-- portfolio-accounting
+- Portfolio Accounting
 - Private Markets
 - Financial Services
 - Fintech

@@ -200,6 +200,30 @@ api_specs:
   slug: langfuse-unstableskills-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/langfuse/openapi/langfuse-unstableskills-api-openapi.yml
+- filename: langfuse-organizationmodels-api-openapi.yml
+  format: yaml
+  label: Langfuse Organization Models API
+  slug: langfuse-organizationmodels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/langfuse/openapi/langfuse-organizationmodels-api-openapi.yml
+- filename: langfuse-skills-api-openapi.yml
+  format: yaml
+  label: Langfuse Skills API
+  slug: langfuse-skills-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/langfuse/openapi/langfuse-skills-api-openapi.yml
+- filename: langfuse-unstablebillableunits-api-openapi.yml
+  format: yaml
+  label: Langfuse Unstable Billable Units API
+  slug: langfuse-unstablebillableunits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/langfuse/openapi/langfuse-unstablebillableunits-api-openapi.yml
+- filename: langfuse-unstabletopics-api-openapi.yml
+  format: yaml
+  label: Langfuse Unstable Topics API
+  slug: langfuse-unstabletopics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/langfuse/openapi/langfuse-unstabletopics-api-openapi.yml
 - filename: langfuse-annotation-queues-api-openapi.yml
   format: yaml
   label: Langfuse Annotation Queues API

@@ -75,8 +75,8 @@ source_yaml_url: https://artifacts.apis.io/redreplier-com/authentication/redrepl
 summary_line: http/oauth2 · 2 schemes
 tags:
 - Reddit
-- Lead-Generation
-- AI
+- Lead Generation
+- Artificial Intelligence
 - Marketing
 - Sales
 ---

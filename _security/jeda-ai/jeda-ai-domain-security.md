@@ -34,6 +34,6 @@ tags:
 - Artificial Intelligence
 - Visual Workspace
 - Collaboration
-- DataInsight
+- Data Insight
 - No-Code
 ---

@@ -70,7 +70,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Crypto Data
 - AI Agents
-- trading agents
+- Trading Agents
 - Wallets
 - On-Chain Data
 - Market Data

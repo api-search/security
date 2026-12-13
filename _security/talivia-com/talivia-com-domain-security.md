@@ -40,7 +40,7 @@ source_yaml_url: https://artifacts.apis.io/talivia-com/security/talivia-com-doma
 summary_line: TLSv1.3
 tags:
 - Analytics
-- SaaS
+- Software-as-a-Service
 - Revenue
 - Attribution
 - Marketing

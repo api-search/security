@@ -34,6 +34,6 @@ tags:
 - Healthcare
 - Artificial Intelligence
 - Mental Health
-- SubstanceUse
+- Substance Use
 trust_url: https://www.pelagohealth.com/security/
 ---

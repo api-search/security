@@ -30,6 +30,12 @@ api_specs:
   slug: microsoft-azure-private-link-private-endpoints-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-private-link/openapi/microsoft-azure-private-link-private-endpoints-api-openapi.yml
+- filename: microsoft-azure-private-link-operations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Private Link Operations API
+  slug: microsoft-azure-private-link-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-private-link/openapi/microsoft-azure-private-link-operations-api-openapi.yml
 certification_count: 1
 certifications:
 - GDPR

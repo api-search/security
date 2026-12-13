@@ -93,4 +93,6 @@ tags:
 - Game Database
 - Gaming
 - Video Games
+- Genres
+- Release Data
 ---

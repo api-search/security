@@ -57,7 +57,7 @@ source_yaml_url: https://artifacts.apis.io/bettermenu/security/bettermenu-domain
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Food Tech
-- RecipeFormulation
+- Recipe Formulation
 - FDA Compliance
 - Software-as-a-Service
 - Cloud

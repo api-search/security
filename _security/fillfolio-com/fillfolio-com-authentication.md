@@ -52,5 +52,5 @@ tags:
 - Bank Aggregation
 - Crypto Wallet Tracking
 - MCP
-- Google Sheets Add-on
+- Google Sheets Add‑on
 ---

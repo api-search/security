@@ -74,11 +74,11 @@ kind: authentication
 layout: security
 mechanism_count: 2
 method: searched
-name: Mailfloss Authentication
+name: mailfloss Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Mailfloss declares 2 security scheme(s) across its OpenAPI definitions.
-provider_name: Mailfloss
+overview: mailfloss declares 2 security scheme(s) across its OpenAPI definitions.
+provider_name: mailfloss
 provider_slug: mailfloss
 scheme_count: 2
 schemes:

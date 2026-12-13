@@ -32,12 +32,6 @@ api_specs:
   slug: sap-commerce-cloud-carts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sap-commerce-cloud/openapi/sap-commerce-cloud-carts-api-openapi.yml
-- filename: sap-commerce-cloud-catalogs-api-openapi.yml
-  format: yaml
-  label: SAP Commerce Cloud Catalogs API
-  slug: sap-commerce-cloud-catalogs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sap-commerce-cloud/openapi/sap-commerce-cloud-catalogs-api-openapi.yml
 - filename: sap-commerce-cloud-categories-api-openapi.yml
   format: yaml
   label: SAP Commerce Cloud Categories API
@@ -68,12 +62,6 @@ api_specs:
   slug: sap-commerce-cloud-consents-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sap-commerce-cloud/openapi/sap-commerce-cloud-consents-api-openapi.yml
-- filename: sap-commerce-cloud-customers-api-openapi.yml
-  format: yaml
-  label: SAP Commerce Cloud Customers API
-  slug: sap-commerce-cloud-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sap-commerce-cloud/openapi/sap-commerce-cloud-customers-api-openapi.yml
 - filename: sap-commerce-cloud-health-api-openapi.yml
   format: yaml
   label: SAP Commerce Cloud Health API
@@ -98,18 +86,6 @@ api_specs:
   slug: sap-commerce-cloud-monitoring-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sap-commerce-cloud/openapi/sap-commerce-cloud-monitoring-api-openapi.yml
-- filename: sap-commerce-cloud-orders-api-openapi.yml
-  format: yaml
-  label: SAP Commerce Cloud Orders API
-  slug: sap-commerce-cloud-orders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sap-commerce-cloud/openapi/sap-commerce-cloud-orders-api-openapi.yml
-- filename: sap-commerce-cloud-products-api-openapi.yml
-  format: yaml
-  label: SAP Commerce Cloud Products API
-  slug: sap-commerce-cloud-products-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sap-commerce-cloud/openapi/sap-commerce-cloud-products-api-openapi.yml
 - filename: sap-commerce-cloud-promotions-api-openapi.yml
   format: yaml
   label: SAP Commerce Cloud Promotions API
@@ -140,12 +116,36 @@ api_specs:
   slug: sap-commerce-cloud-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sap-commerce-cloud/openapi/sap-commerce-cloud-users-api-openapi.yml
+- filename: sap-commerce-cloud-catalogs-api-openapi.yml
+  format: yaml
+  label: SAP Commerce Cloud Catalogs API
+  slug: sap-commerce-cloud-catalogs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-commerce-cloud/openapi/sap-commerce-cloud-catalogs-api-openapi.yml
 - filename: sap-commerce-cloud-cron-jobs-api-openapi.yml
   format: yaml
   label: SAP Commerce Cloud Cron Jobs API
   slug: sap-commerce-cloud-cron-jobs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sap-commerce-cloud/openapi/sap-commerce-cloud-cron-jobs-api-openapi.yml
+- filename: sap-commerce-cloud-customers-api-openapi.yml
+  format: yaml
+  label: SAP Commerce Cloud Customers API
+  slug: sap-commerce-cloud-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-commerce-cloud/openapi/sap-commerce-cloud-customers-api-openapi.yml
+- filename: sap-commerce-cloud-orders-api-openapi.yml
+  format: yaml
+  label: SAP Commerce Cloud Orders API
+  slug: sap-commerce-cloud-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-commerce-cloud/openapi/sap-commerce-cloud-orders-api-openapi.yml
+- filename: sap-commerce-cloud-products-api-openapi.yml
+  format: yaml
+  label: SAP Commerce Cloud Products API
+  slug: sap-commerce-cloud-products-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-commerce-cloud/openapi/sap-commerce-cloud-products-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/alitheon/authentication/alitheon-auth
 summary_line: 1 scheme
 tags:
 - Authentication
-- Anti‑Counterfeit
+- Anti Counterfeit
 - Asset Management
 - Supply Chain
 - Physical Identity

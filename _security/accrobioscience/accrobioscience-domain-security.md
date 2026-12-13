@@ -36,7 +36,7 @@ tags:
 - Clinical Trials
 - Life Sciences
 - Immunology
-- inflammation
+- Inflammation
 - Small Molecule
 - Regulated Cell Death
 ---

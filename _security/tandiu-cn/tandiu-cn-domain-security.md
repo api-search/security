@@ -34,7 +34,7 @@ source_yaml_url: https://artifacts.apis.io/tandiu-cn/security/tandiu-cn-domain-s
 summary_line: TLSv1.3 · HSTS
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - Infrastructure
 - Pricing
 - Data

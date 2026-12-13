@@ -20,6 +20,6 @@ tags:
 - Company
 - Finance
 - Trading
-- MetaTrader
+- Meta Trader
 trust_url: https://tickwire.io/security/
 ---

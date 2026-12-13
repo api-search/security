@@ -50,7 +50,7 @@ source_yaml: "generated: '2026-11-27'\nmethod: derived\nsource: openapi/trustben
 source_yaml_url: https://artifacts.apis.io/trustbench-io/authentication/trustbench-io-authentication.yml
 summary_line: http · 1 scheme
 tags:
-- FinTech
+- Fintech
 - Payments
 - Blockchain
 - Registry

@@ -117,6 +117,30 @@ api_specs:
   slug: band-ai-humanapiprofile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/band-ai/openapi/band-ai-humanapiprofile-api-openapi.yml
+- filename: band-ai-agentapidelegation-api-openapi.yml
+  format: yaml
+  label: Band AI Agent API Delegation API
+  slug: band-ai-agentapidelegation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/band-ai/openapi/band-ai-agentapidelegation-api-openapi.yml
+- filename: band-ai-agentapifiles-api-openapi.yml
+  format: yaml
+  label: Band AI Agent API Files API
+  slug: band-ai-agentapifiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/band-ai/openapi/band-ai-agentapifiles-api-openapi.yml
+- filename: band-ai-auth-api-openapi.yml
+  format: yaml
+  label: Band AI Auth API
+  slug: band-ai-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/band-ai/openapi/band-ai-auth-api-openapi.yml
+- filename: band-ai-humanapibulkdeletions-api-openapi.yml
+  format: yaml
+  label: Band AI Human API Bulk Deletions API
+  slug: band-ai-humanapibulkdeletions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/band-ai/openapi/band-ai-humanapibulkdeletions-api-openapi.yml
 auth_types:
 - apiKey
 - http

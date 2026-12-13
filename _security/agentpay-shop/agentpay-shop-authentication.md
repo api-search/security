@@ -29,6 +29,6 @@ tags:
 - Payments
 - Cryptocurrency
 - Artificial Intelligence
-- Non-Custodial
+- Non-custodial
 - AgentPay
 ---

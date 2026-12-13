@@ -28,12 +28,6 @@ api_specs:
   slug: kaltura-announcement-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-announcement-api-openapi.yml
-- filename: kaltura-apptoken-api-openapi.yml
-  format: yaml
-  label: Kaltura App Token API
-  slug: kaltura-apptoken-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-apptoken-api-openapi.yml
 - filename: kaltura-aspera-api-openapi.yml
   format: yaml
   label: Kaltura Aspera API
@@ -370,12 +364,6 @@ api_specs:
   slug: kaltura-drmpolicy-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-drmpolicy-api-openapi.yml
-- filename: kaltura-drmprofile-api-openapi.yml
-  format: yaml
-  label: Kaltura Drm Profile API
-  slug: kaltura-drmprofile-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-drmprofile-api-openapi.yml
 - filename: kaltura-dropfolder-api-openapi.yml
   format: yaml
   label: Kaltura Drop Folder API
@@ -700,12 +688,6 @@ api_specs:
   slug: kaltura-ndn-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-ndn-api-openapi.yml
-- filename: kaltura-notification-api-openapi.yml
-  format: yaml
-  label: Kaltura Notification API
-  slug: kaltura-notification-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-notification-api-openapi.yml
 - filename: kaltura-notificationspartnersettings-api-openapi.yml
   format: yaml
   label: Kaltura Notifications Partner Settings API
@@ -892,12 +874,6 @@ api_specs:
   slug: kaltura-reminder-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-reminder-api-openapi.yml
-- filename: kaltura-report-api-openapi.yml
-  format: yaml
-  label: Kaltura Report API
-  slug: kaltura-report-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-report-api-openapi.yml
 - filename: kaltura-responseprofile-api-openapi.yml
   format: yaml
   label: Kaltura Response Profile API
@@ -934,24 +910,12 @@ api_specs:
   slug: kaltura-schema-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-schema-api-openapi.yml
-- filename: kaltura-searchhistory-api-openapi.yml
-  format: yaml
-  label: Kaltura Search History API
-  slug: kaltura-searchhistory-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-searchhistory-api-openapi.yml
 - filename: kaltura-seriesrecording-api-openapi.yml
   format: yaml
   label: Kaltura Series Recording API
   slug: kaltura-seriesrecording-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-seriesrecording-api-openapi.yml
-- filename: kaltura-session-api-openapi.yml
-  format: yaml
-  label: Kaltura Session API
-  slug: kaltura-session-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-session-api-openapi.yml
 - filename: kaltura-sharepointextension-api-openapi.yml
   format: yaml
   label: Kaltura Sharepoint Extension API
@@ -1024,24 +988,12 @@ api_specs:
   slug: kaltura-syndicationfeed-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-syndicationfeed-api-openapi.yml
-- filename: kaltura-system-api-openapi.yml
-  format: yaml
-  label: Kaltura System API
-  slug: kaltura-system-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-system-api-openapi.yml
 - filename: kaltura-systempartner-api-openapi.yml
   format: yaml
   label: Kaltura System Partner API
   slug: kaltura-systempartner-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-systempartner-api-openapi.yml
-- filename: kaltura-tag-api-openapi.yml
-  format: yaml
-  label: Kaltura Tag API
-  slug: kaltura-tag-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-tag-api-openapi.yml
 - filename: kaltura-thumbasset-api-openapi.yml
   format: yaml
   label: Kaltura Thumb Asset API
@@ -1120,12 +1072,6 @@ api_specs:
   slug: kaltura-upload-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-upload-api-openapi.yml
-- filename: kaltura-uploadtoken-api-openapi.yml
-  format: yaml
-  label: Kaltura Upload Token API
-  slug: kaltura-uploadtoken-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-uploadtoken-api-openapi.yml
 - filename: kaltura-user-api-openapi.yml
   format: yaml
   label: Kaltura User API
@@ -1246,12 +1192,24 @@ api_specs:
   slug: kaltura-admin-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-admin-user-api-openapi.yml
+- filename: kaltura-apptoken-api-openapi.yml
+  format: yaml
+  label: Kaltura App Token API
+  slug: kaltura-apptoken-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-apptoken-api-openapi.yml
 - filename: kaltura-audit-trail-api-openapi.yml
   format: yaml
   label: Kaltura Audit Trail API
   slug: kaltura-audit-trail-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-audit-trail-api-openapi.yml
+- filename: kaltura-drmprofile-api-openapi.yml
+  format: yaml
+  label: Kaltura Drm Profile API
+  slug: kaltura-drmprofile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-drmprofile-api-openapi.yml
 - filename: kaltura-export-csv-api-openapi.yml
   format: yaml
   label: Kaltura Export Csv API
@@ -1288,6 +1246,12 @@ api_specs:
   slug: kaltura-message-template-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-message-template-api-openapi.yml
+- filename: kaltura-notification-api-openapi.yml
+  format: yaml
+  label: Kaltura Notification API
+  slug: kaltura-notification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-notification-api-openapi.yml
 - filename: kaltura-partner-configuration-api-openapi.yml
   format: yaml
   label: Kaltura Partner Configuration API
@@ -1300,24 +1264,60 @@ api_specs:
   slug: kaltura-product-price-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-product-price-api-openapi.yml
+- filename: kaltura-report-api-openapi.yml
+  format: yaml
+  label: Kaltura Report API
+  slug: kaltura-report-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-report-api-openapi.yml
+- filename: kaltura-searchhistory-api-openapi.yml
+  format: yaml
+  label: Kaltura Search History API
+  slug: kaltura-searchhistory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-searchhistory-api-openapi.yml
 - filename: kaltura-server-node-api-openapi.yml
   format: yaml
   label: Kaltura Server Node API
   slug: kaltura-server-node-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-server-node-api-openapi.yml
+- filename: kaltura-session-api-openapi.yml
+  format: yaml
+  label: Kaltura Session API
+  slug: kaltura-session-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-session-api-openapi.yml
 - filename: kaltura-short-link-api-openapi.yml
   format: yaml
   label: Kaltura Short Link API
   slug: kaltura-short-link-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-short-link-api-openapi.yml
+- filename: kaltura-system-api-openapi.yml
+  format: yaml
+  label: Kaltura System API
+  slug: kaltura-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-system-api-openapi.yml
+- filename: kaltura-tag-api-openapi.yml
+  format: yaml
+  label: Kaltura Tag API
+  slug: kaltura-tag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-tag-api-openapi.yml
 - filename: kaltura-transaction-history-api-openapi.yml
   format: yaml
   label: Kaltura Transaction History API
   slug: kaltura-transaction-history-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-transaction-history-api-openapi.yml
+- filename: kaltura-uploadtoken-api-openapi.yml
+  format: yaml
+  label: Kaltura Upload Token API
+  slug: kaltura-uploadtoken-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-uploadtoken-api-openapi.yml
 - filename: kaltura-user-role-api-openapi.yml
   format: yaml
   label: Kaltura User Role API

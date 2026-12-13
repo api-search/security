@@ -35,5 +35,5 @@ tags:
 - Artificial Intelligence
 - SEO
 - Multi-Tenant
-- CustomDomain
+- Custom-Domain
 ---

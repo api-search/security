@@ -1,4 +1,17 @@
 ---
+api_specs:
+- filename: zyntra-app-attachment-api-openapi.yml
+  format: yaml
+  label: Zyntra Attachment API
+  slug: zyntra-app-attachment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zyntra-app/openapi/zyntra-app-attachment-api-openapi.yml
+- filename: zyntra-app-email-api-openapi.yml
+  format: yaml
+  label: Zyntra Email API
+  slug: zyntra-app-email-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zyntra-app/openapi/zyntra-app-email-api-openapi.yml
 description: ''
 domains:
 - caa: []

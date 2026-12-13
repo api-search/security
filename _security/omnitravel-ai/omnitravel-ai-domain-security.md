@@ -53,5 +53,5 @@ tags:
 - Artificial Intelligence
 - MCP
 - Marketplace
-- TravelTech
+- Travel Tech
 ---

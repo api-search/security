@@ -140,7 +140,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Digital Assets
 - Blockchain
-- institutional-custody
+- Institutional Custody
 - Settlement
 - Escrow
 - Capital Markets

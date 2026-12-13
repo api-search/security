@@ -65,7 +65,6 @@ tags:
 - Education
 - Canada
 - Ontario
-- U15 Group of Canadian Research Universities
 - Research
 - Research Data
 - Research Repository

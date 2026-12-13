@@ -30,6 +30,6 @@ tags:
 - Gaming
 - WoW
 - Database
-- GuildTracker
+- Guild Tracker
 - Tools
 ---

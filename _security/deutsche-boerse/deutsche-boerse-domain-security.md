@@ -36,12 +36,6 @@ api_specs:
   slug: a7-algo-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deutsche-boerse/openapi/deutsche-boerse-algo-management-api-api-openapi.yml
-- filename: deutsche-boerse-dataset-api-api-openapi.yml
-  format: yaml
-  label: A7 Analytics Platform - Dataset API
-  slug: a7-dataset-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/deutsche-boerse/openapi/deutsche-boerse-dataset-api-api-openapi.yml
 - filename: deutsche-boerse-latency-historgram-api-openapi.yml
   format: yaml
   label: A7 Analytics Platform - Market Data Insights API
@@ -72,11 +66,20 @@ api_specs:
   slug: cloud-stream-market-data-api
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/deutsche-boerse/asyncapi/deutsche-boerse-cloud-stream-asyncapi.yml
+- filename: deutsche-boerse-dataset-api-api-openapi.yml
+  format: yaml
+  label: Deutsche Börse Dataset API
+  slug: deutsche-boerse-dataset-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deutsche-boerse/openapi/deutsche-boerse-dataset-api-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: deutsche-boerse.com
   spf: true
@@ -87,13 +90,13 @@ hosts:
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan 31 23:59:59 2027 GMT
+- cert_expires: May 21 23:59:59 2027 GMT
   host: console.developer.deutsche-boerse.com
   hsts: true
-  hsts_max_age: 31536000
+  hsts_max_age: 16070400
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug  4 23:59:59 2026 GMT
+- cert_expires: Feb 14 23:59:59 2027 GMT
   host: a7.deutsche-boerse.com
   hsts: true
   hsts_max_age: 31536000
@@ -112,7 +115,7 @@ slug: deutsche-boerse-domain-security
 source_filename: deutsche-boerse-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.deutsche-boerse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: console.developer.deutsche-boerse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: a7.deutsche-boerse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  4 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: deutsche-boerse.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.deutsche-boerse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: console.developer.deutsche-boerse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 21 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 16070400\n- host: a7.deutsche-boerse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: deutsche-boerse.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/deutsche-boerse/security/deutsche-boerse-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

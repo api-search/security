@@ -11,24 +11,32 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: lu.se
   spf: true
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
+  dnssec: true
+  domain: swamid.se
+  spf: true
 hosts:
-- cert_expires: Aug 18 07:07:01 2026 GMT
+- cert_expires: Feb  8 10:05:43 2027 GMT
   host: www.lunduniversity.lu.se
-  hsts: false
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Aug 26 11:48:25 2026 GMT
-  host: lup.lub.lu.se
-  hsts: false
+  hsts: true
+  hsts_max_age: 157680000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  5 08:42:15 2026 GMT
-  host: portal.research.lu.se
-  hsts: true
-  hsts_max_age: 2592000
+- host: lup.lub.lu.se
+  https: false
+- cert_expires: Mar  9 14:46:21 2027 GMT
+  host: swamid.se
+  hsts: false
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -37,16 +45,16 @@ layout: security
 method: probed
 name: Lund University Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Lund University, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Lund University, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Lund University
 provider_slug: lund
 slug: lund-domain-security
 source_filename: lund-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lunduniversity.lu.se\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Aug 18 07:07:01 2026 GMT\n  hsts: false\n- host: lup.lub.lu.se\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 26 11:48:25 2026 GMT\n  hsts: false\n- host: portal.research.lu.se\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  5 08:42:15 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: lu.se\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lunduniversity.lu.se\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 10:05:43 2027 GMT\n  hsts: true\n  hsts_max_age: 157680000\n- host: lup.lub.lu.se\n  https: false\n- host: swamid.se\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 14:46:21 2027 GMT\n  hsts: false\ndomains:\n- domain: lu.se\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: swamid.se\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/lund/security/lund-domain-security.yml
-summary_line: TLSv1.2 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - University
 - Higher Education

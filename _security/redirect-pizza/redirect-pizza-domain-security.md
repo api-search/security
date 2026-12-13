@@ -48,8 +48,8 @@ source_yaml_url: https://artifacts.apis.io/redirect-pizza/security/redirect-pizz
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Domain Redirect
-- HTTPS
+- HTTP
 - Free Plan
-- SaaS
+- Software-as-a-Service
 - URL Management
 ---

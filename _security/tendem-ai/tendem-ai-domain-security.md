@@ -22,10 +22,10 @@ hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
-name: Tendem AI Domain Security
+name: Tendem Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Tendem AI, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
-provider_name: Tendem AI
+overview: 'Domain security posture for Tendem, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+provider_name: Tendem
 provider_slug: tendem-ai
 slug: tendem-ai-domain-security
 source_filename: tendem-ai-domain-security.yml
@@ -35,9 +35,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/tendem-ai/security/tendem-ai-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- AI
-- TaskAutomation
-- HumanInTheLoop
+- Company
+- Artificial Intelligence
+- Automation
+- Task Completion
 - Marketplace
-- SaaS
 ---

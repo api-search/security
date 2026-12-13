@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Acquired
 - Bluetooth
-- CapSense
+- Cap Sense
 - Embedded Systems
 - Hardware
 - Infineon

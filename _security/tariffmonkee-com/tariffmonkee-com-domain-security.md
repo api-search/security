@@ -39,9 +39,8 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/tariffmonkee-com/security/tariffmonkee-com-domain-security.yml
 summary_line: TLSv1.3
 tags:
-- APIs
-- AI agents
-- Pay‑per‑call
-- Web data
+- AI Agents
+- Pay-per-call
+- Web Data
 - x402 protocol
 ---

@@ -38,6 +38,6 @@ tags:
 - Tax
 - MTD
 - Accounting
-- UK
-- SaaS
+- United Kingdom
+- Software-as-a-Service
 ---

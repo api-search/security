@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: earningscall-openapi-generated.yml
-  format: yaml
-  label: EarningsCall API
-  slug: earningscall-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/earningscall/openapi/_ae-authored/earningscall-openapi-generated.yml
 - filename: earningscall-audio-api-openapi.yml
   format: yaml
   label: EarningsCall Audio API

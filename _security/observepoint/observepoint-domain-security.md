@@ -439,9 +439,9 @@ source_yaml_url: https://artifacts.apis.io/observepoint/security/observepoint-do
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- web-governance
+- Web Governance
 - Tag Management
-- analytics-validation
+- Analytics Validation
 - Privacy Compliance
 - Consent Management
 - Web Accessibility

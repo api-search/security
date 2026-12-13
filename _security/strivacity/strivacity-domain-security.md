@@ -537,7 +537,7 @@ source_yaml_url: https://artifacts.apis.io/strivacity/security/strivacity-domain
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Identity
-- customer-identity-and-access-management
+- Customer Identity and Access Management
 - CIAM
 - Authentication
 - Authorization

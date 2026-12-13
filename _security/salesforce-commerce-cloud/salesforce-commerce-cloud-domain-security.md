@@ -6,22 +6,43 @@ api_specs:
   slug: salesforce-commerce-cloud-shopper-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/salesforce-commerce-cloud/openapi/salesforce-commerce-cloud-shopper-api-openapi.yml
+- filename: salesforce-commerce-cloud-tenants-api-openapi.yml
+  format: yaml
+  label: Salesforce Commerce Cloud Tenants API
+  slug: salesforce-commerce-cloud-tenants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/salesforce-commerce-cloud/openapi/salesforce-commerce-cloud-tenants-api-openapi.yml
+- filename: salesforce-commerce-cloud-turnstile-api-openapi.yml
+  format: yaml
+  label: Salesforce Commerce Cloud Turnstile API
+  slug: salesforce-commerce-cloud-turnstile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/salesforce-commerce-cloud/openapi/salesforce-commerce-cloud-turnstile-api-openapi.yml
+- filename: salesforce-commerce-cloud-organizations-api-openapi.yml
+  format: yaml
+  label: Salesforce Commerce Cloud Organizations API
+  slug: salesforce-commerce-cloud-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/salesforce-commerce-cloud/openapi/salesforce-commerce-cloud-organizations-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: true
   domain: salesforce.com
   spf: true
 hosts:
-- cert_expires: Oct  2 23:59:59 2026 GMT
+- cert_expires: Feb 26 23:59:59 2027 GMT
   host: www.salesforce.com
   hsts: true
   hsts_max_age: 86400
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 10 23:59:59 2026 GMT
+- cert_expires: Apr 23 23:59:59 2027 GMT
   host: developer.salesforce.com
   hsts: null
   https: true
@@ -41,7 +62,7 @@ slug: salesforce-commerce-cloud-domain-security
 source_filename: salesforce-commerce-cloud-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.salesforce.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 86400\n- host: developer.salesforce.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 10 23:59:59 2026 GMT\n  hsts: null\n- host: <short-code>.api.commercecloud.salesforce.com\n  https: false\ndomains:\n- domain: salesforce.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.salesforce.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 86400\n- host: developer.salesforce.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 23 23:59:59 2027 GMT\n  hsts: null\n- host: <short-code>.api.commercecloud.salesforce.com\n  https: false\ndomains:\n- domain: salesforce.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/salesforce-commerce-cloud/security/salesforce-commerce-cloud-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

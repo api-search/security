@@ -74,7 +74,7 @@ tags:
 - Clinical Trials
 - Electronic Data Capture
 - EDC
-- eClinical
+- E Clinical
 - ePRO
 - eCOA
 - Clinical Data

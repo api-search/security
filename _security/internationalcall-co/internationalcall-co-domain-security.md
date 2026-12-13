@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Telephony
 - VoIP
-- BrowserApp
-- InternationalCalls
+- Browser App
+- International Calls
 - Software-as-a-Service
 ---

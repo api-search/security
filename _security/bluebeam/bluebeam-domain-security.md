@@ -29,17 +29,20 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: bluebeam.com
   spf: true
 hosts:
-- cert_expires: Sep 16 01:28:32 2026 GMT
+- cert_expires: Jan 12 19:59:18 2027 GMT
   host: www.bluebeam.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 10 23:59:59 2026 GMT
+- cert_expires: Feb 25 23:59:59 2027 GMT
   host: developers.bluebeam.com
   hsts: false
   https: true
@@ -62,7 +65,7 @@ slug: bluebeam-domain-security
 source_filename: bluebeam-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bluebeam.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 01:28:32 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.bluebeam.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 10 23:59:59 2026 GMT\n  hsts: false\n- host: api.bluebeam.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  8 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: bluebeam.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bluebeam.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 19:59:18 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.bluebeam.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 23:59:59 2027 GMT\n  hsts: false\n- host: api.bluebeam.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  8 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: bluebeam.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bluebeam/security/bluebeam-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -70,4 +73,12 @@ tags:
 - PDF
 - Project Management
 - Documents
+- Construction Software
+- Collaboration
+- Architecture
+- Engineering
+- General Contractors
+- Subcontractors
+- Document Management
+- Artificial Intelligence
 ---

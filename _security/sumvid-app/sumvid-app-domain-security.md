@@ -125,9 +125,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/sumvid-app/security/sumvid-app-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- AI
-- VideoSummarization
+- Artificial Intelligence
+- Video Summarization
 - Multilingual
-- SaaS
+- Software-as-a-Service
 - Productivity
 ---

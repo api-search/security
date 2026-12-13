@@ -55,7 +55,7 @@ source_yaml: "generated: '2026-11-03'\nmethod: derived\nsource: openapi/carriers
 source_yaml_url: https://artifacts.apis.io/carrierscrub-com/authentication/carrierscrub-com-authentication.yml
 summary_line: http · 1 scheme
 tags:
-- carrier-vetting
+- Carrier Vetting
 - Freight Brokerage
 - FMCSA Data
 ---

@@ -97,7 +97,7 @@ tags:
 - A2A
 - MCP
 - USDC
-- OpenClaw
+- Open Claw
 - Agent-Native
 - Taiwan
 ---

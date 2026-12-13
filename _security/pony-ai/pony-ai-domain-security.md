@@ -35,6 +35,6 @@ tags:
 - Autonomous Trucking
 - Self-Driving
 - China
-- PonyPilot
+- Pony Pilot
 - NASDAQ
 ---

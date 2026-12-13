@@ -114,19 +114,49 @@ schemes:
   name: sessionAuth
   parameter: vmware-api-session-id
   sources:
-  - openapi/vmware-vsphere-api-openapi.yml
+  - openapi/vmware-clusters-api-openapi.yml
+  - openapi/vmware-content-library-api-openapi.yml
+  - openapi/vmware-data-centers-api-openapi.yml
+  - openapi/vmware-datastores-api-openapi.yml
+  - openapi/vmware-folders-api-openapi.yml
+  - openapi/vmware-hosts-api-openapi.yml
+  - openapi/vmware-networks-api-openapi.yml
+  - openapi/vmware-resource-pools-api-openapi.yml
+  - openapi/vmware-session-api-openapi.yml
+  - openapi/vmware-storage-policies-api-openapi.yml
+  - openapi/vmware-tagging-api-openapi.yml
+  - openapi/vmware-vm-guest-api-openapi.yml
+  - openapi/vmware-vm-hardware-api-openapi.yml
+  - openapi/vmware-vm-power-api-openapi.yml
+  - openapi/vmware-vms-api-openapi.yml
   type: apiKey
 - description: HTTP Basic authentication using vCenter Server credentials. Used primarily for creating sessions.
   name: basicAuth
   scheme: basic
   sources:
-  - openapi/vmware-vsphere-api-openapi.yml
+  - openapi/vmware-clusters-api-openapi.yml
+  - openapi/vmware-content-library-api-openapi.yml
+  - openapi/vmware-data-centers-api-openapi.yml
+  - openapi/vmware-datastores-api-openapi.yml
+  - openapi/vmware-folders-api-openapi.yml
+  - openapi/vmware-hosts-api-openapi.yml
+  - openapi/vmware-networks-api-openapi.yml
+  - openapi/vmware-resource-pools-api-openapi.yml
+  - openapi/vmware-session-api-openapi.yml
+  - openapi/vmware-storage-policies-api-openapi.yml
+  - openapi/vmware-tagging-api-openapi.yml
+  - openapi/vmware-vm-guest-api-openapi.yml
+  - openapi/vmware-vm-hardware-api-openapi.yml
+  - openapi/vmware-vm-power-api-openapi.yml
+  - openapi/vmware-vms-api-openapi.yml
   type: http
 slug: vmware-authentication
 source_filename: vmware-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/vmware-vsphere-api-openapi.yml\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - header\nschemes:\n- name: sessionAuth\n  type: apiKey\n  in: header\n  parameter: vmware-api-session-id\n  description: Session token obtained from POST /session. Include this header in all subsequent\n    API requests.\n  sources:\n  - openapi/vmware-vsphere-api-openapi.yml\n- name: basicAuth\n  type: http\n  scheme: basic\n  description: HTTP Basic authentication using vCenter Server credentials. Used primarily for\n    creating sessions.\n  sources:\n  - openapi/vmware-vsphere-api-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/vmware-clusters-api-openapi.yml, openapi/vmware-content-library-api-openapi.yml,\n  openapi/vmware-data-centers-api-openapi.yml, openapi/vmware-datastores-api-openapi.yml, openapi/vmware-folders-api-openapi.yml,\n  openapi/vmware-hosts-api-openapi.yml, openapi/vmware-networks-api-openapi.yml, openapi/vmware-resource-pools-api-openapi.yml,\n  openapi/vmware-session-api-openapi.yml, openapi/vmware-storage-policies-api-openapi.yml, openapi/vmware-tagging-api-openapi.yml,\n  openapi/vmware-vm-guest-api-openapi.yml ...\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - header\nschemes:\n- name: sessionAuth\n  type: apiKey\n  in: header\n  parameter: vmware-api-session-id\n  description: Session token obtained from POST /session. Include this header in all subsequent\n    API requests.\n  sources:\n  - openapi/vmware-clusters-api-openapi.yml\n  - openapi/vmware-content-library-api-openapi.yml\n  - openapi/vmware-data-centers-api-openapi.yml\n\
+  \  - openapi/vmware-datastores-api-openapi.yml\n  - openapi/vmware-folders-api-openapi.yml\n  - openapi/vmware-hosts-api-openapi.yml\n  - openapi/vmware-networks-api-openapi.yml\n  - openapi/vmware-resource-pools-api-openapi.yml\n  - openapi/vmware-session-api-openapi.yml\n  - openapi/vmware-storage-policies-api-openapi.yml\n  - openapi/vmware-tagging-api-openapi.yml\n  - openapi/vmware-vm-guest-api-openapi.yml\n  - openapi/vmware-vm-hardware-api-openapi.yml\n  - openapi/vmware-vm-power-api-openapi.yml\n  - openapi/vmware-vms-api-openapi.yml\n- name: basicAuth\n  type: http\n  scheme: basic\n  description: HTTP Basic authentication using vCenter Server credentials. Used primarily for\n    creating sessions.\n  sources:\n  - openapi/vmware-clusters-api-openapi.yml\n  - openapi/vmware-content-library-api-openapi.yml\n  - openapi/vmware-data-centers-api-openapi.yml\n  - openapi/vmware-datastores-api-openapi.yml\n  - openapi/vmware-folders-api-openapi.yml\n  - openapi/vmware-hosts-api-openapi.yml\n\
+  \  - openapi/vmware-networks-api-openapi.yml\n  - openapi/vmware-resource-pools-api-openapi.yml\n  - openapi/vmware-session-api-openapi.yml\n  - openapi/vmware-storage-policies-api-openapi.yml\n  - openapi/vmware-tagging-api-openapi.yml\n  - openapi/vmware-vm-guest-api-openapi.yml\n  - openapi/vmware-vm-hardware-api-openapi.yml\n  - openapi/vmware-vm-power-api-openapi.yml\n  - openapi/vmware-vms-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/vmware/authentication/vmware-authentication.yml
 summary_line: apiKey/http · 2 schemes
 tags:

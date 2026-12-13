@@ -32,6 +32,18 @@ api_specs:
   slug: temporal-io-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/temporal-io/openapi/temporal-io-workflows-api-openapi.yml
+- filename: temporal-io-operatorservice-api-openapi.yml
+  format: yaml
+  label: Temporal Operator Service API
+  slug: temporal-io-operatorservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/temporal-io/openapi/temporal-io-operatorservice-api-openapi.yml
+- filename: temporal-io-workflowservice-api-openapi.yml
+  format: yaml
+  label: Temporal Workflow Service API
+  slug: temporal-io-workflowservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/temporal-io/openapi/temporal-io-workflowservice-api-openapi.yml
 auth_types:
 - http
 description: ''

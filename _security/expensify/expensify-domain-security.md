@@ -52,7 +52,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Expense Management
 - Expense Reporting
-- Receipt Scanning
+- Receipt-Scanning
 - Corporate Cards
 - Bill Pay
 - Reimbursement

@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Astrology
 - Horoscope
-- BirthChart
+- Birth Chart
 - Tarot
 - Web Service
 ---

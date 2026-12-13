@@ -102,31 +102,53 @@ api_specs:
   slug: reducto-version-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/reducto/openapi/reducto-version-api-openapi.yml
+- filename: reducto-classify-async-api-openapi.yml
+  format: yaml
+  label: Reducto Classify Async API
+  slug: reducto-classify-async-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reducto/openapi/reducto-classify-async-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- caa:
+  - 0 issuewild "comodoca.com"
+  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
+  - 0 issuewild "ssl.com"
+  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: reducto.ai
   spf: true
-- caa: []
+- caa:
+  - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
+  - 0 issue "ssl.com"
+  - 0 issuewild "comodoca.com"
+  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
+  - 0 issuewild "letsencrypt.org"
   dmarc: true
-  dmarc_policy: quarantine
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: reductoai.com
   spf: true
 hosts:
-- cert_expires: Sep  6 01:49:49 2026 GMT
+- cert_expires: Mar 10 03:52:25 2027 GMT
   host: reducto.ai
-  hsts: true
-  hsts_max_age: 63072000
+  hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  7 11:39:00 2026 GMT
+- cert_expires: Mar 10 08:03:08 2027 GMT
   host: docs.reducto.ai
-  hsts: true
-  hsts_max_age: 63072000
+  hsts: false
   https: true
   tls_version: TLSv1.3
 - host: api.reductoai.com
@@ -137,16 +159,17 @@ layout: security
 method: probed
 name: Reducto Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Reducto, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Reducto, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Reducto
 provider_slug: reducto
 slug: reducto-domain-security
 source_filename: reducto-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: reducto.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 01:49:49 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.reducto.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 11:39:00 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.reductoai.com\n  https: false\ndomains:\n- domain: reducto.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: reductoai.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: reducto.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 03:52:25 2027 GMT\n  hsts: false\n- host: docs.reducto.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 08:03:08 2027 GMT\n  hsts: false\n- host: api.reductoai.com\n  https: false\ndomains:\n- domain: reducto.ai\n  dnssec: false\n  caa:\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: reductoai.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\
+  \n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/reducto/security/reducto-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Document Parsing
 - PDF

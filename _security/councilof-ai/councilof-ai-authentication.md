@@ -811,7 +811,7 @@ source_yaml_url: https://artifacts.apis.io/councilof-ai/authentication/councilof
 summary_line: apiKey/http · 3 schemes
 tags:
 - AI Governance
-- AI Measurement
+- AI measurement
 - AI Safety
 - EU AI Act
 - Compliance

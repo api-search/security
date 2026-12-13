@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: hugging-face-audio-api-openapi.yml
-  format: yaml
-  label: Hugging Face Audio API
-  slug: hugging-face-audio-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-audio-api-openapi.yml
 - filename: hugging-face-chat-completions-api-openapi.yml
   format: yaml
   label: Hugging Face Chat Completions API
@@ -42,12 +36,6 @@ api_specs:
   slug: hugging-face-embeddings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-embeddings-api-openapi.yml
-- filename: hugging-face-endpoints-api-openapi.yml
-  format: yaml
-  label: Hugging Face Endpoints API
-  slug: hugging-face-endpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-endpoints-api-openapi.yml
 - filename: hugging-face-files-metadata-api-openapi.yml
   format: yaml
   label: Hugging Face Files & Metadata API
@@ -66,12 +54,6 @@ api_specs:
   slug: hugging-face-info-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-info-api-openapi.yml
-- filename: hugging-face-models-api-openapi.yml
-  format: yaml
-  label: Hugging Face Models API
-  slug: hugging-face-models-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-models-api-openapi.yml
 - filename: hugging-face-multimodal-api-openapi.yml
   format: yaml
   label: Hugging Face Multimodal API
@@ -84,12 +66,6 @@ api_specs:
   slug: hugging-face-natural-language-processing-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-natural-language-processing-api-openapi.yml
-- filename: hugging-face-providers-api-openapi.yml
-  format: yaml
-  label: Hugging Face Providers API
-  slug: hugging-face-providers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-providers-api-openapi.yml
 - filename: hugging-face-repos-api-openapi.yml
   format: yaml
   label: Hugging Face Repos API
@@ -108,60 +84,119 @@ api_specs:
   slug: hugging-face-spaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-spaces-api-openapi.yml
-- filename: hugging-face-text-generation-api-openapi.yml
-  format: yaml
-  label: Hugging Face Text Generation API
-  slug: hugging-face-text-generation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-text-generation-api-openapi.yml
 - filename: hugging-face-users-api-openapi.yml
   format: yaml
   label: Hugging Face Users API
   slug: hugging-face-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-users-api-openapi.yml
+- filename: hugging-face-audit-logs-api-openapi.yml
+  format: yaml
+  label: Hugging Face Audit Logs API
+  slug: hugging-face-audit-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-audit-logs-api-openapi.yml
+- filename: hugging-face-cidr-lists-api-openapi.yml
+  format: yaml
+  label: Hugging Face CIDR Lists API
+  slug: hugging-face-cidr-lists-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-cidr-lists-api-openapi.yml
+- filename: hugging-face-compute-api-openapi.yml
+  format: yaml
+  label: Hugging Face Compute API
+  slug: hugging-face-compute-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-compute-api-openapi.yml
+- filename: hugging-face-custom-domains-api-openapi.yml
+  format: yaml
+  label: Hugging Face Custom Domains API
+  slug: hugging-face-custom-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-custom-domains-api-openapi.yml
+- filename: hugging-face-metrics-api-openapi.yml
+  format: yaml
+  label: Hugging Face Metrics API
+  slug: hugging-face-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-metrics-api-openapi.yml
+- filename: hugging-face-private-services-api-openapi.yml
+  format: yaml
+  label: Hugging Face Private Services API
+  slug: hugging-face-private-services-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-private-services-api-openapi.yml
+- filename: hugging-face-audio-api-openapi.yml
+  format: yaml
+  label: Hugging Face Audio API
+  slug: hugging-face-audio-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-audio-api-openapi.yml
+- filename: hugging-face-endpoints-api-openapi.yml
+  format: yaml
+  label: Hugging Face Endpoints API
+  slug: hugging-face-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-endpoints-api-openapi.yml
+- filename: hugging-face-models-api-openapi.yml
+  format: yaml
+  label: Hugging Face Models API
+  slug: hugging-face-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-models-api-openapi.yml
+- filename: hugging-face-providers-api-openapi.yml
+  format: yaml
+  label: Hugging Face Providers API
+  slug: hugging-face-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-providers-api-openapi.yml
+- filename: hugging-face-text-generation-api-openapi.yml
+  format: yaml
+  label: Hugging Face Text Generation API
+  slug: hugging-face-text-generation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-text-generation-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: true
   domain: huggingface.co
   spf: true
-- caa: []
-  dmarc: false
-  dnssec: false
-  domain: huggingface.cloud
-  spf: false
 hosts:
-- cert_expires: Sep 27 23:59:59 2026 GMT
+- cert_expires: Feb 27 23:59:59 2027 GMT
   host: huggingface.co
-  hsts: false
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb 27 23:59:59 2027 GMT
+  host: router.huggingface.co
+  hsts: null
   https: true
   tls_version: TLSv1.3
 - host: api-inference.huggingface.co
   https: false
-- cert_expires: Oct 20 23:59:59 2026 GMT
-  host: api.endpoints.huggingface.cloud
-  hsts: false
-  https: true
-  tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Hugging Face Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Hugging Face, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Hugging Face, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
 provider_name: Hugging Face
 provider_slug: hugging-face
 slug: hugging-face-domain-security
 source_filename: hugging-face-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: huggingface.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 23:59:59 2026 GMT\n  hsts: false\n- host: api-inference.huggingface.co\n  https: false\n- host: api.endpoints.huggingface.cloud\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 20 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: huggingface.co\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: huggingface.cloud\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: huggingface.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: router.huggingface.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: null\n- host: api-inference.huggingface.co\n  https: false\ndomains:\n- domain: huggingface.co\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/hugging-face/security/hugging-face-domain-security.yml
-summary_line: TLSv1.3 · DNSSEC · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Computer Vision
 - Embeddings

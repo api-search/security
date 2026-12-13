@@ -38,5 +38,5 @@ tags:
 - Artificial Intelligence
 - Job Search
 - Resume Builder
-- CoverLetter
+- Cover Letter
 ---

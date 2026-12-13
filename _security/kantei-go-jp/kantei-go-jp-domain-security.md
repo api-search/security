@@ -33,6 +33,6 @@ tags:
 - Company
 - Government
 - Japan
-- RegionalRevitalization
-- CabinetOffice
+- Regional Revitalization
+- Cabinet Office
 ---

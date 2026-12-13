@@ -51,7 +51,7 @@ summary_line: TLSv1.2 · HSTS · DMARC
 tags:
 - Ann Taylor
 - Fashion
-- KnitWell
+- Knit Well
 - LOFT
 - Lou And Grey
 - Retail

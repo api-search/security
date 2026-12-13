@@ -2,48 +2,24 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: red-hat-openshift-add-ons-api-openapi.yml
-  format: yaml
-  label: Red Hat OpenShift Add-ons API
-  slug: red-hat-openshift-add-ons-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-add-ons-api-openapi.yml
 - filename: red-hat-openshift-builds-api-openapi.yml
   format: yaml
   label: Red Hat OpenShift Builds API
   slug: red-hat-openshift-builds-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-builds-api-openapi.yml
-- filename: red-hat-openshift-clusters-api-openapi.yml
-  format: yaml
-  label: Red Hat OpenShift Clusters API
-  slug: red-hat-openshift-clusters-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-clusters-api-openapi.yml
 - filename: red-hat-openshift-deployment-configs-api-openapi.yml
   format: yaml
   label: Red Hat OpenShift Deployment Configs API
   slug: red-hat-openshift-deployment-configs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-deployment-configs-api-openapi.yml
-- filename: red-hat-openshift-identity-providers-api-openapi.yml
-  format: yaml
-  label: Red Hat OpenShift Identity Providers API
-  slug: red-hat-openshift-identity-providers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-identity-providers-api-openapi.yml
 - filename: red-hat-openshift-image-streams-api-openapi.yml
   format: yaml
   label: Red Hat OpenShift Image Streams API
   slug: red-hat-openshift-image-streams-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-image-streams-api-openapi.yml
-- filename: red-hat-openshift-machine-pools-api-openapi.yml
-  format: yaml
-  label: Red Hat OpenShift Machine Pools API
-  slug: red-hat-openshift-machine-pools-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-machine-pools-api-openapi.yml
 - filename: red-hat-openshift-projects-api-openapi.yml
   format: yaml
   label: Red Hat OpenShift Projects API
@@ -62,6 +38,60 @@ api_specs:
   slug: red-hat-openshift-security-context-constraints-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-security-context-constraints-api-openapi.yml
+- filename: red-hat-openshift-accounts-mgmt-api-openapi.yml
+  format: yaml
+  label: Red Hat OpenShift Accounts Mgmt API
+  slug: red-hat-openshift-accounts-mgmt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-accounts-mgmt-api-openapi.yml
+- filename: red-hat-openshift-addons-mgmt-api-openapi.yml
+  format: yaml
+  label: Red Hat OpenShift Addons Mgmt API
+  slug: red-hat-openshift-addons-mgmt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-addons-mgmt-api-openapi.yml
+- filename: red-hat-openshift-authorizations-api-openapi.yml
+  format: yaml
+  label: Red Hat OpenShift Authorizations API
+  slug: red-hat-openshift-authorizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-authorizations-api-openapi.yml
+- filename: red-hat-openshift-clusters-mgmt-api-openapi.yml
+  format: yaml
+  label: Red Hat OpenShift Clusters Mgmt API
+  slug: red-hat-openshift-clusters-mgmt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-clusters-mgmt-api-openapi.yml
+- filename: red-hat-openshift-service-logs-api-openapi.yml
+  format: yaml
+  label: Red Hat OpenShift Service Logs API
+  slug: red-hat-openshift-service-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-service-logs-api-openapi.yml
+- filename: red-hat-openshift-add-ons-api-openapi.yml
+  format: yaml
+  label: Red Hat OpenShift Add Ons API
+  slug: red-hat-openshift-add-ons-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-add-ons-api-openapi.yml
+- filename: red-hat-openshift-clusters-api-openapi.yml
+  format: yaml
+  label: Red Hat OpenShift Clusters API
+  slug: red-hat-openshift-clusters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-clusters-api-openapi.yml
+- filename: red-hat-openshift-identity-providers-api-openapi.yml
+  format: yaml
+  label: Red Hat OpenShift Identity Providers API
+  slug: red-hat-openshift-identity-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-identity-providers-api-openapi.yml
+- filename: red-hat-openshift-machine-pools-api-openapi.yml
+  format: yaml
+  label: Red Hat OpenShift Machine Pools API
+  slug: red-hat-openshift-machine-pools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-openshift/openapi/red-hat-openshift-machine-pools-api-openapi.yml
 - filename: red-hat-openshift-versions-api-openapi.yml
   format: yaml
   label: Red Hat OpenShift Versions API

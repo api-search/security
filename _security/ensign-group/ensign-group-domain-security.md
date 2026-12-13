@@ -4,11 +4,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: false
   domain: ensigngroup.net
   spf: true
 hosts:
-- cert_expires: Sep 12 07:09:28 2026 GMT
+- cert_expires: Feb 22 23:09:53 2027 GMT
   host: www.ensigngroup.net
   hsts: false
   https: true
@@ -30,11 +33,16 @@ slug: ensign-group-domain-security
 source_filename: ensign-group-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ensigngroup.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 07:09:28 2026 GMT\n  hsts: false\n- host: developer.ensigngroup.net\n  https: false\n- host: api.ensigngroup.net\n  https: false\ndomains:\n- domain: ensigngroup.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ensigngroup.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 23:09:53 2027 GMT\n  hsts: false\n- host: developer.ensigngroup.net\n  https: false\n- host: api.ensigngroup.net\n  https: false\ndomains:\n- domain: ensigngroup.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ensign-group/security/ensign-group-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
 - Senior Living
 - Healthcare
 - Post-Acute
+- Skilled Nursing
+- Rehabilitation Therapy
+- Assisted Living
+- Post‑Acute Care
+- Long‑Term Care - Senior Living - Healthcare - Post-Acute
 ---

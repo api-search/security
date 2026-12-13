@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/meridianfleetservices/security/meridi
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- Fleet-Services
+- Fleet Services
 - Fleet Management
 - Transportation
 - Holding Company

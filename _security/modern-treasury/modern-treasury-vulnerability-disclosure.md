@@ -216,6 +216,36 @@ api_specs:
   slug: modern-treasury-validation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/modern-treasury/openapi/modern-treasury-validation-api-openapi.yml
+- filename: modern-treasury-case-api-openapi.yml
+  format: yaml
+  label: Modern Treasury Case API
+  slug: modern-treasury-case-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/modern-treasury/openapi/modern-treasury-case-api-openapi.yml
+- filename: modern-treasury-embeddableflow-api-openapi.yml
+  format: yaml
+  label: Modern Treasury Embeddable Flow API
+  slug: modern-treasury-embeddableflow-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/modern-treasury/openapi/modern-treasury-embeddableflow-api-openapi.yml
+- filename: modern-treasury-identification-api-openapi.yml
+  format: yaml
+  label: Modern Treasury Identification API
+  slug: modern-treasury-identification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/modern-treasury/openapi/modern-treasury-identification-api-openapi.yml
+- filename: modern-treasury-legalentityassociation-api-openapi.yml
+  format: yaml
+  label: Modern Treasury Legal Entity Association API
+  slug: modern-treasury-legalentityassociation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/modern-treasury/openapi/modern-treasury-legalentityassociation-api-openapi.yml
+- filename: modern-treasury-virtualaccountsetting-api-openapi.yml
+  format: yaml
+  label: Modern Treasury Virtual Account Setting API
+  slug: modern-treasury-virtualaccountsetting-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/modern-treasury/openapi/modern-treasury-virtualaccountsetting-api-openapi.yml
 - filename: modern-treasury-invoice-line-item-api-openapi.yml
   format: yaml
   label: Modern Treasury Invoice Line Item API

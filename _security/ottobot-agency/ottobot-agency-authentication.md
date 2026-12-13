@@ -32,7 +32,7 @@ tags:
 - Company
 - Web Design
 - SEO
-- Contractor tools
+- Contractor Tools
 - Managed Service
 - Local Marketing
 ---

@@ -196,6 +196,6 @@ summary_line: http · 1 scheme
 tags:
 - Artificial Intelligence
 - Open Data
-- WebScanning
+- Web Scanning
 - Indexing
 ---

@@ -26,7 +26,7 @@ tags:
 - Identity Theft Protection
 - Elder Care
 - Financial Caregiving
-- AccountMonitoring
+- Account Monitoring
 - Consumer Finance
 trust_url: https://getcarefull.com/security-practices
 ---

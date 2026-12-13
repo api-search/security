@@ -36,6 +36,24 @@ api_specs:
   slug: withreach-session-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/withreach/openapi/withreach-session-api-openapi.yml
+- filename: withreach-reach-checkout-api-openapi.yml
+  format: yaml
+  label: Reach GET API
+  slug: withreach-reach-checkout-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/withreach/openapi/withreach-reach-checkout-api-openapi.yml
+- filename: withreach-reach-s-drop-in-api-openapi.yml
+  format: yaml
+  label: Reach Session API
+  slug: withreach-reach-s-drop-in-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/withreach/openapi/withreach-reach-s-drop-in-api-openapi.yml
+- filename: withreach-tax-quote-api-openapi.yml
+  format: yaml
+  label: Reach Tax Quote API
+  slug: withreach-tax-quote-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/withreach/openapi/withreach-tax-quote-api-openapi.yml
 description: ''
 domains:
 - caa: []

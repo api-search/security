@@ -34,6 +34,6 @@ tags:
 - Company
 - Health Tech
 - Medical Devices
-- PredictiveMedicine
-- NonInvasive
+- Predictive Medicine
+- Non Invasive
 ---

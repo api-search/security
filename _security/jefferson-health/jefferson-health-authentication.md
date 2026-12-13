@@ -204,7 +204,7 @@ tags:
 - HL7
 - Healthcare
 - Hospital System
-- MyChart
+- My Chart
 - OAuth
 - Patient Access
 - Provider Directory

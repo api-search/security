@@ -81,31 +81,29 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issuewild "globalsign.com"
-  - 0 issuewild "identrust.com"
-  - 0 issuewild "letsencrypt.org"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "digicert.com"
-  - 0 issue "amazon.com"
+  - ;; connection timed out; no servers could be reached
   dmarc: false
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: nih.gov
   spf: true
 hosts:
-- cert_expires: Sep 26 14:06:42 2026 GMT
+- cert_expires: Mar 14 16:31:19 2027 GMT
   host: www.ncbi.nlm.nih.gov
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 26 14:06:42 2026 GMT
+- cert_expires: Mar 14 16:31:19 2027 GMT
   host: eutils.ncbi.nlm.nih.gov
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 26 14:06:42 2026 GMT
-  host: blast.ncbi.nlm.nih.gov
+- cert_expires: Mar 14 16:31:19 2027 GMT
+  host: pubchem.ncbi.nlm.nih.gov
   hsts: true
   hsts_max_age: 31536000
   https: true
@@ -123,7 +121,7 @@ slug: ncbi-domain-security
 source_filename: ncbi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ncbi.nlm.nih.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 14:06:42 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: eutils.ncbi.nlm.nih.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 14:06:42 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: blast.ncbi.nlm.nih.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 14:06:42 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: nih.gov\n  dnssec: true\n  caa:\n  - 0 issuewild \"globalsign.com\"\n  - 0 issuewild \"identrust.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ncbi.nlm.nih.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 16:31:19 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: eutils.ncbi.nlm.nih.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 16:31:19 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: pubchem.ncbi.nlm.nih.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 16:31:19 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: nih.gov\n  dnssec: true\n  caa:\n  - ;; connection timed out; no servers could be reached\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ncbi/security/ncbi-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC
 tags:

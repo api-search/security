@@ -173,46 +173,38 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: loc.gov
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: true
-  domain: congress.gov
-  spf: true
 hosts:
-- cert_expires: Sep 12 02:51:22 2026 GMT
+- cert_expires: Mar  8 10:43:28 2027 GMT
   host: www.loc.gov
   hsts: true
-  hsts_max_age: 3600
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 28 11:20:55 2026 GMT
-  host: api.congress.gov
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep 13 04:56:11 2026 GMT
+- cert_expires: Mar 10 07:30:06 2027 GMT
   host: chroniclingamerica.loc.gov
   hsts: null
   https: true
   tls_version: TLSv1.3
-hosts_probed: 3
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Library of Congress Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Library of Congress, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Library of Congress, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
 provider_name: Library of Congress
 provider_slug: loc
 slug: loc-domain-security
 source_filename: loc-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.loc.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 02:51:22 2026 GMT\n  hsts: true\n  hsts_max_age: 3600\n- host: api.congress.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 28 11:20:55 2026 GMT\n  hsts: null\n- host: chroniclingamerica.loc.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 13 04:56:11 2026 GMT\n  hsts: null\ndomains:\n- domain: loc.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: congress.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.loc.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 10:43:28 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: chroniclingamerica.loc.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 07:30:06 2027 GMT\n  hsts: null\ndomains:\n- domain: loc.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/loc/security/loc-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

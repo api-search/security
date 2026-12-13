@@ -11,26 +11,32 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: carfax.com
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: carfaxforlenders.com
   spf: true
 hosts:
-- cert_expires: Nov 14 23:59:59 2026 GMT
+- cert_expires: Apr  1 23:59:59 2027 GMT
   host: www.carfax.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 10 23:59:59 2026 GMT
+- cert_expires: Apr 27 23:59:59 2027 GMT
   host: www.carfaxforlenders.com
-  hsts: null
+  hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov  6 23:59:59 2026 GMT
+- cert_expires: Mar 24 23:59:59 2027 GMT
   host: www.carfaxserviceshops.com
   hsts: null
   https: true
@@ -48,7 +54,7 @@ slug: carfax-domain-security
 source_filename: carfax-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.carfax.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 14 23:59:59 2026 GMT\n  hsts: false\n- host: www.carfaxforlenders.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 10 23:59:59 2026 GMT\n  hsts: null\n- host: www.carfaxserviceshops.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  6 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: carfax.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: carfaxforlenders.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.carfax.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  1 23:59:59 2027 GMT\n  hsts: false\n- host: www.carfaxforlenders.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 27 23:59:59 2027 GMT\n  hsts: false\n- host: www.carfaxserviceshops.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 24 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: carfax.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: carfaxforlenders.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/carfax/security/carfax-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

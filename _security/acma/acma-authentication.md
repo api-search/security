@@ -54,11 +54,11 @@ kind: authentication
 layout: security
 mechanism_count: 4
 method: searched
-name: ACMA Authentication
+name: Australian Communications and Media Authority Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: ACMA secures its APIs with none, soap-body-credentials, ssh-key, and session across 5 declared security schemes, as derived from its OpenAPI definitions.
-provider_name: ACMA
+overview: Australian Communications and Media Authority secures its APIs with none, soap-body-credentials, ssh-key, and session across 5 declared security schemes, as derived from its OpenAPI definitions.
+provider_name: Australian Communications and Media Authority
 provider_slug: acma
 scheme_count: 5
 schemes:

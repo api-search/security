@@ -41,7 +41,7 @@ tags:
 - MMORPG
 - Game Servers
 - Gaming
-- server-listing
-- Llms.txt
-- agent-native-content
+- Server Listing
+- llms.txt
+- Agent Native Content
 ---

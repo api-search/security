@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: sully-ai-openapi-generated.yml
+  format: yaml
+  label: Sully AI API
+  slug: scribe
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sully-ai/openapi/_ae-authored/sully-ai-openapi-generated.yml
 certification_count: 2
 certifications:
 - SOC 2

@@ -26,12 +26,6 @@ api_specs:
   slug: bright-data-datasets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bright-data/openapi/bright-data-datasets-api-openapi.yml
-- filename: bright-data-delivery-api-openapi.yml
-  format: yaml
-  label: Bright Data Delivery API
-  slug: bright-data-delivery-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bright-data/openapi/bright-data-delivery-api-openapi.yml
 - filename: bright-data-lookup-api-openapi.yml
   format: yaml
   label: Bright Data Lookup API
@@ -62,12 +56,6 @@ api_specs:
   slug: bright-data-shield-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bright-data/openapi/bright-data-shield-api-openapi.yml
-- filename: bright-data-snapshots-api-openapi.yml
-  format: yaml
-  label: Bright Data Snapshots API
-  slug: bright-data-snapshots-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bright-data/openapi/bright-data-snapshots-api-openapi.yml
 - filename: bright-data-tokens-api-openapi.yml
   format: yaml
   label: Bright Data Tokens API
@@ -80,12 +68,6 @@ api_specs:
   slug: bright-data-unlock-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bright-data/openapi/bright-data-unlock-api-openapi.yml
-- filename: bright-data-zones-api-openapi.yml
-  format: yaml
-  label: Bright Data Zones API
-  slug: bright-data-zones-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bright-data/openapi/bright-data-zones-api-openapi.yml
 - filename: bright-data-ips-api-openapi.yml
   format: yaml
   label: Bright Data I Ps API
@@ -98,6 +80,24 @@ api_specs:
   slug: bright-data-scraping-browser-cdp
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/bright-data/asyncapi/bright-data-scraping-browser-asyncapi.yml
+- filename: bright-data-delivery-api-openapi.yml
+  format: yaml
+  label: Bright Data Delivery API
+  slug: bright-data-delivery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bright-data/openapi/bright-data-delivery-api-openapi.yml
+- filename: bright-data-snapshots-api-openapi.yml
+  format: yaml
+  label: Bright Data Snapshots API
+  slug: bright-data-snapshots-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bright-data/openapi/bright-data-snapshots-api-openapi.yml
+- filename: bright-data-zones-api-openapi.yml
+  format: yaml
+  label: Bright Data Zones API
+  slug: bright-data-zones-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bright-data/openapi/bright-data-zones-api-openapi.yml
 auth_types:
 - http
 description: ''

@@ -249,11 +249,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Haystack / deepset Authentication
+name: deepset Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Haystack / deepset secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: Haystack / deepset
+overview: deepset secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: deepset
 provider_slug: haystack-ai
 scheme_count: 1
 schemes:

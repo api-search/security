@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: precoro-openapi-generated.yml
-  format: yaml
-  label: Precoro API
-  slug: precoro-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/precoro/openapi/_ae-authored/precoro-openapi-generated.yml
 - filename: precoro-invoices-api-openapi.yml
   format: yaml
   label: Precoro Invoices API

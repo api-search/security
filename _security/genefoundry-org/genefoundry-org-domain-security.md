@@ -33,5 +33,5 @@ tags:
 - Biomedical
 - Data
 - Artificial Intelligence
-- GeneFoundry
+- Gene Foundry
 ---

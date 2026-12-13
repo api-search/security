@@ -44,8 +44,7 @@ tags:
 - Accounting
 - Payroll
 - Invoicing
-- Cap table
-- Multi‑entity
-- API
-- Finance automation
+- Cap Table
+- Multi-Entity
+- Finance Automation
 ---

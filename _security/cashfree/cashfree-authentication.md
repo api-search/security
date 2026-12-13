@@ -129,6 +129,66 @@ api_specs:
   slug: cashfree-transfers-v2-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cashfree/openapi/cashfree-transfers-v2-api-openapi.yml
+- filename: cashfree-customers-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Customers API
+  slug: cashfree-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-customers-api-openapi.yml
+- filename: cashfree-downtime-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Downtime API
+  slug: cashfree-downtime-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-downtime-api-openapi.yml
+- filename: cashfree-intellisense-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Intellisense API
+  slug: cashfree-intellisense-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-intellisense-api-openapi.yml
+- filename: cashfree-offers-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Offers API
+  slug: cashfree-offers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-offers-api-openapi.yml
+- filename: cashfree-pg-reconciliation-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments PG Reconciliation API
+  slug: cashfree-pg-reconciliation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-pg-reconciliation-api-openapi.yml
+- filename: cashfree-reconciliation-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Reconciliation API
+  slug: cashfree-reconciliation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-reconciliation-api-openapi.yml
+- filename: cashfree-softpos-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Soft POS API
+  slug: cashfree-softpos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-softpos-api-openapi.yml
+- filename: cashfree-subscription-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Subscription API
+  slug: cashfree-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-subscription-api-openapi.yml
+- filename: cashfree-token-vault-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Token Vault API
+  slug: cashfree-token-vault-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-token-vault-api-openapi.yml
+- filename: cashfree-utilities-api-openapi.yml
+  format: yaml
+  label: Cashfree Payments Utilities API
+  slug: cashfree-utilities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cashfree/openapi/cashfree-utilities-api-openapi.yml
 auth_types:
 - apiKey
 - http

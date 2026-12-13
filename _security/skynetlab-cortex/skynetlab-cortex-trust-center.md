@@ -22,7 +22,7 @@ summary_line: SOC 2, ISO 27001, GDPR
 tags:
 - Company
 - Artificial Intelligence
-- SemanticMemory
+- Semantic Memory
 - ChatGPTConnector
 - Infrastructure
 trust_url: https://skynetlab-cortex.com/sicurezza

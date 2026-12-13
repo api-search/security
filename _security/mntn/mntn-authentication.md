@@ -189,7 +189,7 @@ source_yaml_url: https://artifacts.apis.io/mntn/authentication/mntn-authenticati
 summary_line: apiKey/http · 3 schemes
 tags:
 - Connected TV
-- ctv-advertising
+- Ctv Advertising
 - Advertising
 - Performance Marketing
 - Streaming TV

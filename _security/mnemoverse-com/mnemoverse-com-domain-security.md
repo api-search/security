@@ -29,11 +29,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: false
   domain: mnemoverse.com
   spf: true
 hosts:
-- cert_expires: Jan 19 01:02:22 2027 GMT
+- cert_expires: Mar  2 02:49:37 2027 GMT
   host: mnemoverse.com
   hsts: true
   hsts_max_age: 31536000
@@ -57,7 +60,7 @@ slug: mnemoverse-com-domain-security
 source_filename: mnemoverse-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: mnemoverse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 01:02:22 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: core.mnemoverse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 11:35:07 2027 GMT\n  hsts: null\ndomains:\n- domain: mnemoverse.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: mnemoverse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 02:49:37 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: core.mnemoverse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 11:35:07 2027 GMT\n  hsts: null\ndomains:\n- domain: mnemoverse.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/mnemoverse-com/security/mnemoverse-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

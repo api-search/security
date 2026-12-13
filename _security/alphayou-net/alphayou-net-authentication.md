@@ -59,7 +59,7 @@ summary_line: apiKey/http · 2 schemes
 tags:
 - Finance
 - Stock Research
-- TradingTools
+- Trading Tools
 - Market Analytics
 - Alerts
 ---

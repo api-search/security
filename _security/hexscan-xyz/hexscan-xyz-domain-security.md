@@ -61,7 +61,7 @@ source_yaml_url: https://artifacts.apis.io/hexscan-xyz/security/hexscan-xyz-doma
 summary_line: TLSv1.3
 tags:
 - Company
-- TokenSecurity
+- Token Security
 - Cryptocurrency
 - Blockchain
 - Risk Assessment

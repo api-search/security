@@ -47,5 +47,5 @@ tags:
 - Collaboration
 - Templates
 - AI Assistant
-- FreeSoftware
+- Free Software
 ---

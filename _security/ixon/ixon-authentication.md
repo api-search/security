@@ -2188,4 +2188,7 @@ tags:
 - Industrial IoT
 - Machine Connectivity
 - Remote Access
+- Edge Gateways
+- Predictive Maintenance
+- Cloud Services
 ---

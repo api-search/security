@@ -127,7 +127,7 @@ tags:
 - Medication Management
 - Medication Adherence
 - e-Prescribing
-- eScript
+- E Script
 - Patient Engagement
 - Appointment Booking
 - Digital Health

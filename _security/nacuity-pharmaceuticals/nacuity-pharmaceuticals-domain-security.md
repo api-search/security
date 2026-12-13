@@ -47,9 +47,9 @@ tags:
 - Ophthalmology
 - Rare Disease
 - Clinical Trials
-- retinitis-pigmentosa
-- oxidative-stress
+- Retinitis Pigmentosa
+- Oxidative Stress
 - Life Sciences
 - Drug Development
-- content-api
+- Content API
 ---

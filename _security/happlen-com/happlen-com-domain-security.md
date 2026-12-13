@@ -35,7 +35,7 @@ source_yaml_url: https://artifacts.apis.io/happlen-com/security/happlen-com-doma
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- MentalWellbeing
+- Mental Wellbeing
 - Companion
 - Self-Care
 - Lifestyle

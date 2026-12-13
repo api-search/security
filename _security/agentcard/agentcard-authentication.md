@@ -2,18 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: agentcard-authentication-api-openapi.yml
-  format: yaml
-  label: Agentcard Authentication API
-  slug: agentcard-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agentcard/openapi/agentcard-authentication-api-openapi.yml
-- filename: agentcard-connect-api-openapi.yml
-  format: yaml
-  label: Agentcard Connect API
-  slug: agentcard-connect-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agentcard/openapi/agentcard-connect-api-openapi.yml
 - filename: agentcard-identity-verification-api-openapi.yml
   format: yaml
   label: Agentcard Identity verification API
@@ -32,6 +20,54 @@ api_specs:
   slug: agentcard-purchase-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agentcard/openapi/agentcard-purchase-api-openapi.yml
+- filename: agentcard-authentication-api-openapi.yml
+  format: yaml
+  label: Agentcard Authentication API
+  slug: agentcard-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentcard/openapi/agentcard-authentication-api-openapi.yml
+- filename: agentcard-cards-api-openapi.yml
+  format: yaml
+  label: Agentcard Cards API
+  slug: agentcard-cards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentcard/openapi/agentcard-cards-api-openapi.yml
+- filename: agentcard-company-wallet-api-openapi.yml
+  format: yaml
+  label: Agentcard Company wallet API
+  slug: agentcard-company-wallet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentcard/openapi/agentcard-company-wallet-api-openapi.yml
+- filename: agentcard-connect-api-openapi.yml
+  format: yaml
+  label: Agentcard Connect API
+  slug: agentcard-connect-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentcard/openapi/agentcard-connect-api-openapi.yml
+- filename: agentcard-transactions-api-openapi.yml
+  format: yaml
+  label: Agentcard Transactions API
+  slug: agentcard-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentcard/openapi/agentcard-transactions-api-openapi.yml
+- filename: agentcard-user-balance-api-openapi.yml
+  format: yaml
+  label: Agentcard User balance API
+  slug: agentcard-user-balance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentcard/openapi/agentcard-user-balance-api-openapi.yml
+- filename: agentcard-users-api-openapi.yml
+  format: yaml
+  label: Agentcard Users API
+  slug: agentcard-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentcard/openapi/agentcard-users-api-openapi.yml
+- filename: agentcard-wallet-transfers-api-openapi.yml
+  format: yaml
+  label: Agentcard Wallet transfers API
+  slug: agentcard-wallet-transfers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentcard/openapi/agentcard-wallet-transfers-api-openapi.yml
 auth_types:
 - http
 - oauth2

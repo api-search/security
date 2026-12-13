@@ -66,6 +66,6 @@ tags:
 - GDPR
 - OpenAPI
 - MCP
-- Llms.txt
+- llms.txt
 - EU-hosted
 ---

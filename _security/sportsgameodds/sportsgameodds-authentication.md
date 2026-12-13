@@ -3,12 +3,6 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: sportsgameodds-account-api-openapi.yml
-  format: yaml
-  label: SportsGameOdds Account API
-  slug: sportsgameodds-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sportsgameodds/openapi/sportsgameodds-account-api-openapi.yml
 - filename: sportsgameodds-events-api-openapi.yml
   format: yaml
   label: SportsGameOdds Events API
@@ -51,6 +45,12 @@ api_specs:
   slug: sportsgameodds-teams-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sportsgameodds/openapi/sportsgameodds-teams-api-openapi.yml
+- filename: sportsgameodds-account-api-openapi.yml
+  format: yaml
+  label: SportsGameOdds Account API
+  slug: sportsgameodds-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sportsgameodds/openapi/sportsgameodds-account-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

@@ -70,7 +70,7 @@ summary_line: oauth2/apiKey · 2 schemes
 tags:
 - Cybersecurity
 - Endpoint Security
-- malware-prevention
+- Malware Prevention
 - Ransomware
 - Deep Learning
 - Threat Prevention

@@ -39,6 +39,5 @@ tags:
 - QR
 - Dynamic
 - Packaging
-- API
-- SaaS
+- Software-as-a-Service
 ---

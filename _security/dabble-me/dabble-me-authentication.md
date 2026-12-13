@@ -33,7 +33,7 @@ summary_line: 1 scheme
 tags:
 - Journaling
 - Private
-- email-first
+- Email First
 - AI Integration
 - Productivity
 ---

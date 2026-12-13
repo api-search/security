@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: dune-analytics-execution-api-openapi.yml
-  format: yaml
-  label: Dune Analytics Execution API
-  slug: dune-analytics-execution-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dune-analytics/openapi/dune-analytics-execution-api-openapi.yml
 - filename: dune-analytics-query-api-openapi.yml
   format: yaml
   label: Dune Analytics Query API
@@ -78,6 +72,30 @@ api_specs:
   slug: dune-analytics-visualizations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dune-analytics/openapi/dune-analytics-visualizations-api-openapi.yml
+- filename: dune-analytics-content-api-openapi.yml
+  format: yaml
+  label: Dune Analytics Content API
+  slug: dune-analytics-content-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dune-analytics/openapi/dune-analytics-content-api-openapi.yml
+- filename: dune-analytics-folders-api-openapi.yml
+  format: yaml
+  label: Dune Analytics Folders API
+  slug: dune-analytics-folders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dune-analytics/openapi/dune-analytics-folders-api-openapi.yml
+- filename: dune-analytics-schedules-api-openapi.yml
+  format: yaml
+  label: Dune Analytics Schedules API
+  slug: dune-analytics-schedules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dune-analytics/openapi/dune-analytics-schedules-api-openapi.yml
+- filename: dune-analytics-execution-api-openapi.yml
+  format: yaml
+  label: Dune Analytics Execution API
+  slug: dune-analytics-execution-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dune-analytics/openapi/dune-analytics-execution-api-openapi.yml
 certification_count: 0
 certifications: []
 description: ''

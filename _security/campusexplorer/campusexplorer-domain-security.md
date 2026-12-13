@@ -31,8 +31,8 @@ source_yaml_url: https://artifacts.apis.io/campusexplorer/security/campusexplore
 summary_line: TLSv1.3 · DMARC
 tags:
 - Education
-- CollegeSearch
+- College Search
 - E-Learning
-- HigherEd
-- StudentResources
+- Higher ED
+- Student Resources
 ---

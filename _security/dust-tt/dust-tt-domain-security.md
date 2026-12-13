@@ -87,33 +87,37 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
-  - 0 issue "sectigo.com"
-  - 0 issue "ssl.com"
-  - 0 issuewild "comodoca.com"
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
+  - 0 issuewild "sectigo.com"
+  - 0 issuewild "ssl.com"
+  - 0 iodef "mailto:security-dmarc@dust.tt"
+  - 0 issue "comodoca.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: dust.tt
   spf: true
 hosts:
-- cert_expires: Sep  5 12:39:29 2026 GMT
+- cert_expires: Feb 11 16:59:29 2027 GMT
+  host: www.dust.tt
+  hsts: true
+  hsts_max_age: 86400
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Mar  7 07:11:28 2027 GMT
   host: dust.tt
   hsts: true
   hsts_max_age: 86400
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  3 23:26:33 2026 GMT
+- cert_expires: Mar  7 07:11:28 2027 GMT
   host: docs.dust.tt
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep  5 14:43:52 2026 GMT
-  host: eu.dust.tt
   hsts: true
-  hsts_max_age: 86400
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -122,14 +126,14 @@ layout: security
 method: probed
 name: Dust Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Dust, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Dust, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Dust
 provider_slug: dust-tt
 slug: dust-tt-domain-security
 source_filename: dust-tt-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dust.tt\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  5 12:39:29 2026 GMT\n  hsts: true\n  hsts_max_age: 86400\n- host: docs.dust.tt\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  3 23:26:33 2026 GMT\n  hsts: null\n- host: eu.dust.tt\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  5 14:43:52 2026 GMT\n  hsts: true\n  hsts_max_age: 86400\ndomains:\n- domain: dust.tt\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.dust.tt\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 16:59:29 2027 GMT\n  hsts: true\n  hsts_max_age: 86400\n- host: dust.tt\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 07:11:28 2027 GMT\n  hsts: true\n  hsts_max_age: 86400\n- host: docs.dust.tt\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 07:11:28 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: dust.tt\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 issuewild \"ssl.com\"\n  - 0 iodef \"mailto:security-dmarc@dust.tt\"\n  - 0 issue \"comodoca.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/dust-tt/security/dust-tt-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -144,4 +148,8 @@ tags:
 - MCP
 - Multi-Model
 - RAG
+- AI Platform
+- Multiplayer AI
+- Software-as-a-Service
+- LLM Applications
 ---

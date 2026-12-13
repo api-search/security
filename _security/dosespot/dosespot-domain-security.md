@@ -207,7 +207,7 @@ source_yaml_url: https://artifacts.apis.io/dosespot/security/dosespot-domain-sec
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - e-Prescribing
-- eRx
+- E RX
 - Healthcare
 - Electronic Health Records
 - Pharmacy

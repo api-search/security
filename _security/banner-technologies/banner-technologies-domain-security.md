@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Real Estate
-- CapEx
+- Cap EX
 - Software-as-a-Service
 - Property Management
 ---

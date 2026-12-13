@@ -42,5 +42,5 @@ tags:
 - Targeted Protein Degradation
 - Clinical Trials
 - Life Sciences
-- content-api
+- Content API
 ---

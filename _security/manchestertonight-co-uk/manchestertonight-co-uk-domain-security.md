@@ -40,5 +40,5 @@ tags:
 - Event
 - Manchester
 - Nightlife
-- FreeGuide
+- Free Guide
 ---

@@ -61,6 +61,6 @@ tags:
 - Waste Management
 - Software-as-a-Service
 - Logistics
-- FreeSoftware
+- Free Software
 trust_url: https://dumpstercontrols.io/security
 ---

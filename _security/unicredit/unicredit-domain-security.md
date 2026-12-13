@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: unicredit-openapi-generated.yml
-  format: yaml
-  label: UniCredit API
-  slug: unicredit-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/unicredit/openapi/_ae-authored/unicredit-openapi-generated.yml
 - filename: unicredit-hydrogen-api-openapi.yml
   format: yaml
   label: UniCredit Hydrogen API

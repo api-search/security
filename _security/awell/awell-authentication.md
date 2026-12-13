@@ -45,7 +45,7 @@ summary_line: 2 schemes
 tags:
 - Healthcare
 - Artificial Intelligence
-- CareOps
+- Care Ops
 - Platform
 - Integration
 ---

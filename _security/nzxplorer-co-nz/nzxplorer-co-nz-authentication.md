@@ -193,7 +193,7 @@ slug: nzxplorer-co-nz-authentication
 source_filename: nzxplorer-co-nz-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-11-19'\nmethod: derived\nsource: openapi/nzxplorer-co-nz-openapi.json\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\n  - query\nschemes:\n- name: ApiKeyHeader\n  type: apiKey\n  in: header\n  parameter: X-API-Key\n  description: API key passed via the X-API-Key header\n  sources:\n  - openapi/nzxplorer-co-nz-openapi.json\n- name: ApiKeyQuery\n  type: apiKey\n  in: query\n  parameter: api_key\n  description: API key passed as a query parameter\n  sources:\n  - openapi/nzxplorer-co-nz-openapi.json\n"
+source_yaml: "generated: '2026-11-20'\nmethod: derived\nsource: openapi/nzxplorer-co-nz-openapi.json\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\n  - query\nschemes:\n- name: ApiKeyHeader\n  type: apiKey\n  in: header\n  parameter: X-API-Key\n  description: API key passed via the X-API-Key header\n  sources:\n  - openapi/nzxplorer-co-nz-openapi.json\n- name: ApiKeyQuery\n  type: apiKey\n  in: query\n  parameter: api_key\n  description: API key passed as a query parameter\n  sources:\n  - openapi/nzxplorer-co-nz-openapi.json\n"
 source_yaml_url: https://artifacts.apis.io/nzxplorer-co-nz/authentication/nzxplorer-co-nz-authentication.yml
 summary_line: apiKey · 2 schemes
 tags:

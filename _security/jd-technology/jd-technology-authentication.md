@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: jd-technology-openapi-generated.yml
+  format: yaml
+  label: JD Technology API
+  slug: jd-technology-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jd-technology/openapi/_ae-authored/jd-technology-openapi-generated.yml
 auth_types:
 - requestSignature
 description: ''

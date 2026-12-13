@@ -32,7 +32,7 @@ tags:
 - Telehealth
 - Appointment Scheduling
 - Patient Portal
-- eForms
+- E Forms
 - EMR Integration
 - TELUS Health
 - Digital Health

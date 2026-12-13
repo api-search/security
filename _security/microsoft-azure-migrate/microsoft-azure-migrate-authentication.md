@@ -602,6 +602,12 @@ api_specs:
   slug: microsoft-azure-migrate-webserverscontroller-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-migrate/openapi/microsoft-azure-migrate-webserverscontroller-api-openapi.yml
+- filename: microsoft-azure-migrate-projects-api-openapi.yml
+  format: yaml
+  label: Azure Migrate Projects API
+  slug: microsoft-azure-migrate-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-migrate/openapi/microsoft-azure-migrate-projects-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

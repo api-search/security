@@ -22,7 +22,7 @@ tags:
 - Company
 - Artificial Intelligence
 - Construction
-- FieldTech
+- Field Tech
 - Automation
 - Data Capture
 trust_url: https://sitemate.com/resources/security/

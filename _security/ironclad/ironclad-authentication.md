@@ -123,7 +123,7 @@ tags:
 - Contract Lifecycle Management
 - Contracts
 - Legal Tech
-- LegalOps
+- Legal Ops
 - Enterprise
 - Workflows
 - E-Signature

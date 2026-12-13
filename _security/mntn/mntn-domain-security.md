@@ -150,7 +150,7 @@ source_yaml_url: https://artifacts.apis.io/mntn/security/mntn-domain-security.ym
 summary_line: TLSv1.3 · DMARC
 tags:
 - Connected TV
-- ctv-advertising
+- Ctv Advertising
 - Advertising
 - Performance Marketing
 - Streaming TV

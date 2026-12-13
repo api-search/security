@@ -47,6 +47,6 @@ tags:
 - Hyundai
 - Aptiv
 - Open Dataset
-- nuScenes
+- NU Scenes
 - LiDAR
 ---

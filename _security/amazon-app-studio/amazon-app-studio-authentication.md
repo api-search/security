@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: amazon-app-studio-apps-api-openapi.yml
+  format: yaml
+  label: Amazon App Studio Apps API
+  slug: amazon-app-studio-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amazon-app-studio/openapi/amazon-app-studio-apps-api-openapi.yml
 auth_types:
 - http
 description: ''

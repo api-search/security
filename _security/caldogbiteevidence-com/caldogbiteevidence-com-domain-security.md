@@ -42,7 +42,7 @@ source_yaml: "generated: '2026-11-03'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/caldogbiteevidence-com/security/caldogbiteevidence-com-domain-security.yml
 summary_line: TLSv1.3
 tags:
-- DogBite
+- Dog Bite
 - Legal
 - California
 - Checklist

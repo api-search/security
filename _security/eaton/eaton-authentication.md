@@ -3,6 +3,12 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
+- filename: eaton-rack-pdu-g4-api-openapi.yml
+  format: yaml
+  label: Eaton Rack PDU G4 REST API
+  slug: eaton-rack-pdu-g4-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eaton/openapi/eaton-rack-pdu-g4-api-openapi.yml
 - filename: eaton-authorization-api-openapi.yml
   format: yaml
   label: Eaton Authorization API

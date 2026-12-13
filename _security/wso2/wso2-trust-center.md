@@ -550,10 +550,10 @@ certifications:
 description: ''
 kind: trust-center
 layout: security
-name: WSO2 Trust Center
+name: Choreo Labs (formerly WSO2) Trust Center
 name_suffix: Trust Center
-overview: WSO2 maintains a public trust center documenting SOC 2, ISO 27001, PCI DSS, HIPAA, and GDPR compliance.
-provider_name: WSO2
+overview: Choreo Labs (formerly WSO2) maintains a public trust center documenting SOC 2, ISO 27001, PCI DSS, HIPAA, and GDPR compliance.
+provider_name: Choreo Labs (formerly WSO2)
 provider_slug: wso2
 slug: wso2-trust-center
 source_filename: wso2-trust-center.yml
@@ -572,5 +572,22 @@ tags:
 - REST
 - Identity Federation
 - API Gateway
+- Ai Apps
+- CI/CD
+- Cloud-Native
+- DevOps
+- Developer Portal
+- FinOps
+- IDE
+- Internal Developer Platform
+- Kubernetes
+- Lifecycle
+- Observability
+- Orchestration
+- Platform Engineering
+- Pro-Code-API-Composition
+- Unified
+- WSO2
+- Workflows
 trust_url: https://wso2.com/security
 ---

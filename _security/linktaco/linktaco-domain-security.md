@@ -33,6 +33,6 @@ tags:
 - Company
 - Open Source
 - Bookmarking
-- LinkShortening
+- Link Shortening
 - Curated Lists
 ---

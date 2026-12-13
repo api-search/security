@@ -5,7 +5,7 @@ api_specs:
   label: AI21 Jamba Chat Completions API
   slug: chat-completions
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/ai21-labs/asyncapi/ai21-labs-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/ai21-labs/refs/heads/main/asyncapi/ai21-labs-asyncapi.yml
 - filename: ai21-labs-library-api-openapi.yml
   format: yaml
   label: AI21 Labs Library API
@@ -18,6 +18,72 @@ api_specs:
   slug: ai21-labs-maestro-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-maestro-api-openapi.yml
+- filename: ai21-labs-gateway-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Gateway API
+  slug: ai21-labs-gateway-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-gateway-api-openapi.yml
+- filename: ai21-labs-harness-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Harness API
+  slug: ai21-labs-harness-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-harness-api-openapi.yml
+- filename: ai21-labs-jamba-complete-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Jamba Complete API
+  slug: ai21-labs-jamba-complete-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-jamba-complete-api-openapi.yml
+- filename: ai21-labs-library-management-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Library management API
+  slug: ai21-labs-library-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-library-management-api-openapi.yml
+- filename: ai21-labs-rag-engine-api-openapi.yml
+  format: yaml
+  label: AI21 Labs RAG Engine API
+  slug: ai21-labs-rag-engine-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-rag-engine-api-openapi.yml
+- filename: ai21-labs-secrets-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Secrets API
+  slug: ai21-labs-secrets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-secrets-api-openapi.yml
+- filename: ai21-labs-solutions-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Solutions API
+  slug: ai21-labs-solutions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-solutions-api-openapi.yml
+- filename: ai21-labs-solutions-preview-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Solutions Preview API
+  slug: ai21-labs-solutions-preview-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-solutions-preview-api-openapi.yml
+- filename: ai21-labs-studio-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Studio API
+  slug: ai21-labs-studio-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-studio-api-openapi.yml
+- filename: ai21-labs-tokenwise-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Tokenwise API
+  slug: ai21-labs-tokenwise-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-tokenwise-api-openapi.yml
+- filename: ai21-labs-website-connector-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Website Connector API
+  slug: ai21-labs-website-connector-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-website-connector-api-openapi.yml
 - filename: ai21-labs-chat-completions-api-openapi.yml
   format: yaml
   label: AI21 Labs Chat Completions API
@@ -29,23 +95,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: ai21.com
   spf: true
 hosts:
-- cert_expires: Sep  7 01:26:06 2026 GMT
+- cert_expires: Mar  3 17:55:09 2027 GMT
   host: www.ai21.com
   hsts: true
   hsts_max_age: 15552000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 24 19:05:04 2026 GMT
+- cert_expires: Jan 28 18:32:32 2027 GMT
   host: docs.ai21.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  8 23:32:59 2026 GMT
+- cert_expires: Mar  5 13:11:26 2027 GMT
   host: api.ai21.com
   hsts: null
   https: true
@@ -63,7 +132,7 @@ slug: ai21-labs-domain-security
 source_filename: ai21-labs-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ai21.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  7 01:26:06 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: docs.ai21.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 24 19:05:04 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.ai21.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  8 23:32:59 2026 GMT\n  hsts: null\ndomains:\n- domain: ai21.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ai21.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 17:55:09 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: docs.ai21.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 18:32:32 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.ai21.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 13:11:26 2027 GMT\n  hsts: null\ndomains:\n- domain: ai21.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ai21-labs/security/ai21-labs-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

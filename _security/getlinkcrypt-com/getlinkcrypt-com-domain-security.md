@@ -41,5 +41,5 @@ tags:
 - Bookmarking
 - Knowledge Management
 - Productivity
-- LinkCrypt
+- Link Crypt
 ---

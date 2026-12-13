@@ -2,12 +2,30 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: taskbullet-com-api-openapi.json
-  format: json
-  label: TaskBullet Agent API API
-  slug: taskbullet-agent-api-api
+- filename: taskbullet-com-actions-api-openapi.yml
+  format: yaml
+  label: taskbullet-com Actions API
+  slug: taskbullet-com-actions-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/taskbullet-com/openapi/_original/taskbullet-com-api-openapi.json
+  url: https://artifacts.apis.io/taskbullet-com/openapi/taskbullet-com-actions-api-openapi.yml
+- filename: taskbullet-com-balance-api-openapi.yml
+  format: yaml
+  label: taskbullet-com Balance API
+  slug: taskbullet-com-balance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/taskbullet-com/openapi/taskbullet-com-balance-api-openapi.yml
+- filename: taskbullet-com-delegate-api-openapi.yml
+  format: yaml
+  label: taskbullet-com Delegate API
+  slug: taskbullet-com-delegate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/taskbullet-com/openapi/taskbullet-com-delegate-api-openapi.yml
+- filename: taskbullet-com-tasks-api-openapi.yml
+  format: yaml
+  label: taskbullet-com Tasks API
+  slug: taskbullet-com-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/taskbullet-com/openapi/taskbullet-com-tasks-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication

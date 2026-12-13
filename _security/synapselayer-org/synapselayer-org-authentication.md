@@ -54,13 +54,13 @@ slug: synapselayer-org-authentication
 source_filename: synapselayer-org-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/forge-synapselayer-org-openapi.json, openapi/synapselayer-org-openapi.json\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\nschemes:\n- name: connectToken\n  type: apiKey\n  in: header\n  parameter: x-connect-token\n  description: 'Connect token (sk_connect_...). Also accepted as Authorization: Bearer <token>.'\n  sources:\n  - openapi/forge-synapselayer-org-openapi.json\n  - openapi/synapselayer-org-openapi.json\n"
+source_yaml: "generated: '2026-11-26'\nmethod: derived\nsource: openapi/forge-synapselayer-org-openapi.json, openapi/synapselayer-org-openapi.json\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\nschemes:\n- name: connectToken\n  type: apiKey\n  in: header\n  parameter: x-connect-token\n  description: 'Connect token (sk_connect_...). Also accepted as Authorization: Bearer <token>.'\n  sources:\n  - openapi/forge-synapselayer-org-openapi.json\n  - openapi/synapselayer-org-openapi.json\n"
 source_yaml_url: https://artifacts.apis.io/synapselayer-org/authentication/synapselayer-org-authentication.yml
 summary_line: apiKey · 1 scheme
 tags:
-- AI
-- Memory
-- Encryption
-- MCP
+- Company
+- Artificial Intelligence
 - Trust
+- Infrastructure
+- Agents
 ---

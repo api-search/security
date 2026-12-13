@@ -300,12 +300,6 @@ api_specs:
   slug: bluejay-weekly-notifications-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bluejay/openapi/bluejay-weekly-notifications-api-openapi.yml
-- filename: bluejay-bluejay-api-api-openapi.yml
-  format: yaml
-  label: Bluejay API
-  slug: bluejay-bluejay-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bluejay/openapi/bluejay-bluejay-api-api-openapi.yml
 - filename: bluejay-agent-versions-api-openapi.yml
   format: yaml
   label: Bluejay Agent Versions API
@@ -600,40 +594,168 @@ api_specs:
   slug: bluejay-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bluejay/openapi/bluejay-workspaces-api-openapi.yml
+- filename: bluejay-azure-devops-api-openapi.yml
+  format: yaml
+  label: Bluejay Azure DevOps API
+  slug: bluejay-azure-devops-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-azure-devops-api-openapi.yml
+- filename: bluejay-bog-api-openapi.yml
+  format: yaml
+  label: Bluejay BOG API
+  slug: bluejay-bog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-bog-api-openapi.yml
+- filename: bluejay-ci-integrations-api-openapi.yml
+  format: yaml
+  label: Bluejay CI Integrations API
+  slug: bluejay-ci-integrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-ci-integrations-api-openapi.yml
+- filename: bluejay-custom-metrics-v2-api-openapi.yml
+  format: yaml
+  label: Bluejay Custom Metrics v2 API
+  slug: bluejay-custom-metrics-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-custom-metrics-v2-api-openapi.yml
+- filename: bluejay-datasets-api-openapi.yml
+  format: yaml
+  label: Bluejay Datasets API
+  slug: bluejay-datasets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-datasets-api-openapi.yml
+- filename: bluejay-digital-humans-v2-api-openapi.yml
+  format: yaml
+  label: Bluejay Digital Humans v2 API
+  slug: bluejay-digital-humans-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-digital-humans-v2-api-openapi.yml
+- filename: bluejay-gitlab-api-openapi.yml
+  format: yaml
+  label: Bluejay GitLab API
+  slug: bluejay-gitlab-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-gitlab-api-openapi.yml
+- filename: bluejay-load-tests-api-openapi.yml
+  format: yaml
+  label: Bluejay Load Tests API
+  slug: bluejay-load-tests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-load-tests-api-openapi.yml
+- filename: bluejay-model-configs-api-openapi.yml
+  format: yaml
+  label: Bluejay Model Configs API
+  slug: bluejay-model-configs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-model-configs-api-openapi.yml
+- filename: bluejay-personas-api-openapi.yml
+  format: yaml
+  label: Bluejay Personas API
+  slug: bluejay-personas-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-personas-api-openapi.yml
+- filename: bluejay-phone-provider-accounts-api-openapi.yml
+  format: yaml
+  label: Bluejay Phone Provider Accounts API
+  slug: bluejay-phone-provider-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-phone-provider-accounts-api-openapi.yml
+- filename: bluejay-queue-simulation-run-v2-api-openapi.yml
+  format: yaml
+  label: Bluejay Queue Simulation Run v2 API
+  slug: bluejay-queue-simulation-run-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-queue-simulation-run-v2-api-openapi.yml
+- filename: bluejay-retrieve-simulation-results-v2-api-openapi.yml
+  format: yaml
+  label: Bluejay Retrieve Simulation Results v2 API
+  slug: bluejay-retrieve-simulation-results-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-retrieve-simulation-results-v2-api-openapi.yml
+- filename: bluejay-sessions-api-openapi.yml
+  format: yaml
+  label: Bluejay Sessions API
+  slug: bluejay-sessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-sessions-api-openapi.yml
+- filename: bluejay-simulated-conversations-api-openapi.yml
+  format: yaml
+  label: Bluejay Simulated Conversations API
+  slug: bluejay-simulated-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-simulated-conversations-api-openapi.yml
+- filename: bluejay-simulations-v2-api-openapi.yml
+  format: yaml
+  label: Bluejay Simulations v2 API
+  slug: bluejay-simulations-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-simulations-v2-api-openapi.yml
+- filename: bluejay-telnyx-api-openapi.yml
+  format: yaml
+  label: Bluejay Telnyx API
+  slug: bluejay-telnyx-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-telnyx-api-openapi.yml
+- filename: bluejay-tool-mocks-api-openapi.yml
+  format: yaml
+  label: Bluejay Tool mocks API
+  slug: bluejay-tool-mocks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-tool-mocks-api-openapi.yml
+- filename: bluejay-voices-api-openapi.yml
+  format: yaml
+  label: Bluejay Voices API
+  slug: bluejay-voices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-voices-api-openapi.yml
+- filename: bluejay-bluejay-api-api-openapi.yml
+  format: yaml
+  label: Bluejay Bluejay API
+  slug: bluejay-bluejay-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-bluejay-api-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: getbluejay.ai
   spf: true
 hosts:
-- cert_expires: Sep  7 23:59:59 2026 GMT
+- cert_expires: Feb  5 09:47:44 2027 GMT
   host: getbluejay.ai
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  5 20:25:36 2026 GMT
+- cert_expires: Feb 23 23:59:21 2027 GMT
+  host: docs.getbluejay.ai
+  hsts: false
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Mar  6 18:33:30 2027 GMT
   host: api.getbluejay.ai
   hsts: null
   https: true
   tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Bluejay Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Bluejay, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Bluejay, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Bluejay
 provider_slug: bluejay
 slug: bluejay-domain-security
 source_filename: bluejay-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: getbluejay.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  7 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.getbluejay.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  5 20:25:36 2026 GMT\n  hsts: null\ndomains:\n- domain: getbluejay.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: getbluejay.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 09:47:44 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.getbluejay.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 23:59:21 2027 GMT\n  hsts: false\n- host: api.getbluejay.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 18:33:30 2027 GMT\n  hsts: null\ndomains:\n- domain: getbluejay.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bluejay/security/bluejay-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

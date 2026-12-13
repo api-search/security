@@ -90,6 +90,6 @@ tags:
 - Artificial Intelligence
 - Hiring
 - Technical Assessment
-- InterviewPlatform
+- Interview Platform
 trust_url: https://coderpad.io/security/
 ---

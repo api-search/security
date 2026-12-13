@@ -48,28 +48,97 @@ api_specs:
   slug: printful-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/printful/openapi/printful-webhooks-api-openapi.yml
+- filename: printful-approval-sheets-v2-api-openapi.yml
+  format: yaml
+  label: Printful Approval Sheets v2 API
+  slug: printful-approval-sheets-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printful/openapi/printful-approval-sheets-v2-api-openapi.yml
+- filename: printful-catalog-v2-api-openapi.yml
+  format: yaml
+  label: Printful Catalog v2 API
+  slug: printful-catalog-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printful/openapi/printful-catalog-v2-api-openapi.yml
+- filename: printful-countries-v2-api-openapi.yml
+  format: yaml
+  label: Printful Countries v2 API
+  slug: printful-countries-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printful/openapi/printful-countries-v2-api-openapi.yml
+- filename: printful-files-v2-api-openapi.yml
+  format: yaml
+  label: Printful Files v2 API
+  slug: printful-files-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printful/openapi/printful-files-v2-api-openapi.yml
+- filename: printful-mockup-generator-v2-api-openapi.yml
+  format: yaml
+  label: Printful Mockup Generator v2 API
+  slug: printful-mockup-generator-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printful/openapi/printful-mockup-generator-v2-api-openapi.yml
+- filename: printful-oauth-scopes-v2-api-openapi.yml
+  format: yaml
+  label: Printful OAuth Scopes v2 API
+  slug: printful-oauth-scopes-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printful/openapi/printful-oauth-scopes-v2-api-openapi.yml
+- filename: printful-orders-v2-api-openapi.yml
+  format: yaml
+  label: Printful Orders v2 API
+  slug: printful-orders-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printful/openapi/printful-orders-v2-api-openapi.yml
+- filename: printful-shipping-rates-v2-api-openapi.yml
+  format: yaml
+  label: Printful Shipping Rates v2 API
+  slug: printful-shipping-rates-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printful/openapi/printful-shipping-rates-v2-api-openapi.yml
+- filename: printful-stores-v2-api-openapi.yml
+  format: yaml
+  label: Printful Stores v2 API
+  slug: printful-stores-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printful/openapi/printful-stores-v2-api-openapi.yml
+- filename: printful-warehouse-products-v2-api-openapi.yml
+  format: yaml
+  label: Printful Warehouse Products v2 API
+  slug: printful-warehouse-products-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printful/openapi/printful-warehouse-products-v2-api-openapi.yml
+- filename: printful-webhook-v2-api-openapi.yml
+  format: yaml
+  label: Printful Webhook v2 API
+  slug: printful-webhook-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printful/openapi/printful-webhook-v2-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: printful.com
   spf: true
 hosts:
-- cert_expires: Aug 29 23:59:59 2026 GMT
+- cert_expires: Jan 17 23:59:59 2027 GMT
   host: www.printful.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 29 23:59:59 2026 GMT
+- cert_expires: Jan 17 23:59:59 2027 GMT
   host: developers.printful.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 29 23:59:59 2026 GMT
+- cert_expires: Jan 17 23:59:59 2027 GMT
   host: api.printful.com
   hsts: null
   https: true
@@ -87,7 +156,7 @@ slug: printful-domain-security
 source_filename: printful-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.printful.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 29 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.printful.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 29 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.printful.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 29 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: printful.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.printful.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.printful.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.printful.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: printful.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/printful/security/printful-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

@@ -75,7 +75,7 @@ source_yaml_url: https://artifacts.apis.io/impri-dev/security/impri-dev-domain-s
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Artificial Intelligence
-- Human-in-the-Loop
+- Human-in-the-loop
 - Approval
 - Automation
 - Software-as-a-Service

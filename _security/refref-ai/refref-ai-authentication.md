@@ -36,9 +36,9 @@ source_yaml: "generated: '2026-11-23'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/refref-ai/authentication/refref-ai-authentication.yml
 summary_line: 1 scheme
 tags:
-- Referral
-- Affiliate
+- Referrals
+- Affiliates
 - Loyalty
-- OpenSource
-- SaaS
+- Open Source
+- Software-as-a-Service
 ---

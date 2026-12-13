@@ -39,6 +39,18 @@ api_specs:
   slug: reqres-legacy-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/reqres/openapi/reqres-legacy-api-openapi.yml
+- filename: reqres-getting-started-api-openapi.yml
+  format: yaml
+  label: ReqRes Getting started API
+  slug: reqres-getting-started-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reqres/openapi/reqres-getting-started-api-openapi.yml
+- filename: reqres-payments-sandbox-api-openapi.yml
+  format: yaml
+  label: ReqRes Payments Sandbox API
+  slug: reqres-payments-sandbox-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reqres/openapi/reqres-payments-sandbox-api-openapi.yml
 auth_types:
 - apiKey
 - http

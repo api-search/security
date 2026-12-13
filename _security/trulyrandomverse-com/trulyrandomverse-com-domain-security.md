@@ -43,6 +43,6 @@ tags:
 - Bible
 - Religion
 - Study Tools
-- AI
+- Artificial Intelligence
 - Open Source
 ---

@@ -48,12 +48,6 @@ api_specs:
   slug: bringg-delivery-slots-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bringg/openapi/bringg-delivery-slots-api-openapi.yml
-- filename: bringg-drivers-api-openapi.yml
-  format: yaml
-  label: Bringg Drivers API
-  slug: bringg-drivers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bringg/openapi/bringg-drivers-api-openapi.yml
 - filename: bringg-floating-inventory-api-openapi.yml
   format: yaml
   label: Bringg Floating Inventory API
@@ -66,12 +60,6 @@ api_specs:
   slug: bringg-inventory-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bringg/openapi/bringg-inventory-api-openapi.yml
-- filename: bringg-notes-api-openapi.yml
-  format: yaml
-  label: Bringg Notes API
-  slug: bringg-notes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bringg/openapi/bringg-notes-api-openapi.yml
 - filename: bringg-operations-api-openapi.yml
   format: yaml
   label: Bringg Operations API
@@ -84,12 +72,6 @@ api_specs:
   slug: bringg-order-configurations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bringg/openapi/bringg-order-configurations-api-openapi.yml
-- filename: bringg-orders-api-openapi.yml
-  format: yaml
-  label: Bringg Orders API
-  slug: bringg-orders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bringg/openapi/bringg-orders-api-openapi.yml
 - filename: bringg-packages-api-openapi.yml
   format: yaml
   label: Bringg Packages API
@@ -162,6 +144,24 @@ api_specs:
   slug: bringg-vehicle-profiles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bringg/openapi/bringg-vehicle-profiles-api-openapi.yml
+- filename: bringg-drivers-api-openapi.yml
+  format: yaml
+  label: Bringg Drivers API
+  slug: bringg-drivers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bringg/openapi/bringg-drivers-api-openapi.yml
+- filename: bringg-notes-api-openapi.yml
+  format: yaml
+  label: Bringg Notes API
+  slug: bringg-notes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bringg/openapi/bringg-notes-api-openapi.yml
+- filename: bringg-orders-api-openapi.yml
+  format: yaml
+  label: Bringg Orders API
+  slug: bringg-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bringg/openapi/bringg-orders-api-openapi.yml
 - filename: bringg-vehicles-api-openapi.yml
   format: yaml
   label: Bringg Vehicles API
@@ -198,7 +198,7 @@ slug: bringg-trust-center
 source_filename: bringg-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://security.bringg.com/\nurl: https://security.bringg.com/\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- GDPR\nevidence:\n- source: https://security.bringg.com/\n  keywords:\n  - soc 2\n  - iso/iec 27001\n  - hipaa\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://security.bringg.com/\nurl: https://security.bringg.com/\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- GDPR\nevidence:\n- source: https://security.bringg.com/\n  keywords:\n  - soc 2\n  - iso/iec 27001\n  - hipaa\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/bringg/security/bringg-trust-center.yml
 summary_line: SOC 2, ISO 27001, HIPAA, GDPR
 tags:

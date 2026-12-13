@@ -63,6 +63,36 @@ api_specs:
   slug: greynoise-utility-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/greynoise/openapi/greynoise-utility-api-openapi.yml
+- filename: greynoise-app-greynoise-settings-api-openapi.yml
+  format: yaml
+  label: GreyNoise Intelligence App Greynoise Settings API
+  slug: greynoise-app-greynoise-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/greynoise/openapi/greynoise-app-greynoise-settings-api-openapi.yml
+- filename: greynoise-blocklists-api-openapi.yml
+  format: yaml
+  label: GreyNoise Intelligence Blocklists API
+  slug: greynoise-blocklists-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/greynoise/openapi/greynoise-blocklists-api-openapi.yml
+- filename: greynoise-business-service-intelligence-api-openapi.yml
+  format: yaml
+  label: GreyNoise Intelligence Business Service Intelligence API
+  slug: greynoise-business-service-intelligence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/greynoise/openapi/greynoise-business-service-intelligence-api-openapi.yml
+- filename: greynoise-psychic-api-openapi.yml
+  format: yaml
+  label: GreyNoise Intelligence Psychic API
+  slug: greynoise-psychic-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/greynoise/openapi/greynoise-psychic-api-openapi.yml
+- filename: greynoise-threat-briefs-api-openapi.yml
+  format: yaml
+  label: GreyNoise Intelligence Threat Briefs API
+  slug: greynoise-threat-briefs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/greynoise/openapi/greynoise-threat-briefs-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

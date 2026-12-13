@@ -1,6 +1,13 @@
 ---
 anonymous_access: true
 api_key_in: []
+api_specs:
+- filename: cboe-openapi-generated.yml
+  format: yaml
+  label: Cboe Global Markets API
+  slug: cboe-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cboe/openapi/_ae-authored/cboe-openapi-generated.yml
 auth_types:
 - oauth2
 - openIdConnect

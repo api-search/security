@@ -18,12 +18,6 @@ api_specs:
   slug: 8x8-agent-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-agent-status-api-openapi.yml
-- filename: 8x8-agents-api-openapi.yml
-  format: yaml
-  label: 8x8 Agents API
-  slug: 8x8-agents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-agents-api-openapi.yml
 - filename: 8x8-analytics-api-openapi.yml
   format: yaml
   label: 8x8 Analytics API
@@ -42,12 +36,6 @@ api_specs:
   slug: 8x8-audit-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-audit-api-openapi.yml
-- filename: 8x8-authentication-api-openapi.yml
-  format: yaml
-  label: 8x8 Authentication API
-  slug: 8x8-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-authentication-api-openapi.yml
 - filename: 8x8-batch-api-api-openapi.yml
   format: yaml
   label: 8x8 Batch API
@@ -96,12 +84,6 @@ api_specs:
   slug: 8x8-cards-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-cards-api-openapi.yml
-- filename: 8x8-channels-api-openapi.yml
-  format: yaml
-  label: 8x8 Channels API
-  slug: 8x8-channels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-channels-api-openapi.yml
 - filename: 8x8-chat-api-openapi.yml
   format: yaml
   label: 8x8 Chat API
@@ -120,12 +102,6 @@ api_specs:
   slug: 8x8-contacts-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-contacts-api-api-openapi.yml
-- filename: 8x8-conversations-api-openapi.yml
-  format: yaml
-  label: 8x8 Conversations API
-  slug: 8x8-conversations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-conversations-api-openapi.yml
 - filename: 8x8-engage-api-api-openapi.yml
   format: yaml
   label: 8x8 Engage API
@@ -174,18 +150,6 @@ api_specs:
   slug: 8x8-interactions-insight-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-interactions-insight-api-openapi.yml
-- filename: 8x8-jwkkeys-api-openapi.yml
-  format: yaml
-  label: 8x8 Jwk Keys API
-  slug: 8x8-jwkkeys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-jwkkeys-api-openapi.yml
-- filename: 8x8-management-api-api-openapi.yml
-  format: yaml
-  label: 8x8 Management API
-  slug: 8x8-management-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-management-api-api-openapi.yml
 - filename: 8x8-messages-api-openapi.yml
   format: yaml
   label: 8x8 Messages API
@@ -282,12 +246,6 @@ api_specs:
   slug: 8x8-report-defintions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-report-defintions-api-openapi.yml
-- filename: 8x8-reporting-api-api-openapi.yml
-  format: yaml
-  label: 8x8 Reporting API
-  slug: 8x8-reporting-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-reporting-api-api-openapi.yml
 - filename: 8x8-ringgroups-api-openapi.yml
   format: yaml
   label: 8x8 Ring Groups API
@@ -312,12 +270,6 @@ api_specs:
   slug: 8x8-send-sms-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-send-sms-api-api-openapi.yml
-- filename: 8x8-sites-api-openapi.yml
-  format: yaml
-  label: 8x8 Sites API
-  slug: 8x8-sites-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-sites-api-openapi.yml
 - filename: 8x8-speech-analytics-api-openapi.yml
   format: yaml
   label: 8x8 Speech Analytics API
@@ -330,12 +282,6 @@ api_specs:
   slug: 8x8-transcript-summaries-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-transcript-summaries-api-openapi.yml
-- filename: 8x8-users-api-openapi.yml
-  format: yaml
-  label: 8x8 Users API
-  slug: 8x8-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-users-api-openapi.yml
 - filename: 8x8-verification-api-api-openapi.yml
   format: yaml
   label: 8x8 Verification API
@@ -360,24 +306,12 @@ api_specs:
   slug: 8x8-voice-profile-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-voice-profile-api-api-openapi.yml
-- filename: 8x8-webhook-configuration-api-api-openapi.yml
-  format: yaml
-  label: 8x8 Webhook Configuration API
-  slug: 8x8-webhook-configuration-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-webhook-configuration-api-api-openapi.yml
 - filename: 8x8-webhooks-api-api-openapi.yml
   format: yaml
   label: 8x8 Webhooks API
   slug: 8x8-webhooks-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-webhooks-api-api-openapi.yml
-- filename: 8x8-webhooks-api-openapi.yml
-  format: yaml
-  label: 8x8 Web Hooks API
-  slug: 8x8-webhooks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-webhooks-api-openapi.yml
 - filename: 8x8-workflow-definition-management-api-openapi.yml
   format: yaml
   label: 8x8 Workflow Definition Management API
@@ -396,12 +330,78 @@ api_specs:
   slug: 8x8-workflow-triggers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-workflow-triggers-api-openapi.yml
+- filename: 8x8-agents-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Agents API
+  slug: 8x8-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-agents-api-openapi.yml
+- filename: 8x8-authentication-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Authentication API
+  slug: 8x8-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-authentication-api-openapi.yml
+- filename: 8x8-channels-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Channels API
+  slug: 8x8-channels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-channels-api-openapi.yml
+- filename: 8x8-conversations-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Conversations API
+  slug: 8x8-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-conversations-api-openapi.yml
+- filename: 8x8-jwkkeys-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Jwk Keys API
+  slug: 8x8-jwkkeys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-jwkkeys-api-openapi.yml
+- filename: 8x8-management-api-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Management API
+  slug: 8x8-management-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-management-api-api-openapi.yml
 - filename: 8x8-phone-numbers-api-openapi.yml
   format: yaml
-  label: 8x8 Phone Numbers API
+  label: 8x8, Inc. Phone Numbers API
   slug: 8x8-phone-numbers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-phone-numbers-api-openapi.yml
+- filename: 8x8-reporting-api-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Reporting API
+  slug: 8x8-reporting-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-reporting-api-api-openapi.yml
+- filename: 8x8-sites-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Sites API
+  slug: 8x8-sites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-sites-api-openapi.yml
+- filename: 8x8-users-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Users API
+  slug: 8x8-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-users-api-openapi.yml
+- filename: 8x8-webhook-configuration-api-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Webhook Configuration API
+  slug: 8x8-webhook-configuration-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-webhook-configuration-api-api-openapi.yml
+- filename: 8x8-webhooks-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Webhooks API
+  slug: 8x8-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-webhooks-api-openapi.yml
 description: ''
 domains:
 - caa:
@@ -412,22 +412,25 @@ domains:
   - 0 issue "pki.goog"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: false
   domain: 8x8.com
   spf: true
 hosts:
-- cert_expires: Sep 20 15:15:19 2026 GMT
+- cert_expires: Jan 21 08:05:01 2027 GMT
   host: www.8x8.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 27 06:24:19 2026 GMT
+- cert_expires: Jan 25 12:10:49 2027 GMT
   host: developer.8x8.com
   hsts: false
   https: true
   tls_version: TLSv1.3
 - cert_expires: Mar  2 23:59:59 2027 GMT
-  host: api.8x8.com
+  host: pulsar-ws-use1.8x8.com
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -435,16 +438,16 @@ hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
-name: 8x8 Domain Security
+name: 8x8, Inc. Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for 8x8, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
-provider_name: 8x8
+overview: 'Domain security posture for 8x8, Inc., probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+provider_name: 8x8, Inc.
 provider_slug: 8x8
 slug: 8x8-domain-security
 source_filename: 8x8-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.8x8.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 15:15:19 2026 GMT\n  hsts: null\n- host: developer.8x8.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 06:24:19 2026 GMT\n  hsts: false\n- host: api.8x8.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: 8x8.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:dns-management@8x8.com\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.8x8.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 08:05:01 2027 GMT\n  hsts: null\n- host: developer.8x8.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 12:10:49 2027 GMT\n  hsts: false\n- host: pulsar-ws-use1.8x8.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: 8x8.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:dns-management@8x8.com\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/8x8/security/8x8-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

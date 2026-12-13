@@ -23,22 +23,25 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: true
   domain: indeed.com
   spf: true
 hosts:
-- cert_expires: Aug 30 03:04:10 2026 GMT
+- cert_expires: Jan 11 20:15:22 2027 GMT
+  host: www.indeed.com
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb 23 07:41:55 2027 GMT
   host: developer.indeed.com
   hsts: null
   https: true
   tls_version: TLSv1.3
 - host: api.indeed.com
   https: false
-- cert_expires: Sep 15 01:33:20 2026 GMT
-  host: www.indeed.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -52,7 +55,7 @@ slug: indeed-domain-security
 source_filename: indeed-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.indeed.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 30 03:04:10 2026 GMT\n  hsts: null\n- host: api.indeed.com\n  https: false\n- host: www.indeed.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 01:33:20 2026 GMT\n  hsts: null\ndomains:\n- domain: indeed.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.indeed.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 11 20:15:22 2027 GMT\n  hsts: null\n- host: developer.indeed.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 07:41:55 2027 GMT\n  hsts: null\n- host: api.indeed.com\n  https: false\ndomains:\n- domain: indeed.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/indeed/security/indeed-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

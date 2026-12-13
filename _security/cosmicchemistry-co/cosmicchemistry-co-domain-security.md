@@ -33,7 +33,7 @@ tags:
 - Company
 - Astrology
 - Vedic Astrology
-- BirthChart
+- Birth Chart
 - Calculators
 - MCP
 - AI Assistant

@@ -6,12 +6,6 @@ api_specs:
   slug: avalara-1099-forms-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-1099-forms-api-openapi.yml
-- filename: avalara-accounts-api-openapi.yml
-  format: yaml
-  label: Avalara Accounts API
-  slug: avalara-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-accounts-api-openapi.yml
 - filename: avalara-addresses-api-openapi.yml
   format: yaml
   label: Avalara Addresses API
@@ -30,12 +24,6 @@ api_specs:
   slug: avalara-attributes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-attributes-api-openapi.yml
-- filename: avalara-authentication-api-openapi.yml
-  format: yaml
-  label: Avalara Authentication API
-  slug: avalara-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-authentication-api-openapi.yml
 - filename: avalara-avafileforms-api-openapi.yml
   format: yaml
   label: Avalara AvaFileForms API
@@ -60,12 +48,6 @@ api_specs:
   slug: avalara-certexpressinvites-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-certexpressinvites-api-openapi.yml
-- filename: avalara-certificates-api-openapi.yml
-  format: yaml
-  label: Avalara Certificates API
-  slug: avalara-certificates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-certificates-api-openapi.yml
 - filename: avalara-classification-api-openapi.yml
   format: yaml
   label: Avalara Classification API
@@ -78,24 +60,6 @@ api_specs:
   slug: avalara-classification-requests-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-classification-requests-api-openapi.yml
-- filename: avalara-companies-api-openapi.yml
-  format: yaml
-  label: Avalara Companies API
-  slug: avalara-companies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-companies-api-openapi.yml
-- filename: avalara-contacts-api-openapi.yml
-  format: yaml
-  label: Avalara Contacts API
-  slug: avalara-contacts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-contacts-api-openapi.yml
-- filename: avalara-customers-api-openapi.yml
-  format: yaml
-  label: Avalara Customers API
-  slug: avalara-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-customers-api-openapi.yml
 - filename: avalara-customization-api-openapi.yml
   format: yaml
   label: Avalara Customization API
@@ -204,12 +168,6 @@ api_specs:
   slug: avalara-licenses-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-licenses-api-openapi.yml
-- filename: avalara-locations-api-openapi.yml
-  format: yaml
-  label: Avalara Locations API
-  slug: avalara-locations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-locations-api-openapi.yml
 - filename: avalara-lookup-api-openapi.yml
   format: yaml
   label: Avalara Lookup API
@@ -318,12 +276,6 @@ api_specs:
   slug: avalara-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-subscriptions-api-openapi.yml
-- filename: avalara-tax-calculation-api-openapi.yml
-  format: yaml
-  label: Avalara Tax Calculation API
-  slug: avalara-tax-calculation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-tax-calculation-api-openapi.yml
 - filename: avalara-tax-determination-api-openapi.yml
   format: yaml
   label: Avalara Tax Determination API
@@ -342,12 +294,6 @@ api_specs:
   slug: avalara-taxcontent-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-taxcontent-api-openapi.yml
-- filename: avalara-transactions-api-openapi.yml
-  format: yaml
-  label: Avalara Transactions API
-  slug: avalara-transactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/avalara/openapi/avalara-transactions-api-openapi.yml
 - filename: avalara-upcs-api-openapi.yml
   format: yaml
   label: Avalara Upcs API
@@ -390,12 +336,60 @@ api_specs:
   slug: avalara-shipping-verification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-shipping-verification-api-openapi.yml
+- filename: avalara-accounts-api-openapi.yml
+  format: yaml
+  label: Avalara Accounts API
+  slug: avalara-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-accounts-api-openapi.yml
+- filename: avalara-authentication-api-openapi.yml
+  format: yaml
+  label: Avalara Authentication API
+  slug: avalara-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-authentication-api-openapi.yml
+- filename: avalara-certificates-api-openapi.yml
+  format: yaml
+  label: Avalara Certificates API
+  slug: avalara-certificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-certificates-api-openapi.yml
+- filename: avalara-companies-api-openapi.yml
+  format: yaml
+  label: Avalara Companies API
+  slug: avalara-companies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-companies-api-openapi.yml
+- filename: avalara-contacts-api-openapi.yml
+  format: yaml
+  label: Avalara Contacts API
+  slug: avalara-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-contacts-api-openapi.yml
+- filename: avalara-customers-api-openapi.yml
+  format: yaml
+  label: Avalara Customers API
+  slug: avalara-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-customers-api-openapi.yml
 - filename: avalara-data-sources-api-openapi.yml
   format: yaml
   label: Avalara Data Sources API
   slug: avalara-data-sources-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-data-sources-api-openapi.yml
+- filename: avalara-locations-api-openapi.yml
+  format: yaml
+  label: Avalara Locations API
+  slug: avalara-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-locations-api-openapi.yml
+- filename: avalara-tax-calculation-api-openapi.yml
+  format: yaml
+  label: Avalara Tax Calculation API
+  slug: avalara-tax-calculation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-tax-calculation-api-openapi.yml
 - filename: avalara-tax-codes-api-openapi.yml
   format: yaml
   label: Avalara Tax Codes API
@@ -408,28 +402,39 @@ api_specs:
   slug: avalara-tax-rules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/avalara/openapi/avalara-tax-rules-api-openapi.yml
-certification_count: 1
-certifications:
-- SOC 2 Type 2
+- filename: avalara-transactions-api-openapi.yml
+  format: yaml
+  label: Avalara Transactions API
+  slug: avalara-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/avalara/openapi/avalara-transactions-api-openapi.yml
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: Avalara Trust Center
 name_suffix: Trust Center
-overview: Avalara maintains a public trust center documenting SOC 2 Type 2 compliance.
+overview: Avalara maintains a public trust center covering its security and compliance posture.
 provider_name: Avalara
 provider_slug: avalara
 slug: avalara-trust-center
 source_filename: avalara-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-06-20'\nmethod: searched\nprobe: true\nsource: >-\n  https://newsroom.avalara.com/2023-01-31-Avalara-AvaTax,-Returns,-and-Exemption-Certificate-Management-Achieve-SOC-2-Type-2-Compliance\nnotes: >-\n  Avalara does not host a dedicated trust.avalara.com portal (probe found none),\n  but Avalara's own newsroom confirms first-party SOC 2 Type 2 compliance for\n  AvaTax, Returns, and Exemption Certificate Management. Only first-party-confirmed\n  certifications are asserted below; third-party aggregator claims of additional\n  frameworks are not treated as verified.\nurl: null\ncertifications:\n  - name: SOC 2 Type 2\n    scope: AvaTax, Managed Returns, Exemption Certificate Management\n    evidence: newsroom.avalara.com press release (2023-01-31)\nevidence:\n  - source: https://newsroom.avalara.com/2023-01-31-Avalara-AvaTax,-Returns,-and-Exemption-Certificate-Management-Achieve-SOC-2-Type-2-Compliance\n    keywords: [soc 2 type 2, compliance]\nlegal_center: https://legal.avalara.com/#siteterms\n\
-  compliance_center: https://legal.avalara.com/compliance\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://trust.avalara.com/\nurl: https://trust.avalara.com/\nevidence:\n- source: https://trust.avalara.com/\n  keywords:\n  - soc 2\n  - iso 27001\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/avalara/security/avalara-trust-center.yml
-summary_line: SOC 2 Type 2
+summary_line: trust center published
 tags:
 - Tax
 - Avalara
 - Accounting
-trust_url: ''
+- Tax Compliance
+- Sales Tax
+- VAT
+- E-Invoicing
+- Accounting Software
+- Enterprise Software
+- Business Licensing
+trust_url: https://trust.avalara.com/
 ---

@@ -278,6 +278,6 @@ tags:
 - Machine Learning
 - Mobile Marketing
 - Reporting
-- user-events
+- User Events
 trust_url: https://www.moloco.com/terms-and-policies/security
 ---

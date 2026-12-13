@@ -39,7 +39,7 @@ tags:
 - Company
 - Aesthetic
 - Design
-- VisualResearch
+- Visual Research
 - Creative Tools
 - Artificial Intelligence
 ---

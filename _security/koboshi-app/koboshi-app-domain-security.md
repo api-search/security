@@ -37,6 +37,6 @@ tags:
 - Vocabulary
 - Multilingual
 - AI Integration
-- FreeBeta
+- Free Beta
 - Company
 ---

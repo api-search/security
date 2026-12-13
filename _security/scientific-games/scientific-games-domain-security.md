@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Lottery
 - Lottery Technology
-- iLottery
+- I Lottery
 - Instant Tickets
 - Sports Betting
 - Government Lottery

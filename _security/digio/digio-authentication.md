@@ -46,7 +46,7 @@ api_specs:
   url: https://artifacts.apis.io/digio/openapi/digio-user-api-openapi.yml
 - filename: digio-e-sign-api-openapi.yml
   format: yaml
-  label: Digio e Sign API
+  label: Digiotech Solutions Private Limited e Sign API
   slug: digio-e-sign-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/digio/openapi/digio-e-sign-api-openapi.yml
@@ -57,11 +57,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Digio Authentication
+name: Digiotech Solutions Private Limited Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Digio secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: Digio
+overview: Digiotech Solutions Private Limited secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Digiotech Solutions Private Limited
 provider_slug: digio
 scheme_count: 1
 schemes:
@@ -84,7 +84,7 @@ tags:
 - E-Signature
 - KYC
 - eNACH
-- eMandate
+- E Mandate
 - Digital Signature
 - India
 - Fintech

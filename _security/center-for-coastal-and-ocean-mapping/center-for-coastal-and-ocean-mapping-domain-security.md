@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Research
-- OceanMapping
+- Ocean Mapping
 - Geospatial
 - Open Data
 ---

@@ -61,10 +61,10 @@ tags:
 - wbnb
 - Read Only
 - OpenAPI
-- High Risk
-- discovery-cache
+- High-Risk
+- Discovery Cache
 - DeFi
 - Web3
-- crypto-market-data
+- Crypto Market Data
 - Indexer
 ---

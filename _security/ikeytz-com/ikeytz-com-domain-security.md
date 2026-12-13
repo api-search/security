@@ -40,7 +40,7 @@ tags:
 - Company
 - Locksmith
 - Security
-- EmergencyService
+- Emergency Service
 - Germany
 - Ludwigsburg
 ---

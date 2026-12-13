@@ -34,5 +34,5 @@ tags:
 - Customer Service
 - Chatbots
 - Software-as-a-Service
-- MagicChat
+- Magic Chat
 ---

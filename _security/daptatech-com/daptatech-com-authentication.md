@@ -47,5 +47,5 @@ tags:
 - Artificial Intelligence
 - Sales Automation
 - Voice Agents
-- TextAgents
+- Text Agents
 ---

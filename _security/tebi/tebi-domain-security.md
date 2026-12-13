@@ -4,12 +4,15 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
-  dnssec: false
-  domain: tebi.co
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
+  dnssec: true
+  domain: tebi.com
   spf: true
 hosts:
-- cert_expires: Oct 16 10:27:03 2026 GMT
-  host: tebi.co
+- cert_expires: Jan 20 06:57:23 2027 GMT
+  host: tebi.com
   hsts: true
   hsts_max_age: 31536000
   https: true
@@ -20,16 +23,16 @@ layout: security
 method: probed
 name: Tebi Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Tebi, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Tebi, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Tebi
 provider_slug: tebi
 slug: tebi-domain-security
 source_filename: tebi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: tebi.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 16 10:27:03 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: tebi.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: tebi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 06:57:23 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: tebi.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/tebi/security/tebi-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
 - Fintech

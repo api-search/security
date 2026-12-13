@@ -12,12 +12,6 @@ api_specs:
   slug: allegion-commands-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/allegion/openapi/allegion-commands-api-openapi.yml
-- filename: allegion-devices-api-openapi.yml
-  format: yaml
-  label: Allegion Devices API
-  slug: allegion-devices-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/allegion/openapi/allegion-devices-api-openapi.yml
 - filename: allegion-mobile-credentials-api-openapi.yml
   format: yaml
   label: Allegion Mobile Credentials API
@@ -30,6 +24,12 @@ api_specs:
   slug: allegion-webhook-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/allegion/openapi/allegion-webhook-subscriptions-api-openapi.yml
+- filename: allegion-devices-api-openapi.yml
+  format: yaml
+  label: Allegion Devices API
+  slug: allegion-devices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/allegion/openapi/allegion-devices-api-openapi.yml
 certification_count: 1
 certifications:
 - SOC 2
@@ -45,7 +45,7 @@ slug: allegion-trust-center
 source_filename: allegion-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://trust.allegion.com/\nurl: https://trust.allegion.com/\ncertifications:\n- SOC 2\nevidence:\n- source: https://trust.allegion.com/\n  keywords:\n  - soc 2\n  - trust center\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://trust.allegion.com/\nurl: https://trust.allegion.com/\ncertifications:\n- SOC 2\nevidence:\n- source: https://trust.allegion.com/\n  keywords:\n  - soc 2\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/allegion/security/allegion-trust-center.yml
 summary_line: SOC 2
 tags:

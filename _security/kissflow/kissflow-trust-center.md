@@ -21,7 +21,7 @@ summary_line: SOC 2, ISO 27001
 tags:
 - Low-Code
 - Workflow Automation
-- enterprise-apps
+- Enterprise Apps
 - Integration
 - Digital Transformation
 - Company

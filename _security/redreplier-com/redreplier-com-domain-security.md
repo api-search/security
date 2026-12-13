@@ -66,8 +66,8 @@ source_yaml_url: https://artifacts.apis.io/redreplier-com/security/redreplier-co
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Reddit
-- Lead-Generation
-- AI
+- Lead Generation
+- Artificial Intelligence
 - Marketing
 - Sales
 ---

@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/jobsinsportstech-com/security/jobsins
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Job
-- SportsTech
+- Sports Tech
 - Job Board
 - Recruiting
 - Technology

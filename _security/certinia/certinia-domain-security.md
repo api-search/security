@@ -55,6 +55,6 @@ tags:
 - Billing
 - Accounting
 - Salesforce
-- FinancialForce
+- Financial Force
 - Finance
 ---

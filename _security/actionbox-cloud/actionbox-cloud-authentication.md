@@ -135,7 +135,7 @@ source_yaml_url: https://artifacts.apis.io/actionbox-cloud/authentication/action
 summary_line: 2 schemes
 tags:
 - Artificial Intelligence
-- Human-in-the-Loop
+- Human-in-the-loop
 - Automation
 - Approval
 - Cloud

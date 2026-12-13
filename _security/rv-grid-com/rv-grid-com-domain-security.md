@@ -42,5 +42,5 @@ tags:
 - JavaScript
 - UI Component
 - Open Source
-- ProVersion
+- Pro Version
 ---

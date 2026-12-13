@@ -96,27 +96,29 @@ api_specs:
   slug: getstream-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/getstream/openapi/getstream-users-api-openapi.yml
-certification_count: 4
-certifications:
-- SOC 2
-- ISO 27001
-- HIPAA
-- GDPR
+- filename: getstream-product-chat-api-openapi.yml
+  format: yaml
+  label: Stream Product:chat API
+  slug: getstream-product-chat-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getstream/openapi/getstream-product-chat-api-openapi.yml
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: Stream Trust Center
 name_suffix: Trust Center
-overview: Stream maintains a public trust center documenting SOC 2, ISO 27001, HIPAA, and GDPR compliance.
+overview: Stream maintains a public trust center covering its security and compliance posture.
 provider_name: Stream
 provider_slug: getstream
 slug: getstream-trust-center
 source_filename: getstream-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://getstream.io/security/\nurl: https://getstream.io/security/\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- GDPR\nevidence:\n- source: https://getstream.io/security/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - hipaa\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://getstream.io/security/\nurl: https://getstream.io/security/\nevidence:\n- source: https://getstream.io/security/\n  keywords:\n  - soc 2\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/getstream/security/getstream-trust-center.yml
-summary_line: SOC 2, ISO 27001, HIPAA, GDPR
+summary_line: trust center published
 tags:
 - Chat
 - Messaging
@@ -126,5 +128,6 @@ tags:
 - Moderation
 - WebSocket
 - Real-Time
+- SDK
 trust_url: https://getstream.io/security/
 ---

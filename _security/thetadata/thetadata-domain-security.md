@@ -41,21 +41,27 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: thetadata.net
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: true
   domain: thetadata.us
   spf: false
 hosts:
-- cert_expires: Sep 24 13:54:04 2026 GMT
+- cert_expires: Jan 28 00:47:02 2027 GMT
   host: thetadata.net
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 19 14:31:18 2026 GMT
+- cert_expires: Feb 16 01:19:09 2027 GMT
   host: docs.thetadata.us
   hsts: false
   https: true
@@ -75,7 +81,7 @@ slug: thetadata-domain-security
 source_filename: thetadata-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: thetadata.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 24 13:54:04 2026 GMT\n  hsts: false\n- host: docs.thetadata.us\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 19 14:31:18 2026 GMT\n  hsts: false\n- host: 127.0.0.1\n  https: false\ndomains:\n- domain: thetadata.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: thetadata.us\n  dnssec: true\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: thetadata.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 00:47:02 2027 GMT\n  hsts: false\n- host: docs.thetadata.us\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 01:19:09 2027 GMT\n  hsts: false\n- host: 127.0.0.1\n  https: false\ndomains:\n- domain: thetadata.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n- domain: thetadata.us\n  dnssec: true\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/thetadata/security/thetadata-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

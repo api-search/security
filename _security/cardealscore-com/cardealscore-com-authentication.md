@@ -55,7 +55,7 @@ source_yaml_url: https://artifacts.apis.io/cardealscore-com/authentication/carde
 summary_line: 1 scheme
 tags:
 - Company
-- UsedCar
+- Used Car
 - Artificial Intelligence
 - Pricing
 - MCP

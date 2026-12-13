@@ -47,9 +47,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/taraxe-com/security/taraxe-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
-- AI
+- Artificial Intelligence
 - Entrepreneurship
 - Automation
 - France
-- SaaS
+- Software-as-a-Service
 ---

@@ -34,8 +34,8 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Software-as-a-Service
 - Contract Management
-- RenewalTracking
+- Renewal Tracking
 - Notification
-- BusinessTools
+- Business Tools
 - Company
 ---

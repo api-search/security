@@ -47,7 +47,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Cybersecurity
 - Endpoint Security
-- malware-prevention
+- Malware Prevention
 - Ransomware
 - Deep Learning
 - Threat Prevention

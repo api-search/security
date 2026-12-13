@@ -57,7 +57,7 @@ slug: mangrovetraders-com-domain-security
 source_filename: mangrovetraders-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: mangrovetraders.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 00:45:37 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: mangrovetraders.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: mangrovetraders.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 00:45:37 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: mangrovetraders.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
 source_yaml_url: https://artifacts.apis.io/mangrovetraders-com/security/mangrovetraders-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:

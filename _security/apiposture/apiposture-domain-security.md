@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: apiposture-openapi-generated.yml
-  format: yaml
-  label: ApiPosture API
-  slug: apiposture-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apiposture/openapi/_ae-authored/apiposture-openapi-generated.yml
 - filename: apiposture-account-api-openapi.yml
   format: yaml
   label: APIPosture Account API

@@ -89,10 +89,10 @@ tags:
 - Localization
 - Translation
 - Natural Language Processing
-- terminology-management
+- Terminology Management
 - Cat
 - MT-preprocessing
-- chinese-language
+- Chinese Language
 - Web Novels
 - Publishing
 - Entertainment

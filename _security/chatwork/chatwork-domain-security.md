@@ -59,22 +59,25 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: chatwork.com
   spf: true
 hosts:
-- cert_expires: Jul 27 09:03:03 2026 GMT
+- cert_expires: Jan  3 01:43:23 2027 GMT
   host: go.chatwork.com
   hsts: false
   https: true
   tls_version: TLSv1.2
-- cert_expires: Oct  4 06:00:43 2026 GMT
+- cert_expires: Jan 30 18:21:14 2027 GMT
   host: developer.chatwork.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov 24 23:59:59 2026 GMT
+- cert_expires: Apr 11 23:59:59 2027 GMT
   host: api.chatwork.com
   hsts: null
   https: true
@@ -92,7 +95,7 @@ slug: chatwork-domain-security
 source_filename: chatwork-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: go.chatwork.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jul 27 09:03:03 2026 GMT\n  hsts: false\n- host: developer.chatwork.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 06:00:43 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.chatwork.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 24 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: chatwork.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: go.chatwork.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan  3 01:43:23 2027 GMT\n  hsts: false\n- host: developer.chatwork.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 18:21:14 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.chatwork.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 11 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: chatwork.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/chatwork/security/chatwork-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:

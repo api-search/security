@@ -33,5 +33,5 @@ tags:
 - Legal Tech
 - Estonia
 - Open Data
-- CourtDecisions
+- Court Decisions
 ---

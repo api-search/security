@@ -170,6 +170,24 @@ api_specs:
   slug: kernel-vaults-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kernel/openapi/kernel-vaults-api-openapi.yml
+- filename: kernel-reports-api-openapi.yml
+  format: yaml
+  label: Kernel Reports API
+  slug: kernel-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kernel/openapi/kernel-reports-api-openapi.yml
+- filename: kernel-tasks-api-openapi.yml
+  format: yaml
+  label: Kernel Tasks API
+  slug: kernel-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kernel/openapi/kernel-tasks-api-openapi.yml
+- filename: kernel-workload-identity-api-openapi.yml
+  format: yaml
+  label: Kernel Workload Identity API
+  slug: kernel-workload-identity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kernel/openapi/kernel-workload-identity-api-openapi.yml
 auth_types:
 - http
 description: ''

@@ -81,12 +81,6 @@ api_specs:
   slug: jfrog-experiments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jfrog/openapi/jfrog-experiments-api-openapi.yml
-- filename: jfrog-groups-api-openapi.yml
-  format: yaml
-  label: JFrog Groups API
-  slug: jfrog-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jfrog/openapi/jfrog-groups-api-openapi.yml
 - filename: jfrog-ignore-rules-api-openapi.yml
   format: yaml
   label: JFrog Ignore Rules API
@@ -141,12 +135,6 @@ api_specs:
   slug: jfrog-packages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jfrog/openapi/jfrog-packages-api-openapi.yml
-- filename: jfrog-permissions-api-openapi.yml
-  format: yaml
-  label: JFrog Permissions API
-  slug: jfrog-permissions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jfrog/openapi/jfrog-permissions-api-openapi.yml
 - filename: jfrog-pipeline-sources-api-openapi.yml
   format: yaml
   label: JFrog Pipeline Sources API
@@ -159,18 +147,6 @@ api_specs:
   slug: jfrog-pipelines-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jfrog/openapi/jfrog-pipelines-api-openapi.yml
-- filename: jfrog-policies-api-openapi.yml
-  format: yaml
-  label: JFrog Policies API
-  slug: jfrog-policies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jfrog/openapi/jfrog-policies-api-openapi.yml
-- filename: jfrog-projects-api-openapi.yml
-  format: yaml
-  label: JFrog Projects API
-  slug: jfrog-projects-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jfrog/openapi/jfrog-projects-api-openapi.yml
 - filename: jfrog-promotion-api-openapi.yml
   format: yaml
   label: JFrog Promotion API
@@ -255,12 +231,6 @@ api_specs:
   slug: jfrog-summary-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jfrog/openapi/jfrog-summary-api-openapi.yml
-- filename: jfrog-system-api-openapi.yml
-  format: yaml
-  label: JFrog System API
-  slug: jfrog-system-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jfrog/openapi/jfrog-system-api-openapi.yml
 - filename: jfrog-system-configuration-api-openapi.yml
   format: yaml
   label: JFrog System & Configuration API
@@ -279,12 +249,6 @@ api_specs:
   slug: jfrog-updates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jfrog/openapi/jfrog-updates-api-openapi.yml
-- filename: jfrog-users-api-openapi.yml
-  format: yaml
-  label: JFrog Users API
-  slug: jfrog-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jfrog/openapi/jfrog-users-api-openapi.yml
 - filename: jfrog-verification-api-openapi.yml
   format: yaml
   label: JFrog Verification API
@@ -321,6 +285,42 @@ api_specs:
   slug: jfrog-graph-ql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jfrog/openapi/jfrog-graph-ql-api-openapi.yml
+- filename: jfrog-groups-api-openapi.yml
+  format: yaml
+  label: JFrog Groups API
+  slug: jfrog-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jfrog/openapi/jfrog-groups-api-openapi.yml
+- filename: jfrog-permissions-api-openapi.yml
+  format: yaml
+  label: JFrog Permissions API
+  slug: jfrog-permissions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jfrog/openapi/jfrog-permissions-api-openapi.yml
+- filename: jfrog-policies-api-openapi.yml
+  format: yaml
+  label: JFrog Policies API
+  slug: jfrog-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jfrog/openapi/jfrog-policies-api-openapi.yml
+- filename: jfrog-projects-api-openapi.yml
+  format: yaml
+  label: JFrog Projects API
+  slug: jfrog-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jfrog/openapi/jfrog-projects-api-openapi.yml
+- filename: jfrog-system-api-openapi.yml
+  format: yaml
+  label: JFrog System API
+  slug: jfrog-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jfrog/openapi/jfrog-system-api-openapi.yml
+- filename: jfrog-users-api-openapi.yml
+  format: yaml
+  label: JFrog Users API
+  slug: jfrog-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jfrog/openapi/jfrog-users-api-openapi.yml
 auth_types:
 - apiKey
 - http

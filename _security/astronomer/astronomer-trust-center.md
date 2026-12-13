@@ -29,7 +29,7 @@ slug: astronomer-trust-center
 source_filename: astronomer-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: searched\nprobe: true\nsource: https://trust.astronomer.io/\nurl: https://trust.astronomer.io/\ncertifications:\n- SOC 2\n- PCI DSS\n- GDPR\nevidence:\n- source: https://trust.astronomer.io/\n  keywords:\n  - soc 2\n  - pci dss\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://trust.astronomer.io/\nurl: https://trust.astronomer.io/\ncertifications:\n- SOC 2\n- PCI DSS\n- GDPR\nevidence:\n- source: https://trust.astronomer.io/\n  keywords:\n  - soc 2\n  - pci dss\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/astronomer/security/astronomer-trust-center.yml
 summary_line: SOC 2, PCI DSS, GDPR
 tags:

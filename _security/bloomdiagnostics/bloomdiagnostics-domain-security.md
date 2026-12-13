@@ -33,6 +33,6 @@ tags:
 - Company
 - Diagnostics
 - Healthcare
-- LabTech
+- Lab Tech
 - Personalized Medicine
 ---

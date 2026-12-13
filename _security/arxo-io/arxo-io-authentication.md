@@ -37,7 +37,7 @@ source_yaml_url: https://artifacts.apis.io/arxo-io/authentication/arxo-io-authen
 summary_line: 0 schemes
 tags:
 - Company
-- LawTech
+- Law Tech
 - Legal Tech
 - RegTech
 - Artificial Intelligence

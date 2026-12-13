@@ -141,14 +141,14 @@ tags:
 - Company
 - Cybersecurity
 - Threat Intelligence
-- external-attack-surface-management
-- data-breach-prevention
+- External Attack Surface Management
+- Data Breach Prevention
 - Credential Intelligence
 - Brand Protection
 - Dark Web Monitoring
 - Digital Risk Protection
 - STIX
-- security-alerts
+- Security Alerts
 - Asset Inventory
 - Audit Logs
 ---

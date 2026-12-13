@@ -28,7 +28,7 @@ summary_line: SOC 2, GDPR
 tags:
 - Artificial Intelligence
 - Compliance
-- DataPolicy
+- Data Policy
 - Fintech
 - Platform
 trust_url: https://dobby-ai.com/trust

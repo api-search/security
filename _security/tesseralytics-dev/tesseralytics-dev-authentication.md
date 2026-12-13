@@ -39,13 +39,13 @@ slug: tesseralytics-dev-authentication
 source_filename: tesseralytics-dev-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-11-26'\nmethod: derived\nsource: openapi/tesseralytics-dev-openapi.json\nsummary:\n  types:\n  - http\nschemes:\n- name: api_key\n  type: http\n  scheme: bearer\n  description: Raw API key sent as a bearer token.\n  sources:\n  - openapi/tesseralytics-dev-openapi.json\n"
+source_yaml: "generated: '2026-11-27'\nmethod: derived\nsource: openapi/tesseralytics-dev-openapi.json\nsummary:\n  types:\n  - http\nschemes:\n- name: api_key\n  type: http\n  scheme: bearer\n  description: Raw API key sent as a bearer token.\n  sources:\n  - openapi/tesseralytics-dev-openapi.json\n"
 source_yaml_url: https://artifacts.apis.io/tesseralytics-dev/authentication/tesseralytics-dev-authentication.yml
 summary_line: http · 1 scheme
 tags:
 - Company
 - Data
-- MarketData
+- Finance
+- Cryptocurrency
 - Analytics
-- API
 ---

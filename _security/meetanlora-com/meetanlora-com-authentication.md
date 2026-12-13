@@ -47,7 +47,7 @@ source_yaml_url: https://artifacts.apis.io/meetanlora-com/authentication/meetanl
 summary_line: none · 2 schemes
 tags:
 - Creator Economy
-- OnlyFans
+- Only Fans
 - Agency Tooling
 - Autonomous AI
 - Conversational AI

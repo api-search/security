@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Websites
 - Feedback
-- VisualTool
+- Visual Tool
 - Software-as-a-Service
 - Collaboration
 ---

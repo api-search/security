@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: flexpa-openapi.yml
+  format: yaml
+  label: Flexpa API
+  slug: flexpa-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flexpa/openapi/flexpa-openapi.yml
 - filename: flexpa-access-tokens-api-openapi.yml
   format: yaml
   label: Flexpa Access Tokens API
@@ -20,23 +26,26 @@ api_specs:
   url: https://artifacts.apis.io/flexpa/openapi/flexpa-fhir-api-openapi.yml
 - filename: flexpa-link-api-openapi.yml
   format: yaml
-  label: Flexpa Link API
+  label: Flexpa Consent Authorization API
   slug: flexpa-link-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/flexpa/openapi/flexpa-link-api-openapi.yml
 description: ''
 domains:
 - caa:
-  - 0 issue "amazon.com"
   - 0 issue "letsencrypt.org"
   - 0 issuewild "amazon.com"
+  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-27'
+    published: false
   dnssec: false
   domain: flexpa.com
   spf: true
 hosts:
-- cert_expires: Sep 22 20:10:11 2026 GMT
+- cert_expires: Jan 24 15:01:30 2027 GMT
   host: www.flexpa.com
   hsts: true
   hsts_max_age: 63072000
@@ -61,7 +70,7 @@ slug: flexpa-domain-security
 source_filename: flexpa-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.flexpa.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 22 20:10:11 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.flexpa.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: flexpa.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.flexpa.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 15:01:30 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.flexpa.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: flexpa.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-27'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/flexpa/security/flexpa-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -1,4 +1,29 @@
 ---
+api_specs:
+- filename: 1clickwebsite-ai-lead-gen-api-openapi.yml
+  format: yaml
+  label: 1ClickWebsite.ai Lead Gen API
+  slug: 1clickwebsite-ai-lead-gen-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/1clickwebsite-ai/openapi/1clickwebsite-ai-lead-gen-api-openapi.yml
+- filename: 1clickwebsite-ai-resources-api-openapi.yml
+  format: yaml
+  label: 1ClickWebsite.ai Resources API
+  slug: 1clickwebsite-ai-resources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/1clickwebsite-ai/openapi/1clickwebsite-ai-resources-api-openapi.yml
+- filename: 1clickwebsite-ai-site-creation-api-openapi.yml
+  format: yaml
+  label: 1ClickWebsite.ai Site Creation API
+  slug: 1clickwebsite-ai-site-creation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/1clickwebsite-ai/openapi/1clickwebsite-ai-site-creation-api-openapi.yml
+- filename: 1clickwebsite-ai-white-label-agency-api-openapi.yml
+  format: yaml
+  label: 1ClickWebsite.ai White-label Agency API
+  slug: 1clickwebsite-ai-white-label-agency-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/1clickwebsite-ai/openapi/1clickwebsite-ai-white-label-agency-api-openapi.yml
 description: ''
 domains:
 - caa: []

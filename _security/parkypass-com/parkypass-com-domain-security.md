@@ -62,7 +62,7 @@ source_yaml_url: https://artifacts.apis.io/parkypass-com/security/parkypass-com-
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- ThemePark
+- Theme Park
 - Mobile App
 - Travel
 - Disney

@@ -36,7 +36,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Feedback
 - Suggestions
-- Communication
+- Communications
 - Privacy
 - Business
 ---

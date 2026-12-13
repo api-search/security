@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: kombo-ai-apply-api-openapi.yml
-  format: yaml
-  label: Kombo AI Apply API
-  slug: kombo-ai-apply-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kombo/openapi/kombo-ai-apply-api-openapi.yml
 - filename: kombo-custom-endpoints-api-openapi.yml
   format: yaml
   label: Kombo Custom Endpoints API
@@ -50,9 +44,15 @@ api_specs:
   slug: kombo-unified-lms-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kombo/openapi/kombo-unified-lms-api-api-openapi.yml
+- filename: kombo-ai-apply-api-openapi.yml
+  format: yaml
+  label: Kombo AI Apply API
+  slug: kombo-ai-apply-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kombo/openapi/kombo-ai-apply-api-openapi.yml
 - filename: kombo-kombo-api-api-openapi.yml
   format: yaml
-  label: Kombo API
+  label: Kombo Kombo API
   slug: kombo-kombo-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kombo/openapi/kombo-kombo-api-api-openapi.yml

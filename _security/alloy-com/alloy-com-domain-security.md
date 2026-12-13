@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: alloy-com-bank-accounts-api-openapi.yml
-  format: yaml
-  label: Alloy Bank Accounts API
-  slug: alloy-com-bank-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-bank-accounts-api-openapi.yml
 - filename: alloy-com-batches-api-openapi.yml
   format: yaml
   label: Alloy Batches API
@@ -24,48 +18,12 @@ api_specs:
   slug: alloy-com-custom-lists-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-custom-lists-api-openapi.yml
-- filename: alloy-com-documents-api-openapi.yml
-  format: yaml
-  label: Alloy Documents API
-  slug: alloy-com-documents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-documents-api-openapi.yml
-- filename: alloy-com-entities-api-openapi.yml
-  format: yaml
-  label: Alloy Entities API
-  slug: alloy-com-entities-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-entities-api-openapi.yml
-- filename: alloy-com-evaluations-api-openapi.yml
-  format: yaml
-  label: Alloy Evaluations API
-  slug: alloy-com-evaluations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-evaluations-api-openapi.yml
-- filename: alloy-com-events-api-openapi.yml
-  format: yaml
-  label: Alloy Events API
-  slug: alloy-com-events-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-events-api-openapi.yml
 - filename: alloy-com-groups-api-openapi.yml
   format: yaml
   label: Alloy Groups API
   slug: alloy-com-groups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-groups-api-openapi.yml
-- filename: alloy-com-investigations-api-openapi.yml
-  format: yaml
-  label: Alloy Investigations API
-  slug: alloy-com-investigations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-investigations-api-openapi.yml
-- filename: alloy-com-journeys-api-openapi.yml
-  format: yaml
-  label: Alloy Journeys API
-  slug: alloy-com-journeys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-journeys-api-openapi.yml
 - filename: alloy-com-lists-api-openapi.yml
   format: yaml
   label: Alloy Lists API
@@ -108,9 +66,51 @@ api_specs:
   slug: alloy-com-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-transactions-api-openapi.yml
+- filename: alloy-com-bank-accounts-api-openapi.yml
+  format: yaml
+  label: Alloy Bank Accounts API
+  slug: alloy-com-bank-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-bank-accounts-api-openapi.yml
+- filename: alloy-com-documents-api-openapi.yml
+  format: yaml
+  label: Alloy Documents API
+  slug: alloy-com-documents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-documents-api-openapi.yml
+- filename: alloy-com-entities-api-openapi.yml
+  format: yaml
+  label: Alloy Entities API
+  slug: alloy-com-entities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-entities-api-openapi.yml
+- filename: alloy-com-evaluations-api-openapi.yml
+  format: yaml
+  label: Alloy Evaluations API
+  slug: alloy-com-evaluations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-evaluations-api-openapi.yml
+- filename: alloy-com-events-api-openapi.yml
+  format: yaml
+  label: Alloy Events API
+  slug: alloy-com-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-events-api-openapi.yml
+- filename: alloy-com-investigations-api-openapi.yml
+  format: yaml
+  label: Alloy Investigations API
+  slug: alloy-com-investigations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-investigations-api-openapi.yml
+- filename: alloy-com-journeys-api-openapi.yml
+  format: yaml
+  label: Alloy Journeys API
+  slug: alloy-com-journeys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-journeys-api-openapi.yml
 - filename: alloy-com-oauth-api-openapi.yml
   format: yaml
-  label: Alloy O Auth API
+  label: Alloy OAuth API
   slug: alloy-com-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alloy-com/openapi/alloy-com-oauth-api-openapi.yml
@@ -119,29 +119,35 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: alloy.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: alloy.co
   spf: true
 hosts:
-- cert_expires: Aug 24 11:19:46 2026 GMT
+- cert_expires: Feb 17 10:05:12 2027 GMT
   host: www.alloy.com
   hsts: true
   hsts_max_age: 2592000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  3 21:53:47 2026 GMT
+- cert_expires: Jan 30 05:47:03 2027 GMT
   host: developer.alloy.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov  9 23:59:59 2026 GMT
+- cert_expires: Mar 27 23:59:59 2027 GMT
   host: api.alloy.co
   hsts: null
   https: true
@@ -159,7 +165,7 @@ slug: alloy-com-domain-security
 source_filename: alloy-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.alloy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 24 11:19:46 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: developer.alloy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 21:53:47 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.alloy.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  9 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: alloy.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: alloy.co\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.alloy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 10:05:12 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: developer.alloy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 05:47:03 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.alloy.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 27 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: alloy.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: alloy.co\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/alloy-com/security/alloy-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

@@ -43,7 +43,7 @@ tags:
 - Open Source
 - Python
 - Rust
-- DataFrames
+- Data Frames
 - Physical AI
 - Distributed Computing
 ---

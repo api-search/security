@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: zoho-crm-actions-api-openapi.yml
-  format: yaml
-  label: Zoho CRM Actions API
-  slug: zoho-crm-actions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-actions-api-openapi.yml
 - filename: zoho-crm-appointments-s-api-openapi.yml
   format: yaml
   label: Zoho CRM Appointments S API
@@ -32,36 +26,18 @@ api_specs:
   slug: zoho-crm-contact-roles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-contact-roles-api-openapi.yml
-- filename: zoho-crm-contacts-api-openapi.yml
-  format: yaml
-  label: Zoho CRM Contacts API
-  slug: zoho-crm-contacts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-contacts-api-openapi.yml
 - filename: zoho-crm-coql-api-openapi.yml
   format: yaml
   label: Zoho CRM Coql API
   slug: zoho-crm-coql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-coql-api-openapi.yml
-- filename: zoho-crm-deleted-api-openapi.yml
-  format: yaml
-  label: Zoho CRM Deleted API
-  slug: zoho-crm-deleted-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-deleted-api-openapi.yml
 - filename: zoho-crm-email-drafts-api-openapi.yml
   format: yaml
   label: Zoho CRM Email Drafts API
   slug: zoho-crm-email-drafts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-email-drafts-api-openapi.yml
-- filename: zoho-crm-emails-api-openapi.yml
-  format: yaml
-  label: Zoho CRM Emails API
-  slug: zoho-crm-emails-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-emails-api-openapi.yml
 - filename: zoho-crm-emails-sharing-details-api-openapi.yml
   format: yaml
   label: Zoho CRM Emails Sharing Details API
@@ -104,12 +80,6 @@ api_specs:
   slug: zoho-crm-layouts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-layouts-api-openapi.yml
-- filename: zoho-crm-leads-api-openapi.yml
-  format: yaml
-  label: Zoho CRM Leads API
-  slug: zoho-crm-leads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-leads-api-openapi.yml
 - filename: zoho-crm-locking-information-s-api-openapi.yml
   format: yaml
   label: Zoho CRM Locking Information S API
@@ -158,12 +128,6 @@ api_specs:
   slug: zoho-crm-services-s-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-services-s-api-openapi.yml
-- filename: zoho-crm-settings-api-openapi.yml
-  format: yaml
-  label: Zoho CRM Settings API
-  slug: zoho-crm-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-settings-api-openapi.yml
 - filename: zoho-crm-timeline-api-openapi.yml
   format: yaml
   label: Zoho CRM Timeline API
@@ -218,6 +182,42 @@ api_specs:
   slug: zoho-crm-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-apis-api-openapi.yml
+- filename: zoho-crm-actions-api-openapi.yml
+  format: yaml
+  label: Zoho CRM Actions API
+  slug: zoho-crm-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-actions-api-openapi.yml
+- filename: zoho-crm-contacts-api-openapi.yml
+  format: yaml
+  label: Zoho CRM Contacts API
+  slug: zoho-crm-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-contacts-api-openapi.yml
+- filename: zoho-crm-deleted-api-openapi.yml
+  format: yaml
+  label: Zoho CRM Deleted API
+  slug: zoho-crm-deleted-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-deleted-api-openapi.yml
+- filename: zoho-crm-emails-api-openapi.yml
+  format: yaml
+  label: Zoho CRM Emails API
+  slug: zoho-crm-emails-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-emails-api-openapi.yml
+- filename: zoho-crm-leads-api-openapi.yml
+  format: yaml
+  label: Zoho CRM Leads API
+  slug: zoho-crm-leads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-leads-api-openapi.yml
+- filename: zoho-crm-settings-api-openapi.yml
+  format: yaml
+  label: Zoho CRM Settings API
+  slug: zoho-crm-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-settings-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

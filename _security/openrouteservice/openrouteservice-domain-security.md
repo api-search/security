@@ -58,21 +58,24 @@ description: ''
 domains:
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: openrouteservice.org
   spf: false
 hosts:
-- cert_expires: Sep 29 19:46:29 2026 GMT
+- cert_expires: Jan 28 20:00:44 2027 GMT
   host: openrouteservice.org
-  hsts: false
+  hsts: true
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  9 19:17:01 2026 GMT
+- cert_expires: Jan  7 19:37:31 2027 GMT
   host: api.openrouteservice.org
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: null
   https: true
-  tls_version: TLSv1.2
+  tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
 layout: security
@@ -86,7 +89,7 @@ slug: openrouteservice-domain-security
 source_filename: openrouteservice-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: openrouteservice.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 19:46:29 2026 GMT\n  hsts: false\n- host: api.openrouteservice.org\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep  9 19:17:01 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: openrouteservice.org\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: openrouteservice.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 20:00:44 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.openrouteservice.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  7 19:37:31 2027 GMT\n  hsts: null\ndomains:\n- domain: openrouteservice.org\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/openrouteservice/security/openrouteservice-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:

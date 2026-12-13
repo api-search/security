@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - M&A
-- InvestmentBank
+- Investment Bank
 - Small Business
 - Advisory
 ---

@@ -29,7 +29,7 @@ tags:
 - Depression
 - Bipolar Disorder
 - Migraine
-- mHealth
+- M Health
 - Wearables
 - Artificial Intelligence
 - Health Tech

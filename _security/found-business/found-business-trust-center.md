@@ -55,5 +55,8 @@ tags:
 - Bookkeeping
 - Tax
 - Self-Employed
+- Banking
+- Payments
+- Small Business
 trust_url: https://found.com/security
 ---

@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Solo
 - Software-as-a-Service
-- ProductClarity
+- Product Clarity
 - Founder Tools
 - Coaching
 ---

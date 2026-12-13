@@ -213,7 +213,7 @@ tags:
 - Instalments
 - Fintech
 - South Africa
-- DebiCheck
+- Debi Check
 - E-Commerce
 - Merchants
 ---

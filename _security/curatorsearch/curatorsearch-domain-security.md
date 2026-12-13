@@ -47,13 +47,13 @@ tags:
 - Agent-Native
 - MCP
 - OpenAPI
-- Llms.txt
+- llms.txt
 - Open Data
 - Job
 - Cultural Heritage
 - Museums
 - curatorial
-- salary-transparency
+- Salary Transparency
 - glam
 - museum jobs
 - Job Board

@@ -33,6 +33,6 @@ tags:
 - Artificial Intelligence
 - Review
 - Markdown
-- Human-in-the-Loop
+- Human-in-the-loop
 - Automation
 ---

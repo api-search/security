@@ -34,6 +34,6 @@ tags:
 - Security
 - Privacy
 - Compliance
-- AppTesting
+- App Testing
 - Low-Code
 ---

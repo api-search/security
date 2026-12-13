@@ -40,7 +40,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Identity
 - Open Source
-- DigitalPublicGood
+- Digital Public Good
 - Government
 - Modular
 ---

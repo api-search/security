@@ -137,6 +137,9 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-04'
+    published: false
   dnssec: true
   domain: whoisfreaks.com
   spf: true
@@ -151,7 +154,7 @@ hosts:
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 28 08:13:48 2026 GMT
+- cert_expires: Feb 25 11:06:29 2027 GMT
   host: whoisfreaks.com
   hsts: false
   https: true
@@ -169,7 +172,7 @@ slug: whoisfreaks-domain-security
 source_filename: whoisfreaks-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.whoisfreaks.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 28 16:06:21 2026 GMT\n  hsts: false\n- host: api.whoisfreaks.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 00:35:34 2027 GMT\n  hsts: null\n- host: whoisfreaks.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 28 08:13:48 2026 GMT\n  hsts: false\ndomains:\n- domain: whoisfreaks.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.whoisfreaks.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 28 16:06:21 2026 GMT\n  hsts: false\n- host: api.whoisfreaks.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 00:35:34 2027 GMT\n  hsts: null\n- host: whoisfreaks.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 11:06:29 2027 GMT\n  hsts: false\ndomains:\n- domain: whoisfreaks.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-04'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/whoisfreaks/security/whoisfreaks-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

@@ -51,6 +51,6 @@ tags:
 - x402
 - USDC
 - Agentic Payments
-- paid-placement
+- Paid Placement
 - Leaderboards
 ---

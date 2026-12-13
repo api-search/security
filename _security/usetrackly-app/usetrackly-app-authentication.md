@@ -52,6 +52,6 @@ summary_line: http · 1 scheme
 tags:
 - Job Search
 - Student Recruiting
-- AI Agent
+- AI Agents
 - Career Page Monitoring
 ---

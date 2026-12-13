@@ -36,7 +36,7 @@ summary_line: 2 schemes
 tags:
 - Company
 - Artificial Intelligence
-- SyntheticAudiences
+- Synthetic Audiences
 - Marketing
 - Data
 ---

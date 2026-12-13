@@ -34,5 +34,5 @@ tags:
 - Sports Betting
 - Gaming
 - Nigeria
-- OnlinePlatform
+- Online Platform
 ---

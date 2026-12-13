@@ -32,10 +32,9 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - AI Crawlers
-- Robots.txt
 - SEO
 - Web Measurement
 - Open Data
-- Llms.txt
+- llms.txt
 - MCP
 ---

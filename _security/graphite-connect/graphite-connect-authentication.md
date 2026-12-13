@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: graphite-connect-openapi-generated.yml
-  format: yaml
-  label: Graphite Connect API
-  slug: graphite-connect-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/graphite-connect/openapi/_ae-authored/graphite-connect-openapi-generated.yml
 - filename: graphite-connect-oauth-api-openapi.yml
   format: yaml
   label: Graphite Connect OAuth API

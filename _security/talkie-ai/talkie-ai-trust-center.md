@@ -39,7 +39,7 @@ tags:
 - Company
 - Artificial Intelligence
 - Healthcare
-- MedicalReceptionist
+- Medical Receptionist
 - HIPAA
 trust_url: https://talkie.ai/security/
 ---

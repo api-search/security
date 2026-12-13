@@ -42,12 +42,6 @@ api_specs:
   slug: dtn-auth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-auth-api-openapi.yml
-- filename: dtn-catalog-api-openapi.yml
-  format: yaml
-  label: DTN Catalog API
-  slug: dtn-catalog-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-catalog-api-openapi.yml
 - filename: dtn-codes-api-openapi.yml
   format: yaml
   label: DTN Codes API
@@ -96,12 +90,6 @@ api_specs:
   slug: dtn-dtn-tropical-cyclone-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-dtn-tropical-cyclone-api-api-openapi.yml
-- filename: dtn-endpoints-api-openapi.yml
-  format: yaml
-  label: DTN Endpoints API
-  slug: dtn-endpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-endpoints-api-openapi.yml
 - filename: dtn-event-geojson-api-openapi.yml
   format: yaml
   label: DTN Event Geojson API
@@ -144,18 +132,6 @@ api_specs:
   slug: dtn-get-eei-forecast-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-get-eei-forecast-api-openapi.yml
-- filename: dtn-health-api-openapi.yml
-  format: yaml
-  label: DTN Health API
-  slug: dtn-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-health-api-openapi.yml
-- filename: dtn-health-check-api-openapi.yml
-  format: yaml
-  label: DTN Health Check API
-  slug: dtn-health-check-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-health-check-api-openapi.yml
 - filename: dtn-history-api-openapi.yml
   format: yaml
   label: DTN History API
@@ -186,12 +162,6 @@ api_specs:
   slug: dtn-image-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-image-api-openapi.yml
-- filename: dtn-information-api-openapi.yml
-  format: yaml
-  label: DTN Information API
-  slug: dtn-information-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-information-api-openapi.yml
 - filename: dtn-jetstreamaxis-api-openapi.yml
   format: yaml
   label: DTN Jet Stream Axis API
@@ -294,12 +264,6 @@ api_specs:
   slug: dtn-order-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-order-api-openapi.yml
-- filename: dtn-orders-api-openapi.yml
-  format: yaml
-  label: DTN Orders API
-  slug: dtn-orders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-orders-api-openapi.yml
 - filename: dtn-outlooks-api-openapi.yml
   format: yaml
   label: DTN Outlooks API
@@ -318,12 +282,6 @@ api_specs:
   slug: dtn-padd-daily-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-padd-daily-api-openapi.yml
-- filename: dtn-parameters-api-openapi.yml
-  format: yaml
-  label: DTN Parameters API
-  slug: dtn-parameters-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dtn/openapi/dtn-parameters-api-openapi.yml
 - filename: dtn-pavement-conditions-api-openapi.yml
   format: yaml
   label: DTN Pavement Conditions API
@@ -588,29 +546,82 @@ api_specs:
   slug: dtn-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dtn/openapi/dtn-apis-api-openapi.yml
+- filename: dtn-catalog-api-openapi.yml
+  format: yaml
+  label: DTN Catalog API
+  slug: dtn-catalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-catalog-api-openapi.yml
+- filename: dtn-endpoints-api-openapi.yml
+  format: yaml
+  label: DTN Endpoints API
+  slug: dtn-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-endpoints-api-openapi.yml
+- filename: dtn-health-api-openapi.yml
+  format: yaml
+  label: DTN Health API
+  slug: dtn-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-health-api-openapi.yml
+- filename: dtn-health-check-api-openapi.yml
+  format: yaml
+  label: DTN Health Check API
+  slug: dtn-health-check-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-health-check-api-openapi.yml
+- filename: dtn-information-api-openapi.yml
+  format: yaml
+  label: DTN Information API
+  slug: dtn-information-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-information-api-openapi.yml
+- filename: dtn-orders-api-openapi.yml
+  format: yaml
+  label: DTN Orders API
+  slug: dtn-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-orders-api-openapi.yml
+- filename: dtn-parameters-api-openapi.yml
+  format: yaml
+  label: DTN Parameters API
+  slug: dtn-parameters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dtn/openapi/dtn-parameters-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: dtn.com
   spf: true
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
+  dnssec: false
+  domain: weather.mg
+  spf: false
 hosts:
-- cert_expires: Oct 18 16:29:55 2026 GMT
+- cert_expires: Feb 14 05:31:26 2027 GMT
   host: www.dtn.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  5 23:59:59 2027 GMT
+- cert_expires: Mar  1 23:59:59 2027 GMT
   host: devportal.dtn.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan 28 23:59:59 2027 GMT
-  host: weather.api.dtn.com
-  hsts: null
+- cert_expires: Apr 23 23:59:59 2027 GMT
+  host: api.weather.mg
+  hsts: false
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -619,14 +630,14 @@ layout: security
 method: probed
 name: DTN Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for DTN, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for DTN, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: DTN
 provider_slug: dtn
 slug: dtn-domain-security
 source_filename: dtn-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.dtn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 18 16:29:55 2026 GMT\n  hsts: false\n- host: devportal.dtn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  5 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: weather.api.dtn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: dtn.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.dtn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 05:31:26 2027 GMT\n  hsts: false\n- host: devportal.dtn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.weather.mg\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 23 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: dtn.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: weather.mg\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/dtn/security/dtn-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

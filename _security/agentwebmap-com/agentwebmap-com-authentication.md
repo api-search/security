@@ -163,7 +163,7 @@ tags:
 - Company
 - Directory
 - Artificial Intelligence
-- Llms.txt
+- llms.txt
 - Tools
 - Open Data
 ---

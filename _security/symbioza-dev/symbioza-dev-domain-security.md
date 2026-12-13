@@ -33,9 +33,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/symbioza-dev/security/symbioza-dev-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:
-- Cloud
-- GPU
-- AI
+- Artificial Intelligence
 - Compute
-- Platform
+- GPU
+- Cloud
+- Agents
 ---

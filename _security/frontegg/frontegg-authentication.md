@@ -74,12 +74,6 @@ api_specs:
   slug: frontegg-applications-settings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/frontegg/openapi/frontegg-applications-settings-api-openapi.yml
-- filename: frontegg-approval-flows-api-openapi.yml
-  format: yaml
-  label: Frontegg Approval Flows API
-  slug: frontegg-approval-flows-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/frontegg/openapi/frontegg-approval-flows-api-openapi.yml
 - filename: frontegg-core-settings-api-openapi.yml
   format: yaml
   label: Frontegg Core Settings API
@@ -368,6 +362,102 @@ api_specs:
   slug: frontegg-users-applications-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/frontegg/openapi/frontegg-users-applications-management-api-openapi.yml
+- filename: frontegg-account-hierarchy-api-openapi.yml
+  format: yaml
+  label: Frontegg Account Hierarchy API
+  slug: frontegg-account-hierarchy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-account-hierarchy-api-openapi.yml
+- filename: frontegg-accounts-settings-api-openapi.yml
+  format: yaml
+  label: Frontegg Accounts Settings API
+  slug: frontegg-accounts-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-accounts-settings-api-openapi.yml
+- filename: frontegg-api-tenant-tokens-api-openapi.yml
+  format: yaml
+  label: Frontegg API (tenant) tokens API
+  slug: frontegg-api-tenant-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-api-tenant-tokens-api-openapi.yml
+- filename: frontegg-env-auth-other-api-openapi.yml
+  format: yaml
+  label: Frontegg Env Auth Other API
+  slug: frontegg-env-auth-other-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-env-auth-other-api-openapi.yml
+- filename: frontegg-m2m-api-openapi.yml
+  format: yaml
+  label: Frontegg M2M API
+  slug: frontegg-m2m-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-m2m-api-openapi.yml
+- filename: frontegg-oidc-configurations-details-api-openapi.yml
+  format: yaml
+  label: Frontegg OIDC Configurations Details API
+  slug: frontegg-oidc-configurations-details-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-oidc-configurations-details-api-openapi.yml
+- filename: frontegg-permission-categories-api-openapi.yml
+  format: yaml
+  label: Frontegg Permission categories API
+  slug: frontegg-permission-categories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-permission-categories-api-openapi.yml
+- filename: frontegg-plans-formerly-bundles-api-openapi.yml
+  format: yaml
+  label: Frontegg Plans (Formerly Bundles) API
+  slug: frontegg-plans-formerly-bundles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-plans-formerly-bundles-api-openapi.yml
+- filename: frontegg-saml-configurations-details-api-openapi.yml
+  format: yaml
+  label: Frontegg SAML Configurations Details API
+  slug: frontegg-saml-configurations-details-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-saml-configurations-details-api-openapi.yml
+- filename: frontegg-scim-setup-api-openapi.yml
+  format: yaml
+  label: Frontegg SCIM Setup API
+  slug: frontegg-scim-setup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-scim-setup-api-openapi.yml
+- filename: frontegg-tenants-accounts-api-openapi.yml
+  format: yaml
+  label: Frontegg Tenants (Accounts) API
+  slug: frontegg-tenants-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-tenants-accounts-api-openapi.yml
+- filename: frontegg-tenants-migration-api-openapi.yml
+  format: yaml
+  label: Frontegg Tenants migration API
+  slug: frontegg-tenants-migration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-tenants-migration-api-openapi.yml
+- filename: frontegg-user-management-multi-app-api-openapi.yml
+  format: yaml
+  label: Frontegg User management (multi-app) API
+  slug: frontegg-user-management-multi-app-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-user-management-multi-app-api-openapi.yml
+- filename: frontegg-user-phone-numbers-api-openapi.yml
+  format: yaml
+  label: Frontegg User Phone Numbers API
+  slug: frontegg-user-phone-numbers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-user-phone-numbers-api-openapi.yml
+- filename: frontegg-user-sources-pools-api-openapi.yml
+  format: yaml
+  label: Frontegg User sources (pools) API
+  slug: frontegg-user-sources-pools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-user-sources-pools-api-openapi.yml
+- filename: frontegg-vendor-only-user-management-api-openapi.yml
+  format: yaml
+  label: Frontegg Vendor-only user management API
+  slug: frontegg-vendor-only-user-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-vendor-only-user-management-api-openapi.yml
 - filename: frontegg-subaccounts-api-openapi.yml
   format: yaml
   label: Frontegg Subaccounts API

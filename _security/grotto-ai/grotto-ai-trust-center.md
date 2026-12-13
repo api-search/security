@@ -30,6 +30,6 @@ tags:
 - Machine Learning
 - Natural Language Processing
 - Image Analysis
-- DataInsights
+- Data Insights
 trust_url: https://trust.grotto.ai/
 ---

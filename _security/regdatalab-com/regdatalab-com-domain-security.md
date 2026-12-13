@@ -49,6 +49,6 @@ tags:
 - Data
 - Healthcare
 - FDA
-- AI
-- Chatbot
+- Artificial Intelligence
+- Chatbots
 ---

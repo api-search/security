@@ -38,10 +38,10 @@ tags:
 - Biopharmaceutical
 - Pharmaceuticals
 - Chronic Pain
-- non-opioid-analgesics
+- Non Opioid Analgesics
 - Immunology
-- inflammation
+- Inflammation
 - Clinical Trials
 - Life Sciences
-- content-api
+- Content API
 ---

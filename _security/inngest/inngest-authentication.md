@@ -110,7 +110,7 @@ source_yaml_url: https://artifacts.apis.io/inngest/authentication/inngest-authen
 summary_line: http · 1 scheme
 tags:
 - AI Agents
-- AgentKit
+- Agent Kit
 - Background Jobs
 - Connect
 - Cron Jobs

@@ -66,18 +66,33 @@ api_specs:
   slug: unicum-gg-players-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/unicum-gg/openapi/unicum-gg-players-api-openapi.yml
+- filename: unicum-gg-calendar-api-openapi.yml
+  format: yaml
+  label: unicum.gg Calendar API
+  slug: unicum-gg-calendar-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unicum-gg/openapi/unicum-gg-calendar-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    agents: []
+    checked: '2026-12-04'
+    index:
+    - alpn:
+      - h2
+      - http/1.1
+      target: '@'
+    published: true
   dnssec: true
   domain: unicum.gg
   spf: true
 hosts:
-- cert_expires: Dec 23 16:16:35 2026 GMT
+- cert_expires: Feb 20 17:12:52 2027 GMT
   host: unicum.gg
-  hsts: null
+  hsts: false
   https: true
   tls_version: TLSv1.3
 hosts_probed: 1
@@ -93,7 +108,7 @@ slug: unicum-gg-domain-security
 source_filename: unicum-gg-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-15'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: unicum.gg\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 23 16:16:35 2026 GMT\n  hsts: null\ndomains:\n- domain: unicum.gg\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: unicum.gg\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 17:12:52 2027 GMT\n  hsts: false\ndomains:\n- domain: unicum.gg\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-04'\n    published: true\n    index:\n    - target: '@'\n      alpn:\n      - h2\n      - http/1.1\n    agents: []\n"
 source_yaml_url: https://artifacts.apis.io/unicum-gg/security/unicum-gg-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
@@ -101,4 +116,5 @@ tags:
 - Stats
 - World of Tanks
 - Leaderboards
+- MCP
 ---

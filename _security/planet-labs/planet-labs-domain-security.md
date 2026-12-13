@@ -83,8 +83,8 @@ tags:
 - Earth Observation
 - Satellite Imagery
 - Geospatial
-- PlanetScope
-- SkySat
+- Planet Scope
+- Sky Sat
 - Pelican
 - Tasking
 - Basemaps

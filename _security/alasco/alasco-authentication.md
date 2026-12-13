@@ -39,18 +39,6 @@ api_specs:
   slug: alasco-cash-outflow-cost-element-view-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alasco/openapi/alasco-cash-outflow-cost-element-view-api-openapi.yml
-- filename: alasco-change-order-api-openapi.yml
-  format: yaml
-  label: Alasco Change Order API
-  slug: alasco-change-order-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-change-order-api-openapi.yml
-- filename: alasco-change-order-document-api-openapi.yml
-  format: yaml
-  label: Alasco Change Order Document API
-  slug: alasco-change-order-document-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-change-order-document-api-openapi.yml
 - filename: alasco-consumption-intervals-api-openapi.yml
   format: yaml
   label: Alasco Consumption Intervals API
@@ -63,18 +51,6 @@ api_specs:
   slug: alasco-contact-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alasco/openapi/alasco-contact-api-openapi.yml
-- filename: alasco-contract-api-openapi.yml
-  format: yaml
-  label: Alasco Contract API
-  slug: alasco-contract-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-contract-api-openapi.yml
-- filename: alasco-contract-document-api-openapi.yml
-  format: yaml
-  label: Alasco Contract Document API
-  slug: alasco-contract-document-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-contract-document-api-openapi.yml
 - filename: alasco-contract-financials-api-openapi.yml
   format: yaml
   label: Alasco Contract Financials API
@@ -93,18 +69,6 @@ api_specs:
   slug: alasco-contract-unit-financials-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alasco/openapi/alasco-contract-unit-financials-api-openapi.yml
-- filename: alasco-contracting-entity-api-openapi.yml
-  format: yaml
-  label: Alasco Contracting Entity API
-  slug: alasco-contracting-entity-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-contracting-entity-api-openapi.yml
-- filename: alasco-contractor-api-openapi.yml
-  format: yaml
-  label: Alasco Contractor API
-  slug: alasco-contractor-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-contractor-api-openapi.yml
 - filename: alasco-cost-element-api-openapi.yml
   format: yaml
   label: Alasco Cost Element API
@@ -135,12 +99,6 @@ api_specs:
   slug: alasco-cost-element-tree-template-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alasco/openapi/alasco-cost-element-tree-template-api-openapi.yml
-- filename: alasco-custom-field-api-openapi.yml
-  format: yaml
-  label: Alasco Custom Field API
-  slug: alasco-custom-field-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-custom-field-api-openapi.yml
 - filename: alasco-custom-field-definition-api-openapi.yml
   format: yaml
   label: Alasco Custom Field Definition API
@@ -153,24 +111,6 @@ api_specs:
   slug: alasco-documents-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alasco/openapi/alasco-documents-api-openapi.yml
-- filename: alasco-invoice-api-openapi.yml
-  format: yaml
-  label: Alasco Invoice API
-  slug: alasco-invoice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-invoice-api-openapi.yml
-- filename: alasco-invoice-document-api-openapi.yml
-  format: yaml
-  label: Alasco Invoice Document API
-  slug: alasco-invoice-document-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-invoice-document-api-openapi.yml
-- filename: alasco-invoice-tag-api-openapi.yml
-  format: yaml
-  label: Alasco Invoice Tag API
-  slug: alasco-invoice-tag-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-invoice-tag-api-openapi.yml
 - filename: alasco-measure-api-openapi.yml
   format: yaml
   label: Alasco Measure API
@@ -243,6 +183,66 @@ api_specs:
   slug: alasco-utility-meters-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alasco/openapi/alasco-utility-meters-api-openapi.yml
+- filename: alasco-change-order-api-openapi.yml
+  format: yaml
+  label: Alasco Change Order API
+  slug: alasco-change-order-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-change-order-api-openapi.yml
+- filename: alasco-change-order-document-api-openapi.yml
+  format: yaml
+  label: Alasco Change Order Document API
+  slug: alasco-change-order-document-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-change-order-document-api-openapi.yml
+- filename: alasco-contract-api-openapi.yml
+  format: yaml
+  label: Alasco Contract API
+  slug: alasco-contract-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-contract-api-openapi.yml
+- filename: alasco-contract-document-api-openapi.yml
+  format: yaml
+  label: Alasco Contract Document API
+  slug: alasco-contract-document-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-contract-document-api-openapi.yml
+- filename: alasco-contracting-entity-api-openapi.yml
+  format: yaml
+  label: Alasco Contracting Entity API
+  slug: alasco-contracting-entity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-contracting-entity-api-openapi.yml
+- filename: alasco-contractor-api-openapi.yml
+  format: yaml
+  label: Alasco Contractor API
+  slug: alasco-contractor-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-contractor-api-openapi.yml
+- filename: alasco-custom-field-api-openapi.yml
+  format: yaml
+  label: Alasco Custom Field API
+  slug: alasco-custom-field-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-custom-field-api-openapi.yml
+- filename: alasco-invoice-api-openapi.yml
+  format: yaml
+  label: Alasco Invoice API
+  slug: alasco-invoice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-invoice-api-openapi.yml
+- filename: alasco-invoice-document-api-openapi.yml
+  format: yaml
+  label: Alasco Invoice Document API
+  slug: alasco-invoice-document-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-invoice-document-api-openapi.yml
+- filename: alasco-invoice-tag-api-openapi.yml
+  format: yaml
+  label: Alasco Invoice Tag API
+  slug: alasco-invoice-tag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-invoice-tag-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

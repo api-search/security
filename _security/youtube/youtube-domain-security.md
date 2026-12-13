@@ -108,12 +108,6 @@ api_specs:
   slug: youtube-media-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/youtube/openapi/youtube-media-api-openapi.yml
-- filename: youtube-members-api-openapi.yml
-  format: yaml
-  label: YouTube Members API
-  slug: youtube-members-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/youtube/openapi/youtube-members-api-openapi.yml
 - filename: youtube-membershipslevels-api-openapi.yml
   format: yaml
   label: YouTube Memberships Levels API
@@ -168,12 +162,6 @@ api_specs:
   slug: youtube-thirdpartylinks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/youtube/openapi/youtube-thirdpartylinks-api-openapi.yml
-- filename: youtube-thumbnails-api-openapi.yml
-  format: yaml
-  label: YouTube Thumbnails API
-  slug: youtube-thumbnails-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/youtube/openapi/youtube-thumbnails-api-openapi.yml
 - filename: youtube-videoabusereportreasons-api-openapi.yml
   format: yaml
   label: YouTube Video Abuse Report Reasons API
@@ -198,12 +186,6 @@ api_specs:
   slug: youtube-videotrainability-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/youtube/openapi/youtube-videotrainability-api-openapi.yml
-- filename: youtube-watermarks-api-openapi.yml
-  format: yaml
-  label: YouTube Watermarks API
-  slug: youtube-watermarks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/youtube/openapi/youtube-watermarks-api-openapi.yml
 - filename: youtube-youtube-api-openapi.yml
   format: yaml
   label: YouTube YouTube API

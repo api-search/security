@@ -33,6 +33,6 @@ tags:
 - Artificial Intelligence
 - Legal Tech
 - Brazil
-- JudicialData
+- Judicial Data
 - OpenAI
 ---

@@ -51,13 +51,13 @@ source_yaml: "generated: '2026-08-01'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/fundguard/security/fundguard-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- investment-accounting
+- Investment Accounting
 - Fund Accounting
 - ibor
-- abor
+- Abor
 - NAV
 - Asset Management
-- portfolio-accounting
+- Portfolio Accounting
 - Private Markets
 - Financial Services
 - Fintech

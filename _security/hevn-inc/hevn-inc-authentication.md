@@ -213,27 +213,33 @@ api_specs:
   slug: hevn-inc-virtual-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hevn-inc/openapi/hevn-inc-virtual-accounts-api-openapi.yml
+- filename: hevn-inc-client-accounts-api-openapi.yml
+  format: yaml
+  label: HEVN Inc client accounts API
+  slug: hevn-inc-client-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hevn-inc/openapi/hevn-inc-client-accounts-api-openapi.yml
 - filename: hevn-inc-2-fa-api-openapi.yml
   format: yaml
-  label: Hevn 2 FA API
+  label: HEVN Inc 2 FA API
   slug: hevn-inc-2-fa-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hevn-inc/openapi/hevn-inc-2-fa-api-openapi.yml
 - filename: hevn-inc-auth-api-openapi.yml
   format: yaml
-  label: Hevn Auth API
+  label: HEVN Inc Auth API
   slug: hevn-inc-auth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hevn-inc/openapi/hevn-inc-auth-api-openapi.yml
 - filename: hevn-inc-documents-api-openapi.yml
   format: yaml
-  label: Hevn Documents API
+  label: HEVN Inc Documents API
   slug: hevn-inc-documents-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hevn-inc/openapi/hevn-inc-documents-api-openapi.yml
 - filename: hevn-inc-transactions-api-openapi.yml
   format: yaml
-  label: Hevn Transactions API
+  label: HEVN Inc Transactions API
   slug: hevn-inc-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hevn-inc/openapi/hevn-inc-transactions-api-openapi.yml
@@ -245,11 +251,11 @@ kind: authentication
 layout: security
 mechanism_count: 2
 method: derived
-name: Hevn Authentication
+name: HEVN Inc Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Hevn secures its APIs with apiKey and http across 2 declared security schemes, as derived from its OpenAPI definitions.
-provider_name: Hevn
+overview: HEVN Inc secures its APIs with apiKey and http across 2 declared security schemes, as derived from its OpenAPI definitions.
+provider_name: HEVN Inc
 provider_slug: hevn-inc
 scheme_count: 2
 schemes:

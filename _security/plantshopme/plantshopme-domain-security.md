@@ -39,5 +39,5 @@ tags:
 - Home & Garden
 - United Arab Emirates
 - Middle East
-- Llms.txt
+- llms.txt
 ---

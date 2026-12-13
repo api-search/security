@@ -34,7 +34,7 @@ tags:
 - Company
 - AI Agents
 - Agent Orchestration
-- Human-in-the-Loop
+- Human-in-the-loop
 - Approvals
 - Audit Logs
 - Permissions

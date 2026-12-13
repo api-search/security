@@ -440,6 +440,12 @@ api_specs:
   slug: flipdish-whitelabelcontactformtype-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/flipdish/openapi/flipdish-whitelabelcontactformtype-api-openapi.yml
+- filename: flipdish-weborderpage-api-openapi.yml
+  format: yaml
+  label: Flipdish Web Order Page API
+  slug: flipdish-weborderpage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flipdish/openapi/flipdish-weborderpage-api-openapi.yml
 - filename: flipdish-app-store-api-openapi.yml
   format: yaml
   label: Flipdish App Store API

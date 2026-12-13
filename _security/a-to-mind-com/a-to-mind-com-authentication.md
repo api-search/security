@@ -1,6 +1,31 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: a-to-mind-com-discovery-api-openapi.yml
+  format: yaml
+  label: A-to-Mind Discovery API
+  slug: a-to-mind-com-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/a-to-mind-com/openapi/a-to-mind-com-discovery-api-openapi.yml
+- filename: a-to-mind-com-mcp-api-openapi.yml
+  format: yaml
+  label: A-to-Mind MCP API
+  slug: a-to-mind-com-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/a-to-mind-com/openapi/a-to-mind-com-mcp-api-openapi.yml
+- filename: a-to-mind-com-review-api-openapi.yml
+  format: yaml
+  label: A-to-Mind Review API
+  slug: a-to-mind-com-review-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/a-to-mind-com/openapi/a-to-mind-com-review-api-openapi.yml
+- filename: a-to-mind-com-sports-api-openapi.yml
+  format: yaml
+  label: A-to-Mind Sports API
+  slug: a-to-mind-com-sports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/a-to-mind-com/openapi/a-to-mind-com-sports-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication

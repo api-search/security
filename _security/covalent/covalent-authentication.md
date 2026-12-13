@@ -278,6 +278,18 @@ api_specs:
   slug: covalent-graph-ql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/covalent/openapi/covalent-graph-ql-api-openapi.yml
+- filename: covalent-balances-api-openapi.yml
+  format: yaml
+  label: Covalent Balances API
+  slug: covalent-balances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/covalent/openapi/covalent-balances-api-openapi.yml
+- filename: covalent-security-api-openapi.yml
+  format: yaml
+  label: Covalent Security API
+  slug: covalent-security-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/covalent/openapi/covalent-security-api-openapi.yml
 auth_types:
 - http
 description: ''
@@ -319,7 +331,7 @@ tags:
 - DeFi
 - NFT
 - Hyperliquid
-- GoldRush
+- Gold Rush
 - AI Agents
 - Real-Time
 - Ethereum

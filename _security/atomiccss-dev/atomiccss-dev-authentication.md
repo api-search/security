@@ -30,7 +30,7 @@ source_yaml_url: https://artifacts.apis.io/atomiccss-dev/authentication/atomiccs
 summary_line: 0 schemes
 tags:
 - CSS
-- utility-first
+- Utility First
 - Framework
 - atomic
 - Open Source

@@ -33,6 +33,6 @@ tags:
 - Company
 - Swedish
 - Public Sector
-- MunicipalTech
+- Municipal Tech
 - Water Management
 ---

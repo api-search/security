@@ -1,6 +1,13 @@
 ---
 anonymous_access: true
 api_key_in: []
+api_specs:
+- filename: fandom-openapi-generated.yml
+  format: yaml
+  label: Fandom API
+  slug: fandom-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fandom/openapi/_ae-authored/fandom-openapi-generated.yml
 auth_types:
 - session
 - oauth2
@@ -51,7 +58,7 @@ tags:
 - Company
 - Consumer
 - Wiki
-- MediaWiki
+- Media Wiki
 - Media
 - Entertainment
 - Community

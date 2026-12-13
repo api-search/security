@@ -216,6 +216,36 @@ api_specs:
   slug: modern-treasury-validation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/modern-treasury/openapi/modern-treasury-validation-api-openapi.yml
+- filename: modern-treasury-case-api-openapi.yml
+  format: yaml
+  label: Modern Treasury Case API
+  slug: modern-treasury-case-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/modern-treasury/openapi/modern-treasury-case-api-openapi.yml
+- filename: modern-treasury-embeddableflow-api-openapi.yml
+  format: yaml
+  label: Modern Treasury Embeddable Flow API
+  slug: modern-treasury-embeddableflow-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/modern-treasury/openapi/modern-treasury-embeddableflow-api-openapi.yml
+- filename: modern-treasury-identification-api-openapi.yml
+  format: yaml
+  label: Modern Treasury Identification API
+  slug: modern-treasury-identification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/modern-treasury/openapi/modern-treasury-identification-api-openapi.yml
+- filename: modern-treasury-legalentityassociation-api-openapi.yml
+  format: yaml
+  label: Modern Treasury Legal Entity Association API
+  slug: modern-treasury-legalentityassociation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/modern-treasury/openapi/modern-treasury-legalentityassociation-api-openapi.yml
+- filename: modern-treasury-virtualaccountsetting-api-openapi.yml
+  format: yaml
+  label: Modern Treasury Virtual Account Setting API
+  slug: modern-treasury-virtualaccountsetting-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/modern-treasury/openapi/modern-treasury-virtualaccountsetting-api-openapi.yml
 - filename: modern-treasury-invoice-line-item-api-openapi.yml
   format: yaml
   label: Modern Treasury Invoice Line Item API
@@ -269,22 +299,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: moderntreasury.com
   spf: true
 hosts:
-- cert_expires: Sep 28 14:57:23 2026 GMT
+- cert_expires: Feb  1 00:40:29 2027 GMT
   host: www.moderntreasury.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  3 08:24:36 2026 GMT
+- cert_expires: Jan 29 14:15:53 2027 GMT
   host: docs.moderntreasury.com
-  hsts: null
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 27 23:59:59 2026 GMT
+- cert_expires: May 14 23:59:59 2027 GMT
   host: app.moderntreasury.com
   hsts: null
   https: true
@@ -295,14 +329,14 @@ layout: security
 method: probed
 name: Modern Treasury Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Modern Treasury, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Modern Treasury, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Modern Treasury
 provider_slug: modern-treasury
 slug: modern-treasury-domain-security
 source_filename: modern-treasury-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.moderntreasury.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 28 14:57:23 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.moderntreasury.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 08:24:36 2026 GMT\n  hsts: null\n- host: app.moderntreasury.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 27 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: moderntreasury.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.moderntreasury.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 00:40:29 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.moderntreasury.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 14:15:53 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: app.moderntreasury.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 14 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: moderntreasury.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/modern-treasury/security/modern-treasury-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

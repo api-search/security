@@ -135,6 +135,60 @@ api_specs:
   slug: just-eat-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/just-eat/openapi/just-eat-search-api-openapi.yml
+- filename: just-eat-jet-connect-api-openapi.yml
+  format: yaml
+  label: Just Eat Jet Connect API
+  slug: just-eat-jet-connect-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/just-eat/openapi/just-eat-jet-connect-api-openapi.yml
+- filename: just-eat-jet-connect-for-dispatch-orders-api-openapi.yml
+  format: yaml
+  label: Just Eat JET Connect for Dispatch Orders API
+  slug: just-eat-jet-connect-for-dispatch-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/just-eat/openapi/just-eat-jet-connect-for-dispatch-orders-api-openapi.yml
+- filename: just-eat-jet-connect-for-manage-order-status-api-openapi.yml
+  format: yaml
+  label: Just Eat JET Connect for Manage Order Status API
+  slug: just-eat-jet-connect-for-manage-order-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/just-eat/openapi/just-eat-jet-connect-for-manage-order-status-api-openapi.yml
+- filename: just-eat-jet-connect-for-manage-partner-availability-api-openapi.yml
+  format: yaml
+  label: Just Eat JET Connect for Manage Partner Availability API
+  slug: just-eat-jet-connect-for-manage-partner-availability-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/just-eat/openapi/just-eat-jet-connect-for-manage-partner-availability-api-openapi.yml
+- filename: just-eat-jet-connect-for-manage-product-catalogue-api-openapi.yml
+  format: yaml
+  label: Just Eat JET Connect for Manage Product Catalogue API
+  slug: just-eat-jet-connect-for-manage-product-catalogue-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/just-eat/openapi/just-eat-jet-connect-for-manage-product-catalogue-api-openapi.yml
+- filename: just-eat-jet-connect-for-process-partner-onboarding-api-openapi.yml
+  format: yaml
+  label: Just Eat JET Connect for Process Partner Onboarding API
+  slug: just-eat-jet-connect-for-process-partner-onboarding-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/just-eat/openapi/just-eat-jet-connect-for-process-partner-onboarding-api-openapi.yml
+- filename: just-eat-logistic-management-api-openapi.yml
+  format: yaml
+  label: Just Eat Logistic Management API
+  slug: just-eat-logistic-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/just-eat/openapi/just-eat-logistic-management-api-openapi.yml
+- filename: just-eat-manage-order-journey-api-openapi.yml
+  format: yaml
+  label: Just Eat Manage Order Journey API
+  slug: just-eat-manage-order-journey-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/just-eat/openapi/just-eat-manage-order-journey-api-openapi.yml
+- filename: just-eat-operate-platform-api-openapi.yml
+  format: yaml
+  label: Just Eat Operate Platform API
+  slug: just-eat-operate-platform-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/just-eat/openapi/just-eat-operate-platform-api-openapi.yml
 - filename: just-eat-delivery-fee-api-openapi.yml
   format: yaml
   label: Just Eat Delivery fee API

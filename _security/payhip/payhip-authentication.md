@@ -17,7 +17,7 @@ api_specs:
   url: https://artifacts.apis.io/payhip/openapi/payhip-license-keys-api-openapi.yml
 - filename: payhip-payhip-api-api-openapi.yml
   format: yaml
-  label: Payhip API
+  label: Payhip Payhip API
   slug: payhip-payhip-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/payhip/openapi/payhip-payhip-api-api-openapi.yml

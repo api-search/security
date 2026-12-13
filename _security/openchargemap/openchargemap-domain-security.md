@@ -24,6 +24,60 @@ api_specs:
   slug: openchargemap-profile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-profile-api-openapi.yml
+- filename: openchargemap-cdrs-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Cdrs Controller API
+  slug: openchargemap-cdrs-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-cdrs-controller-api-openapi.yml
+- filename: openchargemap-charging-profiles-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Charging Profiles Controller API
+  slug: openchargemap-charging-profiles-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-charging-profiles-controller-api-openapi.yml
+- filename: openchargemap-commands-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Commands Controller API
+  slug: openchargemap-commands-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-commands-controller-api-openapi.yml
+- filename: openchargemap-credentials-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Credentials Controller API
+  slug: openchargemap-credentials-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-credentials-controller-api-openapi.yml
+- filename: openchargemap-locations-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Locations Controller API
+  slug: openchargemap-locations-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-locations-controller-api-openapi.yml
+- filename: openchargemap-sessions-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Sessions Controller API
+  slug: openchargemap-sessions-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-sessions-controller-api-openapi.yml
+- filename: openchargemap-tariffs-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Tariffs Controller API
+  slug: openchargemap-tariffs-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-tariffs-controller-api-openapi.yml
+- filename: openchargemap-tokens-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Tokens Controller API
+  slug: openchargemap-tokens-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-tokens-controller-api-openapi.yml
+- filename: openchargemap-versions-controller-api-openapi.yml
+  format: yaml
+  label: Open Charge Map Versions Controller API
+  slug: openchargemap-versions-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openchargemap/openapi/openchargemap-versions-controller-api-openapi.yml
 - filename: openchargemap-open-api-api-openapi.yml
   format: yaml
   label: Open Charge Map Open API
@@ -41,21 +95,27 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: openchargemap.org
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: openchargemap.io
   spf: false
 hosts:
-- cert_expires: Jul 15 20:07:13 2026 GMT
+- cert_expires: Dec 15 01:19:20 2026 GMT
   host: openchargemap.org
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 19 17:01:01 2026 GMT
+- cert_expires: Feb 13 01:02:51 2027 GMT
   host: api.openchargemap.io
   hsts: null
   https: true
@@ -73,7 +133,7 @@ slug: openchargemap-domain-security
 source_filename: openchargemap-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: openchargemap.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jul 15 20:07:13 2026 GMT\n  hsts: false\n- host: api.openchargemap.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 19 17:01:01 2026 GMT\n  hsts: null\ndomains:\n- domain: openchargemap.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: openchargemap.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: openchargemap.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 15 01:19:20 2026 GMT\n  hsts: false\n- host: api.openchargemap.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 01:02:51 2027 GMT\n  hsts: null\ndomains:\n- domain: openchargemap.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n- domain: openchargemap.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/openchargemap/security/openchargemap-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

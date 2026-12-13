@@ -32,7 +32,7 @@ tags:
 - Company
 - Booking
 - Hospitality
-- SelfCheckIn
+- Self Check in
 - Software-as-a-Service
-- DirectBookings
+- Direct Bookings
 ---

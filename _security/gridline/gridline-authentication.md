@@ -104,6 +104,6 @@ tags:
 - E-signing
 - Fraud Prevention
 - VideoKYC
-- DigitalOnboarding
+- Digital Onboarding
 - Fintech
 ---

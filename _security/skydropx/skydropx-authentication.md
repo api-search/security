@@ -56,6 +56,78 @@ api_specs:
   slug: skydropx-tracking-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/skydropx/openapi/skydropx-tracking-api-openapi.yml
+- filename: skydropx-cotizaciones-api-openapi.yml
+  format: yaml
+  label: Skydropx Cotizaciones API
+  slug: skydropx-cotizaciones-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/skydropx/openapi/skydropx-cotizaciones-api-openapi.yml
+- filename: skydropx-direcciones-api-openapi.yml
+  format: yaml
+  label: Skydropx Direcciones API
+  slug: skydropx-direcciones-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/skydropx/openapi/skydropx-direcciones-api-openapi.yml
+- filename: skydropx-envios-api-openapi.yml
+  format: yaml
+  label: Skydropx Envíos API
+  slug: skydropx-envios-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/skydropx/openapi/skydropx-envios-api-openapi.yml
+- filename: skydropx-envios-externos-api-openapi.yml
+  format: yaml
+  label: Skydropx Envíos Externos API
+  slug: skydropx-envios-externos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/skydropx/openapi/skydropx-envios-externos-api-openapi.yml
+- filename: skydropx-finanzas-api-openapi.yml
+  format: yaml
+  label: Skydropx Finanzas API
+  slug: skydropx-finanzas-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/skydropx/openapi/skydropx-finanzas-api-openapi.yml
+- filename: skydropx-movimientos-api-openapi.yml
+  format: yaml
+  label: Skydropx Movimientos API
+  slug: skydropx-movimientos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/skydropx/openapi/skydropx-movimientos-api-openapi.yml
+- filename: skydropx-oauth-api-openapi.yml
+  format: yaml
+  label: Skydropx OAuth API
+  slug: skydropx-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/skydropx/openapi/skydropx-oauth-api-openapi.yml
+- filename: skydropx-opciones-de-impresion-api-openapi.yml
+  format: yaml
+  label: Skydropx Opciones de impresión API
+  slug: skydropx-opciones-de-impresion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/skydropx/openapi/skydropx-opciones-de-impresion-api-openapi.yml
+- filename: skydropx-ordenes-api-openapi.yml
+  format: yaml
+  label: Skydropx Ordenes API
+  slug: skydropx-ordenes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/skydropx/openapi/skydropx-ordenes-api-openapi.yml
+- filename: skydropx-productos-api-openapi.yml
+  format: yaml
+  label: Skydropx Productos API
+  slug: skydropx-productos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/skydropx/openapi/skydropx-productos-api-openapi.yml
+- filename: skydropx-puntos-de-oficina-api-openapi.yml
+  format: yaml
+  label: Skydropx Puntos de oficina API
+  slug: skydropx-puntos-de-oficina-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/skydropx/openapi/skydropx-puntos-de-oficina-api-openapi.yml
+- filename: skydropx-recolecciones-api-openapi.yml
+  format: yaml
+  label: Skydropx Recolecciones API
+  slug: skydropx-recolecciones-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/skydropx/openapi/skydropx-recolecciones-api-openapi.yml
 auth_types:
 - oauth2
 - apiKey

@@ -93,6 +93,42 @@ api_specs:
   slug: microsoft-azure-event-hubs-private-endpoint-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-event-hubs/openapi/microsoft-azure-event-hubs-private-endpoint-connections-api-openapi.yml
+- filename: microsoft-azure-event-hubs-authorization-rules-api-openapi.yml
+  format: yaml
+  label: Azure Event Hubs Authorization Rules API
+  slug: microsoft-azure-event-hubs-authorization-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-event-hubs/openapi/microsoft-azure-event-hubs-authorization-rules-api-openapi.yml
+- filename: microsoft-azure-event-hubs-disaster-recovery-configs-api-openapi.yml
+  format: yaml
+  label: Azure Event Hubs Disaster Recovery Configs API
+  slug: microsoft-azure-event-hubs-disaster-recovery-configs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-event-hubs/openapi/microsoft-azure-event-hubs-disaster-recovery-configs-api-openapi.yml
+- filename: microsoft-azure-event-hubs-event-hubs-api-openapi.yml
+  format: yaml
+  label: Azure Event Hubs Event Hubs API
+  slug: microsoft-azure-event-hubs-event-hubs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-event-hubs/openapi/microsoft-azure-event-hubs-event-hubs-api-openapi.yml
+- filename: microsoft-azure-event-hubs-events-api-openapi.yml
+  format: yaml
+  label: Azure Event Hubs Events API
+  slug: microsoft-azure-event-hubs-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-event-hubs/openapi/microsoft-azure-event-hubs-events-api-openapi.yml
+- filename: microsoft-azure-event-hubs-namespaces-api-openapi.yml
+  format: yaml
+  label: Azure Event Hubs Namespaces API
+  slug: microsoft-azure-event-hubs-namespaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-event-hubs/openapi/microsoft-azure-event-hubs-namespaces-api-openapi.yml
+- filename: microsoft-azure-event-hubs-schema-registry-api-openapi.yml
+  format: yaml
+  label: Azure Event Hubs Schema Registry API
+  slug: microsoft-azure-event-hubs-schema-registry-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-event-hubs/openapi/microsoft-azure-event-hubs-schema-registry-api-openapi.yml
 auth_types:
 - apiKey
 - http

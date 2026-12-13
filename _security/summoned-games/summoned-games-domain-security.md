@@ -36,7 +36,7 @@ tags:
 - Company
 - Gaming
 - Browser
-- AI
+- Artificial Intelligence
 - Free
 - Multiplayer
 ---

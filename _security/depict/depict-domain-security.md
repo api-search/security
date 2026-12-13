@@ -24,12 +24,6 @@ api_specs:
   slug: depict-brand-features-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/depict/openapi/depict-brand-features-api-openapi.yml
-- filename: depict-collections-api-openapi.yml
-  format: yaml
-  label: Depict Collections API
-  slug: depict-collections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/depict/openapi/depict-collections-api-openapi.yml
 - filename: depict-dashboard-api-openapi.yml
   format: yaml
   label: Depict Dashboard API
@@ -120,12 +114,6 @@ api_specs:
   slug: depict-search-metrics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/depict/openapi/depict-search-metrics-api-openapi.yml
-- filename: depict-settings-api-openapi.yml
-  format: yaml
-  label: Depict Settings API
-  slug: depict-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/depict/openapi/depict-settings-api-openapi.yml
 - filename: depict-shopify-api-openapi.yml
   format: yaml
   label: Depict Shopify API
@@ -192,28 +180,43 @@ api_specs:
   slug: depict-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/depict/openapi/depict-search-api-openapi.yml
+- filename: depict-collections-api-openapi.yml
+  format: yaml
+  label: Depict Collections API
+  slug: depict-collections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/depict/openapi/depict-collections-api-openapi.yml
+- filename: depict-settings-api-openapi.yml
+  format: yaml
+  label: Depict Settings API
+  slug: depict-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/depict/openapi/depict-settings-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: depict.ai
   spf: true
 hosts:
-- cert_expires: Oct 15 18:51:24 2026 GMT
+- cert_expires: Mar  8 21:06:22 2027 GMT
   host: depict.ai
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 26 14:50:38 2026 GMT
+- cert_expires: Mar  1 02:00:42 2027 GMT
   host: docs.depict.ai
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  3 10:54:38 2026 GMT
+- cert_expires: Feb 27 13:28:58 2027 GMT
   host: api.depict.ai
   hsts: null
   https: true
@@ -231,7 +234,7 @@ slug: depict-domain-security
 source_filename: depict-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: depict.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 15 18:51:24 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.depict.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 26 14:50:38 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.depict.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  3 10:54:38 2026 GMT\n  hsts: null\ndomains:\n- domain: depict.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: depict.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 21:06:22 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.depict.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 02:00:42 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.depict.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 13:28:58 2027 GMT\n  hsts: null\ndomains:\n- domain: depict.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/depict/security/depict-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

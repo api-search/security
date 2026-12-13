@@ -3,12 +3,6 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: crossmint-wallets-api-openapi.yml
-  format: yaml
-  label: Crossmint Wallets API
-  slug: crossmint-wallets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crossmint/openapi/crossmint-wallets-api-openapi.yml
 - filename: crossmint-actions-api-openapi.yml
   format: yaml
   label: Crossmint Actions API
@@ -159,6 +153,12 @@ api_specs:
   slug: crossmint-verifiable-credentials-types-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crossmint/openapi/crossmint-verifiable-credentials-types-api-openapi.yml
+- filename: crossmint-wallets-api-openapi.yml
+  format: yaml
+  label: Crossmint Wallets API
+  slug: crossmint-wallets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crossmint/openapi/crossmint-wallets-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

@@ -6,30 +6,12 @@ api_specs:
   slug: factset-about-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-about-api-openapi.yml
-- filename: factset-account-api-openapi.yml
-  format: yaml
-  label: Factset Account API
-  slug: factset-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-account-api-openapi.yml
-- filename: factset-accounts-api-openapi.yml
-  format: yaml
-  label: Factset Accounts API
-  slug: factset-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-accounts-api-openapi.yml
 - filename: factset-actions-api-openapi.yml
   format: yaml
   label: Factset Actions API
   slug: factset-actions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-actions-api-openapi.yml
-- filename: factset-adaptive-api-openapi.yml
-  format: yaml
-  label: Factset Adaptive API
-  slug: factset-adaptive-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-adaptive-api-openapi.yml
 - filename: factset-agents-api-openapi.yml
   format: yaml
   label: Factset Agents API
@@ -60,12 +42,6 @@ api_specs:
   slug: factset-alternatives-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-alternatives-api-openapi.yml
-- filename: factset-analytics-api-openapi.yml
-  format: yaml
-  label: Factset Analytics API
-  slug: factset-analytics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-analytics-api-openapi.yml
 - filename: factset-annualized-api-openapi.yml
   format: yaml
   label: Factset Annualized API
@@ -108,18 +84,6 @@ api_specs:
   slug: factset-asynch-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-asynch-api-openapi.yml
-- filename: factset-attachment-api-openapi.yml
-  format: yaml
-  label: Factset Attachment API
-  slug: factset-attachment-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-attachment-api-openapi.yml
-- filename: factset-attachments-api-openapi.yml
-  format: yaml
-  label: Factset Attachments API
-  slug: factset-attachments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-attachments-api-openapi.yml
 - filename: factset-attributes-api-openapi.yml
   format: yaml
   label: Factset Attributes API
@@ -180,12 +144,6 @@ api_specs:
   slug: factset-basic-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-basic-api-openapi.yml
-- filename: factset-batch-api-openapi.yml
-  format: yaml
-  label: Factset Batch API
-  slug: factset-batch-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-batch-api-openapi.yml
 - filename: factset-batch-result-api-openapi.yml
   format: yaml
   label: Factset Batch Result API
@@ -198,12 +156,6 @@ api_specs:
   slug: factset-batch-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-batch-status-api-openapi.yml
-- filename: factset-benchmark-api-openapi.yml
-  format: yaml
-  label: Factset Benchmark API
-  slug: factset-benchmark-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-benchmark-api-openapi.yml
 - filename: factset-book-list-api-openapi.yml
   format: yaml
   label: Factset Book List API
@@ -288,36 +240,12 @@ api_specs:
   slug: factset-client-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-client-api-openapi.yml
-- filename: factset-code-api-openapi.yml
-  format: yaml
-  label: Factset Code API
-  slug: factset-code-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-code-api-openapi.yml
-- filename: factset-comments-api-openapi.yml
-  format: yaml
-  label: Factset Comments API
-  slug: factset-comments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-comments-api-openapi.yml
-- filename: factset-company-api-openapi.yml
-  format: yaml
-  label: Factset Company API
-  slug: factset-company-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-company-api-openapi.yml
 - filename: factset-compliance-api-openapi.yml
   format: yaml
   label: Factset Compliance API
   slug: factset-compliance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-compliance-api-openapi.yml
-- filename: factset-composite-api-openapi.yml
-  format: yaml
-  label: Factset Composite API
-  slug: factset-composite-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-composite-api-openapi.yml
 - filename: factset-conditions-api-openapi.yml
   format: yaml
   label: Factset Conditions API
@@ -330,12 +258,6 @@ api_specs:
   slug: factset-configurations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-configurations-api-openapi.yml
-- filename: factset-contact-api-openapi.yml
-  format: yaml
-  label: Factset Contact API
-  slug: factset-contact-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-contact-api-openapi.yml
 - filename: factset-contacts-api-openapi.yml
   format: yaml
   label: Factset Contacts API
@@ -408,24 +330,12 @@ api_specs:
   slug: factset-current-cap-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-current-cap-api-openapi.yml
-- filename: factset-custom-api-openapi.yml
-  format: yaml
-  label: Factset Custom API
-  slug: factset-custom-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-custom-api-openapi.yml
 - filename: factset-custom-upload-list-api-openapi.yml
   format: yaml
   label: Factset Custom Upload List API
   slug: factset-custom-upload-list-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-custom-upload-list-api-openapi.yml
-- filename: factset-data-api-openapi.yml
-  format: yaml
-  label: Factset Data API
-  slug: factset-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-data-api-openapi.yml
 - filename: factset-database-api-openapi.yml
   format: yaml
   label: Factset Database API
@@ -528,12 +438,6 @@ api_specs:
   slug: factset-event-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-event-api-openapi.yml
-- filename: factset-events-api-openapi.yml
-  format: yaml
-  label: Factset Events API
-  slug: factset-events-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-events-api-openapi.yml
 - filename: factset-exchange-api-openapi.yml
   format: yaml
   label: Factset Exchange API
@@ -636,18 +540,6 @@ api_specs:
   slug: factset-figures-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-figures-api-openapi.yml
-- filename: factset-file-api-openapi.yml
-  format: yaml
-  label: Factset File API
-  slug: factset-file-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-file-api-openapi.yml
-- filename: factset-files-api-openapi.yml
-  format: yaml
-  label: Factset Files API
-  slug: factset-files-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-files-api-openapi.yml
 - filename: factset-financial-highlights-api-openapi.yml
   format: yaml
   label: Factset Financial Highlights API
@@ -726,12 +618,6 @@ api_specs:
   slug: factset-group-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-group-api-openapi.yml
-- filename: factset-groups-api-openapi.yml
-  format: yaml
-  label: Factset Groups API
-  slug: factset-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-groups-api-openapi.yml
 - filename: factset-headlines-api-openapi.yml
   format: yaml
   label: Factset Headlines API
@@ -744,12 +630,6 @@ api_specs:
   slug: factset-helper-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-helper-api-openapi.yml
-- filename: factset-history-api-openapi.yml
-  format: yaml
-  label: Factset History API
-  slug: factset-history-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-history-api-openapi.yml
 - filename: factset-holders-api-openapi.yml
   format: yaml
   label: Factset Holders API
@@ -834,12 +714,6 @@ api_specs:
   slug: factset-job-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-job-api-openapi.yml
-- filename: factset-jobs-api-openapi.yml
-  format: yaml
-  label: Factset Jobs API
-  slug: factset-jobs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-jobs-api-openapi.yml
 - filename: factset-key-stats-api-openapi.yml
   format: yaml
   label: Factset Key Stats API
@@ -870,12 +744,6 @@ api_specs:
   slug: factset-list-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-list-api-openapi.yml
-- filename: factset-list-files-api-openapi.yml
-  format: yaml
-  label: Factset List Files API
-  slug: factset-list-files-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-list-files-api-openapi.yml
 - filename: factset-list-schemas-api-openapi.yml
   format: yaml
   label: Factset List Schemas API
@@ -894,12 +762,6 @@ api_specs:
   slug: factset-luxembourg-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-luxembourg-api-openapi.yml
-- filename: factset-managers-api-openapi.yml
-  format: yaml
-  label: Factset Managers API
-  slug: factset-managers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-managers-api-openapi.yml
 - filename: factset-market-api-openapi.yml
   format: yaml
   label: Factset Market API
@@ -1044,12 +906,6 @@ api_specs:
   slug: factset-positions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-positions-api-openapi.yml
-- filename: factset-prices-api-openapi.yml
-  format: yaml
-  label: Factset Prices API
-  slug: factset-prices-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-prices-api-openapi.yml
 - filename: factset-private-api-openapi.yml
   format: yaml
   label: Factset Private API
@@ -1062,12 +918,6 @@ api_specs:
   slug: factset-product-segments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-product-segments-api-openapi.yml
-- filename: factset-products-api-openapi.yml
-  format: yaml
-  label: Factset Products API
-  slug: factset-products-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-products-api-openapi.yml
 - filename: factset-profile-api-openapi.yml
   format: yaml
   label: Factset Profile API
@@ -1092,12 +942,6 @@ api_specs:
   slug: factset-recommendation-list-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-recommendation-list-api-openapi.yml
-- filename: factset-recommendations-api-openapi.yml
-  format: yaml
-  label: Factset Recommendations API
-  slug: factset-recommendations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-recommendations-api-openapi.yml
 - filename: factset-refresh-api-openapi.yml
   format: yaml
   label: Factset Refresh API
@@ -1116,12 +960,6 @@ api_specs:
   slug: factset-relationship-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-relationship-api-openapi.yml
-- filename: factset-relationships-api-openapi.yml
-  format: yaml
-  label: Factset Relationships API
-  slug: factset-relationships-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-relationships-api-openapi.yml
 - filename: factset-reports-api-openapi.yml
   format: yaml
   label: Factset Reports API
@@ -1140,12 +978,6 @@ api_specs:
   slug: factset-result-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-result-api-openapi.yml
-- filename: factset-returns-api-openapi.yml
-  format: yaml
-  label: Factset Returns API
-  slug: factset-returns-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-returns-api-openapi.yml
 - filename: factset-runs-api-openapi.yml
   format: yaml
   label: Factset Runs API
@@ -1200,12 +1032,6 @@ api_specs:
   slug: factset-source-of-capital-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-source-of-capital-api-openapi.yml
-- filename: factset-status-api-openapi.yml
-  format: yaml
-  label: Factset Status API
-  slug: factset-status-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-status-api-openapi.yml
 - filename: factset-stock-api-openapi.yml
   format: yaml
   label: Factset Stock API
@@ -1218,12 +1044,6 @@ api_specs:
   slug: factset-street-account-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-street-account-api-openapi.yml
-- filename: factset-structure-api-openapi.yml
-  format: yaml
-  label: Factset Structure API
-  slug: factset-structure-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-structure-api-openapi.yml
 - filename: factset-subjects-api-openapi.yml
   format: yaml
   label: Factset Subjects API
@@ -1272,18 +1092,6 @@ api_specs:
   slug: factset-template-list-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-template-list-api-openapi.yml
-- filename: factset-themes-api-openapi.yml
-  format: yaml
-  label: Factset Themes API
-  slug: factset-themes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-themes-api-openapi.yml
-- filename: factset-transactions-api-openapi.yml
-  format: yaml
-  label: Factset Transactions API
-  slug: factset-transactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-transactions-api-openapi.yml
 - filename: factset-upload-custom-document-api-openapi.yml
   format: yaml
   label: Factset Upload Custom Document API
@@ -1296,12 +1104,6 @@ api_specs:
   slug: factset-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-user-api-openapi.yml
-- filename: factset-users-api-openapi.yml
-  format: yaml
-  label: Factset Users API
-  slug: factset-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/factset/openapi/factset-users-api-openapi.yml
 - filename: factset-valuation-api-openapi.yml
   format: yaml
   label: Factset Valuation API
@@ -1314,39 +1116,241 @@ api_specs:
   slug: factset-watchlist-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-watchlist-api-openapi.yml
+- filename: factset-account-api-openapi.yml
+  format: yaml
+  label: Factset Account API
+  slug: factset-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-account-api-openapi.yml
+- filename: factset-accounts-api-openapi.yml
+  format: yaml
+  label: Factset Accounts API
+  slug: factset-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-accounts-api-openapi.yml
+- filename: factset-adaptive-api-openapi.yml
+  format: yaml
+  label: Factset Adaptive API
+  slug: factset-adaptive-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-adaptive-api-openapi.yml
+- filename: factset-analytics-api-openapi.yml
+  format: yaml
+  label: Factset Analytics API
+  slug: factset-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-analytics-api-openapi.yml
+- filename: factset-attachment-api-openapi.yml
+  format: yaml
+  label: Factset Attachment API
+  slug: factset-attachment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-attachment-api-openapi.yml
+- filename: factset-attachments-api-openapi.yml
+  format: yaml
+  label: Factset Attachments API
+  slug: factset-attachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-attachments-api-openapi.yml
+- filename: factset-batch-api-openapi.yml
+  format: yaml
+  label: Factset Batch API
+  slug: factset-batch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-batch-api-openapi.yml
+- filename: factset-benchmark-api-openapi.yml
+  format: yaml
+  label: Factset Benchmark API
+  slug: factset-benchmark-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-benchmark-api-openapi.yml
+- filename: factset-code-api-openapi.yml
+  format: yaml
+  label: Factset Code API
+  slug: factset-code-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-code-api-openapi.yml
+- filename: factset-comments-api-openapi.yml
+  format: yaml
+  label: Factset Comments API
+  slug: factset-comments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-comments-api-openapi.yml
+- filename: factset-company-api-openapi.yml
+  format: yaml
+  label: Factset Company API
+  slug: factset-company-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-company-api-openapi.yml
+- filename: factset-composite-api-openapi.yml
+  format: yaml
+  label: Factset Composite API
+  slug: factset-composite-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-composite-api-openapi.yml
+- filename: factset-contact-api-openapi.yml
+  format: yaml
+  label: Factset Contact API
+  slug: factset-contact-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-contact-api-openapi.yml
+- filename: factset-custom-api-openapi.yml
+  format: yaml
+  label: Factset Custom API
+  slug: factset-custom-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-custom-api-openapi.yml
+- filename: factset-data-api-openapi.yml
+  format: yaml
+  label: Factset Data API
+  slug: factset-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-data-api-openapi.yml
+- filename: factset-events-api-openapi.yml
+  format: yaml
+  label: Factset Events API
+  slug: factset-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-events-api-openapi.yml
+- filename: factset-file-api-openapi.yml
+  format: yaml
+  label: Factset File API
+  slug: factset-file-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-file-api-openapi.yml
+- filename: factset-files-api-openapi.yml
+  format: yaml
+  label: Factset Files API
+  slug: factset-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-files-api-openapi.yml
+- filename: factset-groups-api-openapi.yml
+  format: yaml
+  label: Factset Groups API
+  slug: factset-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-groups-api-openapi.yml
+- filename: factset-history-api-openapi.yml
+  format: yaml
+  label: Factset History API
+  slug: factset-history-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-history-api-openapi.yml
+- filename: factset-jobs-api-openapi.yml
+  format: yaml
+  label: Factset Jobs API
+  slug: factset-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-jobs-api-openapi.yml
+- filename: factset-list-files-api-openapi.yml
+  format: yaml
+  label: Factset List Files API
+  slug: factset-list-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-list-files-api-openapi.yml
+- filename: factset-managers-api-openapi.yml
+  format: yaml
+  label: Factset Managers API
+  slug: factset-managers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-managers-api-openapi.yml
+- filename: factset-prices-api-openapi.yml
+  format: yaml
+  label: Factset Prices API
+  slug: factset-prices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-prices-api-openapi.yml
+- filename: factset-products-api-openapi.yml
+  format: yaml
+  label: Factset Products API
+  slug: factset-products-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-products-api-openapi.yml
 - filename: factset-qn-a-api-openapi.yml
   format: yaml
   label: Factset Qn A API
   slug: factset-qn-a-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/factset/openapi/factset-qn-a-api-openapi.yml
+- filename: factset-recommendations-api-openapi.yml
+  format: yaml
+  label: Factset Recommendations API
+  slug: factset-recommendations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-recommendations-api-openapi.yml
+- filename: factset-relationships-api-openapi.yml
+  format: yaml
+  label: Factset Relationships API
+  slug: factset-relationships-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-relationships-api-openapi.yml
+- filename: factset-returns-api-openapi.yml
+  format: yaml
+  label: Factset Returns API
+  slug: factset-returns-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-returns-api-openapi.yml
+- filename: factset-status-api-openapi.yml
+  format: yaml
+  label: Factset Status API
+  slug: factset-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-status-api-openapi.yml
+- filename: factset-structure-api-openapi.yml
+  format: yaml
+  label: Factset Structure API
+  slug: factset-structure-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-structure-api-openapi.yml
+- filename: factset-themes-api-openapi.yml
+  format: yaml
+  label: Factset Themes API
+  slug: factset-themes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-themes-api-openapi.yml
+- filename: factset-transactions-api-openapi.yml
+  format: yaml
+  label: Factset Transactions API
+  slug: factset-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-transactions-api-openapi.yml
+- filename: factset-users-api-openapi.yml
+  format: yaml
+  label: Factset Users API
+  slug: factset-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/factset/openapi/factset-users-api-openapi.yml
 description: ''
 domains:
 - caa:
+  - 0 issue "amazonaws.com"
+  - 0 issue "amazontrust.com"
+  - 0 issue "awstrust.com"
+  - 0 issue "comodoca.com"
+  - 0 issue "digicert.com; cansignhttpexchanges=yes"
   - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
-  - 0 issue "ssl.com"
-  - 0 issuewild "comodoca.com"
-  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
-  - 0 issuewild "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: factset.com
   spf: true
 hosts:
-- cert_expires: Dec 12 23:59:59 2026 GMT
+- cert_expires: Jun 18 23:59:59 2027 GMT
+  host: www.factset.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jun 18 23:59:59 2027 GMT
   host: developer.factset.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  3 23:59:59 2026 GMT
+- cert_expires: Apr  4 23:59:59 2027 GMT
   host: api.factset.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Dec 12 23:59:59 2026 GMT
-  host: api-sandbox.factset.com
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -1356,16 +1360,16 @@ layout: security
 method: probed
 name: Factset Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Factset, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Factset, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Factset
 provider_slug: factset
 slug: factset-domain-security
 source_filename: factset-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.factset.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 12 23:59:59 2026 GMT\n  hsts: false\n- host: api.factset.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 23:59:59 2026 GMT\n  hsts: null\n- host: api-sandbox.factset.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 12 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: factset.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.factset.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 18 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.factset.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 18 23:59:59 2027 GMT\n  hsts: false\n- host: api.factset.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  4 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: factset.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/factset/security/factset-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Finance
 - Financial Data

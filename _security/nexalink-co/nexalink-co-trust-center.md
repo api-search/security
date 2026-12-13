@@ -23,7 +23,7 @@ tags:
 - Business
 - Networking
 - Artificial Intelligence
-- Receipt Scanning
+- Receipt-Scanning
 - CRM
 trust_url: https://nexalink.co/security
 ---

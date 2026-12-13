@@ -38,6 +38,6 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Access Control
 - IoT
-- smart-locks
+- Smart Locks
 - Property Management
 ---

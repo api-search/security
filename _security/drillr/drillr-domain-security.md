@@ -111,7 +111,7 @@ tags:
 - Ownership
 - Corporate Events
 - Analyst Ratings
-- news-signals
+- News Signals
 - MCP
 - Agent-Native
 ---

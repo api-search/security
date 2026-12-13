@@ -186,12 +186,6 @@ api_specs:
   slug: blockdaemon-liquidstaking-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/blockdaemon/openapi/blockdaemon-liquidstaking-api-openapi.yml
-- filename: blockdaemon-management-api-openapi.yml
-  format: yaml
-  label: Blockdaemon Management API
-  slug: blockdaemon-management-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/blockdaemon/openapi/blockdaemon-management-api-openapi.yml
 - filename: blockdaemon-metrics-api-openapi.yml
   format: yaml
   label: Blockdaemon Metrics API

@@ -37,6 +37,6 @@ tags:
 - Company
 - Civic Tech
 - Non-Profit
-- PrivacyFocused
+- Privacy-Focused
 - Open Data
 ---

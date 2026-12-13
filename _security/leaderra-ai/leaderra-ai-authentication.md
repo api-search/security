@@ -1,6 +1,31 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: leaderra-ai-credits-api-openapi.yml
+  format: yaml
+  label: Leaderra Credits API
+  slug: leaderra-ai-credits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/leaderra-ai/openapi/leaderra-ai-credits-api-openapi.yml
+- filename: leaderra-ai-reveal-api-openapi.yml
+  format: yaml
+  label: Leaderra Reveal API
+  slug: leaderra-ai-reveal-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/leaderra-ai/openapi/leaderra-ai-reveal-api-openapi.yml
+- filename: leaderra-ai-search-api-openapi.yml
+  format: yaml
+  label: Leaderra Search API
+  slug: leaderra-ai-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/leaderra-ai/openapi/leaderra-ai-search-api-openapi.yml
+- filename: leaderra-ai-signals-api-openapi.yml
+  format: yaml
+  label: Leaderra Signals API
+  slug: leaderra-ai-signals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/leaderra-ai/openapi/leaderra-ai-signals-api-openapi.yml
 auth_types:
 - http
 description: ''

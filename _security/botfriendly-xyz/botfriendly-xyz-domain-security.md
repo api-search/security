@@ -91,7 +91,7 @@ source_yaml: "generated: '2026-11-02'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/botfriendly-xyz/security/botfriendly-xyz-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:
-- BotFriendly
+- Bot Friendly
 - AI Agents
 - Machine-to-Machine
 - API Directory

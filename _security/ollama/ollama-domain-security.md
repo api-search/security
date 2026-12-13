@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: ollama-systemone-decision-api-openapi.yml
-  format: yaml
-  label: Ollama System One Decision API
-  slug: ollama-systemone-decision-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ollama/openapi/_ae-authored/ollama-systemone-decision-api-openapi.yml
 - filename: ollama-blobs-api-openapi.yml
   format: yaml
   label: Ollama Blobs API
@@ -66,21 +60,102 @@ api_specs:
   slug: ollama-version-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ollama/openapi/ollama-version-api-openapi.yml
+- filename: ollama-decision-models-api-openapi.yml
+  format: yaml
+  label: Ollama Decision Models API
+  slug: ollama-decision-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-decision-models-api-openapi.yml
+- filename: ollama-balance-api-openapi.yml
+  format: yaml
+  label: Ollama Balance API
+  slug: ollama-balance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-balance-api-openapi.yml
+- filename: ollama-copy-api-openapi.yml
+  format: yaml
+  label: Ollama Copy API
+  slug: ollama-copy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-copy-api-openapi.yml
+- filename: ollama-create-api-openapi.yml
+  format: yaml
+  label: Ollama Create API
+  slug: ollama-create-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-create-api-openapi.yml
+- filename: ollama-delete-api-openapi.yml
+  format: yaml
+  label: Ollama Delete API
+  slug: ollama-delete-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-delete-api-openapi.yml
+- filename: ollama-embed-api-openapi.yml
+  format: yaml
+  label: Ollama Embed API
+  slug: ollama-embed-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-embed-api-openapi.yml
+- filename: ollama-ps-api-openapi.yml
+  format: yaml
+  label: Ollama Ps API
+  slug: ollama-ps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-ps-api-openapi.yml
+- filename: ollama-pull-api-openapi.yml
+  format: yaml
+  label: Ollama Pull API
+  slug: ollama-pull-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-pull-api-openapi.yml
+- filename: ollama-push-api-openapi.yml
+  format: yaml
+  label: Ollama Push API
+  slug: ollama-push-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-push-api-openapi.yml
+- filename: ollama-show-api-openapi.yml
+  format: yaml
+  label: Ollama Show API
+  slug: ollama-show-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-show-api-openapi.yml
+- filename: ollama-systemone-api-openapi.yml
+  format: yaml
+  label: Ollama Systemone API
+  slug: ollama-systemone-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-systemone-api-openapi.yml
+- filename: ollama-tags-api-openapi.yml
+  format: yaml
+  label: Ollama Tags API
+  slug: ollama-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-tags-api-openapi.yml
+- filename: ollama-usage-api-openapi.yml
+  format: yaml
+  label: Ollama Usage API
+  slug: ollama-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-usage-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: true
   domain: ollama.com
   spf: true
 hosts:
-- cert_expires: Sep 18 23:37:57 2026 GMT
+- cert_expires: Mar  1 01:09:59 2027 GMT
   host: ollama.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 20 23:58:29 2026 GMT
+- cert_expires: Feb 20 02:49:39 2027 GMT
   host: docs.ollama.com
   hsts: true
   hsts_max_age: 63072000
@@ -99,7 +174,7 @@ slug: ollama-domain-security
 source_filename: ollama-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ollama.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 23:37:57 2026 GMT\n  hsts: false\n- host: docs.ollama.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 20 23:58:29 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: ollama.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ollama.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 01:09:59 2027 GMT\n  hsts: false\n- host: docs.ollama.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 02:49:39 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: ollama.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ollama/security/ollama-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
@@ -107,4 +182,6 @@ tags:
 - Ollama
 - Artificial Intelligence
 - Models
+- AI Models
+- Open Models
 ---

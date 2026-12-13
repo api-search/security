@@ -112,6 +112,12 @@ api_specs:
   slug: coingecko-rwas-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/coingecko/openapi/coingecko-rwas-api-openapi.yml
+- filename: coingecko-x402-api-openapi.yml
+  format: yaml
+  label: CoinGecko X402 API
+  slug: coingecko-x402-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coingecko/openapi/coingecko-x402-api-openapi.yml
 - filename: coingecko-asset-platforms-api-openapi.yml
   format: yaml
   label: CoinGecko Asset Platforms API

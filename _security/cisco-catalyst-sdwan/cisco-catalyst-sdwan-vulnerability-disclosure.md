@@ -120,12 +120,6 @@ api_specs:
   slug: cisco-catalyst-sdwan-configuration-cloud-on-ramp-saas-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-cloud-on-ramp-saas-api-openapi.yml
-- filename: cisco-catalyst-sdwan-configuration-cloudexpress-api-openapi.yml
-  format: yaml
-  label: Cisco Catalyst SD-WAN Configuration - CloudExpress API
-  slug: cisco-catalyst-sdwan-configuration-cloudexpress-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-cloudexpress-api-openapi.yml
 - filename: cisco-catalyst-sdwan-configuration-configuration-group-api-openapi.yml
   format: yaml
   label: Cisco Catalyst SD-WAN Configuration - Configuration Group API
@@ -222,12 +216,6 @@ api_specs:
   slug: cisco-catalyst-sdwan-configuration-feature-profile-sd-routing-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-feature-profile-sd-routing-api-openapi.yml
-- filename: cisco-catalyst-sdwan-configuration-feature-profile-sdwan-api-openapi.yml
-  format: yaml
-  label: Cisco Catalyst SD-WAN Configuration - Feature Profile (SDWAN) API
-  slug: cisco-catalyst-sdwan-configuration-feature-profile-sdwan-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-feature-profile-sdwan-api-openapi.yml
 - filename: cisco-catalyst-sdwan-configuration-fqdn-list-builder-api-openapi.yml
   format: yaml
   label: Cisco Catalyst SD-WAN Configuration - FQDN List Builder API
@@ -240,12 +228,6 @@ api_specs:
   slug: cisco-catalyst-sdwan-configuration-general-template-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-general-template-api-openapi.yml
-- filename: cisco-catalyst-sdwan-configuration-ise-server-api-openapi.yml
-  format: yaml
-  label: Cisco Catalyst SD-WAN Configuration - Ise Server API
-  slug: cisco-catalyst-sdwan-configuration-ise-server-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-ise-server-api-openapi.yml
 - filename: cisco-catalyst-sdwan-configuration-maintenance-window-flag-api-openapi.yml
   format: yaml
   label: Cisco Catalyst SD-WAN Configuration - Maintenance window flag API
@@ -810,12 +792,6 @@ api_specs:
   slug: cisco-catalyst-sdwan-configuration-template-master-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-template-master-api-openapi.yml
-- filename: cisco-catalyst-sdwan-configuration-topology-api-openapi.yml
-  format: yaml
-  label: Cisco Catalyst SD-WAN Configuration - Topology API
-  slug: cisco-catalyst-sdwan-configuration-topology-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-topology-api-openapi.yml
 - filename: cisco-catalyst-sdwan-configuration-vedge-template-policy-api-openapi.yml
   format: yaml
   label: Cisco Catalyst SD-WAN Configuration - vEdge Template Policy API
@@ -2286,6 +2262,30 @@ api_specs:
   slug: cisco-catalyst-sdwan-workflows-controllers-upgrade-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-workflows-controllers-upgrade-api-openapi.yml
+- filename: cisco-catalyst-sdwan-configuration-cloudexpress-api-openapi.yml
+  format: yaml
+  label: Cisco Catalyst SD-WAN Configuration - CloudExpress API
+  slug: cisco-catalyst-sdwan-configuration-cloudexpress-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-cloudexpress-api-openapi.yml
+- filename: cisco-catalyst-sdwan-configuration-feature-profile-sdwan-api-openapi.yml
+  format: yaml
+  label: Cisco Catalyst SD-WAN Configuration - Feature Profile (SDWAN) API
+  slug: cisco-catalyst-sdwan-configuration-feature-profile-sdwan-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-feature-profile-sdwan-api-openapi.yml
+- filename: cisco-catalyst-sdwan-configuration-ise-server-api-openapi.yml
+  format: yaml
+  label: Cisco Catalyst SD-WAN Configuration - Ise Server API
+  slug: cisco-catalyst-sdwan-configuration-ise-server-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-ise-server-api-openapi.yml
+- filename: cisco-catalyst-sdwan-configuration-topology-api-openapi.yml
+  format: yaml
+  label: Cisco Catalyst SD-WAN Configuration - Topology API
+  slug: cisco-catalyst-sdwan-configuration-topology-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cisco-catalyst-sdwan/openapi/cisco-catalyst-sdwan-configuration-topology-api-openapi.yml
 - filename: cisco-catalyst-sdwan-resourcepool-api-openapi.yml
   format: yaml
   label: Cisco Catalyst SD-WAN Resourcepool API

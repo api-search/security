@@ -99,30 +99,12 @@ api_specs:
   slug: att-network-metrics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/att/openapi/att-network-metrics-api-openapi.yml
-- filename: att-number-verification-api-openapi.yml
-  format: yaml
-  label: AT&T Number Verification API
-  slug: att-number-verification-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/att/openapi/att-number-verification-api-openapi.yml
 - filename: att-qod-sessions-api-openapi.yml
   format: yaml
   label: AT&T Quality on Demand API
   slug: att-qod-sessions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/att/openapi/att-qod-sessions-api-openapi.yml
-- filename: att-sim-swap-api-openapi.yml
-  format: yaml
-  label: AT&T SIM Swap API
-  slug: att-sim-swap-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/att/openapi/att-sim-swap-api-openapi.yml
-- filename: att-threat-detection-api-openapi.yml
-  format: yaml
-  label: AT&T Threat Detection API
-  slug: att-threat-detection-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/att/openapi/att-threat-detection-api-openapi.yml
 - filename: att-threat-subscriptions-api-openapi.yml
   format: yaml
   label: AT&T Threat Subscriptions API
@@ -159,6 +141,30 @@ api_specs:
   slug: att-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/att/openapi/att-oauth-api-openapi.yml
+- filename: att-chatgptapps-api-openapi.yml
+  format: yaml
+  label: AT&T Chatgptapps API
+  slug: att-chatgptapps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/att/openapi/att-chatgptapps-api-openapi.yml
+- filename: att-number-verification-api-openapi.yml
+  format: yaml
+  label: AT&T Number Verification API
+  slug: att-number-verification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/att/openapi/att-number-verification-api-openapi.yml
+- filename: att-sim-swap-api-openapi.yml
+  format: yaml
+  label: AT&T SIM Swap API
+  slug: att-sim-swap-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/att/openapi/att-sim-swap-api-openapi.yml
+- filename: att-threat-detection-api-openapi.yml
+  format: yaml
+  label: AT&T Threat Detection API
+  slug: att-threat-detection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/att/openapi/att-threat-detection-api-openapi.yml
 auth_types:
 - apiKey
 - oauth2

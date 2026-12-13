@@ -39,7 +39,7 @@
 {%- assign _ac = page.agent_readiness.dimensions.auth_clarity -%}
 {%- if _auth or _ac == "bearer" -%}
   {%- capture _q -%}How do I authenticate with the {{ _api_name }}?{%- endcapture -%}
-  {%- capture _a -%}{% if _ac == "bearer" %}{{ _n }} uses bearer-token authentication{% else %}{{ _n }} documents its authentication{% endif %}{% if _auth.summary_line %} ({{ _auth.summary_line }}){% endif %}. {% if _auth %}The details are profiled on APIs.io as {{ _auth.name }}.{% endif %}{%- endcapture -%}
+  {%- capture _a -%}{% assign _sl = _auth.summary_line | default: "" %}{% assign _key_only = false %}{% if _sl contains "apiKey" %}{% unless _sl contains "http" or _sl contains "oauth2" or _sl contains "openIdConnect" %}{% assign _key_only = true %}{% endunless %}{% endif %}{% if _key_only %}{{ _n }} uses API-key authentication{% elsif _ac == "bearer" %}{{ _n }} uses bearer-token authentication{% else %}{{ _n }} documents its authentication{% endif %}{% if _auth.summary_line %} ({{ _auth.summary_line }}){% endif %}. {% if _auth %}The details are profiled on APIs.io as {{ _auth.name }}.{% endif %}{%- endcapture -%}
   {%- assign _qs = _qs | push: _q -%}{%- assign _as = _as | push: _a -%}
 {%- endif -%}
 

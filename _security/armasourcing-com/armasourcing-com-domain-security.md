@@ -148,7 +148,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Virtual Assistant
 - Outsourcing
-- FilipinoTalent
+- Filipino Talent
 - AI-enhanced
 - Contact Center
 ---

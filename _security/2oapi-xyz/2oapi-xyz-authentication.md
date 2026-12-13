@@ -36,7 +36,7 @@ summary_line: 1 scheme
 tags:
 - Artificial Intelligence
 - Verification
-- Human-in-the-Loop
+- Human-in-the-loop
 - Trust
 - Agents
 ---

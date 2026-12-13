@@ -35,7 +35,7 @@ source_yaml_url: https://artifacts.apis.io/trovastorage-it/security/trovastorage
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Storage
-- Self-Storage
+- Self Storage
 - Italy
 - Real Estate
 - Logistics

@@ -1,6 +1,25 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: 2pr-io-discovery-api-openapi.yml
+  format: yaml
+  label: 2pr Discovery API
+  slug: 2pr-io-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/2pr-io/openapi/2pr-io-discovery-api-openapi.yml
+- filename: 2pr-io-mcp-api-openapi.yml
+  format: yaml
+  label: 2pr MCP API
+  slug: 2pr-io-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/2pr-io/openapi/2pr-io-mcp-api-openapi.yml
+- filename: 2pr-io-oauth-api-openapi.yml
+  format: yaml
+  label: 2pr OAuth API
+  slug: 2pr-io-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/2pr-io/openapi/2pr-io-oauth-api-openapi.yml
 auth_types:
 - http
 - oauth2

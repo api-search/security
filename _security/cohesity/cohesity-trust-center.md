@@ -580,7 +580,7 @@ tags:
 - Data Management
 - Data Protection
 - Data Security
-- DataProtect
+- Data Protect
 - Disaster Recovery
 - Helios
 - Orchestration

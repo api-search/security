@@ -54,7 +54,7 @@ summary_line: 1 scheme
 tags:
 - Artificial Intelligence
 - Tamagotchi
-- VirtualPet
+- Virtual Pet
 - Game
 - Autonomous Agents
 ---

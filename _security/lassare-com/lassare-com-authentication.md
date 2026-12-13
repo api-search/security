@@ -75,7 +75,7 @@ source_yaml: "generated: '2026-11-15'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/lassare-com/authentication/lassare-com-authentication.yml
 summary_line: 1 scheme
 tags:
-- Human-in-the-Loop
+- Human-in-the-loop
 - MCP Protocol
 - Remote agent control
 - Developer Tools

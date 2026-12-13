@@ -34,6 +34,6 @@ tags:
 - Artificial Intelligence
 - Marketing
 - Software-as-a-Service
-- OnlinePresence
-- BusinessTools
+- Online Presence
+- Business Tools
 ---

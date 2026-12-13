@@ -81,7 +81,7 @@ summary_line: http · 1 scheme
 tags:
 - Artificial Intelligence
 - Budgets
-- SpendControl
+- Spend Control
 - MCP
 - Finance
 ---

@@ -38,7 +38,7 @@ summary_line: TLSv1.3
 tags:
 - Law
 - Personal Injury
-- EvidenceChecker
+- Evidence Checker
 - California
-- SlipAndFall
+- Slip and Fall
 ---

@@ -41,17 +41,23 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: tv-api.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: imdb-api.com
   spf: true
 hosts:
-- cert_expires: Sep 19 09:15:12 2026 GMT
+- cert_expires: Jan 15 11:35:43 2027 GMT
   host: tv-api.com
   hsts: true
   hsts_max_age: 2592000
@@ -72,7 +78,7 @@ slug: imdb-api-domain-security
 source_filename: imdb-api-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: tv-api.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 19 09:15:12 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: imdb-api.com\n  https: false\ndomains:\n- domain: tv-api.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: imdb-api.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: tv-api.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 11:35:43 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: imdb-api.com\n  https: false\ndomains:\n- domain: tv-api.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: imdb-api.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/imdb-api/security/imdb-api-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

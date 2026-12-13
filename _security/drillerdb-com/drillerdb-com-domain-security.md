@@ -111,8 +111,8 @@ source_yaml_url: https://artifacts.apis.io/drillerdb-com/security/drillerdb-com-
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Water Well
-- DrillingSoftware
-- PumpService
+- Drilling Software
+- Pump Service
 - Project Management
 - Software-as-a-Service
 ---

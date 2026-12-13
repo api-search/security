@@ -106,6 +106,18 @@ api_specs:
   slug: composio-webhook-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/composio/openapi/composio-webhook-subscriptions-api-openapi.yml
+- filename: composio-api-keys-api-openapi.yml
+  format: yaml
+  label: Composio API Keys API
+  slug: composio-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/composio/openapi/composio-api-keys-api-openapi.yml
+- filename: composio-organization-api-openapi.yml
+  format: yaml
+  label: Composio Organization API
+  slug: composio-organization-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/composio/openapi/composio-organization-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

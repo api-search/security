@@ -147,6 +147,324 @@ api_specs:
   slug: ngrok-tunnels-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ngrok/openapi/ngrok-tunnels-api-openapi.yml
+- filename: ngrok-agentingresses-api-openapi.yml
+  format: yaml
+  label: ngrok Agent Ingresses API
+  slug: ngrok-agentingresses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-agentingresses-api-openapi.yml
+- filename: ngrok-applicationsessions-api-openapi.yml
+  format: yaml
+  label: ngrok Application Sessions API
+  slug: ngrok-applicationsessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-applicationsessions-api-openapi.yml
+- filename: ngrok-applicationusers-api-openapi.yml
+  format: yaml
+  label: ngrok Application Users API
+  slug: ngrok-applicationusers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-applicationusers-api-openapi.yml
+- filename: ngrok-botusers-api-openapi.yml
+  format: yaml
+  label: ngrok Bot Users API
+  slug: ngrok-botusers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-botusers-api-openapi.yml
+- filename: ngrok-certificateauthorities-api-openapi.yml
+  format: yaml
+  label: ngrok Certificate Authorities API
+  slug: ngrok-certificateauthorities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-certificateauthorities-api-openapi.yml
+- filename: ngrok-edgeroutebackendmodule-api-openapi.yml
+  format: yaml
+  label: ngrok Edge Route Backend Module API
+  slug: ngrok-edgeroutebackendmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgeroutebackendmodule-api-openapi.yml
+- filename: ngrok-edgeroutecircuitbreakermodule-api-openapi.yml
+  format: yaml
+  label: ngrok Edge Route Circuit Breaker Module API
+  slug: ngrok-edgeroutecircuitbreakermodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgeroutecircuitbreakermodule-api-openapi.yml
+- filename: ngrok-edgeroutecompressionmodule-api-openapi.yml
+  format: yaml
+  label: ngrok Edge Route Compression Module API
+  slug: ngrok-edgeroutecompressionmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgeroutecompressionmodule-api-openapi.yml
+- filename: ngrok-edgerouteiprestrictionmodule-api-openapi.yml
+  format: yaml
+  label: ngrok Edge Route IP Restriction Module API
+  slug: ngrok-edgerouteiprestrictionmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgerouteiprestrictionmodule-api-openapi.yml
+- filename: ngrok-edgerouteoauthmodule-api-openapi.yml
+  format: yaml
+  label: ngrok Edge Route O Auth Module API
+  slug: ngrok-edgerouteoauthmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgerouteoauthmodule-api-openapi.yml
+- filename: ngrok-edgerouteoidcmodule-api-openapi.yml
+  format: yaml
+  label: ngrok Edge Route OIDC Module API
+  slug: ngrok-edgerouteoidcmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgerouteoidcmodule-api-openapi.yml
+- filename: ngrok-edgerouterequestheadersmodule-api-openapi.yml
+  format: yaml
+  label: ngrok Edge Route Request Headers Module API
+  slug: ngrok-edgerouterequestheadersmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgerouterequestheadersmodule-api-openapi.yml
+- filename: ngrok-edgerouteresponseheadersmodule-api-openapi.yml
+  format: yaml
+  label: ngrok Edge Route Response Headers Module API
+  slug: ngrok-edgerouteresponseheadersmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgerouteresponseheadersmodule-api-openapi.yml
+- filename: ngrok-edgeroutesamlmodule-api-openapi.yml
+  format: yaml
+  label: ngrok Edge Route SAML Module API
+  slug: ngrok-edgeroutesamlmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgeroutesamlmodule-api-openapi.yml
+- filename: ngrok-edgeroutetrafficpolicymodule-api-openapi.yml
+  format: yaml
+  label: ngrok Edge Route Traffic Policy Module API
+  slug: ngrok-edgeroutetrafficpolicymodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgeroutetrafficpolicymodule-api-openapi.yml
+- filename: ngrok-edgerouteuseragentfiltermodule-api-openapi.yml
+  format: yaml
+  label: ngrok Edge Route User Agent Filter Module API
+  slug: ngrok-edgerouteuseragentfiltermodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgerouteuseragentfiltermodule-api-openapi.yml
+- filename: ngrok-edgeroutewebhookverificationmodule-api-openapi.yml
+  format: yaml
+  label: ngrok Edge Route Webhook Verification Module API
+  slug: ngrok-edgeroutewebhookverificationmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgeroutewebhookverificationmodule-api-openapi.yml
+- filename: ngrok-edgeroutewebsockettcpconvertermodule-api-openapi.yml
+  format: yaml
+  label: ngrok Edge Route Websocket TCP Converter Module API
+  slug: ngrok-edgeroutewebsockettcpconvertermodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgeroutewebsockettcpconvertermodule-api-openapi.yml
+- filename: ngrok-edgeshttps-api-openapi.yml
+  format: yaml
+  label: ngrok Edges HTTPS API
+  slug: ngrok-edgeshttps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgeshttps-api-openapi.yml
+- filename: ngrok-edgeshttpsroutes-api-openapi.yml
+  format: yaml
+  label: ngrok Edges HTTPS Routes API
+  slug: ngrok-edgeshttpsroutes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgeshttpsroutes-api-openapi.yml
+- filename: ngrok-edgestcp-api-openapi.yml
+  format: yaml
+  label: ngrok Edges TCP API
+  slug: ngrok-edgestcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgestcp-api-openapi.yml
+- filename: ngrok-edgestls-api-openapi.yml
+  format: yaml
+  label: ngrok Edges TLS API
+  slug: ngrok-edgestls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-edgestls-api-openapi.yml
+- filename: ngrok-eventdestinations-api-openapi.yml
+  format: yaml
+  label: ngrok Event Destinations API
+  slug: ngrok-eventdestinations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-eventdestinations-api-openapi.yml
+- filename: ngrok-failoverbackends-api-openapi.yml
+  format: yaml
+  label: ngrok Failover Backends API
+  slug: ngrok-failoverbackends-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-failoverbackends-api-openapi.yml
+- filename: ngrok-httpresponsebackends-api-openapi.yml
+  format: yaml
+  label: ngrok HTTP Response Backends API
+  slug: ngrok-httpresponsebackends-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-httpresponsebackends-api-openapi.yml
+- filename: ngrok-httpsedgemutualtlsmodule-api-openapi.yml
+  format: yaml
+  label: ngrok HTTPS Edge Mutual TLS Module API
+  slug: ngrok-httpsedgemutualtlsmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-httpsedgemutualtlsmodule-api-openapi.yml
+- filename: ngrok-httpsedgetlsterminationmodule-api-openapi.yml
+  format: yaml
+  label: ngrok HTTPS Edge TLS Termination Module API
+  slug: ngrok-httpsedgetlsterminationmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-httpsedgetlsterminationmodule-api-openapi.yml
+- filename: ngrok-ippolicies-api-openapi.yml
+  format: yaml
+  label: ngrok IP Policies API
+  slug: ngrok-ippolicies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-ippolicies-api-openapi.yml
+- filename: ngrok-ippolicyrules-api-openapi.yml
+  format: yaml
+  label: ngrok IP Policy Rules API
+  slug: ngrok-ippolicyrules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-ippolicyrules-api-openapi.yml
+- filename: ngrok-iprestrictions-api-openapi.yml
+  format: yaml
+  label: ngrok IP Restrictions API
+  slug: ngrok-iprestrictions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-iprestrictions-api-openapi.yml
+- filename: ngrok-reservedaddrs-api-openapi.yml
+  format: yaml
+  label: ngrok Reserved Addrs API
+  slug: ngrok-reservedaddrs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-reservedaddrs-api-openapi.yml
+- filename: ngrok-secrets-api-openapi.yml
+  format: yaml
+  label: ngrok Secrets API
+  slug: ngrok-secrets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-secrets-api-openapi.yml
+- filename: ngrok-serviceusers-api-openapi.yml
+  format: yaml
+  label: ngrok Service Users API
+  slug: ngrok-serviceusers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-serviceusers-api-openapi.yml
+- filename: ngrok-sshcertificateauthorities-api-openapi.yml
+  format: yaml
+  label: ngrok SSH Certificate Authorities API
+  slug: ngrok-sshcertificateauthorities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-sshcertificateauthorities-api-openapi.yml
+- filename: ngrok-sshcredentials-api-openapi.yml
+  format: yaml
+  label: ngrok SSH Credentials API
+  slug: ngrok-sshcredentials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-sshcredentials-api-openapi.yml
+- filename: ngrok-sshhostcertificates-api-openapi.yml
+  format: yaml
+  label: ngrok SSH Host Certificates API
+  slug: ngrok-sshhostcertificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-sshhostcertificates-api-openapi.yml
+- filename: ngrok-sshusercertificates-api-openapi.yml
+  format: yaml
+  label: ngrok SSH User Certificates API
+  slug: ngrok-sshusercertificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-sshusercertificates-api-openapi.yml
+- filename: ngrok-staticbackends-api-openapi.yml
+  format: yaml
+  label: ngrok Static Backends API
+  slug: ngrok-staticbackends-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-staticbackends-api-openapi.yml
+- filename: ngrok-tcpedgebackendmodule-api-openapi.yml
+  format: yaml
+  label: ngrok TCP Edge Backend Module API
+  slug: ngrok-tcpedgebackendmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-tcpedgebackendmodule-api-openapi.yml
+- filename: ngrok-tcpedgeiprestrictionmodule-api-openapi.yml
+  format: yaml
+  label: ngrok TCP Edge IP Restriction Module API
+  slug: ngrok-tcpedgeiprestrictionmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-tcpedgeiprestrictionmodule-api-openapi.yml
+- filename: ngrok-tcpedgetrafficpolicymodule-api-openapi.yml
+  format: yaml
+  label: ngrok TCP Edge Traffic Policy Module API
+  slug: ngrok-tcpedgetrafficpolicymodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-tcpedgetrafficpolicymodule-api-openapi.yml
+- filename: ngrok-tlscertificates-api-openapi.yml
+  format: yaml
+  label: ngrok TLS Certificates API
+  slug: ngrok-tlscertificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-tlscertificates-api-openapi.yml
+- filename: ngrok-tlsedgebackendmodule-api-openapi.yml
+  format: yaml
+  label: ngrok TLS Edge Backend Module API
+  slug: ngrok-tlsedgebackendmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-tlsedgebackendmodule-api-openapi.yml
+- filename: ngrok-tlsedgeiprestrictionmodule-api-openapi.yml
+  format: yaml
+  label: ngrok TLS Edge IP Restriction Module API
+  slug: ngrok-tlsedgeiprestrictionmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-tlsedgeiprestrictionmodule-api-openapi.yml
+- filename: ngrok-tlsedgemutualtlsmodule-api-openapi.yml
+  format: yaml
+  label: ngrok TLS Edge Mutual TLS Module API
+  slug: ngrok-tlsedgemutualtlsmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-tlsedgemutualtlsmodule-api-openapi.yml
+- filename: ngrok-tlsedgetlsterminationmodule-api-openapi.yml
+  format: yaml
+  label: ngrok TLS Edge TLS Termination Module API
+  slug: ngrok-tlsedgetlsterminationmodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-tlsedgetlsterminationmodule-api-openapi.yml
+- filename: ngrok-tlsedgetrafficpolicymodule-api-openapi.yml
+  format: yaml
+  label: ngrok TLS Edge Traffic Policy Module API
+  slug: ngrok-tlsedgetrafficpolicymodule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-tlsedgetrafficpolicymodule-api-openapi.yml
+- filename: ngrok-tunnelgroupbackends-api-openapi.yml
+  format: yaml
+  label: ngrok Tunnel Group Backends API
+  slug: ngrok-tunnelgroupbackends-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-tunnelgroupbackends-api-openapi.yml
+- filename: ngrok-tunnelsessions-api-openapi.yml
+  format: yaml
+  label: ngrok Tunnel Sessions API
+  slug: ngrok-tunnelsessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-tunnelsessions-api-openapi.yml
+- filename: ngrok-vaults-api-openapi.yml
+  format: yaml
+  label: ngrok Vaults API
+  slug: ngrok-vaults-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-vaults-api-openapi.yml
+- filename: ngrok-weightedbackends-api-openapi.yml
+  format: yaml
+  label: ngrok Weighted Backends API
+  slug: ngrok-weightedbackends-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-weightedbackends-api-openapi.yml
+- filename: ngrok-event-sources-api-openapi.yml
+  format: yaml
+  label: ngrok Event Sources API
+  slug: ngrok-event-sources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-event-sources-api-openapi.yml
+- filename: ngrok-personal-access-tokens-api-openapi.yml
+  format: yaml
+  label: ngrok Personal Access Tokens API
+  slug: ngrok-personal-access-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ngrok/openapi/ngrok-personal-access-tokens-api-openapi.yml
 auth_types:
 - apiKey
 - http

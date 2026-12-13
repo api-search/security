@@ -34,5 +34,5 @@ tags:
 - Desktop App
 - Automation
 - Productivity
-- FreeSoftware
+- Free Software
 ---

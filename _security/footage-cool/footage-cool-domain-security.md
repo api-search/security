@@ -38,9 +38,9 @@ source_yaml: "generated: '2026-11-08'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/footage-cool/security/footage-cool-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- StockFootage
+- Stock Footage
 - Cinematic
-- DirectLicensing
-- PhilMaher
+- Direct Licensing
+- Phil Maher
 - Media
 ---

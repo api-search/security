@@ -67,7 +67,7 @@ source_yaml_url: https://artifacts.apis.io/einvoicewiz-com/authentication/einvoi
 summary_line: 1 scheme
 tags:
 - Invoicing
-- e-invoice
+- E-invoice
 - Conversion
 - European
 - Compliance

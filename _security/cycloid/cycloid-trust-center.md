@@ -360,25 +360,23 @@ api_specs:
   slug: cycloid-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cycloid/openapi/cycloid-user-api-openapi.yml
-certification_count: 2
-certifications:
-- SOC 2
-- ISO 27001
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: Cycloid Trust Center
 name_suffix: Trust Center
-overview: Cycloid maintains a public trust center documenting SOC 2 and ISO 27001 compliance.
+overview: Cycloid maintains a public trust center covering its security and compliance posture.
 provider_name: Cycloid
 provider_slug: cycloid
 slug: cycloid-trust-center
 source_filename: cycloid-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://app.drata.com/trust/20399cf5-666d-4f4f-ac08-2ed667c26bde\nurl: https://app.drata.com/trust/20399cf5-666d-4f4f-ac08-2ed667c26bde\ncertifications:\n- SOC 2\n- ISO 27001\nevidence:\n- source: https://app.drata.com/trust/20399cf5-666d-4f4f-ac08-2ed667c26bde\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n"
+source_yaml: "generated: '2026-12-08'\nmethod: searched\nprobe: true\nsource: https://app.drata.com/trust/20399cf5-666d-4f4f-ac08-2ed667c26bde\nurl: https://app.drata.com/trust/20399cf5-666d-4f4f-ac08-2ed667c26bde\nevidence:\n- source: https://app.drata.com/trust/20399cf5-666d-4f4f-ac08-2ed667c26bde\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n"
 source_yaml_url: https://artifacts.apis.io/cycloid/security/cycloid-trust-center.yml
-summary_line: SOC 2, ISO 27001
+summary_line: trust center published
 tags:
 - Asset Inventory
 - CI/CD
@@ -389,7 +387,7 @@ tags:
 - DevOps
 - FinOps
 - GitOps
-- GreenOps
+- Green Ops
 - Infrastructure as Code
 - Internal Developer Platform
 - Internal Developer Portal
@@ -398,7 +396,7 @@ tags:
 - RBAC
 - Self-Service
 - Service Catalog
-- StackForms
+- Stack Forms
 - Terraform
 trust_url: https://app.drata.com/trust/20399cf5-666d-4f4f-ac08-2ed667c26bde
 ---

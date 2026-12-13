@@ -90,12 +90,6 @@ api_specs:
   slug: agicap-clients-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agicap/openapi/agicap-clients-api-openapi.yml
-- filename: agicap-connections-api-openapi.yml
-  format: yaml
-  label: Agicap Connections API
-  slug: agicap-connections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agicap/openapi/agicap-connections-api-openapi.yml
 - filename: agicap-cookies-api-openapi.yml
   format: yaml
   label: Agicap Cookies API
@@ -228,12 +222,6 @@ api_specs:
   slug: agicap-purchase-journal-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agicap/openapi/agicap-purchase-journal-api-openapi.yml
-- filename: agicap-purchase-orders-api-openapi.yml
-  format: yaml
-  label: Agicap Purchase Orders API
-  slug: agicap-purchase-orders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agicap/openapi/agicap-purchase-orders-api-openapi.yml
 - filename: agicap-redirects-api-openapi.yml
   format: yaml
   label: Agicap Redirects API
@@ -312,27 +300,45 @@ api_specs:
   slug: agicap-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agicap/openapi/agicap-webhooks-api-openapi.yml
+- filename: agicap-connections-api-openapi.yml
+  format: yaml
+  label: Agicap Connections API
+  slug: agicap-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agicap/openapi/agicap-connections-api-openapi.yml
+- filename: agicap-purchase-orders-api-openapi.yml
+  format: yaml
+  label: Agicap Purchase Orders API
+  slug: agicap-purchase-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agicap/openapi/agicap-purchase-orders-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: agicap.fr
-  spf: true
-- caa: []
-  dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: agicap.com
   spf: true
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
+  dnssec: false
+  domain: agicap.internal
+  spf: false
 hosts:
-- cert_expires: Sep 21 11:51:26 2026 GMT
-  host: agicap.fr
-  hsts: false
+- cert_expires: Feb 14 22:52:47 2027 GMT
+  host: agicap.com
+  hsts: true
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 21 09:05:47 2026 GMT
+- cert_expires: Feb 14 22:52:47 2027 GMT
   host: api.agicap.com
   hsts: false
   https: true
@@ -345,16 +351,16 @@ layout: security
 method: probed
 name: Agicap Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Agicap, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Agicap, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Agicap
 provider_slug: agicap
 slug: agicap-domain-security
 source_filename: agicap-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: agicap.fr\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 21 11:51:26 2026 GMT\n  hsts: false\n- host: api.agicap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 21 09:05:47 2026 GMT\n  hsts: false\n- host: api.agicap.internal\n  https: false\ndomains:\n- domain: agicap.fr\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: agicap.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: agicap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 22:52:47 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.agicap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 22:52:47 2027 GMT\n  hsts: false\n- host: api.agicap.internal\n  https: false\ndomains:\n- domain: agicap.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: agicap.internal\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/agicap/security/agicap-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Cash Management

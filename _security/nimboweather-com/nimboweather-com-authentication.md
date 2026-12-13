@@ -4,6 +4,36 @@ api_key_in:
 - header
 - query
 api_specs:
+- filename: nimboweather-com-api-key-usage-api-openapi.yml
+  format: yaml
+  label: Nimbo Weather API key usage API
+  slug: nimboweather-com-api-key-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nimboweather-com/openapi/nimboweather-com-api-key-usage-api-openapi.yml
+- filename: nimboweather-com-map-palettes-api-openapi.yml
+  format: yaml
+  label: Nimbo Weather Map palettes API
+  slug: nimboweather-com-map-palettes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nimboweather-com/openapi/nimboweather-com-map-palettes-api-openapi.yml
+- filename: nimboweather-com-rain-nowcast-api-openapi.yml
+  format: yaml
+  label: Nimbo Weather Rain nowcast API
+  slug: nimboweather-com-rain-nowcast-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nimboweather-com/openapi/nimboweather-com-rain-nowcast-api-openapi.yml
+- filename: nimboweather-com-rain-radar-map-tiles-api-openapi.yml
+  format: yaml
+  label: Nimbo Weather Rain radar map tiles API
+  slug: nimboweather-com-rain-radar-map-tiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nimboweather-com/openapi/nimboweather-com-rain-radar-map-tiles-api-openapi.yml
+- filename: nimboweather-com-service-status-api-openapi.yml
+  format: yaml
+  label: Nimbo Weather Service status API
+  slug: nimboweather-com-service-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nimboweather-com/openapi/nimboweather-com-service-status-api-openapi.yml
 - filename: nimboweather-com-frames-api-openapi.yml
   format: yaml
   label: Nimbo Weather Frames API
@@ -82,4 +112,7 @@ tags:
 - Rain
 - Europe
 - Forecast
+- Rain Radar
+- Precipitation
+- Nowcast
 ---

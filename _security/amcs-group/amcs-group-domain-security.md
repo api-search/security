@@ -1565,49 +1565,50 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: amcsgroup.com
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: amcsplatform.com
   spf: false
 hosts:
-- cert_expires: Sep  3 23:43:39 2026 GMT
+- cert_expires: Feb 28 08:00:32 2027 GMT
   host: www.amcsgroup.com
   hsts: true
   hsts_max_age: 31536000
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Mar  9 14:01:22 2027 GMT
-  host: ete-p5-tst-svc-core.amcsplatform.com
-  hsts: true
-  hsts_max_age: 31536000
+  tls_version: TLSv1.3
+- host: rstapi-sbx-svc-core.amcsplatform.com
+  https: false
+- cert_expires: Feb 13 22:15:16 2027 GMT
+  host: eu1-tracker-dev-app.azurewebsites.net
+  hsts: null
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Aug 31 14:18:42 2026 GMT
-  host: eu1-pay-dev.amcsplatform.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.2
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: AMCS Group Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for AMCS Group, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.2); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for AMCS Group, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: AMCS Group
 provider_slug: amcs-group
 slug: amcs-group-domain-security
 source_filename: amcs-group-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.amcsgroup.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep  3 23:43:39 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: ete-p5-tst-svc-core.amcsplatform.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  9 14:01:22 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: eu1-pay-dev.amcsplatform.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Aug 31 14:18:42 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: amcsgroup.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: amcsplatform.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.amcsgroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 08:00:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: rstapi-sbx-svc-core.amcsplatform.com\n  https: false\n- host: eu1-tracker-dev-app.azurewebsites.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 22:15:16 2027 GMT\n  hsts: null\ndomains:\n- domain: amcsgroup.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: amcsplatform.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/amcs-group/security/amcs-group-domain-security.yml
-summary_line: TLSv1.2 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Waste Management

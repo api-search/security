@@ -39,7 +39,7 @@ source_yaml_url: https://artifacts.apis.io/faable-com/security/faable-com-domain
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Cloud
-- ZeroOps
+- Zero Ops
 - Hosting
 - Identity
 - GDPR

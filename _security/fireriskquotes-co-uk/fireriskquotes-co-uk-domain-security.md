@@ -38,7 +38,7 @@ source_yaml: "generated: '2026-11-08'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/fireriskquotes-co-uk/security/fireriskquotes-co-uk-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- FireRisk
+- Fire Risk
 - United Kingdom
 - Fire Safety
 - Assessment

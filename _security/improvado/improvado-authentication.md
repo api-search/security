@@ -99,6 +99,12 @@ api_specs:
   slug: improvado-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/improvado/openapi/improvado-workspaces-api-openapi.yml
+- filename: improvado-dashboards-api-openapi.yml
+  format: yaml
+  label: Improvado Dashboards API
+  slug: improvado-dashboards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/improvado/openapi/improvado-dashboards-api-openapi.yml
 auth_types:
 - http
 - oauth2

@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Cryptocurrency
 - Analytics
-- GasFees
+- Gas Fees
 - Dashboards
 - Real-Time
 - Free

@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: picomes-openapi-generated.yml
-  format: yaml
-  label: Picomes API
-  slug: picomes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/picomes/openapi/_ae-authored/picomes-openapi-generated.yml
 - filename: picomes-graph-api-openapi.yml
   format: yaml
   label: Picomes Graph API
@@ -59,6 +53,6 @@ tags:
 - Manufacturing
 - MES
 - IoT
-- ErrorProofing
+- Error Proofing
 - Software
 ---

@@ -109,7 +109,7 @@ tags:
 - Commerce
 - Intelligence
 - Payouts
-- PlatformChanges
+- Platform Changes
 - Shopify
 - Amazon
 - TikTok

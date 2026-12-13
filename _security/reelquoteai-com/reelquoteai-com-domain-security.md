@@ -102,8 +102,8 @@ source_yaml_url: https://artifacts.apis.io/reelquoteai-com/security/reelquoteai-
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Moving
-- AI
-- RealEstate
+- Artificial Intelligence
+- Real Estate
 - Logistics
-- SaaS
+- Software-as-a-Service
 ---

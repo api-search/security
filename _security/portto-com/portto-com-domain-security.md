@@ -36,5 +36,5 @@ tags:
 - Wallets
 - Developer Platform
 - Cryptocurrency
-- dApp
+- D App
 ---

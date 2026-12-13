@@ -393,7 +393,7 @@ source_yaml_url: https://artifacts.apis.io/a2awire-com/security/a2awire-com-doma
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Artificial Intelligence
-- AgentEconomy
+- Agent Economy
 - Commerce
 - TrustLayer
 - Platform

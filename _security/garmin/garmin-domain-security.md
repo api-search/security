@@ -1,31 +1,44 @@
 ---
+api_specs:
+- filename: garmin-openapi-generated.yml
+  format: yaml
+  label: Garmin API
+  slug: garmin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/garmin/openapi/_ae-authored/garmin-openapi-generated.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: garmin.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: thisisant.com
   spf: true
 hosts:
-- cert_expires: Aug 20 18:31:28 2026 GMT
+- cert_expires: Feb 14 03:34:19 2027 GMT
   host: www.garmin.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  3 18:01:29 2026 GMT
+- cert_expires: Feb 27 19:27:55 2027 GMT
   host: developer.garmin.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 17 17:26:03 2026 GMT
+- cert_expires: Feb 10 19:07:59 2027 GMT
   host: www.thisisant.com
   hsts: false
   https: true
@@ -43,7 +56,7 @@ slug: garmin-domain-security
 source_filename: garmin-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.garmin.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 20 18:31:28 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.garmin.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  3 18:01:29 2026 GMT\n  hsts: false\n- host: www.thisisant.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 17 17:26:03 2026 GMT\n  hsts: false\ndomains:\n- domain: garmin.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: thisisant.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.garmin.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 03:34:19 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.garmin.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 19:27:55 2027 GMT\n  hsts: false\n- host: www.thisisant.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 19:07:59 2027 GMT\n  hsts: false\ndomains:\n- domain: garmin.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: thisisant.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/garmin/security/garmin-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

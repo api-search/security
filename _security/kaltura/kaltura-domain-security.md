@@ -24,12 +24,6 @@ api_specs:
   slug: kaltura-announcement-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-announcement-api-openapi.yml
-- filename: kaltura-apptoken-api-openapi.yml
-  format: yaml
-  label: Kaltura App Token API
-  slug: kaltura-apptoken-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-apptoken-api-openapi.yml
 - filename: kaltura-aspera-api-openapi.yml
   format: yaml
   label: Kaltura Aspera API
@@ -366,12 +360,6 @@ api_specs:
   slug: kaltura-drmpolicy-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-drmpolicy-api-openapi.yml
-- filename: kaltura-drmprofile-api-openapi.yml
-  format: yaml
-  label: Kaltura Drm Profile API
-  slug: kaltura-drmprofile-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-drmprofile-api-openapi.yml
 - filename: kaltura-dropfolder-api-openapi.yml
   format: yaml
   label: Kaltura Drop Folder API
@@ -696,12 +684,6 @@ api_specs:
   slug: kaltura-ndn-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-ndn-api-openapi.yml
-- filename: kaltura-notification-api-openapi.yml
-  format: yaml
-  label: Kaltura Notification API
-  slug: kaltura-notification-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-notification-api-openapi.yml
 - filename: kaltura-notificationspartnersettings-api-openapi.yml
   format: yaml
   label: Kaltura Notifications Partner Settings API
@@ -888,12 +870,6 @@ api_specs:
   slug: kaltura-reminder-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-reminder-api-openapi.yml
-- filename: kaltura-report-api-openapi.yml
-  format: yaml
-  label: Kaltura Report API
-  slug: kaltura-report-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-report-api-openapi.yml
 - filename: kaltura-responseprofile-api-openapi.yml
   format: yaml
   label: Kaltura Response Profile API
@@ -930,24 +906,12 @@ api_specs:
   slug: kaltura-schema-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-schema-api-openapi.yml
-- filename: kaltura-searchhistory-api-openapi.yml
-  format: yaml
-  label: Kaltura Search History API
-  slug: kaltura-searchhistory-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-searchhistory-api-openapi.yml
 - filename: kaltura-seriesrecording-api-openapi.yml
   format: yaml
   label: Kaltura Series Recording API
   slug: kaltura-seriesrecording-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-seriesrecording-api-openapi.yml
-- filename: kaltura-session-api-openapi.yml
-  format: yaml
-  label: Kaltura Session API
-  slug: kaltura-session-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-session-api-openapi.yml
 - filename: kaltura-sharepointextension-api-openapi.yml
   format: yaml
   label: Kaltura Sharepoint Extension API
@@ -1020,24 +984,12 @@ api_specs:
   slug: kaltura-syndicationfeed-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-syndicationfeed-api-openapi.yml
-- filename: kaltura-system-api-openapi.yml
-  format: yaml
-  label: Kaltura System API
-  slug: kaltura-system-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-system-api-openapi.yml
 - filename: kaltura-systempartner-api-openapi.yml
   format: yaml
   label: Kaltura System Partner API
   slug: kaltura-systempartner-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-systempartner-api-openapi.yml
-- filename: kaltura-tag-api-openapi.yml
-  format: yaml
-  label: Kaltura Tag API
-  slug: kaltura-tag-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-tag-api-openapi.yml
 - filename: kaltura-thumbasset-api-openapi.yml
   format: yaml
   label: Kaltura Thumb Asset API
@@ -1116,12 +1068,6 @@ api_specs:
   slug: kaltura-upload-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-upload-api-openapi.yml
-- filename: kaltura-uploadtoken-api-openapi.yml
-  format: yaml
-  label: Kaltura Upload Token API
-  slug: kaltura-uploadtoken-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kaltura/openapi/kaltura-uploadtoken-api-openapi.yml
 - filename: kaltura-user-api-openapi.yml
   format: yaml
   label: Kaltura User API
@@ -1242,12 +1188,24 @@ api_specs:
   slug: kaltura-admin-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-admin-user-api-openapi.yml
+- filename: kaltura-apptoken-api-openapi.yml
+  format: yaml
+  label: Kaltura App Token API
+  slug: kaltura-apptoken-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-apptoken-api-openapi.yml
 - filename: kaltura-audit-trail-api-openapi.yml
   format: yaml
   label: Kaltura Audit Trail API
   slug: kaltura-audit-trail-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-audit-trail-api-openapi.yml
+- filename: kaltura-drmprofile-api-openapi.yml
+  format: yaml
+  label: Kaltura Drm Profile API
+  slug: kaltura-drmprofile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-drmprofile-api-openapi.yml
 - filename: kaltura-export-csv-api-openapi.yml
   format: yaml
   label: Kaltura Export Csv API
@@ -1284,6 +1242,12 @@ api_specs:
   slug: kaltura-message-template-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-message-template-api-openapi.yml
+- filename: kaltura-notification-api-openapi.yml
+  format: yaml
+  label: Kaltura Notification API
+  slug: kaltura-notification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-notification-api-openapi.yml
 - filename: kaltura-partner-configuration-api-openapi.yml
   format: yaml
   label: Kaltura Partner Configuration API
@@ -1296,24 +1260,60 @@ api_specs:
   slug: kaltura-product-price-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-product-price-api-openapi.yml
+- filename: kaltura-report-api-openapi.yml
+  format: yaml
+  label: Kaltura Report API
+  slug: kaltura-report-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-report-api-openapi.yml
+- filename: kaltura-searchhistory-api-openapi.yml
+  format: yaml
+  label: Kaltura Search History API
+  slug: kaltura-searchhistory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-searchhistory-api-openapi.yml
 - filename: kaltura-server-node-api-openapi.yml
   format: yaml
   label: Kaltura Server Node API
   slug: kaltura-server-node-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-server-node-api-openapi.yml
+- filename: kaltura-session-api-openapi.yml
+  format: yaml
+  label: Kaltura Session API
+  slug: kaltura-session-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-session-api-openapi.yml
 - filename: kaltura-short-link-api-openapi.yml
   format: yaml
   label: Kaltura Short Link API
   slug: kaltura-short-link-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-short-link-api-openapi.yml
+- filename: kaltura-system-api-openapi.yml
+  format: yaml
+  label: Kaltura System API
+  slug: kaltura-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-system-api-openapi.yml
+- filename: kaltura-tag-api-openapi.yml
+  format: yaml
+  label: Kaltura Tag API
+  slug: kaltura-tag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-tag-api-openapi.yml
 - filename: kaltura-transaction-history-api-openapi.yml
   format: yaml
   label: Kaltura Transaction History API
   slug: kaltura-transaction-history-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kaltura/openapi/kaltura-transaction-history-api-openapi.yml
+- filename: kaltura-uploadtoken-api-openapi.yml
+  format: yaml
+  label: Kaltura Upload Token API
+  slug: kaltura-uploadtoken-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kaltura/openapi/kaltura-uploadtoken-api-openapi.yml
 - filename: kaltura-user-role-api-openapi.yml
   format: yaml
   label: Kaltura User Role API
@@ -1335,35 +1335,38 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 iodef "mailto:security@kaltura.com"
-  - 0 issuewild "godaddy.com"
-  - 0 issuewild "globalsign.com"
-  - 0 issue "ssl.com"
-  - 0 issue "pki.goog"
+  - 0 issuewild "amazon.com"
   - 0 issue "amazon.com"
+  - 0 issue "globalsign.com"
+  - 0 iodef "mailto:security@kaltura.com"
+  - 0 issuewild "digicert.com"
+  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: kaltura.com
   spf: true
 hosts:
-- cert_expires: Sep 14 23:59:59 2026 GMT
+- cert_expires: Jan 30 23:59:59 2027 GMT
   host: corp.kaltura.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug  8 06:40:44 2026 GMT
+- cert_expires: Jan 28 23:59:59 2027 GMT
   host: developer.kaltura.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 29 23:59:59 2026 GMT
+- cert_expires: Apr 21 23:59:59 2027 GMT
   host: www.kaltura.com
   hsts: true
   hsts_max_age: 31536000
   https: true
-  tls_version: TLSv1.2
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -1377,7 +1380,7 @@ slug: kaltura-domain-security
 source_filename: kaltura-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: corp.kaltura.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.kaltura.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  8 06:40:44 2026 GMT\n  hsts: false\n- host: www.kaltura.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 29 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: kaltura.com\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:security@kaltura.com\"\n  - 0 issuewild \"godaddy.com\"\n  - 0 issuewild \"globalsign.com\"\n  - 0 issue \"ssl.com\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: corp.kaltura.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.kaltura.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 23:59:59 2027 GMT\n  hsts: false\n- host: www.kaltura.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 21 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: kaltura.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"amazon.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 iodef \"mailto:security@kaltura.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/kaltura/security/kaltura-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

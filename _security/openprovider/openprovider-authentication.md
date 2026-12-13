@@ -195,6 +195,36 @@ api_specs:
   slug: openprovider-zoneservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openprovider/openapi/openprovider-zoneservice-api-openapi.yml
+- filename: openprovider-mailcowalias-api-openapi.yml
+  format: yaml
+  label: Openprovider Mailcow Alias API
+  slug: openprovider-mailcowalias-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openprovider/openapi/openprovider-mailcowalias-api-openapi.yml
+- filename: openprovider-mailcowdkim-api-openapi.yml
+  format: yaml
+  label: Openprovider Mailcow Dkim API
+  slug: openprovider-mailcowdkim-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openprovider/openapi/openprovider-mailcowdkim-api-openapi.yml
+- filename: openprovider-mailcowdomain-api-openapi.yml
+  format: yaml
+  label: Openprovider Mailcow Domain API
+  slug: openprovider-mailcowdomain-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openprovider/openapi/openprovider-mailcowdomain-api-openapi.yml
+- filename: openprovider-mailcowmailbox-api-openapi.yml
+  format: yaml
+  label: Openprovider Mailcow Mailbox API
+  slug: openprovider-mailcowmailbox-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openprovider/openapi/openprovider-mailcowmailbox-api-openapi.yml
+- filename: openprovider-mailcoworder-api-openapi.yml
+  format: yaml
+  label: Openprovider Mailcow Order API
+  slug: openprovider-mailcoworder-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openprovider/openapi/openprovider-mailcoworder-api-openapi.yml
 - filename: openprovider-additional-data-api-openapi.yml
   format: yaml
   label: Openprovider Additional Data API

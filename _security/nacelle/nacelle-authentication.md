@@ -123,12 +123,12 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Nacelle Authentication
+name: Nacelle Delta Authentication
 name_suffix: Authentication
 oauth_flows:
 - clientCredentials
-overview: Nacelle secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the clientCredentials flow(s).
-provider_name: Nacelle
+overview: Nacelle Delta secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the clientCredentials flow(s).
+provider_name: Nacelle Delta
 provider_slug: nacelle
 scheme_count: 1
 schemes:

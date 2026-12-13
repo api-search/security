@@ -71,49 +71,41 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: simprogroup.com
   spf: true
-  spf_policy: ~all
-- caa: []
-  dmarc: not_probed
-  dnssec: false
-  domain: simprosuite.com
-  spf: true
-  spf_policy: ~all
 hosts:
-- cert_expires: Sep 24 06:29:55 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
-  host: simprogroup.com
-  hsts: false
+- cert_expires: Jan 20 10:32:49 2027 GMT
+  host: www.simprogroup.com
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 24 06:29:55 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
+- cert_expires: Jan 20 10:32:49 2027 GMT
   host: developer.simprogroup.com
-  hsts: false
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- host: simprosuite.com
-  https: true
-  note: Per-build API host parent domain; apex resolves via regional load balancers (au-lb.simprosuite.com). Individual builds are {build}.simprosuite.com.
-hosts_probed: 3
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Simpro Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Simpro, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Simpro, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Simpro
 provider_slug: simpro
 slug: simpro-domain-security
 source_filename: simpro-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + documentation hosts\nnotes: >-\n  The API itself is served per-build at https://{build}.simprosuite.com, so\n  there is no single global API host to probe. simprosuite.com is the parent\n  domain for customer build subdomains; the apex has no direct A record and\n  resolves through regional load balancers (e.g. au-lb.simprosuite.com). The\n  hosts probed below are the public website and developer/documentation hosts\n  referenced in apis.yml, both fronted by Cloudflare.\nhosts:\n- host: simprogroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: Google Trust Services (WE1)\n  cert_expires: Sep 24 06:29:55 2026 GMT\n  hsts: false\n- host: developer.simprogroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: Google Trust Services (WE1)\n  cert_expires: Sep 24 06:29:55 2026 GMT\n  hsts: false\n- host: simprosuite.com\n  https: true\n  note: Per-build API host parent domain;\
-  \ apex resolves via regional load balancers (au-lb.simprosuite.com). Individual builds are {build}.simprosuite.com.\ndomains:\n- domain: simprogroup.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_policy: '~all'\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: simprosuite.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_policy: '~all'\n  dmarc: not_probed\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.simprogroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 10:32:49 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.simprogroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 10:32:49 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: simprogroup.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/simpro/security/simpro-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Field Service Management
 - Trade

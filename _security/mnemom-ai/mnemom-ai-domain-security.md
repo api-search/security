@@ -389,6 +389,6 @@ tags:
 - Artificial Intelligence
 - Trust
 - Security
-- AgenticInternet
+- Agentic Internet
 - Platform
 ---

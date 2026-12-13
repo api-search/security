@@ -69,12 +69,6 @@ api_specs:
   slug: apideck-categories-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apideck/openapi/apideck-categories-api-openapi.yml
-- filename: apideck-companies-api-openapi.yml
-  format: yaml
-  label: Apideck Companies API
-  slug: apideck-companies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apideck/openapi/apideck-companies-api-openapi.yml
 - filename: apideck-company-info-api-openapi.yml
   format: yaml
   label: Apideck Company Info API
@@ -111,12 +105,6 @@ api_specs:
   slug: apideck-customers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apideck/openapi/apideck-customers-api-openapi.yml
-- filename: apideck-departments-api-openapi.yml
-  format: yaml
-  label: Apideck Departments API
-  slug: apideck-departments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apideck/openapi/apideck-departments-api-openapi.yml
 - filename: apideck-drive-groups-api-openapi.yml
   format: yaml
   label: Apideck Drive Groups API
@@ -141,12 +129,6 @@ api_specs:
   slug: apideck-employee-schedules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apideck/openapi/apideck-employee-schedules-api-openapi.yml
-- filename: apideck-employees-api-openapi.yml
-  format: yaml
-  label: Apideck Employees API
-  slug: apideck-employees-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apideck/openapi/apideck-employees-api-openapi.yml
 - filename: apideck-expense-categories-api-openapi.yml
   format: yaml
   label: Apideck Expense Categories API
@@ -327,6 +309,66 @@ api_specs:
   slug: apideck-webhook-events-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apideck/openapi/apideck-webhook-events-api-openapi.yml
+- filename: apideck-accounting-api-openapi.yml
+  format: yaml
+  label: Apideck Accounting API
+  slug: apideck-accounting-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-accounting-api-openapi.yml
+- filename: apideck-ats-api-openapi.yml
+  format: yaml
+  label: Apideck ATS API
+  slug: apideck-ats-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-ats-api-openapi.yml
+- filename: apideck-crm-api-openapi.yml
+  format: yaml
+  label: Apideck CRM API
+  slug: apideck-crm-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-crm-api-openapi.yml
+- filename: apideck-ecommerce-api-openapi.yml
+  format: yaml
+  label: Apideck Ecommerce API
+  slug: apideck-ecommerce-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-ecommerce-api-openapi.yml
+- filename: apideck-file-storage-api-openapi.yml
+  format: yaml
+  label: Apideck File Storage API
+  slug: apideck-file-storage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-file-storage-api-openapi.yml
+- filename: apideck-hris-api-openapi.yml
+  format: yaml
+  label: Apideck HRIS API
+  slug: apideck-hris-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-hris-api-openapi.yml
+- filename: apideck-issue-tracking-api-openapi.yml
+  format: yaml
+  label: Apideck Issue Tracking API
+  slug: apideck-issue-tracking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-issue-tracking-api-openapi.yml
+- filename: apideck-companies-api-openapi.yml
+  format: yaml
+  label: Apideck Companies API
+  slug: apideck-companies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-companies-api-openapi.yml
+- filename: apideck-departments-api-openapi.yml
+  format: yaml
+  label: Apideck Departments API
+  slug: apideck-departments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-departments-api-openapi.yml
+- filename: apideck-employees-api-openapi.yml
+  format: yaml
+  label: Apideck Employees API
+  slug: apideck-employees-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-employees-api-openapi.yml
 auth_types:
 - apiKey
 description: ''
@@ -384,4 +426,8 @@ tags:
 - Integration
 - Unified API
 - A2A
+- Accounting
+- ERP
+- Software-as-a-Service
+- Fintech
 ---

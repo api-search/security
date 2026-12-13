@@ -6,6 +6,78 @@ api_specs:
   slug: microsoft-azure-blob-storage-azure-storage-blob-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-blob-storage/openapi/microsoft-azure-blob-storage-azure-storage-blob-service-api-openapi.yml
+- filename: microsoft-azure-blob-storage-append-blobs-api-openapi.yml
+  format: yaml
+  label: Azure Blob Storage Append Blobs API
+  slug: microsoft-azure-blob-storage-append-blobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-blob-storage/openapi/microsoft-azure-blob-storage-append-blobs-api-openapi.yml
+- filename: microsoft-azure-blob-storage-appendblob-api-openapi.yml
+  format: yaml
+  label: Azure Blob Storage Appendblob API
+  slug: microsoft-azure-blob-storage-appendblob-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-blob-storage/openapi/microsoft-azure-blob-storage-appendblob-api-openapi.yml
+- filename: microsoft-azure-blob-storage-azure-blob-storage-rest-api-api-openapi.yml
+  format: yaml
+  label: Azure Blob Storage Azure Blob Storage REST API
+  slug: microsoft-azure-blob-storage-azure-blob-storage-rest-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-blob-storage/openapi/microsoft-azure-blob-storage-azure-blob-storage-rest-api-api-openapi.yml
+- filename: microsoft-azure-blob-storage-blob-api-openapi.yml
+  format: yaml
+  label: Azure Blob Storage Blob API
+  slug: microsoft-azure-blob-storage-blob-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-blob-storage/openapi/microsoft-azure-blob-storage-blob-api-openapi.yml
+- filename: microsoft-azure-blob-storage-blobs-api-openapi.yml
+  format: yaml
+  label: Azure Blob Storage Blobs API
+  slug: microsoft-azure-blob-storage-blobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-blob-storage/openapi/microsoft-azure-blob-storage-blobs-api-openapi.yml
+- filename: microsoft-azure-blob-storage-block-blobs-api-openapi.yml
+  format: yaml
+  label: Azure Blob Storage Block Blobs API
+  slug: microsoft-azure-blob-storage-block-blobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-blob-storage/openapi/microsoft-azure-blob-storage-block-blobs-api-openapi.yml
+- filename: microsoft-azure-blob-storage-blockblob-api-openapi.yml
+  format: yaml
+  label: Azure Blob Storage Blockblob API
+  slug: microsoft-azure-blob-storage-blockblob-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-blob-storage/openapi/microsoft-azure-blob-storage-blockblob-api-openapi.yml
+- filename: microsoft-azure-blob-storage-container-api-openapi.yml
+  format: yaml
+  label: Azure Blob Storage Container API
+  slug: microsoft-azure-blob-storage-container-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-blob-storage/openapi/microsoft-azure-blob-storage-container-api-openapi.yml
+- filename: microsoft-azure-blob-storage-containers-api-openapi.yml
+  format: yaml
+  label: Azure Blob Storage Containers API
+  slug: microsoft-azure-blob-storage-containers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-blob-storage/openapi/microsoft-azure-blob-storage-containers-api-openapi.yml
+- filename: microsoft-azure-blob-storage-page-blobs-api-openapi.yml
+  format: yaml
+  label: Azure Blob Storage Page Blobs API
+  slug: microsoft-azure-blob-storage-page-blobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-blob-storage/openapi/microsoft-azure-blob-storage-page-blobs-api-openapi.yml
+- filename: microsoft-azure-blob-storage-pageblob-api-openapi.yml
+  format: yaml
+  label: Azure Blob Storage Pageblob API
+  slug: microsoft-azure-blob-storage-pageblob-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-blob-storage/openapi/microsoft-azure-blob-storage-pageblob-api-openapi.yml
+- filename: microsoft-azure-blob-storage-service-api-openapi.yml
+  format: yaml
+  label: Azure Blob Storage Service API
+  slug: microsoft-azure-blob-storage-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-blob-storage/openapi/microsoft-azure-blob-storage-service-api-openapi.yml
 description: ''
 domains:
 - caa:

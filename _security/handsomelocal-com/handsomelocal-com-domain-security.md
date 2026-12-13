@@ -31,7 +31,7 @@ summary_line: TLSv1.3
 tags:
 - Real Estate
 - Home Services
-- TradeWebsites
+- Trade Websites
 - Directory
 - United Kingdom
 - US

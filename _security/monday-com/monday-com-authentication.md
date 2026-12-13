@@ -8,7 +8,7 @@ api_specs:
   label: Monday.com API
   slug: monday-com
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/monday-com/asyncapi/monday-com-webhooks-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/monday-com/refs/heads/main/asyncapi/monday-com-webhooks-asyncapi.yml
 - filename: monday-com-monday-com-platform-graphql-api-api-openapi.yml
   format: yaml
   label: Monday.com Platform GraphQL API

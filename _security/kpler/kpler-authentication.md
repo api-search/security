@@ -2,6 +2,12 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
+- filename: kpler-lng-api-openapi.yml
+  format: yaml
+  label: Kpler LNG API
+  slug: kpler-lng-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kpler/openapi/kpler-lng-api-openapi.yml
 - filename: kpler-aggregations-api-openapi.yml
   format: yaml
   label: Kpler Aggregations API

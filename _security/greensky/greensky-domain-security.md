@@ -36,7 +36,7 @@ tags:
 - Consumer Financing
 - Point of Sale Lending
 - Home Improvement
-- healthcare-financing
+- Healthcare Financing
 - Loan Servicing
 - Merchant Services
 ---

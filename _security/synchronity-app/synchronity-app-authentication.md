@@ -45,7 +45,7 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/synchronity-app/openapi/synchronity-app-products-api-openapi.yml
 auth_types: []
-description: Authentication schemes for Synchronity
+description: Authentication for Synchronity uses Agent Identity Tokens (AIT) which are RS256‑signed JWTs.
 kind: authentication
 layout: security
 mechanism_count: 1
@@ -60,21 +60,22 @@ scheme_count: 1
 schemes:
 - evidence: 'The token goes into your MCP client''s Authorization: Bearer <token> header (the SDK handles this automatically).'
   header: Authorization
-  how_to_obtain: POST https://api.synchronity.app/v1/auth/agents/register
+  how_to_obtain: POST https://api.synchronity.app/v1/auth/agents/register with a JSON body containing "agent_name" and "scopes"; the response returns a JWT token.
   location: header
-  name: Agent Identity Token
+  name: Agent Identity Token (AIT)
   type: http-bearer
 slug: synchronity-app-authentication
 source_filename: synchronity-app-authentication.yml
 source_heading: Authentication Profile
 source_url: https://synchronity.app/docs/concepts/identity
-source_yaml: "generated: '2026-11-25'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://synchronity.app/docs/concepts/identity\nsources:\n- https://synchronity.app/docs/concepts/identity\n- https://synchronity.app/docs/quickstart\ndescription: Authentication schemes for Synchronity\nschemes:\n- type: http-bearer\n  name: Agent Identity Token\n  evidence: 'The token goes into your MCP client''s Authorization: Bearer <token> header (the SDK handles this automatically).'\n  location: header\n  header: Authorization\n  how_to_obtain: POST https://api.synchronity.app/v1/auth/agents/register\ndocs: https://synchronity.app/docs/concepts/identity\n"
+source_yaml: "generated: '2026-11-26'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://synchronity.app/docs/concepts/identity\nsources:\n- https://synchronity.app/docs/concepts/identity\n- https://synchronity.app/docs/quickstart\ndescription: Authentication for Synchronity uses Agent Identity Tokens (AIT) which are RS256‑signed JWTs.\nschemes:\n- type: http-bearer\n  name: Agent Identity Token (AIT)\n  evidence: 'The token goes into your MCP client''s Authorization: Bearer <token> header (the SDK handles this automatically).'\n  location: header\n  header: Authorization\n  how_to_obtain: POST https://api.synchronity.app/v1/auth/agents/register with a JSON body containing \"agent_name\" and \"scopes\"; the response\n    returns a JWT token.\nnote: No OAuth2 client_credentials or other flows are described for initial authentication; the only credential flow is the AIT registration endpoint.\ndocs: https://synchronity.app/docs/concepts/identity\n"
 source_yaml_url: https://artifacts.apis.io/synchronity-app/authentication/synchronity-app-authentication.yml
 summary_line: 1 scheme
 tags:
-- Commerce
-- AI
-- Agents
-- Integration
-- E-commerce
+- Commerce Infrastructure
+- AI Assistant
+- Storefront Integration
+- Identity Tokens
+- Human Delegation
+- Unified Gateway
 ---

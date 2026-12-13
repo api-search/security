@@ -2,8 +2,8 @@
 api_specs:
 - filename: synoptic-com-asyncapi.yaml
   format: yaml
-  label: Synoptic AsyncAPI
-  slug: synoptic-asyncapi
+  label: Synoptic Streaming API
+  slug: synoptic-streaming-api
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/synoptic-com/asyncapi/synoptic-com-asyncapi.yaml
 - filename: synoptic-com-openapi-generated.yml
@@ -47,9 +47,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/synoptic-com/security/synoptic-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- Data
-- Real-time
+- Company
+- Real-Time Data
 - Finance
-- News
-- API
+- News API
+- WebSocket
 ---

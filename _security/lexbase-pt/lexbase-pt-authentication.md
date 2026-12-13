@@ -68,7 +68,7 @@ source_yaml_url: https://artifacts.apis.io/lexbase-pt/authentication/lexbase-pt-
 summary_line: http · 1 scheme
 tags:
 - Legal Tech
-- PortugueseLaw
+- Portuguese Law
 - Search
 - AI Integration
 ---

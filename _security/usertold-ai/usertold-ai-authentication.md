@@ -191,7 +191,7 @@ source_yaml: "generated: '2026-11-27'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/usertold-ai/authentication/usertold-ai-authentication.yml
 summary_line: 1 scheme
 tags:
-- AI
+- Artificial Intelligence
 - Analytics
 - User Experience
 - Feedback

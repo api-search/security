@@ -109,7 +109,7 @@ description: ''
 kind: authentication
 layout: security
 mechanism_count: 0
-method: searched
+method: none
 name: i6eal Open AI Data API Authentication
 name_suffix: Authentication
 oauth_flows: []
@@ -122,7 +122,7 @@ slug: i6eal-open-ai-data-api-authentication
 source_filename: i6eal-open-ai-data-api-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-08-09'\nmethod: searched\nsource: https://i6eal.de/openapi.json\ndocs: https://i6eal.de/en/tools/data/\nsummary:\n  types: []\n  api_key_in: []\n  oauth2_flows: []\n  model: none\n  statement: >-\n    The API requires no authentication of any kind. The OpenAPI 3.0.3 document declares a\n    document-level `security: []` (explicitly no security applied) and defines no\n    `components.securitySchemes`. Every one of the 83 GET operations is an anonymously\n    readable static file served from CloudFront. The provider states this posture in the\n    OpenAPI `info.description` verbatim: \"No authentication, no registration, no rate limit,\n    no quota.\"\nschemes: []\nobserved:\n  document_level_security: []\n  security_schemes_declared: 0\n  operations_requiring_auth: 0\n  operations_total: 83\n  registration_required: false\n  api_key_required: false\n  cors:\n    access_control_allow_origin: '*'\n    access_control_expose_headers: Content-Length,Last-Modified\n\
+source_yaml: "generated: '2026-08-09'\nmethod: none\nsource: https://i6eal.de/openapi.json\ndocs: https://i6eal.de/en/tools/data/\nsummary:\n  types: []\n  api_key_in: []\n  oauth2_flows: []\n  model: none\n  statement: >-\n    The API requires no authentication of any kind. The OpenAPI 3.0.3 document declares a\n    document-level `security: []` (explicitly no security applied) and defines no\n    `components.securitySchemes`. Every one of the 83 GET operations is an anonymously\n    readable static file served from CloudFront. The provider states this posture in the\n    OpenAPI `info.description` verbatim: \"No authentication, no registration, no rate limit,\n    no quota.\"\nschemes: []\nobserved:\n  document_level_security: []\n  security_schemes_declared: 0\n  operations_requiring_auth: 0\n  operations_total: 83\n  registration_required: false\n  api_key_required: false\n  cors:\n    access_control_allow_origin: '*'\n    access_control_expose_headers: Content-Length,Last-Modified\n\
   \    note: >-\n      Confirmed live on 2026-08-09 with an Origin: https://example.com request against\n      https://i6eal.de/data/ki-aufsichtsmonitor/index.json — browser-side fetches are\n      permitted from any origin without credentials.\nx-evidence:\n  - fetched: '2026-08-09'\n    url: https://i6eal.de/openapi.json\n    http_status: 200\n    note: 'security: [] at document level; components.securitySchemes absent'\n  - fetched: '2026-08-09'\n    url: https://i6eal.de/data/ki-aufsichtsmonitor/index.json\n    http_status: 200\n    note: anonymous GET returned a full 82,726-byte JSON payload with no credentials\ncross_links:\n  conventions: conventions/i6eal-open-ai-data-api-conventions.yml\n  conformance: conformance/i6eal-open-ai-data-api-conformance.yml\n"
 source_yaml_url: https://artifacts.apis.io/i6eal-open-ai-data-api/authentication/i6eal-open-ai-data-api-authentication.yml
 summary_line: 0 schemes

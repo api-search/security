@@ -35,7 +35,7 @@ tags:
 - Insurtech
 - Insurance
 - Underwriting
-- RiskOps
+- Risk Ops
 - Policy Lifecycle
 - Artificial Intelligence
 ---

@@ -33,6 +33,6 @@ tags:
 - Company
 - Medical Devices
 - Diabetes
-- WearableTech
-- InsulinPatch
+- Wearable Tech
+- Insulin Patch
 ---

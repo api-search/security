@@ -44,7 +44,7 @@ api_specs:
   url: https://artifacts.apis.io/metadao/openapi/metadao-launches-api-openapi.yml
 - filename: metadao-market-data-api-openapi.yml
   format: yaml
-  label: MetaDAO Market data API
+  label: MetaDAO Market Data API
   slug: metadao-market-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/metadao/openapi/metadao-market-data-api-openapi.yml

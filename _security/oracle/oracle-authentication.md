@@ -1,6 +1,7 @@
 ---
 anonymous_access: false
-api_key_in: []
+api_key_in:
+- header
 api_specs:
 - filename: oracle-accessgovernancecp-api-openapi.yml
   format: yaml
@@ -1652,12 +1653,6 @@ api_specs:
   slug: oracle-subscribers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle/openapi/oracle-subscribers-api-openapi.yml
-- filename: oracle-subscription-api-openapi.yml
-  format: yaml
-  label: Oracle Subscription API
-  slug: oracle-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle/openapi/oracle-subscription-api-openapi.yml
 - filename: oracle-suppression-tag-api-openapi.yml
   format: yaml
   label: Oracle ${suppression Tag} API
@@ -1754,12 +1749,6 @@ api_specs:
   slug: oracle-work-request-tag-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle/openapi/oracle-work-request-tag-api-openapi.yml
-- filename: oracle-workrequest-api-openapi.yml
-  format: yaml
-  label: Oracle Work Request API
-  slug: oracle-workrequest-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle/openapi/oracle-workrequest-api-openapi.yml
 - filename: oracle-zpr-api-openapi.yml
   format: yaml
   label: Oracle Zpr API
@@ -1892,6 +1881,12 @@ api_specs:
   slug: oracle-service-catalog-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle/openapi/oracle-service-catalog-api-openapi.yml
+- filename: oracle-subscription-api-openapi.yml
+  format: yaml
+  label: Oracle Subscription API
+  slug: oracle-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle/openapi/oracle-subscription-api-openapi.yml
 - filename: oracle-threat-intel-api-openapi.yml
   format: yaml
   label: Oracle Threat Intel API
@@ -1922,8 +1917,14 @@ api_specs:
   slug: oracle-work-requests-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle/openapi/oracle-work-requests-api-openapi.yml
+- filename: oracle-workrequest-api-openapi.yml
+  format: yaml
+  label: Oracle Work Request API
+  slug: oracle-workrequest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle/openapi/oracle-workrequest-api-openapi.yml
 auth_types:
-- http
+- apiKey
 description: ''
 kind: authentication
 layout: security
@@ -1932,24 +1933,25 @@ method: derived
 name: Oracle Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Oracle secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
+overview: Oracle secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
 provider_name: Oracle
 provider_slug: oracle
 scheme_count: 1
 schemes:
-- description: OCI uses a custom request signing scheme based on RSA key pairs. Each API request must include an Authorization header with the signature computed from the request headers, method, and path. See https://docs.oracle.com/en-us/iaas/Content/API/Concepts/signingrequests.htm
-  name: ociRequestSigning
-  scheme: bearer
+- in: header
+  name: ApiKey
+  parameter: Authorization
   sources:
-  - openapi/oci-compute-api-openapi.yml
-  type: http
+  - openapi/oracle-redirect-api-openapi.yml
+  - openapi/oracle-waas-api-openapi.yml
+  type: apiKey
 slug: oracle-authentication
 source_filename: oracle-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/oci-compute-api-openapi.yml\nsummary:\n  types:\n  - http\nschemes:\n- name: ociRequestSigning\n  type: http\n  scheme: bearer\n  description: OCI uses a custom request signing scheme based on RSA key pairs. Each API request\n    must include an Authorization header with the signature computed from the request headers,\n    method, and path. See https://docs.oracle.com/en-us/iaas/Content/API/Concepts/signingrequests.htm\n  sources:\n  - openapi/oci-compute-api-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/oracle-redirect-api-openapi.yml, openapi/oracle-waas-api-openapi.yml\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\nschemes:\n- name: ApiKey\n  type: apiKey\n  in: header\n  parameter: Authorization\n  sources:\n  - openapi/oracle-redirect-api-openapi.yml\n  - openapi/oracle-waas-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/oracle/authentication/oracle-authentication.yml
-summary_line: http · 1 scheme
+summary_line: apiKey · 1 scheme
 tags:
 - Oracle
 - Cloud

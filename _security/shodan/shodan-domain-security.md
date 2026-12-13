@@ -90,26 +90,71 @@ api_specs:
   slug: shodan-utility-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shodan/openapi/shodan-utility-api-openapi.yml
+- filename: shodan-account-methods-api-openapi.yml
+  format: yaml
+  label: Shodan Account Methods API
+  slug: shodan-account-methods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-account-methods-api-openapi.yml
+- filename: shodan-api-status-methods-api-openapi.yml
+  format: yaml
+  label: Shodan API Status Methods API
+  slug: shodan-api-status-methods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-api-status-methods-api-openapi.yml
+- filename: shodan-bulk-data-enterprise-api-openapi.yml
+  format: yaml
+  label: Shodan Bulk Data (Enterprise) API
+  slug: shodan-bulk-data-enterprise-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-bulk-data-enterprise-api-openapi.yml
+- filename: shodan-directory-methods-api-openapi.yml
+  format: yaml
+  label: Shodan Directory Methods API
+  slug: shodan-directory-methods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-directory-methods-api-openapi.yml
+- filename: shodan-dns-methods-api-openapi.yml
+  format: yaml
+  label: Shodan DNS Methods API
+  slug: shodan-dns-methods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-dns-methods-api-openapi.yml
+- filename: shodan-manage-organization-enterprise-api-openapi.yml
+  format: yaml
+  label: Shodan Manage Organization (Enterprise) API
+  slug: shodan-manage-organization-enterprise-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-manage-organization-enterprise-api-openapi.yml
+- filename: shodan-utility-methods-api-openapi.yml
+  format: yaml
+  label: Shodan Utility Methods API
+  slug: shodan-utility-methods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-utility-methods-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: shodan.io
   spf: true
 hosts:
-- cert_expires: Sep 18 10:18:31 2026 GMT
+- cert_expires: Jan 14 13:22:10 2027 GMT
   host: www.shodan.io
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 18 10:18:31 2026 GMT
+- cert_expires: Jan 14 13:22:10 2027 GMT
   host: developer.shodan.io
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 18 10:18:31 2026 GMT
+- cert_expires: Jan 14 13:22:10 2027 GMT
   host: api.shodan.io
   hsts: null
   https: true
@@ -127,7 +172,7 @@ slug: shodan-domain-security
 source_filename: shodan-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.shodan.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 10:18:31 2026 GMT\n  hsts: false\n- host: developer.shodan.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 10:18:31 2026 GMT\n  hsts: false\n- host: api.shodan.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 10:18:31 2026 GMT\n  hsts: null\ndomains:\n- domain: shodan.io\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.shodan.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 13:22:10 2027 GMT\n  hsts: false\n- host: developer.shodan.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 13:22:10 2027 GMT\n  hsts: false\n- host: api.shodan.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 13:22:10 2027 GMT\n  hsts: null\ndomains:\n- domain: shodan.io\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/shodan/security/shodan-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

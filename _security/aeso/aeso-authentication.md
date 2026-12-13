@@ -64,12 +64,6 @@ api_specs:
   slug: aeso-poolparticipantlist-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/aeso/openapi/aeso-poolparticipantlist-api-openapi.yml
-- filename: aeso-price-api-openapi.yml
-  format: yaml
-  label: AESO Price API
-  slug: aeso-price-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/aeso/openapi/aeso-price-api-openapi.yml
 - filename: aeso-unitcommitment-api-openapi.yml
   format: yaml
   label: AESO Unit Commitment API
@@ -82,6 +76,12 @@ api_specs:
   slug: aeso-asset-list-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/aeso/openapi/aeso-asset-list-api-openapi.yml
+- filename: aeso-price-api-openapi.yml
+  format: yaml
+  label: AESO Price API
+  slug: aeso-price-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/aeso/openapi/aeso-price-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

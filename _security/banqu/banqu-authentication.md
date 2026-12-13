@@ -197,7 +197,7 @@ tags:
 - EUDR
 - Carbon Accounting
 - Recycling
-- smallholder-farmers
+- Smallholder Farmers
 - Distributed Ledger
 - Supplier Management
 ---

@@ -42,7 +42,7 @@ summary_line: 2 schemes
 tags:
 - Company
 - Travel
-- TaxResidency
-- AI
+- Tax Residency
+- Artificial Intelligence
 - Schengen
 ---

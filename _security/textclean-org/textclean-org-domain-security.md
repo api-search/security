@@ -32,9 +32,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/textclean-org/security/textclean-org-domain-security.yml
 summary_line: TLSv1.3
 tags:
-- Company
-- TextCleaning
-- BrowserTool
-- PrivacyFocused
+- Text Cleaning
+- Privacy
+- Browser Tool
 - Sweden
+- Open Source
 ---

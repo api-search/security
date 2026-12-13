@@ -189,14 +189,14 @@ source_yaml: "generated: '2026-08-11'\nmethod: searched\nsource: >-\n  https://d
 source_yaml_url: https://artifacts.apis.io/d-tools/authentication/d-tools-authentication.yml
 summary_line: 0 schemes
 tags:
-- av-integration
+- AV Integration
 - Systems Integration
 - Project Management
 - Estimation
 - Quoting
 - Field Service Management
 - Construction Technology
-- low-voltage
+- Low Voltage
 - Product Catalog
 - ERP Integration
 - Vertical SaaS

@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/aipp-dev/security/aipp-dev-domain-sec
 summary_line: TLSv1.3 · DMARC
 tags:
 - Lightning
-- base-usdc
+- Base Usdc
 - Digital Actions
 - Developer Tools
 - AI Agents

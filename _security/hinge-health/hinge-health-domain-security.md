@@ -40,7 +40,7 @@ tags:
 - Digital Therapeutics
 - Wearables
 - Enso
-- HingeConnect
+- Hinge Connect
 - EMR Interoperability
 - Health Plans
 - Employer Health

@@ -38,12 +38,6 @@ api_specs:
   slug: flyitalyadsb-keys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/flyitalyadsb/openapi/flyitalyadsb-keys-api-openapi.yml
-- filename: flyitalyadsb-live-api-openapi.yml
-  format: yaml
-  label: FlyItalyADSB Live API
-  slug: flyitalyadsb-live-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/flyitalyadsb/openapi/flyitalyadsb-live-api-openapi.yml
 - filename: flyitalyadsb-watch-api-openapi.yml
   format: yaml
   label: FlyItalyADSB Watch API

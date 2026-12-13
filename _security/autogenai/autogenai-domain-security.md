@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/autogenai/security/autogenai-domain-s
 summary_line: TLSv1.3 · DMARC
 tags:
 - Artificial Intelligence
-- ProposalWriting
+- Proposal Writing
 - Enterprise
 - Government
 - Software-as-a-Service

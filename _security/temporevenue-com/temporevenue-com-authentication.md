@@ -44,9 +44,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: derived\nsource: openapi/temporev
 source_yaml_url: https://artifacts.apis.io/temporevenue-com/authentication/temporevenue-com-authentication.yml
 summary_line: http · 1 scheme
 tags:
-- AI
+- Artificial Intelligence
 - Contract
+- Software-as-a-Service
 - Automation
-- Freelance
-- SmallBusiness
+- Freelancers
 ---

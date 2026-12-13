@@ -2,12 +2,66 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: cloudgpu-app-api-openapi.json
-  format: json
-  label: CloudGPU API API
-  slug: cloudgpu-api-api
+- filename: cloudgpu-app-agent-compute-api-openapi.yml
+  format: yaml
+  label: CloudGPU Agent Compute API
+  slug: cloudgpu-app-agent-compute-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/cloudgpu-app/openapi/_original/cloudgpu-app-api-openapi.json
+  url: https://artifacts.apis.io/cloudgpu-app/openapi/cloudgpu-app-agent-compute-api-openapi.yml
+- filename: cloudgpu-app-agent-connect-api-openapi.yml
+  format: yaml
+  label: CloudGPU Agent connect API
+  slug: cloudgpu-app-agent-connect-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudgpu-app/openapi/cloudgpu-app-agent-connect-api-openapi.yml
+- filename: cloudgpu-app-agent-persistence-api-openapi.yml
+  format: yaml
+  label: CloudGPU Agent persistence API
+  slug: cloudgpu-app-agent-persistence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudgpu-app/openapi/cloudgpu-app-agent-persistence-api-openapi.yml
+- filename: cloudgpu-app-billing-api-openapi.yml
+  format: yaml
+  label: CloudGPU Billing API
+  slug: cloudgpu-app-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudgpu-app/openapi/cloudgpu-app-billing-api-openapi.yml
+- filename: cloudgpu-app-files-api-openapi.yml
+  format: yaml
+  label: CloudGPU Files API
+  slug: cloudgpu-app-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudgpu-app/openapi/cloudgpu-app-files-api-openapi.yml
+- filename: cloudgpu-app-gpu-api-openapi.yml
+  format: yaml
+  label: CloudGPU GPU API
+  slug: cloudgpu-app-gpu-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudgpu-app/openapi/cloudgpu-app-gpu-api-openapi.yml
+- filename: cloudgpu-app-jobs-api-openapi.yml
+  format: yaml
+  label: CloudGPU Jobs API
+  slug: cloudgpu-app-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudgpu-app/openapi/cloudgpu-app-jobs-api-openapi.yml
+- filename: cloudgpu-app-models-api-openapi.yml
+  format: yaml
+  label: CloudGPU Models API
+  slug: cloudgpu-app-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudgpu-app/openapi/cloudgpu-app-models-api-openapi.yml
+- filename: cloudgpu-app-public-api-openapi.yml
+  format: yaml
+  label: CloudGPU Public API
+  slug: cloudgpu-app-public-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudgpu-app/openapi/cloudgpu-app-public-api-openapi.yml
+- filename: cloudgpu-app-storage-api-openapi.yml
+  format: yaml
+  label: CloudGPU Storage API
+  slug: cloudgpu-app-storage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudgpu-app/openapi/cloudgpu-app-storage-api-openapi.yml
 auth_types: []
 description: Authentication for CloudGPU API
 kind: authentication

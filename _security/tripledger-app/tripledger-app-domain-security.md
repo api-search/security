@@ -36,7 +36,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Travel
-- TaxResidency
-- AI
+- Tax Residency
+- Artificial Intelligence
 - Schengen
 ---

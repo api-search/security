@@ -38,7 +38,7 @@ summary_line: 1 scheme
 tags:
 - Cryptocurrency
 - Payments
-- Non-Custodial
+- Non-custodial
 - Merchants
 - Gateways
 ---

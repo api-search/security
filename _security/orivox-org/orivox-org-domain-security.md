@@ -31,10 +31,10 @@ source_yaml: "generated: '2026-11-20'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/orivox-org/security/orivox-org-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- AI website builder
+- AI Website Builder
 - No-Code
 - Managed Hosting
 - Domain connection
-- SEO optimization
+- SEO Optimization
 - Business websites
 ---

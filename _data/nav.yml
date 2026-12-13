@@ -44,6 +44,11 @@ header:
     label: APIs
     url: https://apis.io/apis/
 
+  # Open-source repos providers publish for developers and agents (2026-12-07).
+  - key: tools
+    label: Tools
+    url: https://apis.io/tools/
+
   # Ways to slice the catalog. This is the menu most visitors actually want:
   # last week's top queries were capability- and company-shaped ("images",
   # "weather", "mailgun", "payment processing", "RAG"), not spec-format shaped.
@@ -123,6 +128,8 @@ header:
           - { key: a2a, label: A2A Agent Cards, url: 'https://apis.io/a2a/' }
           - { key: ard, label: Agent Discovery, url: 'https://apis.io/ard/' }
           - { key: skills, label: Agent Skills, url: 'https://apis.io/agent-skills/' }
+          # Provider command-line interfaces (2026-12-07), beside MCP Servers and Agent Skills.
+          - { key: clis, label: CLIs, url: 'https://apis.io/clis/' }
           - { key: llms-txt, label: llms.txt, url: 'https://apis.io/llms-txt/' }
           - { key: ai-catalog, label: AI Catalog, url: 'https://apis.io/ai-catalog/' }
           - { key: agentic-commerce, label: Agentic Commerce, url: 'https://apis.io/agentic-commerce/' }
@@ -208,6 +215,8 @@ header:
         items:
           - { key: analytics, label: Analytics, url: 'https://apis.io/analytics/' }
           - { key: search-terms, label: Search Terms, url: 'https://apis.io/search-terms/' }
+          # Weekly growth of every section, embeddable (scripts/build_growth_charts.py, Kin 2026-12-09).
+          - { key: charts, label: Charts, url: 'https://apis.io/charts/' }
       - header: APIs.io
         items:
           - { key: about, label: About, url: 'https://apis.io/about/' }

@@ -1,4 +1,53 @@
 ---
+api_specs:
+- filename: getyourguide-bookings-api-openapi.yml
+  format: yaml
+  label: GetYourGuide Bookings API
+  slug: getyourguide-bookings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getyourguide/openapi/getyourguide-bookings-api-openapi.yml
+- filename: getyourguide-carts-api-openapi.yml
+  format: yaml
+  label: GetYourGuide Carts API
+  slug: getyourguide-carts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getyourguide/openapi/getyourguide-carts-api-openapi.yml
+- filename: getyourguide-categories-api-openapi.yml
+  format: yaml
+  label: GetYourGuide Categories API
+  slug: getyourguide-categories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getyourguide/openapi/getyourguide-categories-api-openapi.yml
+- filename: getyourguide-configuration-api-openapi.yml
+  format: yaml
+  label: GetYourGuide Configuration API
+  slug: getyourguide-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getyourguide/openapi/getyourguide-configuration-api-openapi.yml
+- filename: getyourguide-options-api-openapi.yml
+  format: yaml
+  label: GetYourGuide Options API
+  slug: getyourguide-options-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getyourguide/openapi/getyourguide-options-api-openapi.yml
+- filename: getyourguide-reviews-api-openapi.yml
+  format: yaml
+  label: GetYourGuide Reviews API
+  slug: getyourguide-reviews-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getyourguide/openapi/getyourguide-reviews-api-openapi.yml
+- filename: getyourguide-suppliers-api-openapi.yml
+  format: yaml
+  label: GetYourGuide Suppliers API
+  slug: getyourguide-suppliers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getyourguide/openapi/getyourguide-suppliers-api-openapi.yml
+- filename: getyourguide-tours-api-openapi.yml
+  format: yaml
+  label: GetYourGuide Tours API
+  slug: getyourguide-tours-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/getyourguide/openapi/getyourguide-tours-api-openapi.yml
 description: ''
 domains:
 - caa:

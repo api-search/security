@@ -152,6 +152,36 @@ api_specs:
   slug: activepieces-variables-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/activepieces/openapi/activepieces-variables-api-openapi.yml
+- filename: activepieces-ai-capabilities-api-openapi.yml
+  format: yaml
+  label: Activepieces AI Capabilities API
+  slug: activepieces-ai-capabilities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/activepieces/openapi/activepieces-ai-capabilities-api-openapi.yml
+- filename: activepieces-ai-model-tiers-api-openapi.yml
+  format: yaml
+  label: Activepieces AI Model Tiers API
+  slug: activepieces-ai-model-tiers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/activepieces/openapi/activepieces-ai-model-tiers-api-openapi.yml
+- filename: activepieces-ai-providers-api-openapi.yml
+  format: yaml
+  label: Activepieces AI Providers API
+  slug: activepieces-ai-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/activepieces/openapi/activepieces-ai-providers-api-openapi.yml
+- filename: activepieces-ai-usage-api-openapi.yml
+  format: yaml
+  label: Activepieces AI Usage API
+  slug: activepieces-ai-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/activepieces/openapi/activepieces-ai-usage-api-openapi.yml
+- filename: activepieces-platform-configuration-api-openapi.yml
+  format: yaml
+  label: Activepieces Platform Configuration API
+  slug: activepieces-platform-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/activepieces/openapi/activepieces-platform-configuration-api-openapi.yml
 auth_types:
 - http
 description: ''

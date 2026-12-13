@@ -48,8 +48,8 @@ source_yaml_url: https://artifacts.apis.io/playable/security/playable-trust-cent
 summary_line: ISO 27001:2022, ISAE 3000 Type 2, GDPR
 tags:
 - Company
-- marketing-gamification
-- interactive-marketing
+- Marketing Gamification
+- Interactive Marketing
 - Campaign Management
 - Zero-Party Data
 - Lead Generation

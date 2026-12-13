@@ -42,12 +42,6 @@ api_specs:
   slug: amberdata-addresses-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amberdata/openapi/amberdata-addresses-api-openapi.yml
-- filename: amberdata-analytics-api-openapi.yml
-  format: yaml
-  label: Amberdata Analytics API
-  slug: amberdata-analytics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amberdata/openapi/amberdata-analytics-api-openapi.yml
 - filename: amberdata-blocks-api-openapi.yml
   format: yaml
   label: Amberdata Blocks API
@@ -72,18 +66,6 @@ api_specs:
   slug: amberdata-depth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amberdata/openapi/amberdata-depth-api-openapi.yml
-- filename: amberdata-dex-api-openapi.yml
-  format: yaml
-  label: Amberdata Dex API
-  slug: amberdata-dex-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amberdata/openapi/amberdata-dex-api-openapi.yml
-- filename: amberdata-exchanges-api-openapi.yml
-  format: yaml
-  label: Amberdata Exchanges API
-  slug: amberdata-exchanges-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amberdata/openapi/amberdata-exchanges-api-openapi.yml
 - filename: amberdata-lending-api-openapi.yml
   format: yaml
   label: Amberdata Lending API
@@ -96,12 +78,6 @@ api_specs:
   slug: amberdata-liquidity-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amberdata/openapi/amberdata-liquidity-api-openapi.yml
-- filename: amberdata-metrics-api-openapi.yml
-  format: yaml
-  label: Amberdata Metrics API
-  slug: amberdata-metrics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amberdata/openapi/amberdata-metrics-api-openapi.yml
 - filename: amberdata-ohlcv-api-openapi.yml
   format: yaml
   label: Amberdata Ohlcv API
@@ -162,42 +138,71 @@ api_specs:
   slug: amberdata-volumes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amberdata/openapi/amberdata-volumes-api-openapi.yml
+- filename: amberdata-analytics-api-openapi.yml
+  format: yaml
+  label: Amberdata Analytics API
+  slug: amberdata-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amberdata/openapi/amberdata-analytics-api-openapi.yml
+- filename: amberdata-dex-api-openapi.yml
+  format: yaml
+  label: Amberdata DEX API
+  slug: amberdata-dex-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amberdata/openapi/amberdata-dex-api-openapi.yml
+- filename: amberdata-exchanges-api-openapi.yml
+  format: yaml
+  label: Amberdata Exchanges API
+  slug: amberdata-exchanges-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amberdata/openapi/amberdata-exchanges-api-openapi.yml
 - filename: amberdata-market-cap-api-openapi.yml
   format: yaml
   label: Amberdata Market Cap API
   slug: amberdata-market-cap-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amberdata/openapi/amberdata-market-cap-api-openapi.yml
+- filename: amberdata-metrics-api-openapi.yml
+  format: yaml
+  label: Amberdata Metrics API
+  slug: amberdata-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amberdata/openapi/amberdata-metrics-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: amberdata.io
   spf: true
 - caa: []
-  dmarc: true
-  dmarc_policy: quarantine
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
-  domain: amberdata.com
-  spf: true
+  domain: web3api.io
+  spf: false
 hosts:
-- cert_expires: Sep 16 02:24:51 2026 GMT
+- cert_expires: Mar  4 19:45:58 2027 GMT
   host: www.amberdata.io
   hsts: true
-  hsts_max_age: 31536000
+  hsts_max_age: 0
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 18 05:44:09 2026 GMT
+- cert_expires: Jan 17 13:07:22 2027 GMT
   host: docs.amberdata.io
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  1 23:59:59 2027 GMT
-  host: api.amberdata.com
-  hsts: null
+- cert_expires: Jan 26 23:59:59 2027 GMT
+  host: ws.web3api.io
+  hsts: false
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -213,7 +218,7 @@ slug: amberdata-domain-security
 source_filename: amberdata-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.amberdata.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 02:24:51 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.amberdata.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 05:44:09 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.amberdata.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  1 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: amberdata.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: amberdata.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.amberdata.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 19:45:58 2027 GMT\n  hsts: true\n  hsts_max_age: 0\n- host: docs.amberdata.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 13:07:22 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: ws.web3api.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: amberdata.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: web3api.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/amberdata/security/amberdata-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

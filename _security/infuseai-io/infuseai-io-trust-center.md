@@ -20,7 +20,7 @@ summary_line: SOC 2
 tags:
 - Company
 - Artificial Intelligence
-- DataReview
+- Data Review
 - CI/CD
 - Data Quality
 trust_url: https://reccehq.com/

@@ -41,5 +41,5 @@ tags:
 - SiFive
 - Silicon
 - SOC
-- SystemVerilog
+- System Verilog
 ---

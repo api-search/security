@@ -4,11 +4,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: ctext.org
   spf: true
 hosts:
-- cert_expires: Aug 27 09:26:46 2026 GMT
+- cert_expires: Feb 23 17:39:45 2027 GMT
   host: ctext.org
   hsts: false
   https: true
@@ -26,7 +29,7 @@ slug: chinese-text-project-domain-security
 source_filename: chinese-text-project-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ctext.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 27 09:26:46 2026 GMT\n  hsts: false\ndomains:\n- domain: ctext.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ctext.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 17:39:45 2027 GMT\n  hsts: false\ndomains:\n- domain: ctext.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/chinese-text-project/security/chinese-text-project-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

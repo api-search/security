@@ -5,7 +5,7 @@ api_specs:
   label: Polymarket WebSocket
   slug: websocket
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/polymarket/asyncapi/polymarket-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/polymarket/refs/heads/main/asyncapi/polymarket-asyncapi.yml
 - filename: polymarket-clob-market-data-api-openapi.yml
   format: yaml
   label: Polymarket CLOB Market Data API
@@ -30,34 +30,97 @@ api_specs:
   slug: polymarket-gamma-markets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/polymarket/openapi/polymarket-gamma-markets-api-openapi.yml
+- filename: polymarket-account-api-openapi.yml
+  format: yaml
+  label: Polymarket Account API
+  slug: polymarket-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-account-api-openapi.yml
+- filename: polymarket-blp-api-openapi.yml
+  format: yaml
+  label: Polymarket Blp API
+  slug: polymarket-blp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-blp-api-openapi.yml
+- filename: polymarket-data-api-openapi.yml
+  format: yaml
+  label: Polymarket Data API
+  slug: polymarket-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-data-api-openapi.yml
+- filename: polymarket-info-api-openapi.yml
+  format: yaml
+  label: Polymarket Info API
+  slug: polymarket-info-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-info-api-openapi.yml
+- filename: polymarket-market-data-api-openapi.yml
+  format: yaml
+  label: Polymarket Market Data API
+  slug: polymarket-market-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-market-data-api-openapi.yml
+- filename: polymarket-markets-api-openapi.yml
+  format: yaml
+  label: Polymarket Markets API
+  slug: polymarket-markets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-markets-api-openapi.yml
+- filename: polymarket-notifications-api-openapi.yml
+  format: yaml
+  label: Polymarket Notifications API
+  slug: polymarket-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-notifications-api-openapi.yml
+- filename: polymarket-rebates-api-openapi.yml
+  format: yaml
+  label: Polymarket Rebates API
+  slug: polymarket-rebates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-rebates-api-openapi.yml
+- filename: polymarket-rewards-api-openapi.yml
+  format: yaml
+  label: Polymarket Rewards API
+  slug: polymarket-rewards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-rewards-api-openapi.yml
+- filename: polymarket-trade-api-openapi.yml
+  format: yaml
+  label: Polymarket Trade API
+  slug: polymarket-trade-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-trade-api-openapi.yml
 description: ''
 domains:
 - caa:
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
+  - 0 issue "ssl.com"
+  - 0 issuewild "amazon.com"
+  - 0 issuewild "comodoca.com"
   - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
   - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "ssl.com"
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: polymarket.com
   spf: true
 hosts:
-- cert_expires: Sep 30 10:50:18 2026 GMT
+- cert_expires: Mar  6 00:08:59 2027 GMT
   host: polymarket.com
   hsts: true
   hsts_max_age: 7776000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 17 00:52:14 2026 GMT
+- cert_expires: Feb 19 10:49:25 2027 GMT
   host: docs.polymarket.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 30 10:50:18 2026 GMT
+- cert_expires: Jan 26 12:07:48 2027 GMT
   host: clob.polymarket.com
   hsts: true
   hsts_max_age: 7776000
@@ -76,7 +139,7 @@ slug: polymarket-domain-security
 source_filename: polymarket-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: polymarket.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 10:50:18 2026 GMT\n  hsts: true\n  hsts_max_age: 7776000\n- host: docs.polymarket.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 17 00:52:14 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: clob.polymarket.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 10:50:18 2026 GMT\n  hsts: true\n  hsts_max_age: 7776000\ndomains:\n- domain: polymarket.com\n  dnssec: true\n  caa:\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: polymarket.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 00:08:59 2027 GMT\n  hsts: true\n  hsts_max_age: 7776000\n- host: docs.polymarket.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 10:49:25 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: clob.polymarket.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 12:07:48 2027 GMT\n  hsts: true\n  hsts_max_age: 7776000\ndomains:\n- domain: polymarket.com\n  dnssec: true\n  caa:\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/polymarket/security/polymarket-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

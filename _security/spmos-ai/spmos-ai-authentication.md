@@ -77,9 +77,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/spmos-ai/authentication/spmos-ai-authentication.yml
 summary_line: 1 scheme
 tags:
-- AI
+- Artificial Intelligence
 - Memory
 - Governance
 - Enterprise
-- Long-Term
+- Long Term
 ---

@@ -37,9 +37,9 @@ tags:
 - Market Data
 - Bitcoin
 - Crypto Price
-- binance-spot
+- Binance Spot
 - Orderflow
-- market-depth
+- Market Depth
 - JSON-LD
 - Schema.org
 - OpenAPI

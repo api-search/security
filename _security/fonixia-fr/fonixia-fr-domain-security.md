@@ -33,6 +33,6 @@ tags:
 - Company
 - Artificial Intelligence
 - Virtual Receptionist
-- PhoneAutomation
+- Phone Automation
 - Small Business
 ---

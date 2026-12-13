@@ -23,18 +23,21 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: pexels.com
   spf: true
 hosts:
-- cert_expires: Sep  4 15:38:41 2026 GMT
+- cert_expires: Mar  1 06:49:17 2027 GMT
   host: www.pexels.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  4 11:17:20 2026 GMT
+- cert_expires: Mar  1 00:56:31 2027 GMT
   host: api.pexels.com
-  hsts: false
+  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 2
@@ -50,7 +53,7 @@ slug: pexels-domain-security
 source_filename: pexels-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.pexels.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  4 15:38:41 2026 GMT\n  hsts: null\n- host: api.pexels.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  4 11:17:20 2026 GMT\n  hsts: false\ndomains:\n- domain: pexels.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.pexels.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 06:49:17 2027 GMT\n  hsts: null\n- host: api.pexels.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 00:56:31 2027 GMT\n  hsts: null\ndomains:\n- domain: pexels.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/pexels/security/pexels-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

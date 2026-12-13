@@ -33,6 +33,6 @@ tags:
 - Email
 - Artificial Intelligence
 - Open Source
-- MailConnect
+- Mail Connect
 - MCP
 ---

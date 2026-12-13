@@ -26,6 +26,48 @@ api_specs:
   slug: honeybook-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/honeybook/openapi/honeybook-workspaces-api-openapi.yml
+- filename: honeybook-companies-api-openapi.yml
+  format: yaml
+  label: HoneyBook Companies API
+  slug: honeybook-companies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-companies-api-openapi.yml
+- filename: honeybook-event-types-api-openapi.yml
+  format: yaml
+  label: HoneyBook Event types API
+  slug: honeybook-event-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-event-types-api-openapi.yml
+- filename: honeybook-inquiries-api-openapi.yml
+  format: yaml
+  label: HoneyBook Inquiries API
+  slug: honeybook-inquiries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-inquiries-api-openapi.yml
+- filename: honeybook-projecttypes-api-openapi.yml
+  format: yaml
+  label: HoneyBook Project Types API
+  slug: honeybook-projecttypes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-projecttypes-api-openapi.yml
+- filename: honeybook-webhooks-api-openapi.yml
+  format: yaml
+  label: HoneyBook Webhooks API
+  slug: honeybook-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-webhooks-api-openapi.yml
+- filename: honeybook-custom-fields-api-openapi.yml
+  format: yaml
+  label: HoneyBook Custom Fields API
+  slug: honeybook-custom-fields-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-custom-fields-api-openapi.yml
+- filename: honeybook-lead-sources-api-openapi.yml
+  format: yaml
+  label: HoneyBook Lead Sources API
+  slug: honeybook-lead-sources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeybook/openapi/honeybook-lead-sources-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

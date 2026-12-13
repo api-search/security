@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/eko-iksi-uz/security/eko-iksi-uz-doma
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Healthcare
-- ReproductiveMedicine
+- Reproductive Medicine
 - IVF
 - ICSI
 - Uzbekistan

@@ -104,13 +104,13 @@ source_filename: templated-email-authentication.yml
 source_heading: Authentication Profile
 source_url: https://developer.templated.email/docs/getting-started/authentication
 source_yaml: "generated: '2026-11-26'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://developer.templated.email/docs/getting-started/authentication\nsources:\n- https://developer.templated.email/docs/getting-started/authentication\n- https://developer.templated.email/docs/getting-started/overview\n- https://developer.templated.email/docs/getting-started/quickstart\n- https://developer.templated.email/docs/getting-started/rate-limits\ndescription: Authentication methods for the Templated API\nschemes:\n- type: http-bearer\n  name: API Key\n  evidence: 'Send them in the Authorization header: curl https://app.templated.email/api/accounts/{slug}/templates \\ -H \"Authorization: Bearer\n    tmpl_sk_your_key_here\"'\n  location: header\n  header: Authorization\n  how_to_obtain: Create a key in the app under Integrations → API Keys; the key is shown once at creation.\n- type: other\n  name: Session Cookie\n  evidence: When a user signs in through the Templated web\
-  \ app, a session cookie (NextAuth.js) is set automatically.\n  location: cookie\n  how_to_obtain: Sign in through the Templated web app; the session cookie is set automatically.\ndocs: https://developer.templated.email/docs/getting-started/authentication\n"
+  \ app, a session cookie (NextAuth.js) is set automatically.\n  location: cookie\n  how_to_obtain: Sign in through the Templated web app; the session cookie is set automatically.\nnote: No OAuth2 flows are documented for this provider.\ndocs: https://developer.templated.email/docs/getting-started/authentication\n"
 source_yaml_url: https://artifacts.apis.io/templated-email/authentication/templated-email-authentication.yml
 summary_line: 2 schemes
 tags:
-- Company
 - Email
-- AI
-- No-code
+- Artificial Intelligence
 - Marketing
+- Templates
+- Software-as-a-Service
 ---

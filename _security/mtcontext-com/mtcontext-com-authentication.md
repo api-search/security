@@ -46,7 +46,7 @@ tags:
 - Company
 - Trading
 - Artificial Intelligence
-- MetaTrader
+- Meta Trader
 - MCP
 - Automation
 ---

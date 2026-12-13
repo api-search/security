@@ -195,28 +195,31 @@ api_specs:
 description: ''
 domains:
 - caa:
+  - 0 issue "letsencrypt.org"
+  - 0 iodef "mailto:hostmaster@smugmug.com"
   - 0 issue "amazon.com"
   - 0 issue "digicert.com"
   - 0 issue "globalsign.com"
-  - 0 issue "letsencrypt.org"
-  - 0 iodef "mailto:hostmaster@smugmug.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: flickr.com
   spf: true
 hosts:
-- cert_expires: Jan  2 23:59:59 2027 GMT
+- cert_expires: May 21 15:13:12 2027 GMT
   host: www.flickr.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  2 23:59:59 2027 GMT
+- cert_expires: May 21 15:13:12 2027 GMT
   host: api.flickr.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  2 23:59:59 2027 GMT
+- cert_expires: May 21 15:13:12 2027 GMT
   host: up.flickr.com
   hsts: null
   https: true
@@ -234,7 +237,7 @@ slug: flickr-domain-security
 source_filename: flickr-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.flickr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  2 23:59:59 2027 GMT\n  hsts: false\n- host: api.flickr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  2 23:59:59 2027 GMT\n  hsts: false\n- host: up.flickr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  2 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: flickr.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:hostmaster@smugmug.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.flickr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 21 15:13:12 2027 GMT\n  hsts: false\n- host: api.flickr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 21 15:13:12 2027 GMT\n  hsts: false\n- host: up.flickr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 21 15:13:12 2027 GMT\n  hsts: null\ndomains:\n- domain: flickr.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:hostmaster@smugmug.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"globalsign.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/flickr/security/flickr-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

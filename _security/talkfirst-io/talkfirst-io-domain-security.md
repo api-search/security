@@ -34,7 +34,7 @@ source_yaml_url: https://artifacts.apis.io/talkfirst-io/security/talkfirst-io-do
 summary_line: TLSv1.3 · DMARC
 tags:
 - Language Learning
-- AI
+- Artificial Intelligence
 - Voice Practice
 - Education
 - Speech Recognition

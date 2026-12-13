@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/3doptix-com/security/3doptix-com-doma
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- OpticalDesign
+- Optical Design
 - Simulation
 - Cloud Software
 - Engineering

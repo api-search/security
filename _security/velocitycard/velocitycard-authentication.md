@@ -2,12 +2,12 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: velocitycard-openapi-generated.yml
+- filename: velocitycard-openapi.yml
   format: yaml
   label: VelocityCard Card Issuing API
-  slug: velocitycard-api
+  slug: velocitycard-card-issuing-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/velocitycard/openapi/_ae-authored/velocitycard-openapi-generated.yml
+  url: https://artifacts.apis.io/velocitycard/openapi/velocitycard-openapi.yml
 auth_types: []
 description: ''
 kind: authentication

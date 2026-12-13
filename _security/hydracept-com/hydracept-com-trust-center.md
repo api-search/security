@@ -26,8 +26,8 @@ summary_line: trust center published
 tags:
 - Company
 - Artificial Intelligence
-- ExternalCapabilities
-- DurableJobs
+- External Capabilities
+- Durable Jobs
 - Billing
 trust_url: https://hydracept.com/trust
 ---

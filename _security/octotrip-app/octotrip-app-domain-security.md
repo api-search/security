@@ -33,5 +33,5 @@ tags:
 - Travel
 - MCP
 - Flights
-- RentalCars
+- Rental Cars
 ---

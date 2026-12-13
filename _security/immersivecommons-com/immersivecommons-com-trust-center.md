@@ -215,7 +215,7 @@ summary_line: SOC 2, HIPAA, GDPR
 tags:
 - Artificial Intelligence
 - Community
-- PhysicalSpace
+- Physical Space
 - Builder
 - Immersive
 trust_url: https://www.immersivecommons.com/security

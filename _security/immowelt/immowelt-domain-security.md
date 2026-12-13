@@ -1,4 +1,59 @@
 ---
+api_specs:
+- filename: immowelt-getexportstatus-api-openapi.yml
+  format: yaml
+  label: Immowelt Get Export Status API
+  slug: immowelt-getexportstatus-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/immowelt/openapi/immowelt-getexportstatus-api-openapi.yml
+- filename: immowelt-health-api-openapi.yml
+  format: yaml
+  label: Immowelt Health API
+  slug: immowelt-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/immowelt/openapi/immowelt-health-api-openapi.yml
+- filename: immowelt-lead-api-openapi.yml
+  format: yaml
+  label: Immowelt Lead API
+  slug: immowelt-lead-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/immowelt/openapi/immowelt-lead-api-openapi.yml
+- filename: immowelt-leads-api-openapi.yml
+  format: yaml
+  label: Immowelt Leads API
+  slug: immowelt-leads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/immowelt/openapi/immowelt-leads-api-openapi.yml
+- filename: immowelt-listing-api-openapi.yml
+  format: yaml
+  label: Immowelt Listing API
+  slug: immowelt-listing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/immowelt/openapi/immowelt-listing-api-openapi.yml
+- filename: immowelt-media-api-openapi.yml
+  format: yaml
+  label: Immowelt Media API
+  slug: immowelt-media-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/immowelt/openapi/immowelt-media-api-openapi.yml
+- filename: immowelt-project-api-openapi.yml
+  format: yaml
+  label: Immowelt Project API
+  slug: immowelt-project-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/immowelt/openapi/immowelt-project-api-openapi.yml
+- filename: immowelt-requestlistingsexport-api-openapi.yml
+  format: yaml
+  label: Immowelt Request Listings Export API
+  slug: immowelt-requestlistingsexport-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/immowelt/openapi/immowelt-requestlistingsexport-api-openapi.yml
+- filename: immowelt-webhook-api-openapi.yml
+  format: yaml
+  label: Immowelt Webhook API
+  slug: immowelt-webhook-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/immowelt/openapi/immowelt-webhook-api-openapi.yml
 description: ''
 domains:
 - caa: []

@@ -33,6 +33,6 @@ tags:
 - Artificial Intelligence
 - Venture Studio
 - Research
-- AgenticEconomy
+- Agentic Economy
 - Technology
 ---

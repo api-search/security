@@ -58,13 +58,12 @@ summary_line: 0 schemes
 tags:
 - AI Crawlers
 - Web Crawlers
-- Robots.txt
 - User Agents
 - Bot Detection
 - GPTBot
-- ClaudeBot
+- Claude Bot
 - crawler IP ranges
-- Llms.txt
+- llms.txt
 - Open Data
 - A2A
 ---

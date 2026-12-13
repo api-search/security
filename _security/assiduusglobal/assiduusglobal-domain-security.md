@@ -35,5 +35,5 @@ tags:
 - Supply Chain
 - Marketplace
 - Brand Protection
-- GlobalExpansion
+- Global Expansion
 ---

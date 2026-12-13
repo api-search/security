@@ -45,8 +45,9 @@ summary_line: http · 1 scheme
 tags:
 - Invoicing
 - Invoice Generator
-- DocumentExport
+- Document Export
 - Payment QR
+- No Sign Up
 - CSV Import
 - Company Lookup
 ---

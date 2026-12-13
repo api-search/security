@@ -32,6 +32,6 @@ tags:
 - Company
 - Food Tech
 - Plant-Based
-- SeafoodAlternative
+- Seafood Alternative
 - Sustainability
 ---

@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: lawvu-contracts-api-openapi.yml
-  format: yaml
-  label: LawVu Contracts API
-  slug: lawvu-contracts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lawvu/openapi/lawvu-contracts-api-openapi.yml
 - filename: lawvu-fields-api-openapi.yml
   format: yaml
   label: LawVu Fields API
@@ -42,33 +36,42 @@ api_specs:
   slug: lawvu-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lawvu/openapi/lawvu-users-api-openapi.yml
+- filename: lawvu-contracts-api-openapi.yml
+  format: yaml
+  label: LawVu Contracts API
+  slug: lawvu-contracts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lawvu/openapi/lawvu-contracts-api-openapi.yml
 description: ''
 domains:
 - caa:
-  - 0 issue "sectigo.com"
-  - 0 issue "ssl.com"
-  - 0 issuewild "amazon.com"
-  - 0 issuewild "comodoca.com"
   - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
   - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
+  - 0 issuewild "sectigo.com"
+  - 0 issuewild "ssl.com"
+  - 0 iodef "mailto:mailto:dmarc-reports+caa@lawvu.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: lawvu.com
   spf: true
 hosts:
-- cert_expires: Oct  2 13:38:09 2026 GMT
+- cert_expires: Jan 28 23:33:40 2027 GMT
   host: lawvu.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  9 13:32:37 2026 GMT
-  host: api-sandbox.lawvu.com
-  hsts: null
+- cert_expires: Feb  5 16:47:31 2027 GMT
+  host: api-docs.lawvu.com
+  hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 12 04:13:19 2026 GMT
+- cert_expires: Mar  8 08:06:03 2027 GMT
   host: api.lawvu.com
   hsts: null
   https: true
@@ -86,7 +89,7 @@ slug: lawvu-domain-security
 source_filename: lawvu-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: lawvu.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 13:38:09 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api-sandbox.lawvu.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 13:32:37 2026 GMT\n  hsts: null\n- host: api.lawvu.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 04:13:19 2026 GMT\n  hsts: null\ndomains:\n- domain: lawvu.com\n  dnssec: false\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: lawvu.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 23:33:40 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api-docs.lawvu.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 16:47:31 2027 GMT\n  hsts: false\n- host: api.lawvu.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 08:06:03 2027 GMT\n  hsts: null\ndomains:\n- domain: lawvu.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 issuewild \"ssl.com\"\n  - 0 iodef \"mailto:mailto:dmarc-reports+caa@lawvu.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/lawvu/security/lawvu-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

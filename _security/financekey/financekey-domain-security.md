@@ -258,6 +258,12 @@ api_specs:
   slug: financekey-cash-flows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/financekey/openapi/financekey-cash-flows-api-openapi.yml
+- filename: financekey-api-openapi.yml
+  format: yaml
+  label: FinanceKey Financekey API
+  slug: financekey-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/financekey/openapi/financekey-api-openapi.yml
 description: ''
 domains:
 - caa: []

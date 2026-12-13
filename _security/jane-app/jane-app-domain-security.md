@@ -89,30 +89,35 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: jane.app
   spf: true
-- caa:
-  - ;; connection timed out; no servers could be reached
+- caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: jane.qa
   spf: false
 hosts:
-- cert_expires: Sep 11 19:57:27 2026 GMT
+- cert_expires: Mar  7 19:52:50 2027 GMT
   host: jane.app
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  6 17:00:41 2026 GMT
+- cert_expires: Feb  1 17:40:58 2027 GMT
   host: developers.jane.app
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 18 23:59:59 2026 GMT
+- cert_expires: Mar 20 23:59:59 2027 GMT
   host: jdpdocsdemo.jane.qa
   hsts: true
   hsts_max_age: 31556952
@@ -131,7 +136,7 @@ slug: jane-app-domain-security
 source_filename: jane-app-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-24'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: jane.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 11 19:57:27 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.jane.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 17:00:41 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: jdpdocsdemo.jane.qa\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 18 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31556952\ndomains:\n- domain: jane.app\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: jane.qa\n  dnssec: false\n  caa:\n  - ;; connection timed out; no servers could be reached\n  spf: false\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: jane.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 19:52:50 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.jane.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 17:40:58 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: jdpdocsdemo.jane.qa\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 20 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31556952\ndomains:\n- domain: jane.app\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: jane.qa\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/jane-app/security/jane-app-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

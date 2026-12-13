@@ -33,5 +33,5 @@ tags:
 - Artificial Intelligence
 - Census
 - Open Data
-- AdaptiveWebThinking
+- Adaptive Web Thinking
 ---

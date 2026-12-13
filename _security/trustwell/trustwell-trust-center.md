@@ -54,7 +54,7 @@ source_yaml: "generated: '2026-11-17'\nmethod: searched\nprobe: true\nsource: ht
 source_yaml_url: https://artifacts.apis.io/trustwell/security/trustwell-trust-center.yml
 summary_line: trust center published
 tags:
-- FoodIndustry
+- Food Industry
 - Food Safety
 - Nutrition
 - Supply Chain

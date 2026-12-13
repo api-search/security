@@ -35,7 +35,7 @@ source_yaml_url: https://artifacts.apis.io/easyar-crs-api/security/easyar-crs-ap
 summary_line: TLSv1.3
 tags:
 - Augmented Reality
-- ar-sdk
+- AR Sdk
 - Cloud Recognition
 - Image Recognition
 - Spatial Computing

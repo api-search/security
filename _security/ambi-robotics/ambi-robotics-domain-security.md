@@ -44,13 +44,13 @@ tags:
 - E-Commerce Fulfillment
 - Postal Automation
 - Foundation Models
-- Sim2Real
+- Sim2 Real
 - Computer Vision
 - Fleet Management
 - AmbiOS
-- AmbiSort
-- AmbiStack
-- AmbiVision
+- Ambi Sort
+- Ambi Stack
+- Ambi Vision
 - PRIME-1
 - Pitney Bowes
 - Berkeley

@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/listentosadhu-app/security/listentosa
 summary_line: TLSv1.3 · DMARC
 tags:
 - Mobile App
-- VedicWisdom
+- Vedic Wisdom
 - Audio
 - Multilingual
 - Free

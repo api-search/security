@@ -111,7 +111,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC
 tags:
 - Company
 - OpenAI Codex
-- usage-limits
+- Usage Limits
 - Forecasting
 - Alerts
 - MCP

@@ -56,7 +56,7 @@ source_yaml: "generated: '2026-08-06'\nmethod: searched\nsource: https://api.atl
 source_yaml_url: https://artifacts.apis.io/a-alpha-bio/authentication/a-alpha-bio-authentication.yml
 summary_line: http/oauth2 · 2 schemes
 tags:
-- protein-interactions
+- Protein Interactions
 - Biotechnology
 - Drug Discovery
 - Antibody Engineering

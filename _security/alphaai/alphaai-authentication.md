@@ -5,40 +5,52 @@ api_key_in:
 api_specs:
 - filename: alphaai-calendar-api-openapi.yml
   format: yaml
-  label: AlphaAI Calendar API
+  label: AlphAI Calendar API
   slug: alphaai-calendar-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphaai/openapi/alphaai-calendar-api-openapi.yml
 - filename: alphaai-news-api-openapi.yml
   format: yaml
-  label: AlphaAI News API
+  label: AlphAI News API
   slug: alphaai-news-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphaai/openapi/alphaai-news-api-openapi.yml
 - filename: alphaai-symbols-api-openapi.yml
   format: yaml
-  label: AlphaAI Symbols API
+  label: AlphAI Symbols API
   slug: alphaai-symbols-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphaai/openapi/alphaai-symbols-api-openapi.yml
 - filename: alphaai-coverage-api-openapi.yml
   format: yaml
-  label: AlphaAI Coverage API
+  label: AlphAI Coverage API
   slug: alphaai-coverage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphaai/openapi/alphaai-coverage-api-openapi.yml
 - filename: alphaai-radar-api-openapi.yml
   format: yaml
-  label: AlphaAI Radar API
+  label: AlphAI Radar API
   slug: alphaai-radar-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphaai/openapi/alphaai-radar-api-openapi.yml
 - filename: alphaai-stories-api-openapi.yml
   format: yaml
-  label: AlphaAI Stories API
+  label: AlphAI Stories API
   slug: alphaai-stories-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alphaai/openapi/alphaai-stories-api-openapi.yml
+- filename: alphaai-oauth-api-openapi.yml
+  format: yaml
+  label: AlphAI OAuth API
+  slug: alphaai-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alphaai/openapi/alphaai-oauth-api-openapi.yml
+- filename: alphaai-well-known-api-openapi.yml
+  format: yaml
+  label: AlphAI .well Known API
+  slug: alphaai-well-known-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alphaai/openapi/alphaai-well-known-api-openapi.yml
 auth_types:
 - http
 - oauth2
@@ -47,12 +59,12 @@ kind: authentication
 layout: security
 mechanism_count: 3
 method: searched
-name: AlphaAI Authentication
+name: AlphAI Authentication
 name_suffix: Authentication
 oauth_flows:
 - authorizationCode
-overview: AlphaAI secures its APIs with http and oauth2 across 3 declared security schemes, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode flow(s).
-provider_name: AlphaAI
+overview: AlphAI secures its APIs with http and oauth2 across 3 declared security schemes, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode flow(s).
+provider_name: AlphAI
 provider_slug: alphaai
 scheme_count: 3
 schemes:

@@ -33,5 +33,5 @@ tags:
 - Translation
 - EPUB
 - Artificial Intelligence
-- eBook
+- E‑book
 ---

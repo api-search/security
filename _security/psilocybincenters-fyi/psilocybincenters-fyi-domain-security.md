@@ -100,7 +100,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Directory
 - psilocybin centers
-- natural medicine
+- Natural Medicine
 - state program guides
 - license records
 ---

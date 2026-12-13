@@ -74,5 +74,5 @@ tags:
 - Notification
 - Encryption
 - Cross-Device
-- Open-Source
+- Open Source
 ---

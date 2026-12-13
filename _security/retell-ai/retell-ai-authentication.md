@@ -470,6 +470,342 @@ api_specs:
   slug: retell-ai-update-test-case-definition-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-update-test-case-definition-api-openapi.yml
+- filename: retell-ai-backfill-contact-analysis-data-api-openapi.yml
+  format: yaml
+  label: Retell AI Backfill Contact Analysis Data API
+  slug: retell-ai-backfill-contact-analysis-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-backfill-contact-analysis-data-api-openapi.yml
+- filename: retell-ai-create-app-api-openapi.yml
+  format: yaml
+  label: Retell AI Create App API
+  slug: retell-ai-create-app-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-create-app-api-openapi.yml
+- filename: retell-ai-create-asset-api-openapi.yml
+  format: yaml
+  label: Retell AI Create Asset API
+  slug: retell-ai-create-asset-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-create-asset-api-openapi.yml
+- filename: retell-ai-create-campaign-api-openapi.yml
+  format: yaml
+  label: Retell AI Create Campaign API
+  slug: retell-ai-create-campaign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-create-campaign-api-openapi.yml
+- filename: retell-ai-create-contact-api-openapi.yml
+  format: yaml
+  label: Retell AI Create Contact API
+  slug: retell-ai-create-contact-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-create-contact-api-openapi.yml
+- filename: retell-ai-create-contact-import-api-openapi.yml
+  format: yaml
+  label: Retell AI Create Contact Import API
+  slug: retell-ai-create-contact-import-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-create-contact-import-api-openapi.yml
+- filename: retell-ai-delete-app-api-openapi.yml
+  format: yaml
+  label: Retell AI Delete App API
+  slug: retell-ai-delete-app-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-delete-app-api-openapi.yml
+- filename: retell-ai-delete-campaign-api-openapi.yml
+  format: yaml
+  label: Retell AI Delete Campaign API
+  slug: retell-ai-delete-campaign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-delete-campaign-api-openapi.yml
+- filename: retell-ai-delete-chat-api-openapi.yml
+  format: yaml
+  label: Retell AI Delete Chat API
+  slug: retell-ai-delete-chat-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-delete-chat-api-openapi.yml
+- filename: retell-ai-delete-contact-api-openapi.yml
+  format: yaml
+  label: Retell AI Delete Contact API
+  slug: retell-ai-delete-contact-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-delete-contact-api-openapi.yml
+- filename: retell-ai-duplicate-campaign-api-openapi.yml
+  format: yaml
+  label: Retell AI Duplicate Campaign API
+  slug: retell-ai-duplicate-campaign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-duplicate-campaign-api-openapi.yml
+- filename: retell-ai-get-agent-root-api-openapi.yml
+  format: yaml
+  label: Retell AI Get Agent Root API
+  slug: retell-ai-get-agent-root-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-get-agent-root-api-openapi.yml
+- filename: retell-ai-get-api-key-info-api-openapi.yml
+  format: yaml
+  label: Retell AI Get Api Key Info API
+  slug: retell-ai-get-api-key-info-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-get-api-key-info-api-openapi.yml
+- filename: retell-ai-get-app-api-openapi.yml
+  format: yaml
+  label: Retell AI Get App API
+  slug: retell-ai-get-app-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-get-app-api-openapi.yml
+- filename: retell-ai-get-app-tool-schema-api-openapi.yml
+  format: yaml
+  label: Retell AI Get App Tool Schema API
+  slug: retell-ai-get-app-tool-schema-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-get-app-tool-schema-api-openapi.yml
+- filename: retell-ai-get-backfill-contact-job-status-api-openapi.yml
+  format: yaml
+  label: Retell AI Get Backfill Contact Job Status API
+  slug: retell-ai-get-backfill-contact-job-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-get-backfill-contact-job-status-api-openapi.yml
+- filename: retell-ai-get-campaign-api-openapi.yml
+  format: yaml
+  label: Retell AI Get Campaign API
+  slug: retell-ai-get-campaign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-get-campaign-api-openapi.yml
+- filename: retell-ai-get-campaign-contact-api-openapi.yml
+  format: yaml
+  label: Retell AI Get Campaign Contact API
+  slug: retell-ai-get-campaign-contact-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-get-campaign-contact-api-openapi.yml
+- filename: retell-ai-get-contact-api-openapi.yml
+  format: yaml
+  label: Retell AI Get Contact API
+  slug: retell-ai-get-contact-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-get-contact-api-openapi.yml
+- filename: retell-ai-get-contact-by-phone-api-openapi.yml
+  format: yaml
+  label: Retell AI Get Contact By Phone API
+  slug: retell-ai-get-contact-by-phone-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-get-contact-by-phone-api-openapi.yml
+- filename: retell-ai-get-crm-config-api-openapi.yml
+  format: yaml
+  label: Retell AI Get Crm Config API
+  slug: retell-ai-get-crm-config-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-get-crm-config-api-openapi.yml
+- filename: retell-ai-get-crm-schema-api-openapi.yml
+  format: yaml
+  label: Retell AI Get Crm Schema API
+  slug: retell-ai-get-crm-schema-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-get-crm-schema-api-openapi.yml
+- filename: retell-ai-get-handbook-presets-api-openapi.yml
+  format: yaml
+  label: Retell AI Get Handbook Presets API
+  slug: retell-ai-get-handbook-presets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-get-handbook-presets-api-openapi.yml
+- filename: retell-ai-get-sync-job-status-api-openapi.yml
+  format: yaml
+  label: Retell AI Get Sync Job Status API
+  slug: retell-ai-get-sync-job-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-get-sync-job-status-api-openapi.yml
+- filename: retell-ai-launch-campaign-api-openapi.yml
+  format: yaml
+  label: Retell AI Launch Campaign API
+  slug: retell-ai-launch-campaign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-launch-campaign-api-openapi.yml
+- filename: retell-ai-list-agent-versions-api-openapi.yml
+  format: yaml
+  label: Retell AI List Agent Versions API
+  slug: retell-ai-list-agent-versions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-list-agent-versions-api-openapi.yml
+- filename: retell-ai-list-app-templates-api-openapi.yml
+  format: yaml
+  label: Retell AI List App Templates API
+  slug: retell-ai-list-app-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-list-app-templates-api-openapi.yml
+- filename: retell-ai-list-app-usages-api-openapi.yml
+  format: yaml
+  label: Retell AI List App Usages API
+  slug: retell-ai-list-app-usages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-list-app-usages-api-openapi.yml
+- filename: retell-ai-list-apps-api-openapi.yml
+  format: yaml
+  label: Retell AI List Apps API
+  slug: retell-ai-list-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-list-apps-api-openapi.yml
+- filename: retell-ai-list-campaign-api-openapi.yml
+  format: yaml
+  label: Retell AI List Campaign API
+  slug: retell-ai-list-campaign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-list-campaign-api-openapi.yml
+- filename: retell-ai-list-campaign-contacts-api-openapi.yml
+  format: yaml
+  label: Retell AI List Campaign Contacts API
+  slug: retell-ai-list-campaign-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-list-campaign-contacts-api-openapi.yml
+- filename: retell-ai-list-contact-conversations-api-openapi.yml
+  format: yaml
+  label: Retell AI List Contact Conversations API
+  slug: retell-ai-list-contact-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-list-contact-conversations-api-openapi.yml
+- filename: retell-ai-list-contacts-api-openapi.yml
+  format: yaml
+  label: Retell AI List Contacts API
+  slug: retell-ai-list-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-list-contacts-api-openapi.yml
+- filename: retell-ai-listen-live-call-api-openapi.yml
+  format: yaml
+  label: Retell AI Listen Live Call API
+  slug: retell-ai-listen-live-call-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-listen-live-call-api-openapi.yml
+- filename: retell-ai-pause-campaign-api-openapi.yml
+  format: yaml
+  label: Retell AI Pause Campaign API
+  slug: retell-ai-pause-campaign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-pause-campaign-api-openapi.yml
+- filename: retell-ai-purchase-campaign-numbers-api-openapi.yml
+  format: yaml
+  label: Retell AI Purchase Campaign Numbers API
+  slug: retell-ai-purchase-campaign-numbers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-purchase-campaign-numbers-api-openapi.yml
+- filename: retell-ai-record-chat-message-api-openapi.yml
+  format: yaml
+  label: Retell AI Record Chat Message API
+  slug: retell-ai-record-chat-message-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-record-chat-message-api-openapi.yml
+- filename: retell-ai-refresh-knowledge-base-api-openapi.yml
+  format: yaml
+  label: Retell AI Refresh Knowledge Base API
+  slug: retell-ai-refresh-knowledge-base-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-refresh-knowledge-base-api-openapi.yml
+- filename: retell-ai-repair-agent-api-openapi.yml
+  format: yaml
+  label: Retell AI Repair Agent API
+  slug: retell-ai-repair-agent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-repair-agent-api-openapi.yml
+- filename: retell-ai-rerun-call-analysis-api-openapi.yml
+  format: yaml
+  label: Retell AI Rerun Call Analysis API
+  slug: retell-ai-rerun-call-analysis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-rerun-call-analysis-api-openapi.yml
+- filename: retell-ai-rerun-chat-analysis-api-openapi.yml
+  format: yaml
+  label: Retell AI Rerun Chat Analysis API
+  slug: retell-ai-rerun-chat-analysis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-rerun-chat-analysis-api-openapi.yml
+- filename: retell-ai-resume-campaign-api-openapi.yml
+  format: yaml
+  label: Retell AI Resume Campaign API
+  slug: retell-ai-resume-campaign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-resume-campaign-api-openapi.yml
+- filename: retell-ai-run-sync-job-api-openapi.yml
+  format: yaml
+  label: Retell AI Run Sync Job API
+  slug: retell-ai-run-sync-job-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-run-sync-job-api-openapi.yml
+- filename: retell-ai-stop-campaign-api-openapi.yml
+  format: yaml
+  label: Retell AI Stop Campaign API
+  slug: retell-ai-stop-campaign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-stop-campaign-api-openapi.yml
+- filename: retell-ai-stop-campaign-contact-api-openapi.yml
+  format: yaml
+  label: Retell AI Stop Campaign Contact API
+  slug: retell-ai-stop-campaign-contact-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-stop-campaign-contact-api-openapi.yml
+- filename: retell-ai-take-over-live-call-api-openapi.yml
+  format: yaml
+  label: Retell AI Take Over Live Call API
+  slug: retell-ai-take-over-live-call-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-take-over-live-call-api-openapi.yml
+- filename: retell-ai-test-app-auth-api-openapi.yml
+  format: yaml
+  label: Retell AI Test App Auth API
+  slug: retell-ai-test-app-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-test-app-auth-api-openapi.yml
+- filename: retell-ai-update-agent-root-api-openapi.yml
+  format: yaml
+  label: Retell AI Update Agent Root API
+  slug: retell-ai-update-agent-root-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-update-agent-root-api-openapi.yml
+- filename: retell-ai-update-app-api-openapi.yml
+  format: yaml
+  label: Retell AI Update App API
+  slug: retell-ai-update-app-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-update-app-api-openapi.yml
+- filename: retell-ai-update-campaign-api-openapi.yml
+  format: yaml
+  label: Retell AI Update Campaign API
+  slug: retell-ai-update-campaign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-update-campaign-api-openapi.yml
+- filename: retell-ai-update-contact-api-openapi.yml
+  format: yaml
+  label: Retell AI Update Contact API
+  slug: retell-ai-update-contact-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-update-contact-api-openapi.yml
+- filename: retell-ai-update-crm-config-api-openapi.yml
+  format: yaml
+  label: Retell AI Update Crm Config API
+  slug: retell-ai-update-crm-config-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-update-crm-config-api-openapi.yml
+- filename: retell-ai-update-live-call-api-openapi.yml
+  format: yaml
+  label: Retell AI Update Live Call API
+  slug: retell-ai-update-live-call-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-update-live-call-api-openapi.yml
+- filename: retell-ai-upload-and-launch-campaign-api-openapi.yml
+  format: yaml
+  label: Retell AI Upload And Launch Campaign API
+  slug: retell-ai-upload-and-launch-campaign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-upload-and-launch-campaign-api-openapi.yml
+- filename: retell-ai-upload-contact-import-file-api-openapi.yml
+  format: yaml
+  label: Retell AI Upload Contact Import File API
+  slug: retell-ai-upload-contact-import-file-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-upload-contact-import-file-api-openapi.yml
+- filename: retell-ai-validate-campaign-api-openapi.yml
+  format: yaml
+  label: Retell AI Validate Campaign API
+  slug: retell-ai-validate-campaign-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/retell-ai/openapi/retell-ai-validate-campaign-api-openapi.yml
 auth_types:
 - http
 description: ''

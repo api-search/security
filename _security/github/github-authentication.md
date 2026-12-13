@@ -260,84 +260,30 @@ api_specs:
   slug: github-agents-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/github/openapi/github-agents-api-openapi.yml
-- filename: github-campaigns-api-openapi.yml
-  format: yaml
-  label: GitHub Campaigns API
-  slug: github-campaigns-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github/openapi/github-campaigns-api-openapi.yml
-- filename: github-classroom-api-openapi.yml
-  format: yaml
-  label: GitHub Classroom API
-  slug: github-classroom-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github/openapi/github-classroom-api-openapi.yml
 - filename: github-code-quality-api-openapi.yml
   format: yaml
   label: GitHub Code Quality API
   slug: github-code-quality-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/github/openapi/github-code-quality-api-openapi.yml
-- filename: github-code-security-api-openapi.yml
-  format: yaml
-  label: GitHub Code Security API
-  slug: github-code-security-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github/openapi/github-code-security-api-openapi.yml
-- filename: github-codespaces-api-openapi.yml
-  format: yaml
-  label: GitHub Codespaces API
-  slug: github-codespaces-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github/openapi/github-codespaces-api-openapi.yml
-- filename: github-copilot-api-openapi.yml
-  format: yaml
-  label: GitHub Copilot API
-  slug: github-copilot-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github/openapi/github-copilot-api-openapi.yml
 - filename: github-copilot-spaces-api-openapi.yml
   format: yaml
   label: GitHub Copilot Spaces API
   slug: github-copilot-spaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/github/openapi/github-copilot-spaces-api-openapi.yml
-- filename: github-credentials-api-openapi.yml
-  format: yaml
-  label: GitHub Credentials API
-  slug: github-credentials-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github/openapi/github-credentials-api-openapi.yml
 - filename: github-hosted-compute-api-openapi.yml
   format: yaml
   label: GitHub Hosted Compute API
   slug: github-hosted-compute-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/github/openapi/github-hosted-compute-api-openapi.yml
-- filename: github-interactions-api-openapi.yml
-  format: yaml
-  label: GitHub Interactions API
-  slug: github-interactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github/openapi/github-interactions-api-openapi.yml
 - filename: github-merge-queue-api-openapi.yml
   format: yaml
   label: GitHub Merge Queue API
   slug: github-merge-queue-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/github/openapi/github-merge-queue-api-openapi.yml
-- filename: github-private-registries-api-openapi.yml
-  format: yaml
-  label: GitHub Private Registries API
-  slug: github-private-registries-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github/openapi/github-private-registries-api-openapi.yml
-- filename: github-security-advisories-api-openapi.yml
-  format: yaml
-  label: GitHub Security Advisories API
-  slug: github-security-advisories-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github/openapi/github-security-advisories-api-openapi.yml
 - filename: github-agent-merge-api-openapi.yml
   format: yaml
   label: GitHub Agent Merge API
@@ -530,12 +476,6 @@ api_specs:
   slug: github-provisioning-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/github/openapi/github-provisioning-api-openapi.yml
-- filename: github-releases-api-openapi.yml
-  format: yaml
-  label: GitHub Releases API
-  slug: github-releases-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github/openapi/github-releases-api-openapi.yml
 - filename: github-replicas-api-openapi.yml
   format: yaml
   label: GitHub Replicas API
@@ -586,7 +526,7 @@ api_specs:
   url: https://artifacts.apis.io/github/openapi/github-specific-api-openapi.yml
 - filename: github-ssh-api-openapi.yml
   format: yaml
-  label: GitHub Ssh API
+  label: GitHub SSH API
   slug: github-ssh-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/github/openapi/github-ssh-api-openapi.yml

@@ -34,5 +34,5 @@ tags:
 - Company
 - Finance
 - Trading
-- MetaTrader
+- Meta Trader
 ---

@@ -33,5 +33,5 @@ tags:
 - Healthcare
 - Data Analytics
 - Telehealth
-- MedicalTech
+- Medical Tech
 ---

@@ -36,6 +36,12 @@ api_specs:
   slug: veeva-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/veeva/openapi/veeva-workflows-api-openapi.yml
+- filename: veeva-safety-openapi-generated.yml
+  format: yaml
+  label: Veeva Vault Safety API
+  slug: veeva-vault-safety-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/veeva/openapi/_ae-authored/veeva-safety-openapi-generated.yml
 certification_count: 5
 certifications:
 - ISO/IEC 27001

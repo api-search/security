@@ -55,7 +55,6 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Redirects
 - Domain Management
-- API
 - MCP
-- SaaS
+- Software-as-a-Service
 ---

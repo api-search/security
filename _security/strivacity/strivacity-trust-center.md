@@ -520,7 +520,7 @@ source_yaml_url: https://artifacts.apis.io/strivacity/security/strivacity-trust-
 summary_line: SOC 2 Type II, SOC 3, PCI DSS, GDPR, CCPA, FIPS 140-2, VPAT, FIDO Certification
 tags:
 - Identity
-- customer-identity-and-access-management
+- Customer Identity and Access Management
 - CIAM
 - Authentication
 - Authorization

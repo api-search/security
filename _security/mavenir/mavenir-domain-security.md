@@ -23,11 +23,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: mavenir.com
   spf: true
 hosts:
-- cert_expires: Sep 30 21:42:20 2026 GMT
+- cert_expires: Mar  1 02:49:29 2027 GMT
   host: www.mavenir.com
   hsts: true
   hsts_max_age: 31536000
@@ -46,7 +49,7 @@ slug: mavenir-domain-security
 source_filename: mavenir-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.mavenir.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 21:42:20 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: mavenir.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.mavenir.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 02:49:29 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: mavenir.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/mavenir/security/mavenir-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

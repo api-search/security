@@ -34,6 +34,6 @@ tags:
 - Company
 - 3D Printing
 - Digital Manufacturing
-- AssetControl
+- Asset Control
 - Medical Devices
 ---

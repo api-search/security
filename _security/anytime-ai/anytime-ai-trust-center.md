@@ -23,6 +23,6 @@ tags:
 - Legal Tech
 - Litigation
 - Software-as-a-Service
-- PlaintiffLawyers
+- Plaintiff Lawyers
 trust_url: https://www.anytimeai.ai/security/
 ---

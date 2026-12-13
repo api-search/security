@@ -390,12 +390,6 @@ api_specs:
   slug: clerk-com-well-known-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/clerk-com/openapi/clerk-com-well-known-api-openapi.yml
-- filename: clerk-webhooks-asyncapi.yml
-  format: yaml
-  label: Clerk Webhooks (Svix)
-  slug: webhooks
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/clerk/asyncapi/clerk-webhooks-asyncapi.yml
 - filename: clerk-com-admin-portal-link-tokens-api-openapi.yml
   format: yaml
   label: Clerk Admin Portal Link Tokens API
@@ -420,6 +414,12 @@ api_specs:
   slug: clerk-com-sso-bypass-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/clerk-com/openapi/clerk-com-sso-bypass-api-openapi.yml
+- filename: clerk-com-logs-api-openapi.yml
+  format: yaml
+  label: Clerk Logs API
+  slug: clerk-com-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/clerk-com/openapi/clerk-com-logs-api-openapi.yml
 - filename: clerk-com-api-keys-api-openapi.yml
   format: yaml
   label: Clerk API Keys API
@@ -480,35 +480,48 @@ api_specs:
   slug: clerk-com-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/clerk-com/openapi/clerk-com-users-api-openapi.yml
+- filename: clerk-webhooks-asyncapi.yml
+  format: yaml
+  label: Clerk Webhooks (Svix)
+  slug: webhooks
+  spec_type: AsyncAPI
+  url: https://raw.githubusercontent.com/api-evangelist/clerk/refs/heads/main/asyncapi/clerk-webhooks-asyncapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: clerk.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
-  domain: clerk.dev
+  domain: accounts.dev
   spf: true
 hosts:
-- cert_expires: Oct  9 02:08:46 2026 GMT
+- cert_expires: Feb  9 08:45:34 2027 GMT
   host: clerk.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 25 15:39:49 2026 GMT
+- cert_expires: Feb 18 20:31:44 2027 GMT
   host: api.clerk.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 30 18:43:13 2026 GMT
-  host: api.clerk.dev
-  hsts: null
+- cert_expires: Jan 13 11:49:15 2027 GMT
+  host: clerk.accounts.dev
+  hsts: true
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -517,14 +530,14 @@ layout: security
 method: probed
 name: Clerk Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Clerk, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Clerk, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Clerk
 provider_slug: clerk-com
 slug: clerk-com-domain-security
 source_filename: clerk-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: clerk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 02:08:46 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.clerk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 25 15:39:49 2026 GMT\n  hsts: null\n- host: api.clerk.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 18:43:13 2026 GMT\n  hsts: null\ndomains:\n- domain: clerk.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: clerk.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: clerk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 08:45:34 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.clerk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 20:31:44 2027 GMT\n  hsts: null\n- host: clerk.accounts.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 11:49:15 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: clerk.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: accounts.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/clerk-com/security/clerk-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

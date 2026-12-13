@@ -31,7 +31,7 @@ summary_line: 0 schemes
 tags:
 - Artificial Intelligence
 - Collaboration
-- AppHosting
+- App Hosting
 - Low-Code
 - Productivity
 ---

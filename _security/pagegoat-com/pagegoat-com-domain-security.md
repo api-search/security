@@ -69,8 +69,8 @@ source_yaml_url: https://artifacts.apis.io/pagegoat-com/security/pagegoat-com-do
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - File Sharing
-- LinkGeneration
-- ContentHosting
+- Link Generation
+- Content Hosting
 - Developer Tools
 - Software-as-a-Service
 ---

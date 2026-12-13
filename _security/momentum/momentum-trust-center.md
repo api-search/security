@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: momentum-openapi-generated.yml
-  format: yaml
-  label: Momentum API
-  slug: momentum-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/momentum/openapi/_ae-authored/momentum-openapi-generated.yml
 - filename: momentum-meeting-api-openapi.yml
   format: yaml
   label: Momentum Meeting API

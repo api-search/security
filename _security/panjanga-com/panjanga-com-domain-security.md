@@ -31,6 +31,6 @@ summary_line: TLSv1.3
 tags:
 - Hindu
 - Astrology
-- DateFinder
+- Date Finder
 - Calendar
 ---

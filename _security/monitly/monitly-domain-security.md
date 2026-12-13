@@ -1,28 +1,19 @@
 ---
 api_specs:
-- filename: monitly-charts-api-openapi.yml
+- filename: monitly-openapi.yml
   format: yaml
-  label: Monitly Charts API
-  slug: monitly-charts-api
+  label: Monitly API
+  slug: monitly-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/monitly/openapi/monitly-charts-api-openapi.yml
-- filename: monitly-datasets-api-openapi.yml
-  format: yaml
-  label: Monitly Datasets API
-  slug: monitly-datasets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/monitly/openapi/monitly-datasets-api-openapi.yml
-- filename: monitly-mcp-api-openapi.yml
-  format: yaml
-  label: Monitly MCP API
-  slug: monitly-mcp-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/monitly/openapi/monitly-mcp-api-openapi.yml
+  url: https://artifacts.apis.io/monitly/openapi/monitly-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: monit.ly
   spf: true
@@ -45,7 +36,7 @@ slug: monitly-domain-security
 source_filename: monitly-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: monit.ly\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 31 17:09:19 2026 GMT\n  hsts: false\ndomains:\n- domain: monit.ly\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: monit.ly\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 31 17:09:19 2026 GMT\n  hsts: false\ndomains:\n- domain: monit.ly\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/monitly/security/monitly-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
@@ -53,4 +44,6 @@ tags:
 - Data
 - Statistics
 - Dashboards
+- Data Platform
+- Market Research
 ---

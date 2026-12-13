@@ -28,7 +28,7 @@ summary_line: no transport/DNS hardening detected
 tags:
 - Medical
 - Devices
-- ArtificialHeart
+- Artificial Heart
 - China
 - Healthcare
 ---

@@ -39,6 +39,6 @@ tags:
 - Company
 - Feedback
 - Reviews
-- IndieDevelopers
+- Indie Developers
 - Software-as-a-Service
 ---

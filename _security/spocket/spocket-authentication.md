@@ -89,11 +89,11 @@ summary_line: oauth2 · 2 schemes
 tags:
 - Platform-as-a-Service
 - Application Hosting
-- bot-hosting
+- Bot Hosting
 - Developer Tools
 - Agent Infrastructure
 - MCP
 - Deployment
 - Serverless
-- always-on
+- Always on
 ---

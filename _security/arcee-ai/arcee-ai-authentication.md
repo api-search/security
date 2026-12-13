@@ -8,12 +8,6 @@ api_specs:
   slug: arcee-ai-access-profiles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arcee-ai/openapi/arcee-ai-access-profiles-api-openapi.yml
-- filename: arcee-ai-afm-api-api-openapi.yml
-  format: yaml
-  label: Arcee AI AFM API
-  slug: arcee-ai-afm-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arcee-ai/openapi/arcee-ai-afm-api-api-openapi.yml
 - filename: arcee-ai-analytics-api-openapi.yml
   format: yaml
   label: Arcee AI Analytics API
@@ -200,6 +194,24 @@ api_specs:
   slug: arcee-ai-signup-campaigns-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arcee-ai/openapi/arcee-ai-signup-campaigns-api-openapi.yml
+- filename: arcee-ai-afm-api-api-openapi.yml
+  format: yaml
+  label: Arcee AI AFM API
+  slug: arcee-ai-afm-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcee-ai/openapi/arcee-ai-afm-api-api-openapi.yml
+- filename: arcee-ai-maintenance-api-openapi.yml
+  format: yaml
+  label: Arcee AI Maintenance API
+  slug: arcee-ai-maintenance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcee-ai/openapi/arcee-ai-maintenance-api-openapi.yml
+- filename: arcee-ai-managed-nac-api-openapi.yml
+  format: yaml
+  label: Arcee AI Managed NAC API
+  slug: arcee-ai-managed-nac-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcee-ai/openapi/arcee-ai-managed-nac-api-openapi.yml
 auth_types:
 - http
 description: ''

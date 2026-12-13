@@ -53,11 +53,11 @@ tags:
 - Pharmaceuticals
 - Drug Discovery
 - Targeted Protein Degradation
-- MolecularGlue
+- Molecular Glue
 - Oncology
 - Immunology
 - Rare Disease
 - Clinical Trials
 - Life Sciences
-- content-api
+- Content API
 ---

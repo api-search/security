@@ -58,5 +58,5 @@ tags:
 - Drug Development
 - Life Sciences
 - Rare Disease
-- content-api
+- Content API
 ---

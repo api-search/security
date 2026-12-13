@@ -37,14 +37,14 @@ tags:
 - Mobility
 - Remote Control
 - Emergency Call
-- eCall
+- E Call
 - Infotainment
 - Electric Vehicles
 - EV Charging
 - Geofencing
 - Stolen Vehicle Recovery
 - Fleet Management
-- myAudi
+- My Audi
 - Audi Connect
 - Volkswagen Group
 - Germany

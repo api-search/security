@@ -300,24 +300,91 @@ api_specs:
   slug: conduit-zircuit-mainnet-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/conduit/openapi/conduit-zircuit-mainnet-api-openapi.yml
-certification_count: 1
+- filename: conduit-base-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Base Mainnet API
+  slug: conduit-base-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-base-mainnet-api-openapi.yml
+- filename: conduit-base-sepolia-api-openapi.yml
+  format: yaml
+  label: Conduit Base Sepolia API
+  slug: conduit-base-sepolia-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-base-sepolia-api-openapi.yml
+- filename: conduit-dia-testnet-ywxw5ybu5j-api-openapi.yml
+  format: yaml
+  label: Conduit Dia Testnet Ywxw5ybu5j API
+  slug: conduit-dia-testnet-ywxw5ybu5j-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-dia-testnet-ywxw5ybu5j-api-openapi.yml
+- filename: conduit-elysium-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Elysium Mainnet API
+  slug: conduit-elysium-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-elysium-mainnet-api-openapi.yml
+- filename: conduit-ethereum-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Ethereum Mainnet API
+  slug: conduit-ethereum-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-ethereum-mainnet-api-openapi.yml
+- filename: conduit-ethereum-sepolia-api-openapi.yml
+  format: yaml
+  label: Conduit Ethereum Sepolia API
+  slug: conduit-ethereum-sepolia-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-ethereum-sepolia-api-openapi.yml
+- filename: conduit-gensyn-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Gensyn Mainnet API
+  slug: conduit-gensyn-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-gensyn-mainnet-api-openapi.yml
+- filename: conduit-json-rpc-reference-api-openapi.yml
+  format: yaml
+  label: Conduit JSON RPC Reference API
+  slug: conduit-json-rpc-reference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-json-rpc-reference-api-openapi.yml
+- filename: conduit-robinhood-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Robinhood Mainnet API
+  slug: conduit-robinhood-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-robinhood-mainnet-api-openapi.yml
+- filename: conduit-robinhood-testnet-api-openapi.yml
+  format: yaml
+  label: Conduit Robinhood Testnet API
+  slug: conduit-robinhood-testnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-robinhood-testnet-api-openapi.yml
+- filename: conduit-aevo-mainnet-prod-0-api-openapi.yml
+  format: yaml
+  label: Conduit Aevo Mainnet Prod 0 API
+  slug: conduit-aevo-mainnet-prod-0-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-aevo-mainnet-prod-0-api-openapi.yml
+certification_count: 2
 certifications:
-- SOC 2 Type 1
+- SOC 2
+- PCI DSS
 description: ''
 kind: trust-center
 layout: security
 name: Conduit Trust Center
 name_suffix: Trust Center
-overview: Conduit maintains a public trust center documenting SOC 2 Type 1 compliance.
+overview: Conduit maintains a public trust center documenting SOC 2 and PCI DSS compliance.
 provider_name: Conduit
 provider_slug: conduit
 slug: conduit-trust-center
 source_filename: conduit-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: searched\nprobe: true\nsource: https://www.conduit.xyz/compliance\nurl: https://www.conduit.xyz/compliance\n# Conduit's OWN certification posture. The compliance page also references\n# certifications held by its infrastructure vendors (Stripe = PCI DSS,\n# Google Cloud Platform = ISO 27001 / FedRAMP / CSA STAR); those are inherited,\n# NOT held by Conduit, and are recorded separately below.\ncertifications:\n- SOC 2 Type 1\ninherited_vendor_certifications:\n- cert: PCI DSS Service Provider Level 1\n  via: Stripe (payments processor)\n- cert: ISO 27001\n  via: Google Cloud Platform\n- cert: FedRAMP\n  via: Google Cloud Platform\n- cert: CSA STAR\n  via: Google Cloud Platform\nresponsible_disclosure:\n  present: true\n  contact: security@conduit.xyz\nevidence:\n- source: https://www.conduit.xyz/compliance\n  quote: ConduitXYZ is SOC 2 Type 1 compliant\n"
+source_yaml: "generated: '2026-12-08'\nmethod: searched\nprobe: true\nsource: https://www.conduit.xyz/compliance\nurl: https://www.conduit.xyz/compliance\ncertifications:\n- SOC 2\n- PCI DSS\ncertifications_not_held:\n- ISO 27001\n- FedRAMP\n- CSA STAR\ncertification_quotes:\n  ISO 27001: compliance standards including but not limited to ISO 27001, FedRAMP, CSA STAR,\n    SOC 2, and PCI DSS.\n  FedRAMP: compliance standards including but not limited to ISO 27001, FedRAMP, CSA STAR, SOC\n    2, and PCI DSS.\n  CSA STAR: compliance standards including but not limited to ISO 27001, FedRAMP, CSA STAR,\n    SOC 2, and PCI DSS.\nevidence:\n- source: https://www.conduit.xyz/compliance\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - pci dss\n  - fedramp\n  - trust center\n  - csa star\n"
 source_yaml_url: https://artifacts.apis.io/conduit/security/conduit-trust-center.yml
-summary_line: SOC 2 Type 1
+summary_line: SOC 2, PCI DSS
 tags:
 - Company
 - Crypto Infrastructure

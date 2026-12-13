@@ -150,12 +150,6 @@ api_specs:
   slug: 3gpp-data-reporting-sessions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/3gpp/openapi/3gpp-data-reporting-sessions-api-openapi.yml
-- filename: 3gpp-delivery-via-mbms-operation-api-openapi.yml
-  format: yaml
-  label: 3GPP Delivery via MBMS Operation API
-  slug: 3gpp-delivery-via-mbms-operation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/3gpp/openapi/3gpp-delivery-via-mbms-operation-api-openapi.yml
 - filename: 3gpp-eas-deployment-information-collection-api-openapi.yml
   format: yaml
   label: 3GPP EAS Deployment Information (Collection) API
@@ -318,12 +312,6 @@ api_specs:
   slug: 3gpp-individual-data-reporting-session-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/3gpp/openapi/3gpp-individual-data-reporting-session-api-openapi.yml
-- filename: 3gpp-individual-delivery-via-mbms-resource-operation-api-openapi.yml
-  format: yaml
-  label: 3GPP Individual Delivery via MBMS resource Operation API
-  slug: 3gpp-individual-delivery-via-mbms-resource-operation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/3gpp/openapi/3gpp-individual-delivery-via-mbms-resource-operation-api-openapi.yml
 - filename: 3gpp-individual-eas-deployment-information-api-openapi.yml
   format: yaml
   label: 3GPP Individual EAS Deployment Information API
@@ -852,6 +840,18 @@ api_specs:
   slug: 3gpp-vfl-training-subscriptions-collection-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/3gpp/openapi/3gpp-vfl-training-subscriptions-collection-api-openapi.yml
+- filename: 3gpp-delivery-via-mbms-operation-api-openapi.yml
+  format: yaml
+  label: 3GPP Delivery via MBMS Operation API
+  slug: 3gpp-delivery-via-mbms-operation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/3gpp/openapi/3gpp-delivery-via-mbms-operation-api-openapi.yml
+- filename: 3gpp-individual-delivery-via-mbms-resource-operation-api-openapi.yml
+  format: yaml
+  label: 3GPP Individual Delivery via MBMS resource Operation API
+  slug: 3gpp-individual-delivery-via-mbms-resource-operation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/3gpp/openapi/3gpp-individual-delivery-via-mbms-resource-operation-api-openapi.yml
 - filename: 3gpp-service-profiles-api-openapi.yml
   format: yaml
   label: 3GPP Service Profiles API
@@ -863,34 +863,42 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: false
   domain: 3gpp.org
   spf: true
 hosts:
-- cert_expires: Aug 28 06:39:30 2026 GMT
+- cert_expires: Feb 21 16:55:31 2027 GMT
   host: www.3gpp.org
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 18 23:59:59 2026 GMT
+- cert_expires: Mar 28 23:59:59 2027 GMT
   host: portal.3gpp.org
   hsts: false
   https: true
   tls_version: TLSv1.2
-hosts_probed: 2
+- cert_expires: Mar 28 23:59:59 2027 GMT
+  host: forge.3gpp.org
+  hsts: false
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: 3GPP Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for 3GPP, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for 3GPP, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: 3GPP
 provider_slug: 3gpp
 slug: 3gpp-domain-security
 source_filename: 3gpp-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.3gpp.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 28 06:39:30 2026 GMT\n  hsts: false\n- host: portal.3gpp.org\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 18 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: 3gpp.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.3gpp.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 16:55:31 2027 GMT\n  hsts: false\n- host: portal.3gpp.org\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 28 23:59:59 2027 GMT\n  hsts: false\n- host: forge.3gpp.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 28 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: 3gpp.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/3gpp/security/3gpp-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

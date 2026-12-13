@@ -38,7 +38,7 @@ summary_line: TLSv1.3
 tags:
 - Artificial Intelligence
 - Knowledge Base
-- PrivateDocuments
+- Private Documents
 - ContextOS
-- CreatorSpace
+- Creator Space
 ---

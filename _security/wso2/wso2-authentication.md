@@ -549,12 +549,12 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: WSO2 Authentication
+name: Choreo Labs (formerly WSO2) Authentication
 name_suffix: Authentication
 oauth_flows:
 - password
-overview: WSO2 secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the password flow(s).
-provider_name: WSO2
+overview: Choreo Labs (formerly WSO2) secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the password flow(s).
+provider_name: Choreo Labs (formerly WSO2)
 provider_slug: wso2
 scheme_count: 1
 schemes:
@@ -587,4 +587,21 @@ tags:
 - REST
 - Identity Federation
 - API Gateway
+- Ai Apps
+- CI/CD
+- Cloud-Native
+- DevOps
+- Developer Portal
+- FinOps
+- IDE
+- Internal Developer Platform
+- Kubernetes
+- Lifecycle
+- Observability
+- Orchestration
+- Platform Engineering
+- Pro-Code-API-Composition
+- Unified
+- WSO2
+- Workflows
 ---

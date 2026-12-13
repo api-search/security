@@ -8,12 +8,6 @@ api_specs:
   slug: droplinked-com-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/droplinked-com/openapi/_ae-authored/droplinked-com-openapi-generated.yml
-- filename: droplinked-com-openapi-openapi.json
-  format: json
-  label: Droplinked Openapi API
-  slug: droplinked-openapi-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/droplinked-com/openapi/_original/droplinked-com-openapi-openapi.json
 auth_types: []
 description: Authentication schemes for Droplinked API
 kind: authentication
@@ -45,7 +39,7 @@ summary_line: 1 scheme
 tags:
 - E-Commerce
 - Artificial Intelligence
-- catalog-import
+- Catalog Import
 - Online Store
 - MCP
 ---

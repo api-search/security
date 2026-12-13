@@ -166,31 +166,52 @@ description: ''
 domains:
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: eodhd.com
   spf: true
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
+  dnssec: false
+  domain: eodhistoricaldata.com
+  spf: true
 hosts:
-- cert_expires: Sep 24 11:27:55 2026 GMT
+- cert_expires: Jan 22 04:14:20 2027 GMT
   host: eodhd.com
   hsts: false
   https: true
-  tls_version: TLSv1.2
-hosts_probed: 1
+  tls_version: TLSv1.3
+- cert_expires: Jan 12 18:35:33 2027 GMT
+  host: ws.eodhistoricaldata.com
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb  5 16:50:55 2027 GMT
+  host: eodhistoricaldata.com
+  hsts: false
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: EODHD Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for EODHD, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.2); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for EODHD, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: EODHD
 provider_slug: eodhd
 slug: eodhd-domain-security
 source_filename: eodhd-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: eodhd.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 24 11:27:55 2026 GMT\n  hsts: false\ndomains:\n- domain: eodhd.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: eodhd.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 04:14:20 2027 GMT\n  hsts: false\n- host: ws.eodhistoricaldata.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 18:35:33 2027 GMT\n  hsts: null\n- host: eodhistoricaldata.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 16:50:55 2027 GMT\n  hsts: false\ndomains:\n- domain: eodhd.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: eodhistoricaldata.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/eodhd/security/eodhd-domain-security.yml
-summary_line: TLSv1.2
+summary_line: TLSv1.3
 tags:
 - Finance
 - Market Data

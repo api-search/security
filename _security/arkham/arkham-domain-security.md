@@ -1,5 +1,47 @@
 ---
 api_specs:
+- filename: arkham-search-api-openapi.yml
+  format: yaml
+  label: Arkham Search API
+  slug: arkham-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-search-api-openapi.yml
+- filename: arkham-analytics-api-openapi.yml
+  format: yaml
+  label: Arkham Analytics API
+  slug: arkham-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-analytics-api-openapi.yml
+- filename: arkham-hypercore-api-openapi.yml
+  format: yaml
+  label: Arkham Hypercore API
+  slug: arkham-hypercore-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-hypercore-api-openapi.yml
+- filename: arkham-risk-api-openapi.yml
+  format: yaml
+  label: Arkham Risk API
+  slug: arkham-risk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-risk-api-openapi.yml
+- filename: arkham-subscription-api-openapi.yml
+  format: yaml
+  label: Arkham Subscription API
+  slug: arkham-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-subscription-api-openapi.yml
+- filename: arkham-user-api-openapi.yml
+  format: yaml
+  label: Arkham User API
+  slug: arkham-user-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-user-api-openapi.yml
+- filename: arkham-org-api-openapi.yml
+  format: yaml
+  label: Arkham Org API
+  slug: arkham-org-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-org-api-openapi.yml
 - filename: arkham-arkm-api-openapi.yml
   format: yaml
   label: Arkham Arkm API
@@ -54,6 +96,12 @@ api_specs:
   slug: arkham-loans-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arkham/openapi/arkham-loans-api-openapi.yml
+- filename: arkham-market-data-api-openapi.yml
+  format: yaml
+  label: Arkham Market Data API
+  slug: arkham-market-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-market-data-api-openapi.yml
 - filename: arkham-networks-api-openapi.yml
   format: yaml
   label: Arkham Networks API
@@ -114,33 +162,24 @@ api_specs:
   slug: arkham-ws-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arkham/openapi/arkham-ws-api-openapi.yml
-- filename: arkham-search-api-openapi.yml
-  format: yaml
-  label: Arkham Search API
-  slug: arkham-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arkham/openapi/arkham-search-api-openapi.yml
-- filename: arkham-market-data-api-openapi.yml
-  format: yaml
-  label: Arkham Market Data API
-  slug: arkham-market-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arkham/openapi/arkham-market-data-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: arkm.com
   spf: true
 hosts:
-- cert_expires: Sep 18 11:35:29 2026 GMT
+- cert_expires: Jan 14 21:01:42 2027 GMT
   host: arkm.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 18 11:35:29 2026 GMT
+- cert_expires: Jan 14 21:01:42 2027 GMT
   host: api.arkm.com
   hsts: null
   https: true
@@ -151,14 +190,14 @@ layout: security
 method: probed
 name: Arkham Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Arkham, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Arkham, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Arkham
 provider_slug: arkham
 slug: arkham-domain-security
 source_filename: arkham-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: arkm.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 11:35:29 2026 GMT\n  hsts: false\n- host: api.arkm.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 11:35:29 2026 GMT\n  hsts: null\ndomains:\n- domain: arkm.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: arkm.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 21:01:42 2027 GMT\n  hsts: false\n- host: api.arkm.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 21:01:42 2027 GMT\n  hsts: null\ndomains:\n- domain: arkm.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/arkham/security/arkham-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
@@ -172,4 +211,10 @@ tags:
 - Market Data
 - DeFi
 - Risk Scoring
+- Onchain Intelligence
+- Entity Resolution
+- Cryptocurrency Exchange
+- Trading
+- Web3
+- Real-Time
 ---

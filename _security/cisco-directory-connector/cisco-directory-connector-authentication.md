@@ -39,13 +39,15 @@ schemes:
   name: bearerAuth
   scheme: bearer
   sources:
-  - openapi/cisco-directory-connector-openapi.yml
+  - openapi/cisco-directory-connector-groups-api-openapi.yml
+  - openapi/cisco-directory-connector-organizations-api-openapi.yml
+  - openapi/cisco-directory-connector-people-api-openapi.yml
   type: http
 slug: cisco-directory-connector-authentication
 source_filename: cisco-directory-connector-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/cisco-directory-connector-openapi.yml\nsummary:\n  types:\n  - http\nschemes:\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  bearerFormat: OAuth2-Access-Token\n  sources:\n  - openapi/cisco-directory-connector-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/cisco-directory-connector-groups-api-openapi.yml, openapi/cisco-directory-connector-organizations-api-openapi.yml,\n  openapi/cisco-directory-connector-people-api-openapi.yml\nsummary:\n  types:\n  - http\nschemes:\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  bearerFormat: OAuth2-Access-Token\n  sources:\n  - openapi/cisco-directory-connector-groups-api-openapi.yml\n  - openapi/cisco-directory-connector-organizations-api-openapi.yml\n  - openapi/cisco-directory-connector-people-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/cisco-directory-connector/authentication/cisco-directory-connector-authentication.yml
 summary_line: http · 1 scheme
 tags:

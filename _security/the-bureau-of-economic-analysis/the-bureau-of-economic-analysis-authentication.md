@@ -33,6 +33,36 @@ api_specs:
   slug: the-bureau-of-economic-analysis-regional-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/the-bureau-of-economic-analysis/openapi/the-bureau-of-economic-analysis-regional-api-openapi.yml
+- filename: the-bureau-of-economic-analysis-getdata-api-openapi.yml
+  format: yaml
+  label: The Bureau of Economic Analysis Get Data API
+  slug: the-bureau-of-economic-analysis-getdata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/the-bureau-of-economic-analysis/openapi/the-bureau-of-economic-analysis-getdata-api-openapi.yml
+- filename: the-bureau-of-economic-analysis-getdatasetlist-api-openapi.yml
+  format: yaml
+  label: The Bureau of Economic Analysis Get Dataset List API
+  slug: the-bureau-of-economic-analysis-getdatasetlist-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/the-bureau-of-economic-analysis/openapi/the-bureau-of-economic-analysis-getdatasetlist-api-openapi.yml
+- filename: the-bureau-of-economic-analysis-getparameterlist-api-openapi.yml
+  format: yaml
+  label: The Bureau of Economic Analysis Get Parameter List API
+  slug: the-bureau-of-economic-analysis-getparameterlist-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/the-bureau-of-economic-analysis/openapi/the-bureau-of-economic-analysis-getparameterlist-api-openapi.yml
+- filename: the-bureau-of-economic-analysis-getparametervalues-api-openapi.yml
+  format: yaml
+  label: The Bureau of Economic Analysis Get Parameter Values API
+  slug: the-bureau-of-economic-analysis-getparametervalues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/the-bureau-of-economic-analysis/openapi/the-bureau-of-economic-analysis-getparametervalues-api-openapi.yml
+- filename: the-bureau-of-economic-analysis-getparametervaluesfiltered-api-openapi.yml
+  format: yaml
+  label: The Bureau of Economic Analysis Get Parameter Values Filtered API
+  slug: the-bureau-of-economic-analysis-getparametervaluesfiltered-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/the-bureau-of-economic-analysis/openapi/the-bureau-of-economic-analysis-getparametervaluesfiltered-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

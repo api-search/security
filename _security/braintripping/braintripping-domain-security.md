@@ -34,7 +34,7 @@ tags:
 - Language
 - Games
 - Natural Language Processing
-- ClojureScript
+- Clojure Script
 - Open Source
 - Y Combinator
 ---

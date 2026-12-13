@@ -107,23 +107,27 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: appcharge.com
   spf: true
 hosts:
-- cert_expires: Sep 13 14:58:44 2026 GMT
+- cert_expires: Jan 14 02:01:19 2027 GMT
   host: appcharge.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 28 23:59:59 2026 GMT
-  host: api.appcharge.com
-  hsts: null
+- cert_expires: Feb 20 06:29:53 2027 GMT
+  host: docs.appcharge.com
+  hsts: true
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  6 23:59:59 2027 GMT
-  host: api-sandbox.appcharge.com
+- cert_expires: May 15 23:59:59 2027 GMT
+  host: api.appcharge.com
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -133,14 +137,14 @@ layout: security
 method: probed
 name: Appcharge Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Appcharge, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Appcharge, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Appcharge
 provider_slug: appcharge
 slug: appcharge-domain-security
 source_filename: appcharge-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: appcharge.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 13 14:58:44 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.appcharge.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 28 23:59:59 2026 GMT\n  hsts: null\n- host: api-sandbox.appcharge.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  6 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: appcharge.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: appcharge.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 02:01:19 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.appcharge.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 06:29:53 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.appcharge.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 15 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: appcharge.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/appcharge/security/appcharge-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

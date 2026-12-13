@@ -35,5 +35,5 @@ tags:
 - Human Resources
 - Reference Data
 - JSON
-- Llms.txt
+- llms.txt
 ---

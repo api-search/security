@@ -29,6 +29,6 @@ tags:
 - Knowledge Base
 - AI Assistant
 - Security
-- Integrations
+- Integration
 trust_url: https://trust.userguiding.com/
 ---

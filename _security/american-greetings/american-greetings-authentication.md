@@ -38,6 +38,6 @@ tags:
 - Stationery
 - Party Supplies
 - Digital Greetings
-- content-api
+- Content API
 - WordPress REST API
 ---

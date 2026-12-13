@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Software
 - Collision Repair
-- AutoDetailing
-- OperationalSoftware
+- Auto Detailing
+- Operational Software
 - Software-as-a-Service
 ---

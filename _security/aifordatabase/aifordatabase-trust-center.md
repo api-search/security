@@ -104,7 +104,7 @@ tags:
 - Workflow Automation
 - Alerts
 - Agent-Native
-- Llms.txt
+- llms.txt
 - OpenAPI
 - Webhook
 - MCP

@@ -70,6 +70,12 @@ api_specs:
   slug: siftingio-stocks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/siftingio/openapi/siftingio-stocks-api-openapi.yml
+- filename: siftingio-symbols-api-openapi.yml
+  format: yaml
+  label: SiftingIO Symbols API
+  slug: siftingio-symbols-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/siftingio/openapi/siftingio-symbols-api-openapi.yml
 - filename: siftingio-economic-calendar-api-openapi.yml
   format: yaml
   label: SiftingIO Economic Calendar API

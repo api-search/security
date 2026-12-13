@@ -38,6 +38,24 @@ api_specs:
   slug: cloudbrowser-tv-usage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cloudbrowser-tv/openapi/cloudbrowser-tv-usage-api-openapi.yml
+- filename: cloudbrowser-tv-me-api-openapi.yml
+  format: yaml
+  label: Cloudbrowser Me API
+  slug: cloudbrowser-tv-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudbrowser-tv/openapi/cloudbrowser-tv-me-api-openapi.yml
+- filename: cloudbrowser-tv-playground-api-openapi.yml
+  format: yaml
+  label: Cloudbrowser Playground API
+  slug: cloudbrowser-tv-playground-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudbrowser-tv/openapi/cloudbrowser-tv-playground-api-openapi.yml
+- filename: cloudbrowser-tv-playground-share-api-openapi.yml
+  format: yaml
+  label: Cloudbrowser Playground Share API
+  slug: cloudbrowser-tv-playground-share-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cloudbrowser-tv/openapi/cloudbrowser-tv-playground-share-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication

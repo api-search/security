@@ -9,12 +9,6 @@ api_specs:
   slug: paymob-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/paymob/openapi/paymob-accounts-api-openapi.yml
-- filename: paymob-authentication-api-openapi.yml
-  format: yaml
-  label: Paymob Authentication API
-  slug: paymob-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/paymob/openapi/paymob-authentication-api-openapi.yml
 - filename: paymob-capture-api-openapi.yml
   format: yaml
   label: Paymob Capture API
@@ -57,6 +51,12 @@ api_specs:
   slug: paymob-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/paymob/openapi/paymob-transactions-api-openapi.yml
+- filename: paymob-authentication-api-openapi.yml
+  format: yaml
+  label: Paymob Authentication API
+  slug: paymob-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paymob/openapi/paymob-authentication-api-openapi.yml
 - filename: paymob-top-up-api-openapi.yml
   format: yaml
   label: Paymob Top Up API

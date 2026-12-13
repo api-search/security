@@ -35,5 +35,5 @@ tags:
 - Africa
 - Transparency
 - Civic Tech
-- DigitalRights
+- Digital Rights
 ---

@@ -26,6 +26,6 @@ tags:
 - AI Agents
 - Governance
 - Enterprise
-- Human-in-the-Loop
+- Human-in-the-loop
 trust_url: https://melodyarc.secureframetrust.com/
 ---

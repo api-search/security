@@ -6,6 +6,42 @@ api_specs:
   slug: lastlook-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-openapi.json
+- filename: lastlookdata-com-bundles-api-openapi.yml
+  format: yaml
+  label: lastlookdata-com Bundles API
+  slug: lastlookdata-com-bundles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-bundles-api-openapi.yml
+- filename: lastlookdata-com-calendar-api-openapi.yml
+  format: yaml
+  label: lastlookdata-com Calendar API
+  slug: lastlookdata-com-calendar-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-calendar-api-openapi.yml
+- filename: lastlookdata-com-derived-api-openapi.yml
+  format: yaml
+  label: lastlookdata-com Derived API
+  slug: lastlookdata-com-derived-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-derived-api-openapi.yml
+- filename: lastlookdata-com-fred-api-openapi.yml
+  format: yaml
+  label: lastlookdata-com FRED API
+  slug: lastlookdata-com-fred-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-fred-api-openapi.yml
+- filename: lastlookdata-com-free-api-openapi.yml
+  format: yaml
+  label: lastlookdata-com Free API
+  slug: lastlookdata-com-free-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-free-api-openapi.yml
+- filename: lastlookdata-com-fx-api-openapi.yml
+  format: yaml
+  label: lastlookdata-com FX API
+  slug: lastlookdata-com-fx-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastlookdata-com/openapi/lastlookdata-com-fx-api-openapi.yml
 description: ''
 domains:
 - caa: []

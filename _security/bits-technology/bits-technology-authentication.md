@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: bits-technology-openapi-generated.yml
-  format: yaml
-  label: Bits Technology API
-  slug: bits-technology-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bits-technology/openapi/_ae-authored/bits-technology-openapi-generated.yml
 - filename: bits-technology-applications-api-openapi.yml
   format: yaml
   label: Bits Technology Applications API

@@ -118,7 +118,7 @@ tags:
 - Freight Marketplace
 - Transportation Management
 - Shipping
-- rate-benchmarking
+- Rate Benchmarking
 - Webhook
 - B2B Marketplace
 ---

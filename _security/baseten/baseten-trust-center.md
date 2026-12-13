@@ -12,6 +12,24 @@ api_specs:
   slug: baseten-messages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/baseten/openapi/baseten-messages-api-openapi.yml
+- filename: baseten-async-request-api-openapi.yml
+  format: yaml
+  label: Baseten Async Request API
+  slug: baseten-async-request-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/baseten/openapi/baseten-async-request-api-openapi.yml
+- filename: baseten-non-regional-api-openapi.yml
+  format: yaml
+  label: Baseten Non Regional API
+  slug: baseten-non-regional-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/baseten/openapi/baseten-non-regional-api-openapi.yml
+- filename: baseten-regional-api-openapi.yml
+  format: yaml
+  label: Baseten Regional API
+  slug: baseten-regional-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/baseten/openapi/baseten-regional-api-openapi.yml
 certification_count: 5
 certifications:
 - SOC 2

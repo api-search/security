@@ -2177,5 +2177,8 @@ tags:
 - Industrial IoT
 - Machine Connectivity
 - Remote Access
+- Edge Gateways
+- Predictive Maintenance
+- Cloud Services
 trust_url: https://trust.ixon.cloud/
 ---

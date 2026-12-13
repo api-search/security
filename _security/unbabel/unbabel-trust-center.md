@@ -59,9 +59,9 @@ tags:
 - Translation
 - Localization
 - Language Operations
-- LangOps
+- Lang Ops
 - Machine Translation
-- Human-in-the-Loop
+- Human-in-the-loop
 - Artificial Intelligence
 trust_url: https://unbabeltmp.tpweb-stage.com/security/
 ---

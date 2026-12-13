@@ -34,6 +34,6 @@ tags:
 - University
 - Research
 - Worcester
-- HigherEd
+- Higher ED
 - Company
 ---

@@ -47,13 +47,13 @@ tags:
 - Oncology
 - Rare Disease
 - Clinical Trials
-- BioHive
+- Bio Hive
 - Recursion OS
 - MOSAIC
-- MapApp
-- OpenPhenom
+- Map App
+- Open Phenom
 - MolE
 - GFlowNet
-- RxRx
+- RX RX
 - Exscientia
 ---

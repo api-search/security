@@ -45,7 +45,7 @@ slug: fastdrop-dev-domain-security
 source_filename: fastdrop-dev-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: fastdrop.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 17 11:05:54 2026 GMT\n  hsts: false\ndomains:\n- domain: fastdrop.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: fastdrop.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 17 11:05:54 2026 GMT\n  hsts: false\ndomains:\n- domain: fastdrop.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
 source_yaml_url: https://artifacts.apis.io/fastdrop-dev/security/fastdrop-dev-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

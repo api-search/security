@@ -76,5 +76,5 @@ tags:
 - Marketplace
 - Artificial Intelligence
 - Agents
-- HumanWork
+- Human Work
 ---

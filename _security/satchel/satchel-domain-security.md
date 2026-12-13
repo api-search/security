@@ -39,6 +39,6 @@ tags:
 - EdTech
 - Software-as-a-Service
 - Learning Platform
-- HomeworkManagement
+- Homework Management
 - United Kingdom
 ---

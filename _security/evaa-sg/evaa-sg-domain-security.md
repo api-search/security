@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Artificial Intelligence
 - Singapore
-- AvatarAgents
+- Avatar Agents
 - Enterprise AI
 - Global South
 - Research

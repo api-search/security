@@ -98,4 +98,6 @@ tags:
 - Point-of-Sale
 - Commerce
 - Fortune 500
+- Hospitality
+- NCR
 ---

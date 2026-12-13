@@ -25,11 +25,11 @@ source_yaml: "generated: '2026-11-04'\nmethod: searched\nprobe: true\nsource: ht
 source_yaml_url: https://artifacts.apis.io/datadoe-com/security/datadoe-com-trust-center.yml
 summary_line: GDPR
 tags:
-- DataDoe
+- Data Doe
 - Amazon
 - Artificial Intelligence
 - MCP
-- DataLayer
+- Data Layer
 - Software-as-a-Service
 trust_url: https://www.datadoe.com/security
 ---

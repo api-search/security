@@ -50,8 +50,8 @@ source_yaml_url: https://artifacts.apis.io/switchwize-com/authentication/switchw
 summary_line: http · 1 scheme
 tags:
 - Finance
-- PersonalFinance
-- RateComparison
-- Savings
-- Mortgages
+- Banking
+- Rates
+- Consumer Tools
+- Financial Technology
 ---

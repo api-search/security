@@ -52,5 +52,5 @@ tags:
 - HIV
 - Rare Disease
 - Clinical Stage
-- content-api
+- Content API
 ---

@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: cloudsek-openapi-generated.yml
-  format: yaml
-  label: CloudSEK API
-  slug: cloudsek-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cloudsek/openapi/_ae-authored/cloudsek-openapi-generated.yml
 - filename: cloudsek-bulk-api-openapi.yml
   format: yaml
   label: Cloudsek Bulk API

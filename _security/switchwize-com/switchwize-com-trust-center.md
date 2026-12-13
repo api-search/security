@@ -39,9 +39,9 @@ source_yaml_url: https://artifacts.apis.io/switchwize-com/security/switchwize-co
 summary_line: SOC 2, ISO 27001
 tags:
 - Finance
-- PersonalFinance
-- RateComparison
-- Savings
-- Mortgages
+- Banking
+- Rates
+- Consumer Tools
+- Financial Technology
 trust_url: https://www.switchwize.com/trust
 ---

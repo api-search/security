@@ -468,6 +468,90 @@ api_specs:
   slug: bird-whatsapp-suppressions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bird/openapi/bird-whatsapp-suppressions-api-openapi.yml
+- filename: bird-access-restrictions-api-openapi.yml
+  format: yaml
+  label: Bird Access Restrictions API
+  slug: bird-access-restrictions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-access-restrictions-api-openapi.yml
+- filename: bird-asset-uploads-api-openapi.yml
+  format: yaml
+  label: Bird Asset Uploads API
+  slug: bird-asset-uploads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-asset-uploads-api-openapi.yml
+- filename: bird-attachments-api-openapi.yml
+  format: yaml
+  label: Bird Attachments API
+  slug: bird-attachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-attachments-api-openapi.yml
+- filename: bird-billing-api-openapi.yml
+  format: yaml
+  label: Bird Billing API
+  slug: bird-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-billing-api-openapi.yml
+- filename: bird-compliance-api-openapi.yml
+  format: yaml
+  label: Bird Compliance API
+  slug: bird-compliance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-compliance-api-openapi.yml
+- filename: bird-email-blocks-api-openapi.yml
+  format: yaml
+  label: Bird Email Blocks API
+  slug: bird-email-blocks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-email-blocks-api-openapi.yml
+- filename: bird-email-seeding-api-openapi.yml
+  format: yaml
+  label: Bird Email Seeding API
+  slug: bird-email-seeding-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-email-seeding-api-openapi.yml
+- filename: bird-labels-api-openapi.yml
+  format: yaml
+  label: Bird Labels API
+  slug: bird-labels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-labels-api-openapi.yml
+- filename: bird-quotas-api-openapi.yml
+  format: yaml
+  label: Bird Quotas API
+  slug: bird-quotas-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-quotas-api-openapi.yml
+- filename: bird-rate-limits-api-openapi.yml
+  format: yaml
+  label: Bird Rate Limits API
+  slug: bird-rate-limits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-rate-limits-api-openapi.yml
+- filename: bird-sms-messaging-profiles-api-openapi.yml
+  format: yaml
+  label: Bird Sms Messaging Profiles API
+  slug: bird-sms-messaging-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-sms-messaging-profiles-api-openapi.yml
+- filename: bird-sms-senders-api-openapi.yml
+  format: yaml
+  label: Bird Sms Senders API
+  slug: bird-sms-senders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-sms-senders-api-openapi.yml
+- filename: bird-voice-ring-groups-api-openapi.yml
+  format: yaml
+  label: Bird Voice Ring Groups API
+  slug: bird-voice-ring-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-voice-ring-groups-api-openapi.yml
+- filename: bird-whatsapp-conversations-api-openapi.yml
+  format: yaml
+  label: Bird Whatsapp Conversations API
+  slug: bird-whatsapp-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-whatsapp-conversations-api-openapi.yml
 - filename: bird-language-detection-api-openapi.yml
   format: yaml
   label: Bird Language Detection API
@@ -480,27 +564,23 @@ api_specs:
   slug: bird-named-entity-recognition-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bird/openapi/bird-named-entity-recognition-api-openapi.yml
-certification_count: 4
-certifications:
-- SOC 2
-- ISO 27001
-- HIPAA
-- GDPR
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: Bird Trust Center
 name_suffix: Trust Center
-overview: Bird maintains a public trust center documenting SOC 2, ISO 27001, HIPAA, and GDPR compliance.
+overview: Bird maintains a public trust center covering its security and compliance posture.
 provider_name: Bird
 provider_slug: bird
 slug: bird-trust-center
 source_filename: bird-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://trust.bird.com/\nurl: https://trust.bird.com/\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- GDPR\nevidence:\n- source: https://trust.bird.com/\n  keywords:\n  - soc 2\n  - iso/iec 27001\n  - hipaa\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://bird.com/trust\nurl: https://bird.com/trust\nevidence:\n- source: https://bird.com/trust\n  keywords:\n  - soc 2\n  - iso/iec 27001\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/bird/security/bird-trust-center.yml
-summary_line: SOC 2, ISO 27001, HIPAA, GDPR
+summary_line: trust center published
 tags:
 - Communications
 - SMS
@@ -515,5 +595,5 @@ tags:
 - Webhook
 - Agents
 - Telecommunications
-trust_url: https://trust.bird.com/
+trust_url: https://bird.com/trust
 ---

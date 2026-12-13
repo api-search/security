@@ -53,10 +53,10 @@ tags:
 - Finance
 - Stocks
 - Government
-- stock-act
+- Stock Act
 - MCP
 - Congressional Trading
-- financial-disclosure
+- Financial Disclosure
 - Market Data
 - Public Data
 - Open Data

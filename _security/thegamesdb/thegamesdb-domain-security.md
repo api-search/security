@@ -30,21 +30,42 @@ api_specs:
   slug: thegamesdb-publishers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/thegamesdb/openapi/thegamesdb-publishers-api-openapi.yml
+- filename: thegamesdb-countries-api-openapi.yml
+  format: yaml
+  label: TheGamesDB Countries API
+  slug: thegamesdb-countries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thegamesdb/openapi/thegamesdb-countries-api-openapi.yml
+- filename: thegamesdb-regions-api-openapi.yml
+  format: yaml
+  label: TheGamesDB Regions API
+  slug: thegamesdb-regions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thegamesdb/openapi/thegamesdb-regions-api-openapi.yml
+- filename: thegamesdb-utility-api-openapi.yml
+  format: yaml
+  label: TheGamesDB Utility API
+  slug: thegamesdb-utility-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thegamesdb/openapi/thegamesdb-utility-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: thegamesdb.net
   spf: true
 hosts:
-- cert_expires: Sep 16 21:15:06 2026 GMT
+- cert_expires: Feb 19 14:15:30 2027 GMT
   host: thegamesdb.net
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 15 16:15:20 2026 GMT
+- cert_expires: Jan 13 15:15:29 2027 GMT
   host: api.thegamesdb.net
   hsts: false
   https: true
@@ -62,7 +83,7 @@ slug: thegamesdb-domain-security
 source_filename: thegamesdb-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: thegamesdb.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 21:15:06 2026 GMT\n  hsts: false\n- host: api.thegamesdb.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 16:15:20 2026 GMT\n  hsts: false\ndomains:\n- domain: thegamesdb.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: thegamesdb.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 14:15:30 2027 GMT\n  hsts: false\n- host: api.thegamesdb.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 15:15:29 2027 GMT\n  hsts: false\ndomains:\n- domain: thegamesdb.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/thegamesdb/security/thegamesdb-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

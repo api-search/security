@@ -100,7 +100,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Foreclosure
 - Housing Counseling
-- LegalAid
+- Legal Aid
 - Public Records
 - Directory
 - Real Estate

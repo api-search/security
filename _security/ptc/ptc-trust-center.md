@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: ptc-codebeamer-api-openapi.yml
+  format: yaml
+  label: Codebeamer Swagger V3 REST API
+  slug: codebeamer-swagger-v3-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ptc/openapi/ptc-codebeamer-api-openapi.yml
 - filename: API_catalog.html
   format: yaml
   label: Windchill REST Services
@@ -12,12 +18,6 @@ api_specs:
   slug: arena-plm-rest-api
   spec_type: OpenAPI
   url: https://api.arenasolutions.com/v1/swagger-ui/index.html
-- filename: ptc-openapi-generated.yml
-  format: yaml
-  label: PTC API
-  slug: ptc-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ptc/openapi/_ae-authored/ptc-openapi-generated.yml
 certification_count: 3
 certifications:
 - SOC 2

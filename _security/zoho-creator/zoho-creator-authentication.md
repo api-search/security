@@ -61,13 +61,18 @@ schemes:
     tokenUrl: https://accounts.zoho.com/oauth/v2/token
   name: oauth2
   sources:
-  - openapi/openapi.json
+  - openapi/zoho-creator-bulk-insert-apis-api-openapi.yml
+  - openapi/zoho-creator-bulk-read-apis-api-openapi.yml
+  - openapi/zoho-creator-data-apis-api-openapi.yml
+  - openapi/zoho-creator-file-apis-api-openapi.yml
+  - openapi/zoho-creator-meta-apis-api-openapi.yml
+  - openapi/zoho-creator-publish-apis-api-openapi.yml
   type: oauth2
 slug: zoho-creator-authentication
 source_filename: zoho-creator-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/openapi.json\nsummary:\n  types:\n  - oauth2\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\n    scopes: 10\n  sources:\n  - openapi/openapi.json\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/zoho-creator-bulk-insert-apis-api-openapi.yml, openapi/zoho-creator-bulk-read-apis-api-openapi.yml,\n  openapi/zoho-creator-data-apis-api-openapi.yml, openapi/zoho-creator-file-apis-api-openapi.yml,\n  openapi/zoho-creator-meta-apis-api-openapi.yml, openapi/zoho-creator-publish-apis-api-openapi.yml\nsummary:\n  types:\n  - oauth2\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.zoho.com/oauth/v2/auth?access_type=offline\n    tokenUrl: https://accounts.zoho.com/oauth/v2/token\n    scopes: 10\n  sources:\n  - openapi/zoho-creator-bulk-insert-apis-api-openapi.yml\n  - openapi/zoho-creator-bulk-read-apis-api-openapi.yml\n  - openapi/zoho-creator-data-apis-api-openapi.yml\n  - openapi/zoho-creator-file-apis-api-openapi.yml\n  - openapi/zoho-creator-meta-apis-api-openapi.yml\n  - openapi/zoho-creator-publish-apis-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/zoho-creator/authentication/zoho-creator-authentication.yml
 summary_line: oauth2 · 1 scheme
 tags:

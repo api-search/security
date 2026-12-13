@@ -15,7 +15,7 @@ slug: aviso-trust-center
 source_filename: aviso-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: searched\nprobe: true\nsource: https://www.aviso.com/compliance\nurl: https://www.aviso.com/compliance\ncertifications:\n- SOC 2\n- GDPR\nevidence:\n- source: https://www.aviso.com/compliance\n  keywords:\n  - soc 2\n  - soc2\n  - gdpr\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://www.aviso.com/compliance\nurl: https://www.aviso.com/compliance\ncertifications:\n- SOC 2\n- GDPR\nevidence:\n- source: https://www.aviso.com/compliance\n  keywords:\n  - soc 2\n  - soc2\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/aviso/security/aviso-trust-center.yml
 summary_line: SOC 2, GDPR
 tags:

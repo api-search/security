@@ -69,7 +69,7 @@ summary_line: http · 1 scheme
 tags:
 - Company
 - Tender
-- UK
 - Procurement
-- SaaS
+- United Kingdom
+- Software-as-a-Service
 ---

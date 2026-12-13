@@ -46,7 +46,7 @@ tags:
 - Places
 - Job
 - Job Postings
-- video-transcripts
+- Video Transcripts
 - Captions
 - Email Verification
 - Data Enrichment

@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Design Systems
-- DesignOps
+- Design Ops
 - Accessibility
 - Artificial Intelligence
 - MCP

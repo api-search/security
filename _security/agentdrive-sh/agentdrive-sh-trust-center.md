@@ -28,7 +28,7 @@ source_yaml: "generated: '2026-10-31'\nmethod: searched\nprobe: true\nsource: ht
 source_yaml_url: https://artifacts.apis.io/agentdrive-sh/security/agentdrive-sh-trust-center.yml
 summary_line: SOC 2, HIPAA, FedRAMP, GDPR
 tags:
-- AgentDrive
+- Agent Drive
 - Artificial Intelligence
 - Multi-Agent
 - Workspace

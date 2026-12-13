@@ -35,5 +35,5 @@ tags:
 - Memorial
 - Funeral
 - Fundraising
-- OnlinePlatform
+- Online Platform
 ---

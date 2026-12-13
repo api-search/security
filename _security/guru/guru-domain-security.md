@@ -108,27 +108,151 @@ api_specs:
   slug: guru-drafts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/guru/openapi/guru-drafts-api-openapi.yml
+- filename: guru-aievaluations-api-openapi.yml
+  format: yaml
+  label: Guru Aievaluations API
+  slug: guru-aievaluations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-aievaluations-api-openapi.yml
+- filename: guru-api-docs-api-openapi.yml
+  format: yaml
+  label: Guru API Docs API
+  slug: guru-api-docs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-api-docs-api-openapi.yml
+- filename: guru-card-comments-api-openapi.yml
+  format: yaml
+  label: Guru Card Comments API
+  slug: guru-card-comments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-card-comments-api-openapi.yml
+- filename: guru-card-verifiers-api-openapi.yml
+  format: yaml
+  label: Guru Card Verifiers API
+  slug: guru-card-verifiers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-card-verifiers-api-openapi.yml
+- filename: guru-chat-api-openapi.yml
+  format: yaml
+  label: Guru Chat API
+  slug: guru-chat-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-chat-api-openapi.yml
+- filename: guru-comments-api-openapi.yml
+  format: yaml
+  label: Guru Comments API
+  slug: guru-comments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-comments-api-openapi.yml
+- filename: guru-knowledge-centered-service-api-openapi.yml
+  format: yaml
+  label: Guru Knowledge-Centered Service API
+  slug: guru-knowledge-centered-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-knowledge-centered-service-api-openapi.yml
+- filename: guru-knowledgeagents-api-openapi.yml
+  format: yaml
+  label: Guru Knowledgeagents API
+  slug: guru-knowledgeagents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-knowledgeagents-api-openapi.yml
+- filename: guru-navigationpins-api-openapi.yml
+  format: yaml
+  label: Guru Navigationpins API
+  slug: guru-navigationpins-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-navigationpins-api-openapi.yml
+- filename: guru-oauthclients-api-openapi.yml
+  format: yaml
+  label: Guru Oauthclients API
+  slug: guru-oauthclients-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-oauthclients-api-openapi.yml
+- filename: guru-quality-api-openapi.yml
+  format: yaml
+  label: Guru Quality API
+  slug: guru-quality-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-quality-api-openapi.yml
+- filename: guru-roles-api-openapi.yml
+  format: yaml
+  label: Guru Roles API
+  slug: guru-roles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-roles-api-openapi.yml
+- filename: guru-sources-api-openapi.yml
+  format: yaml
+  label: Guru Sources API
+  slug: guru-sources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-sources-api-openapi.yml
+- filename: guru-team-members-api-openapi.yml
+  format: yaml
+  label: Guru Team Members API
+  slug: guru-team-members-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-team-members-api-openapi.yml
+- filename: guru-teams-api-openapi.yml
+  format: yaml
+  label: Guru Teams API
+  slug: guru-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-teams-api-openapi.yml
+- filename: guru-user-groups-api-openapi.yml
+  format: yaml
+  label: Guru User Groups API
+  slug: guru-user-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-user-groups-api-openapi.yml
+- filename: guru-users-api-openapi.yml
+  format: yaml
+  label: Guru Users API
+  slug: guru-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-users-api-openapi.yml
+- filename: guru-whoami-api-openapi.yml
+  format: yaml
+  label: Guru Who Am I API
+  slug: guru-whoami-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-whoami-api-openapi.yml
+- filename: guru-widgets-api-openapi.yml
+  format: yaml
+  label: Guru Widgets API
+  slug: guru-widgets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-widgets-api-openapi.yml
+- filename: guru-workspaces-api-openapi.yml
+  format: yaml
+  label: Guru Workspaces API
+  slug: guru-workspaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/guru/openapi/guru-workspaces-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: getguru.com
   spf: true
 hosts:
-- cert_expires: Sep 29 22:19:48 2026 GMT
+- cert_expires: Mar  9 11:49:55 2027 GMT
   host: www.getguru.com
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jan 29 18:38:09 2027 GMT
+  host: developer.getguru.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  3 13:01:58 2026 GMT
-  host: developer.getguru.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Dec 15 23:59:59 2026 GMT
+- cert_expires: May 17 23:59:59 2027 GMT
   host: api.getguru.com
   hsts: true
   hsts_max_age: 63072000
@@ -140,14 +264,14 @@ layout: security
 method: probed
 name: Guru Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Guru, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Guru, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Guru
 provider_slug: guru
 slug: guru-domain-security
 source_filename: guru-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.getguru.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 22:19:48 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.getguru.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 13:01:58 2026 GMT\n  hsts: null\n- host: api.getguru.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 15 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: getguru.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.getguru.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 11:49:55 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.getguru.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 18:38:09 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.getguru.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 17 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: getguru.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/guru/security/guru-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

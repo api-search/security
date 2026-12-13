@@ -41,5 +41,5 @@ tags:
 - Monitoring
 - Security
 - Cloud
-- PrivateEnterprise
+- Private Enterprise
 ---

@@ -39,5 +39,5 @@ tags:
 - Luxury
 - Colorado
 - Vacation Rentals
-- HotTub
+- Hot Tub
 ---

@@ -42,6 +42,42 @@ api_specs:
   slug: brave-browser-web-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-web-api-openapi.yml
+- filename: brave-browser-admin-keys-api-openapi.yml
+  format: yaml
+  label: Brave Admin Keys API
+  slug: brave-browser-admin-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-admin-keys-api-openapi.yml
+- filename: brave-browser-api-keys-api-openapi.yml
+  format: yaml
+  label: Brave Api Keys API
+  slug: brave-browser-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-api-keys-api-openapi.yml
+- filename: brave-browser-llm-api-openapi.yml
+  format: yaml
+  label: Brave Llm API
+  slug: brave-browser-llm-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-llm-api-openapi.yml
+- filename: brave-browser-me-api-openapi.yml
+  format: yaml
+  label: Brave Me API
+  slug: brave-browser-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-me-api-openapi.yml
+- filename: brave-browser-usage-api-openapi.yml
+  format: yaml
+  label: Brave Usage API
+  slug: brave-browser-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-usage-api-openapi.yml
+- filename: brave-browser-chat-completions-api-openapi.yml
+  format: yaml
+  label: Brave Chat Completions API
+  slug: brave-browser-chat-completions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-chat-completions-api-openapi.yml
 - filename: brave-browser-spell-check-api-openapi.yml
   format: yaml
   label: Brave Spell Check API
@@ -59,22 +95,25 @@ domains:
   - 0 issue "digicert.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: brave.com
   spf: true
 hosts:
-- cert_expires: Oct 19 23:59:59 2026 GMT
+- cert_expires: Mar  6 23:59:59 2027 GMT
   host: brave.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 30 23:59:59 2026 GMT
+- cert_expires: Mar 17 23:59:59 2027 GMT
   host: search.brave.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan 23 23:59:59 2027 GMT
+- cert_expires: Jun 11 01:02:21 2027 GMT
   host: api-dashboard.search.brave.com
   hsts: true
   hsts_max_age: 31536000
@@ -93,7 +132,7 @@ slug: brave-browser-domain-security
 source_filename: brave-browser-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: brave.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 19 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: search.brave.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 30 23:59:59 2026 GMT\n  hsts: null\n- host: api-dashboard.search.brave.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: brave.com\n  dnssec: true\n  caa:\n  - 0 issuemail \";\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@brave.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: brave.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: search.brave.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 17 23:59:59 2027 GMT\n  hsts: null\n- host: api-dashboard.search.brave.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 11 01:02:21 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: brave.com\n  dnssec: true\n  caa:\n  - 0 issuemail \";\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@brave.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/brave-browser/security/brave-browser-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

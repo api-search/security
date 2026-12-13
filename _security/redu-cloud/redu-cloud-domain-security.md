@@ -41,8 +41,8 @@ source_yaml_url: https://artifacts.apis.io/redu-cloud/security/redu-cloud-domain
 summary_line: TLSv1.3 · HSTS
 tags:
 - Cloud
-- Agent
+- Agents
 - Deployment
 - Infrastructure
-- AI
+- Artificial Intelligence
 ---

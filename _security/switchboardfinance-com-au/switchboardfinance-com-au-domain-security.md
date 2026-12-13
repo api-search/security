@@ -83,11 +83,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/switchboardfinance-com-au/security/switchboardfinance-com-au-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
-- Non‑Bank Lending
-- Business Loans
-- Equipment Finance
-- Invoice Finance
-- Property Finance
-- Self‑Employed
-- Broker
+- Finance
+- Brokerage
+- Australia
+- Non-Bank
+- Small Business
 ---

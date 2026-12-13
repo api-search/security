@@ -1,0 +1,505 @@
+---
+api_specs:
+- filename: polygon-websocket-asyncapi.yml
+  format: yaml
+  label: Polygon WebSocket API
+  slug: websocket-api
+  spec_type: AsyncAPI
+  url: https://artifacts.apis.io/massive-com/asyncapi/polygon-websocket-asyncapi.yml
+- filename: polygon-io-asyncapi.yml
+  format: yaml
+  label: Polygon.io Stocks API
+  slug: polygonio-stocks-api
+  spec_type: AsyncAPI
+  url: https://artifacts.apis.io/massive-com/asyncapi/polygon-io-asyncapi.yml
+- filename: polygon-io-asyncapi.yml
+  format: yaml
+  label: Polygon.io Options API
+  slug: polygonio-options-api
+  spec_type: AsyncAPI
+  url: https://artifacts.apis.io/massive-com/asyncapi/polygon-io-asyncapi.yml
+- filename: polygon-io-asyncapi.yml
+  format: yaml
+  label: Polygon.io Indices API
+  slug: polygonio-indices-api
+  spec_type: AsyncAPI
+  url: https://artifacts.apis.io/massive-com/asyncapi/polygon-io-asyncapi.yml
+- filename: polygon-io-asyncapi.yml
+  format: yaml
+  label: Polygon.io Forex API
+  slug: polygonio-forex-api
+  spec_type: AsyncAPI
+  url: https://artifacts.apis.io/massive-com/asyncapi/polygon-io-asyncapi.yml
+- filename: polygon-io-asyncapi.yml
+  format: yaml
+  label: Polygon.io Crypto API
+  slug: polygonio-crypto-api
+  spec_type: AsyncAPI
+  url: https://artifacts.apis.io/massive-com/asyncapi/polygon-io-asyncapi.yml
+- filename: polygon-io-asyncapi.yml
+  format: yaml
+  label: Polygon.io Futures API
+  slug: polygonio-futures-api
+  spec_type: AsyncAPI
+  url: https://artifacts.apis.io/massive-com/asyncapi/polygon-io-asyncapi.yml
+- filename: massive-com-benzinga-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Benzinga API
+  slug: massive-com-benzinga-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-benzinga-api-openapi.yml
+- filename: massive-com-crypto-aggregates-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Crypto:aggregates API
+  slug: massive-com-crypto-aggregates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-crypto-aggregates-api-openapi.yml
+- filename: massive-com-crypto-last-trade-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Crypto:last:trade API
+  slug: massive-com-crypto-last-trade-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-crypto-last-trade-api-openapi.yml
+- filename: massive-com-crypto-open-close-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Crypto:open Close API
+  slug: massive-com-crypto-open-close-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-crypto-open-close-api-openapi.yml
+- filename: massive-com-crypto-snapshot-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Crypto:snapshot API
+  slug: massive-com-crypto-snapshot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-crypto-snapshot-api-openapi.yml
+- filename: massive-com-crypto-trades-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Crypto:trades API
+  slug: massive-com-crypto-trades-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-crypto-trades-api-openapi.yml
+- filename: massive-com-etfglobal-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Etfglobal API
+  slug: massive-com-etfglobal-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-etfglobal-api-openapi.yml
+- filename: massive-com-fable-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Fable API
+  slug: massive-com-fable-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-fable-api-openapi.yml
+- filename: massive-com-fed-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Fed API
+  slug: massive-com-fed-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-fed-api-openapi.yml
+- filename: massive-com-financials-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Financials API
+  slug: massive-com-financials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-financials-api-openapi.yml
+- filename: massive-com-futures-aggregates-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Futures:aggregates API
+  slug: massive-com-futures-aggregates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-futures-aggregates-api-openapi.yml
+- filename: massive-com-fx-aggregates-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Fx:aggregates API
+  slug: massive-com-fx-aggregates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-fx-aggregates-api-openapi.yml
+- filename: massive-com-fx-conversion-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Fx:conversion API
+  slug: massive-com-fx-conversion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-fx-conversion-api-openapi.yml
+- filename: massive-com-fx-last-quote-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Fx:last:quote API
+  slug: massive-com-fx-last-quote-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-fx-last-quote-api-openapi.yml
+- filename: massive-com-fx-quotes-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Fx:quotes API
+  slug: massive-com-fx-quotes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-fx-quotes-api-openapi.yml
+- filename: massive-com-fx-snapshot-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Fx:snapshot API
+  slug: massive-com-fx-snapshot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-fx-snapshot-api-openapi.yml
+- filename: massive-com-fx-trades-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Fx:trades API
+  slug: massive-com-fx-trades-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-fx-trades-api-openapi.yml
+- filename: massive-com-global-crypto-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Global Crypto API
+  slug: massive-com-global-crypto-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-global-crypto-api-openapi.yml
+- filename: massive-com-global-forex-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Global Forex API
+  slug: massive-com-global-forex-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-global-forex-api-openapi.yml
+- filename: massive-com-indices-aggregates-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Indices:aggregates API
+  slug: massive-com-indices-aggregates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-indices-aggregates-api-openapi.yml
+- filename: massive-com-indices-snapshot-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Indices:snapshot API
+  slug: massive-com-indices-snapshot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-indices-snapshot-api-openapi.yml
+- filename: massive-com-markets-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Markets API
+  slug: massive-com-markets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-markets-api-openapi.yml
+- filename: massive-com-news-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) News API
+  slug: massive-com-news-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-news-api-openapi.yml
+- filename: massive-com-options-aggregates-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Options:aggregates API
+  slug: massive-com-options-aggregates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-options-aggregates-api-openapi.yml
+- filename: massive-com-options-last-trade-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Options:last:trade API
+  slug: massive-com-options-last-trade-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-options-last-trade-api-openapi.yml
+- filename: massive-com-options-open-close-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Options:open Close API
+  slug: massive-com-options-open-close-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-options-open-close-api-openapi.yml
+- filename: massive-com-options-quotes-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Options:quotes API
+  slug: massive-com-options-quotes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-options-quotes-api-openapi.yml
+- filename: massive-com-options-snapshot-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Options:snapshot API
+  slug: massive-com-options-snapshot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-options-snapshot-api-openapi.yml
+- filename: massive-com-options-trades-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Options:trades API
+  slug: massive-com-options-trades-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-options-trades-api-openapi.yml
+- filename: massive-com-reference-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference API
+  slug: massive-com-reference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-api-openapi.yml
+- filename: massive-com-reference-conditions-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:conditions API
+  slug: massive-com-reference-conditions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-conditions-api-openapi.yml
+- filename: massive-com-reference-dividends-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:dividends API
+  slug: massive-com-reference-dividends-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-dividends-api-openapi.yml
+- filename: massive-com-reference-exchanges-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:exchanges API
+  slug: massive-com-reference-exchanges-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-exchanges-api-openapi.yml
+- filename: massive-com-reference-news-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:news API
+  slug: massive-com-reference-news-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-news-api-openapi.yml
+- filename: massive-com-reference-options-contract-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:options:contract API
+  slug: massive-com-reference-options-contract-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-options-contract-api-openapi.yml
+- filename: massive-com-reference-options-contracts-list-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:options:contracts:list API
+  slug: massive-com-reference-options-contracts-list-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-options-contracts-list-api-openapi.yml
+- filename: massive-com-reference-related-companies-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:related:companies API
+  slug: massive-com-reference-related-companies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-related-companies-api-openapi.yml
+- filename: massive-com-reference-sec-filing-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:sec:filing API
+  slug: massive-com-reference-sec-filing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-sec-filing-api-openapi.yml
+- filename: massive-com-reference-sec-filing-file-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:sec:filing:file API
+  slug: massive-com-reference-sec-filing-file-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-sec-filing-file-api-openapi.yml
+- filename: massive-com-reference-sec-filing-files-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:sec:filing:files API
+  slug: massive-com-reference-sec-filing-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-sec-filing-files-api-openapi.yml
+- filename: massive-com-reference-sec-filings-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:sec:filings API
+  slug: massive-com-reference-sec-filings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-sec-filings-api-openapi.yml
+- filename: massive-com-reference-stocks-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:stocks API
+  slug: massive-com-reference-stocks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-stocks-api-openapi.yml
+- filename: massive-com-reference-stocks-ipos-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:stocks:ipos API
+  slug: massive-com-reference-stocks-ipos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-stocks-ipos-api-openapi.yml
+- filename: massive-com-reference-stocks-market-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:stocks:market API
+  slug: massive-com-reference-stocks-market-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-stocks-market-api-openapi.yml
+- filename: massive-com-reference-tickers-get-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:tickers:get API
+  slug: massive-com-reference-tickers-get-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-tickers-get-api-openapi.yml
+- filename: massive-com-reference-tickers-list-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:tickers:list API
+  slug: massive-com-reference-tickers-list-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-tickers-list-api-openapi.yml
+- filename: massive-com-reference-tickers-types-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Reference:tickers:types API
+  slug: massive-com-reference-tickers-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-reference-tickers-types-api-openapi.yml
+- filename: massive-com-snapshot-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Snapshot API
+  slug: massive-com-snapshot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-snapshot-api-openapi.yml
+- filename: massive-com-stocks-aggregates-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Stocks:aggregates API
+  slug: massive-com-stocks-aggregates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-stocks-aggregates-api-openapi.yml
+- filename: massive-com-stocks-last-quote-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Stocks:last:quote API
+  slug: massive-com-stocks-last-quote-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-stocks-last-quote-api-openapi.yml
+- filename: massive-com-stocks-last-trade-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Stocks:last:trade API
+  slug: massive-com-stocks-last-trade-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-stocks-last-trade-api-openapi.yml
+- filename: massive-com-stocks-open-close-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Stocks:open Close API
+  slug: massive-com-stocks-open-close-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-stocks-open-close-api-openapi.yml
+- filename: massive-com-stocks-quotes-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Stocks:quotes API
+  slug: massive-com-stocks-quotes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-stocks-quotes-api-openapi.yml
+- filename: massive-com-stocks-snapshot-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Stocks:snapshot API
+  slug: massive-com-stocks-snapshot-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-stocks-snapshot-api-openapi.yml
+- filename: massive-com-stocks-trades-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Stocks:trades API
+  slug: massive-com-stocks-trades-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-stocks-trades-api-openapi.yml
+- filename: massive-com-summaries-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Summaries API
+  slug: massive-com-summaries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-summaries-api-openapi.yml
+- filename: massive-com-tickers-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Tickers API
+  slug: massive-com-tickers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-tickers-api-openapi.yml
+- filename: massive-com-tmx-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Tmx API
+  slug: massive-com-tmx-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-tmx-api-openapi.yml
+- filename: massive-com-us-futures-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Us Futures API
+  slug: massive-com-us-futures-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-us-futures-api-openapi.yml
+- filename: massive-com-us-options-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Us Options API
+  slug: massive-com-us-options-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-us-options-api-openapi.yml
+- filename: massive-com-us-stocks-all-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Us Stocks All API
+  slug: massive-com-us-stocks-all-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-us-stocks-all-api-openapi.yml
+- filename: massive-com-us-stocks-reference-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Us Stocks Reference API
+  slug: massive-com-us-stocks-reference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-us-stocks-reference-api-openapi.yml
+- filename: massive-com-default-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Default API
+  slug: massive-com-default-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-default-api-openapi.yml
+- filename: massive-com-corporate-actions-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Corporate Actions API
+  slug: massive-com-corporate-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-corporate-actions-api-openapi.yml
+description: ''
+domains:
+- caa:
+  - 0 issue "letsencrypt.org"
+  - 0 iodef "mailto:security@massive.com"
+  - 0 issue "amazon.com"
+  dmarc: true
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
+  dnssec: false
+  domain: massive.com
+  spf: true
+- caa:
+  - 0 issue "amazon.com"
+  - 0 issue "letsencrypt.org"
+  - 0 iodef "mailto:security@massive.com"
+  dmarc: true
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
+  dnssec: false
+  domain: polygon.io
+  spf: true
+hosts:
+- cert_expires: Feb 28 19:10:10 2027 GMT
+  host: massive.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jan 23 12:26:08 2027 GMT
+  host: polygon.io
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb 21 08:01:00 2027 GMT
+  host: socket.polygon.io
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 3
+kind: domain-security
+layout: security
+method: probed
+name: Massive (formerly Polygon.io) Domain Security
+name_suffix: Domain Security
+overview: 'Domain security posture for Massive (formerly Polygon.io), probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+provider_name: Massive (formerly Polygon.io)
+provider_slug: massive-com
+slug: massive-com-domain-security
+source_filename: massive-com-domain-security.yml
+source_heading: Domain Security
+source_url: ''
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: massive.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 19:10:10 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: polygon.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 12:26:08 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: socket.polygon.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 08:01:00 2027 GMT\n  hsts: null\ndomains:\n- domain: massive.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@massive.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: polygon.io\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@massive.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy:\
+  \ quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
+source_yaml_url: https://artifacts.apis.io/massive-com/security/massive-com-domain-security.yml
+summary_line: TLSv1.3 · HSTS · DMARC
+tags:
+- Finance
+- Fintech
+- Market Data
+- Stocks
+- Options
+- Foreign Exchange
+- Cryptocurrency
+- Indices
+- Futures
+- WebSocket
+- Real-Time
+- Historical
+- Public APIs
+- Financial Data
+---

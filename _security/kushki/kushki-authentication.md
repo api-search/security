@@ -127,7 +127,7 @@ tags:
 - SPEI
 - Pix
 - OXXO
-- PagoEfectivo
+- Pago Efectivo
 - Fintech
 - Ecuador
 - Colombia

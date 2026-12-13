@@ -38,6 +38,6 @@ tags:
 - OLE Automation
 - COM
 - Scripting
-- ConstructConnect
+- Construct Connect
 - No Public Web API
 ---

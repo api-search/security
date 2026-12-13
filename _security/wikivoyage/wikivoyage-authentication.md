@@ -101,6 +101,6 @@ tags:
 - Open Knowledge
 - Travel Guide
 - Tourism
-- MediaWiki
+- Media Wiki
 - Non-Profit
 ---

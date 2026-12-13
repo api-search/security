@@ -73,7 +73,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Tender
-- UK
 - Procurement
-- SaaS
+- United Kingdom
+- Software-as-a-Service
 ---

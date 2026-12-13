@@ -438,6 +438,12 @@ api_specs:
   slug: flipdish-whitelabelcontactformtype-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/flipdish/openapi/flipdish-whitelabelcontactformtype-api-openapi.yml
+- filename: flipdish-weborderpage-api-openapi.yml
+  format: yaml
+  label: Flipdish Web Order Page API
+  slug: flipdish-weborderpage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flipdish/openapi/flipdish-weborderpage-api-openapi.yml
 - filename: flipdish-app-store-api-openapi.yml
   format: yaml
   label: Flipdish App Store API
@@ -520,28 +526,36 @@ description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: quarantine
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: flipdish.com
   spf: true
 - caa: []
-  dmarc: false
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: flipdish.co
   spf: true
 hosts:
-- cert_expires: Sep 11 00:07:51 2026 GMT
+- cert_expires: Mar  7 09:04:23 2027 GMT
   host: www.flipdish.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  3 09:42:22 2026 GMT
+- cert_expires: Jan 29 12:39:44 2027 GMT
   host: developers.flipdish.com
-  hsts: null
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 26 11:55:14 2026 GMT
+- cert_expires: Apr 14 08:20:26 2027 GMT
   host: api.flipdish.co
   hsts: true
   hsts_max_age: 63072000
@@ -553,14 +567,14 @@ layout: security
 method: probed
 name: Flipdish Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Flipdish, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Flipdish, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Flipdish
 provider_slug: flipdish
 slug: flipdish-domain-security
 source_filename: flipdish-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.flipdish.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 11 00:07:51 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.flipdish.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 09:42:22 2026 GMT\n  hsts: null\n- host: api.flipdish.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 26 11:55:14 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: flipdish.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: flipdish.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.flipdish.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 09:04:23 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.flipdish.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 12:39:44 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.flipdish.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 14 08:20:26 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: flipdish.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: flipdish.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/flipdish/security/flipdish-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

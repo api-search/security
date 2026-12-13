@@ -35,7 +35,7 @@ tags:
 - Sports
 - Sponsorship
 - Fan Engagement
-- SportsTech
+- Sports Tech
 - CRM
 - Marketing
 - Software-as-a-Service

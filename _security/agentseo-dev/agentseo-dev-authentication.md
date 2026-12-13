@@ -150,30 +150,35 @@ auth_types: []
 description: ''
 kind: authentication
 layout: security
-mechanism_count: 1
+mechanism_count: 2
 method: searched
 name: AgentSEO Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: AgentSEO declares 1 security scheme(s) across its OpenAPI definitions.
+overview: AgentSEO declares 2 security scheme(s) across its OpenAPI definitions.
 provider_name: AgentSEO
 provider_slug: agentseo-dev
-scheme_count: 1
+scheme_count: 2
 schemes:
-- description: API key provided in the x-api-key header.
+- description: API key in the x-api-key header. All normal API routes under /api/v1 use the x-api-key header (REST and hosted MCP).
   in: header
   name: x-api-key
   type: apiKey
+- applies_to: hosted MCP only (https://www.agentseo.dev/mcp)
+  description: 'Hosted MCP accepts a live API key via Authorization: Bearer or x-api-key. Bearer auth is the recommended public docs path because most MCP clients expect it. REST /api/v1 routes do not use Bearer; they use x-api-key.'
+  scheme: bearer
+  type: http
 slug: agentseo-dev-authentication
 source_filename: agentseo-dev-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-10-30'\nmethod: searched\nsource: https://www.agentseo.dev/docs/api-reference.md\nschemes:\n  - type: apiKey\n    name: x-api-key\n    in: header\n    description: \"API key provided in the x-api-key header.\"\n"
+source_yaml: "generated: '2026-12-02'\nmethod: searched\nsource: https://www.agentseo.dev/docs/authentication/index.md\nschemes:\n- type: apiKey\n  name: x-api-key\n  in: header\n  description: API key in the x-api-key header. All normal API routes under /api/v1\n    use the x-api-key header (REST and hosted MCP).\n- type: http\n  scheme: bearer\n  applies_to: hosted MCP only (https://www.agentseo.dev/mcp)\n  description: 'Hosted MCP accepts a live API key via Authorization: Bearer or x-api-key.\n    Bearer auth is the recommended public docs path because most MCP clients expect\n    it. REST /api/v1 routes do not use Bearer; they use x-api-key.'\ndocs: https://www.agentseo.dev/docs/authentication\n"
 source_yaml_url: https://artifacts.apis.io/agentseo-dev/authentication/agentseo-dev-authentication.yml
-summary_line: 1 scheme
+summary_line: 2 schemes
 tags:
 - SEO
 - Artificial Intelligence
 - Search
 - Developer Tools
+- Automation
 ---

@@ -8,7 +8,7 @@ api_specs:
   label: Polymarket WebSocket
   slug: websocket
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/polymarket/asyncapi/polymarket-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/polymarket/refs/heads/main/asyncapi/polymarket-asyncapi.yml
 - filename: polymarket-clob-market-data-api-openapi.yml
   format: yaml
   label: Polymarket CLOB Market Data API
@@ -33,6 +33,66 @@ api_specs:
   slug: polymarket-gamma-markets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/polymarket/openapi/polymarket-gamma-markets-api-openapi.yml
+- filename: polymarket-account-api-openapi.yml
+  format: yaml
+  label: Polymarket Account API
+  slug: polymarket-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-account-api-openapi.yml
+- filename: polymarket-blp-api-openapi.yml
+  format: yaml
+  label: Polymarket Blp API
+  slug: polymarket-blp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-blp-api-openapi.yml
+- filename: polymarket-data-api-openapi.yml
+  format: yaml
+  label: Polymarket Data API
+  slug: polymarket-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-data-api-openapi.yml
+- filename: polymarket-info-api-openapi.yml
+  format: yaml
+  label: Polymarket Info API
+  slug: polymarket-info-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-info-api-openapi.yml
+- filename: polymarket-market-data-api-openapi.yml
+  format: yaml
+  label: Polymarket Market Data API
+  slug: polymarket-market-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-market-data-api-openapi.yml
+- filename: polymarket-markets-api-openapi.yml
+  format: yaml
+  label: Polymarket Markets API
+  slug: polymarket-markets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-markets-api-openapi.yml
+- filename: polymarket-notifications-api-openapi.yml
+  format: yaml
+  label: Polymarket Notifications API
+  slug: polymarket-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-notifications-api-openapi.yml
+- filename: polymarket-rebates-api-openapi.yml
+  format: yaml
+  label: Polymarket Rebates API
+  slug: polymarket-rebates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-rebates-api-openapi.yml
+- filename: polymarket-rewards-api-openapi.yml
+  format: yaml
+  label: Polymarket Rewards API
+  slug: polymarket-rewards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-rewards-api-openapi.yml
+- filename: polymarket-trade-api-openapi.yml
+  format: yaml
+  label: Polymarket Trade API
+  slug: polymarket-trade-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-trade-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

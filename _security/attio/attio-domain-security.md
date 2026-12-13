@@ -102,28 +102,79 @@ api_specs:
   slug: attio-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/attio/openapi/attio-oauth-api-openapi.yml
+- filename: attio-activities-api-openapi.yml
+  format: yaml
+  label: Attio Activities API
+  slug: attio-activities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-activities-api-openapi.yml
+- filename: attio-activity-records-api-openapi.yml
+  format: yaml
+  label: Attio Activity records API
+  slug: attio-activity-records-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-activity-records-api-openapi.yml
+- filename: attio-emails-api-openapi.yml
+  format: yaml
+  label: Attio Emails API
+  slug: attio-emails-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-emails-api-openapi.yml
+- filename: attio-sequences-api-openapi.yml
+  format: yaml
+  label: Attio Sequences API
+  slug: attio-sequences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-sequences-api-openapi.yml
+- filename: attio-sql-api-openapi.yml
+  format: yaml
+  label: Attio SQL API
+  slug: attio-sql-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-sql-api-openapi.yml
+- filename: attio-transcripts-api-openapi.yml
+  format: yaml
+  label: Attio Transcripts API
+  slug: attio-transcripts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-transcripts-api-openapi.yml
+- filename: attio-views-api-openapi.yml
+  format: yaml
+  label: Attio Views API
+  slug: attio-views-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-views-api-openapi.yml
+- filename: attio-workspace-blocklist-api-openapi.yml
+  format: yaml
+  label: Attio Workspace blocklist API
+  slug: attio-workspace-blocklist-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-workspace-blocklist-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: attio.com
   spf: true
 hosts:
-- cert_expires: Oct 24 05:43:56 2026 GMT
+- cert_expires: Dec 29 07:01:33 2026 GMT
   host: attio.com
   hsts: true
   hsts_max_age: 7776000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  1 06:08:54 2027 GMT
+- cert_expires: Mar  4 09:56:18 2027 GMT
   host: docs.attio.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 24 05:43:56 2026 GMT
+- cert_expires: Dec 29 07:01:33 2026 GMT
   host: api.attio.com
   hsts: null
   https: true
@@ -141,7 +192,7 @@ slug: attio-domain-security
 source_filename: attio-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: attio.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 24 05:43:56 2026 GMT\n  hsts: true\n  hsts_max_age: 7776000\n- host: docs.attio.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  1 06:08:54 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.attio.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 24 05:43:56 2026 GMT\n  hsts: null\ndomains:\n- domain: attio.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: attio.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 29 07:01:33 2026 GMT\n  hsts: true\n  hsts_max_age: 7776000\n- host: docs.attio.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 09:56:18 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.attio.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 29 07:01:33 2026 GMT\n  hsts: null\ndomains:\n- domain: attio.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/attio/security/attio-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

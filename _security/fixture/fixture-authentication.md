@@ -86,6 +86,12 @@ api_specs:
   slug: fixture-reporting-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fixture/openapi/fixture-reporting-api-openapi.yml
+- filename: fixture-event-subscriptions-api-openapi.yml
+  format: yaml
+  label: Fixture Event Subscriptions API
+  slug: fixture-event-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fixture/openapi/fixture-event-subscriptions-api-openapi.yml
 auth_types:
 - http
 - apiKey

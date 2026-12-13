@@ -284,7 +284,7 @@ api_specs:
   url: https://artifacts.apis.io/splunk-observability/openapi/splunk-observability-teams-api-openapi.yml
 - filename: splunk-observability-slos-api-openapi.yml
   format: yaml
-  label: Splunk Observability Cloud SL Os API
+  label: Splunk Observability Cloud SLOs API
   slug: splunk-observability-slos-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/splunk-observability/openapi/splunk-observability-slos-api-openapi.yml
@@ -328,7 +328,7 @@ tags:
 - Incident Response
 - Dashboards
 - Logging
-- SignalFlow
+- Signal Flow
 - MCP
 - Real-Time
 - Incident Management

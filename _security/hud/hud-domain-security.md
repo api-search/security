@@ -33,29 +33,37 @@ api_specs:
 description: ''
 domains:
 - caa:
+  - 0 issuewild "letsencrypt.org"
+  - 0 iodef "mailto:admin@hud.gov"
   - 0 issue "digicert.com"
   - 0 issue "godaddy.com"
+  - 0 issue "letsencrypt.org"
   - 0 issuewild "digicert.com"
-  - 0 iodef "mailto:admin@hud.gov"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: true
   domain: hud.gov
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: true
   domain: huduser.gov
   spf: true
 hosts:
-- cert_expires: Sep  7 14:57:29 2026 GMT
+- cert_expires: Jan 22 08:29:59 2027 GMT
   host: www.hud.gov
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug  1 17:54:38 2026 GMT
+- cert_expires: Jan 27 00:37:34 2027 GMT
   host: www.huduser.gov
   hsts: true
   hsts_max_age: 31536000
@@ -80,7 +88,8 @@ slug: hud-domain-security
 source_filename: hud-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.hud.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  7 14:57:29 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.huduser.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  1 17:54:38 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: data.hud.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  1 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: hud.gov\n  dnssec: true\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"godaddy.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 iodef \"mailto:admin@hud.gov\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: huduser.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.hud.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 08:29:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.huduser.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 00:37:34 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: data.hud.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  1 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: hud.gov\n  dnssec: true\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 iodef \"mailto:admin@hud.gov\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: huduser.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n\
+  \  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/hud/security/hud-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
@@ -92,4 +101,12 @@ tags:
 - Public Housing
 - Section 8
 - Income Limits
+- AFFH
+- ArcGIS
+- Equal Opportunity
+- Fair Housing
+- Federal Government
+- Geospatial
+- HUD
+- Open Data
 ---

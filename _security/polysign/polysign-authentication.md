@@ -141,7 +141,7 @@ summary_line: oauth2 · 1 scheme
 tags:
 - Digital Assets
 - Blockchain
-- institutional-custody
+- Institutional Custody
 - Settlement
 - Escrow
 - Capital Markets

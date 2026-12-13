@@ -49,6 +49,9 @@ domains:
   - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: corbado.com
   spf: true
@@ -58,23 +61,26 @@ domains:
   - 0 issue "pki.goog"
   - 0 issue "sectigo.com"
   dmarc: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: corbado.io
   spf: false
 hosts:
-- cert_expires: Aug 21 10:01:14 2026 GMT
+- cert_expires: Feb 23 05:10:39 2027 GMT
   host: www.corbado.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  1 06:32:20 2026 GMT
+- cert_expires: Mar  4 16:06:09 2027 GMT
   host: docs.corbado.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov 24 23:59:59 2026 GMT
+- cert_expires: Apr 26 23:59:59 2027 GMT
   host: backendapi.corbado.io
   hsts: null
   https: true
@@ -92,7 +98,8 @@ slug: corbado-domain-security
 source_filename: corbado-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.corbado.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 21 10:01:14 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.corbado.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  1 06:32:20 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: backendapi.corbado.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 24 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: corbado.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: corbado.io\n  dnssec: false\n  caa:\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.corbado.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 05:10:39 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.corbado.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 16:06:09 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: backendapi.corbado.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 26 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: corbado.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: corbado.io\n  dnssec: false\n  caa:\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n\
+  \    published: false\n"
 source_yaml_url: https://artifacts.apis.io/corbado/security/corbado-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

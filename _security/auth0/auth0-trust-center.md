@@ -456,6 +456,18 @@ api_specs:
   slug: auth0-rate-limit-policies-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/auth0/openapi/auth0-rate-limit-policies-api-openapi.yml
+- filename: auth0-portals-api-openapi.yml
+  format: yaml
+  label: Auth0 Portals API
+  slug: auth0-portals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auth0/openapi/auth0-portals-api-openapi.yml
+- filename: auth0-workload-identity-issuers-api-openapi.yml
+  format: yaml
+  label: Auth0 Workload Identity Issuers API
+  slug: auth0-workload-identity-issuers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auth0/openapi/auth0-workload-identity-issuers-api-openapi.yml
 certification_count: 10
 certifications:
 - SOC 2
@@ -480,7 +492,7 @@ slug: auth0-trust-center
 source_filename: auth0-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://security.okta.com/\nurl: https://security.okta.com/\ncertifications:\n- SOC 2\n- ISO 27001\n- ISO 27017\n- ISO 27018\n- PCI DSS\n- HIPAA\n- FedRAMP\n- GDPR\n- CSA STAR\n- FIPS 140\nevidence:\n- source: https://security.okta.com/\n  keywords:\n  - soc 2\n  - iso/iec 27001\n  - pci dss\n  - pci-dss\n  - hipaa\n  - fedramp\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://security.okta.com/\nurl: https://security.okta.com/\ncertifications:\n- SOC 2\n- ISO 27001\n- ISO 27017\n- ISO 27018\n- PCI DSS\n- HIPAA\n- FedRAMP\n- GDPR\n- CSA STAR\n- FIPS 140\nevidence:\n- source: https://security.okta.com/\n  keywords:\n  - soc 2\n  - iso/iec 27001\n  - pci dss\n  - pci-dss\n  - hipaa\n  - fedramp\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/auth0/security/auth0-trust-center.yml
 summary_line: SOC 2, ISO 27001, ISO 27017, ISO 27018, PCI DSS, HIPAA, FedRAMP, GDPR, CSA STAR, FIPS 140
 tags:

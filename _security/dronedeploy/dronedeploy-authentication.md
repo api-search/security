@@ -44,6 +44,12 @@ api_specs:
   slug: dronedeploy-webhooks-api
   spec_type: Postman
   url: https://artifacts.apis.io/dronedeploy/collections/dronedeploy.postman_collection.json
+- filename: dronedeploy-openapi-generated.yml
+  format: yaml
+  label: DroneDeploy API
+  slug: dronedeploy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dronedeploy/openapi/_ae-authored/dronedeploy-openapi-generated.yml
 auth_types:
 - http
 description: ''

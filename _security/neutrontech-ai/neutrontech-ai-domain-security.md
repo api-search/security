@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Apple
-- iPhone
+- I Phone
 - Mac
 - Privacy
 - On-Device AI

@@ -170,25 +170,35 @@ api_specs:
   url: https://artifacts.apis.io/coinme/openapi/coinme-transaction-history-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- caa:
+  - 0 issuewild "comodoca.com"
+  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
+  - 0 issuewild "ssl.com"
+  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: quarantine
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
+  dnssec: true
   domain: coinme.com
   spf: true
 hosts:
-- cert_expires: Sep 16 06:36:03 2026 GMT
+- cert_expires: Jan 12 12:40:04 2027 GMT
   host: coinme.com
-  hsts: false
+  hsts: true
+  hsts_max_age: 0
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 16 06:36:03 2026 GMT
-  host: caas.coinme.com
+- cert_expires: Feb 16 07:20:38 2027 GMT
+  host: docs.coinme.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 16 06:36:03 2026 GMT
-  host: caas-staging.coinme.com
+- cert_expires: Jan 12 12:40:04 2027 GMT
+  host: caas.coinme.com
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -198,16 +208,16 @@ layout: security
 method: probed
 name: Coinme Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Coinme, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Coinme, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Coinme
 provider_slug: coinme
 slug: coinme-domain-security
 source_filename: coinme-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: coinme.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 06:36:03 2026 GMT\n  hsts: false\n- host: caas.coinme.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 06:36:03 2026 GMT\n  hsts: null\n- host: caas-staging.coinme.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 06:36:03 2026 GMT\n  hsts: null\ndomains:\n- domain: coinme.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: coinme.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 12:40:04 2027 GMT\n  hsts: true\n  hsts_max_age: 0\n- host: docs.coinme.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 07:20:38 2027 GMT\n  hsts: null\n- host: caas.coinme.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 12:40:04 2027 GMT\n  hsts: null\ndomains:\n- domain: coinme.com\n  dnssec: true\n  caa:\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/coinme/security/coinme-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
 - Cryptocurrency

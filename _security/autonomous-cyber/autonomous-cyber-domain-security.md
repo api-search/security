@@ -36,6 +36,6 @@ tags:
 - Artificial Intelligence
 - Offensive Security
 - Penetration Testing
-- Vulnerability Research
+- Vulnerability-Research
 - Government
 ---

@@ -39,9 +39,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/sunholo-com/security/sunholo-com-domain-security.yml
 summary_line: TLSv1.3
 tags:
-- AI
+- Artificial Intelligence
 - Platform
 - Engineering
-- Document-Processing
-- Legal-Tech
+- Document Processing
+- Legal Tech
 ---

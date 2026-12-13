@@ -1,13 +1,6 @@
 ---
 anonymous_access: false
 api_key_in: []
-api_specs:
-- filename: testchimp-io-openapi-generated.yml
-  format: yaml
-  label: TestChimp API
-  slug: testchimp-io-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/testchimp-io/openapi/_ae-authored/testchimp-io-openapi-generated.yml
 auth_types: []
 description: Authentication for Clerk used in TestChimp testing guides.
 kind: authentication
@@ -35,7 +28,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/testchimp-io/authentication/testchimp-io-authentication.yml
 summary_line: 1 scheme
 tags:
+- Artificial Intelligence
 - QA
-- Release Governance
-- Agent‑Driven Testing
+- Testing
+- Automation
+- Agents
 ---

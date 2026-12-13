@@ -1,0 +1,159 @@
+---
+api_specs:
+- filename: novu-asyncapi.yml
+  format: yaml
+  label: Novu Inbox / In-App API
+  slug: inbox-api
+  spec_type: AsyncAPI
+  url: https://artifacts.apis.io/novu/asyncapi/novu-asyncapi.yml
+- filename: novu-activity-api-openapi.yml
+  format: yaml
+  label: Novu Activity API
+  slug: novu-activity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-activity-api-openapi.yml
+- filename: novu-channel-connections-api-openapi.yml
+  format: yaml
+  label: Novu Channel Connections API
+  slug: novu-channel-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-channel-connections-api-openapi.yml
+- filename: novu-channel-endpoints-api-openapi.yml
+  format: yaml
+  label: Novu Channel Endpoints API
+  slug: novu-channel-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-channel-endpoints-api-openapi.yml
+- filename: novu-contexts-api-openapi.yml
+  format: yaml
+  label: Novu Contexts API
+  slug: novu-contexts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-contexts-api-openapi.yml
+- filename: novu-domains-api-openapi.yml
+  format: yaml
+  label: Novu Domains API
+  slug: novu-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-domains-api-openapi.yml
+- filename: novu-environment-variables-api-openapi.yml
+  format: yaml
+  label: Novu Environment Variables API
+  slug: novu-environment-variables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-environment-variables-api-openapi.yml
+- filename: novu-environments-api-openapi.yml
+  format: yaml
+  label: Novu Environments API
+  slug: novu-environments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-environments-api-openapi.yml
+- filename: novu-events-api-openapi.yml
+  format: yaml
+  label: Novu Events API
+  slug: novu-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-events-api-openapi.yml
+- filename: novu-integrations-api-openapi.yml
+  format: yaml
+  label: Novu Integrations API
+  slug: novu-integrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-integrations-api-openapi.yml
+- filename: novu-layouts-api-openapi.yml
+  format: yaml
+  label: Novu Layouts API
+  slug: novu-layouts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-layouts-api-openapi.yml
+- filename: novu-messages-api-openapi.yml
+  format: yaml
+  label: Novu Messages API
+  slug: novu-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-messages-api-openapi.yml
+- filename: novu-notifications-api-openapi.yml
+  format: yaml
+  label: Novu Notifications API
+  slug: novu-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-notifications-api-openapi.yml
+- filename: novu-subscribers-api-openapi.yml
+  format: yaml
+  label: Novu Subscribers API
+  slug: novu-subscribers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-subscribers-api-openapi.yml
+- filename: novu-topics-api-openapi.yml
+  format: yaml
+  label: Novu Topics API
+  slug: novu-topics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-topics-api-openapi.yml
+- filename: novu-translations-api-openapi.yml
+  format: yaml
+  label: Novu Translations API
+  slug: novu-translations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-translations-api-openapi.yml
+- filename: novu-workflows-api-openapi.yml
+  format: yaml
+  label: Novu Workflows API
+  slug: novu-workflows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-workflows-api-openapi.yml
+- filename: novu-webhooks-api-openapi.yml
+  format: yaml
+  label: Novu Webhooks API
+  slug: novu-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-webhooks-api-openapi.yml
+- filename: novu-agents-api-openapi.yml
+  format: yaml
+  label: Novu Agents API
+  slug: novu-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/novu/openapi/novu-agents-api-openapi.yml
+certification_count: 4
+certifications:
+- SOC 2
+- ISO 27001
+- HIPAA
+- GDPR
+description: ''
+kind: trust-center
+layout: security
+name: Novu Trust Center
+name_suffix: Trust Center
+overview: Novu maintains a public trust center documenting SOC 2, ISO 27001, HIPAA, and GDPR compliance.
+provider_name: Novu
+provider_slug: novu
+slug: novu-trust-center
+source_filename: novu-trust-center.yml
+source_heading: Trust Center
+source_url: ''
+source_yaml: "generated: '2026-12-10'\nmethod: searched\nprobe: true\nsource: https://www.novu.co/security/\nurl: https://www.novu.co/security/\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- GDPR\nevidence:\n- source: https://www.novu.co/security/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - hipaa\n  - compliance certification\n  - gdpr\n"
+source_yaml_url: https://artifacts.apis.io/novu/security/novu-trust-center.yml
+summary_line: SOC 2, ISO 27001, HIPAA, GDPR
+tags:
+- Notification
+- Messaging
+- In-App
+- Email
+- SMS
+- Push
+- Chat
+- Workflows
+- Open Source
+- Subscribers
+- Topic
+- Inbox
+- Workflow Orchestration
+- Multi-Channel
+- Digest
+- MCP
+- Framework
+- React
+- Real-Time
+trust_url: https://www.novu.co/security/
+---

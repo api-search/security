@@ -267,7 +267,7 @@ tags:
 - Substance Use Disorder
 - Mental Health
 - Healthcare
-- treatment-centers
+- Treatment Centers
 - Clinical Documentation
 - Revenue Cycle Management
 - Patient Intake

@@ -155,7 +155,7 @@ tags:
 - Health Tech
 - Healthcare
 - HIPAA
-- HealthKit
+- Health Kit
 - Health Connect
 - Electronic Health Records
 - Biomarkers

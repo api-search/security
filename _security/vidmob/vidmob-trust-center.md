@@ -45,7 +45,7 @@ source_yaml_url: https://artifacts.apis.io/vidmob/security/vidmob-trust-center.y
 summary_line: trust center published
 tags:
 - Creative Intelligence
-- creative-data
+- Creative Data
 - Advertising
 - Marketing
 - Media Measurement

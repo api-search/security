@@ -104,6 +104,54 @@ api_specs:
   slug: attio-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/attio/openapi/attio-oauth-api-openapi.yml
+- filename: attio-activities-api-openapi.yml
+  format: yaml
+  label: Attio Activities API
+  slug: attio-activities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-activities-api-openapi.yml
+- filename: attio-activity-records-api-openapi.yml
+  format: yaml
+  label: Attio Activity records API
+  slug: attio-activity-records-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-activity-records-api-openapi.yml
+- filename: attio-emails-api-openapi.yml
+  format: yaml
+  label: Attio Emails API
+  slug: attio-emails-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-emails-api-openapi.yml
+- filename: attio-sequences-api-openapi.yml
+  format: yaml
+  label: Attio Sequences API
+  slug: attio-sequences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-sequences-api-openapi.yml
+- filename: attio-sql-api-openapi.yml
+  format: yaml
+  label: Attio SQL API
+  slug: attio-sql-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-sql-api-openapi.yml
+- filename: attio-transcripts-api-openapi.yml
+  format: yaml
+  label: Attio Transcripts API
+  slug: attio-transcripts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-transcripts-api-openapi.yml
+- filename: attio-views-api-openapi.yml
+  format: yaml
+  label: Attio Views API
+  slug: attio-views-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-views-api-openapi.yml
+- filename: attio-workspace-blocklist-api-openapi.yml
+  format: yaml
+  label: Attio Workspace blocklist API
+  slug: attio-workspace-blocklist-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/attio/openapi/attio-workspace-blocklist-api-openapi.yml
 auth_types:
 - http
 - oauth2

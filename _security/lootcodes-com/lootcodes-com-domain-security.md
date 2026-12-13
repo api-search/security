@@ -34,6 +34,6 @@ tags:
 - Gaming
 - Digital Goods
 - Gift Cards
-- GameKeys
+- Game Keys
 - Deals
 ---

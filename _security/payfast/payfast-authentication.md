@@ -3,36 +3,6 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: payfast-subscriptions-api-openapi.yml
-  format: yaml
-  label: PayFast Subscriptions API
-  slug: payfast-subscriptions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/payfast/openapi/payfast-subscriptions-api-openapi.yml
-- filename: payfast-tokenization-api-openapi.yml
-  format: yaml
-  label: PayFast Tokenization API
-  slug: payfast-tokenization-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/payfast/openapi/payfast-tokenization-api-openapi.yml
-- filename: payfast-transaction-history-api-openapi.yml
-  format: yaml
-  label: PayFast Transaction History API
-  slug: payfast-transaction-history-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/payfast/openapi/payfast-transaction-history-api-openapi.yml
-- filename: payfast-credit-card-transactions-api-openapi.yml
-  format: yaml
-  label: PayFast Credit Card Transactions API
-  slug: payfast-credit-card-transactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/payfast/openapi/payfast-credit-card-transactions-api-openapi.yml
-- filename: payfast-refunds-api-openapi.yml
-  format: yaml
-  label: PayFast Refunds API
-  slug: payfast-refunds-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/payfast/openapi/payfast-refunds-api-openapi.yml
 - filename: payfast-credit-card-transactions-api-openapi.yml
   format: yaml
   label: PayFast Credit Card Transactions API

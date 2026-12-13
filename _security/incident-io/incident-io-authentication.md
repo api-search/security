@@ -554,6 +554,72 @@ api_specs:
   slug: incident-io-workflows-v2-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/incident-io/openapi/incident-io-workflows-v2-api-openapi.yml
+- filename: incident-io-alert-attachments-v2-api-openapi.yml
+  format: yaml
+  label: Incident.io Alert Attachments V2 API
+  slug: incident-io-alert-attachments-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-alert-attachments-v2-api-openapi.yml
+- filename: incident-io-alert-grouping-preferences-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Alert Grouping Preferences V3 API
+  slug: incident-io-alert-grouping-preferences-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-alert-grouping-preferences-v3-api-openapi.yml
+- filename: incident-io-alert-rules-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Alert Rules V3 API
+  slug: incident-io-alert-rules-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-alert-rules-v3-api-openapi.yml
+- filename: incident-io-call-routes-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Call Routes V3 API
+  slug: incident-io-call-routes-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-call-routes-v3-api-openapi.yml
+- filename: incident-io-escalation-path-templates-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Escalation Path Templates V3 API
+  slug: incident-io-escalation-path-templates-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-escalation-path-templates-v3-api-openapi.yml
+- filename: incident-io-escalation-paths-v2-api-openapi.yml
+  format: yaml
+  label: Incident.io Escalation Paths V2 API
+  slug: incident-io-escalation-paths-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-escalation-paths-v2-api-openapi.yml
+- filename: incident-io-escalation-paths-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Escalation Paths V3 API
+  slug: incident-io-escalation-paths-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-escalation-paths-v3-api-openapi.yml
+- filename: incident-io-escalations-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Escalations V3 API
+  slug: incident-io-escalations-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-escalations-v3-api-openapi.yml
+- filename: incident-io-glossary-entries-v2-api-openapi.yml
+  format: yaml
+  label: Incident.io Glossary Entries V2 API
+  slug: incident-io-glossary-entries-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-glossary-entries-v2-api-openapi.yml
+- filename: incident-io-managed-resources-v2-api-openapi.yml
+  format: yaml
+  label: Incident.io Managed Resources V2 API
+  slug: incident-io-managed-resources-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-managed-resources-v2-api-openapi.yml
+- filename: incident-io-team-grouping-preferences-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Team Grouping Preferences V3 API
+  slug: incident-io-team-grouping-preferences-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-team-grouping-preferences-v3-api-openapi.yml
 auth_types:
 - http
 description: ''
@@ -587,4 +653,7 @@ tags:
 - Incident Management
 - Monitoring
 - Incident Response
+- Root Cause Analysis
+- Status Pages
+- Software Reliability
 ---

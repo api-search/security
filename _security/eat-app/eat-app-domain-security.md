@@ -45,31 +45,34 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "amazonaws.com"
-  - 0 issue "amazontrust.com"
-  - 0 issue "awstrust.com"
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
-  - 0 issue "letsencrypt.org"
+  - 0 issue "ssl.com"
+  - 0 issuewild "amazon.com"
+  - 0 issuewild "amazonaws.com"
+  - 0 issuewild "amazontrust.com"
+  - 0 issuewild "awstrust.com"
+  - 0 issuewild "comodoca.com"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: eatapp.co
   spf: true
 hosts:
-- cert_expires: Aug 22 13:54:56 2026 GMT
+- cert_expires: Feb 16 04:28:58 2027 GMT
   host: eatapp.co
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 20 20:25:28 2026 GMT
+- cert_expires: Jan 15 22:52:17 2027 GMT
   host: restaurant.eatapp.co
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 22 13:54:56 2026 GMT
+- cert_expires: Feb 16 04:28:58 2027 GMT
   host: api.eatapp.co
   hsts: null
   https: true
@@ -87,7 +90,7 @@ slug: eat-app-domain-security
 source_filename: eat-app-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: eatapp.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 22 13:54:56 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: restaurant.eatapp.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 20:25:28 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.eatapp.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 22 13:54:56 2026 GMT\n  hsts: null\ndomains:\n- domain: eatapp.co\n  dnssec: true\n  caa:\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: eatapp.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 04:28:58 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: restaurant.eatapp.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 22:52:17 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.eatapp.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 04:28:58 2027 GMT\n  hsts: null\ndomains:\n- domain: eatapp.co\n  dnssec: true\n  caa:\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"amazonaws.com\"\n  - 0 issuewild \"amazontrust.com\"\n  - 0 issuewild \"awstrust.com\"\n  - 0 issuewild \"comodoca.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/eat-app/security/eat-app-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

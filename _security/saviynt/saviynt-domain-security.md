@@ -6,6 +6,12 @@ api_specs:
   slug: saviynt-analytics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/saviynt/openapi/saviynt-analytics-api-openapi.yml
+- filename: saviynt-connections-api-openapi.yml
+  format: yaml
+  label: Saviynt Connections API
+  slug: saviynt-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/saviynt/openapi/saviynt-connections-api-openapi.yml
 description: ''
 domains:
 - caa:

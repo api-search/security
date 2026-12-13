@@ -34,7 +34,7 @@ tags:
 - Aerospace
 - Defense
 - Acquired
-- L3Harris
+- L3 Harris
 - Electronic Warfare
 - Geospatial
 - Night Vision

@@ -30,8 +30,8 @@ source_yaml: "generated: '2026-11-01'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/appscreenstudio-com/security/appscreenstudio-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:
-- AppScreenStudio
-- ScreenshotGenerator
+- App Screen Studio
+- Screenshot Generator
 - Mobile Development
 - AI Integration
 ---

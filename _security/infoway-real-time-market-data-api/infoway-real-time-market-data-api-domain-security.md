@@ -61,11 +61,11 @@ source_yaml: "generated: '2026-08-09'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/infoway-real-time-market-data-api/security/infoway-real-time-market-data-api-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- stock-api
-- forex-api
-- crypto-api
-- commodities-api
-- futures-api
+- Stock API
+- Forex API
+- Crypto API
+- Commodities API
+- Futures API
 - Market Data
 - Real-Time Data
 - WebSocket

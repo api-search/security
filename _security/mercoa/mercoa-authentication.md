@@ -320,6 +320,24 @@ api_specs:
   slug: mercoa-transaction-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mercoa/openapi/mercoa-transaction-api-openapi.yml
+- filename: mercoa-invoice-api-openapi.yml
+  format: yaml
+  label: Mercoa Invoice API
+  slug: mercoa-invoice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-invoice-api-openapi.yml
+- filename: mercoa-invoice-approval-api-openapi.yml
+  format: yaml
+  label: Mercoa invoice > approval API
+  slug: mercoa-invoice-approval-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-invoice-approval-api-openapi.yml
+- filename: mercoa-invoice-template-api-openapi.yml
+  format: yaml
+  label: Mercoa Invoice Template API
+  slug: mercoa-invoice-template-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-invoice-template-api-openapi.yml
 auth_types:
 - http
 description: ''

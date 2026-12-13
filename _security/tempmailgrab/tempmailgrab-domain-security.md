@@ -63,7 +63,7 @@ source_yaml_url: https://artifacts.apis.io/tempmailgrab/security/tempmailgrab-do
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Email
-- temporary-email
+- Temporary Email
 - Disposable Email
 - OTP
 - Webhook

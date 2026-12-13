@@ -23,6 +23,9 @@ domains:
 - caa:
   - 0 issue "letsencrypt.org"
   dmarc: false
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: jservice.io
   spf: true
@@ -42,7 +45,7 @@ slug: jservice-domain-security
 source_filename: jservice-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: jservice.io\n  https: false\ndomains:\n- domain: jservice.io\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: jservice.io\n  https: false\ndomains:\n- domain: jservice.io\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/jservice/security/jservice-domain-security.yml
 summary_line: no transport/DNS hardening detected
 tags:

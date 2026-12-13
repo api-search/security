@@ -5,7 +5,7 @@ api_specs:
   label: Mercado Pago Webhooks / Notifications
   slug: webhooks
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/mercado-pago/asyncapi/mercado-pago-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/mercado-pago/refs/heads/main/asyncapi/mercado-pago-asyncapi.yml
 - filename: mercado-pago-authentication-api-openapi.yml
   format: yaml
   label: Mercado Pago Authentication API
@@ -105,33 +105,40 @@ api_specs:
 description: ''
 domains:
 - caa:
+  - 0 iodef "mailto:domains@mercadolibre.com"
   - 0 issue "amazon.com"
   - 0 issue "digicert.com"
+  - 0 issue "pki.goog"
   - 0 issue "visa.com"
-  - 0 iodef "mailto:domains@mercadolibre.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: mercadopago.com
   spf: true
 - caa:
+  - 0 iodef "mailto:domains@mercadolibre.com"
   - 0 issue "amazon.com"
   - 0 issue "digicert.com"
   - 0 issue "pki.goog"
-  - 0 iodef "mailto:domains@mercadolibre.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: mercadopago.com.br
   spf: true
 hosts:
-- cert_expires: Nov  6 23:59:59 2026 GMT
+- cert_expires: Mar 24 23:59:59 2027 GMT
   host: www.mercadopago.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov 24 23:59:59 2026 GMT
+- cert_expires: Apr 11 23:59:59 2027 GMT
   host: www.mercadopago.com.br
   hsts: true
   hsts_max_age: 63072000
@@ -155,8 +162,8 @@ slug: mercado-pago-domain-security
 source_filename: mercado-pago-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.mercadopago.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  6 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.mercadopago.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 24 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.mercadopago.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  3 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: mercadopago.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"visa.com\"\n  - 0 iodef \"mailto:domains@mercadolibre.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: mercadopago.com.br\n  dnssec: true\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"pki.goog\"\n  - 0 iodef \"mailto:domains@mercadolibre.com\"\n  spf: true\n  dmarc:\
-  \ true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.mercadopago.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 24 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.mercadopago.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 11 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.mercadopago.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  3 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: mercadopago.com\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:domains@mercadolibre.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"visa.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: mercadopago.com.br\n  dnssec: true\n  caa:\n  - 0 iodef \"mailto:domains@mercadolibre.com\"\n  - 0 issue \"\
+  amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/mercado-pago/security/mercado-pago-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

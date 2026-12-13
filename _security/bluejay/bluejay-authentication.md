@@ -303,12 +303,6 @@ api_specs:
   slug: bluejay-weekly-notifications-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bluejay/openapi/bluejay-weekly-notifications-api-openapi.yml
-- filename: bluejay-bluejay-api-api-openapi.yml
-  format: yaml
-  label: Bluejay API
-  slug: bluejay-bluejay-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bluejay/openapi/bluejay-bluejay-api-api-openapi.yml
 - filename: bluejay-agent-versions-api-openapi.yml
   format: yaml
   label: Bluejay Agent Versions API
@@ -603,6 +597,126 @@ api_specs:
   slug: bluejay-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bluejay/openapi/bluejay-workspaces-api-openapi.yml
+- filename: bluejay-azure-devops-api-openapi.yml
+  format: yaml
+  label: Bluejay Azure DevOps API
+  slug: bluejay-azure-devops-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-azure-devops-api-openapi.yml
+- filename: bluejay-bog-api-openapi.yml
+  format: yaml
+  label: Bluejay BOG API
+  slug: bluejay-bog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-bog-api-openapi.yml
+- filename: bluejay-ci-integrations-api-openapi.yml
+  format: yaml
+  label: Bluejay CI Integrations API
+  slug: bluejay-ci-integrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-ci-integrations-api-openapi.yml
+- filename: bluejay-custom-metrics-v2-api-openapi.yml
+  format: yaml
+  label: Bluejay Custom Metrics v2 API
+  slug: bluejay-custom-metrics-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-custom-metrics-v2-api-openapi.yml
+- filename: bluejay-datasets-api-openapi.yml
+  format: yaml
+  label: Bluejay Datasets API
+  slug: bluejay-datasets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-datasets-api-openapi.yml
+- filename: bluejay-digital-humans-v2-api-openapi.yml
+  format: yaml
+  label: Bluejay Digital Humans v2 API
+  slug: bluejay-digital-humans-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-digital-humans-v2-api-openapi.yml
+- filename: bluejay-gitlab-api-openapi.yml
+  format: yaml
+  label: Bluejay GitLab API
+  slug: bluejay-gitlab-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-gitlab-api-openapi.yml
+- filename: bluejay-load-tests-api-openapi.yml
+  format: yaml
+  label: Bluejay Load Tests API
+  slug: bluejay-load-tests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-load-tests-api-openapi.yml
+- filename: bluejay-model-configs-api-openapi.yml
+  format: yaml
+  label: Bluejay Model Configs API
+  slug: bluejay-model-configs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-model-configs-api-openapi.yml
+- filename: bluejay-personas-api-openapi.yml
+  format: yaml
+  label: Bluejay Personas API
+  slug: bluejay-personas-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-personas-api-openapi.yml
+- filename: bluejay-phone-provider-accounts-api-openapi.yml
+  format: yaml
+  label: Bluejay Phone Provider Accounts API
+  slug: bluejay-phone-provider-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-phone-provider-accounts-api-openapi.yml
+- filename: bluejay-queue-simulation-run-v2-api-openapi.yml
+  format: yaml
+  label: Bluejay Queue Simulation Run v2 API
+  slug: bluejay-queue-simulation-run-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-queue-simulation-run-v2-api-openapi.yml
+- filename: bluejay-retrieve-simulation-results-v2-api-openapi.yml
+  format: yaml
+  label: Bluejay Retrieve Simulation Results v2 API
+  slug: bluejay-retrieve-simulation-results-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-retrieve-simulation-results-v2-api-openapi.yml
+- filename: bluejay-sessions-api-openapi.yml
+  format: yaml
+  label: Bluejay Sessions API
+  slug: bluejay-sessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-sessions-api-openapi.yml
+- filename: bluejay-simulated-conversations-api-openapi.yml
+  format: yaml
+  label: Bluejay Simulated Conversations API
+  slug: bluejay-simulated-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-simulated-conversations-api-openapi.yml
+- filename: bluejay-simulations-v2-api-openapi.yml
+  format: yaml
+  label: Bluejay Simulations v2 API
+  slug: bluejay-simulations-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-simulations-v2-api-openapi.yml
+- filename: bluejay-telnyx-api-openapi.yml
+  format: yaml
+  label: Bluejay Telnyx API
+  slug: bluejay-telnyx-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-telnyx-api-openapi.yml
+- filename: bluejay-tool-mocks-api-openapi.yml
+  format: yaml
+  label: Bluejay Tool mocks API
+  slug: bluejay-tool-mocks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-tool-mocks-api-openapi.yml
+- filename: bluejay-voices-api-openapi.yml
+  format: yaml
+  label: Bluejay Voices API
+  slug: bluejay-voices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-voices-api-openapi.yml
+- filename: bluejay-bluejay-api-api-openapi.yml
+  format: yaml
+  label: Bluejay Bluejay API
+  slug: bluejay-bluejay-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bluejay/openapi/bluejay-bluejay-api-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

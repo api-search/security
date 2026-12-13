@@ -19,7 +19,7 @@ domains:
   dmarc_policy: quarantine
   dns_aid:
     agents: []
-    checked: '2026-11-25'
+    checked: '2026-11-26'
     index:
     - alpn:
       - h2
@@ -48,13 +48,14 @@ slug: syntheticbrew-ai-domain-security
 source_filename: syntheticbrew-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: syntheticbrew.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 20:17:20 2027 GMT\n  hsts: false\ndomains:\n- domain: syntheticbrew.ai\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-11-25'\n    published: true\n    index:\n    - target: syntheticbrew.ai\n      alpn:\n      - h2\n      - http/1.1\n    agents: []\n"
+source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: syntheticbrew.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 20:17:20 2027 GMT\n  hsts: false\ndomains:\n- domain: syntheticbrew.ai\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-11-26'\n    published: true\n    index:\n    - target: syntheticbrew.ai\n      alpn:\n      - h2\n      - http/1.1\n    agents: []\n"
 source_yaml_url: https://artifacts.apis.io/syntheticbrew-ai/security/syntheticbrew-ai-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
-- AI
-- Infrastructure
-- Enterprise
-- Agents
-- NoCode
+- Company
+- Artificial Intelligence
+- Automation
+- Brewing
+- Platform
+- Software-as-a-Service
 ---

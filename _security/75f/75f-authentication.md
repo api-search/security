@@ -5,6 +5,12 @@ api_key_in:
 api_specs:
 - filename: 75f-openapi-generated.yml
   format: yaml
+  label: 75F Special Schedules API
+  slug: 75f-special-schedules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/75f/openapi/_ae-authored/75f-openapi-generated.yml
+- filename: 75f-openapi-generated.yml
+  format: yaml
   label: 75F API
   slug: 75f-api
   spec_type: OpenAPI

@@ -60,4 +60,11 @@ tags:
 - Manufacturing
 - Supply Chain
 - Fortune 100
+- Automotive
+- Consumer
+- Electronics
+- Safety
+- Transportation
+- Industrial Adhesives
+- Healthcare - Industrial - Manufacturing - Supply Chain - Fortune 100
 ---

@@ -114,14 +114,14 @@ source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/elemental-machines/security/elemental-machines-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
-- lab-operations
-- laboratory-monitoring
+- Lab Operations
+- Laboratory Monitoring
 - IoT
 - Sensors
 - Life Sciences
 - Cold Chain
 - Environmental Monitoring
-- equipment-utilization
+- Equipment Utilization
 - Asset Management
 - Alerting
 - Compliance

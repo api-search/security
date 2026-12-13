@@ -36,5 +36,5 @@ tags:
 - Privacy
 - Security Staffing
 - Consulting
-- InfoSec
+- Info Sec
 ---

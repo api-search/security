@@ -96,7 +96,7 @@ summary_line: apiKey/http · 2 schemes
 tags:
 - Developer Relations
 - Community Intelligence
-- DevRel
+- Dev Rel
 - Community Management
 - Member Tracking
 - Community Analytics

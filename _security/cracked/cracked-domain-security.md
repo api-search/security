@@ -136,16 +136,16 @@ tags:
 - Web Search
 - Web Scraping
 - Data Enrichment
-- Llms.txt
+- llms.txt
 - Agent Skills
 - Pay-per-call
 - Aggregator
 - Lead Generation
 - AI Models
 - Developer Tools
-- LeadGen
+- lead gen
 - SEO
-- social-media-data
+- Social Media Data
 - E-Commerce
 - Weather
 - A2A

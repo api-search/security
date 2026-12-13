@@ -37,4 +37,9 @@ source_yaml_url: https://artifacts.apis.io/home-depot/authentication/home-depot-
 summary_line: http · 1 scheme
 tags:
 - Fortune 100
+- Retail
+- Home Improvement
+- DIY
+- Construction
+- E-Commerce
 ---

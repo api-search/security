@@ -62,7 +62,7 @@ tags:
 - Collaborative Robots
 - ROS 2
 - micro-ROS
-- MotoPlus
+- Moto Plus
 - Motoman
 - Sigma-X
 - Hardware

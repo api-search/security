@@ -1,5 +1,41 @@
 ---
 api_specs:
+- filename: auto-dev-financial-calculations-api-openapi.yml
+  format: yaml
+  label: Auto.dev Financial Calculations API
+  slug: auto-dev-financial-calculations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auto-dev/openapi/auto-dev-financial-calculations-api-openapi.yml
+- filename: auto-dev-pricing-incentives-api-openapi.yml
+  format: yaml
+  label: Auto.dev Pricing & Incentives API
+  slug: auto-dev-pricing-incentives-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auto-dev/openapi/auto-dev-pricing-incentives-api-openapi.yml
+- filename: auto-dev-safety-recalls-api-openapi.yml
+  format: yaml
+  label: Auto.dev Safety & Recalls API
+  slug: auto-dev-safety-recalls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auto-dev/openapi/auto-dev-safety-recalls-api-openapi.yml
+- filename: auto-dev-vehicle-information-api-openapi.yml
+  format: yaml
+  label: Auto.dev Vehicle Information API
+  slug: auto-dev-vehicle-information-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auto-dev/openapi/auto-dev-vehicle-information-api-openapi.yml
+- filename: auto-dev-vehicle-listings-api-openapi.yml
+  format: yaml
+  label: Auto.dev Vehicle Listings API
+  slug: auto-dev-vehicle-listings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auto-dev/openapi/auto-dev-vehicle-listings-api-openapi.yml
+- filename: auto-dev-vehicle-lookup-api-openapi.yml
+  format: yaml
+  label: Auto.dev Vehicle Lookup API
+  slug: auto-dev-vehicle-lookup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/auto-dev/openapi/auto-dev-vehicle-lookup-api-openapi.yml
 - filename: auto-dev-dealers-api-openapi.yml
   format: yaml
   label: Auto.dev Dealers API
@@ -35,23 +71,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: auto.dev
   spf: true
 hosts:
-- cert_expires: Aug 28 08:31:34 2026 GMT
+- cert_expires: Feb 21 18:13:12 2027 GMT
   host: www.auto.dev
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 28 08:31:34 2026 GMT
+- cert_expires: Feb 21 18:13:12 2027 GMT
   host: docs.auto.dev
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 28 08:31:34 2026 GMT
+- cert_expires: Feb 21 18:13:12 2027 GMT
   host: api.auto.dev
   hsts: false
   https: true
@@ -69,7 +108,7 @@ slug: auto-dev-domain-security
 source_filename: auto-dev-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.auto.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 28 08:31:34 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.auto.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 28 08:31:34 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.auto.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 28 08:31:34 2026 GMT\n  hsts: false\ndomains:\n- domain: auto.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.auto.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 18:13:12 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.auto.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 18:13:12 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.auto.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 18:13:12 2027 GMT\n  hsts: false\ndomains:\n- domain: auto.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/auto-dev/security/auto-dev-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

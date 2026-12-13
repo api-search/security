@@ -5,7 +5,7 @@ api_specs:
   label: PartyKit Deployed Party (HTTP / WebSocket)
   slug: deployed-party-http
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/partykit/asyncapi/partykit-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/partykit/refs/heads/main/asyncapi/partykit-asyncapi.yml
 description: ''
 domains:
 - caa:

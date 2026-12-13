@@ -2,12 +2,12 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: awardsecrets-com-api-php-api-openapi.yml
+- filename: awardsecrets-com-openapi.yml
   format: yaml
-  label: AwardSecrets Api.php API
-  slug: awardsecrets-com-api-php-api
+  label: AwardSecrets Points API
+  slug: awardsecrets-com-points-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/awardsecrets-com/openapi/awardsecrets-com-api-php-api-openapi.yml
+  url: https://artifacts.apis.io/awardsecrets-com/openapi/awardsecrets-com-openapi.yml
 auth_types: []
 description: ''
 kind: authentication

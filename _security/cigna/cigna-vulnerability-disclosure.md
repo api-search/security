@@ -54,12 +54,6 @@ api_specs:
   slug: cigna-organization-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cigna/openapi/cigna-organization-api-openapi.yml
-- filename: cigna-patient-api-openapi.yml
-  format: yaml
-  label: Cigna Patient API
-  slug: cigna-patient-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cigna/openapi/cigna-patient-api-openapi.yml
 - filename: cigna-practitioner-api-openapi.yml
   format: yaml
   label: Cigna Practitioner API
@@ -84,6 +78,12 @@ api_specs:
   slug: cigna-medication-request-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cigna/openapi/cigna-medication-request-api-openapi.yml
+- filename: cigna-patient-api-openapi.yml
+  format: yaml
+  label: Cigna Patient API
+  slug: cigna-patient-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cigna/openapi/cigna-patient-api-openapi.yml
 - filename: cigna-practitioner-role-api-openapi.yml
   format: yaml
   label: Cigna Practitioner Role API

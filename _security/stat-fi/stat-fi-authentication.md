@@ -136,5 +136,5 @@ tags:
 - Finland
 - Geospatial
 - OGC
-- PxWeb
+- PX Web
 ---

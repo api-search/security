@@ -48,12 +48,6 @@ api_specs:
   slug: jack-henry-bill-payments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-bill-payments-api-openapi.yml
-- filename: jack-henry-cards-api-openapi.yml
-  format: yaml
-  label: Jack Henry & Associates Cards API
-  slug: jack-henry-cards-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-cards-api-openapi.yml
 - filename: jack-henry-consumers-api-openapi.yml
   format: yaml
   label: Jack Henry & Associates Consumers API
@@ -186,12 +180,6 @@ api_specs:
   slug: jack-henry-token-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-token-api-openapi.yml
-- filename: jack-henry-transactions-api-openapi.yml
-  format: yaml
-  label: Jack Henry & Associates Transactions API
-  slug: jack-henry-transactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-transactions-api-openapi.yml
 - filename: jack-henry-transfers-api-openapi.yml
   format: yaml
   label: Jack Henry & Associates Transfers API
@@ -210,70 +198,86 @@ api_specs:
   slug: jack-henry-user-context-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-user-context-api-openapi.yml
-- filename: jack-henry-wire-transfers-api-openapi.yml
-  format: yaml
-  label: Jack Henry & Associates Wire Transfers API
-  slug: jack-henry-wire-transfers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-wire-transfers-api-openapi.yml
 - filename: jack-henry-zelle-api-openapi.yml
   format: yaml
   label: Jack Henry & Associates Zelle API
   slug: jack-henry-zelle-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-zelle-api-openapi.yml
+- filename: jack-henry-cards-api-openapi.yml
+  format: yaml
+  label: Jack Henry & Associates Cards API
+  slug: jack-henry-cards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-cards-api-openapi.yml
+- filename: jack-henry-transactions-api-openapi.yml
+  format: yaml
+  label: Jack Henry & Associates Transactions API
+  slug: jack-henry-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-transactions-api-openapi.yml
 - filename: jack-henry-user-info-api-openapi.yml
   format: yaml
   label: Jack Henry & Associates User Info API
   slug: jack-henry-user-info-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-user-info-api-openapi.yml
+- filename: jack-henry-wire-transfers-api-openapi.yml
+  format: yaml
+  label: Jack Henry & Associates Wire Transfers API
+  slug: jack-henry-wire-transfers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-wire-transfers-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: jackhenry.com
   spf: true
 - caa: []
   dmarc: false
-  dnssec: true
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
+  dnssec: false
   domain: jackhenry.dev
   spf: false
 hosts:
-- cert_expires: Sep 16 01:03:39 2026 GMT
+- cert_expires: Jan 12 20:54:32 2027 GMT
   host: www.jackhenry.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 31 11:46:25 2026 GMT
+- cert_expires: Feb  3 06:45:39 2027 GMT
   host: jackhenry.dev
   hsts: true
-  hsts_max_age: 31536000
+  hsts_max_age: 31556952
   https: true
   tls_version: TLSv1.3
-- host: api.banno.com
-  hsts: null
-  https: true
-  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1082)'
+- host: events.jackhenry.com
+  https: false
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Jack Henry & Associates Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Jack Henry & Associates, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Jack Henry & Associates, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Jack Henry & Associates
 provider_slug: jack-henry
 slug: jack-henry-domain-security
 source_filename: jack-henry-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.jackhenry.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 01:03:39 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: jackhenry.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 31 11:46:25 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.banno.com\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has\n    expired (_ssl.c:1082)'\n  hsts: null\ndomains:\n- domain: jackhenry.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: jackhenry.dev\n  dnssec: true\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.jackhenry.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 20:54:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: jackhenry.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 06:45:39 2027 GMT\n  hsts: true\n  hsts_max_age: 31556952\n- host: events.jackhenry.com\n  https: false\ndomains:\n- domain: jackhenry.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: jackhenry.dev\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/jack-henry/security/jack-henry-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Financial Services
 - Banking

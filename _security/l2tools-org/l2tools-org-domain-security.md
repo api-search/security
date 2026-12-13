@@ -39,7 +39,7 @@ slug: l2tools-org-domain-security
 source_filename: l2tools-org-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: l2tools.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 13:37:18 2027 GMT\n  hsts: false\ndomains:\n- domain: l2tools.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-11-15'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: l2tools.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 13:37:18 2027 GMT\n  hsts: false\ndomains:\n- domain: l2tools.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
 source_yaml_url: https://artifacts.apis.io/l2tools-org/security/l2tools-org-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

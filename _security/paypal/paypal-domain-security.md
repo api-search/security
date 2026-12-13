@@ -108,12 +108,6 @@ api_specs:
   slug: paypal-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/paypal/openapi/paypal-templates-api-openapi.yml
-- filename: paypal-trackers-api-openapi.yml
-  format: yaml
-  label: PayPal Trackers API
-  slug: paypal-trackers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/paypal/openapi/paypal-trackers-api-openapi.yml
 - filename: paypal-trackers-batch-api-openapi.yml
   format: yaml
   label: PayPal Trackers-Batch API
@@ -162,31 +156,40 @@ api_specs:
   slug: paypal-webhooks-lookup-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/paypal/openapi/paypal-webhooks-lookup-api-openapi.yml
+- filename: paypal-trackers-api-openapi.yml
+  format: yaml
+  label: PayPal Trackers API
+  slug: paypal-trackers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paypal/openapi/paypal-trackers-api-openapi.yml
 description: ''
 domains:
 - caa:
-  - 0 issue "digicert.com"
   - 0 issue "quovadisglobal.com"
   - 0 issue "visa.com"
+  - 0 issue "digicert.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: paypal.com
   spf: true
 hosts:
-- cert_expires: Oct 16 23:59:59 2026 GMT
+- cert_expires: Mar 14 23:59:59 2027 GMT
   host: www.paypal.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan 21 23:59:59 2027 GMT
+- cert_expires: May 12 23:59:59 2027 GMT
   host: developer.paypal.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 13 23:59:59 2026 GMT
+- cert_expires: May 20 23:59:59 2027 GMT
   host: api-m.sandbox.paypal.com
   hsts: null
   https: true
@@ -204,7 +207,7 @@ slug: paypal-domain-security
 source_filename: paypal-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.paypal.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 16 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.paypal.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api-m.sandbox.paypal.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 13 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: paypal.com\n  dnssec: true\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"quovadisglobal.com\"\n  - 0 issue \"visa.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.paypal.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.paypal.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 12 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api-m.sandbox.paypal.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 20 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: paypal.com\n  dnssec: true\n  caa:\n  - 0 issue \"quovadisglobal.com\"\n  - 0 issue \"visa.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/paypal/security/paypal-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

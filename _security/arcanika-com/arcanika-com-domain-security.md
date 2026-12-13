@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/arcanika-com/security/arcanika-com-do
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:
 - Tarot
-- divination
+- Divination
 - Astrology
 - Numerology
 - Human Design

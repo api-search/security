@@ -38,7 +38,7 @@ source_yaml_url: https://artifacts.apis.io/doppler/authentication/doppler-authen
 summary_line: http · 1 scheme
 tags:
 - Secrets Management
-- SecretOps
+- Secret Ops
 - DevOps
 - Configuration Management
 - Security

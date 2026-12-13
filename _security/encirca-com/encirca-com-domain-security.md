@@ -37,8 +37,8 @@ source_yaml_url: https://artifacts.apis.io/encirca-com/security/encirca-com-doma
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Domain Registrar
-- icann-accredited
-- verified-tlds
+- Icann Accredited
+- Verified Tlds
 - Web Hosting
 - SSL
 ---

@@ -33,7 +33,7 @@ tags:
 - E-Invoicing
 - Accounts Payable
 - Supplier Management
-- eSourcing
+- E-sourcing
 - cXML
 - UBL
 - SCIM

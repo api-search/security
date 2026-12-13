@@ -6,18 +6,18 @@ api_specs:
   slug: tabnas-dev-catalogue-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tabnas-dev/openapi/tabnas-dev-catalogue-api-openapi.yml
-- filename: tabnas-dev-content-api-openapi.yml
-  format: yaml
-  label: Tabnas Content API
-  slug: tabnas-dev-content-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tabnas-dev/openapi/tabnas-dev-content-api-openapi.yml
 - filename: tabnas-dev-index-api-openapi.yml
   format: yaml
   label: Tabnas Index API
   slug: tabnas-dev-index-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tabnas-dev/openapi/tabnas-dev-index-api-openapi.yml
+- filename: tabnas-dev-content-api-openapi.yml
+  format: yaml
+  label: Tabnas Content API
+  slug: tabnas-dev-content-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tabnas-dev/openapi/tabnas-dev-content-api-openapi.yml
 - filename: tabnas-dev-mcp-api-openapi.yml
   format: yaml
   label: Tabnas MCP API
@@ -57,10 +57,10 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/tabnas-dev/security/tabnas-dev-domain-security.yml
 summary_line: TLSv1.3
 tags:
-- Parsing
-- Engine
-- Extensible
+- Parsing Engine
+- ABNF
+- Grammar Compiler
+- Extensible Parsing
 - TypeScript
 - Go
-- OpenSource
 ---

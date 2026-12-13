@@ -34,6 +34,6 @@ tags:
 - Artificial Intelligence
 - Finance
 - Trading
-- Non-Custodial
+- Non-custodial
 - Automation
 ---

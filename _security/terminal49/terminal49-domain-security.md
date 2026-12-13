@@ -120,28 +120,43 @@ api_specs:
   slug: terminal49-webhook-notifications-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/terminal49/openapi/terminal49-webhook-notifications-api-openapi.yml
+- filename: terminal49-account-api-openapi.yml
+  format: yaml
+  label: Terminal49 Account API
+  slug: terminal49-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/terminal49/openapi/terminal49-account-api-openapi.yml
+- filename: terminal49-trade-intelligence-api-openapi.yml
+  format: yaml
+  label: Terminal49 Trade Intelligence API
+  slug: terminal49-trade-intelligence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/terminal49/openapi/terminal49-trade-intelligence-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-04'
+    published: false
   dnssec: true
   domain: terminal49.com
   spf: true
 hosts:
-- cert_expires: Aug 24 10:09:56 2026 GMT
+- cert_expires: Feb 27 14:35:58 2027 GMT
   host: www.terminal49.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 25 16:01:10 2026 GMT
+- cert_expires: Feb 27 05:33:54 2027 GMT
   host: terminal49.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 30 23:36:30 2026 GMT
+- cert_expires: Jan 29 02:09:23 2027 GMT
   host: api.terminal49.com
   hsts: true
   hsts_max_age: 63072000
@@ -160,7 +175,7 @@ slug: terminal49-domain-security
 source_filename: terminal49-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.terminal49.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 24 10:09:56 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: terminal49.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 25 16:01:10 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.terminal49.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 23:36:30 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: terminal49.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.terminal49.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 14:35:58 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: terminal49.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 05:33:54 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.terminal49.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 02:09:23 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: terminal49.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-04'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/terminal49/security/terminal49-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

@@ -34,7 +34,7 @@ tags:
 - Software-as-a-Service
 - Reseller
 - Marketplace
-- MarginCalculator
-- FiscalCompliance
+- Margin Calculator
+- Fiscal Compliance
 - Artificial Intelligence
 ---

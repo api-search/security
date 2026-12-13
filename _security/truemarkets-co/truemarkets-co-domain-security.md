@@ -42,7 +42,7 @@ summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Tokenized Stocks
 - Crypto Trading
-- Self‑custody
+- Self-Custody
 - API Access
 - Institutional Gateway
 - On‑chain Liquidity

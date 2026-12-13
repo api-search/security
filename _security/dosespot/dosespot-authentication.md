@@ -215,7 +215,7 @@ source_yaml_url: https://artifacts.apis.io/dosespot/authentication/dosespot-auth
 summary_line: apiKey/http · 2 schemes
 tags:
 - e-Prescribing
-- eRx
+- E RX
 - Healthcare
 - Electronic Health Records
 - Pharmacy

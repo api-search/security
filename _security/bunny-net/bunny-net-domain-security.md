@@ -89,22 +89,25 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: bunny.net
   spf: true
 hosts:
-- cert_expires: Oct  2 02:02:04 2026 GMT
+- cert_expires: Feb 16 13:18:06 2027 GMT
   host: bunny.net
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 26 18:12:10 2026 GMT
+- cert_expires: Feb 17 12:13:44 2027 GMT
   host: docs.bunny.net
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  6 19:02:16 2026 GMT
+- cert_expires: Feb 16 12:24:41 2027 GMT
   host: api.bunny.net
   hsts: false
   https: true
@@ -122,7 +125,7 @@ slug: bunny-net-domain-security
 source_filename: bunny-net-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bunny.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 02:02:04 2026 GMT\n  hsts: false\n- host: docs.bunny.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 26 18:12:10 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.bunny.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 19:02:16 2026 GMT\n  hsts: false\ndomains:\n- domain: bunny.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bunny.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 13:18:06 2027 GMT\n  hsts: false\n- host: docs.bunny.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 12:13:44 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.bunny.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 12:24:41 2027 GMT\n  hsts: false\ndomains:\n- domain: bunny.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bunny-net/security/bunny-net-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

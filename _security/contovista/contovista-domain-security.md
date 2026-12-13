@@ -35,5 +35,5 @@ tags:
 - Artificial Intelligence
 - Fintech
 - Data Analytics
-- TransactionCategorisation
+- Transaction Categorisation
 ---

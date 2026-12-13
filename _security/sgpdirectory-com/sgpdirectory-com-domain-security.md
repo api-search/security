@@ -1,11 +1,17 @@
 ---
 api_specs:
-- filename: sgpdirectory-com-api-openapi.json
-  format: json
-  label: SGP Directory API API
-  slug: sgp-directory-api-api
+- filename: sgpdirectory-com-entities-api-openapi.yml
+  format: yaml
+  label: sgpdirectory-com Entities API
+  slug: sgpdirectory-com-entities-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/sgpdirectory-com/openapi/_original/sgpdirectory-com-api-openapi.json
+  url: https://artifacts.apis.io/sgpdirectory-com/openapi/sgpdirectory-com-entities-api-openapi.yml
+- filename: sgpdirectory-com-ssic-api-openapi.yml
+  format: yaml
+  label: sgpdirectory-com SSIC API
+  slug: sgpdirectory-com-ssic-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sgpdirectory-com/openapi/sgpdirectory-com-ssic-api-openapi.yml
 description: ''
 domains:
 - caa: []

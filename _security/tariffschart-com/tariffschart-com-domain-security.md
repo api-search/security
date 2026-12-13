@@ -33,7 +33,7 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/tariffschart-com/security/tariffschart-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:
-- Tariff
+- Tariffs
 - Landed Cost
 - Import Duty
 - HS Lookup

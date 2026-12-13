@@ -30,7 +30,7 @@ source_yaml: "generated: '2026-11-18'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/myappstoreranking-com/security/myappstoreranking-com-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- AppRanking
+- App Ranking
 - Mobile Analytics
 - Competitor Intelligence
 - Artificial Intelligence

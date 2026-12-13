@@ -117,7 +117,7 @@ tags:
 - Data Labeling
 - Data Annotation
 - Training Data
-- Human-in-the-Loop
+- Human-in-the-loop
 - Crowdsourcing
 - Acquired
 ---

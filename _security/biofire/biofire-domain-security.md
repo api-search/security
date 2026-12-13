@@ -34,5 +34,5 @@ tags:
 - Heating
 - Ceramics
 - Custom Design
-- GermanManufacturing
+- German Manufacturing
 ---

@@ -34,7 +34,7 @@ source_yaml_url: https://artifacts.apis.io/usetimebook-com/security/usetimebook-
 summary_line: TLSv1.3 · HSTS
 tags:
 - Company
-- TimeTracking
+- Time Tracking
 - Invoicing
 - Bookkeeping
 - Freelancers

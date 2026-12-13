@@ -64,9 +64,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/takibibase-com/authentication/takibibase-com-authentication.yml
 summary_line: 1 scheme
 tags:
-- AI
+- Artificial Intelligence
 - Automation
-- SaaS
+- Software-as-a-Service
 - Solo Professionals
 - Productivity
 ---

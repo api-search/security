@@ -76,6 +76,6 @@ tags:
 - Trust
 - Infrastructure
 - Cybersecurity
-- AI
+- Artificial Intelligence
 - Data
 ---

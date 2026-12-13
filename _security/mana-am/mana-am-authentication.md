@@ -59,7 +59,7 @@ summary_line: 1 scheme
 tags:
 - Artificial Intelligence
 - Personal Agent
-- iPhone
+- I Phone
 - No-Code
 - Creative Tools
 ---

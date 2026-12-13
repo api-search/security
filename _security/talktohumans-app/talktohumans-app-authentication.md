@@ -105,7 +105,7 @@ source_yaml_url: https://artifacts.apis.io/talktohumans-app/authentication/talkt
 summary_line: http · 1 scheme
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - LinkedIn
 - MCP
 - Automation

@@ -1,6 +1,91 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: didi-approval-api-openapi.yml
+  format: yaml
+  label: Didi Approval API
+  slug: didi-approval-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-approval-api-openapi.yml
+- filename: didi-auth-api-openapi.yml
+  format: yaml
+  label: Didi Auth API
+  slug: didi-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-auth-api-openapi.yml
+- filename: didi-auth2-api-openapi.yml
+  format: yaml
+  label: Didi Auth2 API
+  slug: didi-auth2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-auth2-api-openapi.yml
+- filename: didi-bill-api-openapi.yml
+  format: yaml
+  label: Didi Bill API
+  slug: didi-bill-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-bill-api-openapi.yml
+- filename: didi-budgetcenter-api-openapi.yml
+  format: yaml
+  label: Didi Budget Center API
+  slug: didi-budgetcenter-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-budgetcenter-api-openapi.yml
+- filename: didi-city-api-openapi.yml
+  format: yaml
+  label: Didi City API
+  slug: didi-city-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-city-api-openapi.yml
+- filename: didi-extend-api-openapi.yml
+  format: yaml
+  label: Didi Extend API
+  slug: didi-extend-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-extend-api-openapi.yml
+- filename: didi-member-api-openapi.yml
+  format: yaml
+  label: Didi Member API
+  slug: didi-member-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-member-api-openapi.yml
+- filename: didi-order-api-openapi.yml
+  format: yaml
+  label: Didi Order API
+  slug: didi-order-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-order-api-openapi.yml
+- filename: didi-rank-api-openapi.yml
+  format: yaml
+  label: Didi Rank API
+  slug: didi-rank-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-rank-api-openapi.yml
+- filename: didi-regulation-api-openapi.yml
+  format: yaml
+  label: Didi Regulation API
+  slug: didi-regulation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-regulation-api-openapi.yml
+- filename: didi-role-api-openapi.yml
+  format: yaml
+  label: Didi Role API
+  slug: didi-role-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-role-api-openapi.yml
+- filename: didi-traveler-api-openapi.yml
+  format: yaml
+  label: Didi Traveler API
+  slug: didi-traveler-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-traveler-api-openapi.yml
+- filename: didi-legal-entity-api-openapi.yml
+  format: yaml
+  label: Didi Legal Entity API
+  slug: didi-legal-entity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/didi/openapi/didi-legal-entity-api-openapi.yml
 auth_types:
 - oauth2
 description: ''
@@ -60,4 +145,7 @@ tags:
 - Expense Management
 - OAuth
 - Authentication
+- Autonomous Driving
+- Robotaxi
+- Self-Driving
 ---

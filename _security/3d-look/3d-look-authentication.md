@@ -9,11 +9,11 @@ kind: authentication
 layout: security
 mechanism_count: 2
 method: searched
-name: 3D Look Authentication
+name: 3DLOOK Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: 3D Look secures its APIs with apiKey across 2 declared security schemes, as derived from its OpenAPI definitions.
-provider_name: 3D Look
+overview: 3DLOOK secures its APIs with apiKey across 2 declared security schemes, as derived from its OpenAPI definitions.
+provider_name: 3DLOOK
 provider_slug: 3d-look
 scheme_count: 2
 schemes:

@@ -53,6 +53,6 @@ tags:
 - MCP
 - GraphQL
 - Shopify
-- prebiotic-soda
+- Prebiotic Soda
 - Functional Beverage
 ---

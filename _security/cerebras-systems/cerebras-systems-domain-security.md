@@ -35,23 +35,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: cerebras.ai
   spf: true
 hosts:
-- cert_expires: Aug 20 01:59:22 2026 GMT
+- cert_expires: Feb 23 12:54:08 2027 GMT
   host: www.cerebras.ai
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 20 02:37:48 2026 GMT
+- cert_expires: Jan 22 17:33:09 2027 GMT
   host: inference-docs.cerebras.ai
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 21 00:26:37 2026 GMT
+- cert_expires: Jan 17 01:20:04 2027 GMT
   host: api.cerebras.ai
   hsts: null
   https: true
@@ -69,7 +72,7 @@ slug: cerebras-systems-domain-security
 source_filename: cerebras-systems-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cerebras.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 20 01:59:22 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: inference-docs.cerebras.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 02:37:48 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.cerebras.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 21 00:26:37 2026 GMT\n  hsts: null\ndomains:\n- domain: cerebras.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cerebras.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 12:54:08 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: inference-docs.cerebras.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 17:33:09 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.cerebras.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 01:20:04 2027 GMT\n  hsts: null\ndomains:\n- domain: cerebras.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cerebras-systems/security/cerebras-systems-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

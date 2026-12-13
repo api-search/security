@@ -38,9 +38,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/sunholo-com/authentication/sunholo-com-authentication.yml
 summary_line: 1 scheme
 tags:
-- AI
+- Artificial Intelligence
 - Platform
 - Engineering
-- Document-Processing
-- Legal-Tech
+- Document Processing
+- Legal Tech
 ---

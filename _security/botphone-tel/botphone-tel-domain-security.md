@@ -35,5 +35,5 @@ tags:
 - Telephony
 - Receptionist
 - Software-as-a-Service
-- BotPhone
+- Bot Phone
 ---

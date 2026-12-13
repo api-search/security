@@ -108,6 +108,72 @@ api_specs:
   slug: arcadia-power-sandbox-statements-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-sandbox-statements-api-openapi.yml
+- filename: arcadia-power-auth-api-openapi.yml
+  format: yaml
+  label: Arcadia Auth API
+  slug: arcadia-power-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-auth-api-openapi.yml
+- filename: arcadia-power-bundle-beta-api-openapi.yml
+  format: yaml
+  label: Arcadia Bundle (Beta) API
+  slug: arcadia-power-bundle-beta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-bundle-beta-api-openapi.yml
+- filename: arcadia-power-bundle-webhook-events-api-openapi.yml
+  format: yaml
+  label: Arcadia Bundle Webhook Events API
+  slug: arcadia-power-bundle-webhook-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-bundle-webhook-events-api-openapi.yml
+- filename: arcadia-power-plug-api-openapi.yml
+  format: yaml
+  label: Arcadia Plug API
+  slug: arcadia-power-plug-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-plug-api-openapi.yml
+- filename: arcadia-power-spark-api-openapi.yml
+  format: yaml
+  label: Arcadia Spark API
+  slug: arcadia-power-spark-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-spark-api-openapi.yml
+- filename: arcadia-power-users-api-openapi.yml
+  format: yaml
+  label: Arcadia Users API
+  slug: arcadia-power-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-users-api-openapi.yml
+- filename: arcadia-power-utility-accounts-api-openapi.yml
+  format: yaml
+  label: Arcadia Utility Accounts API
+  slug: arcadia-power-utility-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-utility-accounts-api-openapi.yml
+- filename: arcadia-power-utility-credentials-api-openapi.yml
+  format: yaml
+  label: Arcadia Utility Credentials API
+  slug: arcadia-power-utility-credentials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-utility-credentials-api-openapi.yml
+- filename: arcadia-power-utility-meters-beta-api-openapi.yml
+  format: yaml
+  label: Arcadia Utility Meters (Beta) API
+  slug: arcadia-power-utility-meters-beta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-utility-meters-beta-api-openapi.yml
+- filename: arcadia-power-webhook-events-api-openapi.yml
+  format: yaml
+  label: Arcadia Webhook Events API
+  slug: arcadia-power-webhook-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-webhook-events-api-openapi.yml
+- filename: arcadia-power-webhook-endpoints-api-openapi.yml
+  format: yaml
+  label: Arcadia Webhook Endpoints API
+  slug: arcadia-power-webhook-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-webhook-endpoints-api-openapi.yml
 certification_count: 2
 certifications:
 - SOC 2
@@ -124,7 +190,7 @@ slug: arcadia-power-trust-center
 source_filename: arcadia-power-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://www.arcadia.com/security\nurl: https://www.arcadia.com/security\ncertifications:\n- SOC 2\n- ISO 27001\nevidence:\n- source: https://www.arcadia.com/security\n  keywords:\n  - soc 2\n  - iso 27001\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://www.arcadia.com/security\nurl: https://www.arcadia.com/security\ncertifications:\n- SOC 2\n- ISO 27001\nevidence:\n- source: https://www.arcadia.com/security\n  keywords:\n  - soc 2\n  - iso 27001\n"
 source_yaml_url: https://artifacts.apis.io/arcadia-power/security/arcadia-power-trust-center.yml
 summary_line: SOC 2, ISO 27001
 tags:
@@ -140,5 +206,8 @@ tags:
 - Decarbonization
 - Energy Intelligence
 - Utilities
+- Software-as-a-Service
+- Enterprise
+- Data
 trust_url: https://www.arcadia.com/security
 ---

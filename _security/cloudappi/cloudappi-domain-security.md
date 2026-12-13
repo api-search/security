@@ -1,0 +1,43 @@
+---
+description: ''
+domains:
+- caa: []
+  dmarc: true
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-11-24'
+    published: false
+  dnssec: false
+  domain: cloudappi.net
+  spf: true
+hosts:
+- cert_expires: Feb  4 07:02:07 2027 GMT
+  host: cloudappi.net
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 1
+kind: domain-security
+layout: security
+method: probed
+name: CloudAPPi Domain Security
+name_suffix: Domain Security
+overview: 'Domain security posture for CloudAPPi, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+provider_name: CloudAPPi
+provider_slug: cloudappi
+slug: cloudappi-domain-security
+source_filename: cloudappi-domain-security.yml
+source_heading: Domain Security
+source_url: ''
+source_yaml: "generated: '2026-11-24'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cloudappi.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 07:02:07 2027 GMT\n  hsts: null\ndomains:\n- domain: cloudappi.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-11-24'\n    published: false\n"
+source_yaml_url: https://artifacts.apis.io/cloudappi/security/cloudappi-domain-security.yml
+summary_line: TLSv1.3 · DMARC
+tags:
+- Company
+- API Consulting
+- API Management
+- API Governance
+- Cloud
+- DevOps
+- Artificial Intelligence
+---

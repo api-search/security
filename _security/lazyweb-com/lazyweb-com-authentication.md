@@ -68,6 +68,12 @@ api_specs:
   slug: lazyweb-com-well-known-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lazyweb-com/openapi/lazyweb-com-well-known-api-openapi.yml
+- filename: lazyweb-com-public-api-openapi.yml
+  format: yaml
+  label: lazyweb-com Public API
+  slug: lazyweb-com-public-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lazyweb-com/openapi/lazyweb-com-public-api-openapi.yml
 auth_types: []
 description: Authentication methods for Lazyweb as documented
 kind: authentication

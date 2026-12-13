@@ -1220,7 +1220,7 @@ tags:
 - 802.1X
 - RADIUS
 - TACACS+
-- TrustSec
+- Trust Sec
 - Guest Access
 - BYOD
 - Endpoint Profiling

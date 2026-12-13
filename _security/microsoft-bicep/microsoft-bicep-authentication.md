@@ -54,7 +54,7 @@ source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/microsof
 source_yaml_url: https://artifacts.apis.io/microsoft-bicep/authentication/microsoft-bicep-authentication.yml
 summary_line: oauth2 · 1 scheme
 tags:
-- ArmTemplates
+- ARM Templates
 - Microsoft Azure
 - Cloud
 - Deployment

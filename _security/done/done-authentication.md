@@ -192,5 +192,5 @@ tags:
 - SEO
 - OCR
 - Data
-- fintech-calculators
+- Fintech Calculators
 ---

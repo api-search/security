@@ -37,7 +37,7 @@ tags:
 - Timesheets
 - Project Management
 - CRM
-- HR
+- Human Resources
 - Consulting
 - Payroll
 ---

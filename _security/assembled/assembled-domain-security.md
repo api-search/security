@@ -167,33 +167,39 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: assembled.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: assembledhq.com
   spf: true
 hosts:
-- cert_expires: Sep  9 17:55:31 2026 GMT
+- cert_expires: Mar  6 02:53:49 2027 GMT
   host: www.assembled.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 27 04:16:49 2026 GMT
+- cert_expires: Jan 25 08:21:47 2027 GMT
   host: docs.assembled.com
   hsts: true
   hsts_max_age: 31556952
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov 20 23:59:59 2026 GMT
+- cert_expires: Apr  7 23:59:59 2027 GMT
   host: api.assembledhq.com
   hsts: null
   https: true
-  tls_version: TLSv1.2
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -207,7 +213,7 @@ slug: assembled-domain-security
 source_filename: assembled-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.assembled.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 17:55:31 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.assembled.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 04:16:49 2026 GMT\n  hsts: true\n  hsts_max_age: 31556952\n- host: api.assembledhq.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 20 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: assembled.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: assembledhq.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.assembled.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 02:53:49 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.assembled.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 08:21:47 2027 GMT\n  hsts: true\n  hsts_max_age: 31556952\n- host: api.assembledhq.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  7 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: assembled.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: assembledhq.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/assembled/security/assembled-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

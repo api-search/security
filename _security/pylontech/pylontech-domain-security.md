@@ -22,7 +22,7 @@ slug: pylontech-domain-security
 source_filename: pylontech-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: pylontech.com\n  https: false\ndomains:\n- domain: pylontech.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: pylontech.com\n  https: false\ndomains:\n- domain: pylontech.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
 source_yaml_url: https://artifacts.apis.io/pylontech/security/pylontech-domain-security.yml
 summary_line: no transport/DNS hardening detected
 tags:

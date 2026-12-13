@@ -63,7 +63,7 @@ tags:
 - GraphQL
 - Identity
 - OpenID Connect
-- asset-registry
+- Asset Registry
 - Layer 1
 - EVM
 - Gaming

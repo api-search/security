@@ -34,6 +34,6 @@ tags:
 - Company
 - Personal Care
 - Clean Beauty
-- WomenFounded
+- Women Founded
 - California
 ---

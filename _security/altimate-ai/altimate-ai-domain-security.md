@@ -750,6 +750,168 @@ api_specs:
   slug: altimate-ai-spaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-spaces-api-openapi.yml
+- filename: altimate-ai-commands-api-openapi.yml
+  format: yaml
+  label: Altimate AI Commands API
+  slug: altimate-ai-commands-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-commands-api-openapi.yml
+- filename: altimate-ai-config-api-openapi.yml
+  format: yaml
+  label: Altimate AI Config API
+  slug: altimate-ai-config-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-config-api-openapi.yml
+- filename: altimate-ai-control-api-openapi.yml
+  format: yaml
+  label: Altimate AI Control API
+  slug: altimate-ai-control-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-control-api-openapi.yml
+- filename: altimate-ai-controlplane-api-openapi.yml
+  format: yaml
+  label: Altimate AI Control Plane API
+  slug: altimate-ai-controlplane-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-controlplane-api-openapi.yml
+- filename: altimate-ai-event-api-openapi.yml
+  format: yaml
+  label: Altimate AI Event API
+  slug: altimate-ai-event-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-event-api-openapi.yml
+- filename: altimate-ai-experimental-api-openapi.yml
+  format: yaml
+  label: Altimate AI Experimental API
+  slug: altimate-ai-experimental-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-experimental-api-openapi.yml
+- filename: altimate-ai-file-api-openapi.yml
+  format: yaml
+  label: Altimate AI File API
+  slug: altimate-ai-file-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-file-api-openapi.yml
+- filename: altimate-ai-filesystem-api-openapi.yml
+  format: yaml
+  label: Altimate AI Filesystem API
+  slug: altimate-ai-filesystem-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-filesystem-api-openapi.yml
+- filename: altimate-ai-global-api-openapi.yml
+  format: yaml
+  label: Altimate AI Global API
+  slug: altimate-ai-global-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-global-api-openapi.yml
+- filename: altimate-ai-instance-api-openapi.yml
+  format: yaml
+  label: Altimate AI Instance API
+  slug: altimate-ai-instance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-instance-api-openapi.yml
+- filename: altimate-ai-integrations-api-openapi.yml
+  format: yaml
+  label: Altimate AI Integrations API
+  slug: altimate-ai-integrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-integrations-api-openapi.yml
+- filename: altimate-ai-mcp-api-openapi.yml
+  format: yaml
+  label: Altimate AI MCP API
+  slug: altimate-ai-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-mcp-api-openapi.yml
+- filename: altimate-ai-messages-api-openapi.yml
+  format: yaml
+  label: Altimate AI Messages API
+  slug: altimate-ai-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-messages-api-openapi.yml
+- filename: altimate-ai-opencode-httpapi-api-openapi.yml
+  format: yaml
+  label: Altimate AI opencode HttpApi API
+  slug: altimate-ai-opencode-httpapi-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-opencode-httpapi-api-openapi.yml
+- filename: altimate-ai-permissions-api-openapi.yml
+  format: yaml
+  label: Altimate AI Permissions API
+  slug: altimate-ai-permissions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-permissions-api-openapi.yml
+- filename: altimate-ai-project-api-openapi.yml
+  format: yaml
+  label: Altimate AI Project API
+  slug: altimate-ai-project-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-project-api-openapi.yml
+- filename: altimate-ai-projectcopy-api-openapi.yml
+  format: yaml
+  label: Altimate AI Project Copy API
+  slug: altimate-ai-projectcopy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-projectcopy-api-openapi.yml
+- filename: altimate-ai-provider-api-openapi.yml
+  format: yaml
+  label: Altimate AI Provider API
+  slug: altimate-ai-provider-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-provider-api-openapi.yml
+- filename: altimate-ai-providers-api-openapi.yml
+  format: yaml
+  label: Altimate AI Providers API
+  slug: altimate-ai-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-providers-api-openapi.yml
+- filename: altimate-ai-pty-api-openapi.yml
+  format: yaml
+  label: Altimate AI Pty API
+  slug: altimate-ai-pty-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-pty-api-openapi.yml
+- filename: altimate-ai-question-api-openapi.yml
+  format: yaml
+  label: Altimate AI Question API
+  slug: altimate-ai-question-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-question-api-openapi.yml
+- filename: altimate-ai-reference-api-openapi.yml
+  format: yaml
+  label: Altimate AI Reference API
+  slug: altimate-ai-reference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-reference-api-openapi.yml
+- filename: altimate-ai-session-api-openapi.yml
+  format: yaml
+  label: Altimate AI Session API
+  slug: altimate-ai-session-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-session-api-openapi.yml
+- filename: altimate-ai-session-questions-api-openapi.yml
+  format: yaml
+  label: Altimate AI session questions API
+  slug: altimate-ai-session-questions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-session-questions-api-openapi.yml
+- filename: altimate-ai-sessions-api-openapi.yml
+  format: yaml
+  label: Altimate AI Sessions API
+  slug: altimate-ai-sessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-sessions-api-openapi.yml
+- filename: altimate-ai-tui-api-openapi.yml
+  format: yaml
+  label: Altimate AI Tui API
+  slug: altimate-ai-tui-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-tui-api-openapi.yml
+- filename: altimate-ai-workspace-api-openapi.yml
+  format: yaml
+  label: Altimate AI Workspace API
+  slug: altimate-ai-workspace-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/altimate-ai/openapi/altimate-ai-workspace-api-openapi.yml
 - filename: altimate-ai-chat-completions-api-openapi.yml
   format: yaml
   label: Altimate AI Chat Completions API
@@ -767,29 +929,50 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: altimate.ai
   spf: true
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
+  dnssec: false
+  domain: myaltimate.com
+  spf: false
 hosts:
-- cert_expires: Oct 11 23:59:59 2026 GMT
+- cert_expires: Mar 13 23:59:59 2027 GMT
   host: altimate.ai
   hsts: false
   https: true
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: Jun  5 07:35:22 2027 GMT
+  host: help.altimate.ai
+  hsts: false
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: May  1 23:59:59 2027 GMT
+  host: api.myaltimate.com
+  hsts: null
+  https: true
+  tls_version: TLSv1.2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Altimate AI Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Altimate AI, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Altimate AI, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Altimate AI
 provider_slug: altimate-ai
 slug: altimate-ai-domain-security
 source_filename: altimate-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: altimate.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 11 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: altimate.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: altimate.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 23:59:59 2027 GMT\n  hsts: false\n- host: help.altimate.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  5 07:35:22 2027 GMT\n  hsts: false\n- host: api.myaltimate.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May  1 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: altimate.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: myaltimate.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/altimate-ai/security/altimate-ai-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

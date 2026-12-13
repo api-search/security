@@ -46,9 +46,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/temporevenue-com/security/temporevenue-com-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- AI
+- Artificial Intelligence
 - Contract
+- Software-as-a-Service
 - Automation
-- Freelance
-- SmallBusiness
+- Freelancers
 ---

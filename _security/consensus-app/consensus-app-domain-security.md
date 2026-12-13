@@ -44,5 +44,5 @@ source_yaml_url: https://artifacts.apis.io/consensus-app/security/consensus-app-
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Artificial Intelligence
-- EducationalApplication
+- Educational Application
 ---

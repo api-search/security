@@ -26,12 +26,6 @@ api_specs:
   slug: freestyle-sh-dns-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/freestyle-sh/openapi/freestyle-sh-dns-api-openapi.yml
-- filename: freestyle-sh-domains-api-openapi.yml
-  format: yaml
-  label: Freestyle Domains API
-  slug: freestyle-sh-domains-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/freestyle-sh/openapi/freestyle-sh-domains-api-openapi.yml
 - filename: freestyle-sh-execute-api-openapi.yml
   format: yaml
   label: Freestyle Execute API
@@ -122,6 +116,18 @@ api_specs:
   slug: freestyle-sh-vpcs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/freestyle-sh/openapi/freestyle-sh-vpcs-api-openapi.yml
+- filename: freestyle-sh-customers-api-openapi.yml
+  format: yaml
+  label: Freestyle Customers API
+  slug: freestyle-sh-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freestyle-sh/openapi/freestyle-sh-customers-api-openapi.yml
+- filename: freestyle-sh-domains-api-openapi.yml
+  format: yaml
+  label: Freestyle Domains API
+  slug: freestyle-sh-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freestyle-sh/openapi/freestyle-sh-domains-api-openapi.yml
 auth_types:
 - http
 description: ''

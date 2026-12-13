@@ -54,7 +54,7 @@ source_yaml_url: https://artifacts.apis.io/amazon-cloudsearch/authentication/ama
 summary_line: apiKey · 1 scheme
 tags:
 - Amazon Web Services
-- CloudSearch
+- Cloud Search
 - Search
 - Full-Text Search
 - Managed

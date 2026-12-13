@@ -18,12 +18,6 @@ api_specs:
   slug: bmo-accounttransactionimages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bmo/openapi/bmo-accounttransactionimages-api-openapi.yml
-- filename: bmo-getpaymentstatus-api-openapi.yml
-  format: yaml
-  label: BMO Get Payment Status API
-  slug: bmo-getpaymentstatus-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bmo/openapi/bmo-getpaymentstatus-api-openapi.yml
 - filename: bmo-obtain-payment-status-api-openapi.yml
   format: yaml
   label: BMO Obtain Payment Status API
@@ -66,12 +60,6 @@ api_specs:
   slug: bmo-sendfedwiredrawdownpayment-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bmo/openapi/bmo-sendfedwiredrawdownpayment-api-openapi.yml
-- filename: bmo-sendpayment-api-openapi.yml
-  format: yaml
-  label: BMO Send Payment API
-  slug: bmo-sendpayment-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bmo/openapi/bmo-sendpayment-api-openapi.yml
 - filename: bmo-tpp-emtcreditorpaymentactivationrequest-api-openapi.yml
   format: yaml
   label: BMO TPP EMT Creditor Payment Activation Request API
@@ -120,6 +108,12 @@ api_specs:
   slug: bmo-account-validation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bmo/openapi/bmo-account-validation-api-openapi.yml
+- filename: bmo-getpaymentstatus-api-openapi.yml
+  format: yaml
+  label: BMO Get Payment Status API
+  slug: bmo-getpaymentstatus-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bmo/openapi/bmo-getpaymentstatus-api-openapi.yml
 - filename: bmo-oauth-2-0-api-openapi.yml
   format: yaml
   label: BMO OAuth 2.0 API
@@ -138,11 +132,20 @@ api_specs:
   slug: bmo-payment-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bmo/openapi/bmo-payment-status-api-openapi.yml
+- filename: bmo-sendpayment-api-openapi.yml
+  format: yaml
+  label: BMO Send Payment API
+  slug: bmo-sendpayment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bmo/openapi/bmo-sendpayment-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: bmo.com
   spf: true
@@ -176,7 +179,7 @@ slug: bmo-domain-security
 source_filename: bmo-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bmo.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  2 23:59:59 2027 GMT\n  hsts: null\n- host: www21.bmo.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: sandbox-open-api.bmo.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: bmo.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bmo.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  2 23:59:59 2027 GMT\n  hsts: null\n- host: www21.bmo.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: sandbox-open-api.bmo.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: bmo.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bmo/security/bmo-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -188,4 +191,9 @@ tags:
 - Commercial Banking
 - Treasury Management
 - Account Validation
+- Canada
+- Big Six
+- Treasury
+- Open Banking
+- Consumer-Driven Banking
 ---

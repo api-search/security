@@ -41,7 +41,7 @@ tags:
 - Analytics
 - Attribution
 - Artificial Intelligence
-- Server-side-tracking
+- Server-Side Tracking
 - Ad-ops
 - Direct to Consumer
 ---

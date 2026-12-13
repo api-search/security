@@ -80,7 +80,7 @@ source_yaml_url: https://artifacts.apis.io/parkypass-com/authentication/parkypas
 summary_line: apiKey/http · 3 schemes
 tags:
 - Company
-- ThemePark
+- Theme Park
 - Mobile App
 - Travel
 - Disney

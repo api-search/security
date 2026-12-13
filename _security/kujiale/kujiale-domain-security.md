@@ -30,8 +30,8 @@ source_yaml_url: https://artifacts.apis.io/kujiale/security/kujiale-domain-secur
 summary_line: TLSv1.2
 tags:
 - 3D Design
-- CloudDesign
+- Cloud Design
 - Artificial Intelligence
 - Interior Design
-- HomeDecoration
+- Home Decoration
 ---

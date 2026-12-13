@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: agentkey-openapi-generated.yml
-  format: yaml
-  label: AgentKey API
-  slug: agentkey-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agentkey/openapi/_ae-authored/agentkey-openapi-generated.yml
 - filename: agentkey-install-api-openapi.yml
   format: yaml
   label: AgentKey (Data API Layer) Install API

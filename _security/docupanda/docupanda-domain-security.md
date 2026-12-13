@@ -12,18 +12,6 @@ api_specs:
   slug: docupanda-account-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docupanda/openapi/docupanda-account-api-openapi.yml
-- filename: docupanda-account-api-openapi.yml
-  format: yaml
-  label: DocuPipe Account API
-  slug: docupanda-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/docupanda/openapi/docupanda-account-api-openapi.yml
-- filename: docupanda-analysis-api-openapi.yml
-  format: yaml
-  label: DocuPipe Analysis API
-  slug: docupanda-analysis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/docupanda/openapi/docupanda-analysis-api-openapi.yml
 - filename: docupanda-classification-api-openapi.yml
   format: yaml
   label: DocuPipe Classification API

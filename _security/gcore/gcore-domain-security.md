@@ -276,46 +276,151 @@ api_specs:
   slug: gcore-volumes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/gcore/openapi/gcore-volumes-api-openapi.yml
+- filename: gcore-advanced-rules-api-openapi.yml
+  format: yaml
+  label: Gcore Advanced Rules API
+  slug: gcore-advanced-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-advanced-rules-api-openapi.yml
+- filename: gcore-analytics-api-openapi.yml
+  format: yaml
+  label: Gcore Analytics API
+  slug: gcore-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-analytics-api-openapi.yml
+- filename: gcore-api-discovery-api-openapi.yml
+  format: yaml
+  label: Gcore API Discovery API
+  slug: gcore-api-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-api-discovery-api-openapi.yml
+- filename: gcore-custom-page-sets-api-openapi.yml
+  format: yaml
+  label: Gcore Custom Page Sets API
+  slug: gcore-custom-page-sets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-custom-page-sets-api-openapi.yml
+- filename: gcore-custom-rules-api-openapi.yml
+  format: yaml
+  label: Gcore Custom Rules API
+  slug: gcore-custom-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-custom-rules-api-openapi.yml
+- filename: gcore-domains-api-openapi.yml
+  format: yaml
+  label: Gcore Domains API
+  slug: gcore-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-domains-api-openapi.yml
+- filename: gcore-firewall-rules-api-openapi.yml
+  format: yaml
+  label: Gcore Firewall Rules API
+  slug: gcore-firewall-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-firewall-rules-api-openapi.yml
+- filename: gcore-ip-reputation-api-openapi.yml
+  format: yaml
+  label: Gcore IP Reputation API
+  slug: gcore-ip-reputation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-ip-reputation-api-openapi.yml
+- filename: gcore-ip-spotlight-api-openapi.yml
+  format: yaml
+  label: Gcore IP Spotlight API
+  slug: gcore-ip-spotlight-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-ip-spotlight-api-openapi.yml
+- filename: gcore-network-organizations-api-openapi.yml
+  format: yaml
+  label: Gcore Network Organizations API
+  slug: gcore-network-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-network-organizations-api-openapi.yml
+- filename: gcore-policies-api-openapi.yml
+  format: yaml
+  label: Gcore Policies API
+  slug: gcore-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-policies-api-openapi.yml
+- filename: gcore-security-insights-api-openapi.yml
+  format: yaml
+  label: Gcore Security Insights API
+  slug: gcore-security-insights-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-security-insights-api-openapi.yml
+- filename: gcore-tags-api-openapi.yml
+  format: yaml
+  label: Gcore Tags API
+  slug: gcore-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-tags-api-openapi.yml
+- filename: gcore-waap-service-api-openapi.yml
+  format: yaml
+  label: Gcore WAAP Service API
+  slug: gcore-waap-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gcore/openapi/gcore-waap-service-api-openapi.yml
 description: ''
 domains:
 - caa:
+  - 0 iodef "admins@gcore.lu"
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
+  - 0 issue "sectigo.com"
   - 0 issuewild "sectigo.com "
   - 0 issue "letsencrypt.org"
   - 0 issue "digicert.com"
-  - 0 issuewild "digicert.com"
-  - 0 iodef "admins@gcore.lu"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    agents: []
+    checked: '2026-12-09'
+    index:
+    - alpn:
+      - h3
+      - h2
+      target: gcore.com
+    published: true
   dnssec: false
   domain: gcore.com
   spf: true
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
+  dnssec: false
+  domain: api.___serverhost___
+  spf: false
 hosts:
-- cert_expires: Sep 28 23:59:59 2026 GMT
+- cert_expires: Mar 17 23:59:59 2027 GMT
   host: gcore.com
-  hsts: false
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 28 23:59:59 2026 GMT
+- cert_expires: Mar 17 23:59:59 2027 GMT
   host: api.gcore.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-hosts_probed: 2
+- host: api.___serverhost___
+  https: false
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Gcore Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Gcore, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Gcore, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Gcore
 provider_slug: gcore
 slug: gcore-domain-security
 source_filename: gcore-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: gcore.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 28 23:59:59 2026 GMT\n  hsts: false\n- host: api.gcore.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 28 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: gcore.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"sectigo.com \"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 iodef \"admins@gcore.lu\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: gcore.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 17 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.gcore.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 17 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.___serverhost___\n  https: false\ndomains:\n- domain: gcore.com\n  dnssec: false\n  caa:\n  - 0 iodef \"admins@gcore.lu\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"sectigo.com\"\n  - 0 issuewild \"sectigo.com \"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: true\n    index:\n    - target: gcore.com\n      alpn:\n      - h3\n      - h2\n    agents: []\n- domain: api.___serverhost___\n  dnssec: false\n  caa: []\n  spf: false\n\
+  \  dmarc: false\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/gcore/security/gcore-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

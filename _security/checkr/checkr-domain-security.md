@@ -341,26 +341,27 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: checkr.com
   spf: true
 hosts:
-- cert_expires: Aug 16 21:14:21 2026 GMT
+- cert_expires: Feb 12 18:44:04 2027 GMT
   host: checkr.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 18 07:19:28 2026 GMT
+- cert_expires: Feb  9 18:25:17 2027 GMT
   host: docs.checkr.com
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 30 21:19:13 2026 GMT
+- cert_expires: Jan 27 01:02:31 2027 GMT
   host: api.checkr.com
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: false
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -369,14 +370,14 @@ layout: security
 method: probed
 name: Checkr Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Checkr, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Checkr, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Checkr
 provider_slug: checkr
 slug: checkr-domain-security
 source_filename: checkr-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: checkr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 16 21:14:21 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.checkr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 07:19:28 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.checkr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 21:19:13 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: checkr.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: checkr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 18:44:04 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.checkr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 18:25:17 2027 GMT\n  hsts: false\n- host: api.checkr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 01:02:31 2027 GMT\n  hsts: false\ndomains:\n- domain: checkr.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/checkr/security/checkr-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

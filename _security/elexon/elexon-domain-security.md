@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: elexon-balancing-mechanism-dynamic-api-openapi.yml
-  format: yaml
-  label: Elexon Balancing Mechanism Dynamic API
-  slug: elexon-balancing-mechanism-dynamic-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/elexon/openapi/elexon-balancing-mechanism-dynamic-api-openapi.yml
 - filename: elexon-balancing-mechanism-physical-api-openapi.yml
   format: yaml
   label: Elexon Balancing Mechanism Physical API
@@ -192,42 +186,64 @@ api_specs:
   slug: elexon-temperature-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/elexon/openapi/elexon-temperature-api-openapi.yml
+- filename: elexon-balancing-mechanism-dynamic-api-openapi.yml
+  format: yaml
+  label: Elexon Balancing Mechanism Dynamic API
+  slug: elexon-balancing-mechanism-dynamic-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elexon/openapi/elexon-balancing-mechanism-dynamic-api-openapi.yml
+- filename: elexon-saa-market-reports-api-openapi.yml
+  format: yaml
+  label: Elexon SAA Market Reports API
+  slug: elexon-saa-market-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elexon/openapi/elexon-saa-market-reports-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: elexon.co.uk
   spf: true
 hosts:
-- cert_expires: Aug 11 23:59:59 2026 GMT
+- cert_expires: Feb  3 04:11:35 2027 GMT
+  host: www.elexon.co.uk
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb 24 15:15:06 2027 GMT
+  host: elexon.co.uk
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb  4 23:59:59 2027 GMT
   host: developer.data.elexon.co.uk
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.2
-- cert_expires: Aug 11 23:59:59 2026 GMT
-  host: data.elexon.co.uk
-  hsts: null
-  https: true
-  tls_version: TLSv1.2
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Elexon Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Elexon, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Elexon, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Elexon
 provider_slug: elexon
 slug: elexon-domain-security
 source_filename: elexon-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.data.elexon.co.uk\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Aug 11 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: data.elexon.co.uk\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Aug 11 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: elexon.co.uk\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.elexon.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 04:11:35 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: elexon.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 24 15:15:06 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.data.elexon.co.uk\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb  4 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: elexon.co.uk\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/elexon/security/elexon-domain-security.yml
-summary_line: TLSv1.2 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Electricity
 - Energy

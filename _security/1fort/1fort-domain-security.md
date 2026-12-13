@@ -584,7 +584,7 @@ tags:
 - Insurance Broker
 - Quoting
 - Policy Management
-- premium-finance
+- Premium Finance
 - Payments
 - Workflow Automation
 - Artificial Intelligence

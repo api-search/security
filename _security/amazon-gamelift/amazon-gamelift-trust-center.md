@@ -77,7 +77,7 @@ tags:
 - Gaming
 - Multiplayer
 - Matchmaking
-- FlexMatch
+- Flex Match
 - FleetIQ
 trust_url: https://aws.amazon.com/compliance/
 ---

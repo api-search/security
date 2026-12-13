@@ -150,12 +150,6 @@ api_specs:
   slug: daytona-io-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/daytona-io/openapi/daytona-io-webhooks-api-openapi.yml
-- filename: daytona-io-daytona-toolbox-api-api-openapi.yml
-  format: yaml
-  label: Daytona Toolbox API
-  slug: daytona-io-daytona-toolbox-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/daytona-io/openapi/daytona-io-daytona-toolbox-api-api-openapi.yml
 - filename: daytona-io-secret-api-openapi.yml
   format: yaml
   label: Daytona Secret API
@@ -174,6 +168,12 @@ api_specs:
   slug: daytona-io-filesystem-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/daytona-io/openapi/daytona-io-filesystem-api-openapi.yml
+- filename: daytona-io-daytona-toolbox-api-api-openapi.yml
+  format: yaml
+  label: Daytona Daytona Toolbox API
+  slug: daytona-io-daytona-toolbox-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/daytona-io/openapi/daytona-io-daytona-toolbox-api-api-openapi.yml
 certification_count: 4
 certifications:
 - SOC 2

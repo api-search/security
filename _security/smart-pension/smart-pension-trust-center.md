@@ -919,13 +919,13 @@ summary_line: ISO 27001:2022, SOC 2 Type 2
 tags:
 - Pensions
 - Retirement
-- workplace-pension
-- auto-enrolment
+- Workplace Pension
+- Auto Enrolment
 - Payroll
 - Fintech
 - Financial Services
 - United Kingdom
-- master-trust
+- Master Trust
 - Employee Benefits
 - Contributions
 - papdis

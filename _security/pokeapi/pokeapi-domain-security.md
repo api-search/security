@@ -54,34 +54,43 @@ api_specs:
   slug: pokeapi-moves-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pokeapi/openapi/pokeapi-moves-api-openapi.yml
-- filename: pokeapi-pok-mon-api-openapi.yml
-  format: yaml
-  label: PokéAPI Pokémon API
-  slug: pokeapi-pok-mon-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/pokeapi/openapi/pokeapi-pok-mon-api-openapi.yml
 - filename: pokeapi-utility-api-openapi.yml
   format: yaml
   label: PokéAPI Utility API
   slug: pokeapi-utility-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pokeapi/openapi/pokeapi-utility-api-openapi.yml
+- filename: pokeapi-pokemon-api-openapi.yml
+  format: yaml
+  label: PokéAPI Pokémon API
+  slug: pokeapi-pokemon-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pokeapi/openapi/pokeapi-pokemon-api-openapi.yml
+- filename: pokeapi-pok-mon-api-openapi.yml
+  format: yaml
+  label: PokéAPI Pokémon API
+  slug: pokeapi-pok-mon-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pokeapi/openapi/pokeapi-pok-mon-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: pokeapi.co
   spf: true
 hosts:
-- cert_expires: Sep  6 22:36:37 2026 GMT
+- cert_expires: Mar  3 02:22:49 2027 GMT
   host: pokeapi.co
   hsts: true
   hsts_max_age: 31556926
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  6 22:36:37 2026 GMT
+- cert_expires: Mar  3 02:22:49 2027 GMT
   host: beta.pokeapi.co
   hsts: null
   https: true
@@ -99,7 +108,7 @@ slug: pokeapi-domain-security
 source_filename: pokeapi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: pokeapi.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 22:36:37 2026 GMT\n  hsts: true\n  hsts_max_age: 31556926\n- host: beta.pokeapi.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 22:36:37 2026 GMT\n  hsts: null\ndomains:\n- domain: pokeapi.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: pokeapi.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 02:22:49 2027 GMT\n  hsts: true\n  hsts_max_age: 31556926\n- host: beta.pokeapi.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 02:22:49 2027 GMT\n  hsts: null\ndomains:\n- domain: pokeapi.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/pokeapi/security/pokeapi-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

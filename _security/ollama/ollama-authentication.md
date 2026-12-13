@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: ollama-systemone-decision-api-openapi.yml
-  format: yaml
-  label: Ollama System One Decision API
-  slug: ollama-systemone-decision-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ollama/openapi/_ae-authored/ollama-systemone-decision-api-openapi.yml
 - filename: ollama-blobs-api-openapi.yml
   format: yaml
   label: Ollama Blobs API
@@ -68,6 +62,84 @@ api_specs:
   slug: ollama-version-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ollama/openapi/ollama-version-api-openapi.yml
+- filename: ollama-decision-models-api-openapi.yml
+  format: yaml
+  label: Ollama Decision Models API
+  slug: ollama-decision-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-decision-models-api-openapi.yml
+- filename: ollama-balance-api-openapi.yml
+  format: yaml
+  label: Ollama Balance API
+  slug: ollama-balance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-balance-api-openapi.yml
+- filename: ollama-copy-api-openapi.yml
+  format: yaml
+  label: Ollama Copy API
+  slug: ollama-copy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-copy-api-openapi.yml
+- filename: ollama-create-api-openapi.yml
+  format: yaml
+  label: Ollama Create API
+  slug: ollama-create-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-create-api-openapi.yml
+- filename: ollama-delete-api-openapi.yml
+  format: yaml
+  label: Ollama Delete API
+  slug: ollama-delete-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-delete-api-openapi.yml
+- filename: ollama-embed-api-openapi.yml
+  format: yaml
+  label: Ollama Embed API
+  slug: ollama-embed-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-embed-api-openapi.yml
+- filename: ollama-ps-api-openapi.yml
+  format: yaml
+  label: Ollama Ps API
+  slug: ollama-ps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-ps-api-openapi.yml
+- filename: ollama-pull-api-openapi.yml
+  format: yaml
+  label: Ollama Pull API
+  slug: ollama-pull-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-pull-api-openapi.yml
+- filename: ollama-push-api-openapi.yml
+  format: yaml
+  label: Ollama Push API
+  slug: ollama-push-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-push-api-openapi.yml
+- filename: ollama-show-api-openapi.yml
+  format: yaml
+  label: Ollama Show API
+  slug: ollama-show-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-show-api-openapi.yml
+- filename: ollama-systemone-api-openapi.yml
+  format: yaml
+  label: Ollama Systemone API
+  slug: ollama-systemone-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-systemone-api-openapi.yml
+- filename: ollama-tags-api-openapi.yml
+  format: yaml
+  label: Ollama Tags API
+  slug: ollama-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-tags-api-openapi.yml
+- filename: ollama-usage-api-openapi.yml
+  format: yaml
+  label: Ollama Usage API
+  slug: ollama-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ollama/openapi/ollama-usage-api-openapi.yml
 auth_types:
 - http
 description: ''
@@ -101,4 +173,6 @@ tags:
 - Ollama
 - Artificial Intelligence
 - Models
+- AI Models
+- Open Models
 ---

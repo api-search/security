@@ -4,49 +4,49 @@ api_key_in: []
 api_specs:
 - filename: oruk-ai-affect-api-openapi.yml
   format: yaml
-  label: oruk-ai Affect API
+  label: Oruk Affect API
   slug: oruk-ai-affect-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oruk-ai/openapi/oruk-ai-affect-api-openapi.yml
 - filename: oruk-ai-audio-api-openapi.yml
   format: yaml
-  label: oruk-ai Audio API
+  label: Oruk Audio API
   slug: oruk-ai-audio-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oruk-ai/openapi/oruk-ai-audio-api-openapi.yml
 - filename: oruk-ai-client-token-api-openapi.yml
   format: yaml
-  label: oruk-ai Client Token API
+  label: Oruk Client Token API
   slug: oruk-ai-client-token-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oruk-ai/openapi/oruk-ai-client-token-api-openapi.yml
 - filename: oruk-ai-livez-api-openapi.yml
   format: yaml
-  label: oruk-ai Livez API
+  label: Oruk Livez API
   slug: oruk-ai-livez-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oruk-ai/openapi/oruk-ai-livez-api-openapi.yml
 - filename: oruk-ai-models-api-openapi.yml
   format: yaml
-  label: oruk-ai Models API
+  label: Oruk Models API
   slug: oruk-ai-models-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oruk-ai/openapi/oruk-ai-models-api-openapi.yml
 - filename: oruk-ai-orukzero-api-openapi.yml
   format: yaml
-  label: oruk-ai Oruk Zero API
+  label: Oruk OrukZero API
   slug: oruk-ai-orukzero-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oruk-ai/openapi/oruk-ai-orukzero-api-openapi.yml
 - filename: oruk-ai-pricing-api-openapi.yml
   format: yaml
-  label: oruk-ai Pricing API
+  label: Oruk Pricing API
   slug: oruk-ai-pricing-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oruk-ai/openapi/oruk-ai-pricing-api-openapi.yml
 - filename: oruk-ai-readyz-api-openapi.yml
   format: yaml
-  label: oruk-ai Readyz API
+  label: Oruk Readyz API
   slug: oruk-ai-readyz-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oruk-ai/openapi/oruk-ai-readyz-api-openapi.yml

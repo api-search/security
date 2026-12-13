@@ -36,18 +36,6 @@ api_specs:
   slug: alasco-cash-outflow-cost-element-view-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alasco/openapi/alasco-cash-outflow-cost-element-view-api-openapi.yml
-- filename: alasco-change-order-api-openapi.yml
-  format: yaml
-  label: Alasco Change Order API
-  slug: alasco-change-order-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-change-order-api-openapi.yml
-- filename: alasco-change-order-document-api-openapi.yml
-  format: yaml
-  label: Alasco Change Order Document API
-  slug: alasco-change-order-document-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-change-order-document-api-openapi.yml
 - filename: alasco-consumption-intervals-api-openapi.yml
   format: yaml
   label: Alasco Consumption Intervals API
@@ -60,18 +48,6 @@ api_specs:
   slug: alasco-contact-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alasco/openapi/alasco-contact-api-openapi.yml
-- filename: alasco-contract-api-openapi.yml
-  format: yaml
-  label: Alasco Contract API
-  slug: alasco-contract-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-contract-api-openapi.yml
-- filename: alasco-contract-document-api-openapi.yml
-  format: yaml
-  label: Alasco Contract Document API
-  slug: alasco-contract-document-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-contract-document-api-openapi.yml
 - filename: alasco-contract-financials-api-openapi.yml
   format: yaml
   label: Alasco Contract Financials API
@@ -90,18 +66,6 @@ api_specs:
   slug: alasco-contract-unit-financials-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alasco/openapi/alasco-contract-unit-financials-api-openapi.yml
-- filename: alasco-contracting-entity-api-openapi.yml
-  format: yaml
-  label: Alasco Contracting Entity API
-  slug: alasco-contracting-entity-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-contracting-entity-api-openapi.yml
-- filename: alasco-contractor-api-openapi.yml
-  format: yaml
-  label: Alasco Contractor API
-  slug: alasco-contractor-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-contractor-api-openapi.yml
 - filename: alasco-cost-element-api-openapi.yml
   format: yaml
   label: Alasco Cost Element API
@@ -132,12 +96,6 @@ api_specs:
   slug: alasco-cost-element-tree-template-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alasco/openapi/alasco-cost-element-tree-template-api-openapi.yml
-- filename: alasco-custom-field-api-openapi.yml
-  format: yaml
-  label: Alasco Custom Field API
-  slug: alasco-custom-field-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-custom-field-api-openapi.yml
 - filename: alasco-custom-field-definition-api-openapi.yml
   format: yaml
   label: Alasco Custom Field Definition API
@@ -150,24 +108,6 @@ api_specs:
   slug: alasco-documents-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alasco/openapi/alasco-documents-api-openapi.yml
-- filename: alasco-invoice-api-openapi.yml
-  format: yaml
-  label: Alasco Invoice API
-  slug: alasco-invoice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-invoice-api-openapi.yml
-- filename: alasco-invoice-document-api-openapi.yml
-  format: yaml
-  label: Alasco Invoice Document API
-  slug: alasco-invoice-document-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-invoice-document-api-openapi.yml
-- filename: alasco-invoice-tag-api-openapi.yml
-  format: yaml
-  label: Alasco Invoice Tag API
-  slug: alasco-invoice-tag-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alasco/openapi/alasco-invoice-tag-api-openapi.yml
 - filename: alasco-measure-api-openapi.yml
   format: yaml
   label: Alasco Measure API
@@ -240,40 +180,118 @@ api_specs:
   slug: alasco-utility-meters-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alasco/openapi/alasco-utility-meters-api-openapi.yml
+- filename: alasco-change-order-api-openapi.yml
+  format: yaml
+  label: Alasco Change Order API
+  slug: alasco-change-order-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-change-order-api-openapi.yml
+- filename: alasco-change-order-document-api-openapi.yml
+  format: yaml
+  label: Alasco Change Order Document API
+  slug: alasco-change-order-document-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-change-order-document-api-openapi.yml
+- filename: alasco-contract-api-openapi.yml
+  format: yaml
+  label: Alasco Contract API
+  slug: alasco-contract-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-contract-api-openapi.yml
+- filename: alasco-contract-document-api-openapi.yml
+  format: yaml
+  label: Alasco Contract Document API
+  slug: alasco-contract-document-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-contract-document-api-openapi.yml
+- filename: alasco-contracting-entity-api-openapi.yml
+  format: yaml
+  label: Alasco Contracting Entity API
+  slug: alasco-contracting-entity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-contracting-entity-api-openapi.yml
+- filename: alasco-contractor-api-openapi.yml
+  format: yaml
+  label: Alasco Contractor API
+  slug: alasco-contractor-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-contractor-api-openapi.yml
+- filename: alasco-custom-field-api-openapi.yml
+  format: yaml
+  label: Alasco Custom Field API
+  slug: alasco-custom-field-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-custom-field-api-openapi.yml
+- filename: alasco-invoice-api-openapi.yml
+  format: yaml
+  label: Alasco Invoice API
+  slug: alasco-invoice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-invoice-api-openapi.yml
+- filename: alasco-invoice-document-api-openapi.yml
+  format: yaml
+  label: Alasco Invoice Document API
+  slug: alasco-invoice-document-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-invoice-document-api-openapi.yml
+- filename: alasco-invoice-tag-api-openapi.yml
+  format: yaml
+  label: Alasco Invoice Tag API
+  slug: alasco-invoice-tag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-invoice-tag-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
+  dnssec: false
+  domain: alasco.com
+  spf: true
+- caa: []
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: alasco.de
   spf: true
 hosts:
-- cert_expires: Oct  5 14:25:43 2026 GMT
-  host: www.alasco.de
+- cert_expires: Feb  4 15:02:08 2027 GMT
+  host: www.alasco.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  6 04:56:52 2026 GMT
+- cert_expires: Jan 31 14:42:14 2027 GMT
+  host: developer.alasco.de
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb  2 01:54:28 2027 GMT
   host: api.alasco.de
   hsts: null
   https: true
   tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Alasco Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Alasco, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Alasco, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Alasco
 provider_slug: alasco
 slug: alasco-domain-security
 source_filename: alasco-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.alasco.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  5 14:25:43 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.alasco.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 04:56:52 2026 GMT\n  hsts: null\ndomains:\n- domain: alasco.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.alasco.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 15:02:08 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.alasco.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 14:42:14 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.alasco.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 01:54:28 2027 GMT\n  hsts: null\ndomains:\n- domain: alasco.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: alasco.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/alasco/security/alasco-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

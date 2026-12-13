@@ -71,10 +71,10 @@ source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/findigs/security/findigs-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
-- rental-screening
+- Rental Screening
 - Tenant Screening
 - Resident Screening
-- rental-application
+- Rental Application
 - Underwriting
 - Decisioning
 - Identity Verification

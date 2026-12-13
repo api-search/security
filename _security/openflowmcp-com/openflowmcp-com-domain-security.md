@@ -33,5 +33,5 @@ tags:
 - Image Generation
 - Video Generation
 - MCP
-- OpenFlow
+- Open Flow
 ---

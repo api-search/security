@@ -90,7 +90,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Finance
 - Cryptocurrency
-- AtomicSwap
-- Non-Custodial
+- Atomic Swap
+- Non-custodial
 - Cross-Chain
 ---

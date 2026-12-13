@@ -59,9 +59,8 @@ source_yaml: "generated: '2026-11-27'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/truelist-io/security/truelist-io-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- Email Validation
-- API
-- SaaS
+- Email Verification
+- Software-as-a-Service
 - Data Quality
 - Marketing
 ---

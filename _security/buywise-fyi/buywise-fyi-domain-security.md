@@ -33,6 +33,6 @@ tags:
 - Company
 - Shopping
 - Chrome Extension
-- ProductAnalysis
+- Product Analysis
 - Consumer Protection
 ---

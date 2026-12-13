@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: simplybook-me-openapi-generated.yml
-  format: yaml
-  label: SimplyBook.me API
-  slug: simplybook-me-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/simplybook-me/openapi/_ae-authored/simplybook-me-openapi-generated.yml
 - filename: simplybook-me-admin-api-openapi.yml
   format: yaml
   label: SimplyBook.me Admin API

@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: fetchlayer-openapi-generated.yml
-  format: yaml
-  label: FetchLayer API
-  slug: fetchlayer-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fetchlayer/openapi/_ae-authored/fetchlayer-openapi-generated.yml
 - filename: fetchlayer-airbnb-api-openapi.yml
   format: yaml
   label: HootCodes Airbnb API

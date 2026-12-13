@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: allwhere-openapi-generated.yml
-  format: yaml
-  label: Allwhere API
-  slug: allwhere-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/allwhere/openapi/_ae-authored/allwhere-openapi-generated.yml
 - filename: allwhere-beta-api-openapi.yml
   format: yaml
   label: allwhere Beta API

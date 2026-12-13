@@ -6,30 +6,12 @@ api_specs:
   slug: merge-subpackage-accesskeys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-accesskeys-api-openapi.yml
-- filename: merge-subpackage-accountdetails-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Account Details API
-  slug: merge-subpackage-accountdetails-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-accountdetails-api-openapi.yml
 - filename: merge-subpackage-accountingperiods-api-openapi.yml
   format: yaml
   label: Merge Subpackage Accounting Periods API
   slug: merge-subpackage-accountingperiods-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-accountingperiods-api-openapi.yml
-- filename: merge-subpackage-accounts-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Accounts API
-  slug: merge-subpackage-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-accounts-api-openapi.yml
-- filename: merge-subpackage-accounttoken-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Account Token API
-  slug: merge-subpackage-accounttoken-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-accounttoken-api-openapi.yml
 - filename: merge-subpackage-activities-api-openapi.yml
   format: yaml
   label: Merge Subpackage Activities API
@@ -72,36 +54,18 @@ api_specs:
   slug: merge-subpackage-associationtypes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-associationtypes-api-openapi.yml
-- filename: merge-subpackage-asyncpassthrough-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Async Passthrough API
-  slug: merge-subpackage-asyncpassthrough-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-asyncpassthrough-api-openapi.yml
 - filename: merge-subpackage-asynctasks-api-openapi.yml
   format: yaml
   label: Merge Subpackage Async Tasks API
   slug: merge-subpackage-asynctasks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-asynctasks-api-openapi.yml
-- filename: merge-subpackage-attachments-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Attachments API
-  slug: merge-subpackage-attachments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-attachments-api-openapi.yml
 - filename: merge-subpackage-auditlog-api-openapi.yml
   format: yaml
   label: Merge Subpackage Audit Log API
   slug: merge-subpackage-auditlog-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-auditlog-api-openapi.yml
-- filename: merge-subpackage-audittrail-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Audit Trail API
-  slug: merge-subpackage-audittrail-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-audittrail-api-openapi.yml
 - filename: merge-subpackage-availableactions-api-openapi.yml
   format: yaml
   label: Merge Subpackage Available Actions API
@@ -180,12 +144,6 @@ api_specs:
   slug: merge-subpackage-connectors-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-connectors-api-openapi.yml
-- filename: merge-subpackage-contacts-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Contacts API
-  slug: merge-subpackage-contacts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-contacts-api-openapi.yml
 - filename: merge-subpackage-containers-api-openapi.yml
   format: yaml
   label: Merge Subpackage Containers API
@@ -228,12 +186,6 @@ api_specs:
   slug: merge-subpackage-customregexrules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-customregexrules-api-openapi.yml
-- filename: merge-subpackage-deleteaccount-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Delete Account API
-  slug: merge-subpackage-deleteaccount-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-deleteaccount-api-openapi.yml
 - filename: merge-subpackage-departments-api-openapi.yml
   format: yaml
   label: Merge Subpackage Departments API
@@ -270,12 +222,6 @@ api_specs:
   slug: merge-subpackage-employeepayrollruns-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-employeepayrollruns-api-openapi.yml
-- filename: merge-subpackage-employees-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Employees API
-  slug: merge-subpackage-employees-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-employees-api-openapi.yml
 - filename: merge-subpackage-employerbenefits-api-openapi.yml
   format: yaml
   label: Merge Subpackage Employer Benefits API
@@ -312,12 +258,6 @@ api_specs:
   slug: merge-subpackage-expenses-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-expenses-api-openapi.yml
-- filename: merge-subpackage-fieldmapping-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Field Mapping API
-  slug: merge-subpackage-fieldmapping-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-fieldmapping-api-openapi.yml
 - filename: merge-subpackage-files-api-openapi.yml
   format: yaml
   label: Merge Subpackage Files API
@@ -330,24 +270,6 @@ api_specs:
   slug: merge-subpackage-folders-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-folders-api-openapi.yml
-- filename: merge-subpackage-forceresync-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Force Resync API
-  slug: merge-subpackage-forceresync-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-forceresync-api-openapi.yml
-- filename: merge-subpackage-generatekey-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Generate Key API
-  slug: merge-subpackage-generatekey-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-generatekey-api-openapi.yml
-- filename: merge-subpackage-groups-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Groups API
-  slug: merge-subpackage-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-groups-api-openapi.yml
 - filename: merge-subpackage-incomestatements-api-openapi.yml
   format: yaml
   label: Merge Subpackage Income Statements API
@@ -366,12 +288,6 @@ api_specs:
   slug: merge-subpackage-invoices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-invoices-api-openapi.yml
-- filename: merge-subpackage-issues-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Issues API
-  slug: merge-subpackage-issues-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-issues-api-openapi.yml
 - filename: merge-subpackage-itemfulfillments-api-openapi.yml
   format: yaml
   label: Merge Subpackage Item Fulfillments API
@@ -414,18 +330,6 @@ api_specs:
   slug: merge-subpackage-leads-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-leads-api-openapi.yml
-- filename: merge-subpackage-linkedaccounts-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Linked Accounts API
-  slug: merge-subpackage-linkedaccounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-linkedaccounts-api-openapi.yml
-- filename: merge-subpackage-linktoken-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Link Token API
-  slug: merge-subpackage-linktoken-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-linktoken-api-openapi.yml
 - filename: merge-subpackage-locations-api-openapi.yml
   format: yaml
   label: Merge Subpackage Locations API
@@ -474,12 +378,6 @@ api_specs:
   slug: merge-subpackage-opportunities-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-opportunities-api-openapi.yml
-- filename: merge-subpackage-passthrough-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Passthrough API
-  slug: merge-subpackage-passthrough-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-passthrough-api-openapi.yml
 - filename: merge-subpackage-paygroups-api-openapi.yml
   format: yaml
   label: Merge Subpackage Pay Groups API
@@ -528,12 +426,6 @@ api_specs:
   slug: merge-subpackage-purchaseorders-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-purchaseorders-api-openapi.yml
-- filename: merge-subpackage-regeneratekey-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Regenerate Key API
-  slug: merge-subpackage-regeneratekey-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-regeneratekey-api-openapi.yml
 - filename: merge-subpackage-registeredusers-api-openapi.yml
   format: yaml
   label: Merge Subpackage Registered Users API
@@ -570,12 +462,6 @@ api_specs:
   slug: merge-subpackage-salesorders-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-salesorders-api-openapi.yml
-- filename: merge-subpackage-scopes-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Scopes API
-  slug: merge-subpackage-scopes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-scopes-api-openapi.yml
 - filename: merge-subpackage-scorecards-api-openapi.yml
   format: yaml
   label: Merge Subpackage Scorecards API
@@ -594,18 +480,6 @@ api_specs:
   slug: merge-subpackage-standardentityrules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-standardentityrules-api-openapi.yml
-- filename: merge-subpackage-syncstatus-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Sync Status API
-  slug: merge-subpackage-syncstatus-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-syncstatus-api-openapi.yml
-- filename: merge-subpackage-tags-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Tags API
-  slug: merge-subpackage-tags-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-tags-api-openapi.yml
 - filename: merge-subpackage-tasks-api-openapi.yml
   format: yaml
   label: Merge Subpackage Tasks API
@@ -678,12 +552,6 @@ api_specs:
   slug: merge-subpackage-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-subpackage-transactions-api-openapi.yml
-- filename: merge-subpackage-users-api-openapi.yml
-  format: yaml
-  label: Merge Subpackage Users API
-  slug: merge-subpackage-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-users-api-openapi.yml
 - filename: merge-subpackage-vendorcredits-api-openapi.yml
   format: yaml
   label: Merge Subpackage Vendor Credits API
@@ -702,30 +570,164 @@ api_specs:
   slug: merge-hris-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/merge/openapi/merge-hris-api-openapi.yml
+- filename: merge-subpackage-accountdetails-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Account Details API
+  slug: merge-subpackage-accountdetails-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-accountdetails-api-openapi.yml
+- filename: merge-subpackage-accounts-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Accounts API
+  slug: merge-subpackage-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-accounts-api-openapi.yml
+- filename: merge-subpackage-accounttoken-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Account Token API
+  slug: merge-subpackage-accounttoken-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-accounttoken-api-openapi.yml
+- filename: merge-subpackage-asyncpassthrough-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Async Passthrough API
+  slug: merge-subpackage-asyncpassthrough-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-asyncpassthrough-api-openapi.yml
+- filename: merge-subpackage-attachments-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Attachments API
+  slug: merge-subpackage-attachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-attachments-api-openapi.yml
+- filename: merge-subpackage-audittrail-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Audit Trail API
+  slug: merge-subpackage-audittrail-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-audittrail-api-openapi.yml
+- filename: merge-subpackage-contacts-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Contacts API
+  slug: merge-subpackage-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-contacts-api-openapi.yml
+- filename: merge-subpackage-deleteaccount-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Delete Account API
+  slug: merge-subpackage-deleteaccount-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-deleteaccount-api-openapi.yml
+- filename: merge-subpackage-employees-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Employees API
+  slug: merge-subpackage-employees-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-employees-api-openapi.yml
+- filename: merge-subpackage-fieldmapping-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Field Mapping API
+  slug: merge-subpackage-fieldmapping-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-fieldmapping-api-openapi.yml
+- filename: merge-subpackage-forceresync-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Force Resync API
+  slug: merge-subpackage-forceresync-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-forceresync-api-openapi.yml
+- filename: merge-subpackage-generatekey-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Generate Key API
+  slug: merge-subpackage-generatekey-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-generatekey-api-openapi.yml
+- filename: merge-subpackage-groups-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Groups API
+  slug: merge-subpackage-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-groups-api-openapi.yml
+- filename: merge-subpackage-issues-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Issues API
+  slug: merge-subpackage-issues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-issues-api-openapi.yml
+- filename: merge-subpackage-linkedaccounts-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Linked Accounts API
+  slug: merge-subpackage-linkedaccounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-linkedaccounts-api-openapi.yml
+- filename: merge-subpackage-linktoken-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Link Token API
+  slug: merge-subpackage-linktoken-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-linktoken-api-openapi.yml
+- filename: merge-subpackage-passthrough-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Passthrough API
+  slug: merge-subpackage-passthrough-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-passthrough-api-openapi.yml
+- filename: merge-subpackage-regeneratekey-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Regenerate Key API
+  slug: merge-subpackage-regeneratekey-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-regeneratekey-api-openapi.yml
+- filename: merge-subpackage-scopes-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Scopes API
+  slug: merge-subpackage-scopes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-scopes-api-openapi.yml
+- filename: merge-subpackage-syncstatus-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Sync Status API
+  slug: merge-subpackage-syncstatus-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-syncstatus-api-openapi.yml
+- filename: merge-subpackage-tags-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Tags API
+  slug: merge-subpackage-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-tags-api-openapi.yml
+- filename: merge-subpackage-users-api-openapi.yml
+  format: yaml
+  label: Merge Subpackage Users API
+  slug: merge-subpackage-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/merge/openapi/merge-subpackage-users-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: merge.dev
   spf: true
 hosts:
-- cert_expires: Oct  2 04:33:26 2026 GMT
+- cert_expires: Jan 28 06:39:18 2027 GMT
   host: www.merge.dev
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  5 23:00:10 2026 GMT
+- cert_expires: Feb  1 13:57:30 2027 GMT
   host: api.merge.dev
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  5 17:26:34 2026 GMT
-  host: ah-api.merge.dev
-  hsts: true
-  hsts_max_age: 15552000
+- cert_expires: Feb  1 14:07:27 2027 GMT
+  host: api-eu.merge.dev
+  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -734,14 +736,14 @@ layout: security
 method: probed
 name: Merge Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Merge, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Merge, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Merge
 provider_slug: merge
 slug: merge-domain-security
 source_filename: merge-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.merge.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 04:33:26 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.merge.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  5 23:00:10 2026 GMT\n  hsts: null\n- host: ah-api.merge.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  5 17:26:34 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: merge.dev\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.merge.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 06:39:18 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.merge.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 13:57:30 2027 GMT\n  hsts: null\n- host: api-eu.merge.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 14:07:27 2027 GMT\n  hsts: null\ndomains:\n- domain: merge.dev\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/merge/security/merge-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

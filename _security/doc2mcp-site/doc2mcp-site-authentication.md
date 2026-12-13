@@ -7,7 +7,7 @@ kind: authentication
 layout: security
 mechanism_count: 0
 method: none
-name: Doc2Mcp Site Authentication
+name: doc2mcp-site Authentication
 name_suffix: Authentication
 oauth_flows: []
 overview: doc2mcp-site declares 0 security scheme(s) across its OpenAPI definitions.

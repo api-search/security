@@ -6,12 +6,6 @@ api_specs:
   slug: droplinked-com-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/droplinked-com/openapi/_ae-authored/droplinked-com-openapi-generated.yml
-- filename: droplinked-com-openapi-openapi.json
-  format: json
-  label: Droplinked Openapi API
-  slug: droplinked-openapi-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/droplinked-com/openapi/_original/droplinked-com-openapi-openapi.json
 description: ''
 domains:
 - caa: []
@@ -45,7 +39,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - E-Commerce
 - Artificial Intelligence
-- catalog-import
+- Catalog Import
 - Online Store
 - MCP
 ---

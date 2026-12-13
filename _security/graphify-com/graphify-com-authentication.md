@@ -34,7 +34,7 @@ source_yaml: "generated: '2026-11-10'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/graphify-com/authentication/graphify-com-authentication.yml
 summary_line: 1 scheme
 tags:
-- code graph
+- Code Graph
 - Developer Tools
 - Source Code Analysis
 - Pull Request Review

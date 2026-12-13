@@ -33,6 +33,6 @@ summary_line: 1 scheme
 tags:
 - Company
 - Artificial Intelligence
-- FaceAnalysis
+- Face Analysis
 - Image Processing
 ---

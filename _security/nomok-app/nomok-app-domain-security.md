@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/nomok-app/security/nomok-app-domain-s
 summary_line: TLSv1.3 · HSTS
 tags:
 - Company
-- NameCheck
+- Name Check
 - Digital Identity
 - Entrepreneurship
 ---

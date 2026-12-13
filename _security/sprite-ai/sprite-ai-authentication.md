@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: sprite-ai-openapi-generated.yml
-  format: yaml
-  label: Sprite AI API
-  slug: sprite-ai-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sprite-ai/openapi/_ae-authored/sprite-ai-openapi-generated.yml
 - filename: sprite-ai-cancel-api-openapi.yml
   format: yaml
   label: Sprite AI Cancel API

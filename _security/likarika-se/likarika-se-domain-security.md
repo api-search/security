@@ -34,6 +34,6 @@ tags:
 - Finance
 - Household
 - Budgeting
-- ExpenseSharing
+- Expense Sharing
 - Sweden
 ---

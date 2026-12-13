@@ -1,11 +1,4 @@
 ---
-api_specs:
-- filename: tempuslog-com-openapi-generated.yml
-  format: yaml
-  label: TempusLog API
-  slug: tempuslog-com-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tempuslog-com/openapi/_ae-authored/tempuslog-com-openapi-generated.yml
 description: ''
 domains:
 - caa: []
@@ -42,8 +35,5 @@ source_yaml_url: https://artifacts.apis.io/tempuslog-com/security/tempuslog-com-
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Time Tracking
-- SaaS
-- Free
-- EU Data
-- Team Collaboration
+- Data Import
 ---

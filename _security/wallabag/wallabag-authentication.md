@@ -38,7 +38,7 @@ source_yaml_url: https://artifacts.apis.io/wallabag/authentication/wallabag-auth
 summary_line: 1 scheme
 tags:
 - Open Source
-- Read-it-later
+- Read-it-Later
 - Self-Hosted
 - Privacy
 - Community

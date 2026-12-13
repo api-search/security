@@ -27,12 +27,6 @@ api_specs:
   slug: hergertsynthora-com-wallet-enrichment-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hergertsynthora-com/openapi/hergertsynthora-com-wallet-enrichment-api-openapi.yml
-- filename: hergertsynthora-com-discovery-api-openapi.yml
-  format: yaml
-  label: Hergert Synthora Discovery API
-  slug: hergertsynthora-com-discovery-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hergertsynthora-com/openapi/hergertsynthora-com-discovery-api-openapi.yml
 auth_types:
 - apiKey
 - http

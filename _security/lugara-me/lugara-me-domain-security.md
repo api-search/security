@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Travel
 - Privacy
-- DataInsights
+- Data Insights
 - Nomads
 - Explorer
 ---

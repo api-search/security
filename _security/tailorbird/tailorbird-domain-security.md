@@ -37,7 +37,7 @@ tags:
 - Multifamily
 - Construction
 - Property Management
-- CapEx
+- Cap EX
 - Renovation
 - Asset Management
 - Artificial Intelligence

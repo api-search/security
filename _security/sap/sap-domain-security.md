@@ -30,12 +30,6 @@ api_specs:
   slug: sap-bank-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sap/openapi/sap-bank-accounts-api-openapi.yml
-- filename: sap-business-partners-api-openapi.yml
-  format: yaml
-  label: SAP Business Partners API
-  slug: sap-business-partners-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sap/openapi/sap-business-partners-api-openapi.yml
 - filename: sap-configurations-api-openapi.yml
   format: yaml
   label: SAP Configurations API
@@ -96,11 +90,20 @@ api_specs:
   slug: sap-tax-numbers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sap/openapi/sap-tax-numbers-api-openapi.yml
+- filename: sap-business-partners-api-openapi.yml
+  format: yaml
+  label: SAP Business Partners API
+  slug: sap-business-partners-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap/openapi/sap-business-partners-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: sap.com
   spf: true
@@ -110,7 +113,7 @@ hosts:
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan 13 23:59:59 2027 GMT
+- cert_expires: Jun  1 23:59:59 2027 GMT
   host: www.sap.com
   hsts: null
   https: true
@@ -128,7 +131,7 @@ slug: sap-domain-security
 source_filename: sap-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-03'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: sap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 20 23:59:59 2027 GMT\n  hsts: null\n- host: www.sap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: sap.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: sap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 20 23:59:59 2027 GMT\n  hsts: null\n- host: www.sap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  1 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: sap.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/sap/security/sap-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -90,12 +90,6 @@ api_specs:
   slug: agicap-clients-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agicap/openapi/agicap-clients-api-openapi.yml
-- filename: agicap-connections-api-openapi.yml
-  format: yaml
-  label: Agicap Connections API
-  slug: agicap-connections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agicap/openapi/agicap-connections-api-openapi.yml
 - filename: agicap-cookies-api-openapi.yml
   format: yaml
   label: Agicap Cookies API
@@ -228,12 +222,6 @@ api_specs:
   slug: agicap-purchase-journal-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agicap/openapi/agicap-purchase-journal-api-openapi.yml
-- filename: agicap-purchase-orders-api-openapi.yml
-  format: yaml
-  label: Agicap Purchase Orders API
-  slug: agicap-purchase-orders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agicap/openapi/agicap-purchase-orders-api-openapi.yml
 - filename: agicap-redirects-api-openapi.yml
   format: yaml
   label: Agicap Redirects API
@@ -312,6 +300,18 @@ api_specs:
   slug: agicap-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agicap/openapi/agicap-webhooks-api-openapi.yml
+- filename: agicap-connections-api-openapi.yml
+  format: yaml
+  label: Agicap Connections API
+  slug: agicap-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agicap/openapi/agicap-connections-api-openapi.yml
+- filename: agicap-purchase-orders-api-openapi.yml
+  format: yaml
+  label: Agicap Purchase Orders API
+  slug: agicap-purchase-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agicap/openapi/agicap-purchase-orders-api-openapi.yml
 certification_count: 2
 certifications:
 - SOC 2
@@ -328,7 +328,7 @@ slug: agicap-trust-center
 source_filename: agicap-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: searched\nprobe: true\nurl: https://trust.agicap.com/\ncertifications:\n  - SOC 2\n  - ISO 27001\nevidence:\n  - source: https://trust.agicap.com/\n    kind: trust-center\n    keywords: [soc 2, iso 27001, trust center]\n    detail: >-\n      Agicap operates a public trust center at trust.agicap.com (Intercert-hosted)\n      advertising its SOC 2 and ISO 27001 posture and security/compliance documentation.\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://trust.agicap.com/\nurl: https://trust.agicap.com/\ncertifications:\n- SOC 2\n- ISO 27001\nevidence:\n- source: https://trust.agicap.com/\n  keywords:\n  - soc2\n  - iso 27001\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/agicap/security/agicap-trust-center.yml
 summary_line: SOC 2, ISO 27001
 tags:

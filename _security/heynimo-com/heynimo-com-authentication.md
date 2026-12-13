@@ -29,7 +29,7 @@ source_yaml: "generated: '2026-11-11'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/heynimo-com/authentication/heynimo-com-authentication.yml
 summary_line: 1 scheme
 tags:
-- website-performance
+- Website Performance
 - speed monitoring
 - performance alerts
 - site audits

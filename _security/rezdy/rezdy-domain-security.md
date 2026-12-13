@@ -48,16 +48,46 @@ api_specs:
   slug: rezdy-vouchers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/rezdy/openapi/rezdy-vouchers-api-openapi.yml
+- filename: rezdy-supplier-api-openapi.yml
+  format: yaml
+  label: Rezdy Supplier API
+  slug: rezdy-supplier-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rezdy/openapi/rezdy-supplier-api-openapi.yml
+- filename: rezdy-agent-api-openapi.yml
+  format: yaml
+  label: Rezdy Agent API
+  slug: rezdy-agent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rezdy/openapi/rezdy-agent-api-openapi.yml
+- filename: rezdy-rezdyconnect-api-openapi.yml
+  format: yaml
+  label: RezdyConnect
+  slug: rezdyconnect
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rezdy/openapi/rezdy-rezdyconnect-api-openapi.yml
+- filename: rezdy-webhooks-api-openapi.yml
+  format: yaml
+  label: Rezdy Webhooks
+  slug: rezdy-webhooks
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rezdy/openapi/rezdy-webhooks-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-04'
+    published: false
   dnssec: false
   domain: rezdy.com
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-04'
+    published: false
   dnssec: false
   domain: rezdy-staging.com
   spf: false
@@ -72,7 +102,7 @@ hosts:
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan 16 23:59:59 2027 GMT
+- cert_expires: Jun  4 01:22:11 2027 GMT
   host: api.rezdy-staging.com
   hsts: false
   https: true
@@ -90,7 +120,7 @@ slug: rezdy-domain-security
 source_filename: rezdy-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: rezdy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 16:51:01 2027 GMT\n  hsts: false\n- host: developers.rezdy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 15 23:59:59 2027 GMT\n  hsts: false\n- host: api.rezdy-staging.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 16 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: rezdy.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: rezdy-staging.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: rezdy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 16:51:01 2027 GMT\n  hsts: false\n- host: developers.rezdy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 15 23:59:59 2027 GMT\n  hsts: false\n- host: api.rezdy-staging.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jun  4 01:22:11 2027 GMT\n  hsts: false\ndomains:\n- domain: rezdy.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-04'\n    published: false\n- domain: rezdy-staging.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-04'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/rezdy/security/rezdy-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

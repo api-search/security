@@ -10,11 +10,14 @@ description: ''
 domains:
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: finnhub.io
   spf: true
 hosts:
-- cert_expires: Aug 17 18:17:14 2026 GMT
+- cert_expires: Feb 11 03:37:27 2027 GMT
   host: finnhub.io
   hsts: null
   https: true
@@ -32,7 +35,7 @@ slug: finnhub-domain-security
 source_filename: finnhub-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: finnhub.io\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Aug 17 18:17:14 2026 GMT\n  hsts: null\ndomains:\n- domain: finnhub.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: finnhub.io\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 11 03:37:27 2027 GMT\n  hsts: null\ndomains:\n- domain: finnhub.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/finnhub/security/finnhub-domain-security.yml
 summary_line: TLSv1.2
 tags:

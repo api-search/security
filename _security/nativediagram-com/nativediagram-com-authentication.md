@@ -29,7 +29,7 @@ source_yaml: "generated: '2026-11-19'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/nativediagram-com/authentication/nativediagram-com-authentication.yml
 summary_line: 1 scheme
 tags:
-- SmartArt
+- Smart Art
 - AI Assistant
 - Microsoft Office
 ---

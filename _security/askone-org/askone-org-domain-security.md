@@ -40,6 +40,6 @@ tags:
 - Moderation
 - LiveQ&A
 - Audience Engagement
-- WebinarTools
-- FreePlatform
+- Webinar Tools
+- Free Platform
 ---

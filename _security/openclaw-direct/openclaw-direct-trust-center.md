@@ -22,7 +22,7 @@ tags:
 - Artificial Intelligence
 - Platform
 - Managed Service
-- OpenClaw
+- Open Claw
 - Assistant
 trust_url: https://openclaw.direct/security
 ---

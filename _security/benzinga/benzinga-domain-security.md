@@ -257,26 +257,27 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: benzinga.com
   spf: true
 hosts:
-- cert_expires: Aug 26 14:57:21 2026 GMT
+- cert_expires: Feb 19 16:59:18 2027 GMT
   host: www.benzinga.com
-  hsts: true
-  hsts_max_age: 2592000
+  hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 18 03:49:56 2026 GMT
+- cert_expires: Jan 19 02:45:40 2027 GMT
   host: docs.benzinga.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan 26 23:59:59 2027 GMT
+- cert_expires: Feb 18 16:47:39 2027 GMT
   host: api.benzinga.com
-  hsts: true
-  hsts_max_age: 2592000
+  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -285,14 +286,14 @@ layout: security
 method: probed
 name: Benzinga Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Benzinga, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Benzinga, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Benzinga
 provider_slug: benzinga
 slug: benzinga-domain-security
 source_filename: benzinga-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.benzinga.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 26 14:57:21 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: docs.benzinga.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 03:49:56 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.benzinga.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: benzinga.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.benzinga.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 16:59:18 2027 GMT\n  hsts: null\n- host: docs.benzinga.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 02:45:40 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.benzinga.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 16:47:39 2027 GMT\n  hsts: null\ndomains:\n- domain: benzinga.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/benzinga/security/benzinga-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

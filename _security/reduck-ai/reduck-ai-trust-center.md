@@ -27,9 +27,9 @@ source_yaml_url: https://artifacts.apis.io/reduck-ai/security/reduck-ai-trust-ce
 summary_line: SOC 2, GDPR
 tags:
 - AI Agents
-- Web Automation
+- Browser Automation
 - Browser Scripts
-- No-code Automation
-- SaaS
+- No-Code Automation
+- Software-as-a-Service
 trust_url: https://trust.reduck.ai/
 ---

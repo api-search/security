@@ -8,6 +8,36 @@ api_specs:
   slug: lettance-public-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lettance-com/openapi/lettance-com-openapi.json
+- filename: lettance-com-address-check-api-openapi.yml
+  format: yaml
+  label: lettance-com Address check API
+  slug: lettance-com-address-check-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lettance-com/openapi/lettance-com-address-check-api-openapi.yml
+- filename: lettance-com-compare-and-market-api-openapi.yml
+  format: yaml
+  label: lettance-com Compare and market API
+  slug: lettance-com-compare-and-market-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lettance-com/openapi/lettance-com-compare-and-market-api-openapi.yml
+- filename: lettance-com-councils-api-openapi.yml
+  format: yaml
+  label: lettance-com Councils API
+  slug: lettance-com-councils-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lettance-com/openapi/lettance-com-councils-api-openapi.yml
+- filename: lettance-com-rental-plan-api-openapi.yml
+  format: yaml
+  label: lettance-com Rental plan API
+  slug: lettance-com-rental-plan-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lettance-com/openapi/lettance-com-rental-plan-api-openapi.yml
+- filename: lettance-com-rules-api-openapi.yml
+  format: yaml
+  label: lettance-com Rules API
+  slug: lettance-com-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lettance-com/openapi/lettance-com-rules-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication

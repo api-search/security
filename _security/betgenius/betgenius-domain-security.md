@@ -76,7 +76,7 @@ tags:
 - Risk Management
 - Live Streaming
 - In-Play Betting
-- BetBuilder
+- Bet Builder
 - Player Engagement
 - Marketing Technology
 - Gambling

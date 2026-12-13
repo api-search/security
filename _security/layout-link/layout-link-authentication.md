@@ -8,6 +8,60 @@ api_specs:
   slug: layout-link-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/layout-link/openapi/_ae-authored/layout-link-openapi-generated.yml
+- filename: layout-link-carts-api-openapi.yml
+  format: yaml
+  label: Layout Carts API
+  slug: layout-link-carts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/layout-link/openapi/layout-link-carts-api-openapi.yml
+- filename: layout-link-events-api-openapi.yml
+  format: yaml
+  label: Layout Events API
+  slug: layout-link-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/layout-link/openapi/layout-link-events-api-openapi.yml
+- filename: layout-link-images-api-openapi.yml
+  format: yaml
+  label: Layout Images API
+  slug: layout-link-images-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/layout-link/openapi/layout-link-images-api-openapi.yml
+- filename: layout-link-menus-api-openapi.yml
+  format: yaml
+  label: Layout Menus API
+  slug: layout-link-menus-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/layout-link/openapi/layout-link-menus-api-openapi.yml
+- filename: layout-link-orders-api-openapi.yml
+  format: yaml
+  label: Layout Orders API
+  slug: layout-link-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/layout-link/openapi/layout-link-orders-api-openapi.yml
+- filename: layout-link-places-api-openapi.yml
+  format: yaml
+  label: Layout Places API
+  slug: layout-link-places-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/layout-link/openapi/layout-link-places-api-openapi.yml
+- filename: layout-link-sandbox-api-openapi.yml
+  format: yaml
+  label: Layout Sandbox API
+  slug: layout-link-sandbox-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/layout-link/openapi/layout-link-sandbox-api-openapi.yml
+- filename: layout-link-usage-api-openapi.yml
+  format: yaml
+  label: Layout Usage API
+  slug: layout-link-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/layout-link/openapi/layout-link-usage-api-openapi.yml
+- filename: layout-link-users-api-openapi.yml
+  format: yaml
+  label: Layout Users API
+  slug: layout-link-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/layout-link/openapi/layout-link-users-api-openapi.yml
 auth_types: []
 description: Authentication methods for Layout API
 kind: authentication

@@ -3,12 +3,12 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: nominal-openapi-generated.yml
+- filename: nominal-openapi.yml
   format: yaml
-  label: Nominal API
-  slug: nominal-api
+  label: Nominal Core API
+  slug: nominal-core-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/nominal/openapi/_ae-authored/nominal-openapi-generated.yml
+  url: https://artifacts.apis.io/nominal/openapi/nominal-openapi.yml
 auth_types:
 - http
 description: ''

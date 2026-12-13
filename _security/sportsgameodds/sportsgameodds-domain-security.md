@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: sportsgameodds-account-api-openapi.yml
-  format: yaml
-  label: SportsGameOdds Account API
-  slug: sportsgameodds-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/sportsgameodds/openapi/sportsgameodds-account-api-openapi.yml
 - filename: sportsgameodds-events-api-openapi.yml
   format: yaml
   label: SportsGameOdds Events API
@@ -48,21 +42,30 @@ api_specs:
   slug: sportsgameodds-teams-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sportsgameodds/openapi/sportsgameodds-teams-api-openapi.yml
+- filename: sportsgameodds-account-api-openapi.yml
+  format: yaml
+  label: SportsGameOdds Account API
+  slug: sportsgameodds-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sportsgameodds/openapi/sportsgameodds-account-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: sportsgameodds.com
   spf: true
 hosts:
-- cert_expires: Aug 16 12:50:06 2026 GMT
+- cert_expires: Feb  9 18:00:25 2027 GMT
   host: sportsgameodds.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 16 12:50:06 2026 GMT
+- cert_expires: Feb  9 18:00:25 2027 GMT
   host: api.sportsgameodds.com
   hsts: true
   hsts_max_age: 31536000
@@ -81,7 +84,7 @@ slug: sportsgameodds-domain-security
 source_filename: sportsgameodds-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: sportsgameodds.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 16 12:50:06 2026 GMT\n  hsts: false\n- host: api.sportsgameodds.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 16 12:50:06 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: sportsgameodds.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: sportsgameodds.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 18:00:25 2027 GMT\n  hsts: false\n- host: api.sportsgameodds.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 18:00:25 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: sportsgameodds.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/sportsgameodds/security/sportsgameodds-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

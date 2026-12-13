@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/bodylabs/security/bodylabs-domain-sec
 summary_line: TLSv1.3 · DMARC
 tags:
 - Health Tech
-- BiometricData
+- Biometric Data
 - Wellness
 - Analytics
 ---

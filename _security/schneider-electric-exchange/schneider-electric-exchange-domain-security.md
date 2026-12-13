@@ -44,7 +44,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Building Automation
 - Commerce APIs
-- EcoStruxure
+- Eco Struxure
 - Energy Management
 - Industrial IoT
 - Schneider Electric

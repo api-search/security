@@ -1,0 +1,47 @@
+---
+description: ''
+domains:
+- caa: []
+  dmarc: true
+  dmarc_policy: none
+  dns_aid:
+    agents: []
+    checked: '2026-11-21'
+    index:
+    - alpn:
+      - mcp
+      - h2
+      - h3
+      target: promptfax.app
+    published: true
+  dnssec: true
+  domain: promptfax.app
+  spf: true
+hosts:
+- cert_expires: Feb  2 08:09:50 2027 GMT
+  host: promptfax.app
+  hsts: false
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 1
+kind: domain-security
+layout: security
+method: probed
+name: PromptFax Domain Security
+name_suffix: Domain Security
+overview: 'Domain security posture for PromptFax, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
+provider_name: PromptFax
+provider_slug: promptfax-app
+slug: promptfax-app-domain-security
+source_filename: promptfax-app-domain-security.yml
+source_heading: Domain Security
+source_url: ''
+source_yaml: "generated: '2026-11-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: promptfax.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 08:09:50 2027 GMT\n  hsts: false\ndomains:\n- domain: promptfax.app\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-11-21'\n    published: true\n    index:\n    - target: promptfax.app\n      alpn:\n      - mcp\n      - h2\n      - h3\n    agents: []\n"
+source_yaml_url: https://artifacts.apis.io/promptfax-app/security/promptfax-app-domain-security.yml
+summary_line: TLSv1.3 · DNSSEC · DMARC
+tags:
+- Fax
+- Online Service
+- Payments
+- Artificial Intelligence
+---

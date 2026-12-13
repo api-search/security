@@ -63,7 +63,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Artificial Intelligence
 - Personal Agent
-- iPhone
+- I Phone
 - No-Code
 - Creative Tools
 ---

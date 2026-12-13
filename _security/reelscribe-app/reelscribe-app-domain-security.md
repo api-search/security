@@ -35,7 +35,7 @@ source_yaml_url: https://artifacts.apis.io/reelscribe-app/security/reelscribe-ap
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - Video Transcription
 - Content Creation
 - Marketing

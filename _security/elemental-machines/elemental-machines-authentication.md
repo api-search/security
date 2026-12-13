@@ -116,14 +116,14 @@ source_yaml: "generated: '2026-08-12'\nmethod: derived\nsource: openapi/elementa
 source_yaml_url: https://artifacts.apis.io/elemental-machines/authentication/elemental-machines-authentication.yml
 summary_line: apiKey/oauth2 · 2 schemes
 tags:
-- lab-operations
-- laboratory-monitoring
+- Lab Operations
+- Laboratory Monitoring
 - IoT
 - Sensors
 - Life Sciences
 - Cold Chain
 - Environmental Monitoring
-- equipment-utilization
+- Equipment Utilization
 - Asset Management
 - Alerting
 - Compliance

@@ -40,5 +40,5 @@ tags:
 - Payments
 - Fintech
 - E-Commerce
-- PaymentsGateway
+- Payments Gateway
 ---

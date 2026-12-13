@@ -50,6 +50,6 @@ tags:
 - DevSecOps
 - Application Security
 - Credential Scanning
-- TruffleHog
+- Truffle Hog
 - Open Source
 ---

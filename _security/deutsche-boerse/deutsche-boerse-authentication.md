@@ -39,12 +39,6 @@ api_specs:
   slug: a7-algo-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deutsche-boerse/openapi/deutsche-boerse-algo-management-api-api-openapi.yml
-- filename: deutsche-boerse-dataset-api-api-openapi.yml
-  format: yaml
-  label: A7 Analytics Platform - Dataset API
-  slug: a7-dataset-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/deutsche-boerse/openapi/deutsche-boerse-dataset-api-api-openapi.yml
 - filename: deutsche-boerse-latency-historgram-api-openapi.yml
   format: yaml
   label: A7 Analytics Platform - Market Data Insights API
@@ -75,6 +69,12 @@ api_specs:
   slug: cloud-stream-market-data-api
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/deutsche-boerse/asyncapi/deutsche-boerse-cloud-stream-asyncapi.yml
+- filename: deutsche-boerse-dataset-api-api-openapi.yml
+  format: yaml
+  label: Deutsche Börse Dataset API
+  slug: deutsche-boerse-dataset-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deutsche-boerse/openapi/deutsche-boerse-dataset-api-api-openapi.yml
 auth_types:
 - http
 - apiKey

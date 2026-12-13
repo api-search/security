@@ -18,6 +18,54 @@ api_specs:
   slug: replit-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/replit/openapi/replit-users-api-openapi.yml
+- filename: replit-approval-requests-api-openapi.yml
+  format: yaml
+  label: Replit Approval requests API
+  slug: replit-approval-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replit/openapi/replit-approval-requests-api-openapi.yml
+- filename: replit-budgets-api-openapi.yml
+  format: yaml
+  label: Replit Budgets API
+  slug: replit-budgets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replit/openapi/replit-budgets-api-openapi.yml
+- filename: replit-compliance-api-openapi.yml
+  format: yaml
+  label: Replit Compliance API
+  slug: replit-compliance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replit/openapi/replit-compliance-api-openapi.yml
+- filename: replit-groups-api-openapi.yml
+  format: yaml
+  label: Replit Groups API
+  slug: replit-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replit/openapi/replit-groups-api-openapi.yml
+- filename: replit-members-api-openapi.yml
+  format: yaml
+  label: Replit Members API
+  slug: replit-members-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replit/openapi/replit-members-api-openapi.yml
+- filename: replit-projects-api-openapi.yml
+  format: yaml
+  label: Replit Projects API
+  slug: replit-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replit/openapi/replit-projects-api-openapi.yml
+- filename: replit-usage-api-openapi.yml
+  format: yaml
+  label: Replit Usage API
+  slug: replit-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replit/openapi/replit-usage-api-openapi.yml
+- filename: replit-workspaces-api-openapi.yml
+  format: yaml
+  label: Replit Workspaces API
+  slug: replit-workspaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/replit/openapi/replit-workspaces-api-openapi.yml
 certification_count: 1
 certifications:
 - SOC 2

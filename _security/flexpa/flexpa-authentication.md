@@ -2,6 +2,12 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
+- filename: flexpa-openapi.yml
+  format: yaml
+  label: Flexpa API
+  slug: flexpa-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/flexpa/openapi/flexpa-openapi.yml
 - filename: flexpa-access-tokens-api-openapi.yml
   format: yaml
   label: Flexpa Access Tokens API
@@ -22,7 +28,7 @@ api_specs:
   url: https://artifacts.apis.io/flexpa/openapi/flexpa-fhir-api-openapi.yml
 - filename: flexpa-link-api-openapi.yml
   format: yaml
-  label: Flexpa Link API
+  label: Flexpa Consent Authorization API
   slug: flexpa-link-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/flexpa/openapi/flexpa-link-api-openapi.yml

@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/aidoos-com/security/aidoos-com-domain
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- VirtualDelivery
+- Virtual Delivery
 - Outsourcing
 - Enterprise
 - Platform

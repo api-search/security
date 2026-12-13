@@ -33,6 +33,60 @@ api_specs:
   slug: argil-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/argil/openapi/argil-webhooks-api-openapi.yml
+- filename: argil-account-api-openapi.yml
+  format: yaml
+  label: Argil Account API
+  slug: argil-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argil/openapi/argil-account-api-openapi.yml
+- filename: argil-apps-api-openapi.yml
+  format: yaml
+  label: Argil Apps API
+  slug: argil-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argil/openapi/argil-apps-api-openapi.yml
+- filename: argil-conversations-api-openapi.yml
+  format: yaml
+  label: Argil Conversations API
+  slug: argil-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argil/openapi/argil-conversations-api-openapi.yml
+- filename: argil-elements-api-openapi.yml
+  format: yaml
+  label: Argil Elements API
+  slug: argil-elements-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argil/openapi/argil-elements-api-openapi.yml
+- filename: argil-generations-api-openapi.yml
+  format: yaml
+  label: Argil Generations API
+  slug: argil-generations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argil/openapi/argil-generations-api-openapi.yml
+- filename: argil-models-api-openapi.yml
+  format: yaml
+  label: Argil Models API
+  slug: argil-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argil/openapi/argil-models-api-openapi.yml
+- filename: argil-responses-api-openapi.yml
+  format: yaml
+  label: Argil Responses API
+  slug: argil-responses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argil/openapi/argil-responses-api-openapi.yml
+- filename: argil-webhook-endpoints-api-openapi.yml
+  format: yaml
+  label: Argil Webhook endpoints API
+  slug: argil-webhook-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argil/openapi/argil-webhook-endpoints-api-openapi.yml
+- filename: argil-webhook-events-api-openapi.yml
+  format: yaml
+  label: Argil Webhook events API
+  slug: argil-webhook-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argil/openapi/argil-webhook-events-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

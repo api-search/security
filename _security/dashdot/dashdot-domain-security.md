@@ -33,6 +33,6 @@ tags:
 - Open Source
 - Dashboards
 - Servers
-- SingleNode
+- Single Node
 - Docker
 ---

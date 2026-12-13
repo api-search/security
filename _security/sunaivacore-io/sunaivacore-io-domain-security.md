@@ -33,7 +33,7 @@ source_yaml_url: https://artifacts.apis.io/sunaivacore-io/security/sunaivacore-i
 summary_line: TLSv1.3
 tags:
 - AI Validation
-- MCP-native
+- MCP-Native
 - Compliance
 - Audit
 ---

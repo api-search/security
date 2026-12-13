@@ -34,5 +34,5 @@ tags:
 - Artificial Intelligence
 - Research
 - Open Source
-- DataHarvesting
+- Data Harvesting
 ---

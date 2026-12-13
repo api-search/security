@@ -30,7 +30,7 @@ source_yaml: "generated: '2026-11-16'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/bayt/security/bayt-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- JobSite
+- Job Site
 - Middle East
 - North-Africa
 - Careers

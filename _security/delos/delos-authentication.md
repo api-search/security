@@ -105,16 +105,16 @@ source_yaml: "generated: '2026-08-12'\nmethod: searched\nsource: openapi/delos-w
 source_yaml_url: https://artifacts.apis.io/delos/authentication/delos-authentication.yml
 summary_line: apiKey/openIdConnect · 1 scheme
 tags:
-- wellness-real-estate
+- Wellness Real Estate
 - Indoor Air Quality
-- indoor-environmental-quality
+- Indoor Environmental Quality
 - IoT
 - Smart Buildings
 - Building Automation
 - Air Purification
 - Environmental Sensors
 - Commercial Real Estate
-- healthy-buildings
+- Healthy Buildings
 - Hospitality
 - ESG
 ---

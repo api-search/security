@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: admt-getingeniousai-com-openapi.yml
+  format: yaml
+  label: ADMT API
+  slug: admt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/admt-getingeniousai-com/openapi/admt-getingeniousai-com-openapi.yml
 auth_types:
 - apiKey
 description: ''

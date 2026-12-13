@@ -33,5 +33,5 @@ tags:
 - Company
 - 3D Printing
 - Construction Technology
-- SpaceIndustry
+- Space Industry
 ---

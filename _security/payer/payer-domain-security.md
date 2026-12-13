@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: payer-openapi-generated.yml
-  format: yaml
-  label: Payer API
-  slug: payer-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/payer/openapi/_ae-authored/payer-openapi-generated.yml
 - filename: payer-all-api-openapi.yml
   format: yaml
   label: Payer All API

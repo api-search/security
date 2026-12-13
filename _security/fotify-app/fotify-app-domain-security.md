@@ -33,6 +33,6 @@ tags:
 - Company
 - Photo Sharing
 - Event Management
-- DigitalInvitations
+- Digital Invitations
 - Artificial Intelligence
 ---

@@ -34,6 +34,6 @@ tags:
 - Education
 - Children
 - Learning
-- DigitalApps
+- Digital Apps
 - Toys
 ---

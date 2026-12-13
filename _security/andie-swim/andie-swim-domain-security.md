@@ -34,6 +34,6 @@ tags:
 - Swimwear
 - Fashion
 - E-Commerce
-- InclusiveSizing
+- Inclusive Sizing
 - Lifestyle
 ---

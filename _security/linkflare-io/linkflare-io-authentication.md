@@ -40,7 +40,7 @@ source_yaml: "generated: '2026-11-17'\nmethod: derived\nsource: openapi/linkflar
 source_yaml_url: https://artifacts.apis.io/linkflare-io/authentication/linkflare-io-authentication.yml
 summary_line: apiKey/http · 2 schemes
 tags:
-- Bookmark manager
+- Bookmark Manager
 - Knowledge Base
 - Wishlist
 - Reading

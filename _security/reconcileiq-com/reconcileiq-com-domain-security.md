@@ -41,5 +41,5 @@ tags:
 - Bookkeeping Automation
 - Invoicing
 - Payroll
-- Multi-currency
+- Multi-Currency
 ---

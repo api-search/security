@@ -40,8 +40,8 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/sunbird-ai/security/sunbird-ai-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- AI
-- Non-profit
+- Artificial Intelligence
+- Non-Profit
 - Social Impact
 - Uganda
 - Machine Learning

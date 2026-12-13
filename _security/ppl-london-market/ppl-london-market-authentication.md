@@ -14,18 +14,6 @@ api_specs:
   slug: ppl-london-market-document-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-document-api-openapi.yml
-- filename: ppl-london-market-health-api-openapi.yml
-  format: yaml
-  label: PPL Health API
-  slug: ppl-london-market-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-health-api-openapi.yml
-- filename: ppl-london-market-negotiation-api-openapi.yml
-  format: yaml
-  label: PPL Negotiation API
-  slug: ppl-london-market-negotiation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-negotiation-api-openapi.yml
 - filename: ppl-london-market-notification-api-openapi.yml
   format: yaml
   label: PPL Notification API
@@ -74,9 +62,21 @@ api_specs:
   slug: ppl-london-market-transaction-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-transaction-api-openapi.yml
+- filename: ppl-london-market-health-api-openapi.yml
+  format: yaml
+  label: Placing Platform Limited Health API
+  slug: ppl-london-market-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-health-api-openapi.yml
+- filename: ppl-london-market-negotiation-api-openapi.yml
+  format: yaml
+  label: Placing Platform Limited Negotiation API
+  slug: ppl-london-market-negotiation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-negotiation-api-openapi.yml
 - filename: ppl-london-market-version-api-openapi.yml
   format: yaml
-  label: PPL Version API
+  label: Placing Platform Limited Version API
   slug: ppl-london-market-version-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ppl-london-market/openapi/ppl-london-market-version-api-openapi.yml
@@ -88,14 +88,14 @@ kind: authentication
 layout: security
 mechanism_count: 3
 method: searched
-name: PPL Authentication
+name: Placing Platform Limited Authentication
 name_suffix: Authentication
 oauth_flows:
 - authorizationCode
 - clientCredentials
 - on-behalf-of
-overview: PPL secures its APIs with oauth2 and mutualTLS across 3 declared security schemes, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode, clientCredentials, and on-behalf-of flow(s).
-provider_name: PPL
+overview: Placing Platform Limited secures its APIs with oauth2 and mutualTLS across 3 declared security schemes, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode, clientCredentials, and on-behalf-of flow(s).
+provider_name: Placing Platform Limited
 provider_slug: ppl-london-market
 scheme_count: 3
 schemes:

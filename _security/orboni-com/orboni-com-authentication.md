@@ -92,7 +92,7 @@ summary_line: apiKey/http · 3 schemes
 tags:
 - Checkout
 - Crypto Payments
-- Non-Custodial
+- Non-custodial
 - Online Payments
 - Payment Gateway
 - Webhook

@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Travel
 - Germany
-- LastMinute
+- Last Minute
 - Packages
 - Car Rental
 ---

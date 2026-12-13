@@ -12,22 +12,43 @@ api_specs:
   slug: themeparks-wiki-entities-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/themeparks-wiki/openapi/themeparks-wiki-entities-api-openapi.yml
+- filename: themeparks-wiki-entity-api-openapi.yml
+  format: yaml
+  label: ThemeParks.wiki Entity API
+  slug: themeparks-wiki-entity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/themeparks-wiki/openapi/themeparks-wiki-entity-api-openapi.yml
+- filename: themeparks-wiki-me-api-openapi.yml
+  format: yaml
+  label: ThemeParks.wiki Me API
+  slug: themeparks-wiki-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/themeparks-wiki/openapi/themeparks-wiki-me-api-openapi.yml
+- filename: themeparks-wiki-search-api-openapi.yml
+  format: yaml
+  label: ThemeParks.wiki Search API
+  slug: themeparks-wiki-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/themeparks-wiki/openapi/themeparks-wiki-search-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: themeparks.wiki
   spf: true
 hosts:
-- cert_expires: Sep 14 18:48:04 2026 GMT
+- cert_expires: Feb  8 23:45:11 2027 GMT
   host: themeparks.wiki
   hsts: true
   hsts_max_age: 2592000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  5 00:14:15 2026 GMT
+- cert_expires: Mar  1 05:45:55 2027 GMT
   host: api.themeparks.wiki
   hsts: true
   hsts_max_age: 2592000
@@ -46,7 +67,7 @@ slug: themeparks-wiki-domain-security
 source_filename: themeparks-wiki-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: themeparks.wiki\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 18:48:04 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: api.themeparks.wiki\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  5 00:14:15 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: themeparks.wiki\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: themeparks.wiki\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 23:45:11 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: api.themeparks.wiki\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 05:45:55 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: themeparks.wiki\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/themeparks-wiki/security/themeparks-wiki-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

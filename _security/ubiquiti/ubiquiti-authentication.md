@@ -73,5 +73,5 @@ tags:
 - WISP
 - UniFi
 - UISP
-- AmpliFi
+- Ampli FI
 ---

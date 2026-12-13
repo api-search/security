@@ -14,11 +14,11 @@ kind: authentication
 layout: security
 mechanism_count: 0
 method: none
-name: registrum-co-uk Authentication
+name: Registrum Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: registrum-co-uk declares 0 security scheme(s) across its OpenAPI definitions.
-provider_name: registrum-co-uk
+overview: Registrum declares 0 security scheme(s) across its OpenAPI definitions.
+provider_name: Registrum
 provider_slug: registrum-co-uk
 scheme_count: 0
 schemes: []

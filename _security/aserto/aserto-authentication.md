@@ -3,12 +3,6 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: aserto-decision-logs-api-openapi.yml
-  format: yaml
-  label: Aserto Decision Logs API
-  slug: aserto-decision-logs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/aserto/openapi/aserto-decision-logs-api-openapi.yml
 - filename: aserto-authorizer-api-openapi.yml
   format: yaml
   label: Aserto Authorizer API

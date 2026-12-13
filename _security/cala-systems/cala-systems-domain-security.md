@@ -32,8 +32,8 @@ source_yaml_url: https://artifacts.apis.io/cala-systems/security/cala-systems-do
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- HeatPump
-- WaterHeater
+- Heat Pump
+- Water Heater
 - Energy Efficiency
 - USA
 ---

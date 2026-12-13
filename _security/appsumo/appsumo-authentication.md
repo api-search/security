@@ -47,4 +47,6 @@ tags:
 - Marketplace
 - Software-as-a-Service
 - Software Deals
+- E-Commerce
+- SaaS Marketplace
 ---

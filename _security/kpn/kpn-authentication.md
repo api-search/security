@@ -45,12 +45,6 @@ api_specs:
   slug: kpn-application-keys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-application-keys-api-openapi.yml
-- filename: kpn-applications-api-openapi.yml
-  format: yaml
-  label: KPN Applications API
-  slug: kpn-applications-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kpn/openapi/kpn-applications-api-openapi.yml
 - filename: kpn-attachment-api-openapi.yml
   format: yaml
   label: KPN Attachment API
@@ -135,12 +129,6 @@ api_specs:
   slug: kpn-dataconsumerdemo-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-dataconsumerdemo-api-openapi.yml
-- filename: kpn-default-api-openapi.yml
-  format: yaml
-  label: KPN Default API
-  slug: kpn-default-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kpn/openapi/kpn-default-api-openapi.yml
 - filename: kpn-device-api-openapi.yml
   format: yaml
   label: KPN Device API
@@ -225,12 +213,6 @@ api_specs:
   slug: kpn-meetings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-meetings-api-openapi.yml
-- filename: kpn-messages-api-openapi.yml
-  format: yaml
-  label: KPN Messages API
-  slug: kpn-messages-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kpn/openapi/kpn-messages-api-openapi.yml
 - filename: kpn-networks-api-openapi.yml
   format: yaml
   label: KPN Networks API
@@ -513,12 +495,6 @@ api_specs:
   slug: kpn-ticket-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-ticket-api-openapi.yml
-- filename: kpn-token-api-openapi.yml
-  format: yaml
-  label: KPN Token API
-  slug: kpn-token-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kpn/openapi/kpn-token-api-openapi.yml
 - filename: kpn-upload-audio-api-openapi.yml
   format: yaml
   label: KPN Upload audio API
@@ -531,12 +507,6 @@ api_specs:
   slug: kpn-user-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-user-management-api-openapi.yml
-- filename: kpn-users-api-openapi.yml
-  format: yaml
-  label: KPN Users API
-  slug: kpn-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kpn/openapi/kpn-users-api-openapi.yml
 - filename: kpn-verify-api-openapi.yml
   format: yaml
   label: KPN Verify API
@@ -585,6 +555,18 @@ api_specs:
   slug: kpn-your-active-webhook-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-your-active-webhook-api-openapi.yml
+- filename: kpn-applications-api-openapi.yml
+  format: yaml
+  label: KPN Applications API
+  slug: kpn-applications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kpn/openapi/kpn-applications-api-openapi.yml
+- filename: kpn-default-api-openapi.yml
+  format: yaml
+  label: KPN Default API
+  slug: kpn-default-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kpn/openapi/kpn-default-api-openapi.yml
 - filename: kpn-endpoint-group-api-openapi.yml
   format: yaml
   label: KPN Endpoint Group API
@@ -597,6 +579,24 @@ api_specs:
   slug: kpn-graph-ql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-graph-ql-api-openapi.yml
+- filename: kpn-messages-api-openapi.yml
+  format: yaml
+  label: KPN Messages API
+  slug: kpn-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kpn/openapi/kpn-messages-api-openapi.yml
+- filename: kpn-token-api-openapi.yml
+  format: yaml
+  label: KPN Token API
+  slug: kpn-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kpn/openapi/kpn-token-api-openapi.yml
+- filename: kpn-users-api-openapi.yml
+  format: yaml
+  label: KPN Users API
+  slug: kpn-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kpn/openapi/kpn-users-api-openapi.yml
 auth_types:
 - apiKey
 - http
@@ -671,11 +671,11 @@ slug: kpn-authentication
 source_filename: kpn-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: searched\nsource: openapi/apidaze-voice-openapi.yml, openapi/kpn-disturbance-check-openapi.yml, openapi/kpn-fiam-eneco-data-products-openapi.yml,\n  openapi/kpn-fiam-openapi.yml, openapi/kpn-high-level-design-ftth-openapi.yml, openapi/kpn-internet-speed-check-openapi.yml,\n  openapi/kpn-ise-openapi.yml, openapi/kpn-lora-device-management-openapi.yml, openapi/kpn-match-openapi.yml, openapi/kpn-mobile-services-management-openapi.yml,\n  openapi/kpn-number-verify-openapi.yml, openapi/kpn-sd-lan-sd-wan-network-view-openapi.yml ...\ndocs:\n- https://developer.kpn.com/page/getting-started\n- https://developer.kpn.com/documentation/kpn-sms-api-documentation\n- https://developer.kpn.com/documentation-response-headers\nstandard: KPN Store API Authentication Standard - OAuth 2.0 client credentials\ncredentials: Client ID + Client Secret issued per project in the KPN Developer portal dashboard (https://developer.kpn.com/dashboard/register);\n  the same\
-  \ credentials work in test mode and, after upgrade via KRN or iDIN, in production.\ntoken_endpoints:\n- url: https://api-prd.kpn.com/oauth/client_credential/accesstoken?grant_type=client_credentials\n  scope: default gateway token endpoint used by the whole KPN API Store\n- url: https://api-prd.kpn.com/oauth/grip/msm/accesstoken?grant_type=client_credentials\n  scope: Mobile Services Management API\n- url: https://api-prd.kpn.com/fiam/api/v1/oauth/token\n  scope: FIAM (operationId access_token) - federated identity and access management\n- url: https://auth.grip-on-it.com/v2/{tenant.id}/oidc/idp/token\n  scope: KPN GRIP identity and access management (tenant-scoped; client_id + client_secret + audience id)\nrequest_header: 'Authorization: Bearer <access_token>'\nscopes:\n  declared: 0\n  note: No OAuth scopes are declared anywhere in the 34 published definitions; authorisation is entitlement-based\n    (which products are added to your project). See scopes/kpn-scopes.yml.\nsummary:\n \
-  \ types:\n  - apiKey\n  - http\n  - oauth2\n  api_key_in:\n  - header\n  oauth2_flows:\n  - clientCredentials\nschemes:\n- name: OAuth2\n  type: oauth2\n  flows:\n  - flow: clientCredentials\n    tokenUrl: https://api-prd.kpn.com/oauth/client_credential/accesstoken?grant_type=client_credentials\n    scopes: 0\n  sources:\n  - openapi/apidaze-voice-openapi.yml\n  - openapi/kpn-disturbance-check-openapi.yml\n  - openapi/kpn-high-level-design-ftth-openapi.yml\n  - openapi/kpn-internet-speed-check-openapi.yml\n  - openapi/kpn-ise-openapi.yml\n  - openapi/kpn-lora-device-management-openapi.yml\n  - openapi/kpn-mobile-services-management-openapi.yml\n  - openapi/kpn-sd-lan-sd-wan-network-view-openapi.yml\n  - openapi/kpn-servicenow-connect-openapi.yml\n  - openapi/kpn-sim-swap-openapi.yml\n  - openapi/kpn-sms-openapi.yml\n  - openapi/kpn-tv-guide-openapi.yml\n  - openapi/kpn-webhook-privacy-config-manager-openapi.yml\n  - openapi/kpn-webhook-signing-keys-openapi.yml\n  - openapi/kpn-wholesale-broadband-access-fpi-cip-openapi.yml\n\
-  \  - openapi/parley-secure-messenger-openapi.yml\n  - openapi/pollyhelp-knowledge-management-openapi.yml\n  - openapi/registered-email-openapi.yml\n  - openapi/tracebuzz-social-media-webcare-openapi.yml\n  - openapi/vonage-messages-openapi.yml\n  - openapi/vonage-number-insight-openapi.yml\n  - openapi/vonage-phone-numbers-openapi.yml\n  - openapi/vonage-sms-openapi.yml\n  - openapi/vonage-verify-openapi.yml\n  - openapi/vonage-voice-openapi.yml\n  - openapi/weseedo-direct-openapi.yml\n  - openapi/weseedo-personal-openapi.yml\n  - openapi/xdroid-speech-to-text-openapi.yml\n- name: apikey\n  type: apiKey\n  in: header\n  parameter: apikey\n  description: Apigee API key\n  sources:\n  - openapi/kpn-fiam-eneco-data-products-openapi.yml\n- name: bearer_auth\n  type: http\n  scheme: bearer\n  bearerFormat: JWT\n  description: JWT Bearer token obtained from /oauth/token endpoint\n  sources:\n  - openapi/kpn-fiam-openapi.yml\n  - openapi/kpn-match-openapi.yml\n  - openapi/kpn-number-verify-openapi.yml\n\
-  \  - openapi/vonage-messages-openapi.yml\nnotes:\n- Number Verify and Match additionally expose their own POST /token operation layered on top of the gateway token.\n- 'The FIAM Eneco Data Products API is the one estate exception: it authenticates with an Apigee apikey request\n  header instead of OAuth.'\n- Tokens expire; the webhook configuration APIs explicitly instruct clients to refresh before expiry. KPN does not\n  publish the token lifetime.\n- 'KPN GRIP is the one product with a full identity stack of its own: it issues tokens from its own tenant-scoped\n  authorization server at auth.grip-on-it.com and speaks SAML 2.0, OpenID Connect and OAuth 2 to relying parties.\n  Anonymous /.well-known/openid-configuration is not served - discovery is tenant-scoped.'\n"
+source_yaml: "generated: '2026-07-25'\nmethod: searched\nsource: openapi/apidaze-voice-openapi.yml, openapi/kpn-disturbance-check-openapi.yml, openapi/kpn-fiam-eneco-data-products-openapi.yml,\n  openapi/kpn-fiam-openapi.yml, openapi/kpn-high-level-design-ftth-openapi.yml, openapi/kpn-internet-speed-check-openapi.yml,\n  openapi/kpn-ise-openapi.yml, openapi/kpn-lora-device-management-openapi.yml, openapi/kpn-match-openapi.yml, openapi/kpn-mobile-services-management-openapi.yml,\n  openapi/kpn-number-verify-openapi.yml, openapi/kpn-sd-lan-sd-wan-network-view-openapi.yml ...\ndocs: \"https://developer.kpn.com/page/getting-started\"\nstandard: KPN Store API Authentication Standard - OAuth 2.0 client credentials\ncredentials: Client ID + Client Secret issued per project in the KPN Developer portal dashboard (https://developer.kpn.com/dashboard/register);\n  the same credentials work in test mode and, after upgrade via KRN or iDIN, in production.\ntoken_endpoints:\n- url: https://api-prd.kpn.com/oauth/client_credential/accesstoken?grant_type=client_credentials\n\
+  \  scope: default gateway token endpoint used by the whole KPN API Store\n- url: https://api-prd.kpn.com/oauth/grip/msm/accesstoken?grant_type=client_credentials\n  scope: Mobile Services Management API\n- url: https://api-prd.kpn.com/fiam/api/v1/oauth/token\n  scope: FIAM (operationId access_token) - federated identity and access management\n- url: https://auth.grip-on-it.com/v2/{tenant.id}/oidc/idp/token\n  scope: KPN GRIP identity and access management (tenant-scoped; client_id + client_secret + audience id)\nrequest_header: 'Authorization: Bearer <access_token>'\nscopes:\n  declared: 0\n  note: No OAuth scopes are declared anywhere in the 34 published definitions; authorisation is entitlement-based\n    (which products are added to your project). See scopes/kpn-scopes.yml.\nsummary:\n  types:\n  - apiKey\n  - http\n  - oauth2\n  api_key_in:\n  - header\n  oauth2_flows:\n  - clientCredentials\nschemes:\n- name: OAuth2\n  type: oauth2\n  flows:\n  - flow: clientCredentials\n    tokenUrl:\
+  \ https://api-prd.kpn.com/oauth/client_credential/accesstoken?grant_type=client_credentials\n    scopes: 0\n  sources:\n  - openapi/apidaze-voice-openapi.yml\n  - openapi/kpn-disturbance-check-openapi.yml\n  - openapi/kpn-high-level-design-ftth-openapi.yml\n  - openapi/kpn-internet-speed-check-openapi.yml\n  - openapi/kpn-ise-openapi.yml\n  - openapi/kpn-lora-device-management-openapi.yml\n  - openapi/kpn-mobile-services-management-openapi.yml\n  - openapi/kpn-sd-lan-sd-wan-network-view-openapi.yml\n  - openapi/kpn-servicenow-connect-openapi.yml\n  - openapi/kpn-sim-swap-openapi.yml\n  - openapi/kpn-sms-openapi.yml\n  - openapi/kpn-tv-guide-openapi.yml\n  - openapi/kpn-webhook-privacy-config-manager-openapi.yml\n  - openapi/kpn-webhook-signing-keys-openapi.yml\n  - openapi/kpn-wholesale-broadband-access-fpi-cip-openapi.yml\n  - openapi/parley-secure-messenger-openapi.yml\n  - openapi/pollyhelp-knowledge-management-openapi.yml\n  - openapi/registered-email-openapi.yml\n  - openapi/tracebuzz-social-media-webcare-openapi.yml\n\
+  \  - openapi/vonage-messages-openapi.yml\n  - openapi/vonage-number-insight-openapi.yml\n  - openapi/vonage-phone-numbers-openapi.yml\n  - openapi/vonage-sms-openapi.yml\n  - openapi/vonage-verify-openapi.yml\n  - openapi/vonage-voice-openapi.yml\n  - openapi/weseedo-direct-openapi.yml\n  - openapi/weseedo-personal-openapi.yml\n  - openapi/xdroid-speech-to-text-openapi.yml\n- name: apikey\n  type: apiKey\n  in: header\n  parameter: apikey\n  description: Apigee API key\n  sources:\n  - openapi/kpn-fiam-eneco-data-products-openapi.yml\n- name: bearer_auth\n  type: http\n  scheme: bearer\n  bearerFormat: JWT\n  description: JWT Bearer token obtained from /oauth/token endpoint\n  sources:\n  - openapi/kpn-fiam-openapi.yml\n  - openapi/kpn-match-openapi.yml\n  - openapi/kpn-number-verify-openapi.yml\n  - openapi/vonage-messages-openapi.yml\nnotes:\n- Number Verify and Match additionally expose their own POST /token operation layered on top of the gateway token.\n- 'The FIAM Eneco Data Products\
+  \ API is the one estate exception: it authenticates with an Apigee apikey request\n  header instead of OAuth.'\n- Tokens expire; the webhook configuration APIs explicitly instruct clients to refresh before expiry. KPN does not\n  publish the token lifetime.\n- 'KPN GRIP is the one product with a full identity stack of its own: it issues tokens from its own tenant-scoped\n  authorization server at auth.grip-on-it.com and speaks SAML 2.0, OpenID Connect and OAuth 2 to relying parties.\n  Anonymous /.well-known/openid-configuration is not served - discovery is tenant-scoped.'\n"
 source_yaml_url: https://artifacts.apis.io/kpn/authentication/kpn-authentication.yml
 summary_line: apiKey/http/oauth2 · 3 schemes
 tags:

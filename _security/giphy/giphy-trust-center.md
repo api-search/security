@@ -66,25 +66,24 @@ api_specs:
   slug: giphy-utilities-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/giphy/openapi/giphy-utilities-api-openapi.yml
-certification_count: 2
+certification_count: 1
 certifications:
-- HIPAA
 - GDPR
 description: ''
 kind: trust-center
 layout: security
 name: Giphy Trust Center
 name_suffix: Trust Center
-overview: Giphy maintains a public trust center documenting HIPAA and GDPR compliance.
+overview: Giphy maintains a public trust center documenting GDPR compliance.
 provider_name: Giphy
 provider_slug: giphy
 slug: giphy-trust-center
 source_filename: giphy-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://giphy.com/explore/compliance\nurl: https://giphy.com/explore/compliance\ncertifications:\n- HIPAA\n- GDPR\nevidence:\n- source: https://giphy.com/explore/compliance\n  keywords:\n  - hipaa\n  - gdpr\n"
+source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://giphy.com/explore/compliance\nurl: https://giphy.com/explore/compliance\ncertifications:\n- GDPR\nevidence:\n- source: https://giphy.com/explore/compliance\n  keywords:\n  - hipaa\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/giphy/security/giphy-trust-center.yml
-summary_line: HIPAA, GDPR
+summary_line: GDPR
 tags:
 - Photography
 - Media

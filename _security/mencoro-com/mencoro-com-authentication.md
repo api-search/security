@@ -111,7 +111,7 @@ tags:
 - Company
 - Artificial Intelligence
 - Brand Monitoring
-- SearchVisibility
+- Search Visibility
 - SEO
 - Analytics
 ---

@@ -35,5 +35,5 @@ tags:
 - Legal Tech
 - Artificial Intelligence
 - Iran
-- LegalAid
+- Legal Aid
 ---

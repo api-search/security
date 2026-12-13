@@ -36,7 +36,7 @@ tags:
 - Unified Communications
 - Collaboration
 - Telepresence
-- RealPresence
+- Real Presence
 - Hardware
 - Poly
 ---

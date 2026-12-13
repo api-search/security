@@ -38,6 +38,12 @@ api_specs:
   slug: imagekit-upload-file-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/imagekit/openapi/imagekit-upload-file-api-openapi.yml
+- filename: imagekit-imagekit-api-api-openapi.yml
+  format: yaml
+  label: ImageKit ImageKit API
+  slug: imagekit-imagekit-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/imagekit/openapi/imagekit-imagekit-api-api-openapi.yml
 auth_types:
 - http
 description: ''

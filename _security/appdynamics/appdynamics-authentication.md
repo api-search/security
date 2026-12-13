@@ -69,12 +69,6 @@ api_specs:
   slug: appdynamics-events-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/appdynamics/openapi/appdynamics-events-api-openapi.yml
-- filename: appdynamics-health-rules-api-openapi.yml
-  format: yaml
-  label: AppDynamics Health Rules API
-  slug: appdynamics-health-rules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/appdynamics/openapi/appdynamics-health-rules-api-openapi.yml
 - filename: appdynamics-health-rules-export-import-api-openapi.yml
   format: yaml
   label: AppDynamics Health Rules Export/Import API
@@ -153,6 +147,12 @@ api_specs:
   slug: appdynamics-transaction-detection-export-import-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/appdynamics/openapi/appdynamics-transaction-detection-export-import-api-openapi.yml
+- filename: appdynamics-health-rules-api-openapi.yml
+  format: yaml
+  label: AppDynamics Health Rules API
+  slug: appdynamics-health-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appdynamics/openapi/appdynamics-health-rules-api-openapi.yml
 auth_types:
 - apiKey
 - http
@@ -173,36 +173,65 @@ schemes:
   name: bearerAuth
   scheme: bearer
   sources:
-  - openapi/appdynamics-alert-and-respond-api-openapi.yml
-  - openapi/appdynamics-cloud-observability-api-openapi.yml
-  - openapi/appdynamics-configuration-api-openapi.yml
-  - openapi/appdynamics-controller-rest-api-openapi.yml
-  - openapi/appdynamics-database-agent-api-openapi.yml
-  - openapi/appdynamics-metric-and-snapshot-api-openapi.yml
+  - openapi/appdynamics-actions-api-openapi.yml
+  - openapi/appdynamics-actions-export-import-api-openapi.yml
+  - openapi/appdynamics-applications-api-openapi.yml
+  - openapi/appdynamics-backends-api-openapi.yml
+  - openapi/appdynamics-business-transactions-api-openapi.yml
+  - openapi/appdynamics-configurations-api-openapi.yml
+  - openapi/appdynamics-connections-api-openapi.yml
+  - openapi/appdynamics-custom-dashboards-export-import-api-openapi.yml
+  - openapi/appdynamics-database-collectors-api-openapi.yml
+  - openapi/appdynamics-health-rules-api-openapi.yml
+  - openapi/appdynamics-health-rules-export-import-api-openapi.yml
+  - openapi/appdynamics-metrics-api-openapi.yml
+  - openapi/appdynamics-nodes-api-openapi.yml
+  - openapi/appdynamics-policies-api-openapi.yml
+  - openapi/appdynamics-query-service-api-openapi.yml
+  - openapi/appdynamics-reference-data-api-openapi.yml
+  - openapi/appdynamics-server-status-api-openapi.yml
+  - openapi/appdynamics-snapshots-api-openapi.yml
+  - openapi/appdynamics-tiers-api-openapi.yml
+  - openapi/appdynamics-transaction-detection-export-import-api-openapi.yml
   type: http
 - description: HTTP Basic authentication using user@account:password format.
   name: basicAuth
   scheme: basic
   sources:
-  - openapi/appdynamics-alert-and-respond-api-openapi.yml
-  - openapi/appdynamics-configuration-api-openapi.yml
-  - openapi/appdynamics-controller-rest-api-openapi.yml
-  - openapi/appdynamics-database-agent-api-openapi.yml
-  - openapi/appdynamics-metric-and-snapshot-api-openapi.yml
+  - openapi/appdynamics-actions-api-openapi.yml
+  - openapi/appdynamics-actions-export-import-api-openapi.yml
+  - openapi/appdynamics-applications-api-openapi.yml
+  - openapi/appdynamics-backends-api-openapi.yml
+  - openapi/appdynamics-business-transactions-api-openapi.yml
+  - openapi/appdynamics-custom-dashboards-export-import-api-openapi.yml
+  - openapi/appdynamics-database-collectors-api-openapi.yml
+  - openapi/appdynamics-health-rules-api-openapi.yml
+  - openapi/appdynamics-health-rules-export-import-api-openapi.yml
+  - openapi/appdynamics-metrics-api-openapi.yml
+  - openapi/appdynamics-nodes-api-openapi.yml
+  - openapi/appdynamics-policies-api-openapi.yml
+  - openapi/appdynamics-server-status-api-openapi.yml
+  - openapi/appdynamics-snapshots-api-openapi.yml
+  - openapi/appdynamics-tiers-api-openapi.yml
+  - openapi/appdynamics-transaction-detection-export-import-api-openapi.yml
   type: http
 - description: The API key for authenticating with the Events Service. Provided alongside the X-Events-API-AccountName header.
   in: header
   name: apiKey
   parameter: X-Events-API-Key
   sources:
-  - openapi/appdynamics-analytics-events-api-openapi.yml
+  - openapi/appdynamics-events-api-openapi.yml
+  - openapi/appdynamics-queries-api-openapi.yml
+  - openapi/appdynamics-schemas-api-openapi.yml
   type: apiKey
 slug: appdynamics-authentication
 source_filename: appdynamics-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/appdynamics-alert-and-respond-api-openapi.yml, openapi/appdynamics-analytics-events-api-openapi.yml,\n  openapi/appdynamics-cloud-observability-api-openapi.yml, openapi/appdynamics-configuration-api-openapi.yml,\n  openapi/appdynamics-controller-rest-api-openapi.yml, openapi/appdynamics-database-agent-api-openapi.yml,\n  openapi/appdynamics-metric-and-snapshot-api-openapi.yml\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - header\nschemes:\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  description: OAuth 2.0 access token obtained from the /controller/api/oauth/access_token endpoint.\n  sources:\n  - openapi/appdynamics-alert-and-respond-api-openapi.yml\n  - openapi/appdynamics-cloud-observability-api-openapi.yml\n  - openapi/appdynamics-configuration-api-openapi.yml\n  - openapi/appdynamics-controller-rest-api-openapi.yml\n  - openapi/appdynamics-database-agent-api-openapi.yml\n  - openapi/appdynamics-metric-and-snapshot-api-openapi.yml\n\
-  - name: basicAuth\n  type: http\n  scheme: basic\n  description: HTTP Basic authentication using user@account:password format.\n  sources:\n  - openapi/appdynamics-alert-and-respond-api-openapi.yml\n  - openapi/appdynamics-configuration-api-openapi.yml\n  - openapi/appdynamics-controller-rest-api-openapi.yml\n  - openapi/appdynamics-database-agent-api-openapi.yml\n  - openapi/appdynamics-metric-and-snapshot-api-openapi.yml\n- name: apiKey\n  type: apiKey\n  in: header\n  parameter: X-Events-API-Key\n  description: The API key for authenticating with the Events Service. Provided alongside the\n    X-Events-API-AccountName header.\n  sources:\n  - openapi/appdynamics-analytics-events-api-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/appdynamics-actions-api-openapi.yml, openapi/appdynamics-actions-export-import-api-openapi.yml,\n  openapi/appdynamics-applications-api-openapi.yml, openapi/appdynamics-backends-api-openapi.yml,\n  openapi/appdynamics-business-transactions-api-openapi.yml, openapi/appdynamics-configurations-api-openapi.yml,\n  openapi/appdynamics-connections-api-openapi.yml, openapi/appdynamics-custom-dashboards-export-import-api-openapi.yml,\n  openapi/appdynamics-database-collectors-api-openapi.yml, openapi/appdynamics-events-api-openapi.yml,\n  openapi/appdynamics-health-rules-api-openapi.yml, openapi/appdynamics-health-rules-export-import-api-openapi.yml\n  ...\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - header\nschemes:\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  description: OAuth 2.0 access token obtained from the /controller/api/oauth/access_token endpoint.\n  sources:\n  - openapi/appdynamics-actions-api-openapi.yml\n\
+  \  - openapi/appdynamics-actions-export-import-api-openapi.yml\n  - openapi/appdynamics-applications-api-openapi.yml\n  - openapi/appdynamics-backends-api-openapi.yml\n  - openapi/appdynamics-business-transactions-api-openapi.yml\n  - openapi/appdynamics-configurations-api-openapi.yml\n  - openapi/appdynamics-connections-api-openapi.yml\n  - openapi/appdynamics-custom-dashboards-export-import-api-openapi.yml\n  - openapi/appdynamics-database-collectors-api-openapi.yml\n  - openapi/appdynamics-health-rules-api-openapi.yml\n  - openapi/appdynamics-health-rules-export-import-api-openapi.yml\n  - openapi/appdynamics-metrics-api-openapi.yml\n  - openapi/appdynamics-nodes-api-openapi.yml\n  - openapi/appdynamics-policies-api-openapi.yml\n  - openapi/appdynamics-query-service-api-openapi.yml\n  - openapi/appdynamics-reference-data-api-openapi.yml\n  - openapi/appdynamics-server-status-api-openapi.yml\n  - openapi/appdynamics-snapshots-api-openapi.yml\n  - openapi/appdynamics-tiers-api-openapi.yml\n\
+  \  - openapi/appdynamics-transaction-detection-export-import-api-openapi.yml\n- name: basicAuth\n  type: http\n  scheme: basic\n  description: HTTP Basic authentication using user@account:password format.\n  sources:\n  - openapi/appdynamics-actions-api-openapi.yml\n  - openapi/appdynamics-actions-export-import-api-openapi.yml\n  - openapi/appdynamics-applications-api-openapi.yml\n  - openapi/appdynamics-backends-api-openapi.yml\n  - openapi/appdynamics-business-transactions-api-openapi.yml\n  - openapi/appdynamics-custom-dashboards-export-import-api-openapi.yml\n  - openapi/appdynamics-database-collectors-api-openapi.yml\n  - openapi/appdynamics-health-rules-api-openapi.yml\n  - openapi/appdynamics-health-rules-export-import-api-openapi.yml\n  - openapi/appdynamics-metrics-api-openapi.yml\n  - openapi/appdynamics-nodes-api-openapi.yml\n  - openapi/appdynamics-policies-api-openapi.yml\n  - openapi/appdynamics-server-status-api-openapi.yml\n  - openapi/appdynamics-snapshots-api-openapi.yml\n\
+  \  - openapi/appdynamics-tiers-api-openapi.yml\n  - openapi/appdynamics-transaction-detection-export-import-api-openapi.yml\n- name: apiKey\n  type: apiKey\n  in: header\n  parameter: X-Events-API-Key\n  description: The API key for authenticating with the Events Service. Provided alongside the\n    X-Events-API-AccountName header.\n  sources:\n  - openapi/appdynamics-events-api-openapi.yml\n  - openapi/appdynamics-queries-api-openapi.yml\n  - openapi/appdynamics-schemas-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/appdynamics/authentication/appdynamics-authentication.yml
 summary_line: apiKey/http · 3 schemes
 tags:

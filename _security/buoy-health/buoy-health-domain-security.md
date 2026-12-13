@@ -85,7 +85,7 @@ source_yaml_url: https://artifacts.apis.io/buoy-health/security/buoy-health-doma
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Symptom Checker
-- medical-triage
+- Medical Triage
 - Digital Health
 - Healthcare
 - Clinical AI

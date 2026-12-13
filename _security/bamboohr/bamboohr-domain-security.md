@@ -5,7 +5,7 @@ api_specs:
   label: BambooHR Webhooks
   slug: webhooks
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/bamboohr/openapi/bamboohr-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/bamboohr/refs/heads/main/openapi/bamboohr-asyncapi.yml
 - filename: bamboohr-directory-api-openapi.yml
   format: yaml
   label: BambooHR Directory API

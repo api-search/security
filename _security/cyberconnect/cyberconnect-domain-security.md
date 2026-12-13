@@ -5,7 +5,7 @@ api_specs:
   label: CyberConnect GraphQL API
   slug: cyberconnect-graphql-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/cyberconnect/openapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/cyberconnect/refs/heads/main/openapi.yml
 description: ''
 domains:
 - caa:

@@ -155,30 +155,41 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: energy.gov
   spf: true
-- caa: []
+- caa:
+  - 128 issue "digicert.com"
+  - 128 issue "amazon.com"
+  - 128 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
-  domain: eia.gov
+  domain: nlr.gov
   spf: true
 hosts:
-- cert_expires: Sep 26 23:59:59 2026 GMT
+- cert_expires: Feb 11 23:59:59 2027 GMT
   host: www.energy.gov
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 19 23:59:59 2026 GMT
-  host: www.eia.gov
-  hsts: null
+- cert_expires: Jan 21 21:21:29 2027 GMT
+  host: developer.nlr.gov
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 18 17:20:52 2026 GMT
-  host: api.eia.gov
-  hsts: null
+- cert_expires: Apr 18 23:59:59 2027 GMT
+  host: www.osti.gov
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -187,14 +198,14 @@ layout: security
 method: probed
 name: Department of Energy Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Department of Energy, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Department of Energy, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Department of Energy
 provider_slug: doe
 slug: doe-domain-security
 source_filename: doe-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.energy.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.eia.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 19 23:59:59 2026 GMT\n  hsts: null\n- host: api.eia.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 17:20:52 2026 GMT\n  hsts: null\ndomains:\n- domain: energy.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: eia.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.energy.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.nlr.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 21:21:29 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.osti.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 18 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: energy.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: nlr.gov\n  dnssec: true\n  caa:\n  - 128 issue \"digicert.com\"\n  - 128 issue \"amazon.com\"\n  - 128 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/doe/security/doe-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

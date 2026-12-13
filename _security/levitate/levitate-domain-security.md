@@ -69,7 +69,7 @@ source_yaml: "generated: '2026-08-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/levitate/security/levitate-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- relationship-marketing
+- Relationship Marketing
 - CRM
 - Email Marketing
 - Contacts

@@ -738,6 +738,18 @@ api_specs:
   slug: linode-rulesets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/linode/openapi/linode-rulesets-api-openapi.yml
+- filename: linode-credentials-api-openapi.yml
+  format: yaml
+  label: Linode Credentials API
+  slug: linode-credentials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/linode/openapi/linode-credentials-api-openapi.yml
+- filename: linode-ssl-certificates-api-openapi.yml
+  format: yaml
+  label: Linode SSL certificates API
+  slug: linode-ssl-certificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/linode/openapi/linode-ssl-certificates-api-openapi.yml
 description: ''
 domains:
 - caa: []

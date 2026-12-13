@@ -31,8 +31,8 @@ source_yaml_url: https://artifacts.apis.io/asia-air-survey-co-ltd/security/asia-
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Company
-- AerialSurvey
+- Aerial Survey
 - Geospatial
-- DroneTechnology
+- Drone Technology
 - Data Analytics
 ---

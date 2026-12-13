@@ -52,6 +52,12 @@ api_specs:
   slug: microsoft-azure-data-lake-firewall-rules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-data-lake/openapi/microsoft-azure-data-lake-firewall-rules-api-openapi.yml
+- filename: microsoft-azure-data-lake-filesystems-api-openapi.yml
+  format: yaml
+  label: Azure Data Lake Storage Filesystems API
+  slug: microsoft-azure-data-lake-filesystems-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-data-lake/openapi/microsoft-azure-data-lake-filesystems-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

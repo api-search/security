@@ -43,9 +43,9 @@ tags:
 - Cryptocurrency
 - Blockchain
 - Dash
-- InstantSend
+- Instant Send
 - Masternode
-- DashPay
+- Dash Pay
 - Governance
 - Payments
 ---

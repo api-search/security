@@ -34,7 +34,7 @@ tags:
 - Company
 - Restaurant
 - Hospitality
-- DigitalMenu
+- Digital Menu
 - Ordering
 - Point-of-Sale
 - Reservations

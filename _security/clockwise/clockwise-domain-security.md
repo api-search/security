@@ -1,21 +1,17 @@
 ---
-api_specs:
-- filename: openapi.yml
-  format: yaml
-  label: Clockwise REST API
-  slug: clockwise-rest-api
-  spec_type: OpenAPI
-  url: https://api.getclockwise.com/openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: true
   domain: getclockwise.com
   spf: true
 hosts:
-- cert_expires: Aug 29 16:02:11 2026 GMT
+- cert_expires: Feb 22 19:18:30 2027 GMT
   host: www.getclockwise.com
   hsts: false
   https: true
@@ -35,7 +31,7 @@ slug: clockwise-domain-security
 source_filename: clockwise-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.getclockwise.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 29 16:02:11 2026 GMT\n  hsts: false\n- host: api.getclockwise.com\n  https: false\ndomains:\n- domain: getclockwise.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.getclockwise.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 19:18:30 2027 GMT\n  hsts: false\n- host: api.getclockwise.com\n  https: false\ndomains:\n- domain: getclockwise.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/clockwise/security/clockwise-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

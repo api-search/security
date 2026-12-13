@@ -214,4 +214,6 @@ summary_line: apiKey · 1 scheme
 tags:
 - Platform
 - Security
+- DAST
+- Automation
 ---

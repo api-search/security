@@ -47,23 +47,34 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
+  dnssec: true
   domain: ankr.com
   spf: true
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
+  dnssec: false
+  domain: ankrscan.io
+  spf: false
 hosts:
-- cert_expires: Jan 12 23:59:59 2027 GMT
+- cert_expires: Jun 15 09:04:22 2027 GMT
   host: www.ankr.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 14 17:50:31 2026 GMT
-  host: rpc.ankr.com
-  hsts: null
+- cert_expires: Feb 12 23:59:59 2027 GMT
+  host: ankrscan.io
+  hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 16 07:25:16 2026 GMT
-  host: api.staking.ankr.com
+- cert_expires: Mar  3 12:41:17 2027 GMT
+  host: rpc.ankr.com
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -73,16 +84,16 @@ layout: security
 method: probed
 name: Ankr Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Ankr, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Ankr, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Ankr
 provider_slug: ankr
 slug: ankr-domain-security
 source_filename: ankr-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ankr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: rpc.ankr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 14 17:50:31 2026 GMT\n  hsts: null\n- host: api.staking.ankr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 07:25:16 2026 GMT\n  hsts: null\ndomains:\n- domain: ankr.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ankr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 15 09:04:22 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: ankrscan.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 23:59:59 2027 GMT\n  hsts: false\n- host: rpc.ankr.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 12:41:17 2027 GMT\n  hsts: null\ndomains:\n- domain: ankr.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: ankrscan.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ankr/security/ankr-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Web3
 - EVM

@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: adjust-openapi-generated.yml
-  format: yaml
-  label: Adjust API
-  slug: adjust-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adjust/openapi/_ae-authored/adjust-openapi-generated.yml
 - filename: adjust-cost-api-openapi.yml
   format: yaml
   label: Adjust Cost API

@@ -150,6 +150,30 @@ api_specs:
   slug: bigchange-worksheets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bigchange/openapi/bigchange-worksheets-api-openapi.yml
+- filename: bigchange-contactnote-api-openapi.yml
+  format: yaml
+  label: BigChange Contact Note API
+  slug: bigchange-contactnote-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-contactnote-api-openapi.yml
+- filename: bigchange-vehicle-checks-api-openapi.yml
+  format: yaml
+  label: BigChange Vehicle Checks API
+  slug: bigchange-vehicle-checks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-vehicle-checks-api-openapi.yml
+- filename: bigchange-vehiclegroups-api-openapi.yml
+  format: yaml
+  label: BigChange Vehicle Groups API
+  slug: bigchange-vehiclegroups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-vehiclegroups-api-openapi.yml
+- filename: bigchange-worksheetanswer-api-openapi.yml
+  format: yaml
+  label: BigChange Worksheet Answer API
+  slug: bigchange-worksheetanswer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-worksheetanswer-api-openapi.yml
 - filename: bigchange-contact-groups-api-openapi.yml
   format: yaml
   label: BigChange Contact Groups API
@@ -174,41 +198,51 @@ api_specs:
   slug: bigchange-resource-groups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bigchange/openapi/bigchange-resource-groups-api-openapi.yml
+- filename: bigchange-assets-api-openapi.yml
+  format: yaml
+  label: BigChange Assets API
+  slug: bigchange-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-assets-api-openapi.yml
+- filename: bigchange-finance-api-openapi.yml
+  format: yaml
+  label: BigChange Finance API
+  slug: bigchange-finance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-finance-api-openapi.yml
+- filename: bigchange-webhooks-api-openapi.yml
+  format: yaml
+  label: BigChange Webhooks API
+  slug: bigchange-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-webhooks-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_pct: 100
   dmarc_policy: reject
-  dmarc_record: v=DMARC1; p=reject; pct=100; rua=mailto:92gbf4jq@ag.eu.dmarcian.com;
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: bigchange.com
   spf: true
-  spf_record: v=spf1 include:amazonses.com include:_spf.google.com include:spf.us.exclaimer.net include:spf.hubspotemail.net include:_spf.salesforce.com include:spf.bigchange.com ip4:167.89.0.0/17 ip4:149.72.0.0/16 ip4:159.183.0.0/16 ~all
 hosts:
-- cert_expires: Sep 10 23:59:59 2026 GMT
-  cert_issuer: Amazon RSA 2048 M02
-  cert_starts: Aug 12 00:00:00 2025 GMT
-  cert_subject: CN=api.bigchange.com
-  host: api.bigchange.com
-  hsts: false
-  https: true
-  note: Root returns HTTP 403 (WAF/allowlisted); API paths respond. openssl handshake blocked, cert captured via curl.
-  tls_version: TLSv1.3
-- cert_expires: Oct  2 13:50:44 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
-  cert_starts: Jul  4 12:50:54 2026 GMT
-  cert_subject: CN=bigchange.com
-  host: bigchange.com
+- cert_expires: Feb 10 15:45:50 2027 GMT
+  host: www.bigchange.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- host: developers.bigchange.com
+- cert_expires: Feb 22 23:59:59 2027 GMT
+  host: developers.bigchange.com
   hsts: true
   hsts_max_age: 63072000
-  hsts_preload: true
   https: true
-  note: Developer portal enforces HSTS with includeSubDomains and preload.
+  tls_version: TLSv1.3
+- cert_expires: Jan 26 23:59:59 2027 GMT
+  host: api.bigchange.com
+  hsts: null
+  https: true
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -223,8 +257,7 @@ slug: bigchange-domain-security
 source_filename: bigchange-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: api.bigchange.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: 'Amazon RSA 2048 M02'\n  cert_subject: 'CN=api.bigchange.com'\n  cert_starts: Aug 12 00:00:00 2025 GMT\n  cert_expires: Sep 10 23:59:59 2026 GMT\n  hsts: false\n  note: 'Root returns HTTP 403 (WAF/allowlisted); API paths respond. openssl handshake blocked, cert captured via curl.'\n- host: bigchange.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: 'Google Trust Services (WE1)'\n  cert_subject: 'CN=bigchange.com'\n  cert_starts: Jul  4 12:50:54 2026 GMT\n  cert_expires: Oct  2 13:50:44 2026 GMT\n  hsts: false\n- host: developers.bigchange.com\n  https: true\n  tls_version: TLSv1.3\n  hsts: true\n  hsts_max_age: 63072000\n  hsts_preload: true\n  note: 'Developer portal enforces HSTS with includeSubDomains and preload.'\ndomains:\n- domain: bigchange.com\n  dnssec: false\n  caa:\
-  \ []\n  spf: true\n  spf_record: 'v=spf1 include:amazonses.com include:_spf.google.com include:spf.us.exclaimer.net include:spf.hubspotemail.net include:_spf.salesforce.com include:spf.bigchange.com ip4:167.89.0.0/17 ip4:149.72.0.0/16 ip4:159.183.0.0/16 ~all'\n  dmarc: true\n  dmarc_policy: reject\n  dmarc_pct: 100\n  dmarc_record: 'v=DMARC1; p=reject; pct=100; rua=mailto:92gbf4jq@ag.eu.dmarcian.com;'\nnotes: >-\n  Live probes on 2026-07-12. Email authentication is strong on the apex domain\n  (SPF present, DMARC at p=reject/100%). No CAA records published and DNSSEC not\n  enabled (AD flag absent; NS on AWS Route 53). HSTS is enforced on the developer\n  portal but was not observed on api.bigchange.com or the apex www host at probe\n  time.\nmaintainers:\n- FN: Kin Lane\n  email: kin@apievangelist.com\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bigchange.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 15:45:50 2027 GMT\n  hsts: false\n- host: developers.bigchange.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.bigchange.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: bigchange.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bigchange/security/bigchange-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

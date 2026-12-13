@@ -21,12 +21,6 @@ api_specs:
   slug: pinecone-inference-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pinecone/openapi/pinecone-inference-api-openapi.yml
-- filename: pinecone-manage-assistants-api-openapi.yml
-  format: yaml
-  label: Pinecone Manage Assistants API
-  slug: pinecone-manage-assistants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/pinecone/openapi/pinecone-manage-assistants-api-openapi.yml
 - filename: pinecone-manage-indexes-api-openapi.yml
   format: yaml
   label: Pinecone Manage Indexes API
@@ -57,6 +51,102 @@ api_specs:
   slug: pinecone-vector-operations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pinecone/openapi/pinecone-vector-operations-api-openapi.yml
+- filename: pinecone-auth-api-openapi.yml
+  format: yaml
+  label: Pinecone Auth API
+  slug: pinecone-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-auth-api-openapi.yml
+- filename: pinecone-connectors-api-openapi.yml
+  format: yaml
+  label: Pinecone Connectors API
+  slug: pinecone-connectors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-connectors-api-openapi.yml
+- filename: pinecone-contexts-api-openapi.yml
+  format: yaml
+  label: Pinecone Contexts API
+  slug: pinecone-contexts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-contexts-api-openapi.yml
+- filename: pinecone-curation-api-openapi.yml
+  format: yaml
+  label: Pinecone Curation API
+  slug: pinecone-curation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-curation-api-openapi.yml
+- filename: pinecone-invites-api-openapi.yml
+  format: yaml
+  label: Pinecone Invites API
+  slug: pinecone-invites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-invites-api-openapi.yml
+- filename: pinecone-knowledge-api-openapi.yml
+  format: yaml
+  label: Pinecone Knowledge API
+  slug: pinecone-knowledge-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-knowledge-api-openapi.yml
+- filename: pinecone-manifest-api-openapi.yml
+  format: yaml
+  label: Pinecone Manifest API
+  slug: pinecone-manifest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-manifest-api-openapi.yml
+- filename: pinecone-project-api-openapi.yml
+  format: yaml
+  label: Pinecone Project API
+  slug: pinecone-project-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-project-api-openapi.yml
+- filename: pinecone-query-api-openapi.yml
+  format: yaml
+  label: Pinecone Query API
+  slug: pinecone-query-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-query-api-openapi.yml
+- filename: pinecone-role-bindings-api-openapi.yml
+  format: yaml
+  label: Pinecone Role Bindings API
+  slug: pinecone-role-bindings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-role-bindings-api-openapi.yml
+- filename: pinecone-service-accounts-api-openapi.yml
+  format: yaml
+  label: Pinecone Service Accounts API
+  slug: pinecone-service-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-service-accounts-api-openapi.yml
+- filename: pinecone-source-files-api-openapi.yml
+  format: yaml
+  label: Pinecone Source Files API
+  slug: pinecone-source-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-source-files-api-openapi.yml
+- filename: pinecone-task-files-api-openapi.yml
+  format: yaml
+  label: Pinecone Task Files API
+  slug: pinecone-task-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-task-files-api-openapi.yml
+- filename: pinecone-tasks-api-openapi.yml
+  format: yaml
+  label: Pinecone Tasks API
+  slug: pinecone-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-tasks-api-openapi.yml
+- filename: pinecone-users-api-openapi.yml
+  format: yaml
+  label: Pinecone Users API
+  slug: pinecone-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-users-api-openapi.yml
+- filename: pinecone-manage-assistants-api-openapi.yml
+  format: yaml
+  label: Pinecone Manage Assistants API
+  slug: pinecone-manage-assistants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-manage-assistants-api-openapi.yml
 auth_types:
 - apiKey
 - http

@@ -41,6 +41,6 @@ tags:
 - Company
 - Artificial Intelligence
 - Workspace
-- StructuredAnswers
-- CreditMetered
+- Structured Answers
+- Credit Metered
 ---

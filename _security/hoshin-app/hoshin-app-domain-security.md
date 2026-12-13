@@ -90,5 +90,5 @@ tags:
 - Manufacturing
 - Artificial Intelligence
 - Strategy
-- HoshinKanri
+- Hoshin Kanri
 ---

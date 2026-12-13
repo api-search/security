@@ -197,23 +197,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: asana.com
   spf: true
 hosts:
-- cert_expires: Sep 12 16:24:05 2026 GMT
+- cert_expires: Jan 10 14:43:57 2027 GMT
   host: asana.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  3 06:52:48 2026 GMT
+- cert_expires: Jan 29 09:10:06 2027 GMT
   host: developers.asana.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov 13 23:59:59 2026 GMT
+- cert_expires: Jun 20 12:04:29 2027 GMT
   host: app.asana.com
   hsts: null
   https: true
@@ -231,7 +234,7 @@ slug: asana-domain-security
 source_filename: asana-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: asana.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 16:24:05 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.asana.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 06:52:48 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: app.asana.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 13 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: asana.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: asana.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 10 14:43:57 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.asana.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 09:10:06 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: app.asana.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 20 12:04:29 2027 GMT\n  hsts: null\ndomains:\n- domain: asana.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/asana/security/asana-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

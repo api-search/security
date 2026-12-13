@@ -139,7 +139,7 @@ tags:
 - Agentic Workflows
 - RAG
 - Enterprise AI
-- secure-analytics
+- Secure Analytics
 - Data Clean Room
 - MCP
 ---

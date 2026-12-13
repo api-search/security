@@ -32,6 +32,42 @@ api_specs:
   slug: talkjs-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/talkjs/openapi/talkjs-users-api-openapi.yml
+- filename: talkjs-app-metadata-api-openapi.yml
+  format: yaml
+  label: TalkJS App metadata API
+  slug: talkjs-app-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/talkjs/openapi/talkjs-app-metadata-api-openapi.yml
+- filename: talkjs-batch-operations-api-openapi.yml
+  format: yaml
+  label: TalkJS Batch operations API
+  slug: talkjs-batch-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/talkjs/openapi/talkjs-batch-operations-api-openapi.yml
+- filename: talkjs-files-api-openapi.yml
+  format: yaml
+  label: TalkJS Files API
+  slug: talkjs-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/talkjs/openapi/talkjs-files-api-openapi.yml
+- filename: talkjs-notifications-api-openapi.yml
+  format: yaml
+  label: TalkJS Notifications API
+  slug: talkjs-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/talkjs/openapi/talkjs-notifications-api-openapi.yml
+- filename: talkjs-participation-api-openapi.yml
+  format: yaml
+  label: TalkJS Participation API
+  slug: talkjs-participation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/talkjs/openapi/talkjs-participation-api-openapi.yml
+- filename: talkjs-user-presence-api-openapi.yml
+  format: yaml
+  label: TalkJS User presence API
+  slug: talkjs-user-presence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/talkjs/openapi/talkjs-user-presence-api-openapi.yml
 auth_types:
 - http
 description: ''

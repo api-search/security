@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: appneta-openapi-generated.yml
+  format: yaml
+  label: AppNeta API
+  slug: appneta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appneta/openapi/_ae-authored/appneta-openapi-generated.yml
 auth_types:
 - apiKey
 description: ''

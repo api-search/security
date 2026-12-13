@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Technology
-- EmergingTech
+- Emerging‑tech
 - Cloud Computing
 - Scientific Computing
 ---

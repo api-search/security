@@ -41,7 +41,7 @@ tags:
 - Health and Wellness
 - Household Products
 - Laundry
-- OxiClean
+- Oxi Clean
 - Personal Care
 - Specialty Products
 - Trojan

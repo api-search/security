@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/aicommander-dev/security/aicommander-
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Artificial Intelligence
-- RemoteShell
+- Remote Shell
 - Machine Learning
 - Automation
 - Cloud

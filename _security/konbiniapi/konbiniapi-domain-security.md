@@ -30,6 +30,12 @@ api_specs:
   slug: konbiniapi-linked-in-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/konbiniapi/openapi/konbiniapi-linked-in-api-openapi.yml
+- filename: konbiniapi-youtube-api-openapi.yml
+  format: yaml
+  label: KonbiniAPI YouTube API
+  slug: konbiniapi-youtube-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/konbiniapi/openapi/konbiniapi-youtube-api-openapi.yml
 description: ''
 domains:
 - caa: []

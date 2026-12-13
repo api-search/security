@@ -11,27 +11,33 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: awattar.at
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: awattar.de
   spf: true
 hosts:
-- cert_expires: Aug  7 20:32:18 2026 GMT
+- cert_expires: Jan 24 22:41:59 2027 GMT
   host: www.awattar.at
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug  7 20:32:18 2026 GMT
+- cert_expires: Jan 24 22:41:59 2027 GMT
   host: api.awattar.at
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug  7 20:33:34 2026 GMT
+- cert_expires: Jan 24 22:43:14 2027 GMT
   host: api.awattar.de
   hsts: null
   https: true
@@ -49,7 +55,7 @@ slug: awattar-domain-security
 source_filename: awattar-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.awattar.at\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  7 20:32:18 2026 GMT\n  hsts: false\n- host: api.awattar.at\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  7 20:32:18 2026 GMT\n  hsts: null\n- host: api.awattar.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  7 20:33:34 2026 GMT\n  hsts: null\ndomains:\n- domain: awattar.at\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: awattar.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.awattar.at\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 22:41:59 2027 GMT\n  hsts: false\n- host: api.awattar.at\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 22:41:59 2027 GMT\n  hsts: null\n- host: api.awattar.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 22:43:14 2027 GMT\n  hsts: null\ndomains:\n- domain: awattar.at\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: awattar.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/awattar/security/awattar-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

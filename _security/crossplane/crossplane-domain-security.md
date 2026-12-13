@@ -47,22 +47,28 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: crossplane.io
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: default.svc
   spf: false
 hosts:
-- cert_expires: Sep 10 21:32:37 2026 GMT
+- cert_expires: Jan  8 21:24:07 2027 GMT
   host: www.crossplane.io
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 10 21:32:37 2026 GMT
+- cert_expires: Jan  8 21:24:07 2027 GMT
   host: docs.crossplane.io
   hsts: true
   hsts_max_age: 31536000
@@ -83,7 +89,7 @@ slug: crossplane-domain-security
 source_filename: crossplane-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.crossplane.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 10 21:32:37 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.crossplane.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 10 21:32:37 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: kubernetes.default.svc\n  https: false\ndomains:\n- domain: crossplane.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: default.svc\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.crossplane.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  8 21:24:07 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.crossplane.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  8 21:24:07 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: kubernetes.default.svc\n  https: false\ndomains:\n- domain: crossplane.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: default.svc\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/crossplane/security/crossplane-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

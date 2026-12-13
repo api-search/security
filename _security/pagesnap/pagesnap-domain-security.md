@@ -101,7 +101,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Developer Tools
 - Web Scraping
-- web-to-markdown
+- Web to Markdown
 - Screenshots
 - PDF Generation
 - Metadata Extraction
@@ -113,7 +113,7 @@ tags:
 - Structured Data
 - Web Crawling
 - Change Monitoring
-- Llms.txt
+- llms.txt
 - Agentic Payments
 - Software-as-a-Service
 ---

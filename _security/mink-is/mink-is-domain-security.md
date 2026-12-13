@@ -35,5 +35,5 @@ tags:
 - Viking
 - Photography
 - Iceland
-- CulturalExperience
+- Cultural Experience
 ---

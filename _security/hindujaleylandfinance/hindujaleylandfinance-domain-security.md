@@ -37,5 +37,5 @@ tags:
 - Loans
 - Vehicle Finance
 - India
-- CommercialLoans
+- Commercial Loans
 ---

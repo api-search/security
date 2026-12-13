@@ -50,6 +50,6 @@ tags:
 - CSPM
 - CWPP
 - DSPM
-- SideScanning
+- Side Scanning
 - Vulnerability Management
 ---

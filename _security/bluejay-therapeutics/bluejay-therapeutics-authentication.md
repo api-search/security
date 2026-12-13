@@ -37,10 +37,10 @@ tags:
 - Biopharmaceutical
 - Pharmaceuticals
 - Life Sciences
-- hepatology
+- Hepatology
 - Infectious Disease
 - Clinical Trials
 - Drug Development
 - Monoclonal Antibodies
-- content-api
+- Content API
 ---

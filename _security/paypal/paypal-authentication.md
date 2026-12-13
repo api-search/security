@@ -110,12 +110,6 @@ api_specs:
   slug: paypal-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/paypal/openapi/paypal-templates-api-openapi.yml
-- filename: paypal-trackers-api-openapi.yml
-  format: yaml
-  label: PayPal Trackers API
-  slug: paypal-trackers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/paypal/openapi/paypal-trackers-api-openapi.yml
 - filename: paypal-trackers-batch-api-openapi.yml
   format: yaml
   label: PayPal Trackers-Batch API
@@ -164,6 +158,12 @@ api_specs:
   slug: paypal-webhooks-lookup-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/paypal/openapi/paypal-webhooks-lookup-api-openapi.yml
+- filename: paypal-trackers-api-openapi.yml
+  format: yaml
+  label: PayPal Trackers API
+  slug: paypal-trackers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paypal/openapi/paypal-trackers-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

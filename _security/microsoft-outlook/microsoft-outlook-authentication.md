@@ -206,6 +206,24 @@ api_specs:
   slug: microsoft-outlook-users-team-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-outlook/openapi/microsoft-outlook-users-team-api-openapi.yml
+- filename: microsoft-outlook-attachments-api-openapi.yml
+  format: yaml
+  label: Microsoft Outlook Attachments API
+  slug: microsoft-outlook-attachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-outlook/openapi/microsoft-outlook-attachments-api-openapi.yml
+- filename: microsoft-outlook-mail-folders-api-openapi.yml
+  format: yaml
+  label: Microsoft Outlook Mail Folders API
+  slug: microsoft-outlook-mail-folders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-outlook/openapi/microsoft-outlook-mail-folders-api-openapi.yml
+- filename: microsoft-outlook-messages-api-openapi.yml
+  format: yaml
+  label: Microsoft Outlook Messages API
+  slug: microsoft-outlook-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-outlook/openapi/microsoft-outlook-messages-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

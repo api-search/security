@@ -37,6 +37,6 @@ tags:
 - Radio Broadcast
 - Broadcast Software
 - Audio Encoding
-- RadioText
+- Radio Text
 - Windows Software
 ---

@@ -39,6 +39,6 @@ tags:
 - Artificial Intelligence
 - Job Search
 - Automation
-- TechCareer
+- Tech Career
 - Platform
 ---

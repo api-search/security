@@ -33,5 +33,5 @@ tags:
 - Freelance
 - Artificial Intelligence
 - Multilingual
-- NoCommission
+- no commission
 ---

@@ -34,5 +34,5 @@ tags:
 - Mobile App
 - Journals
 - Health
-- DogNote
+- Dog Note
 ---

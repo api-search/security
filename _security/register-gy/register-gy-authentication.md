@@ -50,5 +50,5 @@ summary_line: http/oauth2 · 2 schemes
 tags:
 - Domain Registration
 - DNS
-- Customer Support
+- Customer Service
 ---

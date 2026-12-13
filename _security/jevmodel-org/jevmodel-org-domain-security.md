@@ -38,6 +38,6 @@ summary_line: TLSv1.3
 tags:
 - Company
 - Artificial Intelligence
-- DecisionModel
+- Decision-Model
 - Type Safe
 ---

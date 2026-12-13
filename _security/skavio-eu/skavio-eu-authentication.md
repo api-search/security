@@ -143,7 +143,7 @@ source_yaml: "generated: '2026-10-30'\nmethod: derived\nsource: openapi/skavio-e
 source_yaml_url: https://artifacts.apis.io/skavio-eu/authentication/skavio-eu-authentication.yml
 summary_line: apiKey/http · 2 schemes
 tags:
-- BusinessTools
+- Business Tools
 - Document Processing
 - Invoice Automation
 - Audio Transcription

@@ -134,4 +134,8 @@ tags:
 - MCP
 - Multi-Model
 - RAG
+- AI Platform
+- Multiplayer AI
+- Software-as-a-Service
+- LLM Applications
 ---

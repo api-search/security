@@ -418,6 +418,6 @@ tags:
 - Decentralized
 - Web3
 - Index Fund
-- Non-Custodial
+- Non-custodial
 - DeFi
 ---

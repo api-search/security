@@ -61,8 +61,8 @@ source_yaml_url: https://artifacts.apis.io/synergieloc-fr/security/synergieloc-f
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- RealEstate
-- SaaS
-- PropertyManagement
-- Rental
+- Real Estate
+- Software-as-a-Service
+- Property Management
+- Rentals
 ---

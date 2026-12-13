@@ -45,7 +45,7 @@ source_yaml: "generated: '2026-11-01'\nmethod: searched\nsource: https://agentdr
 source_yaml_url: https://artifacts.apis.io/agentdrive-sh/authentication/agentdrive-sh-authentication.yml
 summary_line: 5 schemes
 tags:
-- AgentDrive
+- Agent Drive
 - Artificial Intelligence
 - Multi-Agent
 - Workspace

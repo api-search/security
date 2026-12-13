@@ -1,0 +1,40 @@
+---
+description: ''
+domains:
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
+  dnssec: true
+  domain: bajajhousingfinance.in
+  spf: false
+hosts:
+- cert_expires: Mar  5 23:06:10 2027 GMT
+  host: bajajhousingfinance.in
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 1
+kind: domain-security
+layout: security
+method: probed
+name: Bajaj Housing Finance Domain Security
+name_suffix: Domain Security
+overview: 'Domain security posture for Bajaj Housing Finance, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF absent, DMARC absent.'
+provider_name: Bajaj Housing Finance
+provider_slug: bajajhousingfinance
+slug: bajajhousingfinance-domain-security
+source_filename: bajajhousingfinance-domain-security.yml
+source_heading: Domain Security
+source_url: ''
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bajajhousingfinance.in\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 23:06:10 2027 GMT\n  hsts: null\ndomains:\n- domain: bajajhousingfinance.in\n  dnssec: true\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml_url: https://artifacts.apis.io/bajajhousingfinance/security/bajajhousingfinance-domain-security.yml
+summary_line: TLSv1.3 · DNSSEC
+tags:
+- Home Loans
+- Loan Against Property
+- Developer Finance
+- Lease Rental Discounting
+- NBFC
+---

@@ -78,6 +78,6 @@ tags:
 - Managed Agents
 - Automation
 - Observability
-- Human-in-the-Loop
+- Human-in-the-loop
 - A2A
 ---

@@ -42,28 +42,37 @@ api_specs:
   slug: dronedeploy-webhooks-api
   spec_type: Postman
   url: https://artifacts.apis.io/dronedeploy/collections/dronedeploy.postman_collection.json
+- filename: dronedeploy-openapi-generated.yml
+  format: yaml
+  label: DroneDeploy API
+  slug: dronedeploy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dronedeploy/openapi/_ae-authored/dronedeploy-openapi-generated.yml
 description: ''
 domains:
 - caa:
+  - 0 issue "ssl.com"
+  - 0 issuewild "amazon.com"
+  - 0 issuewild "comodoca.com"
   - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
   - 0 issuewild "letsencrypt.org"
   - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "ssl.com"
-  - 0 issue "amazon.com"
-  - 0 issue "comodoca.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: dronedeploy.com
   spf: true
 hosts:
-- cert_expires: Aug 14 03:01:05 2026 GMT
+- cert_expires: Feb  7 05:40:50 2027 GMT
   host: www.dronedeploy.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  1 20:44:47 2026 GMT
+- cert_expires: Feb 26 07:35:43 2027 GMT
   host: developer-docs.dronedeploy.com
   hsts: true
   hsts_max_age: 31536000
@@ -82,7 +91,7 @@ slug: dronedeploy-domain-security
 source_filename: dronedeploy-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.dronedeploy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 14 03:01:05 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer-docs.dronedeploy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  1 20:44:47 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: dronedeploy.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"comodoca.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.dronedeploy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 05:40:50 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer-docs.dronedeploy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 07:35:43 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: dronedeploy.com\n  dnssec: false\n  caa:\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/dronedeploy/security/dronedeploy-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

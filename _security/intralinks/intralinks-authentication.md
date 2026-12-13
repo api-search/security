@@ -82,4 +82,9 @@ tags:
 - Document Management
 - Secure File Sharing
 - Virtual Data Room
+- AI Dealmaking
+- Compliance
+- Secure Collaboration
+- Enterprise Integration
+- Cloud Services
 ---

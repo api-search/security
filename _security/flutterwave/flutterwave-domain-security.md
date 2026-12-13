@@ -119,29 +119,25 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
+  dnssec: true
   domain: flutterwave.com
   spf: true
-- caa: []
-  dmarc: false
-  dnssec: false
-  domain: flutterwave.cloud
-  spf: false
 hosts:
-- cert_expires: Oct  2 00:34:28 2026 GMT
+- cert_expires: Jan 28 01:29:12 2027 GMT
+  host: www.flutterwave.com
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jan 28 01:29:12 2027 GMT
   host: flutterwave.com
-  hsts: true
-  hsts_max_age: 15552000
+  hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 24 20:48:25 2026 GMT
+- cert_expires: Jan 28 01:29:12 2027 GMT
   host: developer.flutterwave.com
-  hsts: true
-  hsts_max_age: 15552000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 25 23:59:59 2026 GMT
-  host: api.flutterwave.cloud
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -151,16 +147,16 @@ layout: security
 method: probed
 name: Flutterwave Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Flutterwave, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Flutterwave, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Flutterwave
 provider_slug: flutterwave
 slug: flutterwave-domain-security
 source_filename: flutterwave-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: flutterwave.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 00:34:28 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: developer.flutterwave.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 24 20:48:25 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.flutterwave.cloud\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 25 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: flutterwave.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: flutterwave.cloud\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.flutterwave.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 01:29:12 2027 GMT\n  hsts: null\n- host: flutterwave.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 01:29:12 2027 GMT\n  hsts: null\n- host: developer.flutterwave.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 01:29:12 2027 GMT\n  hsts: null\ndomains:\n- domain: flutterwave.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/flutterwave/security/flutterwave-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Payments
 - Payouts

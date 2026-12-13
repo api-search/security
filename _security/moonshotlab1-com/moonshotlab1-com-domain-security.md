@@ -1,4 +1,41 @@
 ---
+api_specs:
+- filename: moonshotlab1-com-dealers-api-openapi.yml
+  format: yaml
+  label: Moonshot Lab Dealers API
+  slug: moonshotlab1-com-dealers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/moonshotlab1-com/openapi/moonshotlab1-com-dealers-api-openapi.yml
+- filename: moonshotlab1-com-estimates-api-openapi.yml
+  format: yaml
+  label: Moonshot Lab Estimates API
+  slug: moonshotlab1-com-estimates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/moonshotlab1-com/openapi/moonshotlab1-com-estimates-api-openapi.yml
+- filename: moonshotlab1-com-inventory-api-openapi.yml
+  format: yaml
+  label: Moonshot Lab Inventory API
+  slug: moonshotlab1-com-inventory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/moonshotlab1-com/openapi/moonshotlab1-com-inventory-api-openapi.yml
+- filename: moonshotlab1-com-meta-api-openapi.yml
+  format: yaml
+  label: Moonshot Lab Meta API
+  slug: moonshotlab1-com-meta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/moonshotlab1-com/openapi/moonshotlab1-com-meta-api-openapi.yml
+- filename: moonshotlab1-com-rules-api-openapi.yml
+  format: yaml
+  label: Moonshot Lab Rules API
+  slug: moonshotlab1-com-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/moonshotlab1-com/openapi/moonshotlab1-com-rules-api-openapi.yml
+- filename: moonshotlab1-com-saved-searches-api-openapi.yml
+  format: yaml
+  label: Moonshot Lab saved searches API
+  slug: moonshotlab1-com-saved-searches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/moonshotlab1-com/openapi/moonshotlab1-com-saved-searches-api-openapi.yml
 description: ''
 domains:
 - caa: []
@@ -25,7 +62,7 @@ slug: moonshotlab1-com-domain-security
 source_filename: moonshotlab1-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: moonshotlab1.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 04:52:40 2027 GMT\n  hsts: null\ndomains:\n- domain: moonshotlab1.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: moonshotlab1.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 04:52:40 2027 GMT\n  hsts: null\ndomains:\n- domain: moonshotlab1.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
 source_yaml_url: https://artifacts.apis.io/moonshotlab1-com/security/moonshotlab1-com-domain-security.yml
 summary_line: TLSv1.3
 tags:

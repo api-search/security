@@ -76,7 +76,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - PDF
 - Document Sharing
-- ReaderAnalytics
+- Reader Analytics
 - Privacy
 - Software-as-a-Service
 ---

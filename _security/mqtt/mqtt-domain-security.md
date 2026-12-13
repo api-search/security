@@ -5,7 +5,7 @@ api_specs:
   label: MQTT Version 5.0 Protocol
   slug: protocol-v5
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/mqtt/asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/mqtt/refs/heads/main/asyncapi.yml
 description: ''
 domains:
 - caa: []

@@ -31,7 +31,7 @@ source_yaml: "generated: '2026-11-10'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/getwowlink-com/security/getwowlink-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- OpenGraph
+- Open Graph
 - Web Integration
 - SaaS Tools
 ---

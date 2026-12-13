@@ -34,6 +34,6 @@ tags:
 - Trading
 - Finance
 - Journals
-- NinjaTrader
-- PropFirms
+- Ninja Trader
+- Prop Firms
 ---

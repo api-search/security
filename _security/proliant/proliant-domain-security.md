@@ -35,6 +35,6 @@ tags:
 - Human Resources
 - Software-as-a-Service
 - Cloud
-- PeopleFirst
+- People First
 - Company
 ---

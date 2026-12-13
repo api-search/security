@@ -66,5 +66,5 @@ tags:
 - Artificial Intelligence
 - Software
 - Brazil
-- LawPractice
+- Law Practice
 ---

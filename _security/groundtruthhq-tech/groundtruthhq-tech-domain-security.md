@@ -40,7 +40,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Knowledge Base
 - Artificial Intelligence
-- CompanyWiki
-- FreeBeta
+- Company Wiki
+- Free Beta
 - Collaboration
 ---

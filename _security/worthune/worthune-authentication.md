@@ -2,12 +2,78 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: worthune-openapi-generated.yml
+- filename: worthune-book-scan-api-openapi.yml
   format: yaml
-  label: Worthune API
-  slug: worthune-api
+  label: Worthune Book Scan API
+  slug: worthune-book-scan-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/worthune/openapi/_ae-authored/worthune-openapi-generated.yml
+  url: https://artifacts.apis.io/worthune/openapi/worthune-book-scan-api-openapi.yml
+- filename: worthune-decisions-api-openapi.yml
+  format: yaml
+  label: Worthune Decisions API
+  slug: worthune-decisions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worthune/openapi/worthune-decisions-api-openapi.yml
+- filename: worthune-embed-tokens-api-openapi.yml
+  format: yaml
+  label: Worthune Embed Tokens API
+  slug: worthune-embed-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worthune/openapi/worthune-embed-tokens-api-openapi.yml
+- filename: worthune-evals-api-openapi.yml
+  format: yaml
+  label: Worthune Evals API
+  slug: worthune-evals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worthune/openapi/worthune-evals-api-openapi.yml
+- filename: worthune-grade-api-openapi.yml
+  format: yaml
+  label: Worthune Grade API
+  slug: worthune-grade-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worthune/openapi/worthune-grade-api-openapi.yml
+- filename: worthune-households-api-openapi.yml
+  format: yaml
+  label: Worthune Households API
+  slug: worthune-households-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worthune/openapi/worthune-households-api-openapi.yml
+- filename: worthune-models-api-openapi.yml
+  format: yaml
+  label: Worthune Models API
+  slug: worthune-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worthune/openapi/worthune-models-api-openapi.yml
+- filename: worthune-openapi-json-api-openapi.yml
+  format: yaml
+  label: Worthune Openapi.json API
+  slug: worthune-openapi-json-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worthune/openapi/worthune-openapi-json-api-openapi.yml
+- filename: worthune-project-api-openapi.yml
+  format: yaml
+  label: Worthune Project API
+  slug: worthune-project-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worthune/openapi/worthune-project-api-openapi.yml
+- filename: worthune-records-api-openapi.yml
+  format: yaml
+  label: Worthune Records API
+  slug: worthune-records-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worthune/openapi/worthune-records-api-openapi.yml
+- filename: worthune-telemetry-api-openapi.yml
+  format: yaml
+  label: Worthune Telemetry API
+  slug: worthune-telemetry-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worthune/openapi/worthune-telemetry-api-openapi.yml
+- filename: worthune-verify-api-openapi.yml
+  format: yaml
+  label: Worthune Verify API
+  slug: worthune-verify-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worthune/openapi/worthune-verify-api-openapi.yml
 auth_types: []
 description: Authentication for Worthune API
 kind: authentication

@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: ciq-openapi-generated.yml
-  format: yaml
-  label: CIQ API
-  slug: ciq-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ciq/openapi/_ae-authored/ciq-openapi-generated.yml
 - filename: ciq-agent-api-openapi.yml
   format: yaml
   label: CIQ Agent API

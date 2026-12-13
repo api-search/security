@@ -3,24 +3,12 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: freepik-resources-api-openapi.yml
-  format: yaml
-  label: Freepik Resources API
-  slug: freepik-resources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/freepik/openapi/freepik-resources-api-openapi.yml
 - filename: freepik-advanced-custom-elements-api-openapi.yml
   format: yaml
   label: Freepik Advanced Custom Elements API
   slug: freepik-advanced-custom-elements-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/freepik/openapi/freepik-advanced-custom-elements-api-openapi.yml
-- filename: freepik-analytics-api-openapi.yml
-  format: yaml
-  label: Freepik Analytics API
-  slug: freepik-analytics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/freepik/openapi/freepik-analytics-api-openapi.yml
 - filename: freepik-audio-isolation-api-openapi.yml
   format: yaml
   label: Freepik Audio Isolation API
@@ -57,12 +45,6 @@ api_specs:
   slug: freepik-flows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/freepik/openapi/freepik-flows-api-openapi.yml
-- filename: freepik-icons-api-openapi.yml
-  format: yaml
-  label: Freepik Icons API
-  slug: freepik-icons-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/freepik/openapi/freepik-icons-api-openapi.yml
 - filename: freepik-ideogram-image-edit-api-openapi.yml
   format: yaml
   label: Freepik Ideogram Image Edit API
@@ -411,18 +393,84 @@ api_specs:
   slug: freepik-video-upscaler-topaz-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/freepik/openapi/freepik-video-upscaler-topaz-api-openapi.yml
-- filename: freepik-videos-api-openapi.yml
-  format: yaml
-  label: Freepik Videos API
-  slug: freepik-videos-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/freepik/openapi/freepik-videos-api-openapi.yml
 - filename: freepik-voiceover-api-openapi.yml
   format: yaml
   label: Freepik Voiceover API
   slug: freepik-voiceover-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/freepik/openapi/freepik-voiceover-api-openapi.yml
+- filename: freepik-api-keys-api-openapi.yml
+  format: yaml
+  label: Freepik API keys API
+  slug: freepik-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-api-keys-api-openapi.yml
+- filename: freepik-audit-logs-api-openapi.yml
+  format: yaml
+  label: Freepik Audit logs API
+  slug: freepik-audit-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-audit-logs-api-openapi.yml
+- filename: freepik-budgets-api-openapi.yml
+  format: yaml
+  label: Freepik Budgets API
+  slug: freepik-budgets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-budgets-api-openapi.yml
+- filename: freepik-groups-api-openapi.yml
+  format: yaml
+  label: Freepik Groups API
+  slug: freepik-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-groups-api-openapi.yml
+- filename: freepik-members-api-openapi.yml
+  format: yaml
+  label: Freepik Members API
+  slug: freepik-members-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-members-api-openapi.yml
+- filename: freepik-permissions-api-openapi.yml
+  format: yaml
+  label: Freepik Permissions API
+  slug: freepik-permissions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-permissions-api-openapi.yml
+- filename: freepik-stock-audio-api-openapi.yml
+  format: yaml
+  label: Freepik Stock audio API
+  slug: freepik-stock-audio-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-stock-audio-api-openapi.yml
+- filename: freepik-video-depth-api-openapi.yml
+  format: yaml
+  label: Freepik Video Depth API
+  slug: freepik-video-depth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-video-depth-api-openapi.yml
+- filename: freepik-analytics-api-openapi.yml
+  format: yaml
+  label: Freepik Analytics API
+  slug: freepik-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-analytics-api-openapi.yml
+- filename: freepik-icons-api-openapi.yml
+  format: yaml
+  label: Freepik Icons API
+  slug: freepik-icons-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-icons-api-openapi.yml
+- filename: freepik-resources-api-openapi.yml
+  format: yaml
+  label: Freepik Resources API
+  slug: freepik-resources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-resources-api-openapi.yml
+- filename: freepik-videos-api-openapi.yml
+  format: yaml
+  label: Freepik Videos API
+  slug: freepik-videos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freepik/openapi/freepik-videos-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

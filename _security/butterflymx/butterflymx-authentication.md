@@ -138,15 +138,15 @@ source_yaml_url: https://artifacts.apis.io/butterflymx/authentication/butterflym
 summary_line: oauth2/apiKey · 2 schemes
 tags:
 - Access Control
-- physical-access
-- smart-intercom
+- Physical Access
+- Smart Intercom
 - PropTech
 - Property Management
 - Multifamily
 - Building Automation
 - Visitor Management
 - IoT
-- smart-locks
+- Smart Locks
 - OAuth
 - Webhook
 - Authentication

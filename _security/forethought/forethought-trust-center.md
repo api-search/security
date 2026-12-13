@@ -18,25 +18,23 @@ api_specs:
   slug: forethought-predictions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/forethought/openapi/forethought-predictions-api-openapi.yml
-certification_count: 2
-certifications:
-- SOC 2
-- GDPR
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: Forethought Trust Center
 name_suffix: Trust Center
-overview: Forethought maintains a public trust center documenting SOC 2 and GDPR compliance.
+overview: Forethought maintains a public trust center covering its security and compliance posture.
 provider_name: Forethought
 provider_slug: forethought
 slug: forethought-trust-center
 source_filename: forethought-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://forethought.ai/compliance\nurl: https://forethought.ai/compliance\ncertifications:\n- SOC 2\n- GDPR\nevidence:\n- source: https://forethought.ai/compliance\n  keywords:\n  - soc 2\n  - gdpr\n"
+source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://forethought.ai/compliance\nurl: https://forethought.ai/compliance\nevidence:\n- source: https://forethought.ai/compliance\n  keywords:\n  - soc 2\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/forethought/security/forethought-trust-center.yml
-summary_line: SOC 2, GDPR
+summary_line: trust center published
 tags:
 - Artificial Intelligence
 - Customer Service

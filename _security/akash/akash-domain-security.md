@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: akash-inference-api-openapi.yml
-  format: yaml
-  label: AkashML Inference API
-  slug: akashml-inference-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akash/openapi/akash-inference-api-openapi.yml
 - filename: akash-addresses-api-openapi.yml
   format: yaml
   label: Akash Network Addresses API
@@ -30,12 +24,6 @@ api_specs:
   slug: akash-api-keys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akash/openapi/akash-api-keys-api-openapi.yml
-- filename: akash-auth-api-openapi.yml
-  format: yaml
-  label: Akash Network Auth API
-  slug: akash-auth-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akash/openapi/akash-auth-api-openapi.yml
 - filename: akash-bank-api-openapi.yml
   format: yaml
   label: Akash Network Bank API
@@ -198,12 +186,6 @@ api_specs:
   slug: akash-tendermint-rpc-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akash/openapi/akash-tendermint-rpc-api-openapi.yml
-- filename: akash-transactions-api-openapi.yml
-  format: yaml
-  label: Akash Network Transactions API
-  slug: akash-transactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/akash/openapi/akash-transactions-api-openapi.yml
 - filename: akash-users-api-openapi.yml
   format: yaml
   label: Akash Network Users API
@@ -228,31 +210,73 @@ api_specs:
   slug: akash-walletsetting-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/akash/openapi/akash-walletsetting-api-openapi.yml
+- filename: akash-anthropic-api-openapi.yml
+  format: yaml
+  label: Akash Network Anthropic API
+  slug: akash-anthropic-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akash/openapi/akash-anthropic-api-openapi.yml
+- filename: akash-images-api-openapi.yml
+  format: yaml
+  label: Akash Network Images API
+  slug: akash-images-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akash/openapi/akash-images-api-openapi.yml
+- filename: akash-inference-api-openapi.yml
+  format: yaml
+  label: Akash Network Inference API
+  slug: akash-inference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akash/openapi/akash-inference-api-openapi.yml
+- filename: akash-models-api-openapi.yml
+  format: yaml
+  label: Akash Network Models API
+  slug: akash-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akash/openapi/akash-models-api-openapi.yml
+- filename: akash-auth-api-openapi.yml
+  format: yaml
+  label: Akash Network Auth API
+  slug: akash-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akash/openapi/akash-auth-api-openapi.yml
+- filename: akash-transactions-api-openapi.yml
+  format: yaml
+  label: Akash Network Transactions API
+  slug: akash-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/akash/openapi/akash-transactions-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: akash.network
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: akashnet.net
   spf: false
 hosts:
-- cert_expires: Sep  3 18:16:30 2026 GMT
+- cert_expires: Feb 14 15:26:07 2027 GMT
   host: akash.network
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  3 18:16:30 2026 GMT
+- cert_expires: Feb 28 02:01:42 2027 GMT
   host: console-api.akash.network
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  5 13:35:28 2026 GMT
+- cert_expires: Jan 31 20:36:49 2027 GMT
   host: api.akashnet.net
   hsts: null
   https: true
@@ -270,7 +294,7 @@ slug: akash-domain-security
 source_filename: akash-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: akash.network\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  3 18:16:30 2026 GMT\n  hsts: false\n- host: console-api.akash.network\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  3 18:16:30 2026 GMT\n  hsts: null\n- host: api.akashnet.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  5 13:35:28 2026 GMT\n  hsts: null\ndomains:\n- domain: akash.network\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: akashnet.net\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: akash.network\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 15:26:07 2027 GMT\n  hsts: false\n- host: console-api.akash.network\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 02:01:42 2027 GMT\n  hsts: null\n- host: api.akashnet.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 20:36:49 2027 GMT\n  hsts: null\ndomains:\n- domain: akash.network\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: akashnet.net\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/akash/security/akash-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

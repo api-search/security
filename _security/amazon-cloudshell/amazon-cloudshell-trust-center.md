@@ -23,7 +23,7 @@ source_yaml_url: https://artifacts.apis.io/amazon-cloudshell/security/amazon-clo
 summary_line: PCI DSS, HIPAA, FedRAMP, GDPR, FIPS 140
 tags:
 - Amazon Web Services
-- CloudShell
+- Cloud Shell
 - Terminal
 - CLI
 - Browser-Based

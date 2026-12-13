@@ -158,6 +158,12 @@ api_specs:
   slug: argyle-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/argyle/openapi/argyle-webhooks-api-openapi.yml
+- filename: argyle-webhook-management-api-openapi.yml
+  format: yaml
+  label: Argyle Webhook management API
+  slug: argyle-webhook-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argyle/openapi/argyle-webhook-management-api-openapi.yml
 auth_types:
 - http
 description: ''
@@ -195,4 +201,6 @@ tags:
 - Employment History
 - Earned Wage Access
 - Direct Deposit
+- Fintech
+- Verification
 ---

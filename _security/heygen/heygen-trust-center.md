@@ -72,25 +72,26 @@ api_specs:
   slug: heygen-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/heygen/openapi/heygen-webhooks-api-openapi.yml
-certification_count: 2
+certification_count: 3
 certifications:
 - SOC 2
-- ISO 27001
+- HIPAA
+- GDPR
 description: ''
 kind: trust-center
 layout: security
 name: HeyGen Trust Center
 name_suffix: Trust Center
-overview: HeyGen maintains a public trust center documenting SOC 2 and ISO 27001 compliance.
+overview: HeyGen maintains a public trust center documenting SOC 2, HIPAA, and GDPR compliance.
 provider_name: HeyGen
 provider_slug: heygen
 slug: heygen-trust-center
 source_filename: heygen-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://security.heygen.com/\nurl: https://security.heygen.com/\ncertifications:\n- SOC 2\n- ISO 27001\nevidence:\n- source: https://security.heygen.com/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - trust center\n"
+source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://security.heygen.com/\nurl: https://security.heygen.com/\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://security.heygen.com/\n  keywords:\n  - soc 2\n  - hipaa\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/heygen/security/heygen-trust-center.yml
-summary_line: SOC 2, ISO 27001
+summary_line: SOC 2, HIPAA, GDPR
 tags:
 - Artificial Intelligence
 - Generative AI

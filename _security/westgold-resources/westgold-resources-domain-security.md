@@ -1,11 +1,17 @@
 ---
 api_specs:
-- filename: westgold-resources-openapi-generated.yml
+- filename: westgold-resources-default-api-openapi.yml
   format: yaml
-  label: Westgold Resources API
-  slug: westgold-resources-api
+  label: Westgold Resources ... API
+  slug: westgold-resources-default-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/westgold-resources/openapi/_ae-authored/westgold-resources-openapi-generated.yml
+  url: https://artifacts.apis.io/westgold-resources/openapi/westgold-resources-default-api-openapi.yml
+- filename: westgold-resources-provisioning-api-openapi.yml
+  format: yaml
+  label: Westgold Resources Provisioning API
+  slug: westgold-resources-provisioning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/westgold-resources/openapi/westgold-resources-provisioning-api-openapi.yml
 description: ''
 domains:
 - caa: []

@@ -90,16 +90,25 @@ api_specs:
   slug: capepartners-fr-valuation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/capepartners-fr/openapi/capepartners-fr-valuation-api-openapi.yml
+- filename: capepartners-fr-documents-api-openapi.yml
+  format: yaml
+  label: Cape Partners Documents API
+  slug: capepartners-fr-documents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/capepartners-fr/openapi/capepartners-fr-documents-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: capepartners.fr
   spf: true
 hosts:
-- cert_expires: Jan  5 12:21:56 2027 GMT
+- cert_expires: Mar  5 13:37:33 2027 GMT
   host: www.capepartners.fr
   hsts: true
   hsts_max_age: 15552000
@@ -120,7 +129,7 @@ slug: capepartners-fr-domain-security
 source_filename: capepartners-fr-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.capepartners.fr\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  5 12:21:56 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: sniffer.capepartners.fr\n  https: false\ndomains:\n- domain: capepartners.fr\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.capepartners.fr\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 13:37:33 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: sniffer.capepartners.fr\n  https: false\ndomains:\n- domain: capepartners.fr\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/capepartners-fr/security/capepartners-fr-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

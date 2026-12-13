@@ -276,35 +276,53 @@ api_specs:
   slug: covalent-graph-ql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/covalent/openapi/covalent-graph-ql-api-openapi.yml
+- filename: covalent-balances-api-openapi.yml
+  format: yaml
+  label: Covalent Balances API
+  slug: covalent-balances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/covalent/openapi/covalent-balances-api-openapi.yml
+- filename: covalent-security-api-openapi.yml
+  format: yaml
+  label: Covalent Security API
+  slug: covalent-security-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/covalent/openapi/covalent-security-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: covalenthq.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: goldrush.dev
   spf: true
 hosts:
-- cert_expires: Sep  4 08:32:44 2026 GMT
+- cert_expires: Mar  1 02:32:54 2027 GMT
   host: www.covalenthq.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  4 02:11:03 2026 GMT
+- cert_expires: Feb 28 17:41:29 2027 GMT
   host: goldrush.dev
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 24 14:55:08 2026 GMT
-  host: api.covalenthq.com
+- cert_expires: Jan 30 06:48:51 2027 GMT
+  host: hypercore.goldrushdata.com
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -321,7 +339,7 @@ slug: covalent-domain-security
 source_filename: covalent-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.covalenthq.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  4 08:32:44 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: goldrush.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  4 02:11:03 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.covalenthq.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 24 14:55:08 2026 GMT\n  hsts: null\ndomains:\n- domain: covalenthq.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: goldrush.dev\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.covalenthq.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 02:32:54 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: goldrush.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 17:41:29 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: hypercore.goldrushdata.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 06:48:51 2027 GMT\n  hsts: null\ndomains:\n- domain: covalenthq.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: goldrush.dev\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/covalent/security/covalent-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
@@ -333,7 +351,7 @@ tags:
 - DeFi
 - NFT
 - Hyperliquid
-- GoldRush
+- Gold Rush
 - AI Agents
 - Real-Time
 - Ethereum

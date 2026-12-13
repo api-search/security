@@ -39,7 +39,7 @@ source_yaml_url: https://artifacts.apis.io/zerorank-ai/security/zerorank-ai-doma
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Artificial Intelligence
-- SearchVisibility
+- Search Visibility
 - Analytics
 - Platform
 - Company

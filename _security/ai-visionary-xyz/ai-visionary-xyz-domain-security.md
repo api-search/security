@@ -64,7 +64,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Artificial Intelligence
 - Data-Structuring
-- AI-Readiness
+- AI Readiness
 - Knowledge-Representation
 - Services
 ---

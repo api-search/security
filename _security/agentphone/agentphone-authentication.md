@@ -111,6 +111,12 @@ api_specs:
   slug: agentphone-whatsapp-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agentphone/openapi/agentphone-whatsapp-api-openapi.yml
+- filename: agentphone-caller-name-api-openapi.yml
+  format: yaml
+  label: AgentPhone caller name API
+  slug: agentphone-caller-name-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentphone/openapi/agentphone-caller-name-api-openapi.yml
 - filename: agentphone-subaccounts-api-openapi.yml
   format: yaml
   label: AgentPhone Subaccounts API
@@ -173,5 +179,5 @@ tags:
 - Communications
 - Webhook
 - MCP
-- iMessage
+- I Message
 ---

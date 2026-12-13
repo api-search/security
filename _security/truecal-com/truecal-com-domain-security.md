@@ -36,7 +36,7 @@ tags:
 - Company
 - Health
 - Nutrition
-- AI
+- Artificial Intelligence
 - Mobile
 - Web
 ---

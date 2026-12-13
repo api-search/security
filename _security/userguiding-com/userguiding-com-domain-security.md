@@ -52,5 +52,5 @@ tags:
 - Knowledge Base
 - AI Assistant
 - Security
-- Integrations
+- Integration
 ---

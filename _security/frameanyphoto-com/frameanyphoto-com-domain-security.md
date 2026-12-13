@@ -73,5 +73,5 @@ tags:
 - Print
 - Photography
 - E-Commerce
-- FineArt
+- Fine Art
 ---

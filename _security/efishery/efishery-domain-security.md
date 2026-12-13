@@ -32,7 +32,7 @@ tags:
 - Company
 - Aquaculture
 - AgTech
-- FishTech
+- Fish Tech
 - IoT
 - Fintech
 - Marketplace

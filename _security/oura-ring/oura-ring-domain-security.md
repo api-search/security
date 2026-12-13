@@ -132,44 +132,83 @@ api_specs:
   slug: oura-ring-workout-routes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-workout-routes-api-openapi.yml
+- filename: oura-ring-account-api-openapi.yml
+  format: yaml
+  label: Oura Account API
+  slug: oura-ring-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-account-api-openapi.yml
+- filename: oura-ring-auth-cookie-api-openapi.yml
+  format: yaml
+  label: Oura Auth Cookie API
+  slug: oura-ring-auth-cookie-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-auth-cookie-api-openapi.yml
+- filename: oura-ring-auth-flow-api-openapi.yml
+  format: yaml
+  label: Oura Auth Flow API
+  slug: oura-ring-auth-flow-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-auth-flow-api-openapi.yml
+- filename: oura-ring-me-api-openapi.yml
+  format: yaml
+  label: Oura Me API
+  slug: oura-ring-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-me-api-openapi.yml
+- filename: oura-ring-xsrf-api-openapi.yml
+  format: yaml
+  label: Oura Xsrf API
+  slug: oura-ring-xsrf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-xsrf-api-openapi.yml
 description: ''
 domains:
 - caa:
+  - 0 issue "amazon.com"
   - 0 issue "digicert.com"
   - 0 issue "letsencrypt.org"
   - 0 iodef "mailto:security@ouraring.com"
-  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: ouraring.com
   spf: true
 hosts:
+- cert_expires: May 22 09:29:13 2027 GMT
+  host: www.ouraring.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
 - cert_expires: Mar 10 23:59:59 2027 GMT
   host: ouraring.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 11 23:59:59 2026 GMT
+- cert_expires: Apr 28 23:59:59 2027 GMT
   host: cloud.ouraring.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Oura Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Oura, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Oura, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Oura
 provider_slug: oura-ring
 slug: oura-ring-domain-security
 source_filename: oura-ring-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ouraring.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: cloud.ouraring.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 11 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: ouraring.com\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@ouraring.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ouraring.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 22 09:29:13 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: ouraring.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: cloud.ouraring.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 28 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: ouraring.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@ouraring.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/oura-ring/security/oura-ring-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -184,7 +223,7 @@ tags:
 - Resilience
 - Ring
 - Sleep
-- SpO2
+- SP O2
 - Stress
 - Wearables
 - Wellness

@@ -3,6 +3,48 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
+- filename: arkham-search-api-openapi.yml
+  format: yaml
+  label: Arkham Search API
+  slug: arkham-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-search-api-openapi.yml
+- filename: arkham-analytics-api-openapi.yml
+  format: yaml
+  label: Arkham Analytics API
+  slug: arkham-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-analytics-api-openapi.yml
+- filename: arkham-hypercore-api-openapi.yml
+  format: yaml
+  label: Arkham Hypercore API
+  slug: arkham-hypercore-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-hypercore-api-openapi.yml
+- filename: arkham-risk-api-openapi.yml
+  format: yaml
+  label: Arkham Risk API
+  slug: arkham-risk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-risk-api-openapi.yml
+- filename: arkham-subscription-api-openapi.yml
+  format: yaml
+  label: Arkham Subscription API
+  slug: arkham-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-subscription-api-openapi.yml
+- filename: arkham-user-api-openapi.yml
+  format: yaml
+  label: Arkham User API
+  slug: arkham-user-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-user-api-openapi.yml
+- filename: arkham-org-api-openapi.yml
+  format: yaml
+  label: Arkham Org API
+  slug: arkham-org-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-org-api-openapi.yml
 - filename: arkham-arkm-api-openapi.yml
   format: yaml
   label: Arkham Arkm API
@@ -57,6 +99,12 @@ api_specs:
   slug: arkham-loans-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arkham/openapi/arkham-loans-api-openapi.yml
+- filename: arkham-market-data-api-openapi.yml
+  format: yaml
+  label: Arkham Market Data API
+  slug: arkham-market-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arkham/openapi/arkham-market-data-api-openapi.yml
 - filename: arkham-networks-api-openapi.yml
   format: yaml
   label: Arkham Networks API
@@ -117,18 +165,6 @@ api_specs:
   slug: arkham-ws-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arkham/openapi/arkham-ws-api-openapi.yml
-- filename: arkham-search-api-openapi.yml
-  format: yaml
-  label: Arkham Search API
-  slug: arkham-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arkham/openapi/arkham-search-api-openapi.yml
-- filename: arkham-market-data-api-openapi.yml
-  format: yaml
-  label: Arkham Market Data API
-  slug: arkham-market-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/arkham/openapi/arkham-market-data-api-openapi.yml
 auth_types:
 - apiKey
 description: ''
@@ -170,4 +206,10 @@ tags:
 - Market Data
 - DeFi
 - Risk Scoring
+- Onchain Intelligence
+- Entity Resolution
+- Cryptocurrency Exchange
+- Trading
+- Web3
+- Real-Time
 ---

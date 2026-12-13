@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: europe-pmc-openapi-generated.yml
-  format: yaml
-  label: Europe PMC API
-  slug: europe-pmc-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/europe-pmc/openapi/_ae-authored/europe-pmc-openapi-generated.yml
 - filename: europe-pmc-europepmc-api-openapi.yml
   format: yaml
   label: Europe PMC Europepmc API

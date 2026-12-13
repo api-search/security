@@ -50,6 +50,6 @@ tags:
 - Restaking
 - Vault
 - Web3 Infrastructure
-- Non-Custodial
+- Non-custodial
 - Cryptocurrency
 ---

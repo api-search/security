@@ -203,16 +203,19 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: bytebase.com
   spf: true
 hosts:
-- cert_expires: Sep 20 13:15:27 2026 GMT
+- cert_expires: Jan 17 01:11:42 2027 GMT
   host: www.bytebase.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  2 14:56:34 2026 GMT
+- cert_expires: Jan 28 19:53:10 2027 GMT
   host: docs.bytebase.com
   hsts: true
   hsts_max_age: 63072000
@@ -233,7 +236,7 @@ slug: bytebase-domain-security
 source_filename: bytebase-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bytebase.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 13:15:27 2026 GMT\n  hsts: false\n- host: docs.bytebase.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 14:56:34 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: demo.bytebase.com\n  https: false\ndomains:\n- domain: bytebase.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bytebase.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 01:11:42 2027 GMT\n  hsts: false\n- host: docs.bytebase.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 19:53:10 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: demo.bytebase.com\n  https: false\ndomains:\n- domain: bytebase.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bytebase/security/bytebase-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

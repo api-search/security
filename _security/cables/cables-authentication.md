@@ -37,12 +37,12 @@ tags:
 - x402
 - Pay-per-call
 - Machine Learning
-- tensorflow-js
+- Tensorflow JS
 - Natural Language Processing
 - Computer Vision
 - Social Media Analytics
 - OpenAPI
 - Solana
 - Crypto Payments
-- testnet-devnet
+- Testnet Devnet
 ---

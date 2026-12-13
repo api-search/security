@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: datawebot-com-openapi.yml
+  format: yaml
+  label: datawebot Jobs API
+  slug: datawebot-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/datawebot-com/openapi/datawebot-com-openapi.yml
 auth_types: []
 description: ''
 kind: authentication
@@ -33,4 +40,7 @@ tags:
 - Artificial Intelligence
 - Data
 - Marketplace
+- Price Comparison
+- Web Scraping
+- MCP
 ---

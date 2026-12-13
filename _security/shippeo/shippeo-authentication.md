@@ -33,7 +33,7 @@ description: ''
 kind: authentication
 layout: security
 mechanism_count: 2
-method: researched
+method: derived
 name: Shippeo Authentication
 name_suffix: Authentication
 oauth_flows: []
@@ -58,7 +58,7 @@ slug: shippeo-authentication
 source_filename: shippeo-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-12'\nmethod: researched\nsource: developers.shippeo.com portal + public product documentation\nsummary:\n  types:\n  - oauth2\n  - http\nschemes:\n- name: oauth2ClientCredentials\n  type: oauth2\n  flow: clientCredentials\n  description: >-\n    OAuth2 client-credentials. A client_id / client_secret pair is issued when\n    you create an application in the Shippeo Developer Portal (each application\n    corresponds to an API user / clientID). The client credentials are\n    exchanged for an access token, which is then presented on API calls. The\n    exact token endpoint is documented in the login-gated portal and is not\n    reproduced here.\n  sources:\n  - https://developers.shippeo.com/\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  description: >-\n    The OAuth2 access token is presented on each request as\n    `Authorization: Bearer ACCESS_TOKEN`.\n  sources:\n  - openapi/shippeo-openapi.yml\nnotes: >-\n  Shippeo is enterprise, customer-provisioned\
+source_yaml: "generated: '2026-07-12'\nmethod: derived\nsource: developers.shippeo.com portal + public product documentation\nsummary:\n  types:\n  - oauth2\n  - http\nschemes:\n- name: oauth2ClientCredentials\n  type: oauth2\n  flow: clientCredentials\n  description: >-\n    OAuth2 client-credentials. A client_id / client_secret pair is issued when\n    you create an application in the Shippeo Developer Portal (each application\n    corresponds to an API user / clientID). The client credentials are\n    exchanged for an access token, which is then presented on API calls. The\n    exact token endpoint is documented in the login-gated portal and is not\n    reproduced here.\n  sources:\n  - https://developers.shippeo.com/\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  description: >-\n    The OAuth2 access token is presented on each request as\n    `Authorization: Bearer ACCESS_TOKEN`.\n  sources:\n  - openapi/shippeo-openapi.yml\nnotes: >-\n  Shippeo is enterprise, customer-provisioned\
   \ - API credentials require a\n  contracted account. Shippeo additionally supports SSO with just-in-time (JIT)\n  user provisioning for platform/portal users, which is a login mechanism for\n  humans rather than an API authentication scheme.\n"
 source_yaml_url: https://artifacts.apis.io/shippeo/authentication/shippeo-authentication.yml
 summary_line: oauth2/http · 2 schemes

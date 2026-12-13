@@ -65,7 +65,7 @@ summary_line: SOC 2, PCI DSS, HIPAA
 tags:
 - VPN
 - Mesh Networking
-- WireGuard
+- Wire Guard
 - Zero Trust
 - Networking
 - Identity

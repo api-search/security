@@ -26,7 +26,7 @@ source_yaml_url: https://artifacts.apis.io/graze-social/authentication/graze-soc
 summary_line: 1 scheme
 tags:
 - Social
-- FeedBuilder
+- Feed Builder
 - Bluesky
 - Software-as-a-Service
 ---

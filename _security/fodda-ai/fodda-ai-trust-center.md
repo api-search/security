@@ -36,18 +36,6 @@ api_specs:
   slug: fodda-ai-copilot-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-copilot-api-openapi.yml
-- filename: fodda-ai-graph-slice-api-openapi.yml
-  format: yaml
-  label: Fodda (PSFK) Graph Slice API
-  slug: fodda-ai-graph-slice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-graph-slice-api-openapi.yml
-- filename: fodda-ai-graphs-api-openapi.yml
-  format: yaml
-  label: Fodda (PSFK) Graphs API
-  slug: fodda-ai-graphs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-graphs-api-openapi.yml
 - filename: fodda-ai-health-api-openapi.yml
   format: yaml
   label: Fodda (PSFK) Health API
@@ -108,6 +96,42 @@ api_specs:
   slug: fodda-ai-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-user-api-openapi.yml
+- filename: fodda-ai-human-agents-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Human Agents API
+  slug: fodda-ai-human-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-human-agents-api-openapi.yml
+- filename: fodda-ai-catalog-okf-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Catalog.okf API
+  slug: fodda-ai-catalog-okf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-catalog-okf-api-openapi.yml
+- filename: fodda-ai-experts-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Experts API
+  slug: fodda-ai-experts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-experts-api-openapi.yml
+- filename: fodda-ai-intelligence-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Intelligence API
+  slug: fodda-ai-intelligence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-intelligence-api-openapi.yml
+- filename: fodda-ai-graph-slice-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Graph Slice API
+  slug: fodda-ai-graph-slice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-graph-slice-api-openapi.yml
+- filename: fodda-ai-graphs-api-openapi.yml
+  format: yaml
+  label: Fodda (PSFK) Graphs API
+  slug: fodda-ai-graphs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fodda-ai/openapi/fodda-ai-graphs-api-openapi.yml
 certification_count: 0
 certifications: []
 description: ''

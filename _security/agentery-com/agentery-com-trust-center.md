@@ -25,6 +25,6 @@ tags:
 - Pricing
 - Data
 - Analytics
-- AgentEconomy
+- Agent Economy
 trust_url: https://agentery.com/agents/security
 ---

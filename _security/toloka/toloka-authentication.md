@@ -107,7 +107,7 @@ summary_line: apiKey · 1 scheme
 tags:
 - Data Labeling
 - Crowdsourcing
-- Human-in-the-Loop
+- Human-in-the-loop
 - Training Data
 - Artificial Intelligence
 ---

@@ -80,7 +80,7 @@ summary_line: 1 scheme
 tags:
 - Naming
 - Artificial Intelligence
-- NamingTools
+- Naming Tools
 - Domain Check
 - Software-as-a-Service
 ---

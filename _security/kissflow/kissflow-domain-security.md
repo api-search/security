@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Low-Code
 - Workflow Automation
-- enterprise-apps
+- Enterprise Apps
 - Integration
 - Digital Transformation
 - Company

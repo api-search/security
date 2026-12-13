@@ -23,7 +23,7 @@ tags:
 - Mobile Learning
 - Workforce Development
 - Microlearning
-- SkillBuilding
+- Skill Building
 - Company
 trust_url: https://trust.cell-ed.com/
 ---

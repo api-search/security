@@ -1929,6 +1929,12 @@ api_specs:
   slug: engineering-platform-web-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/engineering-platform/openapi/engineering-platform-web-search-api-openapi.yml
+- filename: engineering-platform-github-v3-rest-api-api-openapi.yml
+  format: yaml
+  label: APIs.io Engineering Platform GitHub V3 REST API
+  slug: engineering-platform-github-v3-rest-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/engineering-platform/openapi/engineering-platform-github-v3-rest-api-api-openapi.yml
 auth_types:
 - apiKey
 - http
@@ -2004,4 +2010,7 @@ tags:
 - APIs.io
 - Engineering
 - Platform
+- Infrastructure
+- Cloud
+- Software-as-a-Service
 ---

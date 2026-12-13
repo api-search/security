@@ -55,6 +55,6 @@ tags:
 - SBM Bank India
 - Equitas Small Finance Bank
 - IDFC FIRST Bank
-- RuPay
+- RU Pay
 - Mobile Banking
 ---

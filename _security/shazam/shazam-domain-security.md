@@ -39,40 +39,45 @@ api_specs:
 description: ''
 domains:
 - caa:
+  - 0 issue "pki.apple.com"
   - 0 issuewild "pki.apple.com"
   - 0 iodef "mailto:contact_pki@apple.com"
-  - 0 issue "pki.apple.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: shazam.com
   spf: true
 - caa:
+  - 0 issue "pki.apple.com"
   - 0 issuewild "pki.apple.com"
   - 0 iodef "mailto:contact_pki@apple.com"
-  - 0 issue "pki.apple.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: apple.com
   spf: true
 hosts:
-- cert_expires: Aug 27 00:00:00 2026 GMT
+- cert_expires: Feb 11 20:20:37 2027 GMT
   host: www.shazam.com
   hsts: true
   hsts_max_age: 31557600
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 27 17:10:52 2026 GMT
+- cert_expires: Feb 11 18:46:03 2027 GMT
   host: developer.apple.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 18 08:42:50 2026 GMT
-  host: rapidapi.com
-  hsts: true
-  hsts_max_age: 31536000
+- cert_expires: Jan 26 19:48:34 2027 GMT
+  host: amp.shazam.com
+  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -81,14 +86,15 @@ layout: security
 method: probed
 name: Shazam Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Shazam, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Shazam, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Shazam
 provider_slug: shazam
 slug: shazam-domain-security
 source_filename: shazam-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.shazam.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 27 00:00:00 2026 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: developer.apple.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 27 17:10:52 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: rapidapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 08:42:50 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: shazam.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"pki.apple.com\"\n  - 0 iodef \"mailto:contact_pki@apple.com\"\n  - 0 issue \"pki.apple.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: apple.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"pki.apple.com\"\n  - 0 iodef \"mailto:contact_pki@apple.com\"\n  - 0 issue \"pki.apple.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.shazam.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 20:20:37 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: developer.apple.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 18:46:03 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: amp.shazam.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 19:48:34 2027 GMT\n  hsts: null\ndomains:\n- domain: shazam.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.apple.com\"\n  - 0 issuewild \"pki.apple.com\"\n  - 0 iodef \"mailto:contact_pki@apple.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n- domain: apple.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.apple.com\"\n  - 0 issuewild \"pki.apple.com\"\n  - 0 iodef \"mailto:contact_pki@apple.com\"\n  spf: true\n  dmarc:\
+  \ true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/shazam/security/shazam-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

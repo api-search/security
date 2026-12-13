@@ -141,12 +141,6 @@ api_specs:
   slug: datadog-attributes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/datadog/openapi/datadog-attributes-api-openapi.yml
-- filename: datadog-audit-api-openapi.yml
-  format: yaml
-  label: Datadog Audit API
-  slug: datadog-audit-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/datadog/openapi/datadog-audit-api-openapi.yml
 - filename: datadog-available-api-openapi.yml
   format: yaml
   label: Datadog Available API
@@ -261,12 +255,6 @@ api_specs:
   slug: datadog-custom-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/datadog/openapi/datadog-custom-api-openapi.yml
-- filename: datadog-dashboards-api-openapi.yml
-  format: yaml
-  label: Datadog Dashboards API
-  slug: datadog-dashboards-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/datadog/openapi/datadog-dashboards-api-openapi.yml
 - filename: datadog-definition-api-openapi.yml
   format: yaml
   label: Datadog Definition API
@@ -639,12 +627,6 @@ api_specs:
   slug: datadog-specific-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/datadog/openapi/datadog-specific-api-openapi.yml
-- filename: datadog-teams-api-openapi.yml
-  format: yaml
-  label: Datadog Teams API
-  slug: datadog-teams-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/datadog/openapi/datadog-teams-api-openapi.yml
 - filename: datadog-update-api-openapi.yml
   format: yaml
   label: Datadog Update API

@@ -79,7 +79,7 @@ source_yaml_url: https://artifacts.apis.io/vidmob/security/vidmob-domain-securit
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Creative Intelligence
-- creative-data
+- Creative Data
 - Advertising
 - Marketing
 - Media Measurement

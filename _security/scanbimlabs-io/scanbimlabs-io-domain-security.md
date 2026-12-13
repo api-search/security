@@ -1,4 +1,35 @@
 ---
+api_specs:
+- filename: scanbimlabs-io-auth-api-openapi.yml
+  format: yaml
+  label: scanbimlabs-io Auth API
+  slug: scanbimlabs-io-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scanbimlabs-io/openapi/scanbimlabs-io-auth-api-openapi.yml
+- filename: scanbimlabs-io-cde-api-openapi.yml
+  format: yaml
+  label: scanbimlabs-io Cde API
+  slug: scanbimlabs-io-cde-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scanbimlabs-io/openapi/scanbimlabs-io-cde-api-openapi.yml
+- filename: scanbimlabs-io-keys-api-openapi.yml
+  format: yaml
+  label: scanbimlabs-io Keys API
+  slug: scanbimlabs-io-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scanbimlabs-io/openapi/scanbimlabs-io-keys-api-openapi.yml
+- filename: scanbimlabs-io-morpheon-api-openapi.yml
+  format: yaml
+  label: scanbimlabs-io Morpheon API
+  slug: scanbimlabs-io-morpheon-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scanbimlabs-io/openapi/scanbimlabs-io-morpheon-api-openapi.yml
+- filename: scanbimlabs-io-zapier-api-openapi.yml
+  format: yaml
+  label: scanbimlabs-io Zapier API
+  slug: scanbimlabs-io-zapier-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scanbimlabs-io/openapi/scanbimlabs-io-zapier-api-openapi.yml
 description: ''
 domains:
 - caa:

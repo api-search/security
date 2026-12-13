@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: demandware-organizations-api-openapi.yml
+  format: yaml
+  label: Demandware Organizations API
+  slug: demandware-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/demandware/openapi/demandware-organizations-api-openapi.yml
 auth_types:
 - oauth2
 description: Salesforce B2C Commerce (Demandware) authentication documented from the SCAPI and OCAPI authorization guides. No OpenAPI is captured in this repo yet, so this profile is searched from the docs rather than derived from securitySchemes.

@@ -40,8 +40,8 @@ source_yaml_url: https://artifacts.apis.io/refetch-cloud/security/refetch-cloud-
 summary_line: TLSv1.3
 tags:
 - Company
-- AI
-- WebFetching
+- Artificial Intelligence
+- Web Fetching
 - Automation
-- DataExtraction
+- Data Extraction
 ---

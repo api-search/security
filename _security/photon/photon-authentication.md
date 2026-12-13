@@ -20,6 +20,12 @@ api_specs:
   slug: photon-onboarding-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/photon/openapi/photon-onboarding-api-openapi.yml
+- filename: photon-graph-ql-api-openapi.yml
+  format: yaml
+  label: Photon Graph QL API
+  slug: photon-graph-ql-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/photon/openapi/photon-graph-ql-api-openapi.yml
 auth_types:
 - oauth2
 - http
@@ -28,12 +34,12 @@ kind: authentication
 layout: security
 mechanism_count: 2
 method: searched
-name: Photon Authentication
+name: Photon Health Authentication
 name_suffix: Authentication
 oauth_flows:
 - clientCredentials
-overview: Photon secures its APIs with oauth2 and http across 2 declared security schemes, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the clientCredentials flow(s).
-provider_name: Photon
+overview: Photon Health secures its APIs with oauth2 and http across 2 declared security schemes, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the clientCredentials flow(s).
+provider_name: Photon Health
 provider_slug: photon
 scheme_count: 2
 schemes:

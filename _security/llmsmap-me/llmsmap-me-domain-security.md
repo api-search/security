@@ -44,8 +44,8 @@ source_yaml_url: https://artifacts.apis.io/llmsmap-me/security/llmsmap-me-domain
 summary_line: TLSv1.3 · HSTS
 tags:
 - Directory
-- AI-Readiness
-- Llms.txt
+- AI Readiness
+- llms.txt
 - Llms Full.txt
 - Generators
 - Crawlers

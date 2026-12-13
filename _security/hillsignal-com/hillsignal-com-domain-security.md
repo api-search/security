@@ -38,7 +38,7 @@ source_yaml: "generated: '2026-11-11'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/hillsignal-com/security/hillsignal-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- HillSignal
+- Hill Signal
 - Data Intelligence
 - Government
 - Finance

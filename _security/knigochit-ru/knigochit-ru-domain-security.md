@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Books
 - Russian
-- OnlinePlatform
+- Online Platform
 - Catalog
 - Literature
 ---

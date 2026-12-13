@@ -34,8 +34,8 @@ source_yaml_url: https://artifacts.apis.io/openkrill-app/authentication/openkril
 summary_line: 1 scheme
 tags:
 - Company
-- MarineBiology
+- Marine Biology
 - Data Analytics
-- EnvironmentalResearch
+- Environmental Research
 - Open Data
 ---

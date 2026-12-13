@@ -106,7 +106,7 @@ summary_line: 1 scheme
 tags:
 - Company
 - OpenAI Codex
-- usage-limits
+- Usage Limits
 - Forecasting
 - Alerts
 - MCP

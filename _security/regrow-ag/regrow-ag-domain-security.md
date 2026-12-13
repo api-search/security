@@ -41,6 +41,9 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-04'
+    published: false
   dnssec: false
   domain: regrow.ag
   spf: true
@@ -56,7 +59,7 @@ hosts:
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 22 22:23:06 2026 GMT
+- cert_expires: Jan  3 07:49:14 2027 GMT
   host: api.regrow.ag
   hsts: null
   https: true
@@ -74,7 +77,7 @@ slug: regrow-ag-domain-security
 source_filename: regrow-ag-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.regrow.ag\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 02:43:03 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.regrow.ag\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 03:24:10 2027 GMT\n  hsts: null\n- host: api.regrow.ag\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 22 22:23:06 2026 GMT\n  hsts: null\ndomains:\n- domain: regrow.ag\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.regrow.ag\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 02:43:03 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.regrow.ag\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 03:24:10 2027 GMT\n  hsts: null\n- host: api.regrow.ag\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  3 07:49:14 2027 GMT\n  hsts: null\ndomains:\n- domain: regrow.ag\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-04'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/regrow-ag/security/regrow-ag-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

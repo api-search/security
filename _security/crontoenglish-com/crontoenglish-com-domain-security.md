@@ -54,6 +54,6 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Cron
 - Translator
-- CronExpressions
+- Cron Expressions
 - Scheduler
 ---

@@ -36,7 +36,7 @@ tags:
 - Artificial Intelligence
 - Mail
 - Certified Mail
-- LetterService
+- Letter Service
 - Automation
 - Company
 ---

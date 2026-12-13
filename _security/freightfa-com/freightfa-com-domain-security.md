@@ -35,5 +35,5 @@ tags:
 - Artificial Intelligence
 - Freight
 - Logistics
-- RateBenchmarks
+- Rate Benchmarks
 ---

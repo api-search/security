@@ -1,6 +1,79 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: argus-enterprise-authentication-api-openapi.yml
+  format: yaml
+  label: ARGUS Enterprise Authentication API
+  slug: argus-enterprise-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argus/openapi/argus-enterprise-authentication-api-openapi.yml
+- filename: argus-enterprise-cash-flows-api-openapi.yml
+  format: yaml
+  label: ARGUS Enterprise Cash Flows API
+  slug: argus-enterprise-cash-flows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argus/openapi/argus-enterprise-cash-flows-api-openapi.yml
+- filename: argus-enterprise-events-api-openapi.yml
+  format: yaml
+  label: ARGUS Enterprise Events API
+  slug: argus-enterprise-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argus/openapi/argus-enterprise-events-api-openapi.yml
+- filename: argus-enterprise-health-api-openapi.yml
+  format: yaml
+  label: ARGUS Enterprise Health API
+  slug: argus-enterprise-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argus/openapi/argus-enterprise-health-api-openapi.yml
+- filename: argus-enterprise-leases-api-openapi.yml
+  format: yaml
+  label: ARGUS Enterprise Leases API
+  slug: argus-enterprise-leases-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argus/openapi/argus-enterprise-leases-api-openapi.yml
+- filename: argus-enterprise-portfolios-api-openapi.yml
+  format: yaml
+  label: ARGUS Enterprise Portfolios API
+  slug: argus-enterprise-portfolios-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argus/openapi/argus-enterprise-portfolios-api-openapi.yml
+- filename: argus-enterprise-properties-api-openapi.yml
+  format: yaml
+  label: ARGUS Enterprise Properties API
+  slug: argus-enterprise-properties-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argus/openapi/argus-enterprise-properties-api-openapi.yml
+- filename: argus-enterprise-reports-api-openapi.yml
+  format: yaml
+  label: ARGUS Enterprise Reports API
+  slug: argus-enterprise-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argus/openapi/argus-enterprise-reports-api-openapi.yml
+- filename: argus-enterprise-subscriptions-api-openapi.yml
+  format: yaml
+  label: ARGUS Enterprise Subscriptions API
+  slug: argus-enterprise-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argus/openapi/argus-enterprise-subscriptions-api-openapi.yml
+- filename: argus-enterprise-tenants-api-openapi.yml
+  format: yaml
+  label: ARGUS Enterprise Tenants API
+  slug: argus-enterprise-tenants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argus/openapi/argus-enterprise-tenants-api-openapi.yml
+- filename: argus-enterprise-users-api-openapi.yml
+  format: yaml
+  label: ARGUS Enterprise Users API
+  slug: argus-enterprise-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argus/openapi/argus-enterprise-users-api-openapi.yml
+- filename: argus-enterprise-valuations-api-openapi.yml
+  format: yaml
+  label: ARGUS Enterprise Valuations API
+  slug: argus-enterprise-valuations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argus/openapi/argus-enterprise-valuations-api-openapi.yml
 auth_types: []
 description: Authentication profile for the ARGUS platform (Altus Group). No public ARGUS API reference or OpenAPI is published, so nothing here is derived from a contract — every entry below was read off a live, anonymous discovery document or the platform's own front-end configuration. Two distinct identity surfaces exist, and they are not the same system.
 kind: authentication
@@ -86,4 +159,8 @@ tags:
 - Portfolio Management
 - Real Estate Software
 - Valuation
+- Development
+- Feasibility Analysis
+- Real Estate
+- Cash Flow Modeling
 ---

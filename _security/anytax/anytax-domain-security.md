@@ -6,12 +6,6 @@ api_specs:
   slug: anytax-country-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/anytax/openapi/anytax-country-api-api-openapi.yml
-- filename: anytax-e-r-api-api-openapi.yml
-  format: yaml
-  label: AnyTax EÜR API
-  slug: anytax-e-r-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/anytax/openapi/anytax-e-r-api-api-openapi.yml
 - filename: anytax-elster-import-api-api-openapi.yml
   format: yaml
   label: AnyTax ELSTER Import API
@@ -96,11 +90,32 @@ api_specs:
   slug: anytax-auth-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/anytax/openapi/anytax-auth-api-api-openapi.yml
+- filename: anytax-eur-api-api-openapi.yml
+  format: yaml
+  label: AnyTax EÜR API
+  slug: anytax-eur-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anytax/openapi/anytax-eur-api-api-openapi.yml
+- filename: anytax-supporting-documents-api-openapi.yml
+  format: yaml
+  label: AnyTax Supporting documents API
+  slug: anytax-supporting-documents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anytax/openapi/anytax-supporting-documents-api-openapi.yml
+- filename: anytax-e-r-api-api-openapi.yml
+  format: yaml
+  label: AnyTax EÜR API
+  slug: anytax-e-r-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/anytax/openapi/anytax-e-r-api-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: false
   domain: anytax.io
   spf: true
@@ -111,7 +126,7 @@ hosts:
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 30 00:09:37 2026 GMT
+- cert_expires: Jan 26 15:34:10 2027 GMT
   host: api.anytax.io
   hsts: null
   https: true
@@ -129,10 +144,11 @@ slug: anytax-domain-security
 source_filename: anytax-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: anytax.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 06:17:26 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.anytax.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 00:09:37 2026 GMT\n  hsts: null\ndomains:\n- domain: anytax.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: anytax.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 06:17:26 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.anytax.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 15:34:10 2027 GMT\n  hsts: null\ndomains:\n- domain: anytax.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/anytax/security/anytax-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
+- Company
 - Fintech
 - Tax
 - Integration

@@ -36,7 +36,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Solana
 - Cleanup
-- RentRecovery
+- Rent Recovery
 - Blockchain
-- Crypto
+- Cryptocurrency
 ---

@@ -62,7 +62,7 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - Browser Automation
-- WebDataExtraction
+- Web Data Extraction
 - Playwright
 - Puppeteer
 - Chrome DevTools Protocol

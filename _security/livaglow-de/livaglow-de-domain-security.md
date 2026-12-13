@@ -63,8 +63,8 @@ source_yaml_url: https://artifacts.apis.io/livaglow-de/security/livaglow-de-doma
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - E-Commerce
-- CustomPrint
+- Custom Print
 - German
 - Small Business
-- MugDesign
+- Mug Design
 ---

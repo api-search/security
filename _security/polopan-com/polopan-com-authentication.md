@@ -32,6 +32,6 @@ tags:
 - Company
 - Artificial Intelligence
 - Fashion
-- PersonalStylist
+- Personal Stylist
 - E-Commerce
 ---

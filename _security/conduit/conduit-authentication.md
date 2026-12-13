@@ -303,6 +303,72 @@ api_specs:
   slug: conduit-zircuit-mainnet-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/conduit/openapi/conduit-zircuit-mainnet-api-openapi.yml
+- filename: conduit-base-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Base Mainnet API
+  slug: conduit-base-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-base-mainnet-api-openapi.yml
+- filename: conduit-base-sepolia-api-openapi.yml
+  format: yaml
+  label: Conduit Base Sepolia API
+  slug: conduit-base-sepolia-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-base-sepolia-api-openapi.yml
+- filename: conduit-dia-testnet-ywxw5ybu5j-api-openapi.yml
+  format: yaml
+  label: Conduit Dia Testnet Ywxw5ybu5j API
+  slug: conduit-dia-testnet-ywxw5ybu5j-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-dia-testnet-ywxw5ybu5j-api-openapi.yml
+- filename: conduit-elysium-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Elysium Mainnet API
+  slug: conduit-elysium-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-elysium-mainnet-api-openapi.yml
+- filename: conduit-ethereum-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Ethereum Mainnet API
+  slug: conduit-ethereum-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-ethereum-mainnet-api-openapi.yml
+- filename: conduit-ethereum-sepolia-api-openapi.yml
+  format: yaml
+  label: Conduit Ethereum Sepolia API
+  slug: conduit-ethereum-sepolia-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-ethereum-sepolia-api-openapi.yml
+- filename: conduit-gensyn-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Gensyn Mainnet API
+  slug: conduit-gensyn-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-gensyn-mainnet-api-openapi.yml
+- filename: conduit-json-rpc-reference-api-openapi.yml
+  format: yaml
+  label: Conduit JSON RPC Reference API
+  slug: conduit-json-rpc-reference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-json-rpc-reference-api-openapi.yml
+- filename: conduit-robinhood-mainnet-api-openapi.yml
+  format: yaml
+  label: Conduit Robinhood Mainnet API
+  slug: conduit-robinhood-mainnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-robinhood-mainnet-api-openapi.yml
+- filename: conduit-robinhood-testnet-api-openapi.yml
+  format: yaml
+  label: Conduit Robinhood Testnet API
+  slug: conduit-robinhood-testnet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-robinhood-testnet-api-openapi.yml
+- filename: conduit-aevo-mainnet-prod-0-api-openapi.yml
+  format: yaml
+  label: Conduit Aevo Mainnet Prod 0 API
+  slug: conduit-aevo-mainnet-prod-0-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduit/openapi/conduit-aevo-mainnet-prod-0-api-openapi.yml
 auth_types:
 - apiKey
 - mpp-payment-channel

@@ -25,7 +25,7 @@ source_yaml_url: https://artifacts.apis.io/boardrepo-com/security/boardrepo-com-
 summary_line: trust center published
 tags:
 - Hardware
-- KiCad
+- KI Cad
 - Collaboration
 - Open Source
 - Design

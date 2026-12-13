@@ -29,7 +29,7 @@ source_yaml_url: https://artifacts.apis.io/beachy-s/security/beachy-s-domain-sec
 summary_line: no transport/DNS hardening detected
 tags:
 - Email
-- RealNames
+- Real Names
 - Domain
 - Personalization
 - Tucows

@@ -33,9 +33,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/sync-socials-com/security/sync-socials-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:
-- AI Content Creation
-- Scheduling
+- Company
+- Artificial Intelligence
+- Social Media
+- Scheduler
 - Automation
-- Integrations
-- MCP API
 ---

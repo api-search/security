@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: amadeus-air-traffic-api-openapi.yml
-  format: yaml
-  label: Amadeus Air Traffic API
-  slug: amadeus-air-traffic-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amadeus/openapi/amadeus-air-traffic-api-openapi.yml
 - filename: amadeus-airlines-api-openapi.yml
   format: yaml
   label: Amadeus Airlines API
@@ -24,12 +18,6 @@ api_specs:
   slug: amadeus-availibility-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amadeus/openapi/amadeus-availibility-api-openapi.yml
-- filename: amadeus-booking-api-openapi.yml
-  format: yaml
-  label: Amadeus Booking API
-  slug: amadeus-booking-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amadeus/openapi/amadeus-booking-api-openapi.yml
 - filename: amadeus-category-rated-areas-api-openapi.yml
   format: yaml
   label: Amadeus Category Rated Areas API
@@ -108,12 +96,6 @@ api_specs:
   slug: amadeus-hotels-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amadeus/openapi/amadeus-hotels-api-openapi.yml
-- filename: amadeus-location-api-openapi.yml
-  format: yaml
-  label: Amadeus Location API
-  slug: amadeus-location-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amadeus/openapi/amadeus-location-api-openapi.yml
 - filename: amadeus-oauth2-access-token-api-openapi.yml
   format: yaml
   label: Amadeus OAuth2 Access Token API
@@ -132,24 +114,6 @@ api_specs:
   slug: amadeus-recommended-locations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amadeus/openapi/amadeus-recommended-locations-api-openapi.yml
-- filename: amadeus-retrieve-api-openapi.yml
-  format: yaml
-  label: Amadeus Retrieve API
-  slug: amadeus-retrieve-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amadeus/openapi/amadeus-retrieve-api-openapi.yml
-- filename: amadeus-search-api-openapi.yml
-  format: yaml
-  label: Amadeus Search API
-  slug: amadeus-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amadeus/openapi/amadeus-search-api-openapi.yml
-- filename: amadeus-shopping-api-openapi.yml
-  format: yaml
-  label: Amadeus Shopping API
-  slug: amadeus-shopping-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amadeus/openapi/amadeus-shopping-api-openapi.yml
 - filename: amadeus-trip-purpose-prediction-api-openapi.yml
   format: yaml
   label: Amadeus Trip Purpose Prediction API
@@ -168,46 +132,82 @@ api_specs:
   slug: amadeus-hotel-media-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amadeus/openapi/amadeus-hotel-media-api-openapi.yml
+- filename: amadeus-air-traffic-api-openapi.yml
+  format: yaml
+  label: Amadeus Air Traffic API
+  slug: amadeus-air-traffic-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amadeus/openapi/amadeus-air-traffic-api-openapi.yml
+- filename: amadeus-booking-api-openapi.yml
+  format: yaml
+  label: Amadeus Booking API
+  slug: amadeus-booking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amadeus/openapi/amadeus-booking-api-openapi.yml
+- filename: amadeus-location-api-openapi.yml
+  format: yaml
+  label: Amadeus Location API
+  slug: amadeus-location-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amadeus/openapi/amadeus-location-api-openapi.yml
+- filename: amadeus-retrieve-api-openapi.yml
+  format: yaml
+  label: Amadeus Retrieve API
+  slug: amadeus-retrieve-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amadeus/openapi/amadeus-retrieve-api-openapi.yml
+- filename: amadeus-search-api-openapi.yml
+  format: yaml
+  label: Amadeus Search API
+  slug: amadeus-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amadeus/openapi/amadeus-search-api-openapi.yml
+- filename: amadeus-shopping-api-openapi.yml
+  format: yaml
+  label: Amadeus Shopping API
+  slug: amadeus-shopping-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amadeus/openapi/amadeus-shopping-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: amadeus.com
   spf: true
 hosts:
-- cert_expires: Nov 21 23:59:59 2026 GMT
+- cert_expires: Jun  2 23:59:59 2027 GMT
   host: amadeus.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov  6 23:59:59 2026 GMT
+- cert_expires: Apr 29 23:59:59 2027 GMT
   host: developers.amadeus.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug  1 23:59:59 2026 GMT
-  host: test.api.amadeus.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
+- host: test.api.amadeus.com
+  https: false
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Amadeus Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Amadeus, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Amadeus, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Amadeus
 provider_slug: amadeus
 slug: amadeus-domain-security
 source_filename: amadeus-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: amadeus.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 21 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.amadeus.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  6 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: test.api.amadeus.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  1 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: amadeus.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: amadeus.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  2 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.amadeus.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 29 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: test.api.amadeus.com\n  https: false\ndomains:\n- domain: amadeus.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/amadeus/security/amadeus-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

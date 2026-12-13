@@ -1,0 +1,55 @@
+{%- comment -%}
+  roadmap#1231 -- the Kin Score on an API page.
+
+  Search defaults to APIs, and people landing here asked where the score went: it lived only on the
+  provider page. The Kin Score is computed for a provider's WHOLE developer surface, never per API
+  (build_listings.py: "An API inherits its PROVIDER's rating"), so this card shows the provider's
+  score and says so, then lists what THIS API contributes to it. It never presents a per-API number.
+
+  Data: site.data.provider_scores[provider_slug], written by network/scripts/build_listings.py after
+  score.rb: c composite, b band, a agent score, ab agent band, f facets (array), d dims (trits),
+  s scored_at, v rubric. No entry (unscored provider) renders nothing -- never a zero.
+  The glyph is drawn by assets/js/kin-glyph.js, which reads the compact array/trit forms.
+{%- endcomment -%}
+{%- assign _ks = site.data.provider_scores[page.provider_slug] -%}
+{%- comment -%} roadmap#1254: a marketplace listing is not rated, and its host's score is not its score. {%- endcomment -%}
+{%- if page.provenance == 'marketplace-listing' -%}{%- assign _ks = nil -%}{%- endif -%}
+{%- if _ks and _ks.c -%}
+{%- assign _ptypes = "" | split: "" -%}
+{%- for _p in page.properties -%}{%- if _p.type -%}{%- assign _ptypes = _ptypes | push: _p.type -%}{%- endif -%}{%- endfor -%}
+{%- assign _ptypes = _ptypes | uniq -%}
+<section class="api-kin" aria-labelledby="api-kin-h" style="margin:1rem 0;padding:.75rem 1rem;border:1px solid #e3e7ee;border-radius:10px;background:#fff">
+  <h2 id="api-kin-h" style="font-size:.8rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#6b7280;margin:0 0 .5rem">Kin Score &middot; {{ page.provider_name }}</h2>
+  <div style="display:flex;align-items:center;gap:.75rem;flex-wrap:wrap">
+    {%- if _ks.f %}
+    <span class="score-glyph" style="flex:0 0 auto;width:56px;height:56px;display:block;line-height:0"
+          data-kin-glyph data-size="56" data-palette="facet"
+          data-name="{{ page.provider_name | escape }}" data-score="{{ _ks.c }}" data-band="{{ _ks.b }}"
+          data-agent-score="{{ _ks.a | default: 0 }}" data-agent-band="{{ _ks.ab | default: 'human-only' }}"
+          data-facets='{{ _ks.f | jsonify }}'{% if _ks.d %} data-dims='{{ _ks.d }}'{% endif %}></span>
+    {%- endif %}
+    <span style="font-size:1.5rem;font-weight:700;color:#1a1a2e;font-variant-numeric:tabular-nums;line-height:1">{{ _ks.c }}<span style="font-size:.85rem;font-weight:500;color:#8a94a6">/100</span></span>
+    {%- if _ks.b %} <span class="band-pill band-{{ _ks.b }}">{{ _ks.b }}</span>{% endif %}
+    {%- if _ks.ab %}
+    <span aria-hidden="true" style="width:1px;height:28px;background:#e3e7ee"></span>
+    <span title="How safely an autonomous AI agent can drive this provider's APIs, scored separately from the composite" style="font-size:.8rem;color:#6b7280">Agent</span>
+    <span style="font-size:1.2rem;font-weight:700;color:#1a1a2e;font-variant-numeric:tabular-nums;line-height:1">{{ _ks.a | round }}<span style="font-size:.8rem;font-weight:500;color:#8a94a6">/100</span></span>
+    <span class="band-pill band-{{ _ks.ab }}">{{ _ks.ab | replace: '-', ' ' }}</span>
+    {%- endif %}
+  </div>
+  <p style="font-size:.82rem;color:#4b5563;margin:.6rem 0 .4rem">The rating covers <a href="/providers/{{ page.provider_slug }}/">{{ page.provider_name }}</a>'s whole developer surface, so every {{ page.provider_name }} API shows it; this API's contract is part of what it measures.{% if _ks.s %} Scored {{ _ks.s }}{% if _ks.v %} on rubric {{ _ks.v }}{% endif %}.{% endif %} <a href="/providers/{{ page.provider_slug }}/">Full breakdown</a> &middot; <a href="/rating/">how it works</a></p>
+  <ul style="font-size:.82rem;color:#374151;margin:0;padding-left:1.1rem">
+    <li><strong>Contract:</strong>
+      {%- if page.provenance == 'modeled' %} modelled by API Evangelist from {{ page.provider_name }}'s material (no public reference)
+      {%- elsif page.provenance == 'unpublished' %} none, a product area rather than an API
+      {%- elsif has_openapi %} OpenAPI{% if page.operation_count %}, {{ page.operation_count }} operation{% if page.operation_count != 1 %}s{% endif %}{% endif %}
+      {%- else %} no machine-readable contract on record{% endif %}</li>
+    {%- if page.certification and page.certification.operations %}
+    <li><strong>Conformance:</strong> {{ page.certification.conformant }} of {{ page.certification.operations }} operations called with no credentials matched the contract ({{ page.certification.generated }})</li>
+    {%- endif %}
+    {%- if _ptypes.size > 0 %}
+    <li><strong>On this API:</strong> {{ _ptypes | join: ", " }}</li>
+    {%- endif %}
+  </ul>
+</section>
+{%- endif -%}

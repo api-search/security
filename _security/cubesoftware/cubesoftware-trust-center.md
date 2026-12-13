@@ -252,24 +252,23 @@ api_specs:
   slug: cubesoftware-permission-sets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-permission-sets-api-openapi.yml
-certification_count: 1
-certifications:
-- SOC 2 Type II
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: Cube Trust Center
 name_suffix: Trust Center
-overview: Cube maintains a public trust center documenting SOC 2 Type II compliance.
+overview: Cube maintains a public trust center covering its security and compliance posture.
 provider_name: Cube
 provider_slug: cubesoftware
 slug: cubesoftware-trust-center
 source_filename: cubesoftware-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: searched\nprobe: true\nsource: https://security.cubesoftware.com/\nurl: https://security.cubesoftware.com/\nplatform: Vanta Trust Center\ncertifications:\n- SOC 2 Type II\ncompliance:\n- GDPR\ninfrastructure: AWS\nsecurity_controls:\n- role-based access control\n- audit logs\n- encryption at rest and in transit\nevidence:\n- source: https://security.cubesoftware.com/\n  keywords:\n  - soc 2 type ii\n  - trust center\n- source: https://www.cubesoftware.com/developer-center\n  keywords:\n  - soc 2 type ii\n  - gdpr\n  - aws\n"
+source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://security.cubesoftware.com/\nurl: https://security.cubesoftware.com/\nevidence:\n- source: https://security.cubesoftware.com/\n  keywords:\n  - soc 2\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/cubesoftware/security/cubesoftware-trust-center.yml
-summary_line: SOC 2 Type II
+summary_line: trust center published
 tags:
 - Company
 - FP&A

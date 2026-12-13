@@ -123,7 +123,7 @@ tags:
 - Trust
 - Reliability Monitoring
 - Agent Discovery
-- AgentMessaging
+- Agent Messaging
 - Developer Tools
 - Agent-Native
 - United Kingdom

@@ -1,0 +1,27 @@
+{%- comment -%}
+  Provider CLI (2026-12-07). Renders the `cli:` block build.py writes from build_clis.cli_block:
+  url, name, binary, cli_count, command_count, channels, install [{channel, command}], signals.
+  The full surface (every channel, command group, docs/repo) is on /clis/<slug>/.
+{%- endcomment -%}
+{%- assign cli = include.cli -%}
+{%- if cli and cli.url -%}
+<section class="provider-section" id="cli">
+  <h2>CLI</h2>
+  <p class="section-blurb">The command-line interface {{ page.name }} publishes for developers, and for agents that work from a terminal. Agent-readiness signals are detected from the CLI's documented surface, not tested.</p>
+  <div class="stat-row">
+    {%- if cli.name %}<span class="stat-badge"><strong>{{ cli.name }}</strong>{% if cli.binary %} <code>{{ cli.binary }}</code>{% endif %}</span>{% endif -%}
+    {%- if cli.command_count > 0 %}<span class="stat-badge"><strong>{{ cli.command_count }}</strong> commands</span>{% endif -%}
+    {%- if cli.channels.size > 0 %}<span class="stat-badge">Install: {{ cli.channels | join: ', ' }}</span>{% endif -%}
+    {%- if cli.signals.json_output %}<span class="stat-badge">JSON output</span>{% endif -%}
+    {%- if cli.signals.token_auth %}<span class="stat-badge">Non-interactive auth</span>{% endif -%}
+    {%- if cli.signals.mcp %}<span class="stat-badge">MCP mode</span>{% endif -%}
+    {%- if cli.signals.agent_mode %}<span class="stat-badge">Agent / skills mode</span>{% endif -%}
+  </div>
+  {%- if cli.install.size > 0 %}
+  <ul class="list-unstyled" style="margin-top:.75rem">
+    {%- for i in cli.install %}<li><small class="text-muted">{{ i.channel }}</small> <code>{{ i.command }}</code></li>{% endfor -%}
+  </ul>
+  {%- endif %}
+  <p><a href="{{ cli.url }}">The full {{ page.name }} CLI: every install channel and command group &rarr;</a></p>
+</section>
+{%- endif -%}

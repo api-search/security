@@ -144,7 +144,7 @@ summary_line: 0 schemes
 tags:
 - Virtual Assistant
 - Outsourcing
-- FilipinoTalent
+- Filipino Talent
 - AI-enhanced
 - Contact Center
 ---

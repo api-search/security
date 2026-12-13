@@ -192,6 +192,36 @@ api_specs:
   slug: openprovider-zoneservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openprovider/openapi/openprovider-zoneservice-api-openapi.yml
+- filename: openprovider-mailcowalias-api-openapi.yml
+  format: yaml
+  label: Openprovider Mailcow Alias API
+  slug: openprovider-mailcowalias-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openprovider/openapi/openprovider-mailcowalias-api-openapi.yml
+- filename: openprovider-mailcowdkim-api-openapi.yml
+  format: yaml
+  label: Openprovider Mailcow Dkim API
+  slug: openprovider-mailcowdkim-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openprovider/openapi/openprovider-mailcowdkim-api-openapi.yml
+- filename: openprovider-mailcowdomain-api-openapi.yml
+  format: yaml
+  label: Openprovider Mailcow Domain API
+  slug: openprovider-mailcowdomain-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openprovider/openapi/openprovider-mailcowdomain-api-openapi.yml
+- filename: openprovider-mailcowmailbox-api-openapi.yml
+  format: yaml
+  label: Openprovider Mailcow Mailbox API
+  slug: openprovider-mailcowmailbox-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openprovider/openapi/openprovider-mailcowmailbox-api-openapi.yml
+- filename: openprovider-mailcoworder-api-openapi.yml
+  format: yaml
+  label: Openprovider Mailcow Order API
+  slug: openprovider-mailcoworder-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openprovider/openapi/openprovider-mailcoworder-api-openapi.yml
 - filename: openprovider-additional-data-api-openapi.yml
   format: yaml
   label: Openprovider Additional Data API
@@ -207,33 +237,41 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "sectigo.com"
-  - 0 issuewild "sectigo.com"
+  - 0 issuewild "pki.goog"
+  - 0 issue "ssl.com"
   - 0 issuewild "letsencrypt.org"
+  - 0 issue "sectigo.com"
   - 0 issue "letsencrypt.org"
+  - 0 issuewild "sectigo.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: true
   domain: openprovider.com
   spf: true
 - caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: true
   domain: openprovider.eu
   spf: true
 hosts:
-- cert_expires: Sep 15 02:54:27 2026 GMT
+- cert_expires: Jan 15 19:42:47 2027 GMT
   host: www.openprovider.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 10 08:32:52 2026 GMT
+- cert_expires: Mar  9 07:33:04 2027 GMT
   host: docs.openprovider.com
   hsts: false
   https: true
-  tls_version: TLSv1.2
+  tls_version: TLSv1.3
 - cert_expires: Dec 17 23:59:59 2026 GMT
   host: api.openprovider.eu
   hsts: true
@@ -253,7 +291,8 @@ slug: openprovider-domain-security
 source_filename: openprovider-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.openprovider.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 02:54:27 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.openprovider.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 10 08:32:52 2026 GMT\n  hsts: false\n- host: api.openprovider.eu\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 17 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: openprovider.com\n  dnssec: true\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: openprovider.eu\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.openprovider.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 19:42:47 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.openprovider.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 07:33:04 2027 GMT\n  hsts: false\n- host: api.openprovider.eu\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 17 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: openprovider.com\n  dnssec: true\n  caa:\n  - 0 issuewild \"pki.goog\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n- domain: openprovider.eu\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy:\
+  \ quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/openprovider/security/openprovider-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

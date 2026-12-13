@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/cognicoree-tech/security/cognicoree-t
 summary_line: TLSv1.3 · DMARC
 tags:
 - AI Coding Agents
-- Shared-Memory
+- Shared Memory
 - local-first storage
 - cross‑agent sync
 ---

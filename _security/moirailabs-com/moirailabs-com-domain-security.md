@@ -95,7 +95,7 @@ tags:
 - Smart Contracts
 - Web3
 - Analytics
-- cohort-analysis
+- Cohort Analysis
 - Wallet Profiling
 - Ethereum
 - AI Agents

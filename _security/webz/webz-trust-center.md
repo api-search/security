@@ -25,13 +25,13 @@ tags:
 - Web Data
 - Web Scraping
 - Dark Web
-- deep-web
+- Deep Web
 - Cybersecurity
 - Threat Intelligence
 - Data Breaches
-- pii-monitoring
+- Pii Monitoring
 - OSINT
-- reviews-data
+- Reviews Data
 - AI Training Data
 - Media Monitoring
 trust_url: https://webz.io/trust

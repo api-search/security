@@ -53,6 +53,6 @@ tags:
 - Hospitality
 - Travel
 - Boutique
-- RomanticGetaway
+- Romantic Getaway
 - Ardennes
 ---

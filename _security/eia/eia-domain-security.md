@@ -54,6 +54,12 @@ api_specs:
   slug: eia-ng-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/eia/openapi/eia-ng-api-openapi.yml
+- filename: eia-pet-api-openapi.yml
+  format: yaml
+  label: EIA PET API
+  slug: eia-pet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/eia/openapi/eia-pet-api-openapi.yml
 - filename: eia-nuc-status-api-openapi.yml
   format: yaml
   label: EIA NUC STATUS API
@@ -101,16 +107,19 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: true
   domain: eia.gov
   spf: true
 hosts:
-- cert_expires: Aug 19 23:59:59 2026 GMT
+- cert_expires: Feb 27 23:59:59 2027 GMT
   host: www.eia.gov
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 18 17:20:52 2026 GMT
+- cert_expires: Jan 16 17:21:28 2027 GMT
   host: api.eia.gov
   hsts: null
   https: true
@@ -128,7 +137,7 @@ slug: eia-domain-security
 source_filename: eia-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.eia.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 19 23:59:59 2026 GMT\n  hsts: null\n- host: api.eia.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 17:20:52 2026 GMT\n  hsts: null\ndomains:\n- domain: eia.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.eia.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: null\n- host: api.eia.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 17:21:28 2027 GMT\n  hsts: null\ndomains:\n- domain: eia.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/eia/security/eia-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
@@ -146,4 +155,8 @@ tags:
 - Government
 - Open Data
 - Energy Statistics
+- Federal Government
+- Data
+- Statistics
+- Power Generation
 ---

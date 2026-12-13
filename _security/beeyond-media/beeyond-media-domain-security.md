@@ -33,6 +33,6 @@ tags:
 - Advertising
 - Digital Out Of Home
 - Programmatic
-- MediaTech
+- Media Tech
 - Company
 ---

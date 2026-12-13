@@ -41,21 +41,24 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: false
   domain: africastalking.com
   spf: true
 hosts:
-- cert_expires: Aug 26 13:41:30 2026 GMT
+- cert_expires: Feb 20 03:57:07 2027 GMT
   host: africastalking.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 18 04:58:26 2026 GMT
+- cert_expires: Feb 20 03:57:07 2027 GMT
   host: developers.africastalking.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec  3 23:59:59 2026 GMT
+- cert_expires: May 21 23:59:59 2027 GMT
   host: api.africastalking.com
   hsts: null
   https: true
@@ -73,7 +76,7 @@ slug: africastalking-domain-security
 source_filename: africastalking-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: africastalking.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 26 13:41:30 2026 GMT\n  hsts: false\n- host: developers.africastalking.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 18 04:58:26 2026 GMT\n  hsts: false\n- host: api.africastalking.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  3 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: africastalking.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: africastalking.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 03:57:07 2027 GMT\n  hsts: false\n- host: developers.africastalking.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 03:57:07 2027 GMT\n  hsts: false\n- host: api.africastalking.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 21 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: africastalking.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/africastalking/security/africastalking-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

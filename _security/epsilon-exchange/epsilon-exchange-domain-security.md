@@ -41,6 +41,6 @@ tags:
 - Trading
 - DeFi
 - Cryptocurrency
-- AdvancedOrders
+- Advanced Orders
 - Robinhood Chain
 ---

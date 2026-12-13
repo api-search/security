@@ -108,28 +108,61 @@ api_specs:
   slug: axiom-co-views-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/axiom-co/openapi/axiom-co-views-api-openapi.yml
+- filename: axiom-co-labels-api-openapi.yml
+  format: yaml
+  label: Axiom Labels API
+  slug: axiom-co-labels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/axiom-co/openapi/axiom-co-labels-api-openapi.yml
+- filename: axiom-co-orgs-api-openapi.yml
+  format: yaml
+  label: Axiom Orgs API
+  slug: axiom-co-orgs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/axiom-co/openapi/axiom-co-orgs-api-openapi.yml
+- filename: axiom-co-rbac-api-openapi.yml
+  format: yaml
+  label: Axiom Rbac API
+  slug: axiom-co-rbac-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/axiom-co/openapi/axiom-co-rbac-api-openapi.yml
+- filename: axiom-co-starred-api-openapi.yml
+  format: yaml
+  label: Axiom Starred API
+  slug: axiom-co-starred-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/axiom-co/openapi/axiom-co-starred-api-openapi.yml
+- filename: axiom-co-vfields-api-openapi.yml
+  format: yaml
+  label: Axiom Vfields API
+  slug: axiom-co-vfields-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/axiom-co/openapi/axiom-co-vfields-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: axiom.co
   spf: true
 hosts:
-- cert_expires: Sep 18 23:30:49 2026 GMT
+- cert_expires: Jan 22 18:32:32 2027 GMT
   host: axiom.co
   hsts: true
-  hsts_max_age: 63072000
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan 19 23:59:59 2027 GMT
+- cert_expires: Jun  7 12:19:43 2027 GMT
   host: api.axiom.co
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 25 23:59:59 2026 GMT
-  host: api.eu.axiom.co
+- cert_expires: Feb 26 13:17:19 2027 GMT
+  host: mcp.axiom.co
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -146,7 +179,7 @@ slug: axiom-co-domain-security
 source_filename: axiom-co-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: axiom.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 23:30:49 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.axiom.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 23:59:59 2027 GMT\n  hsts: null\n- host: api.eu.axiom.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: axiom.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: axiom.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 18:32:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.axiom.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  7 12:19:43 2027 GMT\n  hsts: null\n- host: mcp.axiom.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 13:17:19 2027 GMT\n  hsts: null\ndomains:\n- domain: axiom.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/axiom-co/security/axiom-co-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -157,4 +190,8 @@ tags:
 - Tracing
 - Analytics
 - APL
+- Cloud-Native
+- Logging
+- Monitoring
+- Telemetry
 ---

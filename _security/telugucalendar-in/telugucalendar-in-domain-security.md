@@ -32,5 +32,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/telugucalendar-in/security/telugucalendar-in-domain-security.yml
 summary_line: TLSv1.3
 tags:
-- Company
+- Telugu
+- Calendar
+- Panchangam
+- Hindu
+- Astrology
 ---

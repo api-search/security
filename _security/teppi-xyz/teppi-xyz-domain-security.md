@@ -1,4 +1,161 @@
 ---
+api_specs:
+- filename: teppi-xyz-archive-api-openapi.yml
+  format: yaml
+  label: Teppi Archive API
+  slug: teppi-xyz-archive-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-archive-api-openapi.yml
+- filename: teppi-xyz-buy-api-openapi.yml
+  format: yaml
+  label: Teppi Buy API
+  slug: teppi-xyz-buy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-buy-api-openapi.yml
+- filename: teppi-xyz-changes-api-openapi.yml
+  format: yaml
+  label: Teppi Changes API
+  slug: teppi-xyz-changes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-changes-api-openapi.yml
+- filename: teppi-xyz-check-api-openapi.yml
+  format: yaml
+  label: Teppi Check API
+  slug: teppi-xyz-check-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-check-api-openapi.yml
+- filename: teppi-xyz-company-api-openapi.yml
+  format: yaml
+  label: Teppi Company API
+  slug: teppi-xyz-company-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-company-api-openapi.yml
+- filename: teppi-xyz-corrections-api-openapi.yml
+  format: yaml
+  label: Teppi Corrections API
+  slug: teppi-xyz-corrections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-corrections-api-openapi.yml
+- filename: teppi-xyz-escrow-api-openapi.yml
+  format: yaml
+  label: Teppi Escrow API
+  slug: teppi-xyz-escrow-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-escrow-api-openapi.yml
+- filename: teppi-xyz-evaluate-api-openapi.yml
+  format: yaml
+  label: Teppi Evaluate API
+  slug: teppi-xyz-evaluate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-evaluate-api-openapi.yml
+- filename: teppi-xyz-evidence-api-openapi.yml
+  format: yaml
+  label: Teppi Evidence API
+  slug: teppi-xyz-evidence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-evidence-api-openapi.yml
+- filename: teppi-xyz-exposure-api-openapi.yml
+  format: yaml
+  label: Teppi Exposure API
+  slug: teppi-xyz-exposure-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-exposure-api-openapi.yml
+- filename: teppi-xyz-feed-api-openapi.yml
+  format: yaml
+  label: Teppi Feed API
+  slug: teppi-xyz-feed-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-feed-api-openapi.yml
+- filename: teppi-xyz-grade-api-openapi.yml
+  format: yaml
+  label: Teppi Grade API
+  slug: teppi-xyz-grade-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-grade-api-openapi.yml
+- filename: teppi-xyz-index-api-openapi.yml
+  format: yaml
+  label: Teppi Index API
+  slug: teppi-xyz-index-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-index-api-openapi.yml
+- filename: teppi-xyz-ledger-api-openapi.yml
+  format: yaml
+  label: Teppi Ledger API
+  slug: teppi-xyz-ledger-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-ledger-api-openapi.yml
+- filename: teppi-xyz-market-api-openapi.yml
+  format: yaml
+  label: Teppi Market API
+  slug: teppi-xyz-market-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-market-api-openapi.yml
+- filename: teppi-xyz-mcp-api-openapi.yml
+  format: yaml
+  label: Teppi MCP API
+  slug: teppi-xyz-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-mcp-api-openapi.yml
+- filename: teppi-xyz-model-api-openapi.yml
+  format: yaml
+  label: Teppi Model API
+  slug: teppi-xyz-model-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-model-api-openapi.yml
+- filename: teppi-xyz-pdf-api-openapi.yml
+  format: yaml
+  label: Teppi PDF API
+  slug: teppi-xyz-pdf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-pdf-api-openapi.yml
+- filename: teppi-xyz-plan-api-openapi.yml
+  format: yaml
+  label: Teppi Plan API
+  slug: teppi-xyz-plan-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-plan-api-openapi.yml
+- filename: teppi-xyz-policy-api-openapi.yml
+  format: yaml
+  label: Teppi Policy API
+  slug: teppi-xyz-policy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-policy-api-openapi.yml
+- filename: teppi-xyz-receipt-api-openapi.yml
+  format: yaml
+  label: Teppi Receipt API
+  slug: teppi-xyz-receipt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-receipt-api-openapi.yml
+- filename: teppi-xyz-records-api-openapi.yml
+  format: yaml
+  label: Teppi Records API
+  slug: teppi-xyz-records-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-records-api-openapi.yml
+- filename: teppi-xyz-research-api-openapi.yml
+  format: yaml
+  label: Teppi Research API
+  slug: teppi-xyz-research-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-research-api-openapi.yml
+- filename: teppi-xyz-search-api-openapi.yml
+  format: yaml
+  label: Teppi Search API
+  slug: teppi-xyz-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-search-api-openapi.yml
+- filename: teppi-xyz-wallet-api-openapi.yml
+  format: yaml
+  label: Teppi Wallet API
+  slug: teppi-xyz-wallet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-wallet-api-openapi.yml
+- filename: teppi-xyz-watch-api-openapi.yml
+  format: yaml
+  label: Teppi Watch API
+  slug: teppi-xyz-watch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/teppi-xyz/openapi/teppi-xyz-watch-api-openapi.yml
 description: ''
 domains:
 - caa: []
@@ -33,9 +190,7 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/teppi-xyz/security/teppi-xyz-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- Company
-- API
-- Monitoring
-- Transparency
-- Data
+- Delivery Record
+- Developer API
+- Tools
 ---

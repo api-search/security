@@ -74,7 +74,7 @@ tags:
 - Programmatic Advertising
 - Supply Side Platform
 - Header Bidding
-- OpenWrap
+- Open Wrap
 - Prebid
 - OpenRTB
 - Connected TV

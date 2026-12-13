@@ -87,4 +87,15 @@ tags:
 - Cross-Border
 - Webhook
 - Cross-Border Payments
+- Billing
+- Subscription
+- Boleto Pix
+- Credit Cards
+- Marketplace
+- Payment Split
+- Banking as a Service
+- Digital Account
+- Brazil
+- Fintech
+- EBANX
 ---

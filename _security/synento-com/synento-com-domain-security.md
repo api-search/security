@@ -35,7 +35,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Video
 - WebRTC
-- WebCodecs
+- Web Codecs
 - WebSocket
 - Streaming
 ---

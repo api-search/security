@@ -72,5 +72,9 @@ tags:
 - Object Storage
 - Storage
 - Backup
+- Artificial Intelligence
+- S3 Compatible
+- Media
+- Enterprise
 trust_url: https://www.backblaze.com/cloud-storage/compliance
 ---

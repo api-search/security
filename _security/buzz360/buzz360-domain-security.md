@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/buzz360/security/buzz360-domain-secur
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Political
-- CampaignSoftware
+- Campaign Software
 - Voter Engagement
 - CRM
 - Conservative

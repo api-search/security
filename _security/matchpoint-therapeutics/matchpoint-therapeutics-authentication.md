@@ -35,5 +35,5 @@ tags:
 - chemoproteomics
 - Machine Learning
 - Life Sciences
-- content-api
+- Content API
 ---

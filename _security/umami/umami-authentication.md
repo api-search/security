@@ -98,6 +98,24 @@ api_specs:
   slug: umami-two-factor-authentication-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/umami/openapi/umami-two-factor-authentication-api-openapi.yml
+- filename: umami-events-api-openapi.yml
+  format: yaml
+  label: Umami Events API
+  slug: umami-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/umami/openapi/umami-events-api-openapi.yml
+- filename: umami-sessions-api-openapi.yml
+  format: yaml
+  label: Umami Sessions API
+  slug: umami-sessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/umami/openapi/umami-sessions-api-openapi.yml
+- filename: umami-website-statistics-api-openapi.yml
+  format: yaml
+  label: Umami Website Statistics API
+  slug: umami-website-statistics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/umami/openapi/umami-website-statistics-api-openapi.yml
 auth_types:
 - http
 description: Umami has two distinct authentication paths that share one wire format. Both send a bearer credential in the Authorization header, but they are obtained differently, live on different hosts, and are not interchangeable.

@@ -24,6 +24,42 @@ api_specs:
   slug: github-copilot-pulls-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/github-copilot/openapi/github-copilot-pulls-api-openapi.yml
+- filename: github-copilot-copilot-billing-api-openapi.yml
+  format: yaml
+  label: GitHub Copilot Copilot Billing API
+  slug: github-copilot-copilot-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-copilot/openapi/github-copilot-copilot-billing-api-openapi.yml
+- filename: github-copilot-copilot-content-exclusion-api-openapi.yml
+  format: yaml
+  label: GitHub Copilot Copilot Content Exclusion API
+  slug: github-copilot-copilot-content-exclusion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-copilot/openapi/github-copilot-copilot-content-exclusion-api-openapi.yml
+- filename: github-copilot-copilot-metrics-api-openapi.yml
+  format: yaml
+  label: GitHub Copilot Copilot Metrics API
+  slug: github-copilot-copilot-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-copilot/openapi/github-copilot-copilot-metrics-api-openapi.yml
+- filename: github-copilot-copilot-seats-api-openapi.yml
+  format: yaml
+  label: GitHub Copilot Copilot Seats API
+  slug: github-copilot-copilot-seats-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-copilot/openapi/github-copilot-copilot-seats-api-openapi.yml
+- filename: github-copilot-copilot-usage-reports-api-openapi.yml
+  format: yaml
+  label: GitHub Copilot Copilot Usage Reports API
+  slug: github-copilot-copilot-usage-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-copilot/openapi/github-copilot-copilot-usage-reports-api-openapi.yml
+- filename: github-copilot-copilot-user-management-api-openapi.yml
+  format: yaml
+  label: GitHub Copilot Copilot User Management API
+  slug: github-copilot-copilot-user-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/github-copilot/openapi/github-copilot-copilot-user-management-api-openapi.yml
 certification_count: 0
 certifications: []
 description: ''

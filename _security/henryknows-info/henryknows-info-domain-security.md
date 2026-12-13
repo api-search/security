@@ -35,5 +35,5 @@ tags:
 - Artificial Intelligence
 - Education
 - Immigration
-- StudentAdvisor
+- Student Advisor
 ---

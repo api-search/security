@@ -11,21 +11,24 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: railway.com
   spf: true
 hosts:
-- cert_expires: Sep 14 09:27:50 2026 GMT
+- cert_expires: Jan 12 08:10:22 2027 GMT
   host: railway.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  2 17:08:08 2026 GMT
+- cert_expires: Mar  1 15:12:49 2027 GMT
   host: docs.railway.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 14 23:19:47 2026 GMT
+- cert_expires: Jan 11 02:37:24 2027 GMT
   host: backboard.railway.com
   hsts: false
   https: true
@@ -43,7 +46,7 @@ slug: railway-app-domain-security
 source_filename: railway-app-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: railway.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 09:27:50 2026 GMT\n  hsts: false\n- host: docs.railway.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  2 17:08:08 2026 GMT\n  hsts: false\n- host: backboard.railway.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 23:19:47 2026 GMT\n  hsts: false\ndomains:\n- domain: railway.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: railway.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 08:10:22 2027 GMT\n  hsts: false\n- host: docs.railway.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 15:12:49 2027 GMT\n  hsts: false\n- host: backboard.railway.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 11 02:37:24 2027 GMT\n  hsts: false\ndomains:\n- domain: railway.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/railway-app/security/railway-app-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

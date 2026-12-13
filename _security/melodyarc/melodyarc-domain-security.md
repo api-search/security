@@ -38,5 +38,5 @@ tags:
 - AI Agents
 - Governance
 - Enterprise
-- Human-in-the-Loop
+- Human-in-the-loop
 ---

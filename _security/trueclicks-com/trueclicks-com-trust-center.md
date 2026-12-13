@@ -24,6 +24,6 @@ tags:
 - PPC
 - Marketing
 - Advertising
-- SaaS
+- Software-as-a-Service
 trust_url: https://www.trueclicks.com/security
 ---

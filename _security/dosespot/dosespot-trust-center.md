@@ -186,7 +186,7 @@ source_yaml_url: https://artifacts.apis.io/dosespot/security/dosespot-trust-cent
 summary_line: SOC 2 Type 2, HIPAA, PCI DSS, NIST
 tags:
 - e-Prescribing
-- eRx
+- E RX
 - Healthcare
 - Electronic Health Records
 - Pharmacy

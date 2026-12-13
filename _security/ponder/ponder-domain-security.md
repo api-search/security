@@ -29,7 +29,7 @@ summary_line: DMARC
 tags:
 - Company
 - Data Science
-- DataFrames
+- Data Frames
 - Analytics
 - Python
 - Machine Learning

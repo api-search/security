@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Procurement
-- eSourcing
+- E-sourcing
 - RFx
 - Source-to-Contract
 - Supply Chain

@@ -198,11 +198,26 @@ api_specs:
   slug: reviewdesk-getingeniousai-com-usage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/reviewdesk-getingeniousai-com/openapi/reviewdesk-getingeniousai-com-usage-api-openapi.yml
+- filename: reviewdesk-getingeniousai-com-defence-packs-api-openapi.yml
+  format: yaml
+  label: ReviewDesk (Ingenious AI) Defence Packs API
+  slug: reviewdesk-getingeniousai-com-defence-packs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reviewdesk-getingeniousai-com/openapi/reviewdesk-getingeniousai-com-defence-packs-api-openapi.yml
+- filename: reviewdesk-getingeniousai-com-review-decisions-api-openapi.yml
+  format: yaml
+  label: ReviewDesk (Ingenious AI) Review Decisions API
+  slug: reviewdesk-getingeniousai-com-review-decisions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reviewdesk-getingeniousai-com/openapi/reviewdesk-getingeniousai-com-review-decisions-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-11-27'
+    published: false
   dnssec: false
   domain: getingeniousai.com
   spf: true
@@ -225,7 +240,7 @@ slug: reviewdesk-getingeniousai-com-domain-security
 source_filename: reviewdesk-getingeniousai-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: reviewdesk.getingeniousai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 21:56:34 2027 GMT\n  hsts: null\ndomains:\n- domain: getingeniousai.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-11-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: reviewdesk.getingeniousai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 21:56:34 2027 GMT\n  hsts: null\ndomains:\n- domain: getingeniousai.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-11-27'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/reviewdesk-getingeniousai-com/security/reviewdesk-getingeniousai-com-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -136,15 +136,15 @@ source_yaml: "generated: '2026-09-18'\nmethod: derived\nsource: openapi/thirds-a
 source_yaml_url: https://artifacts.apis.io/thirds-ai/authentication/thirds-ai-authentication.yml
 summary_line: apiKey/http · 2 schemes
 tags:
-- pdf-automation
-- image-automation
+- PDF Automation
+- Image Automation
 - Document Generation
 - HTML to PDF
 - HTML to Image
-- template-rendering
+- Template Rendering
 - Branded Content
 - Developer Tools
 - MCP Server
 - Agent-Native
-- marketing-ops
+- Marketing Ops
 ---

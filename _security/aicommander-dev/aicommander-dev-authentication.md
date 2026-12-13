@@ -27,7 +27,7 @@ source_yaml_url: https://artifacts.apis.io/aicommander-dev/authentication/aicomm
 summary_line: 1 scheme
 tags:
 - Artificial Intelligence
-- RemoteShell
+- Remote Shell
 - Machine Learning
 - Automation
 - Cloud

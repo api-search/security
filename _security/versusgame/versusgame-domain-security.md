@@ -232,7 +232,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Gaming
-- prediction-games
+- Prediction Games
 - Audience Engagement
 - Gamification
 - Media and Entertainment

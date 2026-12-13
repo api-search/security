@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: claritymovement-openapi-generated.yml
-  format: yaml
-  label: Claritymovement API
-  slug: claritymovement-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/claritymovement/openapi/_ae-authored/claritymovement-openapi-generated.yml
 - filename: claritymovement-report-requests-api-openapi.yml
   format: yaml
   label: Claritymovement Report Requests API

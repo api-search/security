@@ -89,9 +89,9 @@ tags:
 - Data Extraction
 - SERP
 - E-Commerce Data
-- social-media-data
+- Social Media Data
 - Proxy
 - MCP
 - Agent-Native
-- structured-json
+- Structured Json
 ---

@@ -234,16 +234,247 @@ api_specs:
   slug: opik-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/opik/openapi/opik-workspaces-api-openapi.yml
+- filename: opik-agentconfigs-api-openapi.yml
+  format: yaml
+  label: Opik Agent Configs API
+  slug: opik-agentconfigs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-agentconfigs-api-openapi.yml
+- filename: opik-agentinsights-api-openapi.yml
+  format: yaml
+  label: Opik Agent Insights API
+  slug: opik-agentinsights-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-agentinsights-api-openapi.yml
+- filename: opik-agentinsightsenrollment-api-openapi.yml
+  format: yaml
+  label: Opik Agent Insights Enrollment API
+  slug: opik-agentinsightsenrollment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-agentinsightsenrollment-api-openapi.yml
+- filename: opik-agentinsightsjobs-api-openapi.yml
+  format: yaml
+  label: Opik Agent Insights Jobs API
+  slug: opik-agentinsightsjobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-agentinsightsjobs-api-openapi.yml
+- filename: opik-analyticsqueries-api-openapi.yml
+  format: yaml
+  label: Opik Analytics Queries API
+  slug: opik-analyticsqueries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-analyticsqueries-api-openapi.yml
+- filename: opik-annotationqueues-api-openapi.yml
+  format: yaml
+  label: Opik Annotation Queues API
+  slug: opik-annotationqueues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-annotationqueues-api-openapi.yml
+- filename: opik-assertionresults-api-openapi.yml
+  format: yaml
+  label: Opik Assertion Results API
+  slug: opik-assertionresults-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-assertionresults-api-openapi.yml
+- filename: opik-automationruleevaluators-api-openapi.yml
+  format: yaml
+  label: Opik Automation Rule Evaluators API
+  slug: opik-automationruleevaluators-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-automationruleevaluators-api-openapi.yml
+- filename: opik-chatcompletions-api-openapi.yml
+  format: yaml
+  label: Opik Chat Completions API
+  slug: opik-chatcompletions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-chatcompletions-api-openapi.yml
+- filename: opik-dashboardsavedqueries-api-openapi.yml
+  format: yaml
+  label: Opik Dashboard Saved Queries API
+  slug: opik-dashboardsavedqueries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-dashboardsavedqueries-api-openapi.yml
+- filename: opik-feedbackdefinitions-api-openapi.yml
+  format: yaml
+  label: Opik Feedback Definitions API
+  slug: opik-feedbackdefinitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-feedbackdefinitions-api-openapi.yml
+- filename: opik-guardrailmodels-api-openapi.yml
+  format: yaml
+  label: Opik Guardrail Models API
+  slug: opik-guardrailmodels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-guardrailmodels-api-openapi.yml
+- filename: opik-guardrailpolicies-api-openapi.yml
+  format: yaml
+  label: Opik Guardrail Policies API
+  slug: opik-guardrailpolicies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-guardrailpolicies-api-openapi.yml
+- filename: opik-insightsviews-api-openapi.yml
+  format: yaml
+  label: Opik Insights Views API
+  slug: opik-insightsviews-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-insightsviews-api-openapi.yml
+- filename: opik-llmmodels-api-openapi.yml
+  format: yaml
+  label: Opik Llm Models API
+  slug: opik-llmmodels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-llmmodels-api-openapi.yml
+- filename: opik-manualevaluation-api-openapi.yml
+  format: yaml
+  label: Opik Manual Evaluation API
+  slug: opik-manualevaluation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-manualevaluation-api-openapi.yml
+- filename: opik-mcpoauth-api-openapi.yml
+  format: yaml
+  label: Opik MCP O Auth API
+  slug: opik-mcpoauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-mcpoauth-api-openapi.yml
+- filename: opik-modelprices-api-openapi.yml
+  format: yaml
+  label: Opik Model Prices API
+  slug: opik-modelprices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-modelprices-api-openapi.yml
+- filename: opik-olliestate-api-openapi.yml
+  format: yaml
+  label: Opik Ollie State API
+  slug: opik-olliestate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-olliestate-api-openapi.yml
+- filename: opik-opentelemetryingestion-api-openapi.yml
+  format: yaml
+  label: Opik Open Telemetry Ingestion API
+  slug: opik-opentelemetryingestion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-opentelemetryingestion-api-openapi.yml
+- filename: opik-reportfailures-api-openapi.yml
+  format: yaml
+  label: Opik Report Failures API
+  slug: opik-reportfailures-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-reportfailures-api-openapi.yml
+- filename: opik-servicetoggles-api-openapi.yml
+  format: yaml
+  label: Opik Service Toggles API
+  slug: opik-servicetoggles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-servicetoggles-api-openapi.yml
+- filename: opik-systemanalyticsqueries-api-openapi.yml
+  format: yaml
+  label: Opik System Analytics Queries API
+  slug: opik-systemanalyticsqueries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-systemanalyticsqueries-api-openapi.yml
+- filename: opik-systemusage-api-openapi.yml
+  format: yaml
+  label: Opik System Usage API
+  slug: opik-systemusage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-systemusage-api-openapi.yml
+- filename: opik-topics-api-openapi.yml
+  format: yaml
+  label: Opik Topics API
+  slug: opik-topics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-topics-api-openapi.yml
+- filename: opik-views-api-openapi.yml
+  format: yaml
+  label: Opik Views API
+  slug: opik-views-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-views-api-openapi.yml
+- filename: opik-welcomewizard-api-openapi.yml
+  format: yaml
+  label: Opik Welcome Wizard API
+  slug: opik-welcomewizard-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-welcomewizard-api-openapi.yml
+- filename: opik-workspacepermissions-api-openapi.yml
+  format: yaml
+  label: Opik Workspace Permissions API
+  slug: opik-workspacepermissions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-workspacepermissions-api-openapi.yml
+- filename: opik-agent-insights-api-openapi.yml
+  format: yaml
+  label: Opik Agent Insights API
+  slug: opik-agent-insights-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-agent-insights-api-openapi.yml
+- filename: opik-agent-insights-enrollment-api-openapi.yml
+  format: yaml
+  label: Opik Agent Insights enrollment API
+  slug: opik-agent-insights-enrollment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-agent-insights-enrollment-api-openapi.yml
+- filename: opik-agent-insights-jobs-api-openapi.yml
+  format: yaml
+  label: Opik Agent Insights Jobs API
+  slug: opik-agent-insights-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-agent-insights-jobs-api-openapi.yml
+- filename: opik-analytics-queries-api-openapi.yml
+  format: yaml
+  label: Opik Analytics queries API
+  slug: opik-analytics-queries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-analytics-queries-api-openapi.yml
+- filename: opik-dashboard-saved-queries-api-openapi.yml
+  format: yaml
+  label: Opik Dashboard saved queries API
+  slug: opik-dashboard-saved-queries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-dashboard-saved-queries-api-openapi.yml
+- filename: opik-guardrail-models-api-openapi.yml
+  format: yaml
+  label: Opik Guardrail models API
+  slug: opik-guardrail-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-guardrail-models-api-openapi.yml
+- filename: opik-guardrail-policies-api-openapi.yml
+  format: yaml
+  label: Opik Guardrail policies API
+  slug: opik-guardrail-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-guardrail-policies-api-openapi.yml
+- filename: opik-model-prices-api-openapi.yml
+  format: yaml
+  label: Opik Model Prices API
+  slug: opik-model-prices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-model-prices-api-openapi.yml
+- filename: opik-report-failures-api-openapi.yml
+  format: yaml
+  label: Opik Report Failures API
+  slug: opik-report-failures-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-report-failures-api-openapi.yml
+- filename: opik-system-analytics-queries-api-openapi.yml
+  format: yaml
+  label: Opik System analytics queries API
+  slug: opik-system-analytics-queries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/opik/openapi/opik-system-analytics-queries-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: comet.com
   spf: true
 hosts:
-- cert_expires: Sep  9 23:59:59 2026 GMT
+- cert_expires: Jan 25 23:59:59 2027 GMT
   host: www.comet.com
   hsts: true
   hsts_max_age: 31536000
@@ -262,7 +493,7 @@ slug: opik-domain-security
 source_filename: opik-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.comet.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: comet.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.comet.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: comet.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/opik/security/opik-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

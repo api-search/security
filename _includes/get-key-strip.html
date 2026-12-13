@@ -7,16 +7,68 @@
   prompt -- most visitors never reach it. Same sign-in links and the same email disclosure as the
   card (roadmap#272: say what the code does); the full card stays where it is.
 {%- endcomment -%}
+{%- comment -%}
+  2026-11-30: also on API pages (api.html), with include.subject. Provider pages went from 2.9 to
+  4.6 signups per 1,000 search clicks in the two weeks after the strip went in; API pages, at 8.6,
+  carried no in-page prompt at all, only the sign-in card at the foot.
+    {% include get-key-strip.html %}                                   provider page
+    {% include get-key-strip.html subject="this API" cta="api-top" %}  API page
+{%- endcomment -%}
 {%- assign S = site.data.api_surface -%}
-<div class="get-key-strip" id="get-key" data-cta="provider-top"
+{%- assign _subject = include.subject | default: page.name -%}
+{%- assign _what = include.what | default: "APIs, OpenAPI, scores and pricing" -%}
+{%- assign _cta = include.cta | default: 'provider-top' -%}
+<div class="get-key-strip" id="get-key" data-cta="{{ _cta }}"
      style="margin-top:.85rem;padding:.6rem .85rem;border:1px solid #d1d5db;border-radius:8px;background:#f8fafc;font-size:.92rem;line-height:1.45">
   {%- comment -%} The key returns CATALOG data about this provider (its APIs, OpenAPI, scores,
        pricing), never the provider's own data -- the copy must not promise otherwise. {%- endcomment -%}
-  <strong>Pull {{ page.name }}'s APIs, OpenAPI, scores and pricing into your own code or AI agent</strong>
+  <strong>Pull {% if include.subject %}{{ _subject }}'s{% else %}{{ page.name }}'s{% endif %} {{ _what }} into your own code or AI agent</strong>
   with a free APIs.io key &mdash;
   sign in with
-  <a href="{{ S.api_base }}/auth/login?provider=github" data-cta-provider="github">GitHub</a>,
-  <a href="{{ S.api_base }}/auth/login?provider=google" data-cta-provider="google">Google</a> or
-  <a href="{{ S.api_base }}/auth/login?provider=linkedin" data-cta-provider="linkedin">LinkedIn</a>.
+  <a href="{{ S.api_base }}/auth/login?provider=github&amp;cta={{ _cta }}" data-cta-provider="github">GitHub</a>,
+  <a href="{{ S.api_base }}/auth/login?provider=google&amp;cta={{ _cta }}" data-cta-provider="google">Google</a> or
+  <a href="{{ S.api_base }}/auth/login?provider=linkedin&amp;cta={{ _cta }}" data-cta-provider="linkedin">LinkedIn</a>.
   <span style="color:#6b7280">No form to fill in; signing in shares your email address with us (<a href="/privacy/">Privacy</a>).</span>
 </div>
+{%- comment -%}
+  WELCOME, WITH A FIRST CALL (2026-12-07). The auth Lambda (apis-io-aws#114) returns a NEW signup
+  who started here to this page with ?welcome=1#get-key. ~88% of signups never used their key; the
+  account page they used to land on had nothing to do with what they came for. So the strip turns
+  into: your key, and the exact call for THIS provider or API, ready to paste. The key comes from
+  the signed-in session (/auth/me), is shown only to its owner, and is never put in the URL.
+  The call path: API pages pass cta="api-top" and have page.aid (provider:api); provider pages
+  use page.slug. Built with textContent only -- nothing from the response is parsed as HTML.
+{%- endcomment -%}
+{%- if _cta == 'api-top' and page.aid -%}{%- capture _call -%}/apis/{{ page.aid }}{%- endcapture -%}
+{%- else -%}{%- capture _call -%}/providers/{{ page.slug }}{%- endcapture -%}{%- endif -%}
+<script>
+(function () {
+  try {
+    if (new URLSearchParams(location.search).get('welcome') !== '1') return;
+    var strip = document.getElementById('get-key'); if (!strip) return;
+    var base = {{ S.api_base | jsonify }}, call = {{ _call | jsonify }}, name = {{ page.name | jsonify }};
+    fetch(base + '/auth/me', { credentials: 'include' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (me) {
+      if (!me || !me.apiKey) return;
+      var cmd = 'curl -H "X-API-Key: ' + me.apiKey + '" "' + base + call + '"';
+      while (strip.firstChild) strip.removeChild(strip.firstChild);
+      strip.style.background = '#f0fdf4'; strip.style.borderColor = '#86efac';
+      var h = document.createElement('strong');
+      h.textContent = "You're in" + (me.login ? ', ' + me.login : '') + '. Here is ' + name + ' from the APIs.io API, with your key:';
+      var pre = document.createElement('pre');
+      pre.style.cssText = 'margin:.5rem 0;padding:.5rem .65rem;background:#0f172a;color:#e2e8f0;border-radius:6px;white-space:pre-wrap;word-break:break-all;font-size:.82rem';
+      pre.textContent = cmd;
+      var btn = document.createElement('button'); btn.type = 'button'; btn.textContent = 'Copy';
+      btn.style.cssText = 'margin-right:.6rem;padding:.2rem .7rem;border:1px solid #16a34a;border-radius:6px;background:#fff;cursor:pointer';
+      btn.onclick = function () { try { navigator.clipboard.writeText(cmd); btn.textContent = 'Copied'; } catch (e) {} };
+      var more = document.createElement('span'); more.style.color = '#374151';
+      more.appendChild(document.createTextNode('Your key and usage live on '));
+      var a = document.createElement('a'); a.href = '/developer/account/'; a.textContent = 'your account'; more.appendChild(a);
+      more.appendChild(document.createTextNode('; the same calls work from AI agents through the '));
+      var m = document.createElement('a'); m.href = '/developer/'; m.textContent = 'APIs.io MCP server'; more.appendChild(m);
+      more.appendChild(document.createTextNode('.'));
+      strip.appendChild(h); strip.appendChild(pre); strip.appendChild(btn); strip.appendChild(more);
+      if (history.replaceState) history.replaceState(null, '', location.pathname + location.hash);
+    }).catch(function () {});
+  } catch (e) {}
+})();
+</script>

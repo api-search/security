@@ -211,7 +211,7 @@ tags:
 - RAD
 - Resource Management
 - Solaris
-- StatsStore
+- Stats Store
 - Virtualization
 - Zones
 ---

@@ -35,5 +35,5 @@ tags:
 - E-Commerce
 - Retail
 - Fine Jewelry
-- FamilyOwned
+- Family Owned
 ---

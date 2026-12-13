@@ -3489,8 +3489,8 @@ tags:
 - Wealth Management
 - Fintech
 - Financial Advisors
-- portfolio-accounting
-- trading-rebalancing
+- Portfolio Accounting
+- Trading Rebalancing
 - Financial Planning
 - Billing
 - Reporting

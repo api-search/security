@@ -246,7 +246,7 @@ tags:
 - Microsoft Azure
 - Backend
 - Backend-as-a-Service
-- CloudScript
+- Cloud Script
 - Economy
 - Game Backend
 - Game Development

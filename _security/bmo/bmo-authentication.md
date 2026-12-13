@@ -21,12 +21,6 @@ api_specs:
   slug: bmo-accounttransactionimages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bmo/openapi/bmo-accounttransactionimages-api-openapi.yml
-- filename: bmo-getpaymentstatus-api-openapi.yml
-  format: yaml
-  label: BMO Get Payment Status API
-  slug: bmo-getpaymentstatus-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bmo/openapi/bmo-getpaymentstatus-api-openapi.yml
 - filename: bmo-obtain-payment-status-api-openapi.yml
   format: yaml
   label: BMO Obtain Payment Status API
@@ -69,12 +63,6 @@ api_specs:
   slug: bmo-sendfedwiredrawdownpayment-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bmo/openapi/bmo-sendfedwiredrawdownpayment-api-openapi.yml
-- filename: bmo-sendpayment-api-openapi.yml
-  format: yaml
-  label: BMO Send Payment API
-  slug: bmo-sendpayment-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bmo/openapi/bmo-sendpayment-api-openapi.yml
 - filename: bmo-tpp-emtcreditorpaymentactivationrequest-api-openapi.yml
   format: yaml
   label: BMO TPP EMT Creditor Payment Activation Request API
@@ -123,6 +111,12 @@ api_specs:
   slug: bmo-account-validation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bmo/openapi/bmo-account-validation-api-openapi.yml
+- filename: bmo-getpaymentstatus-api-openapi.yml
+  format: yaml
+  label: BMO Get Payment Status API
+  slug: bmo-getpaymentstatus-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bmo/openapi/bmo-getpaymentstatus-api-openapi.yml
 - filename: bmo-oauth-2-0-api-openapi.yml
   format: yaml
   label: BMO OAuth 2.0 API
@@ -141,6 +135,12 @@ api_specs:
   slug: bmo-payment-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bmo/openapi/bmo-payment-status-api-openapi.yml
+- filename: bmo-sendpayment-api-openapi.yml
+  format: yaml
+  label: BMO Send Payment API
+  slug: bmo-sendpayment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bmo/openapi/bmo-sendpayment-api-openapi.yml
 auth_types:
 - apiKey
 - oauth2
@@ -212,4 +212,9 @@ tags:
 - Commercial Banking
 - Treasury Management
 - Account Validation
+- Canada
+- Big Six
+- Treasury
+- Open Banking
+- Consumer-Driven Banking
 ---

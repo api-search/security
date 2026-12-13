@@ -34,7 +34,7 @@ source_yaml_url: https://artifacts.apis.io/taprun-dev/security/taprun-dev-domain
 summary_line: TLSv1.3 · HSTS
 tags:
 - Browser Automation
-- Local-first
+- Local-First
 - CLI
 - Chrome Extension
 ---

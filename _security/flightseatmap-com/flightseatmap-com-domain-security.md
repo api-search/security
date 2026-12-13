@@ -34,5 +34,5 @@ tags:
 - Aviation
 - Travel
 - Seat Maps
-- AirlineData
+- Airline Data
 ---

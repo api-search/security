@@ -35,7 +35,7 @@ tags:
 - Blockchain
 - Solana
 - Internet Computer
-- SocialFi
+- Social FI
 - Social Graph
 - Developer Platform
 ---

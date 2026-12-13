@@ -12,6 +12,30 @@ api_specs:
   slug: microsoft-to-do-users-todo-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-to-do/openapi/microsoft-to-do-users-todo-api-openapi.yml
+- filename: microsoft-to-do-checklist-items-api-openapi.yml
+  format: yaml
+  label: Microsoft To Do Checklist Items API
+  slug: microsoft-to-do-checklist-items-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-to-do/openapi/microsoft-to-do-checklist-items-api-openapi.yml
+- filename: microsoft-to-do-linkedresources-api-openapi.yml
+  format: yaml
+  label: Microsoft To Do Linked Resources API
+  slug: microsoft-to-do-linkedresources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-to-do/openapi/microsoft-to-do-linkedresources-api-openapi.yml
+- filename: microsoft-to-do-tasklists-api-openapi.yml
+  format: yaml
+  label: Microsoft To Do Task Lists API
+  slug: microsoft-to-do-tasklists-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-to-do/openapi/microsoft-to-do-tasklists-api-openapi.yml
+- filename: microsoft-to-do-tasks-api-openapi.yml
+  format: yaml
+  label: Microsoft To Do Tasks API
+  slug: microsoft-to-do-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-to-do/openapi/microsoft-to-do-tasks-api-openapi.yml
 description: ''
 domains:
 - caa:

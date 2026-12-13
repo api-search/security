@@ -4,6 +4,9 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: false
   domain: afilnet.com
   spf: true
@@ -26,7 +29,7 @@ slug: afilnet-domain-security
 source_filename: afilnet-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.afilnet.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 09:01:10 2027 GMT\n  hsts: false\ndomains:\n- domain: afilnet.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.afilnet.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 09:01:10 2027 GMT\n  hsts: false\ndomains:\n- domain: afilnet.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/afilnet/security/afilnet-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

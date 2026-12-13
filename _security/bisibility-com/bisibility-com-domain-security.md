@@ -172,7 +172,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - SEO
 - Open Source
-- KeywordTracking
-- BacklinkMonitoring
+- Keyword Tracking
+- Backlink Monitoring
 - Cloud
 ---

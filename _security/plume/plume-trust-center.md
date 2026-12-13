@@ -29,7 +29,7 @@ tags:
 - Network Intelligence
 - Cybersecurity
 - Software-as-a-Service
-- OpenSync
+- Open Sync
 - CPE
 - Connectivity
 trust_url: https://www.plume.com/trust

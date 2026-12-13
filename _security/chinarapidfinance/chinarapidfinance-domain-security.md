@@ -34,5 +34,5 @@ tags:
 - Finance
 - Fintech
 - China
-- RapidFunding
+- Rapid Funding
 ---

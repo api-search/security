@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/huma-technologies-inc/security/huma-t
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
-- PayFi
+- Pay FI
 - DeFi
 - Payments
 - Lending

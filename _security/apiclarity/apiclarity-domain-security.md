@@ -162,7 +162,7 @@ tags:
 - Kubernetes
 - Open Source
 - OpenAPI Reconstruction
-- OpenClarity
+- Open Clarity
 - Service Mesh
 - Shadow APIs
 ---

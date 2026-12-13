@@ -58,9 +58,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/synapselayer-org/security/synapselayer-org-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:
-- AI
-- Memory
-- Encryption
-- MCP
+- Company
+- Artificial Intelligence
 - Trust
+- Infrastructure
+- Agents
 ---

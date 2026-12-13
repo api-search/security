@@ -35,5 +35,5 @@ tags:
 - Life Sciences
 - Drug Development
 - Medical Devices
-- content-api
+- Content API
 ---

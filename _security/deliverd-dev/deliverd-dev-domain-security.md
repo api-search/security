@@ -205,7 +205,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - AI Agents
-- Human-in-the-Loop
+- Human-in-the-loop
 - Approvals
 - MCP
 - Agent Governance

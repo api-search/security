@@ -96,24 +96,12 @@ api_specs:
   slug: lever-audit-events-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lever/openapi/lever-audit-events-api-openapi.yml
-- filename: lever-candidates-api-openapi.yml
-  format: yaml
-  label: Lever Candidates API
-  slug: lever-candidates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lever/openapi/lever-candidates-api-openapi.yml
 - filename: lever-disposition-stages-api-openapi.yml
   format: yaml
   label: Lever Disposition Stages API
   slug: lever-disposition-stages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lever/openapi/lever-disposition-stages-api-openapi.yml
-- filename: lever-feedback-templates-api-openapi.yml
-  format: yaml
-  label: Lever Feedback Templates API
-  slug: lever-feedback-templates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lever/openapi/lever-feedback-templates-api-openapi.yml
 - filename: lever-form-templates-api-openapi.yml
   format: yaml
   label: Lever Form Templates API
@@ -138,12 +126,42 @@ api_specs:
   slug: lever-surveys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lever/openapi/lever-surveys-api-openapi.yml
-- filename: lever-webhooks-api-openapi.yml
+- filename: lever-feedback-api-openapi.yml
   format: yaml
-  label: Lever Webhooks API
-  slug: lever-webhooks-api
+  label: Lever Feedback API
+  slug: lever-feedback-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/lever/openapi/lever-webhooks-api-openapi.yml
+  url: https://artifacts.apis.io/lever/openapi/lever-feedback-api-openapi.yml
+- filename: lever-forms-api-openapi.yml
+  format: yaml
+  label: Lever Forms API
+  slug: lever-forms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lever/openapi/lever-forms-api-openapi.yml
+- filename: lever-interviews-api-openapi.yml
+  format: yaml
+  label: Lever Interviews API
+  slug: lever-interviews-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lever/openapi/lever-interviews-api-openapi.yml
+- filename: lever-notes-api-openapi.yml
+  format: yaml
+  label: Lever Notes API
+  slug: lever-notes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lever/openapi/lever-notes-api-openapi.yml
+- filename: lever-offers-api-openapi.yml
+  format: yaml
+  label: Lever Offers API
+  slug: lever-offers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lever/openapi/lever-offers-api-openapi.yml
+- filename: lever-resumes-api-openapi.yml
+  format: yaml
+  label: Lever Resumes API
+  slug: lever-resumes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lever/openapi/lever-resumes-api-openapi.yml
 certification_count: 4
 certifications:
 - SOC 2

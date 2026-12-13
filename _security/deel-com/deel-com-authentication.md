@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: deel-com-adjustments-api-openapi.yml
-  format: yaml
-  label: Deel Adjustments API
-  slug: deel-com-adjustments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/deel-com/openapi/deel-com-adjustments-api-openapi.yml
 - filename: deel-com-candidates-api-openapi.yml
   format: yaml
   label: Deel Candidates API
@@ -38,12 +32,6 @@ api_specs:
   slug: deel-com-gp-hiring-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deel-com/openapi/deel-com-gp-hiring-api-openapi.yml
-- filename: deel-com-immigration-api-openapi.yml
-  format: yaml
-  label: Deel Immigration API
-  slug: deel-com-immigration-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/deel-com/openapi/deel-com-immigration-api-openapi.yml
 - filename: deel-com-lookups-api-openapi.yml
   format: yaml
   label: Deel Lookups API
@@ -68,12 +56,6 @@ api_specs:
   slug: deel-com-organizations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deel-com/openapi/deel-com-organizations-api-openapi.yml
-- filename: deel-com-payslips-api-openapi.yml
-  format: yaml
-  label: Deel Payslips API
-  slug: deel-com-payslips-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/deel-com/openapi/deel-com-payslips-api-openapi.yml
 - filename: deel-com-paystubs-api-openapi.yml
   format: yaml
   label: Deel Paystubs API
@@ -86,12 +68,6 @@ api_specs:
   slug: deel-com-people-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deel-com/openapi/deel-com-people-api-openapi.yml
-- filename: deel-com-screenings-api-openapi.yml
-  format: yaml
-  label: Deel Screenings API
-  slug: deel-com-screenings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/deel-com/openapi/deel-com-screenings-api-openapi.yml
 - filename: deel-com-time-tracking-api-openapi.yml
   format: yaml
   label: Deel Time Tracking API
@@ -308,12 +284,6 @@ api_specs:
   slug: deel-com-employeeinformation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deel-com/openapi/deel-com-employeeinformation-api-openapi.yml
-- filename: deel-com-endpoints-api-openapi.yml
-  format: yaml
-  label: Deel Endpoints API
-  slug: deel-com-endpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/deel-com/openapi/deel-com-endpoints-api-openapi.yml
 - filename: deel-com-eor-api-openapi.yml
   format: yaml
   label: Deel Eor API
@@ -716,6 +686,18 @@ api_specs:
   slug: deel-com-workersession-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deel-com/openapi/deel-com-workersession-api-openapi.yml
+- filename: deel-com-adjustments-api-openapi.yml
+  format: yaml
+  label: Deel Adjustments API
+  slug: deel-com-adjustments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deel-com/openapi/deel-com-adjustments-api-openapi.yml
+- filename: deel-com-immigration-api-openapi.yml
+  format: yaml
+  label: Deel Immigration API
+  slug: deel-com-immigration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deel-com/openapi/deel-com-immigration-api-openapi.yml
 - filename: deel-com-legal-entities-api-openapi.yml
   format: yaml
   label: Deel Legal Entities API
@@ -728,6 +710,24 @@ api_specs:
   slug: deel-com-magic-link-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deel-com/openapi/deel-com-magic-link-api-openapi.yml
+- filename: deel-com-payslips-api-openapi.yml
+  format: yaml
+  label: Deel Payslips API
+  slug: deel-com-payslips-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deel-com/openapi/deel-com-payslips-api-openapi.yml
+- filename: deel-com-screenings-api-openapi.yml
+  format: yaml
+  label: Deel Screenings API
+  slug: deel-com-screenings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deel-com/openapi/deel-com-screenings-api-openapi.yml
+- filename: deel-com-endpoints-api-openapi.yml
+  format: yaml
+  label: Deel Endpoints API
+  slug: deel-com-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deel-com/openapi/deel-com-endpoints-api-openapi.yml
 auth_types:
 - http
 description: ''
@@ -777,4 +777,10 @@ tags:
 - Background Checks
 - Webhook
 - IT
+- Legal
+- Work Visas
+- Legal Services
+- Employment
+- Global Mobility
+- Professional Services
 ---

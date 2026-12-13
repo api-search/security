@@ -28,6 +28,6 @@ tags:
 - Governance
 - Control Plane
 - Autonomous AI
-- InstitutionalControl
+- Institutional Control
 trust_url: https://aleeth.com/trust/
 ---

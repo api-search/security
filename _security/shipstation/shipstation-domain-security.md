@@ -60,22 +60,175 @@ api_specs:
   slug: shipstation-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shipstation/openapi/shipstation-webhooks-api-openapi.yml
+- filename: shipstation-account-api-openapi.yml
+  format: yaml
+  label: ShipStation Account API
+  slug: shipstation-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-account-api-openapi.yml
+- filename: shipstation-addresses-api-openapi.yml
+  format: yaml
+  label: ShipStation Addresses API
+  slug: shipstation-addresses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-addresses-api-openapi.yml
+- filename: shipstation-batches-api-openapi.yml
+  format: yaml
+  label: ShipStation Batches API
+  slug: shipstation-batches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-batches-api-openapi.yml
+- filename: shipstation-checkout-rates-api-openapi.yml
+  format: yaml
+  label: ShipStation Checkout Rates API
+  slug: shipstation-checkout-rates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-checkout-rates-api-openapi.yml
+- filename: shipstation-connections-api-openapi.yml
+  format: yaml
+  label: ShipStation Connections API
+  slug: shipstation-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-connections-api-openapi.yml
+- filename: shipstation-delivery-predictions-api-openapi.yml
+  format: yaml
+  label: ShipStation Delivery Predictions API
+  slug: shipstation-delivery-predictions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-delivery-predictions-api-openapi.yml
+- filename: shipstation-documents-api-openapi.yml
+  format: yaml
+  label: ShipStation Documents API
+  slug: shipstation-documents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-documents-api-openapi.yml
+- filename: shipstation-downloads-api-openapi.yml
+  format: yaml
+  label: ShipStation Downloads API
+  slug: shipstation-downloads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-downloads-api-openapi.yml
+- filename: shipstation-freight-api-openapi.yml
+  format: yaml
+  label: ShipStation Freight API
+  slug: shipstation-freight-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-freight-api-openapi.yml
+- filename: shipstation-inventory-api-openapi.yml
+  format: yaml
+  label: ShipStation Inventory API
+  slug: shipstation-inventory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-inventory-api-openapi.yml
+- filename: shipstation-labels-api-openapi.yml
+  format: yaml
+  label: ShipStation Labels API
+  slug: shipstation-labels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-labels-api-openapi.yml
+- filename: shipstation-mailing-api-openapi.yml
+  format: yaml
+  label: ShipStation Mailing API
+  slug: shipstation-mailing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-mailing-api-openapi.yml
+- filename: shipstation-manifests-api-openapi.yml
+  format: yaml
+  label: ShipStation Manifests API
+  slug: shipstation-manifests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-manifests-api-openapi.yml
+- filename: shipstation-package-pickups-api-openapi.yml
+  format: yaml
+  label: ShipStation Package Pickups API
+  slug: shipstation-package-pickups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-package-pickups-api-openapi.yml
+- filename: shipstation-package-types-api-openapi.yml
+  format: yaml
+  label: ShipStation Package Types API
+  slug: shipstation-package-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-package-types-api-openapi.yml
+- filename: shipstation-purchase-orders-api-openapi.yml
+  format: yaml
+  label: ShipStation Purchase Orders API
+  slug: shipstation-purchase-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-purchase-orders-api-openapi.yml
+- filename: shipstation-rate-shoppers-api-openapi.yml
+  format: yaml
+  label: ShipStation Rate Shoppers API
+  slug: shipstation-rate-shoppers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-rate-shoppers-api-openapi.yml
+- filename: shipstation-rates-api-openapi.yml
+  format: yaml
+  label: ShipStation Rates API
+  slug: shipstation-rates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-rates-api-openapi.yml
+- filename: shipstation-service-points-api-openapi.yml
+  format: yaml
+  label: ShipStation Service Points API
+  slug: shipstation-service-points-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-service-points-api-openapi.yml
+- filename: shipstation-suppliers-api-openapi.yml
+  format: yaml
+  label: ShipStation Suppliers API
+  slug: shipstation-suppliers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-suppliers-api-openapi.yml
+- filename: shipstation-tags-api-openapi.yml
+  format: yaml
+  label: ShipStation Tags API
+  slug: shipstation-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-tags-api-openapi.yml
+- filename: shipstation-tokens-api-openapi.yml
+  format: yaml
+  label: ShipStation Tokens API
+  slug: shipstation-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-tokens-api-openapi.yml
+- filename: shipstation-totes-api-openapi.yml
+  format: yaml
+  label: ShipStation Totes API
+  slug: shipstation-totes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-totes-api-openapi.yml
+- filename: shipstation-tracking-api-openapi.yml
+  format: yaml
+  label: ShipStation Tracking API
+  slug: shipstation-tracking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-tracking-api-openapi.yml
+- filename: shipstation-users-api-openapi.yml
+  format: yaml
+  label: ShipStation Users API
+  slug: shipstation-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shipstation/openapi/shipstation-users-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: shipstation.com
   spf: true
 hosts:
-- cert_expires: Sep 17 10:55:15 2026 GMT
+- cert_expires: Jan 13 13:06:11 2027 GMT
   host: www.shipstation.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 12 10:58:25 2026 GMT
+- cert_expires: Feb  7 21:23:15 2027 GMT
   host: docs.shipstation.com
   hsts: false
   https: true
@@ -84,7 +237,7 @@ hosts:
   host: ssapi.shipstation.com
   hsts: null
   https: true
-  tls_version: TLSv1.2
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -98,7 +251,7 @@ slug: shipstation-domain-security
 source_filename: shipstation-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.shipstation.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 17 10:55:15 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.shipstation.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 12 10:58:25 2026 GMT\n  hsts: false\n- host: ssapi.shipstation.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: shipstation.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.shipstation.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 13:06:11 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.shipstation.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 21:23:15 2027 GMT\n  hsts: false\n- host: ssapi.shipstation.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: shipstation.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/shipstation/security/shipstation-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

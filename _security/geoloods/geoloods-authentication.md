@@ -85,5 +85,5 @@ tags:
 - Geospatial
 - Agents
 - OpenAPI
-- Llms.txt
+- llms.txt
 ---

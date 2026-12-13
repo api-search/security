@@ -35,7 +35,7 @@ source_yaml_url: https://artifacts.apis.io/trusteed-io/security/trusteed-io-doma
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Security
-- AI
+- Artificial Intelligence
 - Red Team
 - Vulnerability Management
 - Enterprise

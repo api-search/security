@@ -1,11 +1,17 @@
 ---
 api_specs:
-- filename: orla-finance-openapi.json
-  format: json
-  label: Orla API
-  slug: orla-api
+- filename: orla-finance-agent-api-openapi.yml
+  format: yaml
+  label: Orla Agent API
+  slug: orla-finance-agent-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/orla-finance/openapi/orla-finance-openapi.json
+  url: https://artifacts.apis.io/orla-finance/openapi/orla-finance-agent-api-openapi.yml
+- filename: orla-finance-integration-api-openapi.yml
+  format: yaml
+  label: Orla Integration API
+  slug: orla-finance-integration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/orla-finance/openapi/orla-finance-integration-api-openapi.yml
 certification_count: 0
 certifications: []
 description: ''
@@ -24,10 +30,10 @@ source_yaml: "generated: '2026-11-20'\nmethod: searched\nprobe: true\nsource: ht
 source_yaml_url: https://artifacts.apis.io/orla-finance/security/orla-finance-trust-center.yml
 summary_line: trust center published
 tags:
-- Fintech
-- AP Automation
-- Artificial Intelligence
+- Finance
 - Payments
-- Software-as-a-Service
+- Automation
+- Artificial Intelligence
+- Banking
 trust_url: https://www.orla.finance/en/security
 ---

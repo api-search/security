@@ -36,7 +36,7 @@ tags:
 - Satellite Imagery
 - Remote Sensing
 - Microsatellites
-- CubeSat
+- Cube Sat
 - Space
 - Geospatial
 - Planetary Intelligence

@@ -75,6 +75,36 @@ api_specs:
   slug: rest-countries-countries-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/rest-countries/openapi/rest-countries-countries-api-openapi.yml
+- filename: rest-countries-aggregates-api-openapi.yml
+  format: yaml
+  label: REST Countries Aggregates API
+  slug: rest-countries-aggregates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rest-countries/openapi/rest-countries-aggregates-api-openapi.yml
+- filename: rest-countries-currencies-api-openapi.yml
+  format: yaml
+  label: REST Countries Currencies API
+  slug: rest-countries-currencies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rest-countries/openapi/rest-countries-currencies-api-openapi.yml
+- filename: rest-countries-email-intelligence-api-openapi.yml
+  format: yaml
+  label: REST Countries Email Intelligence API
+  slug: rest-countries-email-intelligence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rest-countries/openapi/rest-countries-email-intelligence-api-openapi.yml
+- filename: rest-countries-ip-api-openapi.yml
+  format: yaml
+  label: REST Countries IP API
+  slug: rest-countries-ip-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rest-countries/openapi/rest-countries-ip-api-openapi.yml
+- filename: rest-countries-user-agent-api-openapi.yml
+  format: yaml
+  label: REST Countries User Agent API
+  slug: rest-countries-user-agent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rest-countries/openapi/rest-countries-user-agent-api-openapi.yml
 auth_types:
 - apiKey
 - http

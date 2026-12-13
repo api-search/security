@@ -35,6 +35,6 @@ tags:
 - Tarot
 - Astrology
 - Spirituality
-- OnlineService
+- Online Service
 - Wellness
 ---

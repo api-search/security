@@ -42,6 +42,18 @@ api_specs:
   slug: microsoft-azure-policy-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-policy/openapi/microsoft-azure-policy-subscriptions-api-openapi.yml
+- filename: microsoft-azure-policy-operations-api-openapi.yml
+  format: yaml
+  label: Azure Policy Operations API
+  slug: microsoft-azure-policy-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-policy/openapi/microsoft-azure-policy-operations-api-openapi.yml
+- filename: microsoft-azure-policy-policy-definitions-api-openapi.yml
+  format: yaml
+  label: Azure Policy Policy Definitions API
+  slug: microsoft-azure-policy-policy-definitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-policy/openapi/microsoft-azure-policy-policy-definitions-api-openapi.yml
 description: ''
 domains:
 - caa:

@@ -37,7 +37,7 @@ tags:
 - Education
 - Artificial Intelligence
 - Assessment
-- PartnerEnablement
+- Partner Enablement
 - Skills Development
 - Platform
 ---

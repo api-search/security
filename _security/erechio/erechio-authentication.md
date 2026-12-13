@@ -23,11 +23,11 @@ kind: authentication
 layout: security
 mechanism_count: 2
 method: derived
-name: Erechio Authentication
+name: eRechio Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Erechio secures its APIs with apiKey and http across 2 declared security schemes, as derived from its OpenAPI definitions.
-provider_name: Erechio
+overview: eRechio secures its APIs with apiKey and http across 2 declared security schemes, as derived from its OpenAPI definitions.
+provider_name: eRechio
 provider_slug: erechio
 scheme_count: 2
 schemes:
@@ -53,7 +53,7 @@ source_yaml_url: https://artifacts.apis.io/erechio/authentication/erechio-authen
 summary_line: apiKey/http · 2 schemes
 tags:
 - German
-- e-invoice
+- E-invoice
 - Validation
 - XRechnung
 - ZUGFeRD

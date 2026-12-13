@@ -183,6 +183,12 @@ api_specs:
   slug: companionguard-getingeniousai-com-usage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/companionguard-getingeniousai-com/openapi/companionguard-getingeniousai-com-usage-api-openapi.yml
+- filename: companionguard-getingeniousai-com-login-api-openapi.yml
+  format: yaml
+  label: CompanionGuard (Ingenious AI) Login API
+  slug: companionguard-getingeniousai-com-login-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/companionguard-getingeniousai-com/openapi/companionguard-getingeniousai-com-login-api-openapi.yml
 auth_types:
 - apiKey
 - http
@@ -221,7 +227,7 @@ summary_line: apiKey/http · 2 schemes
 tags:
 - Artificial Intelligence
 - Safety
-- CompanionBots
+- Companion Bots
 - Conversational AI
 - Free Tier
 ---

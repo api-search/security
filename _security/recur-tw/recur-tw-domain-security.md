@@ -70,7 +70,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Subscription
 - Payments
-- CreatorEconomy
+- Creator Economy
 - Taiwan
-- SaaS
+- Software-as-a-Service
 ---

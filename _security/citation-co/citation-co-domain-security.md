@@ -118,7 +118,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Citations
 - Bibliography
-- WritingTool
+- Writing Tool
 - Academic
 - Productivity
 ---

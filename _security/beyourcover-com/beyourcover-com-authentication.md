@@ -91,7 +91,7 @@ summary_line: 2 schemes
 tags:
 - Company
 - Artificial Intelligence
-- BookCover
+- Book Cover
 - Design
 - Publishing
 ---

@@ -6,12 +6,6 @@ api_specs:
   slug: payment-events
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/fiserv/asyncapi/fiserv-payment-events-asyncapi.yml
-- filename: fiserv-accounts-api-openapi.yml
-  format: yaml
-  label: Fiserv Accounts API
-  slug: fiserv-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fiserv/openapi/fiserv-accounts-api-openapi.yml
 - filename: fiserv-authorization-api-openapi.yml
   format: yaml
   label: Fiserv Authorization API
@@ -132,12 +126,6 @@ api_specs:
   slug: fiserv-tokens-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fiserv/openapi/fiserv-tokens-api-openapi.yml
-- filename: fiserv-transactions-api-openapi.yml
-  format: yaml
-  label: Fiserv Transactions API
-  slug: fiserv-transactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fiserv/openapi/fiserv-transactions-api-openapi.yml
 - filename: fiserv-transfers-api-openapi.yml
   format: yaml
   label: Fiserv Transfers API
@@ -162,37 +150,55 @@ api_specs:
   slug: fiserv-3d-secure-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fiserv/openapi/fiserv-3d-secure-api-openapi.yml
+- filename: fiserv-accounts-api-openapi.yml
+  format: yaml
+  label: Fiserv Accounts API
+  slug: fiserv-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fiserv/openapi/fiserv-accounts-api-openapi.yml
+- filename: fiserv-transactions-api-openapi.yml
+  format: yaml
+  label: Fiserv Transactions API
+  slug: fiserv-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fiserv/openapi/fiserv-transactions-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: fiserv.com
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: fiserv.dev
   spf: false
 hosts:
-- cert_expires: Sep 15 23:59:59 2026 GMT
+- cert_expires: Mar 17 23:59:59 2027 GMT
   host: www.fiserv.com
   hsts: true
   hsts_max_age: 31557600
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan 21 23:59:59 2027 GMT
-  host: developer.fiserv.com
-  hsts: true
-  hsts_max_age: 63072000
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Oct  2 18:11:26 2026 GMT
+- cert_expires: Jan 28 21:40:10 2027 GMT
   host: docs.fiserv.dev
-  hsts: null
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
+- cert_expires: Jan 21 23:59:59 2027 GMT
+  host: developer.fiserv.com
+  hsts: false
+  https: true
+  tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -206,7 +212,7 @@ slug: fiserv-domain-security
 source_filename: fiserv-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.fiserv.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: developer.fiserv.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 21 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.fiserv.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 18:11:26 2026 GMT\n  hsts: null\ndomains:\n- domain: fiserv.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: fiserv.dev\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.fiserv.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 17 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: docs.fiserv.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 21:40:10 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.fiserv.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 21 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: fiserv.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: fiserv.dev\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/fiserv/security/fiserv-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -216,4 +222,7 @@ tags:
 - Wealth Management
 - Fortune 500
 - Payment Processing
+- Merchant Services
+- Financial Services
+- Transaction Processing
 ---

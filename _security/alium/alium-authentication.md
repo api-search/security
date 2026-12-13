@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: alium-openapi-generated.yml
-  format: yaml
-  label: Alium API
-  slug: alium-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alium/openapi/_ae-authored/alium-openapi-generated.yml
 - filename: alium-alium-api-api-openapi.yml
   format: yaml
   label: Alium Alium API

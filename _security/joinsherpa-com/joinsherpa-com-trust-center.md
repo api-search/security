@@ -20,8 +20,8 @@ source_yaml_url: https://artifacts.apis.io/joinsherpa-com/security/joinsherpa-co
 summary_line: SOC 2, PCI DSS
 tags:
 - Travel
-- eVisa
+- E Visa
 - Airlines
-- TravelTech
+- Travel Tech
 trust_url: https://trust.joinsherpa.com/
 ---

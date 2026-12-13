@@ -27,7 +27,7 @@ domains:
   domain: unulu.ai
   spf: true
 hosts:
-- cert_expires: Nov 25 07:53:59 2026 GMT
+- cert_expires: Jan 26 05:08:43 2027 GMT
   host: unulu.ai
   hsts: true
   hsts_max_age: 63072000
@@ -46,7 +46,7 @@ slug: unulu-ai-domain-security
 source_filename: unulu-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-31'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: unulu.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 25 07:53:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: unulu.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-10-31'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: unulu.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 05:08:43 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: unulu.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
 source_yaml_url: https://artifacts.apis.io/unulu-ai/security/unulu-ai-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

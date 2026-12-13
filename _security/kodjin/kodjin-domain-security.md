@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: kodjin-openapi-generated.yml
-  format: yaml
-  label: Kodjin API
-  slug: kodjin-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kodjin/openapi/_ae-authored/kodjin-openapi-generated.yml
 - filename: kodjin-auth-api-openapi.yml
   format: yaml
   label: Kodjin Auth API

@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: chatbreaker-getingeniousai-com-openapi.yml
+  format: yaml
+  label: ChatBreaker API
+  slug: chatbreaker-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chatbreaker-getingeniousai-com/openapi/chatbreaker-getingeniousai-com-openapi.yml
 auth_types:
 - apiKey
 - http

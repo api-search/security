@@ -56,7 +56,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Container Builds
 - Docker
-- BuildKit
+- Build Kit
 - Remote Cache
 - CI/CD
 - GitHub Actions

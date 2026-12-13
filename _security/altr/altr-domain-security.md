@@ -446,7 +446,7 @@ tags:
 - Access Control
 - Snowflake
 - Databricks
-- format-preserving-encryption
+- Format Preserving Encryption
 - Database Activity Monitoring
 - RBAC
 - PII

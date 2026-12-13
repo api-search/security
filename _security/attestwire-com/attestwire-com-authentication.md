@@ -82,7 +82,7 @@ source_yaml_url: https://artifacts.apis.io/attestwire-com/authentication/attestw
 summary_line: 1 scheme
 tags:
 - Attestwire
-- e-invoice
+- E-invoice
 - Validation
 - XRechnung
 - Peppol

@@ -114,9 +114,8 @@ api_specs:
   slug: finix-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/finix/openapi/finix-webhooks-api-openapi.yml
-certification_count: 3
+certification_count: 2
 certifications:
-- SOC 1
 - SOC 2
 - PCI DSS
 description: ''
@@ -124,16 +123,16 @@ kind: trust-center
 layout: security
 name: Finix Trust Center
 name_suffix: Trust Center
-overview: Finix maintains a public trust center documenting SOC 1, SOC 2, and PCI DSS compliance.
+overview: Finix maintains a public trust center documenting SOC 2 and PCI DSS compliance.
 provider_name: Finix
 provider_slug: finix
 slug: finix-trust-center
 source_filename: finix-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: searched\nprobe: true\nsource: https://trust.finix.com/\nurl: https://trust.finix.com/\nplatform: SafeBase (Drata)\ncertifications:\n- SOC 1\n- SOC 2\n- PCI DSS\nsubprocessors:\n- Amazon Web Services (AWS)\ndocuments:\n- PCI DSS reports (gated)\n- SOC 1 reports (gated)\n- SOC 2 reports (gated)\nevidence:\n- source: https://trust.finix.com/\n  keywords:\n  - soc 1\n  - soc 2\n  - pci dss\n  - trust center\n  - compliance certification\n"
+source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://trust.finix.com/\nurl: https://trust.finix.com/\ncertifications:\n- SOC 2\n- PCI DSS\nevidence:\n- source: https://trust.finix.com/\n  keywords:\n  - soc 2\n  - pci dss\n  - trust center\n  - compliance certification\n"
 source_yaml_url: https://artifacts.apis.io/finix/security/finix-trust-center.yml
-summary_line: SOC 1, SOC 2, PCI DSS
+summary_line: SOC 2, PCI DSS
 tags:
 - Company
 - Fintech

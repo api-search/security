@@ -1,11 +1,4 @@
 ---
-api_specs:
-- filename: ternivo-app-openapi-generated.yml
-  format: yaml
-  label: Ternivo API
-  slug: ternivo-app-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ternivo-app/openapi/_ae-authored/ternivo-app-openapi-generated.yml
 description: ''
 domains:
 - caa: []
@@ -42,8 +35,8 @@ source_yaml_url: https://artifacts.apis.io/ternivo-app/security/ternivo-app-doma
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Travel
-- Platform
+- Trip Planning
 - Privacy
-- TripManagement
-- Mobile
+- Mobile App
+- Automation
 ---

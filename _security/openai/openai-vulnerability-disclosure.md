@@ -30,12 +30,12 @@ api_specs:
   slug: openai-uploads-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openai/openapi/openai-uploads-api-openapi.yml
-- filename: openai-realtime-asyncapi.yml
+- filename: openai-realtime-api-openapi.yml
   format: yaml
   label: OpenAI Realtime API
   slug: openai-realtime-api
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/openai/asyncapi/openai-realtime-asyncapi.yml
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openai/openapi/openai-realtime-api-openapi.yml
 - filename: openai-evals-api-openapi.yml
   format: yaml
   label: OpenAI Evals API
@@ -90,54 +90,24 @@ api_specs:
   slug: openai-audit-logs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openai/openapi/openai-audit-logs-api-openapi.yml
-- filename: openai-batch-api-openapi.yml
-  format: yaml
-  label: OpenAI Batch API
-  slug: openai-batch-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/openai/openapi/openai-batch-api-openapi.yml
 - filename: openai-certificates-api-openapi.yml
   format: yaml
   label: OpenAI Certificates API
   slug: openai-certificates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openai/openapi/openai-certificates-api-openapi.yml
-- filename: openai-chatkit-api-openapi.yml
-  format: yaml
-  label: OpenAI Chatkit API
-  slug: openai-chatkit-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/openai/openapi/openai-chatkit-api-openapi.yml
 - filename: openai-completions-api-openapi.yml
   format: yaml
   label: OpenAI Completions API
   slug: openai-completions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openai/openapi/openai-completions-api-openapi.yml
-- filename: openai-containers-api-openapi.yml
-  format: yaml
-  label: OpenAI Containers API
-  slug: openai-containers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/openai/openapi/openai-containers-api-openapi.yml
-- filename: openai-conversations-api-openapi.yml
-  format: yaml
-  label: OpenAI Conversations API
-  slug: openai-conversations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/openai/openapi/openai-conversations-api-openapi.yml
 - filename: openai-embeddings-api-openapi.yml
   format: yaml
   label: OpenAI Embeddings API
   slug: openai-embeddings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openai/openapi/openai-embeddings-api-openapi.yml
-- filename: openai-evals-api-openapi.yml
-  format: yaml
-  label: OpenAI Evals API
-  slug: openai-evals-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/openai/openapi/openai-evals-api-openapi.yml
 - filename: openai-files-api-openapi.yml
   format: yaml
   label: OpenAI Files API
@@ -186,12 +156,6 @@ api_specs:
   slug: openai-models-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openai/openapi/openai-models-api-openapi.yml
-- filename: openai-moderations-api-openapi.yml
-  format: yaml
-  label: OpenAI Moderations API
-  slug: openai-moderations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/openai/openapi/openai-moderations-api-openapi.yml
 - filename: openai-organization-api-openapi.yml
   format: yaml
   label: OpenAI Organization API
@@ -222,42 +186,18 @@ api_specs:
   slug: openai-projects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openai/openapi/openai-projects-api-openapi.yml
-- filename: openai-realtime-api-openapi.yml
-  format: yaml
-  label: OpenAI Realtime API
-  slug: openai-realtime-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/openai/openapi/openai-realtime-api-openapi.yml
-- filename: openai-responses-api-openapi.yml
-  format: yaml
-  label: OpenAI Responses API
-  slug: openai-responses-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/openai/openapi/openai-responses-api-openapi.yml
 - filename: openai-roles-api-openapi.yml
   format: yaml
   label: OpenAI Roles API
   slug: openai-roles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openai/openapi/openai-roles-api-openapi.yml
-- filename: openai-skills-api-openapi.yml
-  format: yaml
-  label: OpenAI Skills API
-  slug: openai-skills-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/openai/openapi/openai-skills-api-openapi.yml
 - filename: openai-threads-api-openapi.yml
   format: yaml
   label: OpenAI Threads API
   slug: openai-threads-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openai/openapi/openai-threads-api-openapi.yml
-- filename: openai-uploads-api-openapi.yml
-  format: yaml
-  label: OpenAI Uploads API
-  slug: openai-uploads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/openai/openapi/openai-uploads-api-openapi.yml
 - filename: openai-usage-api-openapi.yml
   format: yaml
   label: OpenAI Usage API
@@ -276,18 +216,6 @@ api_specs:
   slug: openai-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openai/openapi/openai-users-api-openapi.yml
-- filename: openai-vector-stores-api-openapi.yml
-  format: yaml
-  label: OpenAI Vector stores API
-  slug: openai-vector-stores-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/openai/openapi/openai-vector-stores-api-openapi.yml
-- filename: openai-videos-api-openapi.yml
-  format: yaml
-  label: OpenAI Videos API
-  slug: openai-videos-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/openai/openapi/openai-videos-api-openapi.yml
 - filename: openai-agents-api-openapi.yml
   format: yaml
   label: OpenAI Agents API

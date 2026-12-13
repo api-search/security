@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: ownerrez-bookings-api-openapi.yml
-  format: yaml
-  label: OwnerRez Bookings API
-  slug: ownerrez-bookings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-bookings-api-openapi.yml
 - filename: ownerrez-deposits-api-openapi.yml
   format: yaml
   label: OwnerRez Deposits API
@@ -120,6 +114,48 @@ api_specs:
   slug: ownerrez-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-users-api-openapi.yml
+- filename: ownerrez-agreements-api-openapi.yml
+  format: yaml
+  label: OwnerRez Agreements API
+  slug: ownerrez-agreements-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-agreements-api-openapi.yml
+- filename: ownerrez-calendar-api-openapi.yml
+  format: yaml
+  label: OwnerRez Calendar API
+  slug: ownerrez-calendar-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-calendar-api-openapi.yml
+- filename: ownerrez-contacts-api-openapi.yml
+  format: yaml
+  label: OwnerRez Contacts API
+  slug: ownerrez-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-contacts-api-openapi.yml
+- filename: ownerrez-listingsites-api-openapi.yml
+  format: yaml
+  label: OwnerRez Listing Sites API
+  slug: ownerrez-listingsites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-listingsites-api-openapi.yml
+- filename: ownerrez-oauth-api-openapi.yml
+  format: yaml
+  label: OwnerRez OAuth API
+  slug: ownerrez-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-oauth-api-openapi.yml
+- filename: ownerrez-threads-api-openapi.yml
+  format: yaml
+  label: OwnerRez Threads API
+  slug: ownerrez-threads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-threads-api-openapi.yml
+- filename: ownerrez-bookings-api-openapi.yml
+  format: yaml
+  label: OwnerRez Bookings API
+  slug: ownerrez-bookings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ownerrez/openapi/ownerrez-bookings-api-openapi.yml
 - filename: ownerrez-field-definitions-api-openapi.yml
   format: yaml
   label: OwnerRez Field Definitions API
@@ -143,16 +179,19 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: ownerrez.com
   spf: true
 hosts:
-- cert_expires: Sep 19 23:59:59 2026 GMT
+- cert_expires: Feb  4 23:59:59 2027 GMT
   host: www.ownerrez.com
   hsts: false
   https: true
   tls_version: TLSv1.2
-- cert_expires: Sep 19 23:59:59 2026 GMT
+- cert_expires: Feb  4 23:59:59 2027 GMT
   host: api.ownerrez.com
   hsts: false
   https: true
@@ -170,7 +209,7 @@ slug: ownerrez-domain-security
 source_filename: ownerrez-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ownerrez.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 19 23:59:59 2026 GMT\n  hsts: false\n- host: api.ownerrez.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 19 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: ownerrez.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ownerrez.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb  4 23:59:59 2027 GMT\n  hsts: false\n- host: api.ownerrez.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb  4 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: ownerrez.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ownerrez/security/ownerrez-domain-security.yml
 summary_line: TLSv1.2 · DMARC
 tags:

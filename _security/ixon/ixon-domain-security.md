@@ -2159,23 +2159,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: ixon.cloud
   spf: true
 hosts:
-- cert_expires: Aug 13 21:48:36 2026 GMT
+- cert_expires: Feb  7 10:08:38 2027 GMT
   host: www.ixon.cloud
   hsts: true
   hsts_max_age: 15552000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  2 13:44:51 2026 GMT
+- cert_expires: Jan 28 14:50:40 2027 GMT
   host: developer.ixon.cloud
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 10 20:04:28 2026 GMT
+- cert_expires: Mar  8 18:04:32 2027 GMT
   host: portal.ixon.cloud
   hsts: true
   hsts_max_age: 31536000
@@ -2194,11 +2197,14 @@ slug: ixon-domain-security
 source_filename: ixon-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ixon.cloud\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 13 21:48:36 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: developer.ixon.cloud\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 13:44:51 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: portal.ixon.cloud\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 10 20:04:28 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: ixon.cloud\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ixon.cloud\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 10:08:38 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: developer.ixon.cloud\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 14:50:40 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: portal.ixon.cloud\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 18:04:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: ixon.cloud\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ixon/security/ixon-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Industrial IoT
 - Machine Connectivity
 - Remote Access
+- Edge Gateways
+- Predictive Maintenance
+- Cloud Services
 ---

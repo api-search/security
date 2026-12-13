@@ -245,24 +245,28 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
+  dnssec: true
   domain: letta.com
   spf: true
 hosts:
-- cert_expires: Sep  9 21:50:59 2026 GMT
+- cert_expires: Mar  6 07:48:20 2027 GMT
   host: www.letta.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  8 20:28:09 2026 GMT
+- cert_expires: Jan 26 05:03:32 2027 GMT
+  host: chat.letta.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jan  9 11:28:13 2027 GMT
   host: docs.letta.com
   hsts: true
   hsts_max_age: 63072000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep 30 01:41:01 2026 GMT
-  host: api.letta.com
-  hsts: false
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -271,16 +275,16 @@ layout: security
 method: probed
 name: Letta Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Letta, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Letta, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
 provider_name: Letta
 provider_slug: letta
 slug: letta-domain-security
 source_filename: letta-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.letta.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 21:50:59 2026 GMT\n  hsts: false\n- host: docs.letta.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  8 20:28:09 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.letta.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 01:41:01 2026 GMT\n  hsts: false\ndomains:\n- domain: letta.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.letta.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 07:48:20 2027 GMT\n  hsts: false\n- host: chat.letta.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 05:03:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.letta.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  9 11:28:13 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: letta.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/letta/security/letta-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Artificial Intelligence
 - Agents

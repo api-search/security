@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: infini-ai-openapi-generated.yml
+  format: yaml
+  label: Infini-AI (无问芯穹) API
+  slug: infini-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/infini-ai/openapi/_ae-authored/infini-ai-openapi-generated.yml
 auth_types:
 - http
 description: ''

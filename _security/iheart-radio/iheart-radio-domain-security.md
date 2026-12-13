@@ -5,30 +5,33 @@ api_specs:
   label: iHeartRadio Catalog API
   slug: iheartradio-catalog-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/iheart-radio/openapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/iheart-radio/refs/heads/main/openapi.yml
 - filename: openapi.yml
   format: yaml
   label: iHeartRadio Live Stations API
   slug: iheartradio-live-stations-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/iheart-radio/openapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/iheart-radio/refs/heads/main/openapi.yml
 - filename: openapi.yml
   format: yaml
   label: iHeartRadio Podcasts API
   slug: iheartradio-podcasts-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/iheart-radio/openapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/iheart-radio/refs/heads/main/openapi.yml
 description: ''
 domains:
 - caa:
-  - 0 issuewild "digicert.com"
-  - 0 issuewild "globalsign.com"
-  - 0 issuewild "letsencrypt.org"
-  - 0 issue "amazon.com"
-  - 0 issue "amazonaws.com"
-  - 0 issue "amazontrust.com"
+  - 0 issue "awstrust.com"
+  - 0 issue "digicert.com"
+  - 0 issue "globalsign.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog"
+  - 0 issuewild "amazon.com"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: iheart.com
   spf: true
@@ -59,7 +62,7 @@ slug: iheart-radio-domain-security
 source_filename: iheart-radio-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.iheart.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 18:30:15 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: developer.iheart.com\n  https: false\n- host: api.iheart.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  6 18:30:15 2027 GMT\n  hsts: null\ndomains:\n- domain: iheart.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"globalsign.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.iheart.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 18:30:15 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: developer.iheart.com\n  https: false\n- host: api.iheart.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  6 18:30:15 2027 GMT\n  hsts: null\ndomains:\n- domain: iheart.com\n  dnssec: false\n  caa:\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issuewild \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/iheart-radio/security/iheart-radio-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

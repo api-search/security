@@ -1,35 +1,5 @@
 ---
 api_specs:
-- filename: scispot-labsheets-api-openapi.yml
-  format: yaml
-  label: Scispot Labsheets API
-  slug: scispot-labsheets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/scispot/openapi/scispot-labsheets-api-openapi.yml
-- filename: scispot-manifests-api-openapi.yml
-  format: yaml
-  label: Scispot Manifests API
-  slug: scispot-manifests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/scispot/openapi/scispot-manifests-api-openapi.yml
-- filename: scispot-samples-api-openapi.yml
-  format: yaml
-  label: Scispot Samples API
-  slug: scispot-samples-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/scispot/openapi/scispot-samples-api-openapi.yml
-- filename: scispot-sequences-api-openapi.yml
-  format: yaml
-  label: Scispot Sequences API
-  slug: scispot-sequences-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/scispot/openapi/scispot-sequences-api-openapi.yml
-- filename: scispot-eln-api-openapi.yml
-  format: yaml
-  label: Scispot ELN API
-  slug: scispot-eln-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/scispot/openapi/scispot-eln-api-openapi.yml
 - filename: scispot-scispot-api-eln-api-create-api-openapi.yml
   format: yaml
   label: Scispot Scispot API - ELN API - Create API
@@ -114,6 +84,36 @@ api_specs:
   slug: scispot-scispot-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/scispot/openapi/scispot-scispot-api-api-openapi.yml
+- filename: scispot-eln-api-openapi.yml
+  format: yaml
+  label: Scispot ELN API
+  slug: scispot-eln-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scispot/openapi/scispot-eln-api-openapi.yml
+- filename: scispot-labsheets-api-openapi.yml
+  format: yaml
+  label: Scispot Labsheets API
+  slug: scispot-labsheets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scispot/openapi/scispot-labsheets-api-openapi.yml
+- filename: scispot-manifests-api-openapi.yml
+  format: yaml
+  label: Scispot Manifests API
+  slug: scispot-manifests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scispot/openapi/scispot-manifests-api-openapi.yml
+- filename: scispot-samples-api-openapi.yml
+  format: yaml
+  label: Scispot Samples API
+  slug: scispot-samples-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scispot/openapi/scispot-samples-api-openapi.yml
+- filename: scispot-sequences-api-openapi.yml
+  format: yaml
+  label: Scispot Sequences API
+  slug: scispot-sequences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scispot/openapi/scispot-sequences-api-openapi.yml
 certification_count: 3
 certifications:
 - SOC 2
@@ -131,7 +131,7 @@ slug: scispot-trust-center
 source_filename: scispot-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-11-09'\nmethod: searched\nprobe: true\nsource: https://www.scispot.com/compliance\nurl: https://www.scispot.com/compliance\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\nevidence:\n- source: https://www.scispot.com/compliance\n  keywords:\n  - soc 2\n  - iso 27001\n  - hipaa\n"
+source_yaml: "generated: '2026-12-04'\nmethod: searched\nprobe: true\nsource: https://www.scispot.com/compliance\nurl: https://www.scispot.com/compliance\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\nevidence:\n- source: https://www.scispot.com/compliance\n  keywords:\n  - soc 2\n  - iso 27001\n  - hipaa\n"
 source_yaml_url: https://artifacts.apis.io/scispot/security/scispot-trust-center.yml
 summary_line: SOC 2, ISO 27001, HIPAA
 tags:

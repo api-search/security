@@ -33,7 +33,7 @@ source_yaml: "generated: '2026-11-05'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/decisionlog-ai/security/decisionlog-ai-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:
-- DecisionLog
+- Decision Log
 - Artificial Intelligence
 - Knowledge Management
 - Audit Trail

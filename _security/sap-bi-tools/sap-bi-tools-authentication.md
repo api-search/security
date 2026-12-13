@@ -124,23 +124,36 @@ schemes:
     tokenUrl: https://{tenant}.authentication.{region}.hana.ondemand.com/oauth/token
   name: oauth2
   sources:
-  - openapi/sap-analytics-cloud-api-openapi.yml
-  - openapi/sap-analytics-cloud-content-network-api-openapi.yml
-  - openapi/sap-analytics-cloud-data-export-api-openapi.yml
+  - openapi/sap-bi-tools-administration-api-openapi.yml
+  - openapi/sap-bi-tools-calendars-api-openapi.yml
+  - openapi/sap-bi-tools-content-items-api-openapi.yml
+  - openapi/sap-bi-tools-fact-data-api-openapi.yml
+  - openapi/sap-bi-tools-import-api-openapi.yml
+  - openapi/sap-bi-tools-master-data-api-openapi.yml
+  - openapi/sap-bi-tools-metadata-api-openapi.yml
+  - openapi/sap-bi-tools-resources-api-openapi.yml
+  - openapi/sap-bi-tools-stories-api-openapi.yml
+  - openapi/sap-bi-tools-teams-api-openapi.yml
+  - openapi/sap-bi-tools-users-api-openapi.yml
   type: oauth2
 - description: Logon token obtained from the /logon/long endpoint. Must be included in all subsequent API requests.
   in: header
   name: logonToken
   parameter: X-SAP-LogonToken
   sources:
-  - openapi/sap-businessobjects-bi-platform-api-openapi.yml
+  - openapi/sap-bi-tools-authentication-api-openapi.yml
+  - openapi/sap-bi-tools-cms-query-api-openapi.yml
+  - openapi/sap-bi-tools-inbox-api-openapi.yml
+  - openapi/sap-bi-tools-infostore-api-openapi.yml
+  - openapi/sap-bi-tools-scheduling-api-openapi.yml
   type: apiKey
 slug: sap-bi-tools-authentication
 source_filename: sap-bi-tools-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/sap-analytics-cloud-api-openapi.yml, openapi/sap-analytics-cloud-content-network-api-openapi.yml,\n  openapi/sap-analytics-cloud-data-export-api-openapi.yml, openapi/sap-businessobjects-bi-platform-api-openapi.yml\nsummary:\n  types:\n  - apiKey\n  - oauth2\n  api_key_in:\n  - header\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://{tenant}.authentication.{region}.hana.ondemand.com/oauth/authorize\n    tokenUrl: https://{tenant}.authentication.{region}.hana.ondemand.com/oauth/token\n    scopes: 0\n  description: OAuth 2.0 authentication using SAML bearer assertion or authorization code grant\n    flow.\n  sources:\n  - openapi/sap-analytics-cloud-api-openapi.yml\n  - openapi/sap-analytics-cloud-content-network-api-openapi.yml\n  - openapi/sap-analytics-cloud-data-export-api-openapi.yml\n- name: logonToken\n  type: apiKey\n\
-  \  in: header\n  parameter: X-SAP-LogonToken\n  description: Logon token obtained from the /logon/long endpoint. Must be included in all subsequent\n    API requests.\n  sources:\n  - openapi/sap-businessobjects-bi-platform-api-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/sap-bi-tools-administration-api-openapi.yml, openapi/sap-bi-tools-authentication-api-openapi.yml,\n  openapi/sap-bi-tools-calendars-api-openapi.yml, openapi/sap-bi-tools-cms-query-api-openapi.yml,\n  openapi/sap-bi-tools-content-items-api-openapi.yml, openapi/sap-bi-tools-fact-data-api-openapi.yml,\n  openapi/sap-bi-tools-import-api-openapi.yml, openapi/sap-bi-tools-inbox-api-openapi.yml, openapi/sap-bi-tools-infostore-api-openapi.yml,\n  openapi/sap-bi-tools-master-data-api-openapi.yml, openapi/sap-bi-tools-metadata-api-openapi.yml,\n  openapi/sap-bi-tools-resources-api-openapi.yml ...\nsummary:\n  types:\n  - apiKey\n  - oauth2\n  api_key_in:\n  - header\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://{tenant}.authentication.{region}.hana.ondemand.com/oauth/authorize\n    tokenUrl: https://{tenant}.authentication.{region}.hana.ondemand.com/oauth/token\n\
+  \    scopes: 0\n  description: OAuth 2.0 authentication using SAML bearer assertion or authorization code grant\n    flow.\n  sources:\n  - openapi/sap-bi-tools-administration-api-openapi.yml\n  - openapi/sap-bi-tools-calendars-api-openapi.yml\n  - openapi/sap-bi-tools-content-items-api-openapi.yml\n  - openapi/sap-bi-tools-fact-data-api-openapi.yml\n  - openapi/sap-bi-tools-import-api-openapi.yml\n  - openapi/sap-bi-tools-master-data-api-openapi.yml\n  - openapi/sap-bi-tools-metadata-api-openapi.yml\n  - openapi/sap-bi-tools-resources-api-openapi.yml\n  - openapi/sap-bi-tools-stories-api-openapi.yml\n  - openapi/sap-bi-tools-teams-api-openapi.yml\n  - openapi/sap-bi-tools-users-api-openapi.yml\n- name: logonToken\n  type: apiKey\n  in: header\n  parameter: X-SAP-LogonToken\n  description: Logon token obtained from the /logon/long endpoint. Must be included in all subsequent\n    API requests.\n  sources:\n  - openapi/sap-bi-tools-authentication-api-openapi.yml\n  - openapi/sap-bi-tools-cms-query-api-openapi.yml\n\
+  \  - openapi/sap-bi-tools-inbox-api-openapi.yml\n  - openapi/sap-bi-tools-infostore-api-openapi.yml\n  - openapi/sap-bi-tools-scheduling-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/sap-bi-tools/authentication/sap-bi-tools-authentication.yml
 summary_line: apiKey/oauth2 · 2 schemes
 tags:

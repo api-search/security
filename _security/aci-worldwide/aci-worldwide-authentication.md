@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - body
+api_specs:
+- filename: aci-worldwide-openapi-generated.yml
+  format: yaml
+  label: ACI Worldwide API
+  slug: aci-worldwide-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/aci-worldwide/openapi/_ae-authored/aci-worldwide-openapi-generated.yml
 auth_types:
 - http
 - apiKey

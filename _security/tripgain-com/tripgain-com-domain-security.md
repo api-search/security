@@ -125,8 +125,8 @@ source_yaml_url: https://artifacts.apis.io/tripgain-com/security/tripgain-com-do
 summary_line: TLSv1.3 · DMARC
 tags:
 - Travel
-- AI
+- Artificial Intelligence
 - Corporate
-- ExpenseManagement
+- Expense Management
 - Software
 ---

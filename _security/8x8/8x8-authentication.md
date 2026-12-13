@@ -21,12 +21,6 @@ api_specs:
   slug: 8x8-agent-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-agent-status-api-openapi.yml
-- filename: 8x8-agents-api-openapi.yml
-  format: yaml
-  label: 8x8 Agents API
-  slug: 8x8-agents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-agents-api-openapi.yml
 - filename: 8x8-analytics-api-openapi.yml
   format: yaml
   label: 8x8 Analytics API
@@ -45,12 +39,6 @@ api_specs:
   slug: 8x8-audit-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-audit-api-openapi.yml
-- filename: 8x8-authentication-api-openapi.yml
-  format: yaml
-  label: 8x8 Authentication API
-  slug: 8x8-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-authentication-api-openapi.yml
 - filename: 8x8-batch-api-api-openapi.yml
   format: yaml
   label: 8x8 Batch API
@@ -99,12 +87,6 @@ api_specs:
   slug: 8x8-cards-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-cards-api-openapi.yml
-- filename: 8x8-channels-api-openapi.yml
-  format: yaml
-  label: 8x8 Channels API
-  slug: 8x8-channels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-channels-api-openapi.yml
 - filename: 8x8-chat-api-openapi.yml
   format: yaml
   label: 8x8 Chat API
@@ -123,12 +105,6 @@ api_specs:
   slug: 8x8-contacts-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-contacts-api-api-openapi.yml
-- filename: 8x8-conversations-api-openapi.yml
-  format: yaml
-  label: 8x8 Conversations API
-  slug: 8x8-conversations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-conversations-api-openapi.yml
 - filename: 8x8-engage-api-api-openapi.yml
   format: yaml
   label: 8x8 Engage API
@@ -177,18 +153,6 @@ api_specs:
   slug: 8x8-interactions-insight-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-interactions-insight-api-openapi.yml
-- filename: 8x8-jwkkeys-api-openapi.yml
-  format: yaml
-  label: 8x8 Jwk Keys API
-  slug: 8x8-jwkkeys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-jwkkeys-api-openapi.yml
-- filename: 8x8-management-api-api-openapi.yml
-  format: yaml
-  label: 8x8 Management API
-  slug: 8x8-management-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-management-api-api-openapi.yml
 - filename: 8x8-messages-api-openapi.yml
   format: yaml
   label: 8x8 Messages API
@@ -285,12 +249,6 @@ api_specs:
   slug: 8x8-report-defintions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-report-defintions-api-openapi.yml
-- filename: 8x8-reporting-api-api-openapi.yml
-  format: yaml
-  label: 8x8 Reporting API
-  slug: 8x8-reporting-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-reporting-api-api-openapi.yml
 - filename: 8x8-ringgroups-api-openapi.yml
   format: yaml
   label: 8x8 Ring Groups API
@@ -315,12 +273,6 @@ api_specs:
   slug: 8x8-send-sms-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-send-sms-api-api-openapi.yml
-- filename: 8x8-sites-api-openapi.yml
-  format: yaml
-  label: 8x8 Sites API
-  slug: 8x8-sites-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-sites-api-openapi.yml
 - filename: 8x8-speech-analytics-api-openapi.yml
   format: yaml
   label: 8x8 Speech Analytics API
@@ -333,12 +285,6 @@ api_specs:
   slug: 8x8-transcript-summaries-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-transcript-summaries-api-openapi.yml
-- filename: 8x8-users-api-openapi.yml
-  format: yaml
-  label: 8x8 Users API
-  slug: 8x8-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-users-api-openapi.yml
 - filename: 8x8-verification-api-api-openapi.yml
   format: yaml
   label: 8x8 Verification API
@@ -363,24 +309,12 @@ api_specs:
   slug: 8x8-voice-profile-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-voice-profile-api-api-openapi.yml
-- filename: 8x8-webhook-configuration-api-api-openapi.yml
-  format: yaml
-  label: 8x8 Webhook Configuration API
-  slug: 8x8-webhook-configuration-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-webhook-configuration-api-api-openapi.yml
 - filename: 8x8-webhooks-api-api-openapi.yml
   format: yaml
   label: 8x8 Webhooks API
   slug: 8x8-webhooks-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-webhooks-api-api-openapi.yml
-- filename: 8x8-webhooks-api-openapi.yml
-  format: yaml
-  label: 8x8 Web Hooks API
-  slug: 8x8-webhooks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/8x8/openapi/8x8-webhooks-api-openapi.yml
 - filename: 8x8-workflow-definition-management-api-openapi.yml
   format: yaml
   label: 8x8 Workflow Definition Management API
@@ -399,12 +333,78 @@ api_specs:
   slug: 8x8-workflow-triggers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-workflow-triggers-api-openapi.yml
+- filename: 8x8-agents-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Agents API
+  slug: 8x8-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-agents-api-openapi.yml
+- filename: 8x8-authentication-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Authentication API
+  slug: 8x8-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-authentication-api-openapi.yml
+- filename: 8x8-channels-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Channels API
+  slug: 8x8-channels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-channels-api-openapi.yml
+- filename: 8x8-conversations-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Conversations API
+  slug: 8x8-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-conversations-api-openapi.yml
+- filename: 8x8-jwkkeys-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Jwk Keys API
+  slug: 8x8-jwkkeys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-jwkkeys-api-openapi.yml
+- filename: 8x8-management-api-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Management API
+  slug: 8x8-management-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-management-api-api-openapi.yml
 - filename: 8x8-phone-numbers-api-openapi.yml
   format: yaml
-  label: 8x8 Phone Numbers API
+  label: 8x8, Inc. Phone Numbers API
   slug: 8x8-phone-numbers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/8x8/openapi/8x8-phone-numbers-api-openapi.yml
+- filename: 8x8-reporting-api-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Reporting API
+  slug: 8x8-reporting-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-reporting-api-api-openapi.yml
+- filename: 8x8-sites-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Sites API
+  slug: 8x8-sites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-sites-api-openapi.yml
+- filename: 8x8-users-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Users API
+  slug: 8x8-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-users-api-openapi.yml
+- filename: 8x8-webhook-configuration-api-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Webhook Configuration API
+  slug: 8x8-webhook-configuration-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-webhook-configuration-api-api-openapi.yml
+- filename: 8x8-webhooks-api-openapi.yml
+  format: yaml
+  label: 8x8, Inc. Webhooks API
+  slug: 8x8-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/8x8/openapi/8x8-webhooks-api-openapi.yml
 auth_types:
 - apiKey
 - http
@@ -414,12 +414,12 @@ kind: authentication
 layout: security
 mechanism_count: 5
 method: searched
-name: 8x8 Authentication
+name: 8x8, Inc. Authentication
 name_suffix: Authentication
 oauth_flows:
 - clientCredentials
-overview: 8x8 secures its APIs with apiKey, http, and oauth2 across 5 declared security schemes, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the clientCredentials flow(s).
-provider_name: 8x8
+overview: 8x8, Inc. secures its APIs with apiKey, http, and oauth2 across 5 declared security schemes, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the clientCredentials flow(s).
+provider_name: 8x8, Inc.
 provider_slug: 8x8
 scheme_count: 5
 schemes:
@@ -500,8 +500,8 @@ source_yaml: "generated: '2026-07-25'\nmethod: searched\nsource: openapi/8x8-act
   \  sources:\n  - openapi/8x8-actions-events-8x8-contact-center-chat-api-v2.json\n  - openapi/8x8-analytics-8x8-analytics-for-contact-center-historical-metrics-api.json\n  - openapi/8x8-analytics-8x8-analytics-for-contact-center-real-time-metrics-api.json\n  - openapi/8x8-analytics-cloud-storage-service-public-api.json\n  - openapi/8x8-analytics-quality-management-and-speech-analytics-api.json\n  - openapi/8x8-analytics-work-analytics-customer-data.json\n  - openapi/8x8-analytics-work-analytics-historical.json\n  - openapi/8x8-analytics-work-analytics.json\n  - openapi/8x8-connect-automation-api.json\n  - openapi/8x8-connect-business-messaging-api.json\n  - openapi/8x8-connect-common-models.json\n  - openapi/8x8-connect-configuration-api.json\n  - openapi/8x8-connect-contacts-api.json\n  - openapi/8x8-connect-number-lookup-api.json\n  - openapi/8x8-connect-number-masking-api.json\n  - openapi/8x8-connect-sms-api.json\n  - openapi/8x8-connect-verification-api.json\n  - openapi/8x8-connect-voice-v1-api.json\n\
   \  - openapi/8x8-contactcenter-8x8-contact-center-chat-api.json\n- name: 8x8APIBasic\n  type: http\n  scheme: basic\n  description: Bearer Token obtained from https://api.8x8.com\n  sources:\n  - openapi/8x8-actions-events-8x8-contact-center-chat-api-v2.json\n  - openapi/8x8-actions-events-8x8-contact-center-dynamic-campaigns.json\n  - openapi/8x8-actions-events-contact-center-agent-status-api.json\n  - openapi/8x8-actions-events-contact-center-call-api.json\n  - openapi/8x8-contactcenter-8x8-contact-center-chat-api.json\n- name: ApiKeyAuth\n  type: apiKey\n  in: header\n  parameter: x-api-key\n  description: Admin Console API Key with the **Contact Center Campaigns** API Product attached to the app.\n    The key value is the **Key** field from your app at [admin.8x8.com/api-access](https://admin.8x8.com/api-access)\n    and always starts with `eght_`.\n  sources:\n  - openapi/8x8-actions-events-8x8-contact-center-new-campaigns.json\n  - openapi/8x8-actions-events-chapi---chat-api.json\n\
   \  - openapi/8x8-actions-events-contact-center-chat-gateway-v1.yml\n  - openapi/8x8-administration-address-api-v1.yaml\n  - openapi/8x8-administration-operation-api-v1.yaml\n  - openapi/8x8-administration-phonenumber-api-v1.yaml\n  - openapi/8x8-administration-ringgroup-api-v1.yaml\n  - openapi/8x8-administration-site-api-v1.yaml\n  - openapi/8x8-administration-user-api-v1.yaml\n  - openapi/8x8-analytics-audit-records-api.json\n  - openapi/8x8-analytics-customer-360-public-api.json\n- name: ApiKeyAuth\n  type: oauth2\n  flows:\n  - flow: clientCredentials\n    tokenUrl: https://api.8x8.com/oauth/v2/token\n    scopes: 3\n  description: This API uses OAuth 2 with the client credentials grant flow.\n  sources:\n  - openapi/8x8-analytics-8x8-analytics-for-contact-center-historical-metrics-api.json\n  - openapi/8x8-analytics-8x8-analytics-for-contact-center-real-time-metrics-api.json\n- name: 8x8-apikey\n  type: apiKey\n  in: header\n  parameter: 8x8-apikey\n  sources:\n  - openapi/8x8-analytics-work-analytics-customer-data.json\n\
-  \  - openapi/8x8-analytics-work-analytics-historical.json\n  - openapi/8x8-analytics-work-analytics.json\ndocs:\n- url: https://developer.8x8.com/connect/docs/security-1\n  name: Connect / CPaaS security & authentication\n- url: https://developer.8x8.com/administration/docs/suite-common#authentication\n  name: Administration API Suite authentication (x-api-key)\n- url: https://developer.8x8.com/actions-events/docs/api-key\n  name: Contact Center API key (Admin Console)\n- url: https://developer.8x8.com/jaas/docs/api-keys-jwt\n  name: JaaS API keys and RS256 JWT\n- url: https://developer.8x8.com/actions-events/docs/streaming/authentication\n  name: Event Streaming authentication\nnotes:\n- Admin Console API keys are created at https://admin.8x8.com/api-access and always begin with the eght_ prefix.\n- The x-api-key header is 8x8's own published standard — its Spectral ruleset (rules/8x8-spectral.json) enforces\n  an auth-header rule requiring securityDefinitions.ApiKeyAuth.name to match\
-  \ x-api-key.\n- Contact Center call/agent-status APIs use HTTP Basic with the credentials from Configuration Manager > Integration\n  > API Token, not the Admin Console key.\n- The Analytics for Contact Center metrics APIs are the only surface using true OAuth 2.0 client credentials\n  (token endpoint https://api.8x8.com/oauth/v2/token, scopes read/write/admin). Note the scheme is misleadingly\n  named \"ApiKeyAuth\" in those specs even though its type is oauth2.\n- Jitsi as a Service (JaaS) authorizes the IFrame API with RS256-signed JWTs minted from a JaaS API key pair\n  — a sixth, spec-less auth model outside the OpenAPI corpus.\n- No OIDC discovery document and no RFC 8414 authorization-server metadata are published (well-known/8x8-well-known.yml).\ncross_links:\n  scopes: scopes/8x8-scopes.yml\n  conventions: conventions/8x8-conventions.yml\n  conformance: conformance/8x8-conformance.yml\n"
+  \  - openapi/8x8-analytics-work-analytics-historical.json\n  - openapi/8x8-analytics-work-analytics.json\ndocs: null\nnotes:\n- Admin Console API keys are created at https://admin.8x8.com/api-access and always begin with the eght_ prefix.\n- The x-api-key header is 8x8's own published standard — its Spectral ruleset (rules/8x8-spectral.json) enforces\n  an auth-header rule requiring securityDefinitions.ApiKeyAuth.name to match x-api-key.\n- Contact Center call/agent-status APIs use HTTP Basic with the credentials from Configuration Manager > Integration\n  > API Token, not the Admin Console key.\n- The Analytics for Contact Center metrics APIs are the only surface using true OAuth 2.0 client credentials\n  (token endpoint https://api.8x8.com/oauth/v2/token, scopes read/write/admin). Note the scheme is misleadingly\n  named \"ApiKeyAuth\" in those specs even though its type is oauth2.\n- Jitsi as a Service (JaaS) authorizes the IFrame API with RS256-signed JWTs minted from a JaaS API key\
+  \ pair\n  — a sixth, spec-less auth model outside the OpenAPI corpus.\n- No OIDC discovery document and no RFC 8414 authorization-server metadata are published (well-known/8x8-well-known.yml).\ncross_links:\n  scopes: scopes/8x8-scopes.yml\n  conventions: conventions/8x8-conventions.yml\n  conformance: conformance/8x8-conformance.yml\n"
 source_yaml_url: https://artifacts.apis.io/8x8/authentication/8x8-authentication.yml
 summary_line: apiKey/http/oauth2 · 5 schemes
 tags:

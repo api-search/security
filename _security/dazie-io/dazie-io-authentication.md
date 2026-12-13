@@ -68,5 +68,5 @@ tags:
 - Journaling
 - Artificial Intelligence
 - Productivity
-- Early-Access
+- Early Access
 ---

@@ -1,6 +1,13 @@
 ---
 anonymous_access: true
 api_key_in: []
+api_specs:
+- filename: waze-openapi-generated.yml
+  format: yaml
+  label: Waze API
+  slug: waze-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/waze/openapi/_ae-authored/waze-openapi-generated.yml
 auth_types:
 - none
 - partner-provisioned

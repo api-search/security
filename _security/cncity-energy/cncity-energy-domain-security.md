@@ -33,6 +33,6 @@ tags:
 - Utilities
 - Gas
 - Electricity
-- DistrictHeating
+- District Heating
 - South Korea
 ---

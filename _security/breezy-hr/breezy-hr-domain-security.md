@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: breezy-hr-openapi-generated.yml
-  format: yaml
-  label: Breezy HR API
-  slug: breezy-hr-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/breezy-hr/openapi/_ae-authored/breezy-hr-openapi-generated.yml
 - filename: breezy-hr-breezy-hr-api-api-openapi.yml
   format: yaml
   label: Breezy HR Breezy HR API

@@ -24,12 +24,6 @@ api_specs:
   slug: freestyle-sh-dns-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/freestyle-sh/openapi/freestyle-sh-dns-api-openapi.yml
-- filename: freestyle-sh-domains-api-openapi.yml
-  format: yaml
-  label: Freestyle Domains API
-  slug: freestyle-sh-domains-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/freestyle-sh/openapi/freestyle-sh-domains-api-openapi.yml
 - filename: freestyle-sh-execute-api-openapi.yml
   format: yaml
   label: Freestyle Execute API
@@ -120,34 +114,50 @@ api_specs:
   slug: freestyle-sh-vpcs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/freestyle-sh/openapi/freestyle-sh-vpcs-api-openapi.yml
+- filename: freestyle-sh-customers-api-openapi.yml
+  format: yaml
+  label: Freestyle Customers API
+  slug: freestyle-sh-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freestyle-sh/openapi/freestyle-sh-customers-api-openapi.yml
+- filename: freestyle-sh-domains-api-openapi.yml
+  format: yaml
+  label: Freestyle Domains API
+  slug: freestyle-sh-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/freestyle-sh/openapi/freestyle-sh-domains-api-openapi.yml
 description: ''
 domains:
 - caa:
+  - 0 issuewild "ssl.com"
+  - 0 issue "comodoca.com"
   - 0 issue "digicert.com; cansignhttpexchanges=yes"
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog; cansignhttpexchanges=yes"
   - 0 issue "ssl.com"
-  - 0 issuewild "comodoca.com"
-  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: freestyle.sh
   spf: true
 hosts:
-- cert_expires: Sep 23 21:32:22 2026 GMT
+- cert_expires: Jan 20 05:51:56 2027 GMT
   host: www.freestyle.sh
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 24 02:54:22 2026 GMT
+- cert_expires: Feb 17 07:05:03 2027 GMT
   host: docs.freestyle.sh
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jul 27 18:07:26 2026 GMT
+- cert_expires: Jan 24 18:08:32 2027 GMT
   host: api.freestyle.sh
-  hsts: false
+  hsts: true
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -156,16 +166,16 @@ layout: security
 method: probed
 name: Freestyle Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Freestyle, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Freestyle, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Freestyle
 provider_slug: freestyle-sh
 slug: freestyle-sh-domain-security
 source_filename: freestyle-sh-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.freestyle.sh\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 23 21:32:22 2026 GMT\n  hsts: false\n- host: docs.freestyle.sh\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 24 02:54:22 2026 GMT\n  hsts: false\n- host: api.freestyle.sh\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jul 27 18:07:26 2026 GMT\n  hsts: false\ndomains:\n- domain: freestyle.sh\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.freestyle.sh\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 05:51:56 2027 GMT\n  hsts: false\n- host: docs.freestyle.sh\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 07:05:03 2027 GMT\n  hsts: false\n- host: api.freestyle.sh\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 18:08:32 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: freestyle.sh\n  dnssec: false\n  caa:\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/freestyle-sh/security/freestyle-sh-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Artificial Intelligence
 - Agents

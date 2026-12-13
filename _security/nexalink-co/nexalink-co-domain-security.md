@@ -34,6 +34,6 @@ tags:
 - Business
 - Networking
 - Artificial Intelligence
-- Receipt Scanning
+- Receipt-Scanning
 - CRM
 ---

@@ -10,11 +10,14 @@ description: ''
 domains:
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: alphavantage.co
   spf: true
 hosts:
-- cert_expires: Sep 15 01:12:12 2026 GMT
+- cert_expires: Jan 11 08:52:18 2027 GMT
   host: www.alphavantage.co
   hsts: false
   https: true
@@ -32,7 +35,7 @@ slug: alpha-vantage-domain-security
 source_filename: alpha-vantage-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.alphavantage.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 01:12:12 2026 GMT\n  hsts: false\ndomains:\n- domain: alphavantage.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.alphavantage.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 11 08:52:18 2027 GMT\n  hsts: false\ndomains:\n- domain: alphavantage.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/alpha-vantage/security/alpha-vantage-domain-security.yml
 summary_line: TLSv1.3
 tags:

@@ -38,32 +38,32 @@ api_specs:
   url: https://artifacts.apis.io/backblaze/openapi/backblaze-notifications-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
-  - 0 issue "ssl.com"
-  - 0 issuewild "comodoca.com"
+- caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: backblaze.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: backblazeb2.com
   spf: true
 hosts:
-- cert_expires: Oct  7 21:09:01 2026 GMT
+- cert_expires: Feb  2 21:58:06 2027 GMT
   host: www.backblaze.com
   hsts: true
   hsts_max_age: 2592000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 12 19:08:51 2026 GMT
+- cert_expires: Feb 16 21:10:51 2027 GMT
   host: api.backblazeb2.com
   hsts: null
   https: true
@@ -81,7 +81,7 @@ slug: backblaze-domain-security
 source_filename: backblaze-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.backblaze.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 21:09:01 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: api.backblazeb2.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 19:08:51 2026 GMT\n  hsts: null\ndomains:\n- domain: backblaze.com\n  dnssec: true\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: backblazeb2.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.backblaze.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 21:58:06 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: api.backblazeb2.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 21:10:51 2027 GMT\n  hsts: null\ndomains:\n- domain: backblaze.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: backblazeb2.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/backblaze/security/backblaze-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
@@ -89,4 +89,8 @@ tags:
 - Object Storage
 - Storage
 - Backup
+- Artificial Intelligence
+- S3 Compatible
+- Media
+- Enterprise
 ---

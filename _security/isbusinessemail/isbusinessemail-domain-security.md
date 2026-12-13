@@ -58,6 +58,6 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Email Verification
-- BusinessTools
+- Business Tools
 - EU-hosted
 ---

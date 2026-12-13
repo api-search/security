@@ -272,6 +272,42 @@ api_specs:
   slug: cryptoquant-xrp-network-indicator-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-xrp-network-indicator-api-openapi.yml
+- filename: cryptoquant-exchange-flows-api-openapi.yml
+  format: yaml
+  label: CryptoQuant Exchange Flows API
+  slug: cryptoquant-exchange-flows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-exchange-flows-api-openapi.yml
+- filename: cryptoquant-indicator-api-openapi.yml
+  format: yaml
+  label: CryptoQuant Indicator API
+  slug: cryptoquant-indicator-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-indicator-api-openapi.yml
+- filename: cryptoquant-inter-entity-flows-api-openapi.yml
+  format: yaml
+  label: CryptoQuant Inter-Entity Flows API
+  slug: cryptoquant-inter-entity-flows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-inter-entity-flows-api-openapi.yml
+- filename: cryptoquant-market-data-api-openapi.yml
+  format: yaml
+  label: CryptoQuant Market Data API
+  slug: cryptoquant-market-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-market-data-api-openapi.yml
+- filename: cryptoquant-mining-pool-flows-api-openapi.yml
+  format: yaml
+  label: CryptoQuant Mining Pool Flows API
+  slug: cryptoquant-mining-pool-flows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-mining-pool-flows-api-openapi.yml
+- filename: cryptoquant-network-data-api-openapi.yml
+  format: yaml
+  label: CryptoQuant Network Data API
+  slug: cryptoquant-network-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptoquant/openapi/cryptoquant-network-data-api-openapi.yml
 auth_types:
 - http
 description: ''

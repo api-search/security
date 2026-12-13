@@ -82,14 +82,14 @@ source_yaml_url: https://artifacts.apis.io/nowsta/authentication/nowsta-authenti
 summary_line: http · 1 scheme
 tags:
 - Workforce Management
-- staff-scheduling
-- shift-scheduling
+- Staff Scheduling
+- Shift Scheduling
 - Time and Attendance
 - Hourly Workforce
-- GigWork
-- event-staffing
+- Gig Work
+- Event Staffing
 - Hospitality
-- staffing-agency
+- Staffing Agency
 - Vendor Management
 - Payroll
 - Human Resources

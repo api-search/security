@@ -44,7 +44,7 @@ api_specs:
   url: https://artifacts.apis.io/digio/openapi/digio-user-api-openapi.yml
 - filename: digio-e-sign-api-openapi.yml
   format: yaml
-  label: Digio e Sign API
+  label: Digiotech Solutions Private Limited e Sign API
   slug: digio-e-sign-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/digio/openapi/digio-e-sign-api-openapi.yml
@@ -55,10 +55,10 @@ certifications:
 description: ''
 kind: trust-center
 layout: security
-name: Digio Trust Center
+name: Digiotech Solutions Private Limited Trust Center
 name_suffix: Trust Center
-overview: Digio maintains a public trust center documenting ISO 27001 and SOC 2 compliance.
-provider_name: Digio
+overview: Digiotech Solutions Private Limited maintains a public trust center documenting ISO 27001 and SOC 2 compliance.
+provider_name: Digiotech Solutions Private Limited
 provider_slug: digio
 slug: digio-trust-center
 source_filename: digio-trust-center.yml
@@ -72,7 +72,7 @@ tags:
 - E-Signature
 - KYC
 - eNACH
-- eMandate
+- E Mandate
 - Digital Signature
 - India
 - Fintech

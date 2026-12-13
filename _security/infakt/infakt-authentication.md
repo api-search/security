@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: infakt-openapi-generated.yml
+  format: yaml
+  label: inFakt API
+  slug: infakt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/infakt/openapi/_ae-authored/infakt-openapi-generated.yml
 auth_types:
 - apiKey
 description: ''

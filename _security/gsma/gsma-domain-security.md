@@ -245,11 +245,17 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: true
   domain: gsma.com
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: false
   domain: mobilemoneyapi.io
   spf: false
@@ -280,7 +286,7 @@ slug: gsma-domain-security
 source_filename: gsma-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.gsma.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 11 23:25:48 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.mobilemoneyapi.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 24 23:59:59 2026 GMT\n  hsts: false\n- host: sandbox.mobilemoneyapi.io\n  https: false\ndomains:\n- domain: gsma.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: mobilemoneyapi.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.gsma.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 11 23:25:48 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.mobilemoneyapi.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 24 23:59:59 2026 GMT\n  hsts: false\n- host: sandbox.mobilemoneyapi.io\n  https: false\ndomains:\n- domain: gsma.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n- domain: mobilemoneyapi.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/gsma/security/gsma-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

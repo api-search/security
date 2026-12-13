@@ -234,6 +234,18 @@ api_specs:
   slug: netbird-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/netbird/openapi/netbird-users-api-openapi.yml
+- filename: netbird-agent-network-api-openapi.yml
+  format: yaml
+  label: NetBird Agent Network API
+  slug: netbird-agent-network-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/netbird/openapi/netbird-agent-network-api-openapi.yml
+- filename: netbird-self-hosted-proxies-api-openapi.yml
+  format: yaml
+  label: NetBird Self-Hosted Proxies API
+  slug: netbird-self-hosted-proxies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/netbird/openapi/netbird-self-hosted-proxies-api-openapi.yml
 description: ''
 domains:
 - caa:
@@ -243,22 +255,26 @@ domains:
   - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: netbird.io
   spf: true
 hosts:
-- cert_expires: Sep  6 11:09:25 2026 GMT
+- cert_expires: Feb 23 20:33:47 2027 GMT
   host: netbird.io
   hsts: true
   hsts_max_age: 2592000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  6 11:09:25 2026 GMT
+- cert_expires: Feb 26 03:31:00 2027 GMT
   host: docs.netbird.io
-  hsts: false
+  hsts: true
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 10 03:57:34 2026 GMT
+- cert_expires: Jan 28 02:03:36 2027 GMT
   host: api.netbird.io
   hsts: null
   https: true
@@ -269,14 +285,14 @@ layout: security
 method: probed
 name: NetBird Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for NetBird, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for NetBird, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: NetBird
 provider_slug: netbird
 slug: netbird-domain-security
 source_filename: netbird-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: netbird.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 11:09:25 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: docs.netbird.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 11:09:25 2026 GMT\n  hsts: false\n- host: api.netbird.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 10 03:57:34 2026 GMT\n  hsts: null\ndomains:\n- domain: netbird.io\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: netbird.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 20:33:47 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: docs.netbird.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 03:31:00 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.netbird.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 02:03:36 2027 GMT\n  hsts: null\ndomains:\n- domain: netbird.io\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/netbird/security/netbird-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -284,6 +300,6 @@ tags:
 - VPN
 - Zero Trust
 - Open Source
-- WireGuard
+- Wire Guard
 - Security
 ---

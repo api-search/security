@@ -58,7 +58,7 @@ tags:
 - Trust
 - Infrastructure
 - Cybersecurity
-- AI
+- Artificial Intelligence
 - Data
 trust_url: https://trust.trooth.co/
 ---

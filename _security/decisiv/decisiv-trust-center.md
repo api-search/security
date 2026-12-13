@@ -435,12 +435,12 @@ source_yaml_url: https://artifacts.apis.io/decisiv/security/decisiv-trust-center
 summary_line: ISO 27001, GDPR
 tags:
 - Company
-- commercial-vehicle
+- Commercial Vehicle
 - Fleet Management
-- service-relationship-management
+- Service Relationship Management
 - Telematics
 - Asset Management
-- maintenance-and-repair
+- Maintenance and Repair
 - Heavy Duty Trucking
 - Transportation
 - Dealer Management

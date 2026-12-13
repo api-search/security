@@ -1,35 +1,5 @@
 ---
 api_specs:
-- filename: payfast-subscriptions-api-openapi.yml
-  format: yaml
-  label: PayFast Subscriptions API
-  slug: payfast-subscriptions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/payfast/openapi/payfast-subscriptions-api-openapi.yml
-- filename: payfast-tokenization-api-openapi.yml
-  format: yaml
-  label: PayFast Tokenization API
-  slug: payfast-tokenization-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/payfast/openapi/payfast-tokenization-api-openapi.yml
-- filename: payfast-transaction-history-api-openapi.yml
-  format: yaml
-  label: PayFast Transaction History API
-  slug: payfast-transaction-history-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/payfast/openapi/payfast-transaction-history-api-openapi.yml
-- filename: payfast-credit-card-transactions-api-openapi.yml
-  format: yaml
-  label: PayFast Credit Card Transactions API
-  slug: payfast-credit-card-transactions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/payfast/openapi/payfast-credit-card-transactions-api-openapi.yml
-- filename: payfast-refunds-api-openapi.yml
-  format: yaml
-  label: PayFast Refunds API
-  slug: payfast-refunds-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/payfast/openapi/payfast-refunds-api-openapi.yml
 - filename: payfast-credit-card-transactions-api-openapi.yml
   format: yaml
   label: PayFast Credit Card Transactions API
@@ -83,37 +53,43 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: payfast.io
   spf: true
 - caa:
-  - 0 issue "entrust.net"
-  - 0 issue "awstrust.com"
+  - 0 issue "amazonaws.com"
+  - 0 issue "amazon.com"
+  - 0 issuewild "sectigo.com"
   - 0 issue "amazontrust.com"
   - 0 issue "letsencrypt.org"
-  - 0 iodef "mailto:technical@payfast.co.za"
-  - 0 issue "sectigo.com"
+  - 0 issue "awstrust.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: payfast.co.za
   spf: true
 hosts:
-- cert_expires: Sep 14 07:29:29 2026 GMT
+- cert_expires: Feb  8 10:19:35 2027 GMT
   host: payfast.io
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov  6 23:59:59 2026 GMT
+- cert_expires: May 20 20:18:43 2027 GMT
   host: developers.payfast.co.za
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov  6 23:59:59 2026 GMT
+- cert_expires: May 20 20:18:43 2027 GMT
   host: api.payfast.co.za
-  hsts: null
+  hsts: false
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -129,7 +105,8 @@ slug: payfast-domain-security
 source_filename: payfast-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: payfast.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 07:29:29 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.payfast.co.za\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  6 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.payfast.co.za\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  6 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: payfast.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: payfast.co.za\n  dnssec: false\n  caa:\n  - 0 issue \"entrust.net\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:technical@payfast.co.za\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: payfast.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 10:19:35 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.payfast.co.za\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 20 20:18:43 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.payfast.co.za\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 20 20:18:43 2027 GMT\n  hsts: false\ndomains:\n- domain: payfast.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n- domain: payfast.co.za\n  dnssec: false\n  caa:\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"awstrust.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n\
+  \  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/payfast/security/payfast-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -37,7 +37,7 @@ tags:
 - Medical Devices
 - Neuroscience
 - Implantable Devices
-- neural-interfaces
+- Neural Interfaces
 - Health Tech
 - Clinical Research
 - Deep Tech

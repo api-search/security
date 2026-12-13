@@ -38,7 +38,7 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - CRM
 - Consulting
-- SaaS
+- Software-as-a-Service
 - Retainer
 - Productivity
 ---

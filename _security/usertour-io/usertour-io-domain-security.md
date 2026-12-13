@@ -125,8 +125,8 @@ source_yaml_url: https://artifacts.apis.io/usertour-io/security/usertour-io-doma
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- OpenSource
-- UserOnboarding
-- SaaS
-- DeveloperTools
+- Open Source
+- User Onboarding
+- Software-as-a-Service
+- Developer Tools
 ---

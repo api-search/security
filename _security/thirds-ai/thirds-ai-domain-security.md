@@ -128,15 +128,15 @@ source_yaml: "generated: '2026-09-18'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/thirds-ai/security/thirds-ai-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- pdf-automation
-- image-automation
+- PDF Automation
+- Image Automation
 - Document Generation
 - HTML to PDF
 - HTML to Image
-- template-rendering
+- Template Rendering
 - Branded Content
 - Developer Tools
 - MCP Server
 - Agent-Native
-- marketing-ops
+- Marketing Ops
 ---

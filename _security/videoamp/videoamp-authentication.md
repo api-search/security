@@ -127,7 +127,7 @@ tags:
 - Media Measurement
 - Advertising
 - AdTech
-- tv-currency
+- TV Currency
 - Audience Measurement
 - Media Planning
 - Streaming

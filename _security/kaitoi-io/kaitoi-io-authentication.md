@@ -78,7 +78,7 @@ source_yaml: "generated: '2026-11-13'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/kaitoi-io/authentication/kaitoi-io-authentication.yml
 summary_line: 1 scheme
 tags:
-- AI production
+- AI Production
 - Creative Platform
 - Studio workspace
 - Core API

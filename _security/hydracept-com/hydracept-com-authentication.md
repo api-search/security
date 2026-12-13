@@ -36,7 +36,7 @@ summary_line: 1 scheme
 tags:
 - Company
 - Artificial Intelligence
-- ExternalCapabilities
-- DurableJobs
+- External Capabilities
+- Durable Jobs
 - Billing
 ---

@@ -31,7 +31,7 @@ summary_line: TLSv1.3
 tags:
 - Company
 - Medical Devices
-- VascularHealth
+- Vascular Health
 - Thrombectomy
 - Innovation
 ---

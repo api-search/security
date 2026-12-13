@@ -113,16 +113,16 @@ source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/delos/security/delos-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- wellness-real-estate
+- Wellness Real Estate
 - Indoor Air Quality
-- indoor-environmental-quality
+- Indoor Environmental Quality
 - IoT
 - Smart Buildings
 - Building Automation
 - Air Purification
 - Environmental Sensors
 - Commercial Real Estate
-- healthy-buildings
+- Healthy Buildings
 - Hospitality
 - ESG
 ---

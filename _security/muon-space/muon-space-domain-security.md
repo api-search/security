@@ -36,7 +36,7 @@ tags:
 - Satellite Constellations
 - Remote Sensing
 - Wildfire Detection
-- FireSat
+- Fire Sat
 - Halo Platform
 - Infrared Imaging
 - Earth-Intelligence

@@ -36,7 +36,7 @@ source_yaml_url: https://artifacts.apis.io/calluponit-com/authentication/callupo
 summary_line: 1 scheme
 tags:
 - Reminders
-- voice-calls
+- Voice Calls
 - Email Scheduling
 - AI Agents
 ---

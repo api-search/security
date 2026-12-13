@@ -21,12 +21,12 @@ slug: synterai-com-trust-center
 source_filename: synterai-com-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-11-25'\nmethod: searched\nprobe: true\nsource: https://synterai.com/trust\nurl: https://synterai.com/trust\ncertifications:\n- HIPAA\nevidence:\n- source: https://synterai.com/trust\n  keywords:\n  - hipaa\n  - trust center\n"
+source_yaml: "generated: '2026-11-26'\nmethod: searched\nprobe: true\nsource: https://synterai.com/trust\nurl: https://synterai.com/trust\ncertifications:\n- HIPAA\nevidence:\n- source: https://synterai.com/trust\n  keywords:\n  - hipaa\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/synterai-com/security/synterai-com-trust-center.yml
 summary_line: HIPAA
 tags:
 - Advertising
-- AI
+- Artificial Intelligence
 - Marketing
 - Automation
 - Platform

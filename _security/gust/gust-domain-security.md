@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: gust-openapi-generated.yml
-  format: yaml
-  label: Gust API
-  slug: gust-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/gust/openapi/_ae-authored/gust-openapi-generated.yml
 - filename: gust-accounts-api-openapi.yml
   format: yaml
   label: Gust Accounts API

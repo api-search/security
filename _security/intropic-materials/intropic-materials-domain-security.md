@@ -33,5 +33,5 @@ tags:
 - Biotechnology
 - Materials Science
 - Enzyme Engineering
-- SustainableTech
+- Sustainable Tech
 ---

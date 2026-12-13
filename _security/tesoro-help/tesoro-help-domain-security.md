@@ -20,10 +20,10 @@ hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
-name: tesoro-help Domain Security
+name: Tesoro Help Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for tesoro-help, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=quarantine).'
-provider_name: tesoro-help
+overview: 'Domain security posture for Tesoro Help, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=quarantine).'
+provider_name: Tesoro Help
 provider_slug: tesoro-help
 slug: tesoro-help-domain-security
 source_filename: tesoro-help-domain-security.yml
@@ -33,5 +33,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/tesoro-help/security/tesoro-help-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- Company
+- Education
+- Artificial Intelligence
+- Help Desk
+- Unofficial
+- High School
 ---

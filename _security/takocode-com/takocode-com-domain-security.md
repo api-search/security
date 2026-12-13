@@ -33,9 +33,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/takocode-com/security/takocode-com-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- AI
-- Low-code
+- Artificial Intelligence
+- Low-Code
 - App Builder
-- SaaS
+- Software-as-a-Service
 - Company
 ---

@@ -30,6 +30,54 @@ api_specs:
   slug: transcriptapi-com-youtube-video-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/transcriptapi-com/openapi/transcriptapi-com-youtube-video-api-openapi.yml
+- filename: transcriptapi-com-auth-api-openapi.yml
+  format: yaml
+  label: transcriptapi-com Auth API
+  slug: transcriptapi-com-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/transcriptapi-com/openapi/transcriptapi-com-auth-api-openapi.yml
+- filename: transcriptapi-com-channels-api-openapi.yml
+  format: yaml
+  label: transcriptapi-com Channels API
+  slug: transcriptapi-com-channels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/transcriptapi-com/openapi/transcriptapi-com-channels-api-openapi.yml
+- filename: transcriptapi-com-health-api-openapi.yml
+  format: yaml
+  label: transcriptapi-com Health API
+  slug: transcriptapi-com-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/transcriptapi-com/openapi/transcriptapi-com-health-api-openapi.yml
+- filename: transcriptapi-com-playlists-api-openapi.yml
+  format: yaml
+  label: transcriptapi-com Playlists API
+  slug: transcriptapi-com-playlists-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/transcriptapi-com/openapi/transcriptapi-com-playlists-api-openapi.yml
+- filename: transcriptapi-com-public-tools-api-openapi.yml
+  format: yaml
+  label: transcriptapi-com Public tools API
+  slug: transcriptapi-com-public-tools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/transcriptapi-com/openapi/transcriptapi-com-public-tools-api-openapi.yml
+- filename: transcriptapi-com-search-api-openapi.yml
+  format: yaml
+  label: transcriptapi-com Search API
+  slug: transcriptapi-com-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/transcriptapi-com/openapi/transcriptapi-com-search-api-openapi.yml
+- filename: transcriptapi-com-transcripts-api-openapi.yml
+  format: yaml
+  label: transcriptapi-com Transcripts API
+  slug: transcriptapi-com-transcripts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/transcriptapi-com/openapi/transcriptapi-com-transcripts-api-openapi.yml
+- filename: transcriptapi-com-webhooks-api-openapi.yml
+  format: yaml
+  label: transcriptapi-com Webhooks API
+  slug: transcriptapi-com-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/transcriptapi-com/openapi/transcriptapi-com-webhooks-api-openapi.yml
 description: ''
 domains:
 - caa: []

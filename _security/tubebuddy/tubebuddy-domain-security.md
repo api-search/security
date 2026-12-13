@@ -34,6 +34,6 @@ tags:
 - Company
 - YouTube
 - SEO
-- VideoTools
-- CreatorGrowth
+- Video Tools
+- Creator Growth
 ---

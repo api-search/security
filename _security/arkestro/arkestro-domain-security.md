@@ -47,12 +47,12 @@ tags:
 - Sourcing
 - Supply Chain
 - Spend Management
-- eSourcing
+- E-sourcing
 - Supplier Management
 - Purchase Orders
-- procurement-analytics
+- Procurement Analytics
 - Enterprise Software
-- predictive-procurement
+- Predictive Procurement
 - MCP
 - Webhook
 ---

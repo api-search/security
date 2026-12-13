@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/whensport-com/security/whensport-com-
 summary_line: TLSv1.3 · DMARC
 tags:
 - Sports
-- LiveSchedules
-- TimezoneConversion
+- Live Schedules
+- Timezone Conversion
 - Data
 ---

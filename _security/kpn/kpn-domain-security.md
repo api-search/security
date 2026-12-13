@@ -42,12 +42,6 @@ api_specs:
   slug: kpn-application-keys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-application-keys-api-openapi.yml
-- filename: kpn-applications-api-openapi.yml
-  format: yaml
-  label: KPN Applications API
-  slug: kpn-applications-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kpn/openapi/kpn-applications-api-openapi.yml
 - filename: kpn-attachment-api-openapi.yml
   format: yaml
   label: KPN Attachment API
@@ -132,12 +126,6 @@ api_specs:
   slug: kpn-dataconsumerdemo-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-dataconsumerdemo-api-openapi.yml
-- filename: kpn-default-api-openapi.yml
-  format: yaml
-  label: KPN Default API
-  slug: kpn-default-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kpn/openapi/kpn-default-api-openapi.yml
 - filename: kpn-device-api-openapi.yml
   format: yaml
   label: KPN Device API
@@ -222,12 +210,6 @@ api_specs:
   slug: kpn-meetings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-meetings-api-openapi.yml
-- filename: kpn-messages-api-openapi.yml
-  format: yaml
-  label: KPN Messages API
-  slug: kpn-messages-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kpn/openapi/kpn-messages-api-openapi.yml
 - filename: kpn-networks-api-openapi.yml
   format: yaml
   label: KPN Networks API
@@ -510,12 +492,6 @@ api_specs:
   slug: kpn-ticket-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-ticket-api-openapi.yml
-- filename: kpn-token-api-openapi.yml
-  format: yaml
-  label: KPN Token API
-  slug: kpn-token-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kpn/openapi/kpn-token-api-openapi.yml
 - filename: kpn-upload-audio-api-openapi.yml
   format: yaml
   label: KPN Upload audio API
@@ -528,12 +504,6 @@ api_specs:
   slug: kpn-user-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-user-management-api-openapi.yml
-- filename: kpn-users-api-openapi.yml
-  format: yaml
-  label: KPN Users API
-  slug: kpn-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kpn/openapi/kpn-users-api-openapi.yml
 - filename: kpn-verify-api-openapi.yml
   format: yaml
   label: KPN Verify API
@@ -582,6 +552,18 @@ api_specs:
   slug: kpn-your-active-webhook-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-your-active-webhook-api-openapi.yml
+- filename: kpn-applications-api-openapi.yml
+  format: yaml
+  label: KPN Applications API
+  slug: kpn-applications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kpn/openapi/kpn-applications-api-openapi.yml
+- filename: kpn-default-api-openapi.yml
+  format: yaml
+  label: KPN Default API
+  slug: kpn-default-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kpn/openapi/kpn-default-api-openapi.yml
 - filename: kpn-endpoint-group-api-openapi.yml
   format: yaml
   label: KPN Endpoint Group API
@@ -594,35 +576,67 @@ api_specs:
   slug: kpn-graph-ql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kpn/openapi/kpn-graph-ql-api-openapi.yml
+- filename: kpn-messages-api-openapi.yml
+  format: yaml
+  label: KPN Messages API
+  slug: kpn-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kpn/openapi/kpn-messages-api-openapi.yml
+- filename: kpn-token-api-openapi.yml
+  format: yaml
+  label: KPN Token API
+  slug: kpn-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kpn/openapi/kpn-token-api-openapi.yml
+- filename: kpn-users-api-openapi.yml
+  format: yaml
+  label: KPN Users API
+  slug: kpn-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kpn/openapi/kpn-users-api-openapi.yml
 description: ''
 domains:
 - caa:
-  - 0 issue "globalsign.com"
   - 0 issue "certsign.ro"
-  - 0 issue "pki.goog"
-  - 0 issuewild "digicert.com"
   - 0 issue "letsencrypt.org"
-  - 0 issuewild "certSIGN.ro"
+  - 0 issuewild "digicert.com"
+  - 0 issuewild "globalsign.com"
+  - 0 issue "sectigo.com"
+  - 0 issuewild "sectigo.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: kpn.com
   spf: true
+- caa:
+  - 0 iodef "mailto:abuse@kpn.com"
+  - 0 issue "kpn.com"
+  - 0 issue "certsign.ro"
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
+  dnssec: true
+  domain: grip-on-it.com
+  spf: false
 hosts:
-- cert_expires: Sep 18 23:59:59 2026 GMT
+- cert_expires: Mar 14 23:59:59 2027 GMT
   host: www.kpn.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 26 09:24:37 2026 GMT
+- cert_expires: Jun  1 13:25:38 2027 GMT
   host: developer.kpn.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  6 09:23:23 2026 GMT
-  host: api-prd.kpn.com
+- cert_expires: Feb 23 18:27:15 2027 GMT
+  host: api.grip-on-it.com
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -632,14 +646,15 @@ layout: security
 method: probed
 name: KPN Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for KPN, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for KPN, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: KPN
 provider_slug: kpn
 slug: kpn-domain-security
 source_filename: kpn-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kpn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.kpn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 26 09:24:37 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api-prd.kpn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 09:23:23 2026 GMT\n  hsts: null\ndomains:\n- domain: kpn.com\n  dnssec: true\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"certsign.ro\"\n  - 0 issue \"pki.goog\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"certSIGN.ro\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kpn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.kpn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  1 13:25:38 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.grip-on-it.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 18:27:15 2027 GMT\n  hsts: null\ndomains:\n- domain: kpn.com\n  dnssec: true\n  caa:\n  - 0 issue \"certsign.ro\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"globalsign.com\"\n  - 0 issue \"sectigo.com\"\n  - 0 issuewild \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: grip-on-it.com\n  dnssec: true\n  caa:\n  - 0 iodef \"mailto:abuse@kpn.com\"\n  - 0 issue \"kpn.com\"\
+  \n  - 0 issue \"certsign.ro\"\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/kpn/security/kpn-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

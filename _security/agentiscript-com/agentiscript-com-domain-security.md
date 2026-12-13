@@ -31,7 +31,7 @@ summary_line: TLSv1.3
 tags:
 - Open Source
 - Visual Language
-- AgenticEconomy
+- Agentic Economy
 - Tokenization
 - Artificial Intelligence
 ---

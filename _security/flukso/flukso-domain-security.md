@@ -25,7 +25,7 @@ slug: flukso-domain-security
 source_filename: flukso-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: flukso.net\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 29 10:16:07 2026 GMT\n  hsts: false\ndomains:\n- domain: flukso.net\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: flukso.net\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 29 10:16:07 2026 GMT\n  hsts: false\ndomains:\n- domain: flukso.net\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
 source_yaml_url: https://artifacts.apis.io/flukso/security/flukso-domain-security.yml
 summary_line: TLSv1.2
 tags:

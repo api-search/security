@@ -79,16 +79,16 @@ certifications:
 description: ''
 kind: trust-center
 layout: security
-name: 100ms Trust Center
+name: 100ms.live Trust Center
 name_suffix: Trust Center
-overview: 100ms maintains a public trust center documenting SOC 2 and HIPAA compliance.
-provider_name: 100ms
+overview: 100ms.live maintains a public trust center documenting SOC 2 and HIPAA compliance.
+provider_name: 100ms.live
 provider_slug: 100ms-live
 slug: 100ms-live-trust-center
 source_filename: 100ms-live-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://www.100ms.live/security\nurl: https://www.100ms.live/security\ncertifications:\n- SOC 2\n- HIPAA\nevidence:\n- source: https://www.100ms.live/security\n  keywords:\n  - soc 2\n  - soc2\n  - hipaa\n"
+source_yaml: "generated: '2026-12-06'\nmethod: searched\nprobe: true\nsource: https://www.100ms.live/security\nurl: https://www.100ms.live/security\ncertifications:\n- SOC 2\n- HIPAA\nevidence:\n- source: https://www.100ms.live/security\n  keywords:\n  - soc 2\n  - soc2\n  - hipaa\n"
 source_yaml_url: https://artifacts.apis.io/100ms-live/security/100ms-live-trust-center.yml
 summary_line: SOC 2, HIPAA
 tags:

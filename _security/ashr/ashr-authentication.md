@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - client-constructor
+api_specs:
+- filename: ashr-openapi-generated.yml
+  format: yaml
+  label: Ashr API
+  slug: ashr-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ashr/openapi/_ae-authored/ashr-openapi-generated.yml
 auth_types:
 - apiKey
 description: ''

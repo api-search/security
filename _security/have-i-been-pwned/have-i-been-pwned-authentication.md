@@ -3,6 +3,90 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
+- filename: have-i-been-pwned-breaches-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Breaches API
+  slug: have-i-been-pwned-breaches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-breaches-api-openapi.yml
+- filename: have-i-been-pwned-subscription-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Subscription API
+  slug: have-i-been-pwned-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-subscription-api-openapi.yml
+- filename: have-i-been-pwned-breached-accounts-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Breached Accounts API
+  slug: have-i-been-pwned-breached-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-breached-accounts-api-openapi.yml
+- filename: have-i-been-pwned-data-classes-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Data Classes API
+  slug: have-i-been-pwned-data-classes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-data-classes-api-openapi.yml
+- filename: have-i-been-pwned-domain-search-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Domain Search API
+  slug: have-i-been-pwned-domain-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-domain-search-api-openapi.yml
+- filename: have-i-been-pwned-pastes-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Pastes API
+  slug: have-i-been-pwned-pastes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-pastes-api-openapi.yml
+- filename: have-i-been-pwned-range-search-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Range Search API
+  slug: have-i-been-pwned-range-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-range-search-api-openapi.yml
+- filename: have-i-been-pwned-stealer-logs-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Stealer Logs API
+  slug: have-i-been-pwned-stealer-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-stealer-logs-api-openapi.yml
+- filename: have-i-been-pwned-account-breaches-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Account breaches API
+  slug: have-i-been-pwned-account-breaches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-account-breaches-api-openapi.yml
+- filename: have-i-been-pwned-breach-catalogue-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Breach catalogue API
+  slug: have-i-been-pwned-breach-catalogue-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-breach-catalogue-api-openapi.yml
+- filename: have-i-been-pwned-domain-searches-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Domain searches API
+  slug: have-i-been-pwned-domain-searches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-domain-searches-api-openapi.yml
+- filename: have-i-been-pwned-domain-verification-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Domain verification API
+  slug: have-i-been-pwned-domain-verification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-domain-verification-api-openapi.yml
+- filename: have-i-been-pwned-pwned-passwords-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Pwned Passwords API
+  slug: have-i-been-pwned-pwned-passwords-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-pwned-passwords-api-openapi.yml
+- filename: have-i-been-pwned-subscription-status-api-openapi.yml
+  format: yaml
+  label: Have I Been Pwned Subscription status API
+  slug: have-i-been-pwned-subscription-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-subscription-status-api-openapi.yml
 - filename: have-i-been-pwned-breach-api-openapi.yml
   format: yaml
   label: Have I Been Pwned Breach API
@@ -21,12 +105,6 @@ api_specs:
   slug: have-i-been-pwned-breacheddomain-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-breacheddomain-api-openapi.yml
-- filename: have-i-been-pwned-breaches-api-openapi.yml
-  format: yaml
-  label: Have I Been Pwned Breaches API
-  slug: have-i-been-pwned-breaches-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-breaches-api-openapi.yml
 - filename: have-i-been-pwned-domainverification-api-openapi.yml
   format: yaml
   label: Have I Been Pwned Domainverification API
@@ -75,48 +153,6 @@ api_specs:
   slug: have-i-been-pwned-subscribeddomains-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-subscribeddomains-api-openapi.yml
-- filename: have-i-been-pwned-subscription-api-openapi.yml
-  format: yaml
-  label: Have I Been Pwned Subscription API
-  slug: have-i-been-pwned-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-subscription-api-openapi.yml
-- filename: have-i-been-pwned-breached-accounts-api-openapi.yml
-  format: yaml
-  label: Have I Been Pwned Breached Accounts API
-  slug: have-i-been-pwned-breached-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-breached-accounts-api-openapi.yml
-- filename: have-i-been-pwned-data-classes-api-openapi.yml
-  format: yaml
-  label: Have I Been Pwned Data Classes API
-  slug: have-i-been-pwned-data-classes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-data-classes-api-openapi.yml
-- filename: have-i-been-pwned-domain-search-api-openapi.yml
-  format: yaml
-  label: Have I Been Pwned Domain Search API
-  slug: have-i-been-pwned-domain-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-domain-search-api-openapi.yml
-- filename: have-i-been-pwned-pastes-api-openapi.yml
-  format: yaml
-  label: Have I Been Pwned Pastes API
-  slug: have-i-been-pwned-pastes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-pastes-api-openapi.yml
-- filename: have-i-been-pwned-range-search-api-openapi.yml
-  format: yaml
-  label: Have I Been Pwned Range Search API
-  slug: have-i-been-pwned-range-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-range-search-api-openapi.yml
-- filename: have-i-been-pwned-stealer-logs-api-openapi.yml
-  format: yaml
-  label: Have I Been Pwned Stealer Logs API
-  slug: have-i-been-pwned-stealer-logs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/have-i-been-pwned/openapi/have-i-been-pwned-stealer-logs-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

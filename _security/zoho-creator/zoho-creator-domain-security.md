@@ -44,27 +44,33 @@ domains:
   - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: zoho.com
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: zohoapis.com
   spf: true
 hosts:
-- cert_expires: Sep 26 23:59:59 2026 GMT
+- cert_expires: Mar 25 23:59:59 2027 GMT
   host: www.zoho.com
   hsts: true
   hsts_max_age: 64072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 22 23:59:59 2026 GMT
+- cert_expires: Apr 16 23:59:59 2027 GMT
   host: creator.zoho.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 27 23:59:59 2026 GMT
+- cert_expires: Apr 16 23:59:59 2027 GMT
   host: zohoapis.com
   hsts: null
   https: true
@@ -82,7 +88,7 @@ slug: zoho-creator-domain-security
 source_filename: zoho-creator-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.zoho.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 64072000\n- host: creator.zoho.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 22 23:59:59 2026 GMT\n  hsts: null\n- host: zohoapis.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 27 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: zoho.com\n  dnssec: false\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: zohoapis.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.zoho.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 25 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 64072000\n- host: creator.zoho.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 16 23:59:59 2027 GMT\n  hsts: null\n- host: zohoapis.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 16 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: zoho.com\n  dnssec: false\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n- domain: zohoapis.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/zoho-creator/security/zoho-creator-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

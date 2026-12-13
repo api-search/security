@@ -30,7 +30,7 @@ source_yaml_url: https://artifacts.apis.io/data-gov-rs/security/data-gov-rs-doma
 summary_line: TLSv1.2
 tags:
 - Open Data
-- uData
+- U Data
 - Data Catalog
 - DCAT
 - Government Data

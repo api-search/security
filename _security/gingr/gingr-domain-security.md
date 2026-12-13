@@ -77,29 +77,34 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: gingrapp.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: gingr.io
   spf: true
 hosts:
-- cert_expires: Sep 15 17:06:19 2026 GMT
+- cert_expires: Jan 12 20:41:00 2027 GMT
   host: www.gingrapp.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 20 23:43:39 2026 GMT
+- cert_expires: Jan 18 23:43:21 2027 GMT
   host: support.gingrapp.com
-  hsts: true
-  hsts_max_age: 259200
+  hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 23 23:59:59 2026 GMT
+- cert_expires: May 10 23:59:59 2027 GMT
   host: api.gingr.io
   hsts: null
   https: true
@@ -110,14 +115,14 @@ layout: security
 method: probed
 name: Gingr Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Gingr, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Gingr, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Gingr
 provider_slug: gingr
 slug: gingr-domain-security
 source_filename: gingr-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.gingrapp.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 17:06:19 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: support.gingrapp.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 23:43:39 2026 GMT\n  hsts: true\n  hsts_max_age: 259200\n- host: api.gingr.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 23 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: gingrapp.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: gingr.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.gingrapp.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 20:41:00 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: support.gingrapp.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 23:43:21 2027 GMT\n  hsts: null\n- host: api.gingr.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 10 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: gingrapp.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: gingr.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/gingr/security/gingr-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

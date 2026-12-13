@@ -90,34 +90,77 @@ api_specs:
   slug: expedia-group-shopping-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-shopping-api-openapi.yml
+- filename: expedia-group-flight-details-api-openapi.yml
+  format: yaml
+  label: Expedia Group Flight Details API
+  slug: expedia-group-flight-details-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-flight-details-api-openapi.yml
+- filename: expedia-group-flight-farecalendar-api-openapi.yml
+  format: yaml
+  label: Expedia Group Flight FareCalendar API
+  slug: expedia-group-flight-farecalendar-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-flight-farecalendar-api-openapi.yml
+- filename: expedia-group-flight-flexsearch-api-openapi.yml
+  format: yaml
+  label: Expedia Group Flight FlexSearch API
+  slug: expedia-group-flight-flexsearch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-flight-flexsearch-api-openapi.yml
+- filename: expedia-group-flight-links-api-openapi.yml
+  format: yaml
+  label: Expedia Group Flight Links API
+  slug: expedia-group-flight-links-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-flight-links-api-openapi.yml
+- filename: expedia-group-flight-listings-api-openapi.yml
+  format: yaml
+  label: Expedia Group Flight Listings API
+  slug: expedia-group-flight-listings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-flight-listings-api-openapi.yml
+- filename: expedia-group-merchandising-api-openapi.yml
+  format: yaml
+  label: Expedia Group Merchandising API
+  slug: expedia-group-merchandising-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-merchandising-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: expediagroup.com
   spf: true
 - caa: []
-  dmarc: false
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
-  domain: expediaconnectivity.com
-  spf: false
+  domain: expedia.com
+  spf: true
 hosts:
-- cert_expires: Aug 27 15:29:40 2026 GMT
+- cert_expires: May 29 23:59:59 2027 GMT
+  host: www.expediagroup.com
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jan  6 21:06:50 2027 GMT
   host: developers.expediagroup.com
   hsts: true
   hsts_max_age: 15768000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 27 10:06:17 2026 GMT
-  host: expediaconnectivity.com
-  hsts: true
-  hsts_max_age: 15768000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Nov 12 23:59:59 2026 GMT
-  host: services.expediapartnercentral.com
+- cert_expires: Feb  2 07:09:23 2027 GMT
+  host: apim.expedia.com
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -134,7 +177,7 @@ slug: expedia-group-domain-security
 source_filename: expedia-group-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developers.expediagroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 27 15:29:40 2026 GMT\n  hsts: true\n  hsts_max_age: 15768000\n- host: expediaconnectivity.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 10:06:17 2026 GMT\n  hsts: true\n  hsts_max_age: 15768000\n- host: services.expediapartnercentral.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 12 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: expediagroup.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: expediaconnectivity.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.expediagroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 29 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.expediagroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  6 21:06:50 2027 GMT\n  hsts: true\n  hsts_max_age: 15768000\n- host: apim.expedia.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 07:09:23 2027 GMT\n  hsts: null\ndomains:\n- domain: expediagroup.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: expedia.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/expedia-group/security/expedia-group-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

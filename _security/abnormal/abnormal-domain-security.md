@@ -163,4 +163,9 @@ tags:
 - SOAR
 - Identity
 - Compliance
+- Account Takeover
+- Behavioral AI
+- SaaS Security
+- Phishing
+- BEC
 ---

@@ -95,15 +95,15 @@ tags:
 - Fintech Insurtech
 - Payments
 - EMV
-- emv-level-2
+- Emv Level 2
 - Card Present
 - Point-of-Sale
 - SoftPOS
 - Tap to Pay
 - Payment Terminals
 - In-Store Payments
-- pci-mpoc
-- certification-testing
+- Pci Mpoc
+- Certification Testing
 - Retail Payments
-- estate-management
+- Estate Management
 ---

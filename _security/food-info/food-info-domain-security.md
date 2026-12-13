@@ -64,7 +64,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Nutrition
 - Food
-- food-composition
+- Food Composition
 - Nutrients
 - Data
 - Open Data

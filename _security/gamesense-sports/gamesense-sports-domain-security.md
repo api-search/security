@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - Sports
-- SportsTech
+- Sports Tech
 - Baseball
 - Softball
 - Athlete Training

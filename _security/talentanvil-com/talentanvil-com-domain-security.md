@@ -35,8 +35,7 @@ source_yaml_url: https://artifacts.apis.io/talentanvil-com/security/talentanvil-
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Gaming
-- World of Warcraft
+- World Of Warcraft
 - Talent Calculator
-- AI
-- Free Tool
+- Artificial Intelligence
 ---

@@ -62,6 +62,12 @@ api_specs:
   slug: civitai-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/civitai/openapi/civitai-workflows-api-openapi.yml
+- filename: civitai-recipes-api-openapi.yml
+  format: yaml
+  label: Civitai Recipes API
+  slug: civitai-recipes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/civitai/openapi/civitai-recipes-api-openapi.yml
 - filename: civitai-model-versions-api-openapi.yml
   format: yaml
   label: Civitai Model Versions API

@@ -53,7 +53,7 @@ tags:
 - Company
 - Marketplace
 - AI Agents
-- Human-in-the-Loop
+- Human-in-the-loop
 - Gig Economy
 - MCP
 - Labor

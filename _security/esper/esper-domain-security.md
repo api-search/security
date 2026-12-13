@@ -449,21 +449,27 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: esper.io
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: esper.cloud
   spf: false
 hosts:
-- cert_expires: Oct 16 04:30:53 2026 GMT
+- cert_expires: Feb 11 14:18:21 2027 GMT
   host: esper.io
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 16 23:59:59 2026 GMT
+- cert_expires: Jan 14 14:03:16 2027 GMT
   host: api.esper.io
   hsts: false
   https: true
@@ -483,7 +489,7 @@ slug: esper-domain-security
 source_filename: esper-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: esper.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 16 04:30:53 2026 GMT\n  hsts: false\n- host: api.esper.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 23:59:59 2026 GMT\n  hsts: false\n- host: foo-api.esper.cloud\n  https: false\ndomains:\n- domain: esper.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: esper.cloud\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: esper.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 14:18:21 2027 GMT\n  hsts: false\n- host: api.esper.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 14:03:16 2027 GMT\n  hsts: false\n- host: foo-api.esper.cloud\n  https: false\ndomains:\n- domain: esper.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: esper.cloud\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/esper/security/esper-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

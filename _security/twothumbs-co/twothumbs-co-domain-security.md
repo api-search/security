@@ -1,0 +1,40 @@
+---
+description: ''
+domains:
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-11-27'
+    published: false
+  dnssec: false
+  domain: twothumbs.co
+  spf: true
+hosts:
+- cert_expires: Jan  3 11:44:14 2027 GMT
+  host: twothumbs.co
+  hsts: false
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 1
+kind: domain-security
+layout: security
+method: probed
+name: TwoThumbs Domain Security
+name_suffix: Domain Security
+overview: 'Domain security posture for TwoThumbs, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+provider_name: TwoThumbs
+provider_slug: twothumbs-co
+slug: twothumbs-co-domain-security
+source_filename: twothumbs-co-domain-security.yml
+source_heading: Domain Security
+source_url: ''
+source_yaml: "generated: '2026-11-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: twothumbs.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  3 11:44:14 2027 GMT\n  hsts: false\ndomains:\n- domain: twothumbs.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-11-27'\n    published: false\n"
+source_yaml_url: https://artifacts.apis.io/twothumbs-co/security/twothumbs-co-domain-security.yml
+summary_line: TLSv1.3
+tags:
+- Artificial Intelligence
+- Human Testing
+- Platform
+- Automation
+- Verification
+---

@@ -184,6 +184,6 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Email
 - Hosting
-- CustomDomain
+- Custom-Domain
 - MCP
 ---

@@ -65,6 +65,6 @@ tags:
 - MCP
 - A2A
 - Webhook
-- Llms.txt
+- llms.txt
 - Agent-Native
 ---

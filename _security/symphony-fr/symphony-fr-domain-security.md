@@ -59,9 +59,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/symphony-fr/security/symphony-fr-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
+- Food
 - Meal Delivery
 - Nutrition
-- Personalized Meals
-- French Startup
-- Health Tech
+- Artificial Intelligence
+- France
 ---

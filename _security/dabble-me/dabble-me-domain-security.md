@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Journaling
 - Private
-- email-first
+- Email First
 - AI Integration
 - Productivity
 ---

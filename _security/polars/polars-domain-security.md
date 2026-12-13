@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/polars/security/polars-domain-securit
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- DataFrames
+- Data Frames
 - Data Processing
 - Query Engine
 - Rust

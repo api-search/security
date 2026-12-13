@@ -36,5 +36,5 @@ tags:
 - No-Code
 - Hosting
 - Claude
-- LandingConnect
+- Landing Connect
 ---

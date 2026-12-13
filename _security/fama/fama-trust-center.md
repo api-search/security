@@ -20,22 +20,22 @@ api_specs:
   url: https://artifacts.apis.io/fama/openapi/fama-report-api-openapi.yml
 certification_count: 1
 certifications:
-- SOC 2 Type 1
+- SOC 2
 description: ''
 kind: trust-center
 layout: security
 name: Fama Trust Center
 name_suffix: Trust Center
-overview: Fama maintains a public trust center documenting SOC 2 Type 1 compliance.
+overview: Fama maintains a public trust center documenting SOC 2 compliance.
 provider_name: Fama
 provider_slug: fama
 slug: fama-trust-center
 source_filename: fama-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: searched\nprobe: true\nsource: https://trust.fama.io/\nurl: https://trust.fama.io/\ncertifications:\n- SOC 2 Type 1\nevidence:\n- source: https://trust.fama.io/\n  keywords:\n  - soc 2\n  - trust center\n"
+source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://trust.fama.io/\nurl: https://trust.fama.io/\ncertifications:\n- SOC 2\nevidence:\n- source: https://trust.fama.io/\n  keywords:\n  - soc 2\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/fama/security/fama-trust-center.yml
-summary_line: SOC 2 Type 1
+summary_line: SOC 2
 tags:
 - Company
 - Employment Screening

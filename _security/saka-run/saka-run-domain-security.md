@@ -1,4 +1,23 @@
 ---
+api_specs:
+- filename: saka-run-account-api-openapi.yml
+  format: yaml
+  label: saka-run Account API
+  slug: saka-run-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/saka-run/openapi/saka-run-account-api-openapi.yml
+- filename: saka-run-data-api-openapi.yml
+  format: yaml
+  label: saka-run Data API
+  slug: saka-run-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/saka-run/openapi/saka-run-data-api-openapi.yml
+- filename: saka-run-sandbox-api-openapi.yml
+  format: yaml
+  label: saka-run Sandbox API
+  slug: saka-run-sandbox-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/saka-run/openapi/saka-run-sandbox-api-openapi.yml
 description: ''
 domains:
 - caa: []

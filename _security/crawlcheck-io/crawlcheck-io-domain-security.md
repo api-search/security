@@ -1,5 +1,95 @@
 ---
 api_specs:
+- filename: crawlcheck-io-changes-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Changes API
+  slug: crawlcheck-io-changes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-changes-api-openapi.yml
+- filename: crawlcheck-io-core-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Core API
+  slug: crawlcheck-io-core-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-core-api-openapi.yml
+- filename: crawlcheck-io-incident-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Incident API
+  slug: crawlcheck-io-incident-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-incident-api-openapi.yml
+- filename: crawlcheck-io-mcp-api-openapi.yml
+  format: yaml
+  label: CrawlCheck MCP API
+  slug: crawlcheck-io-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-mcp-api-openapi.yml
+- filename: crawlcheck-io-access-and-disputes-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Access and disputes API
+  slug: crawlcheck-io-access-and-disputes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-access-and-disputes-api-openapi.yml
+- filename: crawlcheck-io-business-and-visibility-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Business and visibility API
+  slug: crawlcheck-io-business-and-visibility-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-business-and-visibility-api-openapi.yml
+- filename: crawlcheck-io-certificates-and-registry-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Certificates and registry API
+  slug: crawlcheck-io-certificates-and-registry-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-certificates-and-registry-api-openapi.yml
+- filename: crawlcheck-io-data-and-research-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Data and research API
+  slug: crawlcheck-io-data-and-research-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-data-and-research-api-openapi.yml
+- filename: crawlcheck-io-domain-and-crawler-controls-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Domain and crawler controls API
+  slug: crawlcheck-io-domain-and-crawler-controls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-domain-and-crawler-controls-api-openapi.yml
+- filename: crawlcheck-io-evidence-and-verification-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Evidence and verification API
+  slug: crawlcheck-io-evidence-and-verification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-evidence-and-verification-api-openapi.yml
+- filename: crawlcheck-io-fixes-and-remediation-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Fixes and remediation API
+  slug: crawlcheck-io-fixes-and-remediation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-fixes-and-remediation-api-openapi.yml
+- filename: crawlcheck-io-monitoring-and-webhooks-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Monitoring and webhooks API
+  slug: crawlcheck-io-monitoring-and-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-monitoring-and-webhooks-api-openapi.yml
+- filename: crawlcheck-io-resolve-and-preflight-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Resolve and preflight API
+  slug: crawlcheck-io-resolve-and-preflight-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-resolve-and-preflight-api-openapi.yml
+- filename: crawlcheck-io-scanning-and-reports-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Scanning and reports API
+  slug: crawlcheck-io-scanning-and-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-scanning-and-reports-api-openapi.yml
+- filename: crawlcheck-io-service-and-developer-reference-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Service and developer reference API
+  slug: crawlcheck-io-service-and-developer-reference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-service-and-developer-reference-api-openapi.yml
 - filename: crawlcheck-io-accuracy-api-openapi.yml
   format: yaml
   label: CrawlCheck Accuracy API
@@ -114,12 +204,6 @@ api_specs:
   slug: crawlcheck-io-certificates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-certificates-api-openapi.yml
-- filename: crawlcheck-io-changes-api-openapi.yml
-  format: yaml
-  label: CrawlCheck Changes API
-  slug: crawlcheck-io-changes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-changes-api-openapi.yml
 - filename: crawlcheck-io-cited-by-api-openapi.yml
   format: yaml
   label: CrawlCheck Cited By API
@@ -156,12 +240,6 @@ api_specs:
   slug: crawlcheck-io-content-clock-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-content-clock-api-openapi.yml
-- filename: crawlcheck-io-core-api-openapi.yml
-  format: yaml
-  label: CrawlCheck Core API
-  slug: crawlcheck-io-core-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-core-api-openapi.yml
 - filename: crawlcheck-io-corpus-api-openapi.yml
   format: yaml
   label: CrawlCheck Corpus API
@@ -336,12 +414,6 @@ api_specs:
   slug: crawlcheck-io-impersonation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-impersonation-api-openapi.yml
-- filename: crawlcheck-io-incident-api-openapi.yml
-  format: yaml
-  label: CrawlCheck Incident API
-  slug: crawlcheck-io-incident-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-incident-api-openapi.yml
 - filename: crawlcheck-io-index-coverage-api-openapi.yml
   format: yaml
   label: CrawlCheck Index Coverage API
@@ -360,6 +432,12 @@ api_specs:
   slug: crawlcheck-io-lanes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-lanes-api-openapi.yml
+- filename: crawlcheck-io-licence-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Licence API
+  slug: crawlcheck-io-licence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-licence-api-openapi.yml
 - filename: crawlcheck-io-lineage-api-openapi.yml
   format: yaml
   label: CrawlCheck Lineage API
@@ -390,12 +468,6 @@ api_specs:
   slug: crawlcheck-io-machine-record-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-machine-record-api-openapi.yml
-- filename: crawlcheck-io-mcp-api-openapi.yml
-  format: yaml
-  label: CrawlCheck MCP API
-  slug: crawlcheck-io-mcp-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-mcp-api-openapi.yml
 - filename: crawlcheck-io-metrics-api-openapi.yml
   format: yaml
   label: CrawlCheck Metrics API
@@ -474,6 +546,12 @@ api_specs:
   slug: crawlcheck-io-outcomes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-outcomes-api-openapi.yml
+- filename: crawlcheck-io-phone-reputation-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Phone Reputation API
+  slug: crawlcheck-io-phone-reputation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-phone-reputation-api-openapi.yml
 - filename: crawlcheck-io-policy-api-openapi.yml
   format: yaml
   label: CrawlCheck Policy API
@@ -690,6 +768,12 @@ api_specs:
   slug: crawlcheck-io-telemetry-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-telemetry-api-openapi.yml
+- filename: crawlcheck-io-tls-posture-api-openapi.yml
+  format: yaml
+  label: CrawlCheck Tls Posture API
+  slug: crawlcheck-io-tls-posture-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crawlcheck-io/openapi/crawlcheck-io-tls-posture-api-openapi.yml
 - filename: crawlcheck-io-tool-api-openapi.yml
   format: yaml
   label: CrawlCheck Tool API
@@ -753,19 +837,28 @@ api_specs:
 description: ''
 domains:
 - caa:
+  - 0 issuewild "comodoca.com"
+  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
   - 0 issuewild "letsencrypt.org"
   - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
   - 0 issuewild "sectigo.com"
   - 0 issuewild "ssl.com"
-  - 0 iodef "mailto:hello@crawlcheck.io"
-  - 0 issue "comodoca.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    agents: []
+    checked: '2026-12-10'
+    index:
+    - alpn:
+      - mcp
+      - h2
+      target: crawlcheck.io
+    published: true
   dnssec: true
   domain: crawlcheck.io
   spf: true
 hosts:
-- cert_expires: Feb  1 05:14:00 2027 GMT
+- cert_expires: Mar  8 23:07:14 2027 GMT
   host: crawlcheck.io
   hsts: true
   hsts_max_age: 31536000
@@ -784,7 +877,7 @@ slug: crawlcheck-io-domain-security
 source_filename: crawlcheck-io-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: crawlcheck.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 05:14:00 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: crawlcheck.io\n  dnssec: true\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 issuewild \"ssl.com\"\n  - 0 iodef \"mailto:hello@crawlcheck.io\"\n  - 0 issue \"comodoca.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: crawlcheck.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 23:07:14 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: crawlcheck.io\n  dnssec: true\n  caa:\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 issuewild \"ssl.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: true\n    index:\n    - target: crawlcheck.io\n      alpn:\n      - mcp\n      - h2\n    agents: []\n"
 source_yaml_url: https://artifacts.apis.io/crawlcheck-io/security/crawlcheck-io-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
@@ -793,7 +886,7 @@ tags:
 - SEO
 - Website Auditing
 - Agentic Web
-- Llms.txt
+- llms.txt
 - MCP
 - Monitoring
 ---

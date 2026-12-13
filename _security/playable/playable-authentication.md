@@ -64,8 +64,8 @@ source_yaml_url: https://artifacts.apis.io/playable/authentication/playable-auth
 summary_line: oauth2 · 1 scheme
 tags:
 - Company
-- marketing-gamification
-- interactive-marketing
+- Marketing Gamification
+- Interactive Marketing
 - Campaign Management
 - Zero-Party Data
 - Lead Generation

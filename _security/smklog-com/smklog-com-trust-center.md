@@ -60,6 +60,18 @@ api_specs:
   slug: smklog-com-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/smklog-com/openapi/smklog-com-webhooks-api-openapi.yml
+- filename: smklog-com-checkout-api-openapi.yml
+  format: yaml
+  label: SMKlog Checkout API
+  slug: smklog-com-checkout-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/smklog-com/openapi/smklog-com-checkout-api-openapi.yml
+- filename: smklog-com-quotes-api-openapi.yml
+  format: yaml
+  label: SMKlog Quotes API
+  slug: smklog-com-quotes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/smklog-com/openapi/smklog-com-quotes-api-openapi.yml
 certification_count: 1
 certifications:
 - PCI DSS
@@ -75,7 +87,7 @@ slug: smklog-com-trust-center
 source_filename: smklog-com-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-11-08'\nmethod: searched\nprobe: true\nsource: https://smklog.com/trust/\nurl: https://smklog.com/trust/\ncertifications:\n- PCI DSS\nevidence:\n- source: https://smklog.com/trust/\n  keywords:\n  - pci dss\n  - trust center\n"
+source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://smklog.com/trust/\nurl: https://smklog.com/trust/\ncertifications:\n- PCI DSS\nevidence:\n- source: https://smklog.com/trust/\n  keywords:\n  - pci dss\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/smklog-com/security/smklog-com-trust-center.yml
 summary_line: PCI DSS
 tags:
@@ -83,7 +95,7 @@ tags:
 - Shipping
 - Logistics
 - Parcel Shipping
-- shipping-rates
+- Shipping Rates
 - Shipping Labels
 - E-Commerce
 - Agents

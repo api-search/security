@@ -260,4 +260,7 @@ summary_line: apiKey/http/oauth2 · 4 schemes
 tags:
 - Health
 - Public APIs
+- Digital Health
+- Healthcare Platform
+- Interoperability
 ---

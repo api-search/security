@@ -33,5 +33,5 @@ tags:
 - Artificial Intelligence
 - Fashion
 - Virtual Try-On
-- PersonalColor
+- Personal Color
 ---

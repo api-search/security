@@ -6,7 +6,7 @@ api_specs:
 - filename: einvoice-getingeniousai-com-about-api-openapi.yml
   format: yaml
   label: EInvoice (Ingenious AI) About API
-  slug: einvoice-getingeniousai-com-about-api
+  slug: einvoice-getingeniousai-com-main-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/einvoice-getingeniousai-com/openapi/einvoice-getingeniousai-com-about-api-openapi.yml
 - filename: einvoice-getingeniousai-com-bulk-api-openapi.yml
@@ -189,6 +189,18 @@ api_specs:
   slug: einvoice-getingeniousai-com-usage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/einvoice-getingeniousai-com/openapi/einvoice-getingeniousai-com-usage-api-openapi.yml
+- filename: einvoice-getingeniousai-com-clearance-api-openapi.yml
+  format: yaml
+  label: EInvoice (Ingenious AI) Clearance API
+  slug: einvoice-getingeniousai-com-clearance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/einvoice-getingeniousai-com/openapi/einvoice-getingeniousai-com-clearance-api-openapi.yml
+- filename: einvoice-getingeniousai-com-login-api-openapi.yml
+  format: yaml
+  label: EInvoice (Ingenious AI) Login API
+  slug: einvoice-getingeniousai-com-login-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/einvoice-getingeniousai-com/openapi/einvoice-getingeniousai-com-login-api-openapi.yml
 auth_types:
 - apiKey
 - http

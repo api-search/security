@@ -34,6 +34,6 @@ tags:
 - Wellness
 - Spa
 - Health
-- GulfCoast
+- Gulf Coast
 - Alabama
 ---

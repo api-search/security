@@ -79,7 +79,7 @@ source_yaml_url: https://artifacts.apis.io/buoy-health/authentication/buoy-healt
 summary_line: oauth2/openIdConnect · 1 scheme
 tags:
 - Symptom Checker
-- medical-triage
+- Medical Triage
 - Digital Health
 - Healthcare
 - Clinical AI

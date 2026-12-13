@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: jpx-openapi-generated.yml
+  format: yaml
+  label: Japan Exchange Group API
+  slug: jpx-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jpx/openapi/_ae-authored/jpx-openapi-generated.yml
 auth_types:
 - apiKey
 description: ''
@@ -9,11 +16,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: searched
-name: JPX (Japan Exchange Group) Authentication
+name: Japan Exchange Group Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: JPX (Japan Exchange Group) secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: JPX (Japan Exchange Group)
+overview: Japan Exchange Group secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Japan Exchange Group
 provider_slug: jpx
 scheme_count: 1
 schemes:

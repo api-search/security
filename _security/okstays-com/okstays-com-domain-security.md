@@ -34,6 +34,6 @@ tags:
 - Travel
 - Hospitality
 - Artificial Intelligence
-- ComfortScore
+- Comfort Score
 - Data
 ---

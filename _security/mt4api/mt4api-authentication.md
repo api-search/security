@@ -37,6 +37,6 @@ summary_line: 2 schemes
 tags:
 - Finance
 - Trading
-- MetaTrader
+- Meta Trader
 - Data
 ---

@@ -258,6 +258,12 @@ api_specs:
   slug: nylas-notetaker-configurations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nylas/openapi/nylas-notetaker-configurations-api-openapi.yml
+- filename: nylas-templates-and-workflows-api-openapi.yml
+  format: yaml
+  label: Nylas Templates and Workflows API
+  slug: nylas-templates-and-workflows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nylas/openapi/nylas-templates-and-workflows-api-openapi.yml
 certification_count: 3
 certifications:
 - SOC 2

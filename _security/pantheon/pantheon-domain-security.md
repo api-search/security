@@ -5,7 +5,7 @@ api_specs:
   label: Pantheon REST API
   slug: pantheon-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/pantheon/openapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/pantheon/refs/heads/main/openapi.yml
 description: ''
 domains:
 - caa: []
@@ -48,7 +48,7 @@ source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/pantheon/security/pantheon-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- WebOps
+- Web Ops
 - WordPress
 - Drupal
 - CMS

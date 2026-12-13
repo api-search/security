@@ -70,7 +70,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Image Processing
 - Artificial Intelligence
-- PhotoRestoration
+- Photo Restoration
 - Upscaling
 - Multimedia
 ---

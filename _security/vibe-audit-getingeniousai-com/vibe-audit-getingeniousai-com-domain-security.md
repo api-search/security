@@ -1,9 +1,31 @@
 ---
+api_specs:
+- filename: vibe-audit-getingeniousai-com-audits-api-openapi.yml
+  format: yaml
+  label: Ingenious AI Audits API
+  slug: vibe-audit-getingeniousai-com-audits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vibe-audit-getingeniousai-com/openapi/vibe-audit-getingeniousai-com-audits-api-openapi.yml
+- filename: vibe-audit-getingeniousai-com-health-api-openapi.yml
+  format: yaml
+  label: Ingenious AI Health API
+  slug: vibe-audit-getingeniousai-com-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vibe-audit-getingeniousai-com/openapi/vibe-audit-getingeniousai-com-health-api-openapi.yml
+- filename: vibe-audit-getingeniousai-com-usage-api-openapi.yml
+  format: yaml
+  label: Ingenious AI Usage API
+  slug: vibe-audit-getingeniousai-com-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vibe-audit-getingeniousai-com/openapi/vibe-audit-getingeniousai-com-usage-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-04'
+    published: false
   dnssec: false
   domain: getingeniousai.com
   spf: true
@@ -27,7 +49,7 @@ slug: vibe-audit-getingeniousai-com-domain-security
 source_filename: vibe-audit-getingeniousai-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: vibe-audit.getingeniousai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 21:56:34 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: getingeniousai.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: vibe-audit.getingeniousai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 21:56:34 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: getingeniousai.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-04'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/vibe-audit-getingeniousai-com/security/vibe-audit-getingeniousai-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

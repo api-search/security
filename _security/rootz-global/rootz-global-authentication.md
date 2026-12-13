@@ -32,6 +32,6 @@ tags:
 - Company
 - Artificial Intelligence
 - Quality
-- DataOwnership
+- Data Ownership
 - Confidential Computing
 ---

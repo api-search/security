@@ -66,12 +66,6 @@ api_specs:
   slug: apideck-categories-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apideck/openapi/apideck-categories-api-openapi.yml
-- filename: apideck-companies-api-openapi.yml
-  format: yaml
-  label: Apideck Companies API
-  slug: apideck-companies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apideck/openapi/apideck-companies-api-openapi.yml
 - filename: apideck-company-info-api-openapi.yml
   format: yaml
   label: Apideck Company Info API
@@ -108,12 +102,6 @@ api_specs:
   slug: apideck-customers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apideck/openapi/apideck-customers-api-openapi.yml
-- filename: apideck-departments-api-openapi.yml
-  format: yaml
-  label: Apideck Departments API
-  slug: apideck-departments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apideck/openapi/apideck-departments-api-openapi.yml
 - filename: apideck-drive-groups-api-openapi.yml
   format: yaml
   label: Apideck Drive Groups API
@@ -138,12 +126,6 @@ api_specs:
   slug: apideck-employee-schedules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apideck/openapi/apideck-employee-schedules-api-openapi.yml
-- filename: apideck-employees-api-openapi.yml
-  format: yaml
-  label: Apideck Employees API
-  slug: apideck-employees-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apideck/openapi/apideck-employees-api-openapi.yml
 - filename: apideck-expense-categories-api-openapi.yml
   format: yaml
   label: Apideck Expense Categories API
@@ -324,50 +306,111 @@ api_specs:
   slug: apideck-webhook-events-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apideck/openapi/apideck-webhook-events-api-openapi.yml
+- filename: apideck-accounting-api-openapi.yml
+  format: yaml
+  label: Apideck Accounting API
+  slug: apideck-accounting-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-accounting-api-openapi.yml
+- filename: apideck-ats-api-openapi.yml
+  format: yaml
+  label: Apideck ATS API
+  slug: apideck-ats-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-ats-api-openapi.yml
+- filename: apideck-crm-api-openapi.yml
+  format: yaml
+  label: Apideck CRM API
+  slug: apideck-crm-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-crm-api-openapi.yml
+- filename: apideck-ecommerce-api-openapi.yml
+  format: yaml
+  label: Apideck Ecommerce API
+  slug: apideck-ecommerce-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-ecommerce-api-openapi.yml
+- filename: apideck-file-storage-api-openapi.yml
+  format: yaml
+  label: Apideck File Storage API
+  slug: apideck-file-storage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-file-storage-api-openapi.yml
+- filename: apideck-hris-api-openapi.yml
+  format: yaml
+  label: Apideck HRIS API
+  slug: apideck-hris-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-hris-api-openapi.yml
+- filename: apideck-issue-tracking-api-openapi.yml
+  format: yaml
+  label: Apideck Issue Tracking API
+  slug: apideck-issue-tracking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-issue-tracking-api-openapi.yml
+- filename: apideck-companies-api-openapi.yml
+  format: yaml
+  label: Apideck Companies API
+  slug: apideck-companies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-companies-api-openapi.yml
+- filename: apideck-departments-api-openapi.yml
+  format: yaml
+  label: Apideck Departments API
+  slug: apideck-departments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-departments-api-openapi.yml
+- filename: apideck-employees-api-openapi.yml
+  format: yaml
+  label: Apideck Employees API
+  slug: apideck-employees-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apideck/openapi/apideck-employees-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: apideck.com
   spf: true
 hosts:
-- cert_expires: Sep 29 16:52:27 2026 GMT
+- cert_expires: Feb  1 10:06:26 2027 GMT
   host: www.apideck.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 26 23:59:59 2026 GMT
+- cert_expires: May 13 23:59:59 2027 GMT
   host: unify.apideck.com
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 30 23:17:12 2026 GMT
-  host: developers.apideck.com
-  hsts: true
-  hsts_max_age: 63072000
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 3
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Apideck Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Apideck, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Apideck, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Apideck
 provider_slug: apideck
 slug: apideck-domain-security
 source_filename: apideck-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.apideck.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 16:52:27 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: unify.apideck.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 26 23:59:59 2026 GMT\n  hsts: null\n- host: developers.apideck.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 23:17:12 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: apideck.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.apideck.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 10:06:26 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: unify.apideck.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 13 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: apideck.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/apideck/security/apideck-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Integration
 - Unified API
 - A2A
+- Accounting
+- ERP
+- Software-as-a-Service
+- Fintech
 ---

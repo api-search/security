@@ -60,7 +60,7 @@ summary_line: 0 schemes
 tags:
 - Artificial Intelligence
 - Data-Structuring
-- AI-Readiness
+- AI Readiness
 - Knowledge-Representation
 - Services
 ---

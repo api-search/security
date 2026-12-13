@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/hedwigai-com/security/hedwigai-com-do
 summary_line: TLSv1.3 · DMARC
 tags:
 - Artificial Intelligence
-- PrivateModels
+- Private Models
 - On-Premises
 - Privacy
 - Knowledge Work

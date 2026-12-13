@@ -464,6 +464,48 @@ api_specs:
   slug: distru-vehicle-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distru/openapi/distru-vehicle-api-openapi.yml
+- filename: distru-activity-api-openapi.yml
+  format: yaml
+  label: Distru Activity API
+  slug: distru-activity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/distru/openapi/distru-activity-api-openapi.yml
+- filename: distru-customruleblock-api-openapi.yml
+  format: yaml
+  label: Distru Custom Rule Block API
+  slug: distru-customruleblock-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/distru/openapi/distru-customruleblock-api-openapi.yml
+- filename: distru-harvest-api-openapi.yml
+  format: yaml
+  label: Distru Harvest API
+  slug: distru-harvest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/distru/openapi/distru-harvest-api-openapi.yml
+- filename: distru-harvestassembly-api-openapi.yml
+  format: yaml
+  label: Distru Harvest Assembly API
+  slug: distru-harvestassembly-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/distru/openapi/distru-harvestassembly-api-openapi.yml
+- filename: distru-inventoryvelocity-api-openapi.yml
+  format: yaml
+  label: Distru Inventory Velocity API
+  slug: distru-inventoryvelocity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/distru/openapi/distru-inventoryvelocity-api-openapi.yml
+- filename: distru-note-api-openapi.yml
+  format: yaml
+  label: Distru Note API
+  slug: distru-note-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/distru/openapi/distru-note-api-openapi.yml
+- filename: distru-recordhistory-api-openapi.yml
+  format: yaml
+  label: Distru Record History API
+  slug: distru-recordhistory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/distru/openapi/distru-recordhistory-api-openapi.yml
 - filename: distru-custom-field-api-openapi.yml
   format: yaml
   label: Distru Custom Field API

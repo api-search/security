@@ -40,6 +40,6 @@ tags:
 - Optometry
 - Healthcare
 - Vision Care
-- MyopiaManagement
-- DryEyeTherapy
+- Myopia Management
+- Dry Eye Therapy
 ---

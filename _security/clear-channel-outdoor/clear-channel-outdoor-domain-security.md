@@ -59,7 +59,7 @@ tags:
 - Digital Out Of Home
 - pDOOH
 - OpenRTB
-- OpenDirect
+- Open Direct
 - Billboards
 - Transit Advertising
 - Airport Advertising

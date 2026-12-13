@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: kombo-ai-apply-api-openapi.yml
-  format: yaml
-  label: Kombo AI Apply API
-  slug: kombo-ai-apply-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kombo/openapi/kombo-ai-apply-api-openapi.yml
 - filename: kombo-custom-endpoints-api-openapi.yml
   format: yaml
   label: Kombo Custom Endpoints API
@@ -48,9 +42,15 @@ api_specs:
   slug: kombo-unified-lms-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kombo/openapi/kombo-unified-lms-api-api-openapi.yml
+- filename: kombo-ai-apply-api-openapi.yml
+  format: yaml
+  label: Kombo AI Apply API
+  slug: kombo-ai-apply-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kombo/openapi/kombo-ai-apply-api-openapi.yml
 - filename: kombo-kombo-api-api-openapi.yml
   format: yaml
-  label: Kombo API
+  label: Kombo Kombo API
   slug: kombo-kombo-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kombo/openapi/kombo-kombo-api-api-openapi.yml
@@ -59,26 +59,25 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: kombo.dev
   spf: true
 hosts:
-- cert_expires: Sep 11 05:13:52 2026 GMT
+- host: www.kombo.devwww.kombo.dev
+  https: false
+- cert_expires: Mar 10 10:13:49 2027 GMT
   host: www.kombo.dev
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 20 11:07:52 2026 GMT
+- cert_expires: Mar  4 18:00:52 2027 GMT
   host: api.kombo.dev
   hsts: true
   hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep  1 08:26:49 2026 GMT
-  host: docs.kombo.dev
-  hsts: true
-  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -87,14 +86,14 @@ layout: security
 method: probed
 name: Kombo Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Kombo, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Kombo, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Kombo
 provider_slug: kombo
 slug: kombo-domain-security
 source_filename: kombo-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kombo.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 11 05:13:52 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.kombo.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 11:07:52 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.kombo.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  1 08:26:49 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: kombo.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kombo.devwww.kombo.dev\n  https: false\n- host: www.kombo.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 10:13:49 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.kombo.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 18:00:52 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: kombo.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/kombo/security/kombo-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

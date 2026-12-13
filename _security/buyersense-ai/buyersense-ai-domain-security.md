@@ -35,5 +35,5 @@ tags:
 - B2B
 - Software-as-a-Service
 - Optimization
-- AgentReasoning
+- Agent Reasoning
 ---

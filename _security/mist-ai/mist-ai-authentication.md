@@ -1257,6 +1257,78 @@ api_specs:
   slug: mist-ai-utilities-wi-fi-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-utilities-wi-fi-api-openapi.yml
+- filename: mist-ai-orgs-devices-aoscx-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs Devices - AOSCX API
+  slug: mist-ai-orgs-devices-aoscx-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-devices-aoscx-api-openapi.yml
+- filename: mist-ai-orgs-devices-edgeconnect-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs Devices - EdgeConnect API
+  slug: mist-ai-orgs-devices-edgeconnect-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-devices-edgeconnect-api-openapi.yml
+- filename: mist-ai-orgs-nac-fingerprints-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs NAC Fingerprints API
+  slug: mist-ai-orgs-nac-fingerprints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-nac-fingerprints-api-openapi.yml
+- filename: mist-ai-orgs-oauth2-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs OAuth2 API
+  slug: mist-ai-orgs-oauth2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-oauth2-api-openapi.yml
+- filename: mist-ai-orgs-security-zones-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs Security Zones API
+  slug: mist-ai-orgs-security-zones-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-security-zones-api-openapi.yml
+- filename: mist-ai-orgs-stats-marvis-clients-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs Stats - Marvis Clients API
+  slug: mist-ai-orgs-stats-marvis-clients-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-stats-marvis-clients-api-openapi.yml
+- filename: mist-ai-orgs-stats-vtep-peers-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs Stats - VTEP Peers API
+  slug: mist-ai-orgs-stats-vtep-peers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-stats-vtep-peers-api-openapi.yml
+- filename: mist-ai-orgs-zone-policies-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Orgs Zone Policies API
+  slug: mist-ai-orgs-zone-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-orgs-zone-policies-api-openapi.yml
+- filename: mist-ai-sites-marvis-configs-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Sites Marvis Configs API
+  slug: mist-ai-sites-marvis-configs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-sites-marvis-configs-api-openapi.yml
+- filename: mist-ai-sites-security-zones-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Sites Security Zones API
+  slug: mist-ai-sites-security-zones-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-sites-security-zones-api-openapi.yml
+- filename: mist-ai-sites-stats-vtep-peers-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Sites Stats - VTEP Peers API
+  slug: mist-ai-sites-stats-vtep-peers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-sites-stats-vtep-peers-api-openapi.yml
+- filename: mist-ai-sites-zone-policies-api-openapi.yml
+  format: yaml
+  label: Juniper Mist AI Sites Zone Policies API
+  slug: mist-ai-sites-zone-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mist-ai/openapi/mist-ai-sites-zone-policies-api-openapi.yml
 - filename: mist-ai-mist-api-api-openapi.yml
   format: yaml
   label: Juniper Mist AI Mist API

@@ -35,7 +35,7 @@ source_yaml_url: https://artifacts.apis.io/reelmint-io/security/reelmint-io-doma
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Video
-- AI
+- Artificial Intelligence
 - Shorts
 - MCP
 - Studio

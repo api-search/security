@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: music-story-openapi-generated.yml
-  format: yaml
-  label: Music Story API
-  slug: music-story-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/music-story/openapi/_ae-authored/music-story-openapi-generated.yml
 - filename: music-story-artist-api-openapi.yml
   format: yaml
   label: Music Story Artist API

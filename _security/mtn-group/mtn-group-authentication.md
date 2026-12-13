@@ -87,12 +87,6 @@ api_specs:
   slug: mtn-group-banktech-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-banktech-api-openapi.yml
-- filename: mtn-group-callback-api-openapi.yml
-  format: yaml
-  label: MTN Group Callback API
-  slug: mtn-group-callback-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-callback-api-openapi.yml
 - filename: mtn-group-callmeback-api-openapi.yml
   format: yaml
   label: MTN Group Callmeback API
@@ -177,12 +171,6 @@ api_specs:
   slug: mtn-group-create-customer-preapproval-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-create-customer-preapproval-api-openapi.yml
-- filename: mtn-group-customer-api-openapi.yml
-  format: yaml
-  label: MTN Group Customer API
-  slug: mtn-group-customer-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customer-api-openapi.yml
 - filename: mtn-group-customer-attribute-api-openapi.yml
   format: yaml
   label: MTN Group Customer Attribute API
@@ -219,12 +207,6 @@ api_specs:
   slug: mtn-group-customerbillondemand-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customerbillondemand-api-openapi.yml
-- filename: mtn-group-customers-api-openapi.yml
-  format: yaml
-  label: MTN Group Customers API
-  slug: mtn-group-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customers-api-openapi.yml
 - filename: mtn-group-customertransferservice-api-openapi.yml
   format: yaml
   label: MTN Group Customer Transfer Service API
@@ -273,12 +255,6 @@ api_specs:
   slug: mtn-group-event-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-event-api-openapi.yml
-- filename: mtn-group-events-subscription-api-openapi.yml
-  format: yaml
-  label: MTN Group events subscription API
-  slug: mtn-group-events-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-events-subscription-api-openapi.yml
 - filename: mtn-group-geneysis-eec-tokens-api-openapi.yml
   format: yaml
   label: MTN Group GENEYSIS EEC TOKENS API
@@ -375,12 +351,6 @@ api_specs:
   slug: mtn-group-netflix-integration-controller-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-netflix-integration-controller-api-openapi.yml
-- filename: mtn-group-notification-listeners-client-side-api-openapi.yml
-  format: yaml
-  label: MTN Group notification listeners (client side) API
-  slug: mtn-group-notification-listeners-client-side-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-notification-listeners-client-side-api-openapi.yml
 - filename: mtn-group-notifications-api-openapi.yml
   format: yaml
   label: MTN Group Notifications API
@@ -555,12 +525,6 @@ api_specs:
   slug: mtn-group-refund-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-refund-api-openapi.yml
-- filename: mtn-group-registration-api-openapi.yml
-  format: yaml
-  label: MTN Group Registration API
-  slug: mtn-group-registration-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-registration-api-openapi.yml
 - filename: mtn-group-reporting-api-openapi.yml
   format: yaml
   label: MTN Group Reporting API
@@ -651,12 +615,6 @@ api_specs:
   slug: mtn-group-simmanagementservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-simmanagementservice-api-openapi.yml
-- filename: mtn-group-status-api-openapi.yml
-  format: yaml
-  label: MTN Group Status API
-  slug: mtn-group-status-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-status-api-openapi.yml
 - filename: mtn-group-submit-withdrawal-request-api-openapi.yml
   format: yaml
   label: MTN Group Submit Withdrawal Request API
@@ -801,18 +759,42 @@ api_specs:
   slug: mtn-group-verify-a-partner-s-financial-resources-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-verify-a-partner-s-financial-resources-api-openapi.yml
+- filename: mtn-group-callback-api-openapi.yml
+  format: yaml
+  label: MTN Group Callback API
+  slug: mtn-group-callback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-callback-api-openapi.yml
 - filename: mtn-group-channel-service-api-openapi.yml
   format: yaml
   label: MTN Group Channel Service API
   slug: mtn-group-channel-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-channel-service-api-openapi.yml
+- filename: mtn-group-customer-api-openapi.yml
+  format: yaml
+  label: MTN Group Customer API
+  slug: mtn-group-customer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customer-api-openapi.yml
 - filename: mtn-group-customer-bill-api-openapi.yml
   format: yaml
   label: MTN Group Customer Bill API
   slug: mtn-group-customer-bill-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customer-bill-api-openapi.yml
+- filename: mtn-group-customers-api-openapi.yml
+  format: yaml
+  label: MTN Group Customers API
+  slug: mtn-group-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customers-api-openapi.yml
+- filename: mtn-group-events-subscription-api-openapi.yml
+  format: yaml
+  label: MTN Group events subscription API
+  slug: mtn-group-events-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-events-subscription-api-openapi.yml
 - filename: mtn-group-financial-account-api-openapi.yml
   format: yaml
   label: MTN Group Financial Account API
@@ -831,12 +813,24 @@ api_specs:
   slug: mtn-group-get-info-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-get-info-api-openapi.yml
+- filename: mtn-group-notification-listeners-client-side-api-openapi.yml
+  format: yaml
+  label: MTN Group notification listeners (client side) API
+  slug: mtn-group-notification-listeners-client-side-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-notification-listeners-client-side-api-openapi.yml
 - filename: mtn-group-order-fulfillment-api-openapi.yml
   format: yaml
   label: MTN Group Order Fulfillment API
   slug: mtn-group-order-fulfillment-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-order-fulfillment-api-openapi.yml
+- filename: mtn-group-registration-api-openapi.yml
+  format: yaml
+  label: MTN Group Registration API
+  slug: mtn-group-registration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-registration-api-openapi.yml
 - filename: mtn-group-service-order-api-openapi.yml
   format: yaml
   label: MTN Group Service Order API
@@ -849,11 +843,17 @@ api_specs:
   slug: mtn-group-shopping-cart-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-shopping-cart-api-openapi.yml
+- filename: mtn-group-status-api-openapi.yml
+  format: yaml
+  label: MTN Group Status API
+  slug: mtn-group-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-status-api-openapi.yml
 auth_types:
 - apiKey
 - http
 - oauth2
-description: ''
+description: Authentication mechanisms for MTN Group APIs, covering API keys, OAuth2 client credentials, and subscription keys.
 kind: authentication
 layout: security
 mechanism_count: 6
@@ -1072,9 +1072,9 @@ slug: mtn-group-authentication
 source_filename: mtn-group-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: searched\nsource: openapi/mtn-group-account-decisioning.yml, openapi/mtn-group-account-management-coe.yml, openapi/mtn-group-advertising-v2.yml,\n  openapi/mtn-group-agent-profile.yml, openapi/mtn-group-ayo-preapproval.yml, openapi/mtn-group-ayoaccountholderinfo.yml,\n  openapi/mtn-group-balance-management-v1.yml, openapi/mtn-group-bss-tt-oauth-v1.yml, openapi/mtn-group-callmeback-v1.yml,\n  openapi/mtn-group-callmeback-v2.yml, openapi/mtn-group-communication-management-v1.yml, openapi/mtn-group-content-push.yml\n  ...\ndocs:\n- https://developers.mtn.com/getting-started/understanding-oauth-20\n- https://developers.mtn.com/getting-started/things-every-developer-should-know\n- https://momodeveloper.mtn.com/api-documentation/getting-started\nsummary:\n  types:\n  - apiKey\n  - http\n  - oauth2\n  api_key_in:\n  - header\n  oauth2_flows:\n  - clientCredentials\ndocumented_model:\n  madapi:\n    flow: oauth2 client_credentials\n    token_url: https://api.mtn.com/v1/oauth/access_token?grant_type=client_credentials\n\
-  \    token_request: POST application/x-www-form-urlencoded, body client_id={consumer-key}&client_secret={consumer-secret}\n    token_type: BearerToken\n    expires_in_seconds: 3599\n    scope: empty in the documented token response\n    call_headers:\n    - 'Authorization: Bearer {access_token}'\n    - 'x-api-key: {consumer key}'\n    - transactionID (traceability, required by some products)\n    credential_source: the My Apps section of https://developers.mtn.com/apps\n  momo:\n    flow: subscription key + provisioned API user/key exchanged for a bearer token\n    headers:\n    - Ocp-Apim-Subscription-Key\n    - 'Authorization: Bearer {token}'\n    - X-Target-Environment\n    - X-Reference-Id\n    - X-Callback-Url\n    key_pages:\n      sandbox: https://momodeveloper.mtn.com/profile\n      production: https://momoapi.mtn.com/profile\n    note: primary and secondary subscription keys are issued per product and never expire; the sandbox API user/key\n      pair is provisioned through the\
-  \ Sandbox Provisioning API\nschemes:\n- name: OAuth2\n  type: oauth2\n  flows:\n  - flow: clientCredentials\n    tokenUrl: https://api.mtn.com/v1/oauth/access_token?grant_type=client_credentials\n    scopes: 0\n  sources:\n  - openapi/mtn-group-account-decisioning.yml\n  - openapi/mtn-group-advertising-v2.yml\n  - openapi/mtn-group-agent-profile.yml\n  - openapi/mtn-group-ayo-preapproval.yml\n  - openapi/mtn-group-ayoaccountholderinfo.yml\n  - openapi/mtn-group-balance-management-v1.yml\n  - openapi/mtn-group-callmeback-v1.yml\n  - openapi/mtn-group-callmeback-v2.yml\n  - openapi/mtn-group-communication-management-v1.yml\n  - openapi/mtn-group-content-push.yml\n  - openapi/mtn-group-customer-account-management-v1.yml\n  - openapi/mtn-group-customer-billing-token-v1.yml\n  - openapi/mtn-group-customer-data-transfer-ng-prod.yml\n  - openapi/mtn-group-customer-delivery-booking.yml\n  - openapi/mtn-group-customer-pin-management-v2.yml\n  - openapi/mtn-group-customer-promotion.yml\n  - openapi/mtn-group-device-swap-v1.yml\n\
+source_yaml: "generated: '2026-07-25'\ndescription: \"Authentication mechanisms for MTN Group APIs, covering API keys, OAuth2 client credentials, and subscription keys.\"\n\nmethod: searched\nsource: openapi/mtn-group-account-decisioning.yml, openapi/mtn-group-account-management-coe.yml, openapi/mtn-group-advertising-v2.yml,\n  openapi/mtn-group-agent-profile.yml, openapi/mtn-group-ayo-preapproval.yml, openapi/mtn-group-ayoaccountholderinfo.yml,\n  openapi/mtn-group-balance-management-v1.yml, openapi/mtn-group-bss-tt-oauth-v1.yml, openapi/mtn-group-callmeback-v1.yml,\n  openapi/mtn-group-callmeback-v2.yml, openapi/mtn-group-communication-management-v1.yml, openapi/mtn-group-content-push.yml\n  ...\n\nsummary:\n  types:\n  - apiKey\n  - http\n  - oauth2\n  api_key_in:\n  - header\n  oauth2_flows:\n  - clientCredentials\ndocumented_model:\n  madapi:\n    flow: oauth2 client_credentials\n    token_url: https://api.mtn.com/v1/oauth/access_token?grant_type=client_credentials\n    token_request:\
+  \ POST application/x-www-form-urlencoded, body client_id={consumer-key}&client_secret={consumer-secret}\n    token_type: BearerToken\n    expires_in_seconds: 3599\n    scope: empty in the documented token response\n    call_headers:\n    - 'Authorization: Bearer {access_token}'\n    - 'x-api-key: {consumer key}'\n    - transactionID (traceability, required by some products)\n    credential_source: the My Apps section of https://developers.mtn.com/apps\n  momo:\n    flow: subscription key + provisioned API user/key exchanged for a bearer token\n    headers:\n    - Ocp-Apim-Subscription-Key\n    - 'Authorization: Bearer {token}'\n    - X-Target-Environment\n    - X-Reference-Id\n    - X-Callback-Url\n    key_pages:\n      sandbox: https://momodeveloper.mtn.com/profile\n      production: https://momoapi.mtn.com/profile\n    note: primary and secondary subscription keys are issued per product and never expire; the sandbox API user/key\n      pair is provisioned through the Sandbox Provisioning\
+  \ API\nschemes:\n- name: OAuth2\n  type: oauth2\n  flows:\n  - flow: clientCredentials\n    tokenUrl: https://api.mtn.com/v1/oauth/access_token?grant_type=client_credentials\n    scopes: 0\n  sources:\n  - openapi/mtn-group-account-decisioning.yml\n  - openapi/mtn-group-advertising-v2.yml\n  - openapi/mtn-group-agent-profile.yml\n  - openapi/mtn-group-ayo-preapproval.yml\n  - openapi/mtn-group-ayoaccountholderinfo.yml\n  - openapi/mtn-group-balance-management-v1.yml\n  - openapi/mtn-group-callmeback-v1.yml\n  - openapi/mtn-group-callmeback-v2.yml\n  - openapi/mtn-group-communication-management-v1.yml\n  - openapi/mtn-group-content-push.yml\n  - openapi/mtn-group-customer-account-management-v1.yml\n  - openapi/mtn-group-customer-billing-token-v1.yml\n  - openapi/mtn-group-customer-data-transfer-ng-prod.yml\n  - openapi/mtn-group-customer-delivery-booking.yml\n  - openapi/mtn-group-customer-pin-management-v2.yml\n  - openapi/mtn-group-customer-promotion.yml\n  - openapi/mtn-group-device-swap-v1.yml\n\
   \  - openapi/mtn-group-digital-partner-management.yml\n  - openapi/mtn-group-g2m.yml\n  - openapi/mtn-group-hcm-v1.yml\n  - openapi/mtn-group-insurance.yml\n  - openapi/mtn-group-iot-device-management.yml\n  - openapi/mtn-group-kyc-consent.yml\n  - openapi/mtn-group-logback-v1.yml\n  - openapi/mtn-group-medallia-sms-v2.yml\n  - openapi/mtn-group-merchant-provisioning-v1.yml\n  - openapi/mtn-group-mobile-customer-information.yml\n  - openapi/mtn-group-momo-verification.yml\n  - openapi/mtn-group-mtn-customer-bill-management.yml\n  - openapi/mtn-group-mtn-customer-datatransfer.yml\n  - openapi/mtn-group-mtn-customer-kyc-api-v1-product.yml\n  - openapi/mtn-group-mtn-customer-plans-api-v2.yml\n  - openapi/mtn-group-mtn-customer-profiles-api-v2-product.yml\n  - openapi/mtn-group-mtn-party-management.yml\n  - openapi/mtn-group-mtn-product-offering-api-v3.yml\n  - openapi/mtn-group-mtn-sms-api-v1.yml\n  - openapi/mtn-group-mtn-sms-interface.yml\n  - openapi/mtn-group-mtn-subscription-api-v2.yml\n\
   \  - openapi/mtn-group-notification-production.yml\n  - openapi/mtn-group-notification-v2.yml\n  - openapi/mtn-group-payment-methods-management-sa.yml\n  - openapi/mtn-group-payments-v1.yml\n  - openapi/mtn-group-product-catalog-coe.yml\n  - openapi/mtn-group-product-catalog-management-v1.yml\n  - openapi/mtn-group-product-catalogue-management.yml\n  - openapi/mtn-group-product-ordering-coe.yml\n  - openapi/mtn-group-provisioning.yml\n  - openapi/mtn-group-resource-config-v1.yml\n  - openapi/mtn-group-risk-management.yml\n  - openapi/mtn-group-rwanda-party-management.yml\n  - openapi/mtn-group-sales-management.yml\n  - openapi/mtn-group-service-ordering.yml\n  - openapi/mtn-group-siebel.yml\n  - openapi/mtn-group-sim-management-staging.yml\n  - openapi/mtn-group-sim-swap-verification-v1.yml\n  - openapi/mtn-group-simverification.yml\n  - openapi/mtn-group-sms-v3-api.yml\n  - openapi/mtn-group-subscriber-management.yml\n  - openapi/mtn-group-subscriber-type.yml\n  - openapi/mtn-group-taxation-v1.yml\n\
   \  - openapi/mtn-group-ticket.yml\n  - openapi/mtn-group-tmf-720-digital-identity-management.yml\n  - openapi/mtn-group-tmf-party-interaction-tmf683.yml\n  - openapi/mtn-group-tmf-party-management.yml\n  - openapi/mtn-group-tmf-payment-management-tmf676.yml\n  - openapi/mtn-group-tmf-prepay-balance-management-tmf654.yml\n  - openapi/mtn-group-tmf-product-catalog-tmf620.yml\n  - openapi/mtn-group-tmf-product-ordering-tmf622.yml\n  - openapi/mtn-group-tmf-usage-consumption-tmf677.yml\n  - openapi/mtn-group-tmf-usage-management-tmf635.yml\n  - openapi/mtn-group-tmf629-customer-management.yml\n  - openapi/mtn-group-tmf633-shopping-cart-management.yml\n  - openapi/mtn-group-tmf637-product-inventory.yml\n  - openapi/mtn-group-unified-balance-v1.yml\n  - openapi/mtn-group-usage-consumption.yml\n  - openapi/mtn-group-usage-management.yml\n  - openapi/mtn-group-withdrawals-v1.yml\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  bearerFormat: JWT\n  sources:\n  - openapi/mtn-group-account-management-coe.yml\n\

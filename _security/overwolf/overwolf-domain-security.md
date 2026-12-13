@@ -1,4 +1,47 @@
 ---
+api_specs:
+- filename: overwolf-categories-api-openapi.yml
+  format: yaml
+  label: Overwolf Categories API
+  slug: overwolf-categories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/overwolf/openapi/overwolf-categories-api-openapi.yml
+- filename: overwolf-files-api-openapi.yml
+  format: yaml
+  label: Overwolf Files API
+  slug: overwolf-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/overwolf/openapi/overwolf-files-api-openapi.yml
+- filename: overwolf-games-api-openapi.yml
+  format: yaml
+  label: Overwolf Games API
+  slug: overwolf-games-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/overwolf/openapi/overwolf-games-api-openapi.yml
+- filename: overwolf-minecraft-api-openapi.yml
+  format: yaml
+  label: Overwolf Minecraft API
+  slug: overwolf-minecraft-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/overwolf/openapi/overwolf-minecraft-api-openapi.yml
+- filename: overwolf-mods-api-openapi.yml
+  format: yaml
+  label: Overwolf Mods API
+  slug: overwolf-mods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/overwolf/openapi/overwolf-mods-api-openapi.yml
+- filename: overwolf-subscriptions-api-openapi.yml
+  format: yaml
+  label: Overwolf Subscriptions API
+  slug: overwolf-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/overwolf/openapi/overwolf-subscriptions-api-openapi.yml
+- filename: overwolf-usermods-api-openapi.yml
+  format: yaml
+  label: Overwolf User Mods API
+  slug: overwolf-usermods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/overwolf/openapi/overwolf-usermods-api-openapi.yml
 description: ''
 domains:
 - caa: []
@@ -39,4 +82,9 @@ tags:
 - Gaming
 - In-Game Apps
 - Overlays
+- Mods
+- Minecraft
+- Game Content
+- Developer Platform
+- Catalog
 ---

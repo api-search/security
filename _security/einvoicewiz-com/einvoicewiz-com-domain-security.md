@@ -68,7 +68,7 @@ source_yaml_url: https://artifacts.apis.io/einvoicewiz-com/security/einvoicewiz-
 summary_line: TLSv1.3 · HSTS · DNSSEC
 tags:
 - Invoicing
-- e-invoice
+- E-invoice
 - Conversion
 - European
 - Compliance

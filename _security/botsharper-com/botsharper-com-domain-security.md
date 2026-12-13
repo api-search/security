@@ -39,6 +39,6 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Finance
 - Solana
-- TradingBots
+- Trading Bots
 - Analytics
 ---

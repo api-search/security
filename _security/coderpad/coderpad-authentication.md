@@ -109,5 +109,5 @@ tags:
 - Artificial Intelligence
 - Hiring
 - Technical Assessment
-- InterviewPlatform
+- Interview Platform
 ---

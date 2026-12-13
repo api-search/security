@@ -49,13 +49,13 @@ tags:
 - Biotechnology
 - Biopharmaceutical
 - mRNA
-- gene-correction
+- Gene Correction
 - Lipid Nanoparticles
 - Drug Delivery
 - Rare Disease
 - Cystic Fibrosis
-- primary-ciliary-dyskinesia
+- Primary Ciliary Dyskinesia
 - Clinical Trials
 - Life Sciences
-- content-api
+- Content API
 ---

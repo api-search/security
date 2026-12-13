@@ -113,8 +113,8 @@ source_yaml_url: https://artifacts.apis.io/macfax-com/authentication/macfax-com-
 summary_line: apiKey/http · 3 schemes
 tags:
 - Apple
-- SerialLookup
-- DeviceVerification
+- Serial Lookup
+- Device Verification
 - Marketplace
 - E-Commerce
 ---

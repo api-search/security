@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: clyde-openapi-generated.yml
-  format: yaml
-  label: Clyde API
-  slug: clyde-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/clyde/openapi/_ae-authored/clyde-openapi-generated.yml
 - filename: clyde-contract-sales-api-openapi.yml
   format: yaml
   label: Clyde Contract Sales API

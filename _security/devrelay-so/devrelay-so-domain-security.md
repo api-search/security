@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/devrelay-so/security/devrelay-so-doma
 summary_line: TLSv1.3 · DMARC
 tags:
 - Artificial Intelligence
-- DevRel
+- Dev Rel
 - Automation
 - GitHub
 - Content

@@ -47,7 +47,7 @@ tags:
 - Food
 - Nutrition
 - Barcodes
-- open-food-facts
+- Open Food Facts
 - Health
 - Open Data
 ---

@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Charity
 - Blockchain
-- HumanitarianAid
+- Humanitarian Aid
 - Ukraine
 - Web3
 - Non-Profit

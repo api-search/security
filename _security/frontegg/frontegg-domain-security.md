@@ -72,12 +72,6 @@ api_specs:
   slug: frontegg-applications-settings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/frontegg/openapi/frontegg-applications-settings-api-openapi.yml
-- filename: frontegg-approval-flows-api-openapi.yml
-  format: yaml
-  label: Frontegg Approval Flows API
-  slug: frontegg-approval-flows-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/frontegg/openapi/frontegg-approval-flows-api-openapi.yml
 - filename: frontegg-core-settings-api-openapi.yml
   format: yaml
   label: Frontegg Core Settings API
@@ -366,6 +360,102 @@ api_specs:
   slug: frontegg-users-applications-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/frontegg/openapi/frontegg-users-applications-management-api-openapi.yml
+- filename: frontegg-account-hierarchy-api-openapi.yml
+  format: yaml
+  label: Frontegg Account Hierarchy API
+  slug: frontegg-account-hierarchy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-account-hierarchy-api-openapi.yml
+- filename: frontegg-accounts-settings-api-openapi.yml
+  format: yaml
+  label: Frontegg Accounts Settings API
+  slug: frontegg-accounts-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-accounts-settings-api-openapi.yml
+- filename: frontegg-api-tenant-tokens-api-openapi.yml
+  format: yaml
+  label: Frontegg API (tenant) tokens API
+  slug: frontegg-api-tenant-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-api-tenant-tokens-api-openapi.yml
+- filename: frontegg-env-auth-other-api-openapi.yml
+  format: yaml
+  label: Frontegg Env Auth Other API
+  slug: frontegg-env-auth-other-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-env-auth-other-api-openapi.yml
+- filename: frontegg-m2m-api-openapi.yml
+  format: yaml
+  label: Frontegg M2M API
+  slug: frontegg-m2m-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-m2m-api-openapi.yml
+- filename: frontegg-oidc-configurations-details-api-openapi.yml
+  format: yaml
+  label: Frontegg OIDC Configurations Details API
+  slug: frontegg-oidc-configurations-details-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-oidc-configurations-details-api-openapi.yml
+- filename: frontegg-permission-categories-api-openapi.yml
+  format: yaml
+  label: Frontegg Permission categories API
+  slug: frontegg-permission-categories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-permission-categories-api-openapi.yml
+- filename: frontegg-plans-formerly-bundles-api-openapi.yml
+  format: yaml
+  label: Frontegg Plans (Formerly Bundles) API
+  slug: frontegg-plans-formerly-bundles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-plans-formerly-bundles-api-openapi.yml
+- filename: frontegg-saml-configurations-details-api-openapi.yml
+  format: yaml
+  label: Frontegg SAML Configurations Details API
+  slug: frontegg-saml-configurations-details-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-saml-configurations-details-api-openapi.yml
+- filename: frontegg-scim-setup-api-openapi.yml
+  format: yaml
+  label: Frontegg SCIM Setup API
+  slug: frontegg-scim-setup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-scim-setup-api-openapi.yml
+- filename: frontegg-tenants-accounts-api-openapi.yml
+  format: yaml
+  label: Frontegg Tenants (Accounts) API
+  slug: frontegg-tenants-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-tenants-accounts-api-openapi.yml
+- filename: frontegg-tenants-migration-api-openapi.yml
+  format: yaml
+  label: Frontegg Tenants migration API
+  slug: frontegg-tenants-migration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-tenants-migration-api-openapi.yml
+- filename: frontegg-user-management-multi-app-api-openapi.yml
+  format: yaml
+  label: Frontegg User management (multi-app) API
+  slug: frontegg-user-management-multi-app-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-user-management-multi-app-api-openapi.yml
+- filename: frontegg-user-phone-numbers-api-openapi.yml
+  format: yaml
+  label: Frontegg User Phone Numbers API
+  slug: frontegg-user-phone-numbers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-user-phone-numbers-api-openapi.yml
+- filename: frontegg-user-sources-pools-api-openapi.yml
+  format: yaml
+  label: Frontegg User sources (pools) API
+  slug: frontegg-user-sources-pools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-user-sources-pools-api-openapi.yml
+- filename: frontegg-vendor-only-user-management-api-openapi.yml
+  format: yaml
+  label: Frontegg Vendor-only user management API
+  slug: frontegg-vendor-only-user-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/frontegg/openapi/frontegg-vendor-only-user-management-api-openapi.yml
 - filename: frontegg-subaccounts-api-openapi.yml
   format: yaml
   label: Frontegg Subaccounts API
@@ -377,23 +467,28 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: frontegg.com
   spf: true
 hosts:
-- cert_expires: Jan  9 23:59:59 2027 GMT
-  host: frontegg.com
-  hsts: false
+- cert_expires: Jan 20 07:31:21 2027 GMT
+  host: www.frontegg.com
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 11 17:51:53 2026 GMT
+- cert_expires: Mar  9 17:44:12 2027 GMT
+  host: frontegg.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb  7 03:40:48 2027 GMT
   host: developers.frontegg.com
   hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Jan 26 23:59:59 2027 GMT
-  host: api.frontegg.com
-  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -402,16 +497,16 @@ layout: security
 method: probed
 name: Frontegg Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Frontegg, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Frontegg, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Frontegg
 provider_slug: frontegg
 slug: frontegg-domain-security
 source_filename: frontegg-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: frontegg.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  9 23:59:59 2027 GMT\n  hsts: false\n- host: developers.frontegg.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 11 17:51:53 2026 GMT\n  hsts: false\n- host: api.frontegg.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: frontegg.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.frontegg.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 07:31:21 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: frontegg.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 17:44:12 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.frontegg.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 03:40:48 2027 GMT\n  hsts: false\ndomains:\n- domain: frontegg.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/frontegg/security/frontegg-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Authentication
 - Authorization

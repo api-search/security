@@ -419,29 +419,35 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: doi.gov
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: nps.gov
   spf: true
 hosts:
-- cert_expires: Oct  8 17:48:45 2026 GMT
+- cert_expires: Feb 17 13:28:55 2027 GMT
   host: www.doi.gov
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 30 23:59:59 2026 GMT
+- cert_expires: Mar  7 23:59:59 2027 GMT
   host: www.nps.gov
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 27 17:20:55 2026 GMT
+- cert_expires: Feb 23 17:21:20 2027 GMT
   host: developer.nps.gov
   hsts: null
   https: true
@@ -459,7 +465,7 @@ slug: doi-domain-security
 source_filename: doi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.doi.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  8 17:48:45 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.nps.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 30 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.nps.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 27 17:20:55 2026 GMT\n  hsts: null\ndomains:\n- domain: doi.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: nps.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.doi.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 13:28:55 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.nps.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.nps.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 17:21:20 2027 GMT\n  hsts: null\ndomains:\n- domain: doi.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: nps.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/doi/security/doi-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

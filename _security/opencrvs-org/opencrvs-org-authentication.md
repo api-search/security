@@ -62,6 +62,6 @@ summary_line: http · 1 scheme
 tags:
 - Company
 - Open Source
-- CivilRegistration
+- Civil Registration
 - Government
 ---

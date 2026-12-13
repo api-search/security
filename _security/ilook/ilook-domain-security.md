@@ -32,6 +32,6 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - Artificial Intelligence
-- FaceAnalysis
+- Face Analysis
 - Image Processing
 ---

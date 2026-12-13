@@ -68,7 +68,7 @@ tags:
 - Cloud Storage
 - CloudKit
 - Database
-- iCloud
+- I Cloud
 - Mobile
 - Sync
 - Web Services

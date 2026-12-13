@@ -6,30 +6,6 @@ api_specs:
   slug: apache-airflow-experimental-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-experimental-api-openapi.yml
-- filename: apache-airflow-config-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Config API
-  slug: apache-airflow-config-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-config-api-openapi.yml
-- filename: apache-airflow-connection-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Connection API
-  slug: apache-airflow-connection-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-connection-api-openapi.yml
-- filename: apache-airflow-dag-api-openapi.yml
-  format: yaml
-  label: Apache Airflow DAG API
-  slug: apache-airflow-dag-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-dag-api-openapi.yml
-- filename: apache-airflow-dagwarning-api-openapi.yml
-  format: yaml
-  label: Apache Airflow DagWarning API
-  slug: apache-airflow-dagwarning-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-dagwarning-api-openapi.yml
 - filename: apache-airflow-dataset-api-openapi.yml
   format: yaml
   label: Apache Airflow Dataset API
@@ -48,24 +24,6 @@ api_specs:
   slug: apache-airflow-permission-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-permission-api-openapi.yml
-- filename: apache-airflow-plugin-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Plugin API
-  slug: apache-airflow-plugin-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-plugin-api-openapi.yml
-- filename: apache-airflow-pool-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Pool API
-  slug: apache-airflow-pool-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-pool-api-openapi.yml
-- filename: apache-airflow-provider-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Provider API
-  slug: apache-airflow-provider-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-provider-api-openapi.yml
 - filename: apache-airflow-role-api-openapi.yml
   format: yaml
   label: Apache Airflow Role API
@@ -78,18 +36,6 @@ api_specs:
   slug: apache-airflow-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-user-api-openapi.yml
-- filename: apache-airflow-variable-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Variable API
-  slug: apache-airflow-variable-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-variable-api-openapi.yml
-- filename: apache-airflow-xcom-api-openapi.yml
-  format: yaml
-  label: Apache Airflow XCom API
-  slug: apache-airflow-xcom-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-xcom-api-openapi.yml
 - filename: apache-airflow-event-log-api-openapi.yml
   format: yaml
   label: Apache Airflow Event Log API
@@ -198,31 +144,105 @@ api_specs:
   slug: apache-airflow-task-state-store-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-task-state-store-api-openapi.yml
+- filename: apache-airflow-dag-bundle-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Dag Bundle API
+  slug: apache-airflow-dag-bundle-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-dag-bundle-api-openapi.yml
+- filename: apache-airflow-trigger-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Trigger API
+  slug: apache-airflow-trigger-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-trigger-api-openapi.yml
+- filename: apache-airflow-config-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Config API
+  slug: apache-airflow-config-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-config-api-openapi.yml
+- filename: apache-airflow-connection-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Connection API
+  slug: apache-airflow-connection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-connection-api-openapi.yml
+- filename: apache-airflow-dag-api-openapi.yml
+  format: yaml
+  label: Apache Airflow DAG API
+  slug: apache-airflow-dag-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-dag-api-openapi.yml
 - filename: apache-airflow-dag-run-api-openapi.yml
   format: yaml
   label: Apache Airflow DAG Run API
   slug: apache-airflow-dag-run-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-dag-run-api-openapi.yml
+- filename: apache-airflow-dagwarning-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Dag Warning API
+  slug: apache-airflow-dagwarning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-dagwarning-api-openapi.yml
+- filename: apache-airflow-plugin-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Plugin API
+  slug: apache-airflow-plugin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-plugin-api-openapi.yml
+- filename: apache-airflow-pool-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Pool API
+  slug: apache-airflow-pool-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-pool-api-openapi.yml
+- filename: apache-airflow-provider-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Provider API
+  slug: apache-airflow-provider-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-provider-api-openapi.yml
+- filename: apache-airflow-variable-api-openapi.yml
+  format: yaml
+  label: Apache Airflow Variable API
+  slug: apache-airflow-variable-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-variable-api-openapi.yml
+- filename: apache-airflow-xcom-api-openapi.yml
+  format: yaml
+  label: Apache Airflow X Com API
+  slug: apache-airflow-xcom-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-xcom-api-openapi.yml
 description: ''
 domains:
 - caa:
   - 0 issue "globalsign.com"
   - 0 issue "letsencrypt.org"
   - 0 issue "sectigo.com"
-  - 0 iodef "mailto:root@apache.org"
+  - 0 issue "ssl.com"
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "ssl.com"
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: apache.org
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: apache.local
   spf: false
 hosts:
-- cert_expires: Aug 24 23:33:10 2026 GMT
+- cert_expires: Feb 20 20:48:06 2027 GMT
   host: airflow.apache.org
   hsts: true
   hsts_max_age: 31536000
@@ -236,14 +256,14 @@ layout: security
 method: probed
 name: Apache Airflow Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Apache Airflow, probed live across 2 host(s) and 2 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Apache Airflow, probed live across 2 host(s) and 2 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Apache Airflow
 provider_slug: apache-airflow
 slug: apache-airflow-domain-security
 source_filename: apache-airflow-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: airflow.apache.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 24 23:33:10 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: apache.local\n  https: false\ndomains:\n- domain: apache.org\n  dnssec: false\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"sectigo.com\"\n  - 0 iodef \"mailto:root@apache.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: apache.local\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: airflow.apache.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 20:48:06 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: apache.local\n  https: false\ndomains:\n- domain: apache.org\n  dnssec: false\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"ssl.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: apache.local\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/apache-airflow/security/apache-airflow-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

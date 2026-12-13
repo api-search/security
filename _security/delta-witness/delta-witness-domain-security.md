@@ -91,15 +91,15 @@ source_yaml: "generated: '2026-09-11'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/delta-witness/security/delta-witness-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- web-verification
-- proof-of-observation
-- page-state-monitoring
-- content-hashing
-- agent-guardrails
-- preflight-checks
+- Web Verification
+- Proof of Observation
+- Page State Monitoring
+- Content Hashing
+- Agent Guardrails
+- Preflight Checks
 - x402 Payments
 - Pay-per-use
-- base-usdc
+- Base Usdc
 - Autonomous Agents
 - MCP
 - A2A

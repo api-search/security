@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: shell-accounts-api-openapi.yml
-  format: yaml
-  label: Shell Accounts API
-  slug: shell-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/shell/openapi/shell-accounts-api-openapi.yml
 - filename: shell-cards-api-openapi.yml
   format: yaml
   label: Shell Cards API
@@ -60,6 +54,12 @@ api_specs:
   slug: shell-sites-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shell/openapi/shell-sites-api-openapi.yml
+- filename: shell-accounts-api-openapi.yml
+  format: yaml
+  label: Shell Accounts API
+  slug: shell-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shell/openapi/shell-accounts-api-openapi.yml
 - filename: shell-transactions-api-openapi.yml
   format: yaml
   label: Shell Transactions API
@@ -69,31 +69,34 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "globalsign.com"
-  - 0 issue "entrust.net"
-  - 0 issue "symantec.com"
   - 0 issue "letsencrypt.org"
+  - 0 issue "digicert.com"
   - 0 issue "www.digicert.com"
   - 0 issuemail "digicert.com"
+  - 0 issue "amazon.com"
+  - 0 iodef "mailto:ipladmin@shell.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: shell.com
   spf: true
 hosts:
-- cert_expires: Oct 10 23:59:59 2026 GMT
+- cert_expires: Feb  7 23:59:59 2027 GMT
   host: www.shell.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 22 23:59:59 2026 GMT
+- cert_expires: Apr 28 23:59:59 2027 GMT
   host: developer.shell.com
   hsts: true
   hsts_max_age: 31557600
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 24 23:59:59 2026 GMT
+- cert_expires: Mar 18 23:59:59 2027 GMT
   host: api.shell.com
   hsts: null
   https: true
@@ -111,7 +114,7 @@ slug: shell-domain-security
 source_filename: shell-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.shell.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 10 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.shell.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 22 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: api.shell.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 24 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: shell.com\n  dnssec: true\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"entrust.net\"\n  - 0 issue \"symantec.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"www.digicert.com\"\n  - 0 issuemail \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.shell.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.shell.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 28 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: api.shell.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 18 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: shell.com\n  dnssec: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"www.digicert.com\"\n  - 0 issuemail \"digicert.com\"\n  - 0 issue \"amazon.com\"\n  - 0 iodef \"mailto:ipladmin@shell.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/shell/security/shell-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

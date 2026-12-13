@@ -73,7 +73,7 @@ summary_line: 3 schemes
 tags:
 - Crypto Data
 - AI Agents
-- trading agents
+- Trading Agents
 - Wallets
 - On-Chain Data
 - Market Data

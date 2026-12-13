@@ -256,5 +256,5 @@ tags:
 - Swapping
 - Cross-Chain
 - DeFi
-- Non-Custodial
+- Non-custodial
 ---

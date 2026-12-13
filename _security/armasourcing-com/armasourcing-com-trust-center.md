@@ -135,7 +135,7 @@ summary_line: GDPR
 tags:
 - Virtual Assistant
 - Outsourcing
-- FilipinoTalent
+- Filipino Talent
 - AI-enhanced
 - Contact Center
 trust_url: https://armasourcing.com/trust/

@@ -3,12 +3,6 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: isbndb-author-api-openapi.yml
-  format: yaml
-  label: ISBNdb Author API
-  slug: isbndb-author-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/isbndb/openapi/isbndb-author-api-openapi.yml
 - filename: isbndb-books-api-openapi.yml
   format: yaml
   label: ISBNdb Books API
@@ -21,12 +15,6 @@ api_specs:
   slug: isbndb-feed-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/isbndb/openapi/isbndb-feed-api-openapi.yml
-- filename: isbndb-key-api-openapi.yml
-  format: yaml
-  label: ISBNdb Key API
-  slug: isbndb-key-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/isbndb/openapi/isbndb-key-api-openapi.yml
 - filename: isbndb-publisher-api-openapi.yml
   format: yaml
   label: ISBNdb Publisher API
@@ -51,6 +39,30 @@ api_specs:
   slug: isbndb-subject-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/isbndb/openapi/isbndb-subject-api-openapi.yml
+- filename: isbndb-account-api-openapi.yml
+  format: yaml
+  label: ISBNdb Account API
+  slug: isbndb-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/isbndb/openapi/isbndb-account-api-openapi.yml
+- filename: isbndb-author-api-openapi.yml
+  format: yaml
+  label: ISBNdb Author API
+  slug: isbndb-author-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/isbndb/openapi/isbndb-author-api-openapi.yml
+- filename: isbndb-thema-api-openapi.yml
+  format: yaml
+  label: ISBNdb Thema API
+  slug: isbndb-thema-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/isbndb/openapi/isbndb-thema-api-openapi.yml
+- filename: isbndb-key-api-openapi.yml
+  format: yaml
+  label: ISBNdb Key API
+  slug: isbndb-key-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/isbndb/openapi/isbndb-key-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

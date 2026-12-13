@@ -6,6 +6,30 @@ api_specs:
   slug: tourscanner-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tourscanner-ai/openapi/tourscanner-ai-tourscanner-api-openapi.yml
+- filename: tourscanner-ai-agent-api-openapi.yml
+  format: yaml
+  label: TourScanner AI Agent API
+  slug: tourscanner-ai-agent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tourscanner-ai/openapi/tourscanner-ai-agent-api-openapi.yml
+- filename: tourscanner-ai-availability-api-openapi.yml
+  format: yaml
+  label: TourScanner AI Availability API
+  slug: tourscanner-ai-availability-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tourscanner-ai/openapi/tourscanner-ai-availability-api-openapi.yml
+- filename: tourscanner-ai-booking-api-openapi.yml
+  format: yaml
+  label: TourScanner AI Booking API
+  slug: tourscanner-ai-booking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tourscanner-ai/openapi/tourscanner-ai-booking-api-openapi.yml
+- filename: tourscanner-ai-search-api-openapi.yml
+  format: yaml
+  label: TourScanner AI Search API
+  slug: tourscanner-ai-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tourscanner-ai/openapi/tourscanner-ai-search-api-openapi.yml
 description: ''
 domains:
 - caa: []

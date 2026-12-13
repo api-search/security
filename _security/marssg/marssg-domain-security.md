@@ -33,6 +33,6 @@ tags:
 - Company
 - Recruiting
 - Artificial Intelligence
-- TalentSolutions
+- Talent Solutions
 - Staffing
 ---

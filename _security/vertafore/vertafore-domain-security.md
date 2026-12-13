@@ -47,6 +47,6 @@ tags:
 - Property and Casualty
 - AMS360
 - Sagitta
-- ImageRight
+- Image Right
 - Comparative Rating
 ---

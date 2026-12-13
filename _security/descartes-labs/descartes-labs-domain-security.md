@@ -46,7 +46,7 @@ tags:
 - Defense
 - Climate
 - Acquired
-- EarthOne
-- EarthDaily
+- Earth One
+- Earth Daily
 - Discontinued
 ---

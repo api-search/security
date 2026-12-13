@@ -2,16 +2,19 @@
 description: ''
 domains:
 - caa:
-  - 0 issue "sectigo.com"
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog"
+  - 0 issue "sectigo.com"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: eorscope.com
   spf: true
 hosts:
-- cert_expires: Dec 18 15:21:54 2026 GMT
+- cert_expires: Feb 18 07:12:16 2027 GMT
   host: eorscope.com
   hsts: true
   hsts_max_age: 63072000
@@ -30,7 +33,7 @@ slug: eorscope-com-domain-security
 source_filename: eorscope-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: eorscope.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 18 15:21:54 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: eorscope.com\n  dnssec: false\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: eorscope.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 07:12:16 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: eorscope.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/eorscope-com/security/eorscope-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -37,6 +37,6 @@ tags:
 - Korean
 - Business Directory
 - Artificial Intelligence
-- FreeRegistration
+- Free Registration
 - Data Portal
 ---

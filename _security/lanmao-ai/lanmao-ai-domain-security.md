@@ -32,7 +32,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Artificial Intelligence
 - Directory
-- FreeCredits
+- Free Credits
 - Developer Tools
 - Marketplace
 ---

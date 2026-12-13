@@ -166,7 +166,7 @@ summary_line: PCI DSS, MAS Major Payment Institution (MPI)
 tags:
 - Payments
 - Fintech
-- PayNow
+- Pay Now
 - Southeast Asia
 - Small Business
 trust_url: https://www.hitpayapp.com/security

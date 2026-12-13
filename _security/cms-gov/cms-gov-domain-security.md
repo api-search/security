@@ -6,42 +6,12 @@ api_specs:
   slug: cms-gov-articles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-articles-api-openapi.yml
-- filename: cms-gov-auth-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Auth API
-  slug: cms-gov-auth-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-auth-api-openapi.yml
 - filename: cms-gov-benchmarks-api-openapi.yml
   format: yaml
   label: CMS — Centers for Medicare & Medicaid Services Benchmarks API
   slug: cms-gov-benchmarks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-benchmarks-api-openapi.yml
-- filename: cms-gov-bulk-export-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Bulk Export API
-  slug: cms-gov-bulk-export-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-bulk-export-api-openapi.yml
-- filename: cms-gov-catalog-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Catalog API
-  slug: cms-gov-catalog-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-catalog-api-openapi.yml
-- filename: cms-gov-coverage-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Coverage API
-  slug: cms-gov-coverage-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-coverage-api-openapi.yml
-- filename: cms-gov-data-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Data API
-  slug: cms-gov-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-data-api-openapi.yml
 - filename: cms-gov-drugs-api-openapi.yml
   format: yaml
   label: CMS — Centers for Medicare & Medicaid Services Drugs API
@@ -54,24 +24,6 @@ api_specs:
   slug: cms-gov-eligibility-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-eligibility-api-openapi.yml
-- filename: cms-gov-explanationofbenefit-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services ExplanationOfBenefit API
-  slug: cms-gov-explanationofbenefit-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-explanationofbenefit-api-openapi.yml
-- filename: cms-gov-geography-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Geography API
-  slug: cms-gov-geography-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-geography-api-openapi.yml
-- filename: cms-gov-group-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Group API
-  slug: cms-gov-group-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-group-api-openapi.yml
 - filename: cms-gov-issuers-api-openapi.yml
   format: yaml
   label: CMS — Centers for Medicare & Medicaid Services Issuers API
@@ -96,12 +48,6 @@ api_specs:
   slug: cms-gov-medcac-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-medcac-api-openapi.yml
-- filename: cms-gov-metadata-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Metadata API
-  slug: cms-gov-metadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-metadata-api-openapi.yml
 - filename: cms-gov-ncd-api-openapi.yml
   format: yaml
   label: CMS — Centers for Medicare & Medicaid Services NCD API
@@ -114,18 +60,6 @@ api_specs:
   slug: cms-gov-organization-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-organization-api-openapi.yml
-- filename: cms-gov-patient-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Patient API
-  slug: cms-gov-patient-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-patient-api-openapi.yml
-- filename: cms-gov-plans-api-openapi.yml
-  format: yaml
-  label: CMS — Centers for Medicare & Medicaid Services Plans API
-  slug: cms-gov-plans-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-plans-api-openapi.yml
 - filename: cms-gov-practitioner-api-openapi.yml
   format: yaml
   label: CMS — Centers for Medicare & Medicaid Services Practitioner API
@@ -282,22 +216,91 @@ api_specs:
   slug: cms-gov-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-status-api-openapi.yml
+- filename: cms-gov-auth-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Auth API
+  slug: cms-gov-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-auth-api-openapi.yml
+- filename: cms-gov-bulk-export-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Bulk Export API
+  slug: cms-gov-bulk-export-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-bulk-export-api-openapi.yml
+- filename: cms-gov-catalog-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Catalog API
+  slug: cms-gov-catalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-catalog-api-openapi.yml
+- filename: cms-gov-coverage-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Coverage API
+  slug: cms-gov-coverage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-coverage-api-openapi.yml
+- filename: cms-gov-data-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Data API
+  slug: cms-gov-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-data-api-openapi.yml
+- filename: cms-gov-explanationofbenefit-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Explanation Of Benefit API
+  slug: cms-gov-explanationofbenefit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-explanationofbenefit-api-openapi.yml
+- filename: cms-gov-geography-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Geography API
+  slug: cms-gov-geography-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-geography-api-openapi.yml
+- filename: cms-gov-group-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Group API
+  slug: cms-gov-group-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-group-api-openapi.yml
+- filename: cms-gov-metadata-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Metadata API
+  slug: cms-gov-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-metadata-api-openapi.yml
+- filename: cms-gov-patient-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Patient API
+  slug: cms-gov-patient-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-patient-api-openapi.yml
+- filename: cms-gov-plans-api-openapi.yml
+  format: yaml
+  label: CMS — Centers for Medicare & Medicaid Services Plans API
+  slug: cms-gov-plans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cms-gov/openapi/cms-gov-plans-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: cms.gov
   spf: true
 hosts:
-- cert_expires: Dec 14 23:59:59 2026 GMT
+- cert_expires: May 29 23:59:59 2027 GMT
   host: www.cms.gov
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 21 23:59:59 2026 GMT
+- cert_expires: May 29 23:59:59 2027 GMT
   host: developer.cms.gov
   hsts: true
   hsts_max_age: 31536000
@@ -322,7 +325,7 @@ slug: cms-gov-domain-security
 source_filename: cms-gov-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cms.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 14 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.cms.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 21 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: bluebutton.cms.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: cms.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cms.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 29 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.cms.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 29 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: bluebutton.cms.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: cms.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cms-gov/security/cms-gov-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

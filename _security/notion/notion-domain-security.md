@@ -36,37 +36,145 @@ api_specs:
   slug: notion-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/notion/openapi/notion-users-api-openapi.yml
+- filename: notion-agent-skills-api-openapi.yml
+  format: yaml
+  label: Notion Agent Skills API
+  slug: notion-agent-skills-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-agent-skills-api-openapi.yml
+- filename: notion-agents-api-openapi.yml
+  format: yaml
+  label: Notion Agents API
+  slug: notion-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-agents-api-openapi.yml
+- filename: notion-async-tasks-api-openapi.yml
+  format: yaml
+  label: Notion Async tasks API
+  slug: notion-async-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-async-tasks-api-openapi.yml
+- filename: notion-comment-webhooks-api-openapi.yml
+  format: yaml
+  label: Notion Comment webhooks API
+  slug: notion-comment-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-comment-webhooks-api-openapi.yml
+- filename: notion-custom-block-definitions-api-openapi.yml
+  format: yaml
+  label: Notion Custom block definitions API
+  slug: notion-custom-block-definitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-custom-block-definitions-api-openapi.yml
+- filename: notion-custom-emojis-api-openapi.yml
+  format: yaml
+  label: Notion Custom emojis API
+  slug: notion-custom-emojis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-custom-emojis-api-openapi.yml
+- filename: notion-data-source-webhooks-api-openapi.yml
+  format: yaml
+  label: Notion Data source webhooks API
+  slug: notion-data-source-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-data-source-webhooks-api-openapi.yml
+- filename: notion-data-sources-api-openapi.yml
+  format: yaml
+  label: Notion Data sources API
+  slug: notion-data-sources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-data-sources-api-openapi.yml
+- filename: notion-database-webhooks-api-openapi.yml
+  format: yaml
+  label: Notion Database webhooks API
+  slug: notion-database-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-database-webhooks-api-openapi.yml
+- filename: notion-file-upload-webhooks-api-openapi.yml
+  format: yaml
+  label: Notion File upload webhooks API
+  slug: notion-file-upload-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-file-upload-webhooks-api-openapi.yml
+- filename: notion-file-uploads-api-openapi.yml
+  format: yaml
+  label: Notion File uploads API
+  slug: notion-file-uploads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-file-uploads-api-openapi.yml
+- filename: notion-meeting-notes-api-openapi.yml
+  format: yaml
+  label: Notion Meeting notes API
+  slug: notion-meeting-notes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-meeting-notes-api-openapi.yml
+- filename: notion-oauth-api-openapi.yml
+  format: yaml
+  label: Notion OAuth API
+  slug: notion-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-oauth-api-openapi.yml
+- filename: notion-page-webhooks-api-openapi.yml
+  format: yaml
+  label: Notion Page webhooks API
+  slug: notion-page-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-page-webhooks-api-openapi.yml
+- filename: notion-sessions-api-openapi.yml
+  format: yaml
+  label: Notion Sessions API
+  slug: notion-sessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-sessions-api-openapi.yml
+- filename: notion-view-webhooks-api-openapi.yml
+  format: yaml
+  label: Notion View webhooks API
+  slug: notion-view-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-view-webhooks-api-openapi.yml
+- filename: notion-views-api-openapi.yml
+  format: yaml
+  label: Notion Views API
+  slug: notion-views-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notion/openapi/notion-views-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: quarantine
-  dnssec: false
-  domain: notion.so
-  spf: true
-- caa: []
-  dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: notion.com
   spf: true
+- caa: []
+  dmarc: true
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
+  dnssec: false
+  domain: notion.so
+  spf: true
 hosts:
-- cert_expires: Sep 13 23:41:14 2026 GMT
+- cert_expires: Feb  7 05:39:45 2027 GMT
+  host: www.notion.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Mar 10 01:00:17 2027 GMT
   host: www.notion.so
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 24 09:55:45 2026 GMT
+- cert_expires: Feb 27 04:00:58 2027 GMT
   host: developers.notion.com
   hsts: true
   hsts_max_age: 63072000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Aug 14 02:58:03 2026 GMT
-  host: api.notion.com
-  hsts: true
-  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -75,14 +183,14 @@ layout: security
 method: probed
 name: Notion Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Notion, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Notion, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Notion
 provider_slug: notion
 slug: notion-domain-security
 source_filename: notion-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.notion.so\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 13 23:41:14 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.notion.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 24 09:55:45 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.notion.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 14 02:58:03 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: notion.so\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: notion.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.notion.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 05:39:45 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.notion.so\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 01:00:17 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.notion.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 04:00:58 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: notion.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: notion.so\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/notion/security/notion-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

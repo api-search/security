@@ -75,7 +75,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Insurance
 - Cyber Insurance
-- InsurSec
+- Insur Sec
 - Insurtech
 - Tech E&O
 - Professional Liability

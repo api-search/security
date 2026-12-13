@@ -164,6 +164,36 @@ api_specs:
   slug: azure-ai-search-private-endpoint-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-ai-search/openapi/azure-ai-search-private-endpoint-connections-api-openapi.yml
+- filename: azure-ai-search-azure-ai-search-api-api-openapi.yml
+  format: yaml
+  label: Azure AI Search Azure AI Search API
+  slug: azure-ai-search-azure-ai-search-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-search/openapi/azure-ai-search-azure-ai-search-api-api-openapi.yml
+- filename: azure-ai-search-subscriptions-api-openapi.yml
+  format: yaml
+  label: Azure AI Search Subscriptions API
+  slug: azure-ai-search-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-search/openapi/azure-ai-search-subscriptions-api-openapi.yml
+- filename: azure-ai-search-swagger-api-openapi.yml
+  format: yaml
+  label: Azure AI Search Swagger API
+  slug: azure-ai-search-swagger-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-search/openapi/azure-ai-search-swagger-api-openapi.yml
+- filename: azure-ai-search-todoitems-api-openapi.yml
+  format: yaml
+  label: Azure AI Search Todoitems API
+  slug: azure-ai-search-todoitems-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-search/openapi/azure-ai-search-todoitems-api-openapi.yml
+- filename: azure-ai-search-weatherforecast-api-openapi.yml
+  format: yaml
+  label: Azure AI Search Weatherforecast API
+  slug: azure-ai-search-weatherforecast-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-ai-search/openapi/azure-ai-search-weatherforecast-api-openapi.yml
 auth_types: []
 description: Authentication methods for Azure AI Search as documented.
 kind: authentication

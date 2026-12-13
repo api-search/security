@@ -105,15 +105,15 @@ source_yaml_url: https://artifacts.apis.io/butterflymx/security/butterflymx-trus
 summary_line: trust center published
 tags:
 - Access Control
-- physical-access
-- smart-intercom
+- Physical Access
+- Smart Intercom
 - PropTech
 - Property Management
 - Multifamily
 - Building Automation
 - Visitor Management
 - IoT
-- smart-locks
+- Smart Locks
 - OAuth
 - Webhook
 - Authentication

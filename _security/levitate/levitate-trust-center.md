@@ -39,7 +39,7 @@ source_yaml: "generated: '2026-08-25'\nmethod: searched\nsource: https://trust.l
 source_yaml_url: https://artifacts.apis.io/levitate/security/levitate-trust-center.yml
 summary_line: SOC 2 Type I, SOC 2 Type II
 tags:
-- relationship-marketing
+- Relationship Marketing
 - CRM
 - Email Marketing
 - Contacts

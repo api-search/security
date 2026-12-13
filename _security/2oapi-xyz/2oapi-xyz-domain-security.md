@@ -40,7 +40,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Artificial Intelligence
 - Verification
-- Human-in-the-Loop
+- Human-in-the-loop
 - Trust
 - Agents
 ---

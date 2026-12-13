@@ -27,6 +27,12 @@ api_specs:
   slug: crustapi-linked-in-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crustapi/openapi/crustapi-linked-in-api-openapi.yml
+- filename: crustapi-google-api-openapi.yml
+  format: yaml
+  label: CrustAPI Google API
+  slug: crustapi-google-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crustapi/openapi/crustapi-google-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

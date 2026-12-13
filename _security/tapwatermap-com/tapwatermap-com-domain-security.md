@@ -35,6 +35,5 @@ tags:
 - Water
 - Data
 - EPA
-- PublicHealth
-- API
+- Public Health
 ---

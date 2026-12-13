@@ -119,25 +119,28 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: fu.do
   spf: true
 hosts:
-- cert_expires: Dec 27 23:59:59 2026 GMT
-  host: fu.do
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Dec 27 23:59:59 2026 GMT
+- cert_expires: Feb 18 10:12:06 2027 GMT
   host: dev.fu.do
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Dec 27 23:59:59 2026 GMT
-  host: api.fu.do
   hsts: null
   https: true
   tls_version: TLSv1.3
+- cert_expires: Jan 24 23:59:59 2027 GMT
+  host: fu.do
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: May 30 00:17:44 2027 GMT
+  host: api.fu.do
+  hsts: null
+  https: true
+  tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -151,7 +154,7 @@ slug: fudo-domain-security
 source_filename: fudo-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: fu.do\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 27 23:59:59 2026 GMT\n  hsts: false\n- host: dev.fu.do\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 27 23:59:59 2026 GMT\n  hsts: false\n- host: api.fu.do\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 27 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: fu.do\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dev.fu.do\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 10:12:06 2027 GMT\n  hsts: null\n- host: fu.do\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 23:59:59 2027 GMT\n  hsts: null\n- host: api.fu.do\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 30 00:17:44 2027 GMT\n  hsts: null\ndomains:\n- domain: fu.do\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/fudo/security/fudo-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

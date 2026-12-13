@@ -40,5 +40,5 @@ tags:
 - YouTube
 - Sponsorship
 - Marketing
-- TalentAgents
+- Talent Agents
 ---

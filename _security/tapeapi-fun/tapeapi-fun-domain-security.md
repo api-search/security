@@ -42,7 +42,7 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Decentralized
 - Identity
-- AI
+- Artificial Intelligence
 - Blockchain
 - OpenAPI
 ---

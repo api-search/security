@@ -89,14 +89,14 @@ source_yaml_url: https://artifacts.apis.io/nowsta/security/nowsta-domain-securit
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Workforce Management
-- staff-scheduling
-- shift-scheduling
+- Staff Scheduling
+- Shift Scheduling
 - Time and Attendance
 - Hourly Workforce
-- GigWork
-- event-staffing
+- Gig Work
+- Event Staffing
 - Hospitality
-- staffing-agency
+- Staffing Agency
 - Vendor Management
 - Payroll
 - Human Resources

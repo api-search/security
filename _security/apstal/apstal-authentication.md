@@ -87,7 +87,7 @@ tags:
 - MCP
 - Agent-Native
 - Cookieless
-- Llms.txt
+- llms.txt
 - BigQuery
 - GDPR
 - A2A

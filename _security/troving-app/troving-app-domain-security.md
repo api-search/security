@@ -36,5 +36,5 @@ tags:
 - Productivity
 - ADHD
 - Task Management
-- AI Assistants
+- AI Assistant
 ---

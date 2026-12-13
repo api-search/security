@@ -68,8 +68,8 @@ source_yaml_url: https://artifacts.apis.io/pagegoat-com/authentication/pagegoat-
 summary_line: http · 1 scheme
 tags:
 - File Sharing
-- LinkGeneration
-- ContentHosting
+- Link Generation
+- Content Hosting
 - Developer Tools
 - Software-as-a-Service
 ---

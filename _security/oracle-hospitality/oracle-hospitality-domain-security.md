@@ -42,18 +42,6 @@ api_specs:
   slug: oracle-hospitality-ari-publication-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-ari-publication-api-openapi.yml
-- filename: oracle-hospitality-authentication-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Authentication API
-  slug: oracle-hospitality-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-authentication-api-openapi.yml
-- filename: oracle-hospitality-availability-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Availability API
-  slug: oracle-hospitality-availability-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-availability-api-openapi.yml
 - filename: oracle-hospitality-availabilityasync-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Availability Async API
@@ -108,12 +96,6 @@ api_specs:
   slug: oracle-hospitality-blockstats-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-blockstats-api-openapi.yml
-- filename: oracle-hospitality-cashiering-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Cashiering API
-  slug: oracle-hospitality-cashiering-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-cashiering-api-openapi.yml
 - filename: oracle-hospitality-cashieringasync-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Cashiering Async API
@@ -126,12 +108,6 @@ api_specs:
   slug: oracle-hospitality-cashieringconfig-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-cashieringconfig-api-openapi.yml
-- filename: oracle-hospitality-chainconfig-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Chain Config API
-  slug: oracle-hospitality-chainconfig-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-chainconfig-api-openapi.yml
 - filename: oracle-hospitality-channel-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Channel API
@@ -222,18 +198,6 @@ api_specs:
   slug: oracle-hospitality-frontofficeexternal-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-frontofficeexternal-api-openapi.yml
-- filename: oracle-hospitality-hotelconfig-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Hotel Config API
-  slug: oracle-hospitality-hotelconfig-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-hotelconfig-api-openapi.yml
-- filename: oracle-hospitality-hotels-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Hotels API
-  slug: oracle-hospitality-hotels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-hotels-api-openapi.yml
 - filename: oracle-hospitality-housekeeping-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Housekeeping API
@@ -246,12 +210,6 @@ api_specs:
   slug: oracle-hospitality-integrationprocessor-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-integrationprocessor-api-openapi.yml
-- filename: oracle-hospitality-inventory-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Inventory API
-  slug: oracle-hospitality-inventory-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-inventory-api-openapi.yml
 - filename: oracle-hospitality-inventoryasync-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Inventory Async API
@@ -318,36 +276,18 @@ api_specs:
   slug: oracle-hospitality-packagecategory-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-packagecategory-api-openapi.yml
-- filename: oracle-hospitality-profile-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Profile API
-  slug: oracle-hospitality-profile-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profile-api-openapi.yml
 - filename: oracle-hospitality-profileconfiguration-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Profile Configuration API
   slug: oracle-hospitality-profileconfiguration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profileconfiguration-api-openapi.yml
-- filename: oracle-hospitality-profileexternal-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Profile External API
-  slug: oracle-hospitality-profileexternal-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profileexternal-api-openapi.yml
 - filename: oracle-hospitality-profilelov-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Profile LOV API
   slug: oracle-hospitality-profilelov-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profilelov-api-openapi.yml
-- filename: oracle-hospitality-profilemembership-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Profile Membership API
-  slug: oracle-hospitality-profilemembership-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profilemembership-api-openapi.yml
 - filename: oracle-hospitality-profilestatistics-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Profile Statistics API
@@ -444,6 +384,30 @@ api_specs:
   slug: oracle-hospitality-upsell-offers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-upsell-offers-api-openapi.yml
+- filename: oracle-hospitality-authentication-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Authentication API
+  slug: oracle-hospitality-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-authentication-api-openapi.yml
+- filename: oracle-hospitality-availability-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Availability API
+  slug: oracle-hospitality-availability-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-availability-api-openapi.yml
+- filename: oracle-hospitality-cashiering-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Cashiering API
+  slug: oracle-hospitality-cashiering-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-cashiering-api-openapi.yml
+- filename: oracle-hospitality-chainconfig-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Chain Config API
+  slug: oracle-hospitality-chainconfig-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-chainconfig-api-openapi.yml
 - filename: oracle-hospitality-credit-card-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Credit card API
@@ -462,6 +426,42 @@ api_specs:
   slug: oracle-hospitality-event-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-event-management-api-openapi.yml
+- filename: oracle-hospitality-hotelconfig-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Hotel Config API
+  slug: oracle-hospitality-hotelconfig-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-hotelconfig-api-openapi.yml
+- filename: oracle-hospitality-hotels-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Hotels API
+  slug: oracle-hospitality-hotels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-hotels-api-openapi.yml
+- filename: oracle-hospitality-inventory-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Inventory API
+  slug: oracle-hospitality-inventory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-inventory-api-openapi.yml
+- filename: oracle-hospitality-profile-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Profile API
+  slug: oracle-hospitality-profile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profile-api-openapi.yml
+- filename: oracle-hospitality-profileexternal-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Profile External API
+  slug: oracle-hospitality-profileexternal-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profileexternal-api-openapi.yml
+- filename: oracle-hospitality-profilemembership-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Profile Membership API
+  slug: oracle-hospitality-profilemembership-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profilemembership-api-openapi.yml
 - filename: oracle-hospitality-rate-plan-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Rate Plan API
@@ -476,11 +476,17 @@ domains:
   - 0 issue "pki.goog"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: oracle.com
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: api.com
   spf: false
@@ -506,7 +512,7 @@ slug: oracle-hospitality-domain-security
 source_filename: oracle-hospitality-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-28'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.oracle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: oracle.api.com\n  https: false\ndomains:\n- domain: oracle.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: api.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.oracle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: oracle.api.com\n  https: false\ndomains:\n- domain: oracle.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n- domain: api.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/oracle-hospitality/security/oracle-hospitality-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -1,4 +1,35 @@
 ---
+api_specs:
+- filename: tenjin-sh-docs-lookup-api-openapi.yml
+  format: yaml
+  label: Tenjin Docs Lookup API
+  slug: tenjin-sh-docs-lookup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tenjin-sh/openapi/tenjin-sh-docs-lookup-api-openapi.yml
+- filename: tenjin-sh-feedback-api-openapi.yml
+  format: yaml
+  label: Tenjin Feedback API
+  slug: tenjin-sh-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tenjin-sh/openapi/tenjin-sh-feedback-api-openapi.yml
+- filename: tenjin-sh-health-api-openapi.yml
+  format: yaml
+  label: Tenjin Health API
+  slug: tenjin-sh-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tenjin-sh/openapi/tenjin-sh-health-api-openapi.yml
+- filename: tenjin-sh-phone-lookup-api-openapi.yml
+  format: yaml
+  label: Tenjin Phone Lookup API
+  slug: tenjin-sh-phone-lookup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tenjin-sh/openapi/tenjin-sh-phone-lookup-api-openapi.yml
+- filename: tenjin-sh-x402-router-api-openapi.yml
+  format: yaml
+  label: Tenjin X402 Router API
+  slug: tenjin-sh-x402-router-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tenjin-sh/openapi/tenjin-sh-x402-router-api-openapi.yml
 description: ''
 domains:
 - caa:
@@ -36,9 +67,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/tenjin-sh/security/tenjin-sh-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:
-- AI
-- Tooling
+- Artificial Intelligence
+- Tool Router
+- Pay-per-use
 - Automation
-- Agent
-- Platform
+- Coding Agents
 ---

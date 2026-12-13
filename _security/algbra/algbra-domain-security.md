@@ -83,29 +83,35 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: algbra.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: algbralabs.com
   spf: true
 hosts:
-- cert_expires: Sep  4 03:01:59 2026 GMT
+- cert_expires: Feb 28 09:34:28 2027 GMT
   host: www.algbra.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 25 09:25:25 2026 GMT
+- cert_expires: Jan 22 01:17:03 2027 GMT
   host: developer.algbralabs.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Feb 20 23:59:59 2027 GMT
+- cert_expires: May 16 23:59:59 2027 GMT
   host: secure.tell.systems
   hsts: null
   https: true
@@ -123,7 +129,7 @@ slug: algbra-domain-security
 source_filename: algbra-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.algbra.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  4 03:01:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.algbralabs.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 09:25:25 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: secure.tell.systems\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: algbra.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: algbralabs.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.algbra.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 09:34:28 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.algbralabs.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 01:17:03 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: secure.tell.systems\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 16 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: algbra.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: algbralabs.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/algbra/security/algbra-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

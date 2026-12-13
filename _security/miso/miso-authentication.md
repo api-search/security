@@ -58,18 +58,6 @@ api_specs:
   slug: miso-csatsupplydemand-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/miso/openapi/miso-csatsupplydemand-api-openapi.yml
-- filename: miso-day-ahead-api-openapi.yml
-  format: yaml
-  label: MISO Day Ahead API
-  slug: miso-day-ahead-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/miso/openapi/miso-day-ahead-api-openapi.yml
-- filename: miso-forecast-api-openapi.yml
-  format: yaml
-  label: MISO Forecast API
-  slug: miso-forecast-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/miso/openapi/miso-forecast-api-openapi.yml
 - filename: miso-fuelmix-api-openapi.yml
   format: yaml
   label: MISO Fuel Mix API
@@ -184,6 +172,18 @@ api_specs:
   slug: miso-windsolar-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/miso/openapi/miso-windsolar-api-openapi.yml
+- filename: miso-day-ahead-api-openapi.yml
+  format: yaml
+  label: MISO Day Ahead API
+  slug: miso-day-ahead-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/miso/openapi/miso-day-ahead-api-openapi.yml
+- filename: miso-forecast-api-openapi.yml
+  format: yaml
+  label: MISO Forecast API
+  slug: miso-forecast-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/miso/openapi/miso-forecast-api-openapi.yml
 - filename: miso-realtime-api-openapi.yml
   format: yaml
   label: MISO Realtime API

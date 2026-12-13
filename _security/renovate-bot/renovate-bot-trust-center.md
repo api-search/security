@@ -17,7 +17,7 @@ source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: ht
 source_yaml_url: https://artifacts.apis.io/renovate-bot/security/renovate-bot-trust-center.yml
 summary_line: trust center published
 tags:
-- DependencyUpdates
+- Dependency Updates
 - Developer Tools
 - Bots
 - Automation

@@ -180,12 +180,6 @@ api_specs:
   slug: nuclei-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nuclei/openapi/nuclei-user-api-openapi.yml
-- filename: nuclei-users-api-openapi.yml
-  format: yaml
-  label: Nuclei Users API
-  slug: nuclei-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/nuclei/openapi/nuclei-users-api-openapi.yml
 - filename: nuclei-vuln-api-openapi.yml
   format: yaml
   label: Nuclei Vuln API
@@ -210,6 +204,18 @@ api_specs:
   slug: nuclei-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/nuclei/openapi/nuclei-oauth-api-openapi.yml
+- filename: nuclei-signin-api-openapi.yml
+  format: yaml
+  label: Nuclei Signin API
+  slug: nuclei-signin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nuclei/openapi/nuclei-signin-api-openapi.yml
+- filename: nuclei-users-api-openapi.yml
+  format: yaml
+  label: Nuclei Users API
+  slug: nuclei-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nuclei/openapi/nuclei-users-api-openapi.yml
 certification_count: 1
 certifications:
 - SOC 2

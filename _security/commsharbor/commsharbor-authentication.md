@@ -14,12 +14,6 @@ api_specs:
   slug: commsharbor-auth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-auth-api-openapi.yml
-- filename: commsharbor-aws-api-openapi.yml
-  format: yaml
-  label: CommsHarbor Aws API
-  slug: commsharbor-aws-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-aws-api-openapi.yml
 - filename: commsharbor-billing-api-openapi.yml
   format: yaml
   label: CommsHarbor Billing API
@@ -50,12 +44,6 @@ api_specs:
   slug: commsharbor-health-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-health-api-openapi.yml
-- filename: commsharbor-invitations-api-openapi.yml
-  format: yaml
-  label: CommsHarbor Invitations API
-  slug: commsharbor-invitations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-invitations-api-openapi.yml
 - filename: commsharbor-mcp-api-openapi.yml
   format: yaml
   label: CommsHarbor MCP API
@@ -68,12 +56,6 @@ api_specs:
   slug: commsharbor-me-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-me-api-openapi.yml
-- filename: commsharbor-messages-api-openapi.yml
-  format: yaml
-  label: CommsHarbor Messages API
-  slug: commsharbor-messages-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-messages-api-openapi.yml
 - filename: commsharbor-metrics-api-openapi.yml
   format: yaml
   label: CommsHarbor Metrics API
@@ -98,12 +80,6 @@ api_specs:
   slug: commsharbor-platform-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-platform-api-openapi.yml
-- filename: commsharbor-preferences-api-openapi.yml
-  format: yaml
-  label: CommsHarbor Preferences API
-  slug: commsharbor-preferences-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-preferences-api-openapi.yml
 - filename: commsharbor-well-known-api-openapi.yml
   format: yaml
   label: CommsHarbor .well Known API
@@ -194,6 +170,48 @@ api_specs:
   slug: commsharbor-vitrine-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-vitrine-api-openapi.yml
+- filename: commsharbor-email-raio-x-api-openapi.yml
+  format: yaml
+  label: CommsHarbor Email Raio X API
+  slug: commsharbor-email-raio-x-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-email-raio-x-api-openapi.yml
+- filename: commsharbor-visit-api-openapi.yml
+  format: yaml
+  label: CommsHarbor Visit API
+  slug: commsharbor-visit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-visit-api-openapi.yml
+- filename: commsharbor-x402-api-openapi.yml
+  format: yaml
+  label: CommsHarbor X402 API
+  slug: commsharbor-x402-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-x402-api-openapi.yml
+- filename: commsharbor-aws-api-openapi.yml
+  format: yaml
+  label: CommsHarbor Aws API
+  slug: commsharbor-aws-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-aws-api-openapi.yml
+- filename: commsharbor-invitations-api-openapi.yml
+  format: yaml
+  label: CommsHarbor Invitations API
+  slug: commsharbor-invitations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-invitations-api-openapi.yml
+- filename: commsharbor-messages-api-openapi.yml
+  format: yaml
+  label: CommsHarbor Messages API
+  slug: commsharbor-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-messages-api-openapi.yml
+- filename: commsharbor-preferences-api-openapi.yml
+  format: yaml
+  label: CommsHarbor Preferences API
+  slug: commsharbor-preferences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-preferences-api-openapi.yml
 auth_types:
 - http
 description: ''

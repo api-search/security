@@ -31,7 +31,7 @@ summary_line: TLSv1.3
 tags:
 - Agriculture
 - Supply Chain
-- CommodityManagement
+- Commodity Management
 - Software-as-a-Service
 - Platform
 ---

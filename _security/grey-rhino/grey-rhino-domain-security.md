@@ -31,7 +31,7 @@ summary_line: TLSv1.3
 tags:
 - Company
 - Risk Management
-- InsuranceAnalytics
+- Insurance Analytics
 - Artificial Intelligence
 - Enterprise
 ---

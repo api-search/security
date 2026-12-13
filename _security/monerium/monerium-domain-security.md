@@ -41,5 +41,5 @@ tags:
 - Payments
 - Blockchain
 - Digital Currency
-- RegulatedMoney
+- Regulated Money
 ---

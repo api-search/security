@@ -37,6 +37,6 @@ tags:
 - Artificial Intelligence
 - Platform
 - Managed Service
-- OpenClaw
+- Open Claw
 - Assistant
 ---

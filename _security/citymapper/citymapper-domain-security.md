@@ -42,7 +42,7 @@ tags:
 - Mobility As A Service
 - Mapping
 - Consumer App
-- TransitTech
+- Transit Tech
 - Via Transportation
 - Mobility
 ---

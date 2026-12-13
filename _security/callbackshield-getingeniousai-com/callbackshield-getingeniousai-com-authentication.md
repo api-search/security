@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: callbackshield-getingeniousai-com-openapi.yml
+  format: yaml
+  label: CallbackShield API
+  slug: callbackshield-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/callbackshield-getingeniousai-com/openapi/callbackshield-getingeniousai-com-openapi.yml
 auth_types:
 - apiKey
 - http
@@ -41,4 +48,6 @@ tags:
 - Finance
 - Fraud Prevention
 - Payments
+- Security
+- Business Email Compromise
 ---

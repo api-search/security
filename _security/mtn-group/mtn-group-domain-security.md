@@ -84,12 +84,6 @@ api_specs:
   slug: mtn-group-banktech-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-banktech-api-openapi.yml
-- filename: mtn-group-callback-api-openapi.yml
-  format: yaml
-  label: MTN Group Callback API
-  slug: mtn-group-callback-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-callback-api-openapi.yml
 - filename: mtn-group-callmeback-api-openapi.yml
   format: yaml
   label: MTN Group Callmeback API
@@ -174,12 +168,6 @@ api_specs:
   slug: mtn-group-create-customer-preapproval-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-create-customer-preapproval-api-openapi.yml
-- filename: mtn-group-customer-api-openapi.yml
-  format: yaml
-  label: MTN Group Customer API
-  slug: mtn-group-customer-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customer-api-openapi.yml
 - filename: mtn-group-customer-attribute-api-openapi.yml
   format: yaml
   label: MTN Group Customer Attribute API
@@ -216,12 +204,6 @@ api_specs:
   slug: mtn-group-customerbillondemand-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customerbillondemand-api-openapi.yml
-- filename: mtn-group-customers-api-openapi.yml
-  format: yaml
-  label: MTN Group Customers API
-  slug: mtn-group-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customers-api-openapi.yml
 - filename: mtn-group-customertransferservice-api-openapi.yml
   format: yaml
   label: MTN Group Customer Transfer Service API
@@ -270,12 +252,6 @@ api_specs:
   slug: mtn-group-event-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-event-api-openapi.yml
-- filename: mtn-group-events-subscription-api-openapi.yml
-  format: yaml
-  label: MTN Group events subscription API
-  slug: mtn-group-events-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-events-subscription-api-openapi.yml
 - filename: mtn-group-geneysis-eec-tokens-api-openapi.yml
   format: yaml
   label: MTN Group GENEYSIS EEC TOKENS API
@@ -372,12 +348,6 @@ api_specs:
   slug: mtn-group-netflix-integration-controller-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-netflix-integration-controller-api-openapi.yml
-- filename: mtn-group-notification-listeners-client-side-api-openapi.yml
-  format: yaml
-  label: MTN Group notification listeners (client side) API
-  slug: mtn-group-notification-listeners-client-side-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-notification-listeners-client-side-api-openapi.yml
 - filename: mtn-group-notifications-api-openapi.yml
   format: yaml
   label: MTN Group Notifications API
@@ -552,12 +522,6 @@ api_specs:
   slug: mtn-group-refund-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-refund-api-openapi.yml
-- filename: mtn-group-registration-api-openapi.yml
-  format: yaml
-  label: MTN Group Registration API
-  slug: mtn-group-registration-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-registration-api-openapi.yml
 - filename: mtn-group-reporting-api-openapi.yml
   format: yaml
   label: MTN Group Reporting API
@@ -648,12 +612,6 @@ api_specs:
   slug: mtn-group-simmanagementservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-simmanagementservice-api-openapi.yml
-- filename: mtn-group-status-api-openapi.yml
-  format: yaml
-  label: MTN Group Status API
-  slug: mtn-group-status-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-status-api-openapi.yml
 - filename: mtn-group-submit-withdrawal-request-api-openapi.yml
   format: yaml
   label: MTN Group Submit Withdrawal Request API
@@ -798,18 +756,42 @@ api_specs:
   slug: mtn-group-verify-a-partner-s-financial-resources-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-verify-a-partner-s-financial-resources-api-openapi.yml
+- filename: mtn-group-callback-api-openapi.yml
+  format: yaml
+  label: MTN Group Callback API
+  slug: mtn-group-callback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-callback-api-openapi.yml
 - filename: mtn-group-channel-service-api-openapi.yml
   format: yaml
   label: MTN Group Channel Service API
   slug: mtn-group-channel-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-channel-service-api-openapi.yml
+- filename: mtn-group-customer-api-openapi.yml
+  format: yaml
+  label: MTN Group Customer API
+  slug: mtn-group-customer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customer-api-openapi.yml
 - filename: mtn-group-customer-bill-api-openapi.yml
   format: yaml
   label: MTN Group Customer Bill API
   slug: mtn-group-customer-bill-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customer-bill-api-openapi.yml
+- filename: mtn-group-customers-api-openapi.yml
+  format: yaml
+  label: MTN Group Customers API
+  slug: mtn-group-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-customers-api-openapi.yml
+- filename: mtn-group-events-subscription-api-openapi.yml
+  format: yaml
+  label: MTN Group events subscription API
+  slug: mtn-group-events-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-events-subscription-api-openapi.yml
 - filename: mtn-group-financial-account-api-openapi.yml
   format: yaml
   label: MTN Group Financial Account API
@@ -828,12 +810,24 @@ api_specs:
   slug: mtn-group-get-info-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-get-info-api-openapi.yml
+- filename: mtn-group-notification-listeners-client-side-api-openapi.yml
+  format: yaml
+  label: MTN Group notification listeners (client side) API
+  slug: mtn-group-notification-listeners-client-side-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-notification-listeners-client-side-api-openapi.yml
 - filename: mtn-group-order-fulfillment-api-openapi.yml
   format: yaml
   label: MTN Group Order Fulfillment API
   slug: mtn-group-order-fulfillment-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-order-fulfillment-api-openapi.yml
+- filename: mtn-group-registration-api-openapi.yml
+  format: yaml
+  label: MTN Group Registration API
+  slug: mtn-group-registration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-registration-api-openapi.yml
 - filename: mtn-group-service-order-api-openapi.yml
   format: yaml
   label: MTN Group Service Order API
@@ -846,37 +840,46 @@ api_specs:
   slug: mtn-group-shopping-cart-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-shopping-cart-api-openapi.yml
+- filename: mtn-group-status-api-openapi.yml
+  format: yaml
+  label: MTN Group Status API
+  slug: mtn-group-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mtn-group/openapi/mtn-group-status-api-openapi.yml
 description: ''
 domains:
 - caa:
-  - 0 issue "sectigo.com"
   - 0 issue "amazon.com"
   - 0 issue "digicert.com"
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog"
+  - 0 issue "sectigo.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: mtn.com
   spf: true
 hosts:
-- cert_expires: Oct 22 19:06:20 2026 GMT
+- cert_expires: Feb 23 17:09:37 2027 GMT
   host: www.mtn.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 16 06:02:41 2026 GMT
-  host: developers.mtn.com
+- cert_expires: Feb 26 23:59:59 2027 GMT
+  host: momodeveloper.mtn.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Feb 14 23:59:59 2027 GMT
-  host: api.mtn.com
+- cert_expires: Apr 15 23:59:59 2027 GMT
+  host: sandbox.momodeveloper.mtn.com
   hsts: null
   https: true
-  tls_version: TLSv1.2
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -890,7 +893,7 @@ slug: mtn-group-domain-security
 source_filename: mtn-group-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.mtn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 22 19:06:20 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.mtn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 06:02:41 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.mtn.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 14 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: mtn.com\n  dnssec: false\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.mtn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 17:09:37 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: momodeveloper.mtn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: sandbox.momodeveloper.mtn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 15 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: mtn.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/mtn-group/security/mtn-group-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

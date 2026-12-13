@@ -1,21 +1,240 @@
 ---
 api_specs:
-- filename: rest
+- filename: sap-btp-agents-api-openapi.yml
   format: yaml
-  label: SAP BTP Core Services API
-  slug: sap-btp-core-services-api
+  label: SAP Business Technology Platform Agents API
+  slug: sap-btp-agents-api
   spec_type: OpenAPI
-  url: https://api.sap.com/package/SAPCloudPlatformCoreServices/rest
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-agents-api-openapi.yml
+- filename: sap-btp-application-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Application API
+  slug: sap-btp-application-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-application-api-openapi.yml
+- filename: sap-btp-artifact-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Artifact API
+  slug: sap-btp-artifact-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-artifact-api-openapi.yml
+- filename: sap-btp-configuration-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Configuration API
+  slug: sap-btp-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-configuration-api-openapi.yml
+- filename: sap-btp-deployment-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Deployment API
+  slug: sap-btp-deployment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-deployment-api-openapi.yml
+- filename: sap-btp-docker-registry-secret-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Docker Registry Secret API
+  slug: sap-btp-docker-registry-secret-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-docker-registry-secret-api-openapi.yml
+- filename: sap-btp-executable-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Executable API
+  slug: sap-btp-executable-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-executable-api-openapi.yml
+- filename: sap-btp-execution-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Execution API
+  slug: sap-btp-execution-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-execution-api-openapi.yml
+- filename: sap-btp-execution-schedule-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Execution Schedule API
+  slug: sap-btp-execution-schedule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-execution-schedule-api-openapi.yml
+- filename: sap-btp-file-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform File API
+  slug: sap-btp-file-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-file-api-openapi.yml
+- filename: sap-btp-kpi-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform KPI API
+  slug: sap-btp-kpi-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-kpi-api-openapi.yml
+- filename: sap-btp-meta-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Meta API
+  slug: sap-btp-meta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-meta-api-openapi.yml
+- filename: sap-btp-metadata-configurations-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Metadata Configurations API
+  slug: sap-btp-metadata-configurations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-metadata-configurations-api-openapi.yml
+- filename: sap-btp-metrics-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Metrics API
+  slug: sap-btp-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-metrics-api-openapi.yml
+- filename: sap-btp-object-store-secret-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Object Store Secret API
+  slug: sap-btp-object-store-secret-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-object-store-secret-api-openapi.yml
+- filename: sap-btp-operations-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Operations API
+  slug: sap-btp-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-operations-api-openapi.yml
+- filename: sap-btp-orchestrated-completion-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Orchestrated Completion API
+  slug: sap-btp-orchestrated-completion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-orchestrated-completion-api-openapi.yml
+- filename: sap-btp-orchestrated-embeddings-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Orchestrated Embeddings API
+  slug: sap-btp-orchestrated-embeddings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-orchestrated-embeddings-api-openapi.yml
+- filename: sap-btp-orchestration-configs-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Orchestration Configs API
+  slug: sap-btp-orchestration-configs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-orchestration-configs-api-openapi.yml
+- filename: sap-btp-pipelines-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Pipelines API
+  slug: sap-btp-pipelines-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-pipelines-api-openapi.yml
+- filename: sap-btp-platforms-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Platforms API
+  slug: sap-btp-platforms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-platforms-api-openapi.yml
+- filename: sap-btp-prompt-templates-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Prompt Templates API
+  slug: sap-btp-prompt-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-prompt-templates-api-openapi.yml
+- filename: sap-btp-repository-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Repository API
+  slug: sap-btp-repository-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-repository-api-openapi.yml
+- filename: sap-btp-resource-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Resource API
+  slug: sap-btp-resource-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-resource-api-openapi.yml
+- filename: sap-btp-resource-group-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Resource Group API
+  slug: sap-btp-resource-group-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-resource-group-api-openapi.yml
+- filename: sap-btp-resource-quota-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Resource Quota API
+  slug: sap-btp-resource-quota-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-resource-quota-api-openapi.yml
+- filename: sap-btp-retrieval-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Retrieval API
+  slug: sap-btp-retrieval-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-retrieval-api-openapi.yml
+- filename: sap-btp-scenario-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Scenario API
+  slug: sap-btp-scenario-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-scenario-api-openapi.yml
+- filename: sap-btp-secret-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Secret API
+  slug: sap-btp-secret-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-secret-api-openapi.yml
+- filename: sap-btp-service-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Service API
+  slug: sap-btp-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-service-api-openapi.yml
+- filename: sap-btp-service-bindings-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Service Bindings API
+  slug: sap-btp-service-bindings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-service-bindings-api-openapi.yml
+- filename: sap-btp-service-brokers-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Service Brokers API
+  slug: sap-btp-service-brokers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-service-brokers-api-openapi.yml
+- filename: sap-btp-service-instances-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Service Instances API
+  slug: sap-btp-service-instances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-service-instances-api-openapi.yml
+- filename: sap-btp-service-offerings-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Service Offerings API
+  slug: sap-btp-service-offerings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-service-offerings-api-openapi.yml
+- filename: sap-btp-service-plans-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Service Plans API
+  slug: sap-btp-service-plans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-service-plans-api-openapi.yml
+- filename: sap-btp-tenant-info-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Tenant Info API
+  slug: sap-btp-tenant-info-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-tenant-info-api-openapi.yml
+- filename: sap-btp-vector-api-openapi.yml
+  format: yaml
+  label: SAP Business Technology Platform Vector API
+  slug: sap-btp-vector-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sap-btp/openapi/sap-btp-vector-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: sap.com
   spf: true
 hosts:
-- cert_expires: Jan 13 23:59:59 2027 GMT
+- cert_expires: Jun  1 23:59:59 2027 GMT
   host: www.sap.com
   hsts: null
   https: true
@@ -25,7 +244,7 @@ hosts:
   hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 25 23:59:59 2026 GMT
+- cert_expires: May 13 23:59:59 2027 GMT
   host: help.sap.com
   hsts: true
   hsts_max_age: 31536000
@@ -44,7 +263,7 @@ slug: sap-btp-domain-security
 source_filename: sap-btp-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 23:59:59 2027 GMT\n  hsts: null\n- host: api.sap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 23:59:59 2027 GMT\n  hsts: null\n- host: help.sap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 25 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: sap.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  1 23:59:59 2027 GMT\n  hsts: null\n- host: api.sap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 23:59:59 2027 GMT\n  hsts: null\n- host: help.sap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 13 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: sap.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/sap-btp/security/sap-btp-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

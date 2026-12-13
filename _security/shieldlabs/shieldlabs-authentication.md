@@ -70,7 +70,7 @@ tags:
 - Visitor Identification
 - Device Fingerprinting
 - Bot Detection
-- vpn-proxy-detection
+- Vpn Proxy Detection
 - Risk Scoring
 - Identity
 - Security

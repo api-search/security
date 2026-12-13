@@ -37,7 +37,7 @@ source_yaml: "generated: '2026-11-07'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/examova-com/security/examova-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- ExamPrep
+- Exam Prep
 - Certification
 - PMP
 - CIPS

@@ -101,6 +101,6 @@ tags:
 - Company
 - Directory
 - Healthcare
-- PeptideTherapy
+- Peptide Therapy
 - US
 ---

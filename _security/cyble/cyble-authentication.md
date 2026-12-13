@@ -75,7 +75,7 @@ tags:
 - Dark Web Monitoring
 - Vulnerability Management
 - CVE
-- ExposedBuckets
+- Exposed Buckets
 - Domain Intelligence
 - WHOIS
 - OSINT

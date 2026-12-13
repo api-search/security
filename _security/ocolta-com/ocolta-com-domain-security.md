@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/ocolta-com/security/ocolta-com-domain
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- DocumentIntegrity
+- Document Integrity
 - Fintech
 - PDFAnalysis
 - Fraud Prevention

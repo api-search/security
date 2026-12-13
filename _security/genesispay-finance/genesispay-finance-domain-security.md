@@ -48,5 +48,5 @@ tags:
 - Payments
 - E-Commerce
 - Stablecoins
-- Non-Custodial
+- Non-custodial
 ---

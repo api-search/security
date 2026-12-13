@@ -134,6 +134,12 @@ api_specs:
   slug: keycloak-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/keycloak/openapi/keycloak-workflows-api-openapi.yml
+- filename: keycloak-clients-v2-api-openapi.yml
+  format: yaml
+  label: Keycloak Clients (v2) API
+  slug: keycloak-clients-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/keycloak/openapi/keycloak-clients-v2-api-openapi.yml
 - filename: keycloak-realms-api-openapi.yml
   format: yaml
   label: Keycloak Realms API

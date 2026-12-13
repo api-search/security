@@ -33,7 +33,7 @@ summary_line: TLSv1.2 · HSTS · DMARC
 tags:
 - Company
 - Video Games
-- GrandStrategy
+- Grand Strategy
 - Simulation
 - Community
 ---

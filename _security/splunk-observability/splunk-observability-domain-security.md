@@ -284,7 +284,7 @@ api_specs:
   url: https://artifacts.apis.io/splunk-observability/openapi/splunk-observability-teams-api-openapi.yml
 - filename: splunk-observability-slos-api-openapi.yml
   format: yaml
-  label: Splunk Observability Cloud SL Os API
+  label: Splunk Observability Cloud SLOs API
   slug: splunk-observability-slos-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/splunk-observability/openapi/splunk-observability-slos-api-openapi.yml
@@ -293,14 +293,11 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: splunk.com
-  spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: quarantine
-  dnssec: true
-  domain: signalfx.com
   spf: true
 hosts:
 - cert_expires: Jan 19 23:59:59 2027 GMT
@@ -315,10 +312,10 @@ hosts:
   hsts_max_age: 31557600
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 27 23:59:59 2026 GMT
-  host: api.us0.signalfx.com
+- cert_expires: Feb  1 16:20:46 2027 GMT
+  host: help.splunk.com
   hsts: true
-  hsts_max_age: 7776000
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -327,16 +324,16 @@ layout: security
 method: probed
 name: Splunk Observability Cloud Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Splunk Observability Cloud, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Splunk Observability Cloud, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Splunk Observability Cloud
 provider_slug: splunk-observability
 slug: splunk-observability-domain-security
 source_filename: splunk-observability-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dev.splunk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.splunk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  8 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: api.us0.signalfx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 7776000\ndomains:\n- domain: splunk.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: signalfx.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dev.splunk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.splunk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  8 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: help.splunk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 16:20:46 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: splunk.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/splunk-observability/security/splunk-observability-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Observability
 - APM
@@ -351,7 +348,7 @@ tags:
 - Incident Response
 - Dashboards
 - Logging
-- SignalFlow
+- Signal Flow
 - MCP
 - Real-Time
 - Incident Management

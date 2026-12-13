@@ -26,7 +26,7 @@ summary_line: SOC 2 Type II, ISO/IEC 27001, ISO/IEC 27017, ISO/IEC 27018:2019, P
 tags:
 - Cybersecurity
 - Endpoint Security
-- malware-prevention
+- Malware Prevention
 - Ransomware
 - Deep Learning
 - Threat Prevention

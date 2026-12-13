@@ -1,0 +1,59 @@
+---
+api_specs:
+- filename: traveler-md-discovery-api-openapi.yml
+  format: yaml
+  label: TravelAI Solutions Inc. Discovery API
+  slug: traveler-md-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/traveler-md/openapi/traveler-md-discovery-api-openapi.yml
+- filename: traveler-md-mcp-api-openapi.yml
+  format: yaml
+  label: TravelAI Solutions Inc. MCP API
+  slug: traveler-md-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/traveler-md/openapi/traveler-md-mcp-api-openapi.yml
+- filename: traveler-md-oauth-api-openapi.yml
+  format: yaml
+  label: TravelAI Solutions Inc. OAuth API
+  slug: traveler-md-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/traveler-md/openapi/traveler-md-oauth-api-openapi.yml
+description: ''
+domains:
+- caa: []
+  dmarc: true
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-11-27'
+    published: false
+  dnssec: false
+  domain: traveler.md
+  spf: true
+hosts:
+- cert_expires: Feb 25 02:04:41 2027 GMT
+  host: traveler.md
+  hsts: false
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 1
+kind: domain-security
+layout: security
+method: probed
+name: TravelAI Solutions Inc. Domain Security
+name_suffix: Domain Security
+overview: 'Domain security posture for TravelAI Solutions Inc., probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+provider_name: TravelAI Solutions Inc.
+provider_slug: traveler-md
+slug: traveler-md-domain-security
+source_filename: traveler-md-domain-security.yml
+source_heading: Domain Security
+source_url: ''
+source_yaml: "generated: '2026-11-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: traveler.md\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 02:04:41 2027 GMT\n  hsts: false\ndomains:\n- domain: traveler.md\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-11-27'\n    published: false\n"
+source_yaml_url: https://artifacts.apis.io/traveler-md/security/traveler-md-domain-security.yml
+summary_line: TLSv1.3 · DMARC
+tags:
+- Travel
+- Artificial Intelligence
+- Memory
+- Platform
+---

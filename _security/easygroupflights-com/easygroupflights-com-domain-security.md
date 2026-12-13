@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/easygroupflights-com/security/easygro
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Travel
-- GroupFlights
+- Group Flights
 - B2B
 - Aviation
 - Europe

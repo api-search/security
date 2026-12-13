@@ -33,7 +33,7 @@ tags:
 - Trading Journal
 - Trade Analytics
 - Fintech
-- TradingTools
+- Trading Tools
 - Stocks
 - Options
 - Futures
@@ -41,5 +41,5 @@ tags:
 - Cryptocurrency
 - CFD
 - AI Assistant
-- Llms.txt
+- llms.txt
 ---

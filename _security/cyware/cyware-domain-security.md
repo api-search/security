@@ -256,11 +256,11 @@ tags:
 - Threat Intelligence Platform
 - STIX
 - TAXII
-- mitre-attack
+- Mitre Attack
 - SOAR
 - Security Orchestration
 - Incident Response
-- threat-intelligence-sharing
+- Threat Intelligence Sharing
 - isac
 - Indicators of Compromise
 - MCP

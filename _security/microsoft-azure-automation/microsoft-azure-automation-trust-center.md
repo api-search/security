@@ -288,6 +288,12 @@ api_specs:
   slug: microsoft-azure-automation-source-control-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-automation/openapi/microsoft-azure-automation-source-control-api-openapi.yml
+- filename: microsoft-azure-automation-automation-accounts-api-openapi.yml
+  format: yaml
+  label: Azure Automation Automation Accounts API
+  slug: microsoft-azure-automation-automation-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-automation/openapi/microsoft-azure-automation-automation-accounts-api-openapi.yml
 certification_count: 1
 certifications:
 - GDPR

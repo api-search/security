@@ -1,11 +1,17 @@
 ---
 api_specs:
-- filename: himalayas-app-api-openapi.json
-  format: json
-  label: Himalayas Remote Jobs API API
-  slug: himalayas-remote-jobs-api-api
+- filename: himalayas-app-agent-feedback-api-openapi.yml
+  format: yaml
+  label: Himalayas Agent Feedback API
+  slug: himalayas-app-agent-feedback-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/himalayas-app/openapi/_original/himalayas-app-api-openapi.json
+  url: https://artifacts.apis.io/himalayas-app/openapi/himalayas-app-agent-feedback-api-openapi.yml
+- filename: himalayas-app-jobs-api-openapi.yml
+  format: yaml
+  label: Himalayas Jobs API
+  slug: himalayas-app-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/himalayas-app/openapi/himalayas-app-jobs-api-openapi.yml
 description: ''
 domains:
 - caa:

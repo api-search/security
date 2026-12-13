@@ -190,6 +190,12 @@ api_specs:
   slug: epa-detailed-facility-report-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/epa/openapi/epa-detailed-facility-report-api-openapi.yml
+- filename: epa-echo-clean-water-act-api-openapi.yml
+  format: yaml
+  label: EPA ECHO Clean Water Act (CWA) Wastewater Facility Search API
+  slug: epa-echo-clean-water-act-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/epa/openapi/epa-echo-clean-water-act-api-openapi.yml
 - filename: epa-effluent-charts-api-openapi.yml
   format: yaml
   label: EPA — U.S. Environmental Protection Agency Effluent Charts API

@@ -16,11 +16,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Firstrade Authentication
+name: Firstrade Securities Inc. Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Firstrade secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: Firstrade
+overview: Firstrade Securities Inc. secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Firstrade Securities Inc.
 provider_slug: firstrade
 scheme_count: 1
 schemes:

@@ -63,7 +63,7 @@ source_yaml_url: https://artifacts.apis.io/google-adsense/security/google-adsens
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Ad Units
-- AdSense
+- AD Sense
 - Advertising
 - Monetization
 - Publishers

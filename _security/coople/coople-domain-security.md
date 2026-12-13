@@ -35,5 +35,5 @@ tags:
 - Staffing
 - Technology
 - Platform
-- FlexibleWork
+- Flexible Work
 ---

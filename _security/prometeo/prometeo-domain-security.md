@@ -32,50 +32,57 @@ api_specs:
   url: https://artifacts.apis.io/prometeo/openapi/prometeo-payment-api-openapi.yml
 description: ''
 domains:
-- domain: prometeoapi.com
-  note: Primary brand domain. Production API surfaces are served from the prometeoapi.net apex; sandbox surfaces from *.sandbox.prometeoapi.com. DNSSEC / CAA / SPF / DMARC not reconciled in this artifact - verify on the next live-probe pass.
+- caa: []
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
+  dnssec: false
+  domain: prometeoapi.com
+  spf: true
+- caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
+  dnssec: false
+  domain: prometeoapi.net
+  spf: false
 hosts:
-- host: prometeoapi.com
+- cert_expires: Apr 18 23:59:59 2027 GMT
+  host: prometeoapi.com
+  hsts: true
+  hsts_max_age: 63072000
   https: true
-  note: Marketing and developer entry point; probe TLS on reconciliation.
-- host: docs.prometeoapi.com
+  tls_version: TLSv1.2
+- cert_expires: Jan 30 00:06:15 2027 GMT
+  host: docs.prometeoapi.com
+  hsts: true
+  hsts_max_age: 31536000
   https: true
-  note: Developer documentation (ReadMe-hosted).
-- host: banking.prometeoapi.net
+  tls_version: TLSv1.3
+- cert_expires: May 27 06:46:38 2027 GMT
+  host: fiscal.prometeoapi.net
+  hsts: null
   https: true
-  note: Banking API production host.
-- host: account-validation.prometeoapi.net
-  https: true
-  note: Account Validation API production host.
-- host: crossborder.secure.prometeoapi.net
-  https: true
-  note: Cross-Border API production host (v1 base path).
-- host: payment.prometeoapi.net
-  https: true
-  note: Payment API production host.
-- host: identity.prometeoapi.net
-  https: true
-  note: Identity (CURP) API production host.
-- host: fiscal.prometeoapi.net
-  https: true
-  note: Fiscal (DIAN / SAT / CEP / BCU) API production host.
-hosts_probed: 8
+  tls_version: TLSv1.2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Prometeo Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Prometeo, probed live across 8 host(s) and 1 registrable domain(s). 8 host(s) serve HTTPS; 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+overview: 'Domain security posture for Prometeo, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.2); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Prometeo
 provider_slug: prometeo
 slug: prometeo-domain-security
 source_filename: prometeo-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: prometeoapi.com\n  https: true\n  note: Marketing and developer entry point; probe TLS on reconciliation.\n- host: docs.prometeoapi.com\n  https: true\n  note: Developer documentation (ReadMe-hosted).\n- host: banking.prometeoapi.net\n  https: true\n  note: Banking API production host.\n- host: account-validation.prometeoapi.net\n  https: true\n  note: Account Validation API production host.\n- host: crossborder.secure.prometeoapi.net\n  https: true\n  note: Cross-Border API production host (v1 base path).\n- host: payment.prometeoapi.net\n  https: true\n  note: Payment API production host.\n- host: identity.prometeoapi.net\n  https: true\n  note: Identity (CURP) API production host.\n- host: fiscal.prometeoapi.net\n  https: true\n  note: Fiscal (DIAN / SAT / CEP / BCU) API production host.\ndomains:\n- domain: prometeoapi.com\n  note: >-\n    Primary brand\
-  \ domain. Production API surfaces are served from the\n    prometeoapi.net apex; sandbox surfaces from *.sandbox.prometeoapi.com.\n    DNSSEC / CAA / SPF / DMARC not reconciled in this artifact - verify on the\n    next live-probe pass.\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: prometeoapi.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr 18 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.prometeoapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 00:06:15 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: fiscal.prometeoapi.net\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 27 06:46:38 2027 GMT\n  hsts: null\ndomains:\n- domain: prometeoapi.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: prometeoapi.net\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/prometeo/security/prometeo-domain-security.yml
-summary_line: no transport/DNS hardening detected
+summary_line: TLSv1.2 · HSTS · DMARC
 tags:
 - Open Banking
 - Payments

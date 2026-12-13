@@ -239,7 +239,7 @@ tags:
 - Indicators of Compromise
 - Malware
 - Threat Actors
-- mitre-attack
+- Mitre Attack
 - Security Automation
 - Artificial Intelligence
 - MCP

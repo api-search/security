@@ -40,6 +40,6 @@ tags:
 - Company
 - E-Commerce
 - Artificial Intelligence
-- online-shop
+- Online Shop
 - Platform
 ---

@@ -75,9 +75,10 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/synchronity-app/security/synchronity-app-domain-security.yml
 summary_line: TLSv1.3
 tags:
-- Commerce
-- AI
-- Agents
-- Integration
-- E-commerce
+- Commerce Infrastructure
+- AI Assistant
+- Storefront Integration
+- Identity Tokens
+- Human Delegation
+- Unified Gateway
 ---

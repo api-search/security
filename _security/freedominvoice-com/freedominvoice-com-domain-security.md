@@ -37,6 +37,6 @@ tags:
 - Freelancers
 - Contractors
 - Blue‑collar
-- BusinessTools
+- Business Tools
 - Templates
 ---

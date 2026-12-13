@@ -51,7 +51,7 @@ summary_line: http · 1 scheme
 tags:
 - Container Builds
 - Docker
-- BuildKit
+- Build Kit
 - Remote Cache
 - CI/CD
 - GitHub Actions

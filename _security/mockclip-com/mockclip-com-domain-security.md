@@ -31,7 +31,7 @@ source_yaml: "generated: '2026-11-18'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/mockclip-com/security/mockclip-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- FakeMedia
+- Fake Media
 - Video Creation
 - Social Media
 - Content Creation

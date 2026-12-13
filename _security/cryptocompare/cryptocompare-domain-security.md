@@ -48,12 +48,6 @@ api_specs:
   slug: cryptocompare-index-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cryptocompare/openapi/cryptocompare-index-api-openapi.yml
-- filename: cryptocompare-news-api-openapi.yml
-  format: yaml
-  label: CryptoCompare News API
-  slug: cryptocompare-news-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cryptocompare/openapi/cryptocompare-news-api-openapi.yml
 - filename: cryptocompare-on-chain-api-openapi.yml
   format: yaml
   label: CryptoCompare On-Chain API
@@ -96,6 +90,12 @@ api_specs:
   slug: cryptocompare-top-lists-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cryptocompare/openapi/cryptocompare-top-lists-api-openapi.yml
+- filename: cryptocompare-news-api-openapi.yml
+  format: yaml
+  label: CryptoCompare News API
+  slug: cryptocompare-news-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptocompare/openapi/cryptocompare-news-api-openapi.yml
 - filename: cryptocompare-orderbook-api-openapi.yml
   format: yaml
   label: CryptoCompare Orderbook API
@@ -107,31 +107,37 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: coindesk.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: cryptocompare.com
   spf: true
 hosts:
-- cert_expires: Oct  7 14:06:11 2026 GMT
+- cert_expires: Feb  2 15:19:40 2027 GMT
   host: data.coindesk.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  4 15:02:27 2026 GMT
+- cert_expires: Feb 16 13:42:51 2027 GMT
   host: developers.coindesk.com
   hsts: false
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Sep 19 22:09:34 2026 GMT
-  host: min-api.cryptocompare.com
-  hsts: null
-  https: true
   tls_version: TLSv1.3
+- cert_expires: Jan 24 10:07:28 2027 GMT
+  host: streamer.cryptocompare.com
+  hsts: false
+  https: true
+  tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -145,7 +151,7 @@ slug: cryptocompare-domain-security
 source_filename: cryptocompare-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: data.coindesk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 14:06:11 2026 GMT\n  hsts: false\n- host: developers.coindesk.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep  4 15:02:27 2026 GMT\n  hsts: false\n- host: min-api.cryptocompare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 19 22:09:34 2026 GMT\n  hsts: null\ndomains:\n- domain: coindesk.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: cryptocompare.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: data.coindesk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 15:19:40 2027 GMT\n  hsts: false\n- host: developers.coindesk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 13:42:51 2027 GMT\n  hsts: false\n- host: streamer.cryptocompare.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 24 10:07:28 2027 GMT\n  hsts: false\ndomains:\n- domain: coindesk.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: cryptocompare.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cryptocompare/security/cryptocompare-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

@@ -227,7 +227,7 @@ tags:
 - Payments
 - SEPA
 - SEPA Direct Debit
-- virtual-iban
+- Virtual Iban
 - Wire Transfers
 - Open Banking
 - PSD2

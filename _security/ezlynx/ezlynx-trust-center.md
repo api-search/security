@@ -15,7 +15,7 @@ slug: ezlynx-trust-center
 source_filename: ezlynx-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://www.ezlynx.com/security\nurl: https://www.ezlynx.com/security\ncertifications:\n- SOC 2\n- CSA STAR\nevidence:\n- source: https://www.ezlynx.com/security\n  keywords:\n  - soc 2\n  - csa star\n"
+source_yaml: "generated: '2026-12-08'\nmethod: searched\nprobe: true\nsource: https://www.ezlynx.com/company/security/\nurl: https://www.ezlynx.com/company/security/\ncertifications:\n- SOC 2\n- CSA STAR\nevidence:\n- source: https://www.ezlynx.com/company/security/\n  keywords:\n  - soc 2\n  - csa star\n"
 source_yaml_url: https://artifacts.apis.io/ezlynx/security/ezlynx-trust-center.yml
 summary_line: SOC 2, CSA STAR
 tags:
@@ -27,5 +27,5 @@ tags:
 - Quoting
 - Property and Casualty
 - Applied Systems
-trust_url: https://www.ezlynx.com/security
+trust_url: https://www.ezlynx.com/company/security/
 ---

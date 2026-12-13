@@ -354,8 +354,7 @@ source_yaml_url: https://artifacts.apis.io/trustfabric-ai/security/trustfabric-a
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Payments
-- FinTech
-- API
+- Fintech
 - Platform
-- AgenticEconomy
+- Agentic Economy
 ---

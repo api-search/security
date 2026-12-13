@@ -400,7 +400,7 @@ slug: katana-trust-center
 source_filename: katana-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: searched\nprobe: false\nurl: https://katanamrp.com/security/\ncertifications:\n- SOC 2\n- GDPR\nevidence:\n- source: https://katanamrp.com/security/\n  keywords:\n  - soc 2\n  - gdpr\n  note: SOC 2 and GDPR compliance stated on the Katana security page (verified via fetch).\n"
+source_yaml: "generated: '2026-07-19'\nsource: https://katanamrp.com/security/\nmethod: searched\nprobe: false\nurl: https://katanamrp.com/security/\ncertifications:\n- SOC 2\n- GDPR\nevidence:\n- source: https://katanamrp.com/security/\n  keywords:\n  - soc 2\n  - gdpr\n  note: SOC 2 and GDPR compliance stated on the Katana security page (verified via fetch).\n"
 source_yaml_url: https://artifacts.apis.io/katana/security/katana-trust-center.yml
 summary_line: SOC 2, GDPR
 tags:

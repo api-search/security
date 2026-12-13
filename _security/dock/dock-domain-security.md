@@ -4,23 +4,29 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: dock.tech
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: caradhras.io
   spf: true
 hosts:
-- cert_expires: Sep 14 04:47:08 2026 GMT
+- cert_expires: Feb 22 14:41:39 2027 GMT
   host: dock.tech
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 27 12:40:49 2026 GMT
+- cert_expires: Jan 23 17:38:35 2027 GMT
   host: developers.dock.tech
   hsts: true
   hsts_max_age: 15552000
@@ -44,7 +50,7 @@ slug: dock-domain-security
 source_filename: dock-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dock.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 04:47:08 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.dock.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 12:40:49 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.caradhras.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: dock.tech\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: caradhras.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dock.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 14:41:39 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.dock.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 17:38:35 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.caradhras.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: dock.tech\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: caradhras.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/dock/security/dock-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

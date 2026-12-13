@@ -41,7 +41,7 @@ source_yaml_url: https://artifacts.apis.io/trustboundarysystems-com/security/tru
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Blockchain
-- AI
+- Artificial Intelligence
 - Security
 - Financial Services
 - Consulting

@@ -23,23 +23,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: api3.org
   spf: true
 hosts:
-- cert_expires: Sep 15 01:55:15 2026 GMT
+- cert_expires: Jan 11 04:15:13 2027 GMT
   host: api3.org
   hsts: true
   hsts_max_age: 2592000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 21 22:22:21 2026 GMT
+- cert_expires: Feb 15 08:32:38 2027 GMT
   host: market.api3.org
   hsts: true
   hsts_max_age: 2592000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 26 02:42:23 2026 GMT
+- cert_expires: Jan 18 12:28:47 2027 GMT
   host: docs.api3.org
   hsts: true
   hsts_max_age: 31556926
@@ -58,7 +61,7 @@ slug: api3-domain-security
 source_filename: api3-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: api3.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 01:55:15 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: market.api3.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 21 22:22:21 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: docs.api3.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 02:42:23 2026 GMT\n  hsts: true\n  hsts_max_age: 31556926\ndomains:\n- domain: api3.org\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: api3.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 11 04:15:13 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: market.api3.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 08:32:38 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: docs.api3.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 12:28:47 2027 GMT\n  hsts: true\n  hsts_max_age: 31556926\ndomains:\n- domain: api3.org\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/api3/security/api3-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

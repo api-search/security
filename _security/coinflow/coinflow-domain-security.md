@@ -90,6 +90,12 @@ api_specs:
   slug: coinflow-card-tokenization-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/coinflow/openapi/coinflow-card-tokenization-api-openapi.yml
+- filename: coinflow-api-reference-api-openapi.yml
+  format: yaml
+  label: Coinflow API Reference API
+  slug: coinflow-api-reference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coinflow/openapi/coinflow-api-reference-api-openapi.yml
 description: ''
 domains:
 - caa: []

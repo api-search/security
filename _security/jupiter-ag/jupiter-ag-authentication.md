@@ -45,12 +45,6 @@ api_specs:
   slug: jupiter-ag-orders-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-orders-api-openapi.yml
-- filename: jupiter-ag-positions-api-openapi.yml
-  format: yaml
-  label: Jupiter Positions API
-  slug: jupiter-ag-positions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-positions-api-openapi.yml
 - filename: jupiter-ag-profile-api-openapi.yml
   format: yaml
   label: Jupiter Profile API
@@ -75,6 +69,126 @@ api_specs:
   slug: jupiter-ag-vault-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-vault-api-openapi.yml
+- filename: jupiter-ag-balances-api-openapi.yml
+  format: yaml
+  label: Jupiter Balances API
+  slug: jupiter-ag-balances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-balances-api-openapi.yml
+- filename: jupiter-ag-borrow-api-openapi.yml
+  format: yaml
+  label: Jupiter Borrow API
+  slug: jupiter-ag-borrow-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-borrow-api-openapi.yml
+- filename: jupiter-ag-cancelorders-api-openapi.yml
+  format: yaml
+  label: Jupiter Cancel Orders API
+  slug: jupiter-ag-cancelorders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-cancelorders-api-openapi.yml
+- filename: jupiter-ag-dbc-api-openapi.yml
+  format: yaml
+  label: Jupiter Dbc API
+  slug: jupiter-ag-dbc-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-dbc-api-openapi.yml
+- filename: jupiter-ag-dbc-pool-api-openapi.yml
+  format: yaml
+  label: Jupiter Dbc Pool API
+  slug: jupiter-ag-dbc-pool-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-dbc-pool-api-openapi.yml
+- filename: jupiter-ag-earn-api-openapi.yml
+  format: yaml
+  label: Jupiter Earn API
+  slug: jupiter-ag-earn-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-earn-api-openapi.yml
+- filename: jupiter-ag-getrecurringorders-api-openapi.yml
+  format: yaml
+  label: Jupiter Get Recurring Orders API
+  slug: jupiter-ag-getrecurringorders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-getrecurringorders-api-openapi.yml
+- filename: jupiter-ag-gettriggerorders-api-openapi.yml
+  format: yaml
+  label: Jupiter Get Trigger Orders API
+  slug: jupiter-ag-gettriggerorders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-gettriggerorders-api-openapi.yml
+- filename: jupiter-ag-global-order-api-openapi.yml
+  format: yaml
+  label: Jupiter Global Order API
+  slug: jupiter-ag-global-order-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-global-order-api-openapi.yml
+- filename: jupiter-ag-holdings-api-openapi.yml
+  format: yaml
+  label: Jupiter Holdings API
+  slug: jupiter-ag-holdings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-holdings-api-openapi.yml
+- filename: jupiter-ag-pricedeposit-api-openapi.yml
+  format: yaml
+  label: Jupiter Price Deposit API
+  slug: jupiter-ag-pricedeposit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-pricedeposit-api-openapi.yml
+- filename: jupiter-ag-pricewithdraw-api-openapi.yml
+  format: yaml
+  label: Jupiter Price Withdraw API
+  slug: jupiter-ag-pricewithdraw-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-pricewithdraw-api-openapi.yml
+- filename: jupiter-ag-search-api-openapi.yml
+  format: yaml
+  label: Jupiter Search API
+  slug: jupiter-ag-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-search-api-openapi.yml
+- filename: jupiter-ag-shield-api-openapi.yml
+  format: yaml
+  label: Jupiter Shield API
+  slug: jupiter-ag-shield-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-shield-api-openapi.yml
+- filename: jupiter-ag-swap-api-openapi.yml
+  format: yaml
+  label: Jupiter Swap API
+  slug: jupiter-ag-swap-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-swap-api-openapi.yml
+- filename: jupiter-ag-cancelorder-api-openapi.yml
+  format: yaml
+  label: Jupiter Cancel Order API
+  slug: jupiter-ag-cancelorder-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-cancelorder-api-openapi.yml
+- filename: jupiter-ag-createorder-api-openapi.yml
+  format: yaml
+  label: Jupiter Create Order API
+  slug: jupiter-ag-createorder-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-createorder-api-openapi.yml
+- filename: jupiter-ag-execute-api-openapi.yml
+  format: yaml
+  label: Jupiter Execute API
+  slug: jupiter-ag-execute-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-execute-api-openapi.yml
+- filename: jupiter-ag-order-api-openapi.yml
+  format: yaml
+  label: Jupiter Order API
+  slug: jupiter-ag-order-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-order-api-openapi.yml
+- filename: jupiter-ag-positions-api-openapi.yml
+  format: yaml
+  label: Jupiter Positions API
+  slug: jupiter-ag-positions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jupiter-ag/openapi/jupiter-ag-positions-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

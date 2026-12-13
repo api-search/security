@@ -2,14 +2,14 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: fxsocket-com-openapi-generated.yml
+- filename: fxsocket-com-platform-api-openapi.yml
   format: yaml
-  label: FxSocket API
-  slug: fxsocket-com-api
+  label: FxSocket Platform API
+  slug: fxsocket-com-platform-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/fxsocket-com/openapi/_ae-authored/fxsocket-com-openapi-generated.yml
+  url: https://artifacts.apis.io/fxsocket-com/openapi/fxsocket-com-platform-api-openapi.yml
 auth_types: []
-description: FxSocket API requests are authenticated with a per‑user API key.
+description: Authentication uses a per‑user API key.
 kind: authentication
 layout: security
 mechanism_count: 2
@@ -37,8 +37,8 @@ slug: fxsocket-com-authentication
 source_filename: fxsocket-com-authentication.yml
 source_heading: Authentication Profile
 source_url: https://fxsocket.com/docs/mt5/authentication.md
-source_yaml: "generated: '2026-10-29'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://fxsocket.com/docs/mt5/authentication.md\nsources:\n- https://fxsocket.com/docs/mt5/authentication.md\n- https://fxsocket.com/docs/mt4/authentication.md\n- https://fxsocket.com/docs/mt5/authentication\n- https://fxsocket.com/docs/mt4/authentication\ndescription: FxSocket API requests are authenticated with a per‑user API key.\nschemes:\n- type: apiKey\n  name: X-API-Key\n  evidence: Every FxSocket API request is authenticated with a per-user API key, passed as an X-API-Key header, or as an api_key query parameter\n    for clients (like WebSocket) that can't set headers.\n  location: header\n  header: X-API-Key\n  how_to_obtain: Copy it from the dashboard's API Key page.\n- type: apiKey\n  name: api_key\n  evidence: Every FxSocket API request is authenticated with a per-user API key, passed as an X-API-Key header, or as an api_key query parameter\n    for clients (like WebSocket)\
-  \ that can't set headers.\n  location: query\n  how_to_obtain: Copy it from the dashboard's API Key page.\nnote: There is no OAuth flow, bearer, or other authentication scheme.\ndocs: https://fxsocket.com/docs/mt5/authentication.md\n"
+source_yaml: "generated: '2026-12-03'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://fxsocket.com/docs/mt5/authentication.md\nsources:\n- https://fxsocket.com/docs/mt5/authentication.md\n- https://fxsocket.com/docs/mt4/authentication.md\n- https://fxsocket.com/docs/ctrader/authentication.md\n- https://fxsocket.com/docs/mt5/authentication\ndescription: Authentication uses a per‑user API key.\nschemes:\n- type: apiKey\n  name: X-API-Key\n  evidence: Every FxSocket API request is authenticated with a per-user API key, passed as an X-API-Key header, or as an api_key query parameter\n    for clients (like WebSocket) that can't set headers.\n  location: header\n  header: X-API-Key\n  how_to_obtain: Copy it from the dashboard's API Key page.\n- type: apiKey\n  name: api_key\n  evidence: Every FxSocket API request is authenticated with a per-user API key, passed as an X-API-Key header, or as an api_key query parameter\n    for clients (like WebSocket) that can't\
+  \ set headers.\n  location: query\n  how_to_obtain: Copy it from the dashboard's API Key page.\ndocs: https://fxsocket.com/docs/mt5/authentication.md\n"
 source_yaml_url: https://artifacts.apis.io/fxsocket-com/authentication/fxsocket-com-authentication.yml
 summary_line: 2 schemes
 tags:
@@ -46,4 +46,7 @@ tags:
 - Fintech
 - Trading
 - Cloud
+- Meta Trader
+- C Trader
+- MCP
 ---

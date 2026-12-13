@@ -42,12 +42,6 @@ api_specs:
   slug: 5dollarfootballapi-teams-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/5dollarfootballapi/openapi/5dollarfootballapi-teams-api-openapi.yml
-- filename: 5dollarfootballapi-bookmakers-api-openapi.yml
-  format: yaml
-  label: 5DollarFootballAPI Bookmakers API
-  slug: 5dollarfootballapi-bookmakers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/5dollarfootballapi/openapi/5dollarfootballapi-bookmakers-api-openapi.yml
 description: ''
 domains:
 - caa: []

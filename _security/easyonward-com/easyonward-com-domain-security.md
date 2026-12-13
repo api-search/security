@@ -35,5 +35,5 @@ tags:
 - Risk Management
 - Intelligence
 - Visa
-- Baggage
+- baggage
 ---

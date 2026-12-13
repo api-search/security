@@ -48,7 +48,7 @@ source_yaml: "generated: '2026-08-06'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/a-alpha-bio/security/a-alpha-bio-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- protein-interactions
+- Protein Interactions
 - Biotechnology
 - Drug Discovery
 - Antibody Engineering

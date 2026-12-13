@@ -132,6 +132,12 @@ api_specs:
   slug: honeycomb-anomaly-detection-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/honeycomb/openapi/honeycomb-anomaly-detection-api-openapi.yml
+- filename: honeycomb-query-results-api-openapi.yml
+  format: yaml
+  label: Honeycomb Query Results API
+  slug: honeycomb-query-results-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/honeycomb/openapi/honeycomb-query-results-api-openapi.yml
 certification_count: 8
 certifications:
 - SOC 2

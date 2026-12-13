@@ -39,6 +39,6 @@ tags:
 - Education
 - Software-as-a-Service
 - K-12
-- SchoolSoftware
+- School Software
 - Enrollment
 ---

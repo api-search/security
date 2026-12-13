@@ -132,6 +132,36 @@ api_specs:
   slug: oura-ring-workout-routes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-workout-routes-api-openapi.yml
+- filename: oura-ring-account-api-openapi.yml
+  format: yaml
+  label: Oura Account API
+  slug: oura-ring-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-account-api-openapi.yml
+- filename: oura-ring-auth-cookie-api-openapi.yml
+  format: yaml
+  label: Oura Auth Cookie API
+  slug: oura-ring-auth-cookie-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-auth-cookie-api-openapi.yml
+- filename: oura-ring-auth-flow-api-openapi.yml
+  format: yaml
+  label: Oura Auth Flow API
+  slug: oura-ring-auth-flow-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-auth-flow-api-openapi.yml
+- filename: oura-ring-me-api-openapi.yml
+  format: yaml
+  label: Oura Me API
+  slug: oura-ring-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-me-api-openapi.yml
+- filename: oura-ring-xsrf-api-openapi.yml
+  format: yaml
+  label: Oura Xsrf API
+  slug: oura-ring-xsrf-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oura-ring/openapi/oura-ring-xsrf-api-openapi.yml
 certification_count: 2
 certifications:
 - SOC 2
@@ -148,7 +178,7 @@ slug: oura-ring-trust-center
 source_filename: oura-ring-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://ouraring.com/security\nurl: https://ouraring.com/security\ncertifications:\n- SOC 2\n- HIPAA\nevidence:\n- source: https://ouraring.com/security\n  keywords:\n  - soc 2\n  - hipaa\n"
+source_yaml: "generated: '2026-12-11'\nmethod: searched\nprobe: true\nsource: https://ouraring.com/trust-center\nurl: https://ouraring.com/trust-center\ncertifications:\n- SOC 2\n- HIPAA\nevidence:\n- source: https://ouraring.com/trust-center\n  keywords:\n  - soc 2\n  - hipaa\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/oura-ring/security/oura-ring-trust-center.yml
 summary_line: SOC 2, HIPAA
 tags:
@@ -163,12 +193,12 @@ tags:
 - Resilience
 - Ring
 - Sleep
-- SpO2
+- SP O2
 - Stress
 - Wearables
 - Wellness
 - Women's Health
 - Heart Rate
 - Smart Ring
-trust_url: https://ouraring.com/security
+trust_url: https://ouraring.com/trust-center
 ---

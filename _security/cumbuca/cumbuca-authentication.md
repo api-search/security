@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: cumbuca-openapi-generated.yml
+  format: yaml
+  label: Cumbuca API
+  slug: cumbuca-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cumbuca/openapi/_ae-authored/cumbuca-openapi-generated.yml
 auth_types:
 - oauth2
 - openIdConnect

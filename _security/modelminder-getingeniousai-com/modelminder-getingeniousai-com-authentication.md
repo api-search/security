@@ -29,20 +29,18 @@ schemes:
   name: apiKeyAuth
   parameter: x-api-key
   sources:
-  - openapi/modelminder-getingeniousai-com-openapi.json
   - openapi/modelminder-getingeniousai-com-openapi.yml
   type: apiKey
 - name: bearerAuth
   scheme: bearer
   sources:
-  - openapi/modelminder-getingeniousai-com-openapi.json
   - openapi/modelminder-getingeniousai-com-openapi.yml
   type: http
 slug: modelminder-getingeniousai-com-authentication
 source_filename: modelminder-getingeniousai-com-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-11-17'\nmethod: derived\nsource: openapi/modelminder-getingeniousai-com-openapi.json, openapi/modelminder-getingeniousai-com-openapi.yml\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - header\nschemes:\n- name: apiKeyAuth\n  type: apiKey\n  in: header\n  parameter: x-api-key\n  sources:\n  - openapi/modelminder-getingeniousai-com-openapi.json\n  - openapi/modelminder-getingeniousai-com-openapi.yml\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  sources:\n  - openapi/modelminder-getingeniousai-com-openapi.json\n  - openapi/modelminder-getingeniousai-com-openapi.yml\n"
+source_yaml: "generated: '2026-12-06'\nmethod: derived\nsource: openapi/modelminder-getingeniousai-com-openapi.yml\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - header\nschemes:\n- name: apiKeyAuth\n  type: apiKey\n  in: header\n  parameter: x-api-key\n  sources:\n  - openapi/modelminder-getingeniousai-com-openapi.yml\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  sources:\n  - openapi/modelminder-getingeniousai-com-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/modelminder-getingeniousai-com/authentication/modelminder-getingeniousai-com-authentication.yml
 summary_line: apiKey/http · 2 schemes
 tags:

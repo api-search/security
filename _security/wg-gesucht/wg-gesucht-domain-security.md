@@ -34,5 +34,5 @@ tags:
 - Marketplace
 - Germany
 - Rentals
-- SharedFlat
+- Shared Flat
 ---

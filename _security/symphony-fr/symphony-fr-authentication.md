@@ -59,9 +59,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/symphony
 source_yaml_url: https://artifacts.apis.io/symphony-fr/authentication/symphony-fr-authentication.yml
 summary_line: apiKey · 1 scheme
 tags:
+- Food
 - Meal Delivery
 - Nutrition
-- Personalized Meals
-- French Startup
-- Health Tech
+- Artificial Intelligence
+- France
 ---

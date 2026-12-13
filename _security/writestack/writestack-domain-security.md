@@ -1,11 +1,77 @@
 ---
 api_specs:
-- filename: writestack-openapi-generated.yml
+- filename: writestack-access-groups-api-openapi.yml
   format: yaml
-  label: WriteStack API
-  slug: writestack-api
+  label: WriteStack Access Groups API
+  slug: writestack-access-groups-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/writestack/openapi/_ae-authored/writestack-openapi-generated.yml
+  url: https://artifacts.apis.io/writestack/openapi/writestack-access-groups-api-openapi.yml
+- filename: writestack-api-keys-api-openapi.yml
+  format: yaml
+  label: WriteStack API Keys API
+  slug: writestack-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writestack/openapi/writestack-api-keys-api-openapi.yml
+- filename: writestack-billing-api-openapi.yml
+  format: yaml
+  label: WriteStack Billing API
+  slug: writestack-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writestack/openapi/writestack-billing-api-openapi.yml
+- filename: writestack-deployments-api-openapi.yml
+  format: yaml
+  label: WriteStack Deployments API
+  slug: writestack-deployments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writestack/openapi/writestack-deployments-api-openapi.yml
+- filename: writestack-domains-api-openapi.yml
+  format: yaml
+  label: WriteStack Domains API
+  slug: writestack-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writestack/openapi/writestack-domains-api-openapi.yml
+- filename: writestack-observability-api-openapi.yml
+  format: yaml
+  label: WriteStack Observability API
+  slug: writestack-observability-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writestack/openapi/writestack-observability-api-openapi.yml
+- filename: writestack-projects-api-openapi.yml
+  format: yaml
+  label: WriteStack Projects API
+  slug: writestack-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writestack/openapi/writestack-projects-api-openapi.yml
+- filename: writestack-registrar-api-openapi.yml
+  format: yaml
+  label: WriteStack Registrar API
+  slug: writestack-registrar-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writestack/openapi/writestack-registrar-api-openapi.yml
+- filename: writestack-speed-insights-api-openapi.yml
+  format: yaml
+  label: WriteStack Speed Insights API
+  slug: writestack-speed-insights-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writestack/openapi/writestack-speed-insights-api-openapi.yml
+- filename: writestack-user-api-openapi.yml
+  format: yaml
+  label: WriteStack User API
+  slug: writestack-user-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writestack/openapi/writestack-user-api-openapi.yml
+- filename: writestack-web-api-openapi.yml
+  format: yaml
+  label: WriteStack Web API
+  slug: writestack-web-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writestack/openapi/writestack-web-api-openapi.yml
+- filename: writestack-webhooks-api-openapi.yml
+  format: yaml
+  label: WriteStack Webhooks API
+  slug: writestack-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writestack/openapi/writestack-webhooks-api-openapi.yml
 description: ''
 domains:
 - caa:

@@ -58,13 +58,13 @@ source_yaml_url: https://artifacts.apis.io/mystars/authentication/mystars-authen
 summary_line: apiKey · 1 scheme
 tags:
 - Telegram
-- telegram-stars
-- telegram-premium
+- Telegram Stars
+- Telegram Premium
 - Payments
 - Cryptocurrency
 - TON
 - Fulfilment
 - Blockchain
 - Digital Goods
-- reseller-api
+- Reseller API
 ---

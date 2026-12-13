@@ -84,6 +84,54 @@ api_specs:
   slug: xquik-api-support-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-support-api-openapi.yml
+- filename: xquik-api-agent-discovery-api-openapi.yml
+  format: yaml
+  label: Xquik Agent Discovery API
+  slug: xquik-api-agent-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-agent-discovery-api-openapi.yml
+- filename: xquik-api-activity-api-openapi.yml
+  format: yaml
+  label: Xquik Activity API
+  slug: xquik-api-activity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-activity-api-openapi.yml
+- filename: xquik-api-jobs-api-openapi.yml
+  format: yaml
+  label: Xquik Jobs API
+  slug: xquik-api-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-jobs-api-openapi.yml
+- filename: xquik-api-broadcasts-api-openapi.yml
+  format: yaml
+  label: Xquik Broadcasts API
+  slug: xquik-api-broadcasts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-broadcasts-api-openapi.yml
+- filename: xquik-api-community-notes-api-openapi.yml
+  format: yaml
+  label: Xquik Community Notes API
+  slug: xquik-api-community-notes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-community-notes-api-openapi.yml
+- filename: xquik-api-spaces-api-openapi.yml
+  format: yaml
+  label: Xquik Spaces API
+  slug: xquik-api-spaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-spaces-api-openapi.yml
+- filename: xquik-api-sports-api-openapi.yml
+  format: yaml
+  label: Xquik Sports API
+  slug: xquik-api-sports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-sports-api-openapi.yml
+- filename: xquik-api-analysis-api-openapi.yml
+  format: yaml
+  label: Xquik Analysis API
+  slug: xquik-api-analysis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xquik-api/openapi/xquik-api-analysis-api-openapi.yml
 - filename: xquik-api-trends-api-openapi.yml
   format: yaml
   label: Xquik Trends API
@@ -123,25 +171,28 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issuewild "letsencrypt.org"
   - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "ssl.com"
-  - 0 issue "comodoca.com"
+  - 0 issue "ssl.com"
   - 0 issue "digicert.com; cansignhttpexchanges=yes"
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
   - 0 issue "letsencrypt.org"
+  - 0 issuewild "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-04'
+    published: false
   dnssec: true
   domain: xquik.com
   spf: true
 hosts:
-- cert_expires: Sep 15 15:19:24 2026 GMT
+- cert_expires: Feb 27 00:01:16 2027 GMT
   host: xquik.com
   hsts: true
-  hsts_max_age: 31536000
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 19 08:49:03 2026 GMT
+- cert_expires: Feb 14 17:25:00 2027 GMT
   host: docs.xquik.com
   hsts: true
   hsts_max_age: 63072000
@@ -160,11 +211,11 @@ slug: xquik-api-domain-security
 source_filename: xquik-api-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: xquik.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 15:19:24 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.xquik.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 19 08:49:03 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: xquik.com\n  dnssec: true\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: xquik.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 00:01:16 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.xquik.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 17:25:00 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: xquik.com\n  dnssec: true\n  caa:\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-04'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/xquik-api/security/xquik-api-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
-- social-media-data
+- Social Media Data
 - X / Twitter
 - Social Listening
 - Data Extraction

@@ -25,7 +25,7 @@ slug: oathlayer-com-domain-security
 source_filename: oathlayer-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: oathlayer.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 03:56:22 2027 GMT\n  hsts: false\ndomains:\n- domain: oathlayer.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: oathlayer.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 03:56:22 2027 GMT\n  hsts: false\ndomains:\n- domain: oathlayer.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
 source_yaml_url: https://artifacts.apis.io/oathlayer-com/security/oathlayer-com-domain-security.yml
 summary_line: TLSv1.3
 tags:

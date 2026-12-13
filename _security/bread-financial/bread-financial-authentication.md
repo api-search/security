@@ -193,4 +193,18 @@ tags:
 - Consumer Finance
 - Point-of-Sale
 - E-Commerce
+- Financial Services
+- Bread Pay
+- Private Label Credit
+- Co Brand Credit Cards
+- Loyalty Programs
+- Marketing
+- Data Driven Marketing
+- Savings
+- Personal Loans
+- Consumer Banking
+- Retail Finance
+- NYSE BFH
+- Comenity Bank
+- Rebrand
 ---

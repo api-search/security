@@ -87,7 +87,7 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hollyhr-com/openapi/hollyhr-com-reference-data-api-openapi.yml
 auth_types: []
-description: HollyHR uses API-key bearer token authentication.
+description: Authentication
 kind: authentication
 layout: security
 mechanism_count: 1
@@ -100,17 +100,26 @@ provider_name: HollyHR
 provider_slug: hollyhr-com
 scheme_count: 1
 schemes:
-- evidence: ApiKeyAuth HollyHR API-key bearer token.
+- evidence: Public API requests use scoped bearer tokens created by a System Admin in HollyHR.
   header: Authorization
-  how_to_obtain: Create an API key via Integrations > Developer tools > API keys in the HollyHR UI.
+  how_to_obtain: A System Admin creates an API key in Settings > Developers > API keys and copies the token shown once.
   location: header
-  name: ApiKeyAuth
-  type: apiKey
+  name: Bearer token
+  scopes:
+  - organisation:read
+  - people:read
+  - custom_fields:read
+  - custom_fields:write
+  - mcp:write
+  - webhooks:manage
+  - self:read
+  - self:write
+  type: http-bearer
 slug: hollyhr-com-authentication
 source_filename: hollyhr-com-authentication.yml
 source_heading: Authentication Profile
-source_url: https://developers.hollyhr.com/authentication
-source_yaml: "generated: '2026-11-11'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://developers.hollyhr.com/authentication\nsources:\n- https://developers.hollyhr.com/authentication\n- https://developers.hollyhr.com/reference/webhooks\n- https://developers.hollyhr.com/quickstart\n- https://developers.hollyhr.com/reference/people\ndescription: HollyHR uses API-key bearer token authentication.\nschemes:\n- type: apiKey\n  name: ApiKeyAuth\n  evidence: ApiKeyAuth HollyHR API-key bearer token.\n  location: header\n  header: Authorization\n  how_to_obtain: Create an API key via Integrations > Developer tools > API keys in the HollyHR UI.\ndocs: https://developers.hollyhr.com/authentication\n"
+source_url: https://developers.hollyhr.com/authentication.md
+source_yaml: "generated: '2026-12-10'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://developers.hollyhr.com/authentication.md\nsources:\n- https://developers.hollyhr.com/authentication.md\n- https://developers.hollyhr.com/reference/webhooks\n- https://developers.hollyhr.com/quickstart.md\n- https://developers.hollyhr.com/reference/people\ndescription: Authentication\nschemes:\n- type: http-bearer\n  name: Bearer token\n  evidence: Public API requests use scoped bearer tokens created by a System Admin in HollyHR.\n  location: header\n  header: Authorization\n  scopes:\n  - organisation:read\n  - people:read\n  - custom_fields:read\n  - custom_fields:write\n  - mcp:write\n  - webhooks:manage\n  - self:read\n  - self:write\n  how_to_obtain: A System Admin creates an API key in Settings > Developers > API keys and copies the token shown once.\ndocs: https://developers.hollyhr.com/authentication.md\n"
 source_yaml_url: https://artifacts.apis.io/hollyhr-com/authentication/hollyhr-com-authentication.yml
 summary_line: 1 scheme
 tags:

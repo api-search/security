@@ -93,6 +93,6 @@ summary_line: http · 1 scheme
 tags:
 - Business
 - Software-as-a-Service
-- ServiceIndustry
+- Service Industry
 - Artificial Intelligence
 ---

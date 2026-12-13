@@ -57,9 +57,8 @@ source_yaml: "generated: '2026-11-27'\nmethod: derived\nsource: openapi/truelist
 source_yaml_url: https://artifacts.apis.io/truelist-io/authentication/truelist-io-authentication.yml
 summary_line: apiKey · 1 scheme
 tags:
-- Email Validation
-- API
-- SaaS
+- Email Verification
+- Software-as-a-Service
 - Data Quality
 - Marketing
 ---

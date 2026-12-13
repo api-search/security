@@ -93,6 +93,6 @@ tags:
 - Earth Observation
 - Geospatial
 - Remote Sensing
-- EarthCache
+- Earth Cache
 - Imagery
 ---

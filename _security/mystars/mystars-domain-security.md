@@ -61,13 +61,13 @@ source_yaml_url: https://artifacts.apis.io/mystars/security/mystars-domain-secur
 summary_line: TLSv1.3 · HSTS
 tags:
 - Telegram
-- telegram-stars
-- telegram-premium
+- Telegram Stars
+- Telegram Premium
 - Payments
 - Cryptocurrency
 - TON
 - Fulfilment
 - Blockchain
 - Digital Goods
-- reseller-api
+- Reseller API
 ---

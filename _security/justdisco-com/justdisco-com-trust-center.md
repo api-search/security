@@ -21,7 +21,7 @@ source_yaml_url: https://artifacts.apis.io/justdisco-com/security/justdisco-com-
 summary_line: SOC 2, ISO 27001, GDPR
 tags:
 - Company
-- EventTech
+- Event Tech
 - Audience Engagement
 - Real-Time Analytics
 - Ticketing

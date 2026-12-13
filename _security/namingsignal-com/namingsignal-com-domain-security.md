@@ -81,7 +81,7 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Naming
 - Artificial Intelligence
-- NamingTools
+- Naming Tools
 - Domain Check
 - Software-as-a-Service
 ---

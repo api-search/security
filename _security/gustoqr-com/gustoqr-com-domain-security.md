@@ -34,8 +34,8 @@ source_yaml_url: https://artifacts.apis.io/gustoqr-com/security/gustoqr-com-doma
 summary_line: TLSv1.3 · HSTS
 tags:
 - QR
-- DigitalMenu
-- RestaurantTech
+- Digital Menu
+- Restaurant Tech
 - Artificial Intelligence
 - Multilingual
 ---

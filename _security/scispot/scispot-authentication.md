@@ -3,36 +3,6 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: scispot-labsheets-api-openapi.yml
-  format: yaml
-  label: Scispot Labsheets API
-  slug: scispot-labsheets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/scispot/openapi/scispot-labsheets-api-openapi.yml
-- filename: scispot-manifests-api-openapi.yml
-  format: yaml
-  label: Scispot Manifests API
-  slug: scispot-manifests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/scispot/openapi/scispot-manifests-api-openapi.yml
-- filename: scispot-samples-api-openapi.yml
-  format: yaml
-  label: Scispot Samples API
-  slug: scispot-samples-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/scispot/openapi/scispot-samples-api-openapi.yml
-- filename: scispot-sequences-api-openapi.yml
-  format: yaml
-  label: Scispot Sequences API
-  slug: scispot-sequences-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/scispot/openapi/scispot-sequences-api-openapi.yml
-- filename: scispot-eln-api-openapi.yml
-  format: yaml
-  label: Scispot ELN API
-  slug: scispot-eln-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/scispot/openapi/scispot-eln-api-openapi.yml
 - filename: scispot-scispot-api-eln-api-create-api-openapi.yml
   format: yaml
   label: Scispot Scispot API - ELN API - Create API
@@ -117,6 +87,36 @@ api_specs:
   slug: scispot-scispot-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/scispot/openapi/scispot-scispot-api-api-openapi.yml
+- filename: scispot-eln-api-openapi.yml
+  format: yaml
+  label: Scispot ELN API
+  slug: scispot-eln-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scispot/openapi/scispot-eln-api-openapi.yml
+- filename: scispot-labsheets-api-openapi.yml
+  format: yaml
+  label: Scispot Labsheets API
+  slug: scispot-labsheets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scispot/openapi/scispot-labsheets-api-openapi.yml
+- filename: scispot-manifests-api-openapi.yml
+  format: yaml
+  label: Scispot Manifests API
+  slug: scispot-manifests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scispot/openapi/scispot-manifests-api-openapi.yml
+- filename: scispot-samples-api-openapi.yml
+  format: yaml
+  label: Scispot Samples API
+  slug: scispot-samples-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scispot/openapi/scispot-samples-api-openapi.yml
+- filename: scispot-sequences-api-openapi.yml
+  format: yaml
+  label: Scispot Sequences API
+  slug: scispot-sequences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/scispot/openapi/scispot-sequences-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

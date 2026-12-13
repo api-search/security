@@ -32,6 +32,6 @@ tags:
 - Finance
 - Artificial Intelligence
 - Open Source
-- QuantitativeInvesting
+- Quantitative Investing
 - Personal Website
 ---

@@ -32,7 +32,7 @@ tags:
 - E-Commerce
 - Wholesale
 - Marketplace
-- bulk-buying
+- Bulk Buying
 - Logistics
 - B2B
 - Retail

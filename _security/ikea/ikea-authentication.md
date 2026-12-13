@@ -21,18 +21,18 @@ api_specs:
   slug: ikea-parts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ikea/openapi/ikea-parts-api-openapi.yml
-- filename: ikea-products-api-openapi.yml
-  format: yaml
-  label: IKEA Products API
-  slug: ikea-products-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ikea/openapi/ikea-products-api-openapi.yml
 - filename: ikea-stores-api-openapi.yml
   format: yaml
   label: IKEA Stores API
   slug: ikea-stores-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ikea/openapi/ikea-stores-api-openapi.yml
+- filename: ikea-products-api-openapi.yml
+  format: yaml
+  label: IKEA Products API
+  slug: ikea-products-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ikea/openapi/ikea-products-api-openapi.yml
 auth_types:
 - apiKey
 description: ''
@@ -90,4 +90,19 @@ tags:
 - Community
 - Unofficial API
 - Smart Home
+- B2B
+- Big-Box
+- Buy Back
+- Click and Collect
+- Delivery
+- E-Commerce
+- Furniture
+- Home Smart
+- IKEA Family
+- Kitchen
+- Loyalty
+- Mobile App
+- Planning Tools
+- Sustainability
+- Swedish
 ---

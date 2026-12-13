@@ -46,7 +46,7 @@ summary_line: 0 schemes
 tags:
 - Company
 - Workplace Analytics
-- RealEstateTech
+- Real Estate Tech
 - IoT
 - Data Analytics
 ---

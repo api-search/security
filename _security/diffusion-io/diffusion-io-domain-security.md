@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/diffusion-io/security/diffusion-io-do
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Enterprise
-- SoftwareFactory
+- Software Factory
 - Artificial Intelligence
 - Automation
 - Platform

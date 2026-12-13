@@ -32,9 +32,9 @@ source_yaml_url: https://artifacts.apis.io/aquaria/security/aquaria-domain-secur
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
-- WaterTech
+- Water Tech
 - Sustainability
-- AtmosphericWater
+- Atmospheric Water
 - Cleantech
-- HomeTech
+- Home Tech
 ---

@@ -34,5 +34,5 @@ tags:
 - Fire Protection
 - Sprinkler Systems
 - Australia
-- ResidentialSafety
+- Residential Safety
 ---

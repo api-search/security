@@ -34,5 +34,5 @@ tags:
 - Video Processing
 - Image Processing
 - Watermark Removal
-- SubtitleRemoval
+- Subtitle Removal
 ---

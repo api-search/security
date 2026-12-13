@@ -41,8 +41,8 @@ source_yaml_url: https://artifacts.apis.io/trip2g-com/security/trip2g-com-domain
 summary_line: TLSv1.3 · DMARC
 tags:
 - Knowledge
-- OpenSource
-- AI
-- SelfHosted
+- Open Source
+- Artificial Intelligence
+- Self-Hosted
 - Markdown
 ---

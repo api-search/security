@@ -41,6 +41,6 @@ tags:
 - Synthetic Fuels
 - Direct Air Capture
 - Energy Storage
-- content-api
+- Content API
 - WordPress
 ---

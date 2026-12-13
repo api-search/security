@@ -59,31 +59,37 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: planningcenter.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: planning.center
   spf: true
 hosts:
-- cert_expires: Aug 16 22:04:08 2026 GMT
+- cert_expires: Feb 19 22:28:58 2027 GMT
   host: www.planningcenter.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan 12 23:59:59 2027 GMT
+- cert_expires: May 31 12:27:44 2027 GMT
   host: developer.planning.center
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 23 23:59:59 2026 GMT
+- cert_expires: Mar 25 23:59:59 2027 GMT
   host: api.planningcenteronline.com
-  hsts: null
+  hsts: false
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -99,7 +105,7 @@ slug: planning-center-domain-security
 source_filename: planning-center-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.planningcenter.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 16 22:04:08 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.planning.center\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.planningcenteronline.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: planningcenter.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: planning.center\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.planningcenter.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 22:28:58 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.planning.center\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 31 12:27:44 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.planningcenteronline.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 25 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: planningcenter.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: planning.center\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/planning-center/security/planning-center-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

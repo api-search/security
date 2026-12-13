@@ -36,6 +36,72 @@ api_specs:
   slug: resend-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/resend/openapi/resend-apis-api-openapi.yml
+- filename: resend-api-keys-api-openapi.yml
+  format: yaml
+  label: Resend API keys API
+  slug: resend-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/resend/openapi/resend-api-keys-api-openapi.yml
+- filename: resend-automations-api-openapi.yml
+  format: yaml
+  label: Resend Automations API
+  slug: resend-automations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/resend/openapi/resend-automations-api-openapi.yml
+- filename: resend-contact-properties-api-openapi.yml
+  format: yaml
+  label: Resend Contact Properties API
+  slug: resend-contact-properties-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/resend/openapi/resend-contact-properties-api-openapi.yml
+- filename: resend-contacts-api-openapi.yml
+  format: yaml
+  label: Resend Contacts API
+  slug: resend-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/resend/openapi/resend-contacts-api-openapi.yml
+- filename: resend-events-api-openapi.yml
+  format: yaml
+  label: Resend Events API
+  slug: resend-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/resend/openapi/resend-events-api-openapi.yml
+- filename: resend-logs-api-openapi.yml
+  format: yaml
+  label: Resend Logs API
+  slug: resend-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/resend/openapi/resend-logs-api-openapi.yml
+- filename: resend-receiving-emails-api-openapi.yml
+  format: yaml
+  label: Resend Receiving Emails API
+  slug: resend-receiving-emails-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/resend/openapi/resend-receiving-emails-api-openapi.yml
+- filename: resend-segments-api-openapi.yml
+  format: yaml
+  label: Resend Segments API
+  slug: resend-segments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/resend/openapi/resend-segments-api-openapi.yml
+- filename: resend-templates-api-openapi.yml
+  format: yaml
+  label: Resend Templates API
+  slug: resend-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/resend/openapi/resend-templates-api-openapi.yml
+- filename: resend-topics-api-openapi.yml
+  format: yaml
+  label: Resend Topics API
+  slug: resend-topics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/resend/openapi/resend-topics-api-openapi.yml
+- filename: resend-webhooks-api-openapi.yml
+  format: yaml
+  label: Resend Webhooks API
+  slug: resend-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/resend/openapi/resend-webhooks-api-openapi.yml
 certification_count: 4
 certifications:
 - SOC 2

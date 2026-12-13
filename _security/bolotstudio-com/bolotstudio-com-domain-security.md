@@ -63,7 +63,7 @@ source_yaml_url: https://artifacts.apis.io/bolotstudio-com/security/bolotstudio-
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Print Shop
-- CustomPrints
+- Custom Prints
 - E-Commerce
 - Photography
 - Aluminium

@@ -630,17 +630,35 @@ api_specs:
   slug: conduyt-com-tax-rates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/conduyt-com/openapi/conduyt-com-tax-rates-api-openapi.yml
+- filename: conduyt-com-deal-views-api-openapi.yml
+  format: yaml
+  label: Conduyt Deal Views API
+  slug: conduyt-com-deal-views-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduyt-com/openapi/conduyt-com-deal-views-api-openapi.yml
+- filename: conduyt-com-lead-rings-api-openapi.yml
+  format: yaml
+  label: Conduyt Lead Rings API
+  slug: conduyt-com-lead-rings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/conduyt-com/openapi/conduyt-com-lead-rings-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: false
   domain: conduyt.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: false
   domain: conduyt.app
   spf: true
@@ -670,7 +688,7 @@ slug: conduyt-com-domain-security
 source_filename: conduyt-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-30'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: conduyt.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 02:59:43 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: conduyt.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 02:40:13 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: conduyt.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: conduyt.app\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: conduyt.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 02:59:43 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: conduyt.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 02:40:13 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: conduyt.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n- domain: conduyt.app\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/conduyt-com/security/conduyt-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

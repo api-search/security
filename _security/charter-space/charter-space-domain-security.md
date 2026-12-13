@@ -40,7 +40,7 @@ tags:
 - Company
 - Space
 - Aerospace
-- SpaceTech
+- Space Tech
 - Systems Engineering
 - Program Management
 - Space Insurance

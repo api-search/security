@@ -88,7 +88,7 @@ slug: anamai-trust-center
 source_filename: anamai-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: searched\nsource: https://anam.ai/\nurl: https://trust.anam.ai/\ncertifications:\n  - SOC 2\n  - HIPAA\ncompliance_notes: >-\n  Anam states it is \"HIPAA and SOC 2 certified\" on anam.ai and operates a trust center\n  at https://trust.anam.ai/. Enterprise plan offers zero-data-retention (ZDR) options and\n  SLA uptime guarantees. Voices carry an isZdr flag in the API.\nevidence:\n  - source: https://anam.ai/\n    keywords: [soc 2, hipaa]\n  - source: https://trust.anam.ai/\n    keywords: [trust center]\n"
+source_yaml: "generated: '2026-07-17'\nmethod: searched\nsource: https://anam.ai/\nurl: https://trust.anam.ai/\ncertifications:\n  - SOC 2\n  - HIPAA\ncompliance_notes:\n  description: >-\n    Anam states it is \"HIPAA and SOC 2 certified\" on anam.ai and operates a trust center at https://trust.anam.ai/. Enterprise plan offers zero-data-retention (ZDR) options and SLA uptime guarantees. Voices carry an isZdr flag in the API.\nevidence:\n  - source: https://anam.ai/\n    keywords: [soc 2, hipaa]\n  - source: https://trust.anam.ai/\n    keywords: [trust center]\n"
 source_yaml_url: https://artifacts.apis.io/anamai/security/anamai-trust-center.yml
 summary_line: SOC 2, HIPAA
 tags:

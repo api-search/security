@@ -39,6 +39,12 @@ api_specs:
   slug: oracle-container-engine-work-requests-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-container-engine/openapi/oracle-container-engine-work-requests-api-openapi.yml
+- filename: oracle-container-engine-kubernetes-engine-api-openapi.yml
+  format: yaml
+  label: Oracle Kubernetes Engine API
+  slug: oracle-container-engine-kubernetes-engine-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-container-engine/openapi/oracle-container-engine-kubernetes-engine-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

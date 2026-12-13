@@ -1,5 +1,41 @@
 ---
 api_specs:
+- filename: copper-webhooks-api-openapi.yml
+  format: yaml
+  label: Copper Webhooks API
+  slug: copper-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/copper/openapi/copper-webhooks-api-openapi.yml
+- filename: copper-account-api-openapi.yml
+  format: yaml
+  label: Copper Account API
+  slug: copper-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/copper/openapi/copper-account-api-openapi.yml
+- filename: copper-custom-fields-api-openapi.yml
+  format: yaml
+  label: Copper Custom Fields API
+  slug: copper-custom-fields-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/copper/openapi/copper-custom-fields-api-openapi.yml
+- filename: copper-field-layouts-api-openapi.yml
+  format: yaml
+  label: Copper Field Layouts API
+  slug: copper-field-layouts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/copper/openapi/copper-field-layouts-api-openapi.yml
+- filename: copper-related-items-api-openapi.yml
+  format: yaml
+  label: Copper Related Items API
+  slug: copper-related-items-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/copper/openapi/copper-related-items-api-openapi.yml
+- filename: copper-tags-api-openapi.yml
+  format: yaml
+  label: Copper Tags API
+  slug: copper-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/copper/openapi/copper-tags-api-openapi.yml
 - filename: copper-activities-api-openapi.yml
   format: yaml
   label: Copper Activities API
@@ -36,12 +72,6 @@ api_specs:
   slug: copper-tasks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/copper/openapi/copper-tasks-api-openapi.yml
-- filename: copper-webhooks-api-openapi.yml
-  format: yaml
-  label: Copper Webhooks API
-  slug: copper-webhooks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/copper/openapi/copper-webhooks-api-openapi.yml
 description: ''
 domains:
 - caa:
@@ -102,4 +132,6 @@ tags:
 - Project
 - Sales
 - Task
+- Software-as-a-Service
+- Marketing
 ---

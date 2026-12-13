@@ -6,24 +6,6 @@ api_specs:
   slug: refinitiv-real-time-websocket-api
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/refinitiv/asyncapi/refinitiv-real-time-websocket-asyncapi.yml
-- filename: refinitiv-news-api-openapi.yml
-  format: yaml
-  label: Refinitiv News API
-  slug: refinitiv-news-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/refinitiv/openapi/refinitiv-news-api-openapi.yml
-- filename: refinitiv-esg-api-openapi.yml
-  format: yaml
-  label: Refinitiv ESG API
-  slug: refinitiv-esg-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/refinitiv/openapi/refinitiv-esg-api-openapi.yml
-- filename: refinitiv-authentication-api-openapi.yml
-  format: yaml
-  label: Refinitiv Authentication API
-  slug: refinitiv-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/refinitiv/openapi/refinitiv-authentication-api-openapi.yml
 - filename: refinitiv-cases-api-openapi.yml
   format: yaml
   label: Refinitiv Cases API
@@ -156,17 +138,29 @@ api_specs:
   slug: refinitiv-verification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/refinitiv/openapi/refinitiv-verification-api-openapi.yml
+- filename: refinitiv-authentication-api-openapi.yml
+  format: yaml
+  label: Refinitiv Authentication API
+  slug: refinitiv-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/refinitiv/openapi/refinitiv-authentication-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: true
   domain: lseg.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: refinitiv.com
   spf: true
@@ -183,10 +177,9 @@ hosts:
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 11 23:59:59 2026 GMT
+- cert_expires: Jun 20 23:59:59 2027 GMT
   host: api.refinitiv.com
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -195,14 +188,14 @@ layout: security
 method: probed
 name: Refinitiv Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Refinitiv, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Refinitiv, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Refinitiv
 provider_slug: refinitiv
 slug: refinitiv-domain-security
 source_filename: refinitiv-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developers.lseg.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 20 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.lseg.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.refinitiv.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 11 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: lseg.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: refinitiv.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developers.lseg.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 20 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.lseg.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.refinitiv.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 20 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: lseg.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: refinitiv.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/refinitiv/security/refinitiv-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

@@ -5,7 +5,7 @@ api_specs:
   label: zkSync Era WebSocket
   slug: era-websocket
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/zksync/asyncapi/zksync-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/zksync/refs/heads/main/asyncapi/zksync-asyncapi.yml
 description: ''
 domains:
 - caa: []

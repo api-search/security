@@ -558,6 +558,12 @@ api_specs:
   slug: corestack-user-groups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/corestack/openapi/corestack-user-groups-api-openapi.yml
+- filename: corestack-identity-api-openapi.yml
+  format: yaml
+  label: CoreStack Identity API
+  slug: corestack-identity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/corestack/openapi/corestack-identity-api-openapi.yml
 description: ''
 domains:
 - caa:

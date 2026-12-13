@@ -66,6 +66,24 @@ api_specs:
   slug: microsoft-onedrive-users-drive-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-users-drive-api-openapi.yml
+- filename: microsoft-onedrive-drive-items-api-openapi.yml
+  format: yaml
+  label: Microsoft OneDrive Drive Items API
+  slug: microsoft-onedrive-drive-items-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-drive-items-api-openapi.yml
+- filename: microsoft-onedrive-drives-api-openapi.yml
+  format: yaml
+  label: Microsoft OneDrive Drives API
+  slug: microsoft-onedrive-drives-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-drives-api-openapi.yml
+- filename: microsoft-onedrive-sharing-api-openapi.yml
+  format: yaml
+  label: Microsoft OneDrive Sharing API
+  slug: microsoft-onedrive-sharing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-onedrive/openapi/microsoft-onedrive-sharing-api-openapi.yml
 description: ''
 domains:
 - caa:

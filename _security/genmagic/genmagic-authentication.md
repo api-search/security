@@ -50,6 +50,12 @@ api_specs:
   slug: genmagic-videos-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/genmagic/openapi/genmagic-videos-api-openapi.yml
+- filename: genmagic-billing-api-openapi.yml
+  format: yaml
+  label: GenMagic Billing API
+  slug: genmagic-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/genmagic/openapi/genmagic-billing-api-openapi.yml
 - filename: genmagic-chat-completions-api-openapi.yml
   format: yaml
   label: GenMagic Chat Completions API
@@ -90,4 +96,7 @@ tags:
 - Generative AI
 - Media
 - Subscription
+- Pay-as-you-go
+- OpenAI-Compatible
+- MCP
 ---

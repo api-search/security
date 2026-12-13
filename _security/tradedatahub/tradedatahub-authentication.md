@@ -53,6 +53,6 @@ tags:
 - Sales Intelligence
 - x402
 - Agent-Native
-- Llms.txt
+- llms.txt
 - OpenAPI
 ---

@@ -39,6 +39,6 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - SEO
 - Artificial Intelligence
-- PrivacyFocused
-- WebUtilities
+- Privacy-Focused
+- Web Utilities
 ---

@@ -31,7 +31,7 @@ source_yaml_url: https://artifacts.apis.io/skuplugs/security/skuplugs-domain-sec
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - E-Commerce
-- InventorySync
+- Inventory Sync
 - No-Code
 - POS Integration
 - Multi-Channel

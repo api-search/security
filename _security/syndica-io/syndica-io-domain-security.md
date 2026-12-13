@@ -5,13 +5,13 @@ api_specs:
   label: Syndica Solana RPC (WebSocket) API
   slug: syndica-solana-rpc-websocket-api
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/syndica-io/asyncapi/syndica-io-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/syndica-io/refs/heads/main/asyncapi/syndica-io-asyncapi.yml
 - filename: syndica-io-asyncapi.yml
   format: yaml
   label: Syndica ChainStream API
   slug: syndica-chainstream-api
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/syndica-io/asyncapi/syndica-io-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/syndica-io/refs/heads/main/asyncapi/syndica-io-asyncapi.yml
 description: ''
 domains:
 - caa: []

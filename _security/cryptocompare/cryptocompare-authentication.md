@@ -52,12 +52,6 @@ api_specs:
   slug: cryptocompare-index-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cryptocompare/openapi/cryptocompare-index-api-openapi.yml
-- filename: cryptocompare-news-api-openapi.yml
-  format: yaml
-  label: CryptoCompare News API
-  slug: cryptocompare-news-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cryptocompare/openapi/cryptocompare-news-api-openapi.yml
 - filename: cryptocompare-on-chain-api-openapi.yml
   format: yaml
   label: CryptoCompare On-Chain API
@@ -100,6 +94,12 @@ api_specs:
   slug: cryptocompare-top-lists-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cryptocompare/openapi/cryptocompare-top-lists-api-openapi.yml
+- filename: cryptocompare-news-api-openapi.yml
+  format: yaml
+  label: CryptoCompare News API
+  slug: cryptocompare-news-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cryptocompare/openapi/cryptocompare-news-api-openapi.yml
 - filename: cryptocompare-orderbook-api-openapi.yml
   format: yaml
   label: CryptoCompare Orderbook API

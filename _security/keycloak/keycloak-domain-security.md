@@ -132,6 +132,12 @@ api_specs:
   slug: keycloak-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/keycloak/openapi/keycloak-workflows-api-openapi.yml
+- filename: keycloak-clients-v2-api-openapi.yml
+  format: yaml
+  label: Keycloak Clients (v2) API
+  slug: keycloak-clients-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/keycloak/openapi/keycloak-clients-v2-api-openapi.yml
 - filename: keycloak-realms-api-openapi.yml
   format: yaml
   label: Keycloak Realms API
@@ -143,11 +149,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: keycloak.org
   spf: true
 hosts:
-- cert_expires: Sep 18 02:17:21 2026 GMT
+- cert_expires: Jan 16 09:53:51 2027 GMT
   host: www.keycloak.org
   hsts: false
   https: true
@@ -165,7 +174,7 @@ slug: keycloak-domain-security
 source_filename: keycloak-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.keycloak.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 02:17:21 2026 GMT\n  hsts: false\ndomains:\n- domain: keycloak.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.keycloak.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 09:53:51 2027 GMT\n  hsts: false\ndomains:\n- domain: keycloak.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/keycloak/security/keycloak-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

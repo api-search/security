@@ -26,7 +26,7 @@ slug: kaco-new-energy-domain-security
 source_filename: kaco-new-energy-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: kaco-newenergy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  4 15:07:00 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: kaco-newenergy.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: kaco-newenergy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  4 15:07:00 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: kaco-newenergy.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
 source_yaml_url: https://artifacts.apis.io/kaco-new-energy/security/kaco-new-energy-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:

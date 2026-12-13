@@ -65,7 +65,7 @@ slug: capgo-app-trust-center
 source_filename: capgo-app-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-11-03'\nmethod: searched\nprobe: true\nsource: https://trust.capgo.app/\nurl: https://trust.capgo.app/\ncertifications:\n- SOC 2\n- ISO 27001\n- GDPR\nevidence:\n- source: https://trust.capgo.app/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-11-04'\nmethod: searched\nprobe: true\nsource: https://trust.capgo.app/\nurl: https://trust.capgo.app/\ncertifications:\n- SOC 2\n- ISO 27001\n- GDPR\nevidence:\n- source: https://trust.capgo.app/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/capgo-app/security/capgo-app-trust-center.yml
 summary_line: SOC 2, ISO 27001, GDPR
 tags:

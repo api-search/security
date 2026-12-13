@@ -27,7 +27,7 @@ description: ''
 kind: authentication
 layout: security
 mechanism_count: 2
-method: derived
+method: searched
 name: FinData Authentication
 name_suffix: Authentication
 oauth_flows:
@@ -57,7 +57,8 @@ slug: findata-com-authentication
 source_filename: findata-com-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-11-13'\nmethod: derived\nsource: openapi/findata-com-openapi.json\nsummary:\n  types:\n  - http\n  - oauth2\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: OAuth\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://ep-proud-butterfly-beqp77bl.neonauth.c-9.us-east-2.aws.neon.tech/neondb/auth/oauth2/authorize\n    tokenUrl: https://ep-proud-butterfly-beqp77bl.neonauth.c-9.us-east-2.aws.neon.tech/neondb/auth/oauth2/token\n    scopes: 1\n  description: Authorization code with PKCE. Include resource=https://api.findata.com in both\n    authorization and token requests.\n  sources:\n  - openapi/findata-com-openapi.json\n- name: BearerKey\n  type: http\n  scheme: bearer\n  description: Legacy operator key, when configured.\n  sources:\n  - openapi/findata-com-openapi.json\n"
+source_yaml: "generated: '2026-12-03'\nmethod: searched\nsource: https://findata.com/auth.md\nsummary:\n  types:\n  - http\n  - oauth2\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: OAuth\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://ep-proud-butterfly-beqp77bl.neonauth.c-9.us-east-2.aws.neon.tech/neondb/auth/oauth2/authorize\n    tokenUrl: https://ep-proud-butterfly-beqp77bl.neonauth.c-9.us-east-2.aws.neon.tech/neondb/auth/oauth2/token\n    scopes: 1\n  description: Authorization code with PKCE. Include resource=https://api.findata.com in both authorization and token requests.\n  sources:\n  - openapi/findata-com-openapi.json\n- name: BearerKey\n  type: http\n  scheme: bearer\n  description: Legacy operator key, when configured.\n  sources:\n  - openapi/findata-com-openapi.json\ndocs: https://findata.com/auth.md\nresources:\n- resource: https://api.findata.com\n  protected_resource_metadata: https://api.findata.com/.well-known/oauth-protected-resource\n\
+  \  token: short-lived API-scoped token via https://api.findata.com/access; no refresh token\n- resource: https://mcp.findata.com/mcp\n  protected_resource_metadata: https://mcp.findata.com/.well-known/oauth-protected-resource/mcp\n  scopes:\n  - openid\n  cimd: true\nnote: API and MCP tokens are distinct audiences and not interchangeable.\n"
 source_yaml_url: https://artifacts.apis.io/findata-com/authentication/findata-com-authentication.yml
 summary_line: http/oauth2 · 2 schemes
 tags:
@@ -65,4 +66,6 @@ tags:
 - SEC Fundamentals
 - Market Data
 - Research
+- SEC Filings
+- MCP
 ---

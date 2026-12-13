@@ -6,12 +6,6 @@ api_specs:
   slug: kraken-spot-websocket-api-v2
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/kraken/asyncapi/kraken-asyncapi.yml
-- filename: kraken-earn-api-openapi.yml
-  format: yaml
-  label: Kraken Earn API
-  slug: kraken-earn-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kraken/openapi/kraken-earn-api-openapi.yml
 - filename: kraken-account-api-openapi.yml
   format: yaml
   label: Kraken Account API
@@ -54,24 +48,12 @@ api_specs:
   slug: kraken-history-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kraken/openapi/kraken-history-api-openapi.yml
-- filename: kraken-market-data-api-openapi.yml
-  format: yaml
-  label: Kraken Market Data API
-  slug: kraken-market-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kraken/openapi/kraken-market-data-api-openapi.yml
 - filename: kraken-subaccounts-api-openapi.yml
   format: yaml
   label: Kraken Subaccounts API
   slug: kraken-subaccounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kraken/openapi/kraken-subaccounts-api-openapi.yml
-- filename: kraken-trading-api-openapi.yml
-  format: yaml
-  label: Kraken Trading API
-  slug: kraken-trading-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kraken/openapi/kraken-trading-api-openapi.yml
 - filename: kraken-transfers-api-openapi.yml
   format: yaml
   label: Kraken Transfers API
@@ -96,6 +78,18 @@ api_specs:
   slug: kraken-transparency-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kraken/openapi/kraken-transparency-api-openapi.yml
+- filename: kraken-market-data-api-openapi.yml
+  format: yaml
+  label: Kraken Market Data API
+  slug: kraken-market-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kraken/openapi/kraken-market-data-api-openapi.yml
+- filename: kraken-trading-api-openapi.yml
+  format: yaml
+  label: Kraken Trading API
+  slug: kraken-trading-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kraken/openapi/kraken-trading-api-openapi.yml
 certification_count: 4
 certifications:
 - SOC 2

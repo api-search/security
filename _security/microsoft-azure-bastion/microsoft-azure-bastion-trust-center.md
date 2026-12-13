@@ -12,6 +12,18 @@ api_specs:
   slug: microsoft-azure-bastion-bastionshareablelink-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-bastion/openapi/microsoft-azure-bastion-bastionshareablelink-api-openapi.yml
+- filename: microsoft-azure-bastion-bastion-hosts-api-openapi.yml
+  format: yaml
+  label: Azure Bastion Bastion Hosts API
+  slug: microsoft-azure-bastion-bastion-hosts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-bastion/openapi/microsoft-azure-bastion-bastion-hosts-api-openapi.yml
+- filename: microsoft-azure-bastion-operations-api-openapi.yml
+  format: yaml
+  label: Azure Bastion Operations API
+  slug: microsoft-azure-bastion-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-bastion/openapi/microsoft-azure-bastion-operations-api-openapi.yml
 certification_count: 1
 certifications:
 - GDPR

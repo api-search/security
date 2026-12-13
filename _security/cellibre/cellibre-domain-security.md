@@ -44,6 +44,6 @@ tags:
 - Biotechnology
 - Synthetic Biology
 - Precision Fermentation
-- sustainable-manufacturing
-- microbial-engineering
+- Sustainable Manufacturing
+- Microbial Engineering
 ---

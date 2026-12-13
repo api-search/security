@@ -39,5 +39,6 @@ summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - QR Codes
 - Privacy
+- No Sign Up
 - Static Generation
 ---

@@ -63,6 +63,18 @@ api_specs:
   slug: swaggerhub-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/swaggerhub/openapi/swaggerhub-templates-api-openapi.yml
+- filename: swaggerhub-api-references-api-openapi.yml
+  format: yaml
+  label: SwaggerHub API References API
+  slug: swaggerhub-api-references-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/swaggerhub/openapi/swaggerhub-api-references-api-openapi.yml
+- filename: swaggerhub-notifications-api-openapi.yml
+  format: yaml
+  label: SwaggerHub Notifications API
+  slug: swaggerhub-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/swaggerhub/openapi/swaggerhub-notifications-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

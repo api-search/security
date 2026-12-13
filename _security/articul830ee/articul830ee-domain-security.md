@@ -35,5 +35,5 @@ tags:
 - Generative AI
 - Enterprise
 - Platform
-- DomainSpecific
+- Domain Specific
 ---

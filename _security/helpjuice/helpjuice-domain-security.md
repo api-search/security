@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: helpjuice-openapi-generated.yml
-  format: yaml
-  label: Helpjuice API
-  slug: helpjuice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/helpjuice/openapi/_ae-authored/helpjuice-openapi-generated.yml
 - filename: helpjuice-categories-api-openapi.yml
   format: yaml
   label: Helpjuice Categories API

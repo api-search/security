@@ -35,5 +35,5 @@ tags:
 - Culinary
 - Software-as-a-Service
 - Resource Planning
-- RestaurantTech
+- Restaurant Tech
 ---

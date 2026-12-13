@@ -37,7 +37,7 @@ source_yaml_url: https://artifacts.apis.io/easyar-crs-api/authentication/easyar-
 summary_line: 2 schemes
 tags:
 - Augmented Reality
-- ar-sdk
+- AR Sdk
 - Cloud Recognition
 - Image Recognition
 - Spatial Computing

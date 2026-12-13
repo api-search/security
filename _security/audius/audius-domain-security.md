@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: audius-challenges-api-openapi.yml
-  format: yaml
-  label: Audius Challenges API
-  slug: audius-challenges-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/audius/openapi/audius-challenges-api-openapi.yml
 - filename: audius-cid-data-api-openapi.yml
   format: yaml
   label: Audius Cid Data API
@@ -120,30 +114,54 @@ api_specs:
   slug: audius-wallet-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/audius/openapi/audius-wallet-api-openapi.yml
+- filename: audius-challenges-api-openapi.yml
+  format: yaml
+  label: Audius Challenges API
+  slug: audius-challenges-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audius/openapi/audius-challenges-api-openapi.yml
+- filename: audius-fan-club-api-openapi.yml
+  format: yaml
+  label: Audius Fan Club API
+  slug: audius-fan-club-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audius/openapi/audius-fan-club-api-openapi.yml
+- filename: audius-tracks-api-openapi.yml
+  format: yaml
+  label: Audius Tracks API
+  slug: audius-tracks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/audius/openapi/audius-tracks-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: audius.co
   spf: true
 - caa: []
   dmarc: true
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: audius.org
   spf: true
 hosts:
-- cert_expires: Oct  3 17:13:14 2026 GMT
+- cert_expires: Mar  3 23:43:25 2027 GMT
   host: audius.co
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  4 07:52:07 2026 GMT
+- cert_expires: Feb 28 19:15:31 2027 GMT
   host: docs.audius.org
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 12 20:48:33 2026 GMT
+- cert_expires: Feb  6 06:14:49 2027 GMT
   host: api.audius.co
   hsts: true
   hsts_max_age: 15724800
@@ -162,7 +180,7 @@ slug: audius-domain-security
 source_filename: audius-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: audius.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 17:13:14 2026 GMT\n  hsts: false\n- host: docs.audius.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  4 07:52:07 2026 GMT\n  hsts: false\n- host: api.audius.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 20:48:33 2026 GMT\n  hsts: true\n  hsts_max_age: 15724800\ndomains:\n- domain: audius.co\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n- domain: audius.org\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: audius.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 23:43:25 2027 GMT\n  hsts: false\n- host: docs.audius.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 19:15:31 2027 GMT\n  hsts: false\n- host: api.audius.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 06:14:49 2027 GMT\n  hsts: true\n  hsts_max_age: 15724800\ndomains:\n- domain: audius.co\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: audius.org\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/audius/security/audius-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

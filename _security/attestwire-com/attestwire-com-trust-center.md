@@ -74,7 +74,7 @@ source_yaml_url: https://artifacts.apis.io/attestwire-com/security/attestwire-co
 summary_line: GDPR
 tags:
 - Attestwire
-- e-invoice
+- E-invoice
 - Validation
 - XRechnung
 - Peppol

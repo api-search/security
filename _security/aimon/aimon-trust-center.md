@@ -28,6 +28,6 @@ tags:
 - LLM Guardrails
 - RAG
 - AI Governance
-- Trustworthy AI
+- TrustworthyAI
 trust_url: https://www.aimon.ai/trust
 ---

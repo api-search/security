@@ -104,7 +104,7 @@ source_yaml_url: https://artifacts.apis.io/amazon-cloudtrail/security/amazon-clo
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Amazon Web Services
-- CloudTrail
+- Cloud Trail
 - Audit
 - Compliance
 - Governance

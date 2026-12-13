@@ -108,6 +108,60 @@ api_specs:
   slug: sharepoint-sites-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sharepoint/openapi/sharepoint-sites-user-api-openapi.yml
+- filename: sharepoint-batch-api-openapi.yml
+  format: yaml
+  label: Microsoft SharePoint Batch API
+  slug: sharepoint-batch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sharepoint/openapi/sharepoint-batch-api-openapi.yml
+- filename: sharepoint-files-api-openapi.yml
+  format: yaml
+  label: Microsoft SharePoint Files API
+  slug: sharepoint-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sharepoint/openapi/sharepoint-files-api-openapi.yml
+- filename: sharepoint-items-api-openapi.yml
+  format: yaml
+  label: Microsoft SharePoint Items API
+  slug: sharepoint-items-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sharepoint/openapi/sharepoint-items-api-openapi.yml
+- filename: sharepoint-listitems-api-openapi.yml
+  format: yaml
+  label: Microsoft SharePoint List Items API
+  slug: sharepoint-listitems-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sharepoint/openapi/sharepoint-listitems-api-openapi.yml
+- filename: sharepoint-lists-api-openapi.yml
+  format: yaml
+  label: Microsoft SharePoint Lists API
+  slug: sharepoint-lists-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sharepoint/openapi/sharepoint-lists-api-openapi.yml
+- filename: sharepoint-search-api-openapi.yml
+  format: yaml
+  label: Microsoft SharePoint Search API
+  slug: sharepoint-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sharepoint/openapi/sharepoint-search-api-openapi.yml
+- filename: sharepoint-site-api-openapi.yml
+  format: yaml
+  label: Microsoft SharePoint Site API
+  slug: sharepoint-site-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sharepoint/openapi/sharepoint-site-api-openapi.yml
+- filename: sharepoint-sites-api-openapi.yml
+  format: yaml
+  label: Microsoft SharePoint Sites API
+  slug: sharepoint-sites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sharepoint/openapi/sharepoint-sites-api-openapi.yml
+- filename: sharepoint-user-profiles-api-openapi.yml
+  format: yaml
+  label: Microsoft SharePoint User Profiles API
+  slug: sharepoint-user-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sharepoint/openapi/sharepoint-user-profiles-api-openapi.yml
 certification_count: 15
 certifications:
 - SOC 1 Type 2

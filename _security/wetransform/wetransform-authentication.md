@@ -2,12 +2,48 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: wetransform-openapi-generated.yml
+- filename: wetransform-callback-api-openapi.yml
   format: yaml
-  label: WeTransform API
-  slug: wetransform-api
+  label: WeTransform Callback API
+  slug: wetransform-callback-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/wetransform/openapi/_ae-authored/wetransform-openapi-generated.yml
+  url: https://artifacts.apis.io/wetransform/openapi/wetransform-callback-api-openapi.yml
+- filename: wetransform-en-api-openapi.yml
+  format: yaml
+  label: WeTransform En API
+  slug: wetransform-en-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wetransform/openapi/wetransform-en-api-openapi.yml
+- filename: wetransform-orders-api-openapi.yml
+  format: yaml
+  label: WeTransform Orders API
+  slug: wetransform-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wetransform/openapi/wetransform-orders-api-openapi.yml
+- filename: wetransform-power-functions-api-openapi.yml
+  format: yaml
+  label: WeTransform Power Functions API
+  slug: wetransform-power-functions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wetransform/openapi/wetransform-power-functions-api-openapi.yml
+- filename: wetransform-products-api-openapi.yml
+  format: yaml
+  label: WeTransform Products API
+  slug: wetransform-products-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wetransform/openapi/wetransform-products-api-openapi.yml
+- filename: wetransform-sender-api-openapi.yml
+  format: yaml
+  label: WeTransform Sender API
+  slug: wetransform-sender-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wetransform/openapi/wetransform-sender-api-openapi.yml
+- filename: wetransform-transformation-api-openapi.yml
+  format: yaml
+  label: WeTransform Transformation API
+  slug: wetransform-transformation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wetransform/openapi/wetransform-transformation-api-openapi.yml
 auth_types: []
 description: Authentication is performed using HMAC SHA256 signatures included as query parameters in a signed URL.
 kind: authentication

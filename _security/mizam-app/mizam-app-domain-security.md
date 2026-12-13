@@ -31,7 +31,7 @@ summary_line: TLSv1.3
 tags:
 - Restaurant
 - QR Menu
-- DigitalMenu
+- Digital Menu
 - Ordering
 - Software-as-a-Service
 ---

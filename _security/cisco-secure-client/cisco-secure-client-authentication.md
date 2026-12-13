@@ -58,19 +58,30 @@ schemes:
 - name: basicAuth
   scheme: basic
   sources:
-  - openapi/cisco-secure-client-openapi.yml
+  - openapi/cisco-secure-client-access-policies-api-openapi.yml
+  - openapi/cisco-secure-client-access-rules-api-openapi.yml
+  - openapi/cisco-secure-client-authentication-api-openapi.yml
+  - openapi/cisco-secure-client-devices-api-openapi.yml
+  - openapi/cisco-secure-client-hosts-api-openapi.yml
+  - openapi/cisco-secure-client-networkobjects-api-openapi.yml
   type: http
 - in: header
   name: tokenAuth
   parameter: X-auth-access-token
   sources:
-  - openapi/cisco-secure-client-openapi.yml
+  - openapi/cisco-secure-client-access-policies-api-openapi.yml
+  - openapi/cisco-secure-client-access-rules-api-openapi.yml
+  - openapi/cisco-secure-client-authentication-api-openapi.yml
+  - openapi/cisco-secure-client-devices-api-openapi.yml
+  - openapi/cisco-secure-client-hosts-api-openapi.yml
+  - openapi/cisco-secure-client-networkobjects-api-openapi.yml
   type: apiKey
 slug: cisco-secure-client-authentication
 source_filename: cisco-secure-client-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/cisco-secure-client-openapi.yml\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - header\nschemes:\n- name: basicAuth\n  type: http\n  scheme: basic\n  sources:\n  - openapi/cisco-secure-client-openapi.yml\n- name: tokenAuth\n  type: apiKey\n  in: header\n  parameter: X-auth-access-token\n  sources:\n  - openapi/cisco-secure-client-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: derived\nsource: openapi/cisco-secure-client-access-policies-api-openapi.yml, openapi/cisco-secure-client-access-rules-api-openapi.yml,\n  openapi/cisco-secure-client-authentication-api-openapi.yml, openapi/cisco-secure-client-devices-api-openapi.yml,\n  openapi/cisco-secure-client-hosts-api-openapi.yml, openapi/cisco-secure-client-networkobjects-api-openapi.yml\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - header\nschemes:\n- name: basicAuth\n  type: http\n  scheme: basic\n  sources:\n  - openapi/cisco-secure-client-access-policies-api-openapi.yml\n  - openapi/cisco-secure-client-access-rules-api-openapi.yml\n  - openapi/cisco-secure-client-authentication-api-openapi.yml\n  - openapi/cisco-secure-client-devices-api-openapi.yml\n  - openapi/cisco-secure-client-hosts-api-openapi.yml\n  - openapi/cisco-secure-client-networkobjects-api-openapi.yml\n- name: tokenAuth\n  type: apiKey\n  in: header\n  parameter: X-auth-access-token\n\
+  \  sources:\n  - openapi/cisco-secure-client-access-policies-api-openapi.yml\n  - openapi/cisco-secure-client-access-rules-api-openapi.yml\n  - openapi/cisco-secure-client-authentication-api-openapi.yml\n  - openapi/cisco-secure-client-devices-api-openapi.yml\n  - openapi/cisco-secure-client-hosts-api-openapi.yml\n  - openapi/cisco-secure-client-networkobjects-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/cisco-secure-client/authentication/cisco-secure-client-authentication.yml
 summary_line: apiKey/http · 2 schemes
 tags:

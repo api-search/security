@@ -431,9 +431,9 @@ source_yaml_url: https://artifacts.apis.io/observepoint/authentication/observepo
 summary_line: apiKey · 1 scheme
 tags:
 - Company
-- web-governance
+- Web Governance
 - Tag Management
-- analytics-validation
+- Analytics Validation
 - Privacy Compliance
 - Consent Management
 - Web Accessibility

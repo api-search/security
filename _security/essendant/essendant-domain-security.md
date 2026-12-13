@@ -59,6 +59,6 @@ tags:
 - B2B
 - EDI
 - E-Commerce
-- JanSan
+- Jan San
 - Food Service
 ---

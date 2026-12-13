@@ -33,6 +33,6 @@ tags:
 - Health
 - Ireland
 - Digital Health
-- BloodTests
+- Blood Tests
 - Artificial Intelligence
 ---

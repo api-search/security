@@ -198,12 +198,6 @@ api_specs:
   slug: bitrix24-widgets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-widgets-api-openapi.yml
-- filename: bitrix24-general-api-openapi.yml
-  format: yaml
-  label: Bitrix24 General API
-  slug: bitrix24-general-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-general-api-openapi.yml
 - filename: bitrix24-mail-api-openapi.yml
   format: yaml
   label: Bitrix24 Mail API
@@ -216,6 +210,96 @@ api_specs:
   slug: bitrix24-note-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-note-api-openapi.yml
+- filename: bitrix24-aiassistant-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Aiassistant API
+  slug: bitrix24-aiassistant-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-aiassistant-api-openapi.yml
+- filename: bitrix24-batch-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Batch API
+  slug: bitrix24-batch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-batch-api-openapi.yml
+- filename: bitrix24-bizprocdesigner-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Bizprocdesigner API
+  slug: bitrix24-bizprocdesigner-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-bizprocdesigner-api-openapi.yml
+- filename: bitrix24-call-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Call API
+  slug: bitrix24-call-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-call-api-openapi.yml
+- filename: bitrix24-catalog-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Catalog API
+  slug: bitrix24-catalog-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-catalog-api-openapi.yml
+- filename: bitrix24-disk-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Disk API
+  slug: bitrix24-disk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-disk-api-openapi.yml
+- filename: bitrix24-forum-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Forum API
+  slug: bitrix24-forum-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-forum-api-openapi.yml
+- filename: bitrix24-humanresources-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Humanresources API
+  slug: bitrix24-humanresources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-humanresources-api-openapi.yml
+- filename: bitrix24-iblock-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Iblock API
+  slug: bitrix24-iblock-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-iblock-api-openapi.yml
+- filename: bitrix24-landing-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Landing API
+  slug: bitrix24-landing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-landing-api-openapi.yml
+- filename: bitrix24-main-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Main API
+  slug: bitrix24-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-main-api-openapi.yml
+- filename: bitrix24-rest-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Rest API
+  slug: bitrix24-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-rest-api-openapi.yml
+- filename: bitrix24-socialnetwork-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Socialnetwork API
+  slug: bitrix24-socialnetwork-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-socialnetwork-api-openapi.yml
+- filename: bitrix24-timeman-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Timeman API
+  slug: bitrix24-timeman-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-timeman-api-openapi.yml
+- filename: bitrix24-vibecodeconnector-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Vibecodeconnector API
+  slug: bitrix24-vibecodeconnector-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-vibecodeconnector-api-openapi.yml
 - filename: bitrix24-ecommerce-api-openapi.yml
   format: yaml
   label: Bitrix24 Ecommerce API
@@ -228,21 +312,33 @@ api_specs:
   slug: bitrix24-work-groups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-work-groups-api-openapi.yml
+- filename: bitrix24-event-log-api-openapi.yml
+  format: yaml
+  label: Bitrix24 Event Log API
+  slug: bitrix24-event-log-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-event-log-api-openapi.yml
+- filename: bitrix24-general-api-openapi.yml
+  format: yaml
+  label: Bitrix24 General API
+  slug: bitrix24-general-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitrix24/openapi/bitrix24-general-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: bitrix24.com
   spf: true
 hosts:
-- cert_expires: Dec 28 10:28:36 2026 GMT
-  host: www.bitrix24.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Aug 10 20:54:18 2026 GMT
+- host: www.bitrix24.com
+  https: false
+- cert_expires: Dec 28 21:37:00 2026 GMT
   host: apidocs.bitrix24.com
   hsts: true
   hsts_max_age: 63072000
@@ -254,14 +350,14 @@ layout: security
 method: probed
 name: Bitrix24 Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Bitrix24, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Bitrix24, probed live across 2 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Bitrix24
 provider_slug: bitrix24
 slug: bitrix24-domain-security
 source_filename: bitrix24-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bitrix24.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 28 10:28:36 2026 GMT\n  hsts: false\n- host: apidocs.bitrix24.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 10 20:54:18 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: bitrix24.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bitrix24.com\n  https: false\n- host: apidocs.bitrix24.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 28 21:37:00 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: bitrix24.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bitrix24/security/bitrix24-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

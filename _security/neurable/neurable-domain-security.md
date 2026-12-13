@@ -81,7 +81,7 @@ tags:
 - Hardware
 - Consumer Electronics
 - Research Tools
-- cognitive-analytics
+- Cognitive Analytics
 - Health Data
 - OAuth
 - Authentication

@@ -32,9 +32,9 @@ source_yaml_url: https://artifacts.apis.io/florence-ebinder/security/florence-eb
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Clinical Trials
-- eRegulatory
+- E Regulatory
 - eISF
-- eBinders
+- E Binders
 - eTMF
 - Clinical Research
 - Healthcare

@@ -30,6 +30,36 @@ api_specs:
   slug: context7-refresh-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/context7/openapi/context7-refresh-api-openapi.yml
+- filename: context7-add-library-api-openapi.yml
+  format: yaml
+  label: Context7 Add Library API
+  slug: context7-add-library-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/context7/openapi/context7-add-library-api-openapi.yml
+- filename: context7-ask-api-openapi.yml
+  format: yaml
+  label: Context7 Ask API
+  slug: context7-ask-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/context7/openapi/context7-ask-api-openapi.yml
+- filename: context7-metrics-api-openapi.yml
+  format: yaml
+  label: Context7 Metrics API
+  slug: context7-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/context7/openapi/context7-metrics-api-openapi.yml
+- filename: context7-search-api-openapi.yml
+  format: yaml
+  label: Context7 Search API
+  slug: context7-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/context7/openapi/context7-search-api-openapi.yml
+- filename: context7-usage-api-openapi.yml
+  format: yaml
+  label: Context7 Usage API
+  slug: context7-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/context7/openapi/context7-usage-api-openapi.yml
 description: ''
 domains:
 - caa: []

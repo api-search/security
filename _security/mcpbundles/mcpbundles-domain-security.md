@@ -51,7 +51,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Directory
-- ManagedCloudPlatforms
+- Managed Cloud Platforms
 - Tools
 - Integration
 ---

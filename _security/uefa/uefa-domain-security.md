@@ -35,5 +35,5 @@ tags:
 - Sports
 - Football
 - Europe
-- GoverningBody
+- Governing Body
 ---

@@ -63,14 +63,14 @@ summary_line: 1 scheme
 tags:
 - Financial market data
 - Real-Time Data
-- stock-market-data
-- forex-data
+- Stock Market Data
+- Forex Data
 - Cryptocurrency Data
-- commodities-data
+- Commodities Data
 - Tick Data
 - WebSocket streaming
 - Fintech
 - Quantitative Trading
 - Market Data API
-- trading-halts
+- Trading Halts
 ---

@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: agno-a2a-api-openapi.yml
-  format: yaml
-  label: Agno A2A API
-  slug: agno-a2a-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agno/openapi/agno-a2a-api-openapi.yml
 - filename: agno-agents-api-openapi.yml
   format: yaml
   label: Agno Agents API
@@ -122,6 +116,42 @@ api_specs:
   slug: agno-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agno/openapi/agno-workflows-api-openapi.yml
+- filename: agno-a2a-api-openapi.yml
+  format: yaml
+  label: Agno A2A API
+  slug: agno-a2a-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agno/openapi/agno-a2a-api-openapi.yml
+- filename: agno-learnings-api-openapi.yml
+  format: yaml
+  label: Agno Learnings API
+  slug: agno-learnings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agno/openapi/agno-learnings-api-openapi.yml
+- filename: agno-media-api-openapi.yml
+  format: yaml
+  label: Agno Media API
+  slug: agno-media-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agno/openapi/agno-media-api-openapi.yml
+- filename: agno-queue-api-openapi.yml
+  format: yaml
+  label: Agno Queue API
+  slug: agno-queue-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agno/openapi/agno-queue-api-openapi.yml
+- filename: agno-service-accounts-api-openapi.yml
+  format: yaml
+  label: Agno Service Accounts API
+  slug: agno-service-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agno/openapi/agno-service-accounts-api-openapi.yml
+- filename: agno-telegram-api-openapi.yml
+  format: yaml
+  label: Agno Telegram API
+  slug: agno-telegram-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agno/openapi/agno-telegram-api-openapi.yml
 - filename: agno-whats-app-api-openapi.yml
   format: yaml
   label: Agno Whats App API
@@ -163,4 +193,12 @@ tags:
 - Machine Learning
 - Open Source
 - Agent Runtime
+- Agno
+- Python
+- Framework
+- Runtime
+- AgentOS
+- Multi-Agent
+- Memory
+- Tools
 ---

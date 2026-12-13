@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/blinkhub-net/security/blinkhub-net-do
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:
 - Artificial Intelligence
-- PressRelease
+- Press Release
 - Media Distribution
 - SEO
 - Automation

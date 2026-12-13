@@ -50,7 +50,7 @@ tags:
 - GDPR
 - OpenAPI
 - MCP
-- Llms.txt
+- llms.txt
 - EU-hosted
 trust_url: https://statable.com/security
 ---

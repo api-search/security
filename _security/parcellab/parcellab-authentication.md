@@ -99,6 +99,30 @@ api_specs:
   slug: parcellab-voucher-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/parcellab/openapi/parcellab-voucher-api-openapi.yml
+- filename: parcellab-campaigns-api-openapi.yml
+  format: yaml
+  label: parcelLab Campaigns API
+  slug: parcellab-campaigns-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/parcellab/openapi/parcellab-campaigns-api-openapi.yml
+- filename: parcellab-orders-api-openapi.yml
+  format: yaml
+  label: parcelLab Orders API
+  slug: parcellab-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/parcellab/openapi/parcellab-orders-api-openapi.yml
+- filename: parcellab-returns-api-openapi.yml
+  format: yaml
+  label: parcelLab Returns API
+  slug: parcellab-returns-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/parcellab/openapi/parcellab-returns-api-openapi.yml
+- filename: parcellab-surveys-api-openapi.yml
+  format: yaml
+  label: parcelLab Surveys API
+  slug: parcellab-surveys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/parcellab/openapi/parcellab-surveys-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

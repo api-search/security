@@ -159,7 +159,7 @@ tags:
 - Artificial Intelligence
 - MCP
 - Automation
-- Human-in-the-Loop
+- Human-in-the-loop
 - Webhook
 - Company
 ---

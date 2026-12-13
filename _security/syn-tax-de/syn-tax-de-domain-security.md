@@ -21,10 +21,10 @@ hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
-name: Syntax Domain Security
+name: syn.tax Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Syntax, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
-provider_name: Syntax
+overview: 'Domain security posture for syn.tax, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+provider_name: syn.tax
 provider_slug: syn-tax-de
 slug: syn-tax-de-domain-security
 source_filename: syn-tax-de-domain-security.yml
@@ -34,9 +34,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/syn-tax-de/security/syn-tax-de-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- AI
 - Tax
-- Germany
-- MCP
-- DATEV
+- Artificial Intelligence
+- Automation
+- German
+- Software-as-a-Service
 ---

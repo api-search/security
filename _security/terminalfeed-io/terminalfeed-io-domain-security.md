@@ -40,9 +40,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/terminalfeed-io/security/terminalfeed-io-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:
-- Crypto
-- Stock Market Data
-- Developer Tools
-- Real-Time Dashboard
-- News Aggregation
+- Company
+- Finance
+- Cryptocurrency
+- Data
+- Dashboards
 ---

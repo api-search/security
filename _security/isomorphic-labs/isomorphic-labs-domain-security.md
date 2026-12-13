@@ -39,7 +39,7 @@ tags:
 - Biotechnology
 - Computational Biology
 - Protein Structure
-- AlphaFold
+- Alpha Fold
 - Generative AI
 - Foundation Models
 - Small Molecule

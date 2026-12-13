@@ -33,7 +33,7 @@ tags:
 - Hardware
 - Semiconductors
 - 5G
-- mmWave
+- MM Wave
 - Wireless
 - RF
 - Connectivity

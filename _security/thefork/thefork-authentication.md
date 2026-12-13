@@ -63,6 +63,18 @@ api_specs:
   slug: thefork-review-flow-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/thefork/openapi/thefork-review-flow-api-openapi.yml
+- filename: thefork-1-api-openapi.yml
+  format: yaml
+  label: TheFork 1 API
+  slug: thefork-1-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thefork/openapi/thefork-1-api-openapi.yml
+- filename: thefork-authentication-api-openapi.yml
+  format: yaml
+  label: TheFork Authentication API
+  slug: thefork-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thefork/openapi/thefork-authentication-api-openapi.yml
 auth_types:
 - apiKey
 - http

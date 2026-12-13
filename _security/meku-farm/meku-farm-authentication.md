@@ -38,7 +38,7 @@ summary_line: 1 scheme
 tags:
 - Human-AI
 - Platform
-- FreeDemo
-- NoPayments
+- Free Demo
+- No Payments
 - Open Source
 ---

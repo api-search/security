@@ -3,6 +3,12 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
+- filename: safetydatasheetapi-v1-api-openapi.yml
+  format: yaml
+  label: SafetyDataSheetAPI v1 API
+  slug: safetydatasheetapi-v1-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/safetydatasheetapi/openapi/safetydatasheetapi-v1-api-openapi.yml
 - filename: safetydatasheetapi-account-api-openapi.yml
   format: yaml
   label: SafetyDataSheetAPI Account API
@@ -67,14 +73,14 @@ summary_line: apiKey/http · 2 schemes
 tags:
 - Safety Data Sheets
 - msds
-- ghs-classification
-- chemical-compliance
+- Ghs Classification
+- Chemical Compliance
 - EHS
 - Regulatory Compliance
 - Document Extraction
 - OCR
-- pdf-to-json
-- data-normalization
+- Pdf to Json
+- Data Normalization
 - ERP Integration
 - PLM
 - Supply Chain

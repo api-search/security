@@ -43,8 +43,8 @@ source_yaml_url: https://artifacts.apis.io/motecloud-io/authentication/motecloud
 summary_line: 3 schemes
 tags:
 - Artificial Intelligence
-- GraphMemory
+- Graph Memory
 - Production
 - Platform
-- MoteCloud
+- Mote Cloud
 ---

@@ -480,28 +480,23 @@ api_specs:
   slug: fastly-time-series-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fastly/openapi/fastly-time-series-api-openapi.yml
-certification_count: 5
-certifications:
-- SOC 2
-- ISO 27001
-- PCI DSS
-- HIPAA
-- GDPR
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: Fastly Trust Center
 name_suffix: Trust Center
-overview: Fastly maintains a public trust center documenting SOC 2, ISO 27001, PCI DSS, HIPAA, and GDPR compliance.
+overview: Fastly maintains a public trust center covering its security and compliance posture.
 provider_name: Fastly
 provider_slug: fastly
 slug: fastly-trust-center
 source_filename: fastly-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://www.fastly.com/compliance\nurl: https://www.fastly.com/compliance\ncertifications:\n- SOC 2\n- ISO 27001\n- PCI DSS\n- HIPAA\n- GDPR\nevidence:\n- source: https://www.fastly.com/compliance\n  keywords:\n  - soc 2\n  - iso 27001\n  - pci dss\n  - hipaa\n  - gdpr\n"
+source_yaml: "generated: '2026-12-08'\nmethod: searched\nprobe: true\nsource: https://www.fastly.com/compliance\nurl: https://www.fastly.com/compliance\nevidence:\n- source: https://www.fastly.com/compliance\n  keywords:\n  - soc 2\n  - iso 27001\n  - pci dss\n  - hipaa\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/fastly/security/fastly-trust-center.yml
-summary_line: SOC 2, ISO 27001, PCI DSS, HIPAA, GDPR
+summary_line: trust center published
 tags:
 - CDN
 - Edge Cloud

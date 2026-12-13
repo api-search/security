@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: zoho-crm-actions-api-openapi.yml
-  format: yaml
-  label: Zoho CRM Actions API
-  slug: zoho-crm-actions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-actions-api-openapi.yml
 - filename: zoho-crm-appointments-s-api-openapi.yml
   format: yaml
   label: Zoho CRM Appointments S API
@@ -30,36 +24,18 @@ api_specs:
   slug: zoho-crm-contact-roles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-contact-roles-api-openapi.yml
-- filename: zoho-crm-contacts-api-openapi.yml
-  format: yaml
-  label: Zoho CRM Contacts API
-  slug: zoho-crm-contacts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-contacts-api-openapi.yml
 - filename: zoho-crm-coql-api-openapi.yml
   format: yaml
   label: Zoho CRM Coql API
   slug: zoho-crm-coql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-coql-api-openapi.yml
-- filename: zoho-crm-deleted-api-openapi.yml
-  format: yaml
-  label: Zoho CRM Deleted API
-  slug: zoho-crm-deleted-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-deleted-api-openapi.yml
 - filename: zoho-crm-email-drafts-api-openapi.yml
   format: yaml
   label: Zoho CRM Email Drafts API
   slug: zoho-crm-email-drafts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-email-drafts-api-openapi.yml
-- filename: zoho-crm-emails-api-openapi.yml
-  format: yaml
-  label: Zoho CRM Emails API
-  slug: zoho-crm-emails-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-emails-api-openapi.yml
 - filename: zoho-crm-emails-sharing-details-api-openapi.yml
   format: yaml
   label: Zoho CRM Emails Sharing Details API
@@ -102,12 +78,6 @@ api_specs:
   slug: zoho-crm-layouts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-layouts-api-openapi.yml
-- filename: zoho-crm-leads-api-openapi.yml
-  format: yaml
-  label: Zoho CRM Leads API
-  slug: zoho-crm-leads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-leads-api-openapi.yml
 - filename: zoho-crm-locking-information-s-api-openapi.yml
   format: yaml
   label: Zoho CRM Locking Information S API
@@ -156,12 +126,6 @@ api_specs:
   slug: zoho-crm-services-s-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-services-s-api-openapi.yml
-- filename: zoho-crm-settings-api-openapi.yml
-  format: yaml
-  label: Zoho CRM Settings API
-  slug: zoho-crm-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-settings-api-openapi.yml
 - filename: zoho-crm-timeline-api-openapi.yml
   format: yaml
   label: Zoho CRM Timeline API
@@ -216,30 +180,72 @@ api_specs:
   slug: zoho-crm-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-apis-api-openapi.yml
+- filename: zoho-crm-actions-api-openapi.yml
+  format: yaml
+  label: Zoho CRM Actions API
+  slug: zoho-crm-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-actions-api-openapi.yml
+- filename: zoho-crm-contacts-api-openapi.yml
+  format: yaml
+  label: Zoho CRM Contacts API
+  slug: zoho-crm-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-contacts-api-openapi.yml
+- filename: zoho-crm-deleted-api-openapi.yml
+  format: yaml
+  label: Zoho CRM Deleted API
+  slug: zoho-crm-deleted-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-deleted-api-openapi.yml
+- filename: zoho-crm-emails-api-openapi.yml
+  format: yaml
+  label: Zoho CRM Emails API
+  slug: zoho-crm-emails-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-emails-api-openapi.yml
+- filename: zoho-crm-leads-api-openapi.yml
+  format: yaml
+  label: Zoho CRM Leads API
+  slug: zoho-crm-leads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-leads-api-openapi.yml
+- filename: zoho-crm-settings-api-openapi.yml
+  format: yaml
+  label: Zoho CRM Settings API
+  slug: zoho-crm-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-crm/openapi/zoho-crm-settings-api-openapi.yml
 description: ''
 domains:
 - caa:
-  - 0 issue "letsencrypt.org"
   - 0 issue "sectigo.com"
   - 0 issue "digicert.com"
+  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: zoho.com
   spf: true
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: zohoapis.com
   spf: true
 hosts:
-- cert_expires: Sep 26 23:59:59 2026 GMT
+- cert_expires: Mar 25 23:59:59 2027 GMT
   host: www.zoho.com
   hsts: true
   hsts_max_age: 64072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 27 23:59:59 2026 GMT
+- cert_expires: Apr 16 23:59:59 2027 GMT
   host: www.zohoapis.com
   hsts: null
   https: true
@@ -257,7 +263,7 @@ slug: zoho-crm-domain-security
 source_filename: zoho-crm-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.zoho.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 64072000\n- host: www.zohoapis.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 27 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: zoho.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: zohoapis.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.zoho.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 25 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 64072000\n- host: www.zohoapis.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 16 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: zoho.com\n  dnssec: false\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n- domain: zohoapis.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/zoho-crm/security/zoho-crm-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

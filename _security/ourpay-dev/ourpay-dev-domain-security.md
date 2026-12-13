@@ -33,5 +33,5 @@ tags:
 - Payments
 - Fintech
 - Developer Tools
-- PaymentsPlatform
+- Payments Platform
 ---

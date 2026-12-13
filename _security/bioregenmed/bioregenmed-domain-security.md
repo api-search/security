@@ -28,7 +28,7 @@ summary_line: no transport/DNS hardening detected
 tags:
 - Biomedical
 - Materials
-- TissueRepair
+- Tissue Repair
 - China
 - Medical Devices
 ---

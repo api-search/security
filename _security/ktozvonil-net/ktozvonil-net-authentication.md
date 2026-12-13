@@ -63,7 +63,7 @@ summary_line: http · 1 scheme
 tags:
 - Telecommunications
 - Spam Detection
-- CommunityReviews
+- Community Reviews
 - Russian
 - Phone Number Lookup
 ---

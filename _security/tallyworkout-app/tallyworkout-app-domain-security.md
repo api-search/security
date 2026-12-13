@@ -43,8 +43,8 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Fitness
-- AI
+- Artificial Intelligence
 - Mobile
-- Workout
+- Workouts
 - Health
 ---

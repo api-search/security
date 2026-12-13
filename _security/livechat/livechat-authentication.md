@@ -7,7 +7,7 @@ api_specs:
   label: LiveChat Webhooks and RTM API
   slug: webhooks-and-rtm
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/livechat/openapi/livechat-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/livechat/refs/heads/main/openapi/livechat-asyncapi.yml
 - filename: livechat-chats-api-openapi.yml
   format: yaml
   label: LiveChat Chats API

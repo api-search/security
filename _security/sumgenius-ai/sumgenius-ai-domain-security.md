@@ -34,7 +34,7 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/sumgenius-ai/security/sumgenius-ai-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- Chatbot
+- Chatbots
 - DM Automation
 - Appointment Booking
 - Lead Capture

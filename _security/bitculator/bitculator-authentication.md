@@ -122,7 +122,7 @@ source_yaml_url: https://artifacts.apis.io/bitculator/authentication/bitculator-
 summary_line: http · 1 scheme
 tags:
 - Cryptocurrency
-- crypto-market-data
+- Crypto Market Data
 - Blockchain
 - Finance
 - Fintech

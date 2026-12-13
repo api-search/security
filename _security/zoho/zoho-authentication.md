@@ -62,12 +62,6 @@ api_specs:
   slug: zoho-accounttimeentry-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-accounttimeentry-api-openapi.yml
-- filename: zoho-actions-api-openapi.yml
-  format: yaml
-  label: Zoho Actions API
-  slug: zoho-actions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho/openapi/zoho-actions-api-openapi.yml
 - filename: zoho-activity-api-openapi.yml
   format: yaml
   label: Zoho Activity API
@@ -320,12 +314,6 @@ api_specs:
   slug: zoho-contactprofile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-contactprofile-api-openapi.yml
-- filename: zoho-contacts-api-openapi.yml
-  format: yaml
-  label: Zoho Contacts API
-  slug: zoho-contacts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho/openapi/zoho-contacts-api-openapi.yml
 - filename: zoho-contacttimeentry-api-openapi.yml
   format: yaml
   label: Zoho Contact Time Entry API
@@ -380,12 +368,6 @@ api_specs:
   slug: zoho-data-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-data-apis-api-openapi.yml
-- filename: zoho-deleted-api-openapi.yml
-  format: yaml
-  label: Zoho Deleted API
-  slug: zoho-deleted-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho/openapi/zoho-deleted-api-openapi.yml
 - filename: zoho-department-api-openapi.yml
   format: yaml
   label: Zoho Department API
@@ -422,12 +404,6 @@ api_specs:
   slug: zoho-emailfailurealert-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-emailfailurealert-api-openapi.yml
-- filename: zoho-emails-api-openapi.yml
-  format: yaml
-  label: Zoho Emails API
-  slug: zoho-emails-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho/openapi/zoho-emails-api-openapi.yml
 - filename: zoho-emails-sharing-details-api-openapi.yml
   format: yaml
   label: Zoho Emails Sharing Details API
@@ -608,12 +584,6 @@ api_specs:
   slug: zoho-layouts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-layouts-api-openapi.yml
-- filename: zoho-leads-api-openapi.yml
-  format: yaml
-  label: Zoho Leads API
-  slug: zoho-leads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho/openapi/zoho-leads-api-openapi.yml
 - filename: zoho-license-api-openapi.yml
   format: yaml
   label: Zoho License API
@@ -764,12 +734,6 @@ api_specs:
   slug: zoho-services-s-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-services-s-api-openapi.yml
-- filename: zoho-settings-api-openapi.yml
-  format: yaml
-  label: Zoho Settings API
-  slug: zoho-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zoho/openapi/zoho-settings-api-openapi.yml
 - filename: zoho-sharing-collaboration-apis-api-openapi.yml
   format: yaml
   label: Zoho Sharing & Collaboration APIs API
@@ -998,6 +962,12 @@ api_specs:
   slug: zoho-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-apis-api-openapi.yml
+- filename: zoho-actions-api-openapi.yml
+  format: yaml
+  label: Zoho Actions API
+  slug: zoho-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho/openapi/zoho-actions-api-openapi.yml
 - filename: zoho-bulk-import-api-openapi.yml
   format: yaml
   label: Zoho Bulk Import API
@@ -1010,12 +980,30 @@ api_specs:
   slug: zoho-business-hour-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-business-hour-api-openapi.yml
+- filename: zoho-contacts-api-openapi.yml
+  format: yaml
+  label: Zoho Contacts API
+  slug: zoho-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho/openapi/zoho-contacts-api-openapi.yml
+- filename: zoho-deleted-api-openapi.yml
+  format: yaml
+  label: Zoho Deleted API
+  slug: zoho-deleted-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho/openapi/zoho-deleted-api-openapi.yml
 - filename: zoho-email-templates-api-openapi.yml
   format: yaml
   label: Zoho Email Templates API
   slug: zoho-email-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-email-templates-api-openapi.yml
+- filename: zoho-emails-api-openapi.yml
+  format: yaml
+  label: Zoho Emails API
+  slug: zoho-emails-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho/openapi/zoho-emails-api-openapi.yml
 - filename: zoho-help-center-api-openapi.yml
   format: yaml
   label: Zoho Help Center API
@@ -1028,12 +1016,24 @@ api_specs:
   slug: zoho-holiday-list-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-holiday-list-api-openapi.yml
+- filename: zoho-leads-api-openapi.yml
+  format: yaml
+  label: Zoho Leads API
+  slug: zoho-leads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho/openapi/zoho-leads-api-openapi.yml
 - filename: zoho-recycle-bin-api-openapi.yml
   format: yaml
   label: Zoho recycle bin API
   slug: zoho-recycle-bin-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho/openapi/zoho-recycle-bin-api-openapi.yml
+- filename: zoho-settings-api-openapi.yml
+  format: yaml
+  label: Zoho Settings API
+  slug: zoho-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho/openapi/zoho-settings-api-openapi.yml
 - filename: zoho-task-comments-api-openapi.yml
   format: yaml
   label: Zoho Task Comments API

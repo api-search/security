@@ -109,6 +109,6 @@ tags:
 - Artificial Intelligence
 - Agents
 - Archives
-- TokenEconomics
+- Token Economics
 - Marketplace
 ---

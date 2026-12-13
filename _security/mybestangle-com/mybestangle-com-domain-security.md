@@ -33,6 +33,6 @@ tags:
 - Photography
 - Image Processing
 - Artificial Intelligence
-- SelfieEnhancement
+- Selfie Enhancement
 - Consumer App
 ---

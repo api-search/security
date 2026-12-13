@@ -66,7 +66,7 @@ summary_line: 1 scheme
 tags:
 - Image Processing
 - Artificial Intelligence
-- PhotoRestoration
+- Photo Restoration
 - Upscaling
 - Multimedia
 ---

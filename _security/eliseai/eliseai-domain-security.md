@@ -4,12 +4,15 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: eliseai.com
   spf: true
 hosts:
-- cert_expires: Sep 29 04:03:22 2026 GMT
-  host: www.eliseai.com
+- cert_expires: Feb 13 03:26:22 2027 GMT
+  host: eliseai.com
   hsts: true
   hsts_max_age: 31536000
   https: true
@@ -27,7 +30,7 @@ slug: eliseai-domain-security
 source_filename: eliseai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.eliseai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 04:03:22 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: eliseai.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: eliseai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 03:26:22 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: eliseai.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/eliseai/security/eliseai-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

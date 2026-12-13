@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: luma-labs-concepts-api-openapi.yml
-  format: yaml
-  label: Luma AI Concepts API
-  slug: luma-labs-concepts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/luma-labs/openapi/luma-labs-concepts-api-openapi.yml
 - filename: luma-labs-credits-api-openapi.yml
   format: yaml
   label: Luma AI Credits API
@@ -20,6 +14,18 @@ api_specs:
   slug: luma-labs-generations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/luma-labs/openapi/luma-labs-generations-api-openapi.yml
+- filename: luma-labs-ping-api-openapi.yml
+  format: yaml
+  label: Luma AI Ping API
+  slug: luma-labs-ping-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/luma-labs/openapi/luma-labs-ping-api-openapi.yml
+- filename: luma-labs-concepts-api-openapi.yml
+  format: yaml
+  label: Luma AI Concepts API
+  slug: luma-labs-concepts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/luma-labs/openapi/luma-labs-concepts-api-openapi.yml
 - filename: luma-labs-image-api-openapi.yml
   format: yaml
   label: Luma AI Image API

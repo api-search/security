@@ -1,16 +1,19 @@
 ---
 api_specs:
-- filename: awardsecrets-com-api-php-api-openapi.yml
+- filename: awardsecrets-com-openapi.yml
   format: yaml
-  label: AwardSecrets Api.php API
-  slug: awardsecrets-com-api-php-api
+  label: AwardSecrets Points API
+  slug: awardsecrets-com-points-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/awardsecrets-com/openapi/awardsecrets-com-api-php-api-openapi.yml
+  url: https://artifacts.apis.io/awardsecrets-com/openapi/awardsecrets-com-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: false
   domain: awardsecrets.com
   spf: true
@@ -33,7 +36,7 @@ slug: awardsecrets-com-domain-security
 source_filename: awardsecrets-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: awardsecrets.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 31 13:03:56 2026 GMT\n  hsts: false\ndomains:\n- domain: awardsecrets.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: awardsecrets.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 31 13:03:56 2026 GMT\n  hsts: false\ndomains:\n- domain: awardsecrets.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/awardsecrets-com/security/awardsecrets-com-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -40,7 +40,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Food Tech
 - HACCP
-- RestaurantSoftware
+- Restaurant Software
 - Artificial Intelligence
 - French
 ---

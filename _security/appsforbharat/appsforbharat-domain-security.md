@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/appsforbharat/security/appsforbharat-
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- SpiritualTech
+- Spiritual Tech
 - Platform
 - India
 - Community

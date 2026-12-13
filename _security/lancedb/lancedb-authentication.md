@@ -27,6 +27,18 @@ api_specs:
   slug: lancedb-transaction-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lancedb/openapi/lancedb-transaction-api-openapi.yml
+- filename: lancedb-data-api-openapi.yml
+  format: yaml
+  label: LanceDB Data API
+  slug: lancedb-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lancedb/openapi/lancedb-data-api-openapi.yml
+- filename: lancedb-tables-api-openapi.yml
+  format: yaml
+  label: LanceDB Tables API
+  slug: lancedb-tables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lancedb/openapi/lancedb-tables-api-openapi.yml
 auth_types:
 - apiKey
 - http

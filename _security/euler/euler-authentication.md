@@ -4,12 +4,6 @@ api_key_in:
 - cookie
 - header
 api_specs:
-- filename: euler-accounts-api-openapi.yml
-  format: yaml
-  label: Euler Finance Accounts API
-  slug: euler-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/euler/openapi/euler-accounts-api-openapi.yml
 - filename: euler-apys-api-openapi.yml
   format: yaml
   label: Euler Finance APYs API
@@ -148,6 +142,30 @@ api_specs:
   slug: euler-securitize-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/euler/openapi/euler-securitize-api-openapi.yml
+- filename: euler-accounts-api-openapi.yml
+  format: yaml
+  label: Euler Finance Accounts API
+  slug: euler-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/euler/openapi/euler-accounts-api-openapi.yml
+- filename: euler-governance-api-openapi.yml
+  format: yaml
+  label: Euler Finance Governance API
+  slug: euler-governance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/euler/openapi/euler-governance-api-openapi.yml
+- filename: euler-auth-api-openapi.yml
+  format: yaml
+  label: Euler Finance Auth API
+  slug: euler-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/euler/openapi/euler-auth-api-openapi.yml
+- filename: euler-curator-api-openapi.yml
+  format: yaml
+  label: Euler Finance Curator API
+  slug: euler-curator-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/euler/openapi/euler-curator-api-openapi.yml
 - filename: euler-graph-ql-api-openapi.yml
   format: yaml
   label: Euler Finance Graph QL API

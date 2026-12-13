@@ -246,6 +246,54 @@ api_specs:
   slug: microsoft-teams-users-userteamwork-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-teams/openapi/microsoft-teams-users-userteamwork-api-openapi.yml
+- filename: microsoft-teams-apps-api-openapi.yml
+  format: yaml
+  label: Microsoft Teams Apps API
+  slug: microsoft-teams-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-teams/openapi/microsoft-teams-apps-api-openapi.yml
+- filename: microsoft-teams-calls-api-openapi.yml
+  format: yaml
+  label: Microsoft Teams Calls API
+  slug: microsoft-teams-calls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-teams/openapi/microsoft-teams-calls-api-openapi.yml
+- filename: microsoft-teams-channels-api-openapi.yml
+  format: yaml
+  label: Microsoft Teams Channels API
+  slug: microsoft-teams-channels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-teams/openapi/microsoft-teams-channels-api-openapi.yml
+- filename: microsoft-teams-members-api-openapi.yml
+  format: yaml
+  label: Microsoft Teams Members API
+  slug: microsoft-teams-members-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-teams/openapi/microsoft-teams-members-api-openapi.yml
+- filename: microsoft-teams-messages-api-openapi.yml
+  format: yaml
+  label: Microsoft Teams Messages API
+  slug: microsoft-teams-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-teams/openapi/microsoft-teams-messages-api-openapi.yml
+- filename: microsoft-teams-online-meetings-api-openapi.yml
+  format: yaml
+  label: Microsoft Teams Online Meetings API
+  slug: microsoft-teams-online-meetings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-teams/openapi/microsoft-teams-online-meetings-api-openapi.yml
+- filename: microsoft-teams-tabs-api-openapi.yml
+  format: yaml
+  label: Microsoft Teams Tabs API
+  slug: microsoft-teams-tabs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-teams/openapi/microsoft-teams-tabs-api-openapi.yml
+- filename: microsoft-teams-teams-api-openapi.yml
+  format: yaml
+  label: Microsoft Teams Teams API
+  slug: microsoft-teams-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-teams/openapi/microsoft-teams-teams-api-openapi.yml
 description: ''
 domains:
 - caa:

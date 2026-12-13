@@ -93,6 +93,42 @@ api_specs:
   slug: expedia-group-shopping-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-shopping-api-openapi.yml
+- filename: expedia-group-flight-details-api-openapi.yml
+  format: yaml
+  label: Expedia Group Flight Details API
+  slug: expedia-group-flight-details-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-flight-details-api-openapi.yml
+- filename: expedia-group-flight-farecalendar-api-openapi.yml
+  format: yaml
+  label: Expedia Group Flight FareCalendar API
+  slug: expedia-group-flight-farecalendar-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-flight-farecalendar-api-openapi.yml
+- filename: expedia-group-flight-flexsearch-api-openapi.yml
+  format: yaml
+  label: Expedia Group Flight FlexSearch API
+  slug: expedia-group-flight-flexsearch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-flight-flexsearch-api-openapi.yml
+- filename: expedia-group-flight-links-api-openapi.yml
+  format: yaml
+  label: Expedia Group Flight Links API
+  slug: expedia-group-flight-links-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-flight-links-api-openapi.yml
+- filename: expedia-group-flight-listings-api-openapi.yml
+  format: yaml
+  label: Expedia Group Flight Listings API
+  slug: expedia-group-flight-listings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-flight-listings-api-openapi.yml
+- filename: expedia-group-merchandising-api-openapi.yml
+  format: yaml
+  label: Expedia Group Merchandising API
+  slug: expedia-group-merchandising-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/expedia-group/openapi/expedia-group-merchandising-api-openapi.yml
 auth_types:
 - apiKey
 - http

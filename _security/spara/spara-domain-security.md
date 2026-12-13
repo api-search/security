@@ -35,6 +35,6 @@ tags:
 - Software-as-a-Service
 - Artificial Intelligence
 - Sales Automation
-- AgentLedGrowth
+- Agent Led Growth
 - CRM Integration
 ---

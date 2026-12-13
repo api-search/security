@@ -102,6 +102,36 @@ api_specs:
   slug: huntress-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/huntress/openapi/huntress-users-api-openapi.yml
+- filename: huntress-pdf-reports-api-openapi.yml
+  format: yaml
+  label: Huntress PDF Reports API
+  slug: huntress-pdf-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/huntress/openapi/huntress-pdf-reports-api-openapi.yml
+- filename: huntress-posture-assessments-api-openapi.yml
+  format: yaml
+  label: Huntress Posture Assessments API
+  slug: huntress-posture-assessments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/huntress/openapi/huntress-posture-assessments-api-openapi.yml
+- filename: huntress-remote-access-api-openapi.yml
+  format: yaml
+  label: Huntress Remote Access API
+  slug: huntress-remote-access-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/huntress/openapi/huntress-remote-access-api-openapi.yml
+- filename: huntress-security-controls-api-openapi.yml
+  format: yaml
+  label: Huntress Security Controls API
+  slug: huntress-security-controls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/huntress/openapi/huntress-security-controls-api-openapi.yml
+- filename: huntress-trials-api-openapi.yml
+  format: yaml
+  label: Huntress Trials API
+  slug: huntress-trials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/huntress/openapi/huntress-trials-api-openapi.yml
 certification_count: 2
 certifications:
 - SOC 2
@@ -118,7 +148,7 @@ slug: huntress-trust-center
 source_filename: huntress-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: searched\nprobe: true\nsource: https://trust.huntress.com/\nurl: https://trust.huntress.com/\ncertifications:\n- SOC 2\n- GDPR\nevidence:\n- source: https://trust.huntress.com/\n  keywords:\n  - soc 2\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://trust.huntress.com/\nurl: https://trust.huntress.com/\ncertifications:\n- SOC 2\n- GDPR\nevidence:\n- source: https://trust.huntress.com/\n  keywords:\n  - soc 2\n  - soc2\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/huntress/security/huntress-trust-center.yml
 summary_line: SOC 2, GDPR
 tags:

@@ -35,5 +35,5 @@ tags:
 - Artificial Intelligence
 - Desktop
 - macOS
-- iPhone
+- I Phone
 ---

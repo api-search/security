@@ -35,7 +35,7 @@ tags:
 - AI Agents
 - MCP
 - A2A
-- Llms.txt
+- llms.txt
 - Business Directory
 - Agent Discoverability
 ---

@@ -32,16 +32,16 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Finance
 - Financial Data
-- stock-market-api
+- Stock Market API
 - Market Data
 - Stocks
 - ETFs
 - Cryptocurrency
 - Foreign Exchange
-- derivatives-options
+- Derivatives Options
 - Fundamentals
 - Insider Trading
-- institutional-13f
+- Institutional 13f
 - ESG
 - Economic Data
 - MCP

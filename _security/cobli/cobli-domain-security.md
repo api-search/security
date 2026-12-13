@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: cobli-openapi-generated.yml
-  format: yaml
-  label: Cobli API
-  slug: cobli-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cobli/openapi/_ae-authored/cobli-openapi-generated.yml
 - filename: cobli-public-api-openapi.yml
   format: yaml
   label: Cobli Public API

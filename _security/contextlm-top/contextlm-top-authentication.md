@@ -38,7 +38,7 @@ summary_line: 1 scheme
 tags:
 - Artificial Intelligence
 - Knowledge Base
-- PrivateDocuments
+- Private Documents
 - ContextOS
-- CreatorSpace
+- Creator Space
 ---

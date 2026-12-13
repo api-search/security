@@ -48,6 +48,6 @@ tags:
 - Microsoft
 - NuGet
 - Package Management
-- WinGet
+- Win Get
 trust_url: https://www.microsoft.com/en-us/trust-center
 ---

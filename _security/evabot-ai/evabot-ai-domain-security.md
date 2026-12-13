@@ -32,7 +32,7 @@ summary_line: TLSv1.2 · DMARC
 tags:
 - Company
 - Artificial Intelligence
-- EmployeeGifting
+- Employee Gifting
 - Software-as-a-Service
 - Platform
 ---

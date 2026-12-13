@@ -432,29 +432,146 @@ api_specs:
   slug: jumpcloud-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-workflows-api-openapi.yml
+- filename: jumpcloud-access-certification-api-openapi.yml
+  format: yaml
+  label: JumpCloud Access Certification API
+  slug: jumpcloud-access-certification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-access-certification-api-openapi.yml
+- filename: jumpcloud-durt-api-openapi.yml
+  format: yaml
+  label: JumpCloud Durt API
+  slug: jumpcloud-durt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-durt-api-openapi.yml
+- filename: jumpcloud-g-suite-import-api-openapi.yml
+  format: yaml
+  label: JumpCloud G Suite Import API
+  slug: jumpcloud-g-suite-import-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-g-suite-import-api-openapi.yml
+- filename: jumpcloud-go-api-openapi.yml
+  format: yaml
+  label: JumpCloud Go API
+  slug: jumpcloud-go-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-go-api-openapi.yml
+- filename: jumpcloud-identity-providers-api-openapi.yml
+  format: yaml
+  label: JumpCloud Identity Providers API
+  slug: jumpcloud-identity-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-identity-providers-api-openapi.yml
+- filename: jumpcloud-office-365-import-api-openapi.yml
+  format: yaml
+  label: JumpCloud Office 365 Import API
+  slug: jumpcloud-office-365-import-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-office-365-import-api-openapi.yml
+- filename: jumpcloud-passwordmanageritem-api-openapi.yml
+  format: yaml
+  label: JumpCloud Password Manager Item API
+  slug: jumpcloud-passwordmanageritem-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-passwordmanageritem-api-openapi.yml
+- filename: jumpcloud-policy-group-associations-api-openapi.yml
+  format: yaml
+  label: JumpCloud Policy Group Associations API
+  slug: jumpcloud-policy-group-associations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-policy-group-associations-api-openapi.yml
+- filename: jumpcloud-policy-group-members-membership-api-openapi.yml
+  format: yaml
+  label: JumpCloud Policy Group Members & Membership API
+  slug: jumpcloud-policy-group-members-membership-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-policy-group-members-membership-api-openapi.yml
+- filename: jumpcloud-policy-group-templates-api-openapi.yml
+  format: yaml
+  label: JumpCloud Policy Group Templates API
+  slug: jumpcloud-policy-group-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-policy-group-templates-api-openapi.yml
+- filename: jumpcloud-policytemplates-api-openapi.yml
+  format: yaml
+  label: JumpCloud Policytemplates API
+  slug: jumpcloud-policytemplates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-policytemplates-api-openapi.yml
+- filename: jumpcloud-radius-servers-api-openapi.yml
+  format: yaml
+  label: JumpCloud RADIUS Servers API
+  slug: jumpcloud-radius-servers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-radius-servers-api-openapi.yml
+- filename: jumpcloud-rules-api-openapi.yml
+  format: yaml
+  label: JumpCloud Rules API
+  slug: jumpcloud-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-rules-api-openapi.yml
+- filename: jumpcloud-search-api-openapi.yml
+  format: yaml
+  label: JumpCloud Search API
+  slug: jumpcloud-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-search-api-openapi.yml
+- filename: jumpcloud-system-group-associations-api-openapi.yml
+  format: yaml
+  label: JumpCloud System Group Associations API
+  slug: jumpcloud-system-group-associations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-system-group-associations-api-openapi.yml
+- filename: jumpcloud-system-group-members-membership-api-openapi.yml
+  format: yaml
+  label: JumpCloud System Group Members & Membership API
+  slug: jumpcloud-system-group-members-membership-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-system-group-members-membership-api-openapi.yml
+- filename: jumpcloud-translation-rules-api-openapi.yml
+  format: yaml
+  label: JumpCloud Translation Rules API
+  slug: jumpcloud-translation-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-translation-rules-api-openapi.yml
+- filename: jumpcloud-user-group-associations-api-openapi.yml
+  format: yaml
+  label: JumpCloud User Group Associations API
+  slug: jumpcloud-user-group-associations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-user-group-associations-api-openapi.yml
+- filename: jumpcloud-user-group-members-membership-api-openapi.yml
+  format: yaml
+  label: JumpCloud User Group Members & Membership API
+  slug: jumpcloud-user-group-members-membership-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/jumpcloud/openapi/jumpcloud-user-group-members-membership-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
-  dnssec: true
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
+  dnssec: false
   domain: jumpcloud.com
   spf: true
 hosts:
-- cert_expires: Sep 13 08:47:43 2026 GMT
+- cert_expires: Feb  3 23:59:59 2027 GMT
   host: jumpcloud.com
-  hsts: false
+  hsts: true
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 27 07:03:18 2026 GMT
+- cert_expires: Jan 26 01:51:48 2027 GMT
   host: docs.jumpcloud.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  5 08:44:56 2026 GMT
+- cert_expires: Jan 31 12:32:16 2027 GMT
   host: console.jumpcloud.com
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: false
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -463,16 +580,16 @@ layout: security
 method: probed
 name: JumpCloud Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for JumpCloud, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for JumpCloud, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: JumpCloud
 provider_slug: jumpcloud
 slug: jumpcloud-domain-security
 source_filename: jumpcloud-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: jumpcloud.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 13 08:47:43 2026 GMT\n  hsts: false\n- host: docs.jumpcloud.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 07:03:18 2026 GMT\n  hsts: false\n- host: console.jumpcloud.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  5 08:44:56 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: jumpcloud.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: jumpcloud.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.jumpcloud.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 01:51:48 2027 GMT\n  hsts: false\n- host: console.jumpcloud.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 12:32:16 2027 GMT\n  hsts: false\ndomains:\n- domain: jumpcloud.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/jumpcloud/security/jumpcloud-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Identity
 - Directory Services

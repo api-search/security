@@ -33,7 +33,7 @@ tags:
 - Company
 - Tokenization
 - OpenAI
-- PromptTools
+- Prompt Tools
 - Artificial Intelligence
 - Utility
 ---

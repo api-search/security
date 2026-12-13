@@ -7,7 +7,7 @@ api_specs:
   label: App Store Server Notifications
   slug: app-store-server-notifications
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/ios/asyncapi/app-store-server-notifications-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/ios/main/asyncapi/app-store-server-notifications-asyncapi.yml
 - filename: ios-accessibilitydeclarations-api-openapi.yml
   format: yaml
   label: iOS AccessibilityDeclarations API

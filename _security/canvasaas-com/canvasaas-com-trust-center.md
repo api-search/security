@@ -21,7 +21,7 @@ summary_line: SOC 2, GDPR
 tags:
 - Artificial Intelligence
 - Strategic Planning
-- BusinessTools
+- Business Tools
 - Presentation Decks
 - Canvas
 trust_url: https://trust.canvasaas.com/

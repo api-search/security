@@ -231,6 +231,84 @@ api_specs:
   slug: forgerock-oauth2-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/forgerock/openapi/forgerock-oauth2-api-openapi.yml
+- filename: forgerock-certificates-api-openapi.yml
+  format: yaml
+  label: ForgeRock Certificates API
+  slug: forgerock-certificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/forgerock/openapi/forgerock-certificates-api-openapi.yml
+- filename: forgerock-content-security-policy-api-openapi.yml
+  format: yaml
+  label: ForgeRock Content Security Policy API
+  slug: forgerock-content-security-policy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/forgerock/openapi/forgerock-content-security-policy-api-openapi.yml
+- filename: forgerock-cookie-domains-api-openapi.yml
+  format: yaml
+  label: ForgeRock Cookie Domains API
+  slug: forgerock-cookie-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/forgerock/openapi/forgerock-cookie-domains-api-openapi.yml
+- filename: forgerock-count-api-openapi.yml
+  format: yaml
+  label: ForgeRock Count API
+  slug: forgerock-count-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/forgerock/openapi/forgerock-count-api-openapi.yml
+- filename: forgerock-csrs-api-openapi.yml
+  format: yaml
+  label: ForgeRock CSRs API
+  slug: forgerock-csrs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/forgerock/openapi/forgerock-csrs-api-openapi.yml
+- filename: forgerock-custom-domains-api-openapi.yml
+  format: yaml
+  label: ForgeRock Custom Domains API
+  slug: forgerock-custom-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/forgerock/openapi/forgerock-custom-domains-api-openapi.yml
+- filename: forgerock-federation-enforcement-api-openapi.yml
+  format: yaml
+  label: ForgeRock Federation Enforcement API
+  slug: forgerock-federation-enforcement-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/forgerock/openapi/forgerock-federation-enforcement-api-openapi.yml
+- filename: forgerock-promotion-api-openapi.yml
+  format: yaml
+  label: ForgeRock Promotion API
+  slug: forgerock-promotion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/forgerock/openapi/forgerock-promotion-api-openapi.yml
+- filename: forgerock-release-api-openapi.yml
+  format: yaml
+  label: ForgeRock Release API
+  slug: forgerock-release-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/forgerock/openapi/forgerock-release-api-openapi.yml
+- filename: forgerock-restart-api-openapi.yml
+  format: yaml
+  label: ForgeRock Restart API
+  slug: forgerock-restart-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/forgerock/openapi/forgerock-restart-api-openapi.yml
+- filename: forgerock-secrets-api-openapi.yml
+  format: yaml
+  label: ForgeRock Secrets API
+  slug: forgerock-secrets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/forgerock/openapi/forgerock-secrets-api-openapi.yml
+- filename: forgerock-sso-cookie-api-openapi.yml
+  format: yaml
+  label: ForgeRock SSO Cookie API
+  slug: forgerock-sso-cookie-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/forgerock/openapi/forgerock-sso-cookie-api-openapi.yml
+- filename: forgerock-variables-api-openapi.yml
+  format: yaml
+  label: ForgeRock Variables API
+  slug: forgerock-variables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/forgerock/openapi/forgerock-variables-api-openapi.yml
 auth_types:
 - apiKey
 - http

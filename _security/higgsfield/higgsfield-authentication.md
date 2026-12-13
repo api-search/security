@@ -34,11 +34,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: searched
-name: Higgsfield Authentication
+name: Higgsfield AI Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Higgsfield secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: Higgsfield
+overview: Higgsfield AI secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Higgsfield AI
 provider_slug: higgsfield
 scheme_count: 1
 schemes:

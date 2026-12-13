@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: nextbillion-ai-openapi-generated.yml
-  format: yaml
-  label: NextBillion AI API
-  slug: nextbillion-ai-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/nextbillion-ai/openapi/_ae-authored/nextbillion-ai-openapi-generated.yml
 - filename: nextbillion-ai-directions-api-openapi.yml
   format: yaml
   label: NextBillion.ai Directions API

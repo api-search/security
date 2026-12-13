@@ -21,6 +21,6 @@ tags:
 - Artificial Intelligence
 - MCP
 - Gateways
-- Human-in-the-Loop
+- Human-in-the-loop
 trust_url: https://actiondock.app/security
 ---

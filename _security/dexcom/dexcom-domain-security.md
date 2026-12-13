@@ -47,23 +47,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: dexcom.com
   spf: true
 hosts:
-- cert_expires: Aug 14 03:00:38 2026 GMT
+- cert_expires: Feb  7 05:39:44 2027 GMT
   host: www.dexcom.com
   hsts: true
-  hsts_max_age: 31536000
+  hsts_max_age: 2592000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 25 05:39:46 2026 GMT
+- cert_expires: Feb 19 03:24:49 2027 GMT
   host: developer.dexcom.com
   hsts: true
   hsts_max_age: 15780000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  8 05:33:10 2026 GMT
+- cert_expires: Feb  3 11:19:19 2027 GMT
   host: api.dexcom.com
   hsts: null
   https: true
@@ -81,7 +84,7 @@ slug: dexcom-domain-security
 source_filename: dexcom-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.dexcom.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 14 03:00:38 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.dexcom.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 25 05:39:46 2026 GMT\n  hsts: true\n  hsts_max_age: 15780000\n- host: api.dexcom.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  8 05:33:10 2026 GMT\n  hsts: null\ndomains:\n- domain: dexcom.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.dexcom.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 05:39:44 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: developer.dexcom.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 03:24:49 2027 GMT\n  hsts: true\n  hsts_max_age: 15780000\n- host: api.dexcom.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 11:19:19 2027 GMT\n  hsts: null\ndomains:\n- domain: dexcom.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/dexcom/security/dexcom-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

@@ -53,6 +53,6 @@ tags:
 - Company
 - Tax
 - Illinois
-- ExitTax
+- Exit Tax
 - Finance
 ---

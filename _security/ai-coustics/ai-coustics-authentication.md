@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: ai-coustics-openapi-generated.yml
+  format: yaml
+  label: ai-coustics API
+  slug: ai-coustics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai-coustics/openapi/_ae-authored/ai-coustics-openapi-generated.yml
 auth_types:
 - licenseKey
 - jwt

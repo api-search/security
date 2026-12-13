@@ -36,9 +36,8 @@ source_yaml: "generated: '2026-11-27'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/trisys-co-uk/security/trisys-co-uk-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- Recruitment
+- Recruiting
 - CRM
-- SaaS
-- API
-- BusinessSoftwareGroup
+- Software-as-a-Service
+- Business Software Group
 ---

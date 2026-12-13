@@ -93,7 +93,7 @@ tags:
 - Open Source
 - Machine Learning
 - Data Science
-- scikit-learn
+- Scikit Learn
 - MLOps
 - Model Evaluation
 - Experiment Tracking

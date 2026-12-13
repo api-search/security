@@ -18,12 +18,6 @@ api_specs:
   slug: elliptic-criteria-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/elliptic/openapi/elliptic-criteria-api-openapi.yml
-- filename: elliptic-customers-api-openapi.yml
-  format: yaml
-  label: Elliptic Customers API
-  slug: elliptic-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/elliptic/openapi/elliptic-customers-api-openapi.yml
 - filename: elliptic-health-api-openapi.yml
   format: yaml
   label: Elliptic Health API
@@ -90,46 +84,57 @@ api_specs:
   slug: elliptic-wallet-workflow-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/elliptic/openapi/elliptic-wallet-workflow-api-openapi.yml
+- filename: elliptic-customers-api-openapi.yml
+  format: yaml
+  label: Elliptic Customers API
+  slug: elliptic-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elliptic/openapi/elliptic-customers-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: elliptic.co
   spf: true
 hosts:
-- cert_expires: Sep 11 18:42:23 2026 GMT
-  host: developers.elliptic.co
-  hsts: null
+- cert_expires: Feb 20 14:48:52 2027 GMT
+  host: www.elliptic.co
+  hsts: true
+  hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan 16 23:59:59 2027 GMT
+- cert_expires: Mar  8 02:40:15 2027 GMT
+  host: developers.elliptic.co
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jun  4 00:51:50 2027 GMT
   host: aml-api.elliptic.co
   hsts: null
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Dec 28 23:59:59 2026 GMT
-  host: sanctions-api.elliptic.co
-  hsts: null
-  https: true
-  tls_version: TLSv1.2
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Elliptic Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Elliptic, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Elliptic, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Elliptic
 provider_slug: elliptic
 slug: elliptic-domain-security
 source_filename: elliptic-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developers.elliptic.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 11 18:42:23 2026 GMT\n  hsts: null\n- host: aml-api.elliptic.co\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 16 23:59:59 2027 GMT\n  hsts: null\n- host: sanctions-api.elliptic.co\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 28 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: elliptic.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.elliptic.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 14:48:52 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.elliptic.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 02:40:15 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: aml-api.elliptic.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  4 00:51:50 2027 GMT\n  hsts: null\ndomains:\n- domain: elliptic.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/elliptic/security/elliptic-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Blockchain
 - Cryptocurrency

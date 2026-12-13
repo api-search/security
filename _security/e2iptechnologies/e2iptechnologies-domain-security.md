@@ -38,7 +38,7 @@ source_yaml_url: https://artifacts.apis.io/e2iptechnologies/security/e2iptechnol
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
-- SmartSurfaces
+- Smart Surfaces
 - IoT
 - Interactive Displays
 ---

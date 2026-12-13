@@ -29,16 +29,19 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: marketdata.app
   spf: true
 hosts:
-- cert_expires: Oct 20 18:45:55 2026 GMT
+- cert_expires: Jan 27 10:13:36 2027 GMT
   host: www.marketdata.app
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 20 18:45:55 2026 GMT
+- cert_expires: Feb 16 08:41:53 2027 GMT
   host: api.marketdata.app
   hsts: true
   hsts_max_age: 2592000
@@ -57,7 +60,7 @@ slug: marketdata-app-domain-security
 source_filename: marketdata-app-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.marketdata.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 20 18:45:55 2026 GMT\n  hsts: false\n- host: api.marketdata.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 20 18:45:55 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: marketdata.app\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.marketdata.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 10:13:36 2027 GMT\n  hsts: false\n- host: api.marketdata.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 08:41:53 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: marketdata.app\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/marketdata-app/security/marketdata-app-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

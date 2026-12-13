@@ -38,6 +38,6 @@ source_yaml_url: https://artifacts.apis.io/danuastrology-com/security/danuastrol
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Astrology
-- BirthChart
+- Birth Chart
 - Planetary Transits
 ---

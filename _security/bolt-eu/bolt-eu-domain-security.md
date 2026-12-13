@@ -1,8 +1,14 @@
 ---
 api_specs:
+- filename: bolt-eu-validateloyaltycard-api-openapi.yml
+  format: yaml
+  label: Bolt ValidateLoyaltyCard API
+  slug: bolt-eu-validateloyaltycard-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-validateloyaltycard-api-openapi.yml
 - filename: bolt-eu-genericclient-api-openapi.yml
   format: yaml
-  label: Bolt GenericClient API
+  label: Bolt Generic Client API
   slug: bolt-eu-genericclient-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-genericclient-api-openapi.yml
@@ -12,27 +18,21 @@ api_specs:
   slug: bolt-eu-pim-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-pim-api-openapi.yml
-- filename: bolt-eu-validateloyaltycard-api-openapi.yml
-  format: yaml
-  label: Bolt ValidateLoyaltyCard API
-  slug: bolt-eu-validateloyaltycard-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-validateloyaltycard-api-openapi.yml
 - filename: bolt-eu-bolt-delivery-api-api-openapi.yml
   format: yaml
-  label: Bolt Delivery API
+  label: Bolt Bolt Delivery API
   slug: bolt-eu-bolt-delivery-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-bolt-delivery-api-api-openapi.yml
 - filename: bolt-eu-bolt-food-api-api-openapi.yml
   format: yaml
-  label: Bolt Food API
+  label: Bolt Bolt Food API
   slug: bolt-eu-bolt-food-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-bolt-food-api-api-openapi.yml
 - filename: bolt-eu-bolt-stores-api-api-openapi.yml
   format: yaml
-  label: Bolt Stores API
+  label: Bolt Bolt Stores API
   slug: bolt-eu-bolt-stores-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bolt-eu/openapi/bolt-eu-bolt-stores-api-api-openapi.yml
@@ -41,11 +41,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: bolt.eu
   spf: true
 hosts:
-- cert_expires: Jan  8 23:59:59 2027 GMT
+- cert_expires: Feb 10 07:04:09 2027 GMT
   host: bolt.eu
   hsts: true
   hsts_max_age: 2592000
@@ -57,7 +60,7 @@ hosts:
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  8 23:59:59 2027 GMT
+- cert_expires: Feb 10 07:04:00 2027 GMT
   host: node.bolt.eu
   hsts: null
   https: true
@@ -75,7 +78,7 @@ slug: bolt-eu-domain-security
 source_filename: bolt-eu-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bolt.eu\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  8 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: developer.bolt.eu\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: node.bolt.eu\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  8 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: bolt.eu\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bolt.eu\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 07:04:09 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: developer.bolt.eu\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: node.bolt.eu\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 07:04:00 2027 GMT\n  hsts: null\ndomains:\n- domain: bolt.eu\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bolt-eu/security/bolt-eu-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

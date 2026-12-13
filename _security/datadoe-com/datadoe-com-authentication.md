@@ -36,10 +36,10 @@ source_yaml: "generated: '2026-11-05'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/datadoe-com/authentication/datadoe-com-authentication.yml
 summary_line: 2 schemes
 tags:
-- DataDoe
+- Data Doe
 - Amazon
 - Artificial Intelligence
 - MCP
-- DataLayer
+- Data Layer
 - Software-as-a-Service
 ---

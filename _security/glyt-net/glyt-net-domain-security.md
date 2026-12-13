@@ -56,7 +56,7 @@ source_yaml_url: https://artifacts.apis.io/glyt-net/security/glyt-net-domain-sec
 summary_line: TLSv1.3 · HSTS
 tags:
 - Company
-- Human-in-the-Loop
+- Human-in-the-loop
 - Agent-Approval
 - Security
 - Automation

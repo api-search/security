@@ -30,8 +30,8 @@ source_yaml_url: https://artifacts.apis.io/encirca-com/authentication/encirca-co
 summary_line: 0 schemes
 tags:
 - Domain Registrar
-- icann-accredited
-- verified-tlds
+- Icann Accredited
+- Verified Tlds
 - Web Hosting
 - SSL
 ---

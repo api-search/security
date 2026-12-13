@@ -81,11 +81,11 @@ source_yaml: "generated: '2026-08-09'\nmethod: searched\nsource: openapi/infoway
 source_yaml_url: https://artifacts.apis.io/infoway-real-time-market-data-api/authentication/infoway-real-time-market-data-api-authentication.yml
 summary_line: apiKey · 3 schemes
 tags:
-- stock-api
-- forex-api
-- crypto-api
-- commodities-api
-- futures-api
+- Stock API
+- Forex API
+- Crypto API
+- Commodities API
+- Futures API
 - Market Data
 - Real-Time Data
 - WebSocket

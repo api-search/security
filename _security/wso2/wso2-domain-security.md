@@ -576,10 +576,10 @@ hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
-name: WSO2 Domain Security
+name: Choreo Labs (formerly WSO2) Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for WSO2, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
-provider_name: WSO2
+overview: 'Domain security posture for Choreo Labs (formerly WSO2), probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+provider_name: Choreo Labs (formerly WSO2)
 provider_slug: wso2
 slug: wso2-domain-security
 source_filename: wso2-domain-security.yml
@@ -598,4 +598,21 @@ tags:
 - REST
 - Identity Federation
 - API Gateway
+- Ai Apps
+- CI/CD
+- Cloud-Native
+- DevOps
+- Developer Portal
+- FinOps
+- IDE
+- Internal Developer Platform
+- Kubernetes
+- Lifecycle
+- Observability
+- Orchestration
+- Platform Engineering
+- Pro-Code-API-Composition
+- Unified
+- WSO2
+- Workflows
 ---

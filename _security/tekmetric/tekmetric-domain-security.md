@@ -59,23 +59,26 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: tekmetric.com
   spf: true
 hosts:
-- cert_expires: Oct  9 03:07:19 2026 GMT
+- cert_expires: Feb  4 06:58:13 2027 GMT
   host: www.tekmetric.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 30 23:59:59 2026 GMT
+- cert_expires: Jun  2 06:12:01 2027 GMT
   host: api.tekmetric.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 13 23:59:59 2026 GMT
+- cert_expires: Feb 25 23:59:59 2027 GMT
   host: shop.tekmetric.com
   hsts: true
   hsts_max_age: 63072000
@@ -94,7 +97,7 @@ slug: tekmetric-domain-security
 source_filename: tekmetric-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tekmetric.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 03:07:19 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.tekmetric.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: shop.tekmetric.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 13 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: tekmetric.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tekmetric.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 06:58:13 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.tekmetric.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  2 06:12:01 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: shop.tekmetric.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: tekmetric.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/tekmetric/security/tekmetric-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

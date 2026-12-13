@@ -36,5 +36,5 @@ tags:
 - Personal Finance
 - Net Worth
 - Free
-- NoBankLogin
+- No Bank Login
 ---

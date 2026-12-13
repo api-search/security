@@ -22,7 +22,7 @@ tags:
 - Company
 - Hospitality
 - Software-as-a-Service
-- DigitalKeys
+- Digital Keys
 - Guest Experience
 trust_url: https://trust.alliants.com/
 ---

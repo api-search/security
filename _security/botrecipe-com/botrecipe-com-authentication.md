@@ -86,6 +86,18 @@ api_specs:
   slug: botrecipe-com-top-up-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/botrecipe-com/openapi/botrecipe-com-top-up-api-openapi.yml
+- filename: botrecipe-com-key-api-openapi.yml
+  format: yaml
+  label: botrecipe-com Key API
+  slug: botrecipe-com-key-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/botrecipe-com/openapi/botrecipe-com-key-api-openapi.yml
+- filename: botrecipe-com-run-api-openapi.yml
+  format: yaml
+  label: botrecipe-com Run API
+  slug: botrecipe-com-run-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/botrecipe-com/openapi/botrecipe-com-run-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication

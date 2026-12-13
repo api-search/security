@@ -20,10 +20,10 @@ hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
-name: syln-cn Domain Security
+name: 辽沈热线 Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for syln-cn, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
-provider_name: syln-cn
+overview: 'Domain security posture for 辽沈热线, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+provider_name: 辽沈热线
 provider_slug: syln-cn
 slug: syln-cn-domain-security
 source_filename: syln-cn-domain-security.yml
@@ -33,5 +33,9 @@ source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/syln-cn/security/syln-cn-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:
-- Company
+- Media
+- Blog
+- Chinese
+- Culture
+- Liaoning
 ---

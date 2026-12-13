@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: openfaas-openapi-generated.yml
-  format: yaml
-  label: OpenFaaS API
-  slug: openfaas-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/openfaas/openapi/_ae-authored/openfaas-openapi-generated.yml
 - filename: openfaas-alexellis-api-openapi.yml
   format: yaml
   label: OpenFaaS Alexellis API

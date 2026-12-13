@@ -191,31 +191,46 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: catchpoint.com
   spf: true
 hosts:
-- cert_expires: Sep 30 21:53:26 2026 GMT
+- cert_expires: Jan 27 07:17:00 2027 GMT
   host: www.catchpoint.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: Jan 22 05:10:50 2027 GMT
+  host: docs.catchpoint.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb 25 16:50:34 2027 GMT
+  host: io.catchpoint.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Catchpoint Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Catchpoint, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Catchpoint, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Catchpoint
 provider_slug: catchpoint
 slug: catchpoint-domain-security
 source_filename: catchpoint-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.catchpoint.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 21:53:26 2026 GMT\n  hsts: false\ndomains:\n- domain: catchpoint.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.catchpoint.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 07:17:00 2027 GMT\n  hsts: false\n- host: docs.catchpoint.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 05:10:50 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: io.catchpoint.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 16:50:34 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: catchpoint.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/catchpoint/security/catchpoint-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - DevOps

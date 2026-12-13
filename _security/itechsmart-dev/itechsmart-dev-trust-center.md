@@ -28,7 +28,7 @@ source_yaml_url: https://artifacts.apis.io/itechsmart-dev/security/itechsmart-de
 summary_line: SOC 2, HIPAA, FedRAMP
 tags:
 - Company
-- AutonomousOps
+- Autonomous Ops
 - Artificial Intelligence
 - Monitoring
 - Automation

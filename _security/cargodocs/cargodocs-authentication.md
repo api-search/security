@@ -77,7 +77,7 @@ summary_line: http · 1 scheme
 tags:
 - Bills of Lading
 - eBoL
-- EssDocs
+- Ess Docs
 - MLETR
 - Shipping
 - Supply Chain

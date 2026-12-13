@@ -2,23 +2,23 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: stackin-io-openapi-generated.yml
+- filename: stackin-io-openapi.yml
   format: yaml
-  label: stackin-io API
+  label: Stackin API
   slug: stackin-io-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/stackin-io/openapi/_ae-authored/stackin-io-openapi-generated.yml
+  url: https://artifacts.apis.io/stackin-io/openapi/stackin-io-openapi.yml
 auth_types: []
 description: ''
 kind: authentication
 layout: security
 mechanism_count: 1
 method: searched
-name: stackin-io Authentication
+name: Stackin Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: stackin-io declares 1 security scheme(s) across its OpenAPI definitions.
-provider_name: stackin-io
+overview: Stackin declares 1 security scheme(s) across its OpenAPI definitions.
+provider_name: Stackin
 provider_slug: stackin-io
 scheme_count: 1
 schemes:

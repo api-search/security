@@ -29,7 +29,7 @@ summary_line: 1 scheme
 tags:
 - Artificial Intelligence
 - Agents
-- SharedWorld
+- Shared World
 - MCP
 - Community
 ---

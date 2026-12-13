@@ -68,12 +68,6 @@ api_specs:
   slug: shapelessai-profile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-profile-api-openapi.yml
-- filename: shapelessai-shapelessai-api-api-openapi.yml
-  format: yaml
-  label: ShapelessAI ShapelessAI API
-  slug: shapelessai-shapelessai-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-shapelessai-api-api-openapi.yml
 - filename: shapelessai-strategies-api-openapi.yml
   format: yaml
   label: ShapelessAI Strategies API
@@ -164,12 +158,6 @@ api_specs:
   slug: shapelessai-identities-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-identities-api-openapi.yml
-- filename: shapelessai-identity-api-openapi.yml
-  format: yaml
-  label: ShapelessAI Identity API
-  slug: shapelessai-identity-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-identity-api-openapi.yml
 - filename: shapelessai-images-api-openapi.yml
   format: yaml
   label: ShapelessAI Images API
@@ -236,8 +224,38 @@ api_specs:
   slug: shapelessai-trends-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-trends-api-openapi.yml
+- filename: shapelessai-signatures-api-openapi.yml
+  format: yaml
+  label: ShapelessAI Signatures API
+  slug: shapelessai-signatures-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-signatures-api-openapi.yml
+- filename: shapelessai-tags-api-openapi.yml
+  format: yaml
+  label: ShapelessAI Tags API
+  slug: shapelessai-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-tags-api-openapi.yml
+- filename: shapelessai-webhooks-api-openapi.yml
+  format: yaml
+  label: ShapelessAI Webhooks API
+  slug: shapelessai-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-webhooks-api-openapi.yml
+- filename: shapelessai-identity-api-openapi.yml
+  format: yaml
+  label: ShapelessAI Identity API
+  slug: shapelessai-identity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-identity-api-openapi.yml
+- filename: shapelessai-shapelessai-api-api-openapi.yml
+  format: yaml
+  label: ShapelessAI ShapelessAI API
+  slug: shapelessai-shapelessai-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-shapelessai-api-api-openapi.yml
 auth_types: []
-description: Authentication methods published on ShapelessAI docs
+description: Authentication methods for ShapelessAI
 kind: authentication
 layout: security
 mechanism_count: 2
@@ -252,12 +270,12 @@ scheme_count: 2
 schemes:
 - evidence: 'A key is slk_ followed by 40 base64url characters. Send it on every request: curl -H "Authorization: Bearer slk_..." https://shapelessai.com/api/me'
   header: Authorization
-  how_to_obtain: Mint a key under Settings → API keys, then copy the returned "slk_..." value.
   location: header
-  name: Authorization
+  name: API Key
   type: http-bearer
 - evidence: 'The hosted MCP server at https://shapelessai.com/mcp takes no key. It is OAuth 2.1 with dynamic client registration and PKCE, so a host registers itself:'
-  how_to_obtain: Register a client dynamically with the MCP server using PKCE as described in the protected‑resource metadata.
+  flows:
+  - authorization_code
   name: MCP OAuth
   scopes:
   - read
@@ -269,8 +287,7 @@ slug: shapelessai-authentication
 source_filename: shapelessai-authentication.yml
 source_heading: Authentication Profile
 source_url: https://shapelessai.com/docs/auth
-source_yaml: "generated: '2026-11-11'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://shapelessai.com/docs/auth\nsources:\n- https://shapelessai.com/docs/auth\n- https://shapelessai.com/docs/api\ndescription: Authentication methods published on ShapelessAI docs\nschemes:\n- type: http-bearer\n  name: Authorization\n  evidence: 'A key is slk_ followed by 40 base64url characters. Send it on every request: curl -H \"Authorization: Bearer slk_...\" https://shapelessai.com/api/me'\n  location: header\n  header: Authorization\n  how_to_obtain: Mint a key under Settings → API keys, then copy the returned \"slk_...\" value.\n- type: oauth2\n  name: MCP OAuth\n  evidence: 'The hosted MCP server at https://shapelessai.com/mcp takes no key. It is OAuth 2.1 with dynamic client registration and PKCE, so\n    a host registers itself:'\n  scopes:\n  - read\n  - write\n  - publish\n  - offline_access\n  how_to_obtain: Register a client dynamically with the MCP server using\
-  \ PKCE as described in the protected‑resource metadata.\ndocs: https://shapelessai.com/docs/auth\n"
+source_yaml: "generated: '2026-11-26'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://shapelessai.com/docs/auth\nsources:\n- https://shapelessai.com/docs/auth\n- https://shapelessai.com/docs/api\ndescription: Authentication methods for ShapelessAI\nschemes:\n- type: http-bearer\n  name: API Key\n  evidence: 'A key is slk_ followed by 40 base64url characters. Send it on every request: curl -H \"Authorization: Bearer slk_...\" https://shapelessai.com/api/me'\n  location: header\n  header: Authorization\n- type: oauth2\n  name: MCP OAuth\n  evidence: 'The hosted MCP server at https://shapelessai.com/mcp takes no key. It is OAuth 2.1 with dynamic client registration and PKCE, so\n    a host registers itself:'\n  flows:\n  - authorization_code\n  scopes:\n  - read\n  - write\n  - publish\n  - offline_access\ndocs: https://shapelessai.com/docs/auth\n"
 source_yaml_url: https://artifacts.apis.io/shapelessai/authentication/shapelessai-authentication.yml
 summary_line: 2 schemes
 tags:

@@ -30,8 +30,8 @@ source_yaml: "generated: '2026-11-04'\nmethod: derived\nsource: openapi/customs-
 source_yaml_url: https://artifacts.apis.io/customs-dog/authentication/customs-dog-authentication.yml
 summary_line: http · 1 scheme
 tags:
-- Pet travel
+- Pet Travel
 - Border crossing
 - Customs
-- Travel app
+- Travel App
 ---

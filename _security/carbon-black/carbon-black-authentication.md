@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: carbon-black-openapi-generated.yml
+  format: yaml
+  label: Carbon Black API
+  slug: carbon-black-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/carbon-black/openapi/_ae-authored/carbon-black-openapi-generated.yml
 auth_types:
 - apiKey
 description: ''

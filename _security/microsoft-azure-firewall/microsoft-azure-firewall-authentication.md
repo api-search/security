@@ -26,6 +26,18 @@ api_specs:
   slug: microsoft-azure-firewall-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-firewall/openapi/microsoft-azure-firewall-subscriptions-api-openapi.yml
+- filename: microsoft-azure-firewall-firewalls-api-openapi.yml
+  format: yaml
+  label: Azure Firewall Firewalls API
+  slug: microsoft-azure-firewall-firewalls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-firewall/openapi/microsoft-azure-firewall-firewalls-api-openapi.yml
+- filename: microsoft-azure-firewall-operations-api-openapi.yml
+  format: yaml
+  label: Azure Firewall Operations API
+  slug: microsoft-azure-firewall-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-firewall/openapi/microsoft-azure-firewall-operations-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

@@ -1,11 +1,4 @@
 ---
-api_specs:
-- filename: tendersignal-co-uk-openapi-generated.yml
-  format: yaml
-  label: TenderSignal API
-  slug: tendersignal-co-uk-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tendersignal-co-uk/openapi/_ae-authored/tendersignal-co-uk-openapi-generated.yml
 description: ''
 domains:
 - caa: []
@@ -41,9 +34,9 @@ source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/tendersignal-co-uk/security/tendersignal-co-uk-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
-- Company
 - Procurement
-- UK
-- B2B
-- SaaS
+- United Kingdom
+- Software-as-a-Service
+- Alerts
+- Public Sector
 ---

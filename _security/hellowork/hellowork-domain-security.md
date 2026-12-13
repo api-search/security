@@ -36,5 +36,5 @@ tags:
 - Job Search
 - Recruiting
 - France
-- SalaryTools
+- Salary Tools
 ---

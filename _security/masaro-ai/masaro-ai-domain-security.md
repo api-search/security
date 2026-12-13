@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Task Management
 - AI Agents
-- software teams
+- Software Teams
 - Project Planning
 - MCP integration
 ---

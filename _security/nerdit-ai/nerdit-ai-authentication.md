@@ -112,6 +112,6 @@ tags:
 - Artificial Intelligence
 - Cloud
 - Platform
-- SmallSoftware
+- Small Software
 - Developer Tools
 ---

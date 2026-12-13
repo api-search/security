@@ -42,18 +42,6 @@ api_specs:
   slug: oracle-hospitality-ari-publication-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-ari-publication-api-openapi.yml
-- filename: oracle-hospitality-authentication-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Authentication API
-  slug: oracle-hospitality-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-authentication-api-openapi.yml
-- filename: oracle-hospitality-availability-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Availability API
-  slug: oracle-hospitality-availability-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-availability-api-openapi.yml
 - filename: oracle-hospitality-availabilityasync-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Availability Async API
@@ -108,12 +96,6 @@ api_specs:
   slug: oracle-hospitality-blockstats-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-blockstats-api-openapi.yml
-- filename: oracle-hospitality-cashiering-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Cashiering API
-  slug: oracle-hospitality-cashiering-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-cashiering-api-openapi.yml
 - filename: oracle-hospitality-cashieringasync-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Cashiering Async API
@@ -126,12 +108,6 @@ api_specs:
   slug: oracle-hospitality-cashieringconfig-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-cashieringconfig-api-openapi.yml
-- filename: oracle-hospitality-chainconfig-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Chain Config API
-  slug: oracle-hospitality-chainconfig-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-chainconfig-api-openapi.yml
 - filename: oracle-hospitality-channel-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Channel API
@@ -222,18 +198,6 @@ api_specs:
   slug: oracle-hospitality-frontofficeexternal-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-frontofficeexternal-api-openapi.yml
-- filename: oracle-hospitality-hotelconfig-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Hotel Config API
-  slug: oracle-hospitality-hotelconfig-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-hotelconfig-api-openapi.yml
-- filename: oracle-hospitality-hotels-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Hotels API
-  slug: oracle-hospitality-hotels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-hotels-api-openapi.yml
 - filename: oracle-hospitality-housekeeping-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Housekeeping API
@@ -246,12 +210,6 @@ api_specs:
   slug: oracle-hospitality-integrationprocessor-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-integrationprocessor-api-openapi.yml
-- filename: oracle-hospitality-inventory-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Inventory API
-  slug: oracle-hospitality-inventory-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-inventory-api-openapi.yml
 - filename: oracle-hospitality-inventoryasync-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Inventory Async API
@@ -318,36 +276,18 @@ api_specs:
   slug: oracle-hospitality-packagecategory-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-packagecategory-api-openapi.yml
-- filename: oracle-hospitality-profile-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Profile API
-  slug: oracle-hospitality-profile-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profile-api-openapi.yml
 - filename: oracle-hospitality-profileconfiguration-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Profile Configuration API
   slug: oracle-hospitality-profileconfiguration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profileconfiguration-api-openapi.yml
-- filename: oracle-hospitality-profileexternal-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Profile External API
-  slug: oracle-hospitality-profileexternal-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profileexternal-api-openapi.yml
 - filename: oracle-hospitality-profilelov-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Profile LOV API
   slug: oracle-hospitality-profilelov-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profilelov-api-openapi.yml
-- filename: oracle-hospitality-profilemembership-api-openapi.yml
-  format: yaml
-  label: Oracle Hospitality Profile Membership API
-  slug: oracle-hospitality-profilemembership-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profilemembership-api-openapi.yml
 - filename: oracle-hospitality-profilestatistics-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Profile Statistics API
@@ -444,6 +384,30 @@ api_specs:
   slug: oracle-hospitality-upsell-offers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-upsell-offers-api-openapi.yml
+- filename: oracle-hospitality-authentication-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Authentication API
+  slug: oracle-hospitality-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-authentication-api-openapi.yml
+- filename: oracle-hospitality-availability-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Availability API
+  slug: oracle-hospitality-availability-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-availability-api-openapi.yml
+- filename: oracle-hospitality-cashiering-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Cashiering API
+  slug: oracle-hospitality-cashiering-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-cashiering-api-openapi.yml
+- filename: oracle-hospitality-chainconfig-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Chain Config API
+  slug: oracle-hospitality-chainconfig-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-chainconfig-api-openapi.yml
 - filename: oracle-hospitality-credit-card-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Credit card API
@@ -462,6 +426,42 @@ api_specs:
   slug: oracle-hospitality-event-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-event-management-api-openapi.yml
+- filename: oracle-hospitality-hotelconfig-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Hotel Config API
+  slug: oracle-hospitality-hotelconfig-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-hotelconfig-api-openapi.yml
+- filename: oracle-hospitality-hotels-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Hotels API
+  slug: oracle-hospitality-hotels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-hotels-api-openapi.yml
+- filename: oracle-hospitality-inventory-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Inventory API
+  slug: oracle-hospitality-inventory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-inventory-api-openapi.yml
+- filename: oracle-hospitality-profile-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Profile API
+  slug: oracle-hospitality-profile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profile-api-openapi.yml
+- filename: oracle-hospitality-profileexternal-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Profile External API
+  slug: oracle-hospitality-profileexternal-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profileexternal-api-openapi.yml
+- filename: oracle-hospitality-profilemembership-api-openapi.yml
+  format: yaml
+  label: Oracle Hospitality Profile Membership API
+  slug: oracle-hospitality-profilemembership-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/oracle-hospitality/openapi/oracle-hospitality-profilemembership-api-openapi.yml
 - filename: oracle-hospitality-rate-plan-api-openapi.yml
   format: yaml
   label: Oracle Hospitality Rate Plan API
@@ -498,9 +498,9 @@ slug: oracle-hospitality-trust-center
 source_filename: oracle-hospitality-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-28'\nmethod: searched\nprobe: true\nurl: https://www.oracle.com/trust/\ncompliance_portal: https://www.oracle.com/corporate/cloud-compliance/\nscope: >-\n  Oracle Hospitality does not run a separate trust centre. Oracle Corporation publishes a company-wide\n  Trust and Security portal plus a cloud compliance attestations catalogue, and the OHIP-specific security\n  posture is documented in the Oracle Hospitality Integration Platform Security Guide.\ncertifications:\n- SOC 1\n- SOC 2\n- SOC 3\n- ISO/IEC 27001\n- ISO/IEC 27017\n- ISO/IEC 27018\n- ISO/IEC 27701\n- PCI DSS\n- HIPAA\n- HITRUST\n- FedRAMP\n- CSA STAR\n- IRAP\n- C5\n- ENS\n- FIPS 140\nframeworks:\n- GDPR\n- NIST\nattestation_caveat: >-\n  Oracle states that attestations are \"generally specific to a certain cloud service and may also be\n  specific to a certain data center or geographic region\", are provided as-is without warranty, and are not\n  incorporated into contracts. Nothing here asserts\
-  \ that a given attestation covers OPERA Cloud or OHIP\n  specifically; customers are directed to their Oracle sales representative for service-scoped evidence.\nproduct_security:\n  ohip_security_guide: https://docs.oracle.com/en/industries/hospitality/integration-platform/ohips/toc.htm\n  topics:\n  - PCI DSS considerations for payment-bearing integrations\n  - TLS requirements\n  - Credential and application-key handling\n  controls_documented_in_developer_guide:\n  - IP allow listing, up to 100 IP ranges per chain\n  - Application suspension withdraws access to the application key and rotates it on resumption\n  - Environment-owner approval required before a partner may consume a customer's Business Events\nevidence:\n- source: https://www.oracle.com/trust/\n  status: 200\n  kind: trust-portal\n- source: https://www.oracle.com/corporate/cloud-compliance/\n  status: 200\n  kind: compliance-attestations\n  keywords:\n  - SOC 1\n  - SOC 2\n  - SOC 3\n  - ISO/IEC 27001\n  - ISO/IEC 27017\n\
-  \  - ISO/IEC 27018\n  - ISO/IEC 27701\n  - PCI DSS\n  - HIPAA\n  - HITRUST\n  - FedRAMP\n  - CSA STAR\n  - GDPR\n- source: https://docs.oracle.com/en/industries/hospitality/integration-platform/ohips/toc.htm\n  status: 200\n  kind: product-security-guide\n"
+source_yaml: "generated: '2026-07-28'\nmethod: searched\nprobe: true\nurl: https://www.oracle.com/trust/\ncompliance_portal: https://www.oracle.com/corporate/cloud-compliance/\nscope: Oracle Hospitality does not run a separate trust centre. Oracle Corporation publishes a company-wide Trust and Security portal plus a cloud compliance attestations catalogue, and the OHIP-specific\n  security posture is documented in the Oracle Hospitality Integration Platform Security Guide.\ncertifications:\n- SOC 1\n- SOC 2\n- SOC 3\n- ISO/IEC 27001\n- ISO/IEC 27017\n- ISO/IEC 27018\n- ISO/IEC 27701\n- PCI DSS\n- HIPAA\n- HITRUST\n- FedRAMP\n- CSA STAR\n- IRAP\n- C5\n- ENS\n- FIPS 140\nframeworks:\n- name: GDPR\n- name: NIST\nattestation_caveat: Oracle states that attestations are \"generally specific to a certain cloud service and may also be specific to a certain data center or geographic region\", are provided as-is without\n  warranty, and are not incorporated into contracts. Nothing here asserts that\
+  \ a given attestation covers OPERA Cloud or OHIP specifically; customers are directed to their Oracle sales representative for\n  service-scoped evidence.\nproduct_security:\n  ohip_security_guide: https://docs.oracle.com/en/industries/hospitality/integration-platform/ohips/toc.htm\n  topics:\n  - PCI DSS considerations for payment-bearing integrations\n  - TLS requirements\n  - Credential and application-key handling\n  controls_documented_in_developer_guide:\n  - IP allow listing, up to 100 IP ranges per chain\n  - Application suspension withdraws access to the application key and rotates it on resumption\n  - Environment-owner approval required before a partner may consume a customer's Business Events\nevidence:\n- source: https://www.oracle.com/trust/\n  status: 200\n  kind: trust-portal\n- source: https://www.oracle.com/corporate/cloud-compliance/\n  status: 200\n  kind: compliance-attestations\n  keywords:\n  - SOC 1\n  - SOC 2\n  - SOC 3\n  - ISO/IEC 27001\n  - ISO/IEC 27017\n \
+  \ - ISO/IEC 27018\n  - ISO/IEC 27701\n  - PCI DSS\n  - HIPAA\n  - HITRUST\n  - FedRAMP\n  - CSA STAR\n  - GDPR\n- source: https://docs.oracle.com/en/industries/hospitality/integration-platform/ohips/toc.htm\n  status: 200\n  kind: product-security-guide\nsource: https://www.oracle.com/trust/\n"
 source_yaml_url: https://artifacts.apis.io/oracle-hospitality/security/oracle-hospitality-trust-center.yml
 summary_line: SOC 1, SOC 2, SOC 3, ISO/IEC 27001, ISO/IEC 27017, ISO/IEC 27018, ISO/IEC 27701, PCI DSS, HIPAA, HITRUST, FedRAMP, CSA STAR, IRAP, C5, ENS, FIPS 140
 tags:

@@ -135,15 +135,15 @@ source_yaml_url: https://artifacts.apis.io/butterflymx/security/butterflymx-doma
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Access Control
-- physical-access
-- smart-intercom
+- Physical Access
+- Smart Intercom
 - PropTech
 - Property Management
 - Multifamily
 - Building Automation
 - Visitor Management
 - IoT
-- smart-locks
+- Smart Locks
 - OAuth
 - Webhook
 - Authentication

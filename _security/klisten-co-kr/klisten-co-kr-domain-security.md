@@ -127,7 +127,7 @@ source_yaml_url: https://artifacts.apis.io/klisten-co-kr/security/klisten-co-kr-
 summary_line: TLSv1.3
 tags:
 - Artificial Intelligence
-- ToolGuard
+- Tool Guard
 - MCP
 - Policy
 - Prepaid

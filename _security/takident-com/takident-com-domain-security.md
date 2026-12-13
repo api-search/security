@@ -40,7 +40,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC
 tags:
 - Dental
 - Healthcare
-- Clinic
+- Clinics
 - Turkey
 - Cosmetic
 ---

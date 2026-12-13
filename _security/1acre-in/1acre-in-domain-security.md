@@ -30,8 +30,8 @@ source_yaml_url: https://artifacts.apis.io/1acre-in/security/1acre-in-domain-sec
 summary_line: TLSv1.3
 tags:
 - Real Estate
-- LandMarketplace
-- DataLayers
+- Land Marketplace
+- Data Layers
 - India
 - Developer Tools
 ---

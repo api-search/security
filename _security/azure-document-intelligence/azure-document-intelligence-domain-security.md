@@ -18,6 +18,60 @@ api_specs:
   slug: azure-document-intelligence-prebuilt-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-document-intelligence/openapi/azure-document-intelligence-prebuilt-api-openapi.yml
+- filename: azure-document-intelligence-document-classifiers-api-openapi.yml
+  format: yaml
+  label: Azure AI Document Intelligence Document Classifiers API
+  slug: azure-document-intelligence-document-classifiers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-document-intelligence/openapi/azure-document-intelligence-document-classifiers-api-openapi.yml
+- filename: azure-document-intelligence-document-classifiers-build-api-openapi.yml
+  format: yaml
+  label: Azure AI Document Intelligence Document Classifiers:build API
+  slug: azure-document-intelligence-document-classifiers-build-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-document-intelligence/openapi/azure-document-intelligence-document-classifiers-build-api-openapi.yml
+- filename: azure-document-intelligence-document-models-api-openapi.yml
+  format: yaml
+  label: Azure AI Document Intelligence Document Models API
+  slug: azure-document-intelligence-document-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-document-intelligence/openapi/azure-document-intelligence-document-models-api-openapi.yml
+- filename: azure-document-intelligence-document-models-authorize-copy-api-openapi.yml
+  format: yaml
+  label: Azure AI Document Intelligence Document Models:authorize Copy API
+  slug: azure-document-intelligence-document-models-authorize-copy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-document-intelligence/openapi/azure-document-intelligence-document-models-authorize-copy-api-openapi.yml
+- filename: azure-document-intelligence-document-models-build-api-openapi.yml
+  format: yaml
+  label: Azure AI Document Intelligence Document Models:build API
+  slug: azure-document-intelligence-document-models-build-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-document-intelligence/openapi/azure-document-intelligence-document-models-build-api-openapi.yml
+- filename: azure-document-intelligence-document-models-compose-api-openapi.yml
+  format: yaml
+  label: Azure AI Document Intelligence Document Models:compose API
+  slug: azure-document-intelligence-document-models-compose-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-document-intelligence/openapi/azure-document-intelligence-document-models-compose-api-openapi.yml
+- filename: azure-document-intelligence-documentclassifiers-authorizecopy-api-openapi.yml
+  format: yaml
+  label: Azure AI Document Intelligence Document Classifiers:authorize Copy API
+  slug: azure-document-intelligence-documentclassifiers-authorizecopy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-document-intelligence/openapi/azure-document-intelligence-documentclassifiers-authorizecopy-api-openapi.yml
+- filename: azure-document-intelligence-info-api-openapi.yml
+  format: yaml
+  label: Azure AI Document Intelligence Info API
+  slug: azure-document-intelligence-info-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-document-intelligence/openapi/azure-document-intelligence-info-api-openapi.yml
+- filename: azure-document-intelligence-operations-api-openapi.yml
+  format: yaml
+  label: Azure AI Document Intelligence Operations API
+  slug: azure-document-intelligence-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-document-intelligence/openapi/azure-document-intelligence-operations-api-openapi.yml
 description: ''
 domains:
 - caa:

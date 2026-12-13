@@ -33,6 +33,6 @@ tags:
 - Medical Devices
 - Digital Health
 - Neuromodulation
-- WearableTech
-- OveractiveBladder
+- Wearable Tech
+- Overactive Bladder
 ---

@@ -34,6 +34,6 @@ tags:
 - Company
 - Artificial Intelligence
 - Tesla
-- WrapDesign
+- Wrap Design
 - MCP
 ---

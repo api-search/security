@@ -34,8 +34,8 @@ source_yaml_url: https://artifacts.apis.io/talebuddy-io/security/talebuddy-io-do
 summary_line: TLSv1.3 · HSTS
 tags:
 - Writing
-- AI
+- Artificial Intelligence
 - Storytelling
-- AuthorTools
+- Author Tools
 - Companion
 ---

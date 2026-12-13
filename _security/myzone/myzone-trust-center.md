@@ -76,7 +76,7 @@ source_yaml_url: https://artifacts.apis.io/myzone/security/myzone-trust-center.y
 summary_line: ISO 27001, PCI DSS, GDPR
 tags:
 - Fitness
-- MotivationTechnology
+- Motivation Technology
 - Wearables
 - Gym Management
 - Software-as-a-Service

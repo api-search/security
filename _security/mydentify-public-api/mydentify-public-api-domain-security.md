@@ -69,13 +69,13 @@ source_yaml_url: https://artifacts.apis.io/mydentify-public-api/security/mydenti
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Product Discovery
-- startup directories
+- Startup Directories
 - Leaderboards
 - Research
 - Software-as-a-Service
 - Developer Tools
 - Agent-Native
-- Llms.txt
+- llms.txt
 - Agent Skills
 - Directories
 ---

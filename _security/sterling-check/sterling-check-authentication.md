@@ -52,12 +52,12 @@ kind: authentication
 layout: security
 mechanism_count: 2
 method: derived
-name: Sterling Authentication
+name: Sterling Check Authentication
 name_suffix: Authentication
 oauth_flows:
 - clientCredentials
-overview: Sterling secures its APIs with http and oauth2 across 2 declared security schemes, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the clientCredentials flow(s).
-provider_name: Sterling
+overview: Sterling Check secures its APIs with http and oauth2 across 2 declared security schemes, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the clientCredentials flow(s).
+provider_name: Sterling Check
 provider_slug: sterling-check
 scheme_count: 2
 schemes:

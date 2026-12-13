@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: corraldata-openapi-generated.yml
-  format: yaml
-  label: CorralData API
-  slug: corraldata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/corraldata/openapi/_ae-authored/corraldata-openapi-generated.yml
 - filename: corraldata-kb-api-openapi.yml
   format: yaml
   label: CorralData Kb API

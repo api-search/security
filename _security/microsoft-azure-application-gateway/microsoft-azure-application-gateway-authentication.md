@@ -32,6 +32,12 @@ api_specs:
   slug: microsoft-azure-application-gateway-application-gateways-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-application-gateway/openapi/microsoft-azure-application-gateway-application-gateways-api-openapi.yml
+- filename: microsoft-azure-application-gateway-operations-api-openapi.yml
+  format: yaml
+  label: Azure Application Gateway Operations API
+  slug: microsoft-azure-application-gateway-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-application-gateway/openapi/microsoft-azure-application-gateway-operations-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

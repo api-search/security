@@ -31,6 +31,6 @@ summary_line: TLSv1.3
 tags:
 - Travel
 - Flights
-- Price-Tracking
+- Price Tracking
 - Data Analytics
 ---

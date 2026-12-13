@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: storeaudit-getingeniousai-com-openapi.yml
+  format: yaml
+  label: Store Audit API
+  slug: store-audit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/storeaudit-getingeniousai-com/openapi/storeaudit-getingeniousai-com-openapi.yml
 auth_types:
 - apiKey
 description: ''

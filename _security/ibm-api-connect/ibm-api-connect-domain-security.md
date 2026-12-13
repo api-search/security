@@ -84,12 +84,6 @@ api_specs:
   slug: ibm-api-connect-compliance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-compliance-api-openapi.yml
-- filename: ibm-api-connect-consumer-management-api-openapi.yml
-  format: yaml
-  label: IBM API Connect Consumer Management API
-  slug: ibm-api-connect-consumer-management-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-consumer-management-api-openapi.yml
 - filename: ibm-api-connect-data-sources-and-collectors-api-openapi.yml
   format: yaml
   label: IBM API Connect Data Sources and Collectors API
@@ -114,18 +108,6 @@ api_specs:
   slug: ibm-api-connect-logging-specification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-logging-specification-api-openapi.yml
-- filename: ibm-api-connect-my-resources-api-openapi.yml
-  format: yaml
-  label: IBM API Connect My Resources API
-  slug: ibm-api-connect-my-resources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-my-resources-api-openapi.yml
-- filename: ibm-api-connect-oauth2-action-api-openapi.yml
-  format: yaml
-  label: IBM API Connect Oauth2 Action API
-  slug: ibm-api-connect-oauth2-action-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-oauth2-action-api-openapi.yml
 - filename: ibm-api-connect-org-settings-api-openapi.yml
   format: yaml
   label: IBM API Connect Org Settings API
@@ -138,18 +120,6 @@ api_specs:
   slug: ibm-api-connect-organization-application-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-organization-application-api-openapi.yml
-- filename: ibm-api-connect-organization-management-api-openapi.yml
-  format: yaml
-  label: IBM API Connect Organization Management API
-  slug: ibm-api-connect-organization-management-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-organization-management-api-openapi.yml
-- filename: ibm-api-connect-organization-resources-api-openapi.yml
-  format: yaml
-  label: IBM API Connect Organization Resources API
-  slug: ibm-api-connect-organization-resources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-organization-resources-api-openapi.yml
 - filename: ibm-api-connect-organization-settings-api-openapi.yml
   format: yaml
   label: IBM API Connect Organization Settings API
@@ -162,18 +132,6 @@ api_specs:
   slug: ibm-api-connect-plans-and-quotas-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-plans-and-quotas-api-openapi.yml
-- filename: ibm-api-connect-portal-api-openapi.yml
-  format: yaml
-  label: IBM API Connect Portal API
-  slug: ibm-api-connect-portal-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-portal-api-openapi.yml
-- filename: ibm-api-connect-products-and-apis-api-openapi.yml
-  format: yaml
-  label: IBM API Connect Products and APIs API
-  slug: ibm-api-connect-products-and-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-products-and-apis-api-openapi.yml
 - filename: ibm-api-connect-project-api-openapi.yml
   format: yaml
   label: IBM API Connect Project API
@@ -240,12 +198,6 @@ api_specs:
   slug: ibm-api-connect-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-user-api-openapi.yml
-- filename: ibm-api-connect-user-management-api-openapi.yml
-  format: yaml
-  label: IBM API Connect User Management API
-  slug: ibm-api-connect-user-management-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-user-management-api-openapi.yml
 - filename: ibm-api-connect-validation-api-openapi.yml
   format: yaml
   label: IBM API Connect Validation API
@@ -264,17 +216,71 @@ api_specs:
   slug: ibm-api-connect-order-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-order-api-openapi.yml
+- filename: ibm-api-connect-consumer-management-api-openapi.yml
+  format: yaml
+  label: IBM API Connect Consumer Management API
+  slug: ibm-api-connect-consumer-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-consumer-management-api-openapi.yml
+- filename: ibm-api-connect-my-resources-api-openapi.yml
+  format: yaml
+  label: IBM API Connect My Resources API
+  slug: ibm-api-connect-my-resources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-my-resources-api-openapi.yml
+- filename: ibm-api-connect-oauth2-action-api-openapi.yml
+  format: yaml
+  label: IBM API Connect Oauth2 Action API
+  slug: ibm-api-connect-oauth2-action-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-oauth2-action-api-openapi.yml
+- filename: ibm-api-connect-organization-management-api-openapi.yml
+  format: yaml
+  label: IBM API Connect Organization Management API
+  slug: ibm-api-connect-organization-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-organization-management-api-openapi.yml
+- filename: ibm-api-connect-organization-resources-api-openapi.yml
+  format: yaml
+  label: IBM API Connect Organization Resources API
+  slug: ibm-api-connect-organization-resources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-organization-resources-api-openapi.yml
+- filename: ibm-api-connect-portal-api-openapi.yml
+  format: yaml
+  label: IBM API Connect Portal API
+  slug: ibm-api-connect-portal-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-portal-api-openapi.yml
+- filename: ibm-api-connect-products-and-apis-api-openapi.yml
+  format: yaml
+  label: IBM API Connect Products and APIs API
+  slug: ibm-api-connect-products-and-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-products-and-apis-api-openapi.yml
+- filename: ibm-api-connect-user-management-api-openapi.yml
+  format: yaml
+  label: IBM API Connect User Management API
+  slug: ibm-api-connect-user-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ibm-api-connect/openapi/ibm-api-connect-user-management-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: ibm.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: ibmcloud.com
   spf: true
@@ -303,7 +309,7 @@ slug: ibm-api-connect-domain-security
 source_filename: ibm-api-connect-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-29'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ibm.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  5 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: apic-api.apiconnect.ibmcloud.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 17:54:18 2027 GMT\n  hsts: null\ndomains:\n- domain: ibm.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: ibmcloud.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ibm.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  5 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: apic-api.apiconnect.ibmcloud.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 17:54:18 2027 GMT\n  hsts: null\ndomains:\n- domain: ibm.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n- domain: ibmcloud.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ibm-api-connect/security/ibm-api-connect-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

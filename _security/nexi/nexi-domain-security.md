@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: nexi-openapi-generated.yml
-  format: yaml
-  label: Nexi API
-  slug: nexi-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/nexi/openapi/_ae-authored/nexi-openapi-generated.yml
 - filename: nexi-build-api-openapi.yml
   format: yaml
   label: Nexi Build API

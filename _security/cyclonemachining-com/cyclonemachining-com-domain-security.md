@@ -40,6 +40,6 @@ tags:
 - Manufacturing
 - CNC
 - Prototyping
-- MachineShop
+- Machine Shop
 - Michigan
 ---

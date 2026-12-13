@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: ogenalabs-com-token-risk-api-openapi.yml
+  format: yaml
+  label: ogenalabs-com Token Risk API
+  slug: ogenalabs-com-token-risk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ogenalabs-com/openapi/ogenalabs-com-token-risk-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication

@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: hugging-face-audio-api-openapi.yml
-  format: yaml
-  label: Hugging Face Audio API
-  slug: hugging-face-audio-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-audio-api-openapi.yml
 - filename: hugging-face-chat-completions-api-openapi.yml
   format: yaml
   label: Hugging Face Chat Completions API
@@ -44,12 +38,6 @@ api_specs:
   slug: hugging-face-embeddings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-embeddings-api-openapi.yml
-- filename: hugging-face-endpoints-api-openapi.yml
-  format: yaml
-  label: Hugging Face Endpoints API
-  slug: hugging-face-endpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-endpoints-api-openapi.yml
 - filename: hugging-face-files-metadata-api-openapi.yml
   format: yaml
   label: Hugging Face Files & Metadata API
@@ -68,12 +56,6 @@ api_specs:
   slug: hugging-face-info-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-info-api-openapi.yml
-- filename: hugging-face-models-api-openapi.yml
-  format: yaml
-  label: Hugging Face Models API
-  slug: hugging-face-models-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-models-api-openapi.yml
 - filename: hugging-face-multimodal-api-openapi.yml
   format: yaml
   label: Hugging Face Multimodal API
@@ -86,12 +68,6 @@ api_specs:
   slug: hugging-face-natural-language-processing-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-natural-language-processing-api-openapi.yml
-- filename: hugging-face-providers-api-openapi.yml
-  format: yaml
-  label: Hugging Face Providers API
-  slug: hugging-face-providers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-providers-api-openapi.yml
 - filename: hugging-face-repos-api-openapi.yml
   format: yaml
   label: Hugging Face Repos API
@@ -110,18 +86,78 @@ api_specs:
   slug: hugging-face-spaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-spaces-api-openapi.yml
-- filename: hugging-face-text-generation-api-openapi.yml
-  format: yaml
-  label: Hugging Face Text Generation API
-  slug: hugging-face-text-generation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-text-generation-api-openapi.yml
 - filename: hugging-face-users-api-openapi.yml
   format: yaml
   label: Hugging Face Users API
   slug: hugging-face-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-users-api-openapi.yml
+- filename: hugging-face-audit-logs-api-openapi.yml
+  format: yaml
+  label: Hugging Face Audit Logs API
+  slug: hugging-face-audit-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-audit-logs-api-openapi.yml
+- filename: hugging-face-cidr-lists-api-openapi.yml
+  format: yaml
+  label: Hugging Face CIDR Lists API
+  slug: hugging-face-cidr-lists-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-cidr-lists-api-openapi.yml
+- filename: hugging-face-compute-api-openapi.yml
+  format: yaml
+  label: Hugging Face Compute API
+  slug: hugging-face-compute-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-compute-api-openapi.yml
+- filename: hugging-face-custom-domains-api-openapi.yml
+  format: yaml
+  label: Hugging Face Custom Domains API
+  slug: hugging-face-custom-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-custom-domains-api-openapi.yml
+- filename: hugging-face-metrics-api-openapi.yml
+  format: yaml
+  label: Hugging Face Metrics API
+  slug: hugging-face-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-metrics-api-openapi.yml
+- filename: hugging-face-private-services-api-openapi.yml
+  format: yaml
+  label: Hugging Face Private Services API
+  slug: hugging-face-private-services-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-private-services-api-openapi.yml
+- filename: hugging-face-audio-api-openapi.yml
+  format: yaml
+  label: Hugging Face Audio API
+  slug: hugging-face-audio-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-audio-api-openapi.yml
+- filename: hugging-face-endpoints-api-openapi.yml
+  format: yaml
+  label: Hugging Face Endpoints API
+  slug: hugging-face-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-endpoints-api-openapi.yml
+- filename: hugging-face-models-api-openapi.yml
+  format: yaml
+  label: Hugging Face Models API
+  slug: hugging-face-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-models-api-openapi.yml
+- filename: hugging-face-providers-api-openapi.yml
+  format: yaml
+  label: Hugging Face Providers API
+  slug: hugging-face-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-providers-api-openapi.yml
+- filename: hugging-face-text-generation-api-openapi.yml
+  format: yaml
+  label: Hugging Face Text Generation API
+  slug: hugging-face-text-generation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hugging-face/openapi/hugging-face-text-generation-api-openapi.yml
 auth_types:
 - http
 description: ''

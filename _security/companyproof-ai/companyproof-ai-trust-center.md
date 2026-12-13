@@ -23,6 +23,6 @@ tags:
 - Verification
 - Compliance
 - Data
-- CompanyProof
+- Company Proof
 trust_url: https://companyproof.ai/security
 ---

@@ -54,7 +54,7 @@ tags:
 - EVM
 - Smart Contracts
 - Data
-- HyperSync
-- HyperIndex
+- Hyper Sync
+- Hyper Index
 - Multi-Chain
 ---

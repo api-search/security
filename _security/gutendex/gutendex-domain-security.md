@@ -10,11 +10,14 @@ description: ''
 domains:
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-09'
+    published: false
   dnssec: false
   domain: gutendex.com
   spf: false
 hosts:
-- cert_expires: Sep 12 10:44:01 2026 GMT
+- cert_expires: Mar  8 16:48:21 2027 GMT
   host: gutendex.com
   hsts: false
   https: true
@@ -32,7 +35,7 @@ slug: gutendex-domain-security
 source_filename: gutendex-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: gutendex.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 10:44:01 2026 GMT\n  hsts: false\ndomains:\n- domain: gutendex.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: gutendex.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 16:48:21 2027 GMT\n  hsts: false\ndomains:\n- domain: gutendex.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/gutendex/security/gutendex-domain-security.yml
 summary_line: TLSv1.3
 tags:

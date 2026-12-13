@@ -636,6 +636,126 @@ api_specs:
   slug: collate-worksheets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/collate/openapi/collate-worksheets-api-openapi.yml
+- filename: collate-change-requests-api-openapi.yml
+  format: yaml
+  label: Collate Change Requests API
+  slug: collate-change-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-change-requests-api-openapi.yml
+- filename: collate-conversations-api-openapi.yml
+  format: yaml
+  label: Collate Conversations API
+  slug: collate-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-conversations-api-openapi.yml
+- filename: collate-data-quality-dimensions-api-openapi.yml
+  format: yaml
+  label: Collate Data Quality Dimensions API
+  slug: collate-data-quality-dimensions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-data-quality-dimensions-api-openapi.yml
+- filename: collate-linked-data-api-openapi.yml
+  format: yaml
+  label: Collate Linked Data API
+  slug: collate-linked-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-linked-data-api-openapi.yml
+- filename: collate-mcp-oauth-clients-api-openapi.yml
+  format: yaml
+  label: Collate MCP OAuth Clients API
+  slug: collate-mcp-oauth-clients-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-mcp-oauth-clients-api-openapi.yml
+- filename: collate-metric-groups-api-openapi.yml
+  format: yaml
+  label: Collate Metric Groups API
+  slug: collate-metric-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-metric-groups-api-openapi.yml
+- filename: collate-ontologies-api-openapi.yml
+  format: yaml
+  label: Collate Ontologies API
+  slug: collate-ontologies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontologies-api-openapi.yml
+- filename: collate-ontology-ai-api-openapi.yml
+  format: yaml
+  label: Collate Ontology AI API
+  slug: collate-ontology-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontology-ai-api-openapi.yml
+- filename: collate-ontology-axioms-api-openapi.yml
+  format: yaml
+  label: Collate Ontology Axioms API
+  slug: collate-ontology-axioms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontology-axioms-api-openapi.yml
+- filename: collate-ontology-bulk-api-openapi.yml
+  format: yaml
+  label: Collate Ontology Bulk API
+  slug: collate-ontology-bulk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontology-bulk-api-openapi.yml
+- filename: collate-ontology-change-sets-api-openapi.yml
+  format: yaml
+  label: Collate Ontology Change Sets API
+  slug: collate-ontology-change-sets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontology-change-sets-api-openapi.yml
+- filename: collate-ontology-concepts-api-openapi.yml
+  format: yaml
+  label: Collate Ontology Concepts API
+  slug: collate-ontology-concepts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontology-concepts-api-openapi.yml
+- filename: collate-ontology-edit-locks-api-openapi.yml
+  format: yaml
+  label: Collate Ontology Edit Locks API
+  slug: collate-ontology-edit-locks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontology-edit-locks-api-openapi.yml
+- filename: collate-ontology-impacts-api-openapi.yml
+  format: yaml
+  label: Collate Ontology Impacts API
+  slug: collate-ontology-impacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontology-impacts-api-openapi.yml
+- filename: collate-ontology-packs-api-openapi.yml
+  format: yaml
+  label: Collate Ontology Packs API
+  slug: collate-ontology-packs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontology-packs-api-openapi.yml
+- filename: collate-ontology-patterns-api-openapi.yml
+  format: yaml
+  label: Collate Ontology Patterns API
+  slug: collate-ontology-patterns-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontology-patterns-api-openapi.yml
+- filename: collate-ontology-properties-api-openapi.yml
+  format: yaml
+  label: Collate Ontology Properties API
+  slug: collate-ontology-properties-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontology-properties-api-openapi.yml
+- filename: collate-ontology-reasoning-api-openapi.yml
+  format: yaml
+  label: Collate Ontology Reasoning API
+  slug: collate-ontology-reasoning-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontology-reasoning-api-openapi.yml
+- filename: collate-ontology-relationship-types-api-openapi.yml
+  format: yaml
+  label: Collate Ontology Relationship Types API
+  slug: collate-ontology-relationship-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontology-relationship-types-api-openapi.yml
+- filename: collate-ontology-releases-api-openapi.yml
+  format: yaml
+  label: Collate Ontology Releases API
+  slug: collate-ontology-releases-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/collate/openapi/collate-ontology-releases-api-openapi.yml
 - filename: collate-search-index-api-openapi.yml
   format: yaml
   label: Collate Search Index API
@@ -647,28 +767,34 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: true
   domain: collate.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: open-metadata.org
   spf: true
 hosts:
-- cert_expires: Sep  7 05:28:59 2026 GMT
+- cert_expires: Mar  3 07:33:28 2027 GMT
   host: collate.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 18 14:20:30 2026 GMT
+- cert_expires: Jan 19 17:42:08 2027 GMT
   host: docs.open-metadata.org
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov 16 23:59:59 2026 GMT
+- cert_expires: Apr 18 23:59:59 2027 GMT
   host: sandbox.open-metadata.org
   hsts: false
   https: true
@@ -686,7 +812,7 @@ slug: collate-domain-security
 source_filename: collate-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: collate.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  7 05:28:59 2026 GMT\n  hsts: false\n- host: docs.open-metadata.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 14:20:30 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: sandbox.open-metadata.org\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 16 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: collate.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: open-metadata.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: collate.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 07:33:28 2027 GMT\n  hsts: false\n- host: docs.open-metadata.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 17:42:08 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: sandbox.open-metadata.org\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr 18 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: collate.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: open-metadata.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/collate/security/collate-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

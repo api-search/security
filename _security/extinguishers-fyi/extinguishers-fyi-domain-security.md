@@ -100,7 +100,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Fire Safety
-- ServiceMarketplace
+- Service Marketplace
 - US
 - Extinguishers
 ---

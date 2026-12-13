@@ -35,5 +35,5 @@ tags:
 - Pricing
 - Data
 - Analytics
-- AgentEconomy
+- Agent Economy
 ---

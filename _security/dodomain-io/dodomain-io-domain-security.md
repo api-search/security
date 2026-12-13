@@ -40,6 +40,6 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Software-as-a-Service
 - DNS
-- CustomDomain
+- Custom-Domain
 - Integration
 ---

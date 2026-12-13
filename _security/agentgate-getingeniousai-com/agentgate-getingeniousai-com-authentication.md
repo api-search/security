@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: agentgate-getingeniousai-com-openapi.yml
+  format: yaml
+  label: AgentGate API
+  slug: agentgate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/agentgate-getingeniousai-com/openapi/agentgate-getingeniousai-com-openapi.yml
 auth_types:
 - http
 description: ''

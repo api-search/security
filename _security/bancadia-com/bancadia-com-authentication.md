@@ -37,5 +37,5 @@ tags:
 - Fintech
 - Banking
 - Artificial Intelligence
-- DataLayer
+- Data Layer
 ---

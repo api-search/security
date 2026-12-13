@@ -28,7 +28,7 @@ source_yaml_url: https://artifacts.apis.io/doppler/security/doppler-trust-center
 summary_line: SOC 2, ISO 27001, GDPR
 tags:
 - Secrets Management
-- SecretOps
+- Secret Ops
 - DevOps
 - Configuration Management
 - Security

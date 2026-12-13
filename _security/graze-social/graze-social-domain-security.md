@@ -35,7 +35,7 @@ source_yaml_url: https://artifacts.apis.io/graze-social/security/graze-social-do
 summary_line: TLSv1.3 · HSTS
 tags:
 - Social
-- FeedBuilder
+- Feed Builder
 - Bluesky
 - Software-as-a-Service
 ---

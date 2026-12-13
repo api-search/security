@@ -94,4 +94,5 @@ tags:
 - Hosting
 - Cloud Storage
 - Free
+- No Sign Up
 ---

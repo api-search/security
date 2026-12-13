@@ -1,11 +1,119 @@
 ---
 api_specs:
-- filename: synci-io-openapi-generated.yml
+- filename: synci-io-accounts-api-openapi.yml
   format: yaml
-  label: Synci API
-  slug: synci-io-api
+  label: Synci Accounts API
+  slug: synci-io-accounts-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/synci-io/openapi/_ae-authored/synci-io-openapi-generated.yml
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-accounts-api-openapi.yml
+- filename: synci-io-connections-api-openapi.yml
+  format: yaml
+  label: Synci Connections API
+  slug: synci-io-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-connections-api-openapi.yml
+- filename: synci-io-google-sheets-api-openapi.yml
+  format: yaml
+  label: Synci Google Sheets API
+  slug: synci-io-google-sheets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-google-sheets-api-openapi.yml
+- filename: synci-io-imports-api-openapi.yml
+  format: yaml
+  label: Synci Imports API
+  slug: synci-io-imports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-imports-api-openapi.yml
+- filename: synci-io-institutions-api-openapi.yml
+  format: yaml
+  label: Synci Institutions API
+  slug: synci-io-institutions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-institutions-api-openapi.yml
+- filename: synci-io-investments-api-openapi.yml
+  format: yaml
+  label: Synci Investments API
+  slug: synci-io-investments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-investments-api-openapi.yml
+- filename: synci-io-loans-api-openapi.yml
+  format: yaml
+  label: Synci Loans API
+  slug: synci-io-loans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-loans-api-openapi.yml
+- filename: synci-io-lunch-money-api-openapi.yml
+  format: yaml
+  label: Synci Lunch Money API
+  slug: synci-io-lunch-money-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-lunch-money-api-openapi.yml
+- filename: synci-io-manual-accounts-api-openapi.yml
+  format: yaml
+  label: Synci Manual accounts API
+  slug: synci-io-manual-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-manual-accounts-api-openapi.yml
+- filename: synci-io-notion-api-openapi.yml
+  format: yaml
+  label: Synci Notion API
+  slug: synci-io-notion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-notion-api-openapi.yml
+- filename: synci-io-rule-logs-api-openapi.yml
+  format: yaml
+  label: Synci Rule Logs API
+  slug: synci-io-rule-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-rule-logs-api-openapi.yml
+- filename: synci-io-rules-api-openapi.yml
+  format: yaml
+  label: Synci Rules API
+  slug: synci-io-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-rules-api-openapi.yml
+- filename: synci-io-simplefin-api-openapi.yml
+  format: yaml
+  label: Synci Simple FIN API
+  slug: synci-io-simplefin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-simplefin-api-openapi.yml
+- filename: synci-io-transactions-api-openapi.yml
+  format: yaml
+  label: Synci Transactions API
+  slug: synci-io-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-transactions-api-openapi.yml
+- filename: synci-io-transfer-links-api-openapi.yml
+  format: yaml
+  label: Synci Transfer Links API
+  slug: synci-io-transfer-links-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-transfer-links-api-openapi.yml
+- filename: synci-io-transfer-logs-api-openapi.yml
+  format: yaml
+  label: Synci Transfer Logs API
+  slug: synci-io-transfer-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-transfer-logs-api-openapi.yml
+- filename: synci-io-user-api-openapi.yml
+  format: yaml
+  label: Synci User API
+  slug: synci-io-user-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-user-api-openapi.yml
+- filename: synci-io-webhooks-api-openapi.yml
+  format: yaml
+  label: Synci Webhooks API
+  slug: synci-io-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-webhooks-api-openapi.yml
+- filename: synci-io-ynab-api-openapi.yml
+  format: yaml
+  label: Synci YNAB API
+  slug: synci-io-ynab-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/synci-io/openapi/synci-io-ynab-api-openapi.yml
 description: ''
 domains:
 - caa: []
@@ -47,8 +155,8 @@ source_yaml_url: https://artifacts.apis.io/synci-io/security/synci-io-domain-sec
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
+- Fintech
 - Banking
-- AI
-- Finance
+- Artificial Intelligence
 - Integration
 ---

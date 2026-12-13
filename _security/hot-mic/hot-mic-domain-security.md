@@ -59,6 +59,6 @@ tags:
 - Company
 - Video
 - Live Streaming
-- CreatorContent
+- Creator Content
 - SDK
 ---

@@ -39,7 +39,7 @@ source_yaml_url: https://artifacts.apis.io/itechsmart-dev/security/itechsmart-de
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- AutonomousOps
+- Autonomous Ops
 - Artificial Intelligence
 - Monitoring
 - Automation

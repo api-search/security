@@ -106,10 +106,10 @@ source_yaml_url: https://artifacts.apis.io/apibara-tech/authentication/apibara-t
 summary_line: apiKey · 1 scheme
 tags:
 - Automotive
-- vehicle-auction-data
+- Vehicle Auction Data
 - Copart
 - IAAI
-- vin-history
+- Vin History
 - Marketplace
 - REST API
 - Vehicle Auctions

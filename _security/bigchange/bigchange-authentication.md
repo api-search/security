@@ -152,6 +152,30 @@ api_specs:
   slug: bigchange-worksheets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bigchange/openapi/bigchange-worksheets-api-openapi.yml
+- filename: bigchange-contactnote-api-openapi.yml
+  format: yaml
+  label: BigChange Contact Note API
+  slug: bigchange-contactnote-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-contactnote-api-openapi.yml
+- filename: bigchange-vehicle-checks-api-openapi.yml
+  format: yaml
+  label: BigChange Vehicle Checks API
+  slug: bigchange-vehicle-checks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-vehicle-checks-api-openapi.yml
+- filename: bigchange-vehiclegroups-api-openapi.yml
+  format: yaml
+  label: BigChange Vehicle Groups API
+  slug: bigchange-vehiclegroups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-vehiclegroups-api-openapi.yml
+- filename: bigchange-worksheetanswer-api-openapi.yml
+  format: yaml
+  label: BigChange Worksheet Answer API
+  slug: bigchange-worksheetanswer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-worksheetanswer-api-openapi.yml
 - filename: bigchange-contact-groups-api-openapi.yml
   format: yaml
   label: BigChange Contact Groups API
@@ -176,6 +200,24 @@ api_specs:
   slug: bigchange-resource-groups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bigchange/openapi/bigchange-resource-groups-api-openapi.yml
+- filename: bigchange-assets-api-openapi.yml
+  format: yaml
+  label: BigChange Assets API
+  slug: bigchange-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-assets-api-openapi.yml
+- filename: bigchange-finance-api-openapi.yml
+  format: yaml
+  label: BigChange Finance API
+  slug: bigchange-finance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-finance-api-openapi.yml
+- filename: bigchange-webhooks-api-openapi.yml
+  format: yaml
+  label: BigChange Webhooks API
+  slug: bigchange-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bigchange/openapi/bigchange-webhooks-api-openapi.yml
 auth_types:
 - http
 description: ''

@@ -38,7 +38,7 @@ source_yaml_url: https://artifacts.apis.io/countersignatory-com/security/counter
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- Human-in-the-Loop
+- Human-in-the-loop
 - AI Agents
 - Human Verification
 - Marketplace

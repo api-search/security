@@ -12,12 +12,6 @@ api_specs:
   slug: commsharbor-auth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-auth-api-openapi.yml
-- filename: commsharbor-aws-api-openapi.yml
-  format: yaml
-  label: CommsHarbor Aws API
-  slug: commsharbor-aws-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-aws-api-openapi.yml
 - filename: commsharbor-billing-api-openapi.yml
   format: yaml
   label: CommsHarbor Billing API
@@ -48,12 +42,6 @@ api_specs:
   slug: commsharbor-health-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-health-api-openapi.yml
-- filename: commsharbor-invitations-api-openapi.yml
-  format: yaml
-  label: CommsHarbor Invitations API
-  slug: commsharbor-invitations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-invitations-api-openapi.yml
 - filename: commsharbor-mcp-api-openapi.yml
   format: yaml
   label: CommsHarbor MCP API
@@ -66,12 +54,6 @@ api_specs:
   slug: commsharbor-me-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-me-api-openapi.yml
-- filename: commsharbor-messages-api-openapi.yml
-  format: yaml
-  label: CommsHarbor Messages API
-  slug: commsharbor-messages-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-messages-api-openapi.yml
 - filename: commsharbor-metrics-api-openapi.yml
   format: yaml
   label: CommsHarbor Metrics API
@@ -96,12 +78,6 @@ api_specs:
   slug: commsharbor-platform-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-platform-api-openapi.yml
-- filename: commsharbor-preferences-api-openapi.yml
-  format: yaml
-  label: CommsHarbor Preferences API
-  slug: commsharbor-preferences-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-preferences-api-openapi.yml
 - filename: commsharbor-well-known-api-openapi.yml
   format: yaml
   label: CommsHarbor .well Known API
@@ -192,16 +168,61 @@ api_specs:
   slug: commsharbor-vitrine-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-vitrine-api-openapi.yml
+- filename: commsharbor-email-raio-x-api-openapi.yml
+  format: yaml
+  label: CommsHarbor Email Raio X API
+  slug: commsharbor-email-raio-x-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-email-raio-x-api-openapi.yml
+- filename: commsharbor-visit-api-openapi.yml
+  format: yaml
+  label: CommsHarbor Visit API
+  slug: commsharbor-visit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-visit-api-openapi.yml
+- filename: commsharbor-x402-api-openapi.yml
+  format: yaml
+  label: CommsHarbor X402 API
+  slug: commsharbor-x402-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-x402-api-openapi.yml
+- filename: commsharbor-aws-api-openapi.yml
+  format: yaml
+  label: CommsHarbor Aws API
+  slug: commsharbor-aws-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-aws-api-openapi.yml
+- filename: commsharbor-invitations-api-openapi.yml
+  format: yaml
+  label: CommsHarbor Invitations API
+  slug: commsharbor-invitations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-invitations-api-openapi.yml
+- filename: commsharbor-messages-api-openapi.yml
+  format: yaml
+  label: CommsHarbor Messages API
+  slug: commsharbor-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-messages-api-openapi.yml
+- filename: commsharbor-preferences-api-openapi.yml
+  format: yaml
+  label: CommsHarbor Preferences API
+  slug: commsharbor-preferences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-preferences-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-02'
+    published: false
   dnssec: false
   domain: commsharbor.com
   spf: true
 hosts:
-- cert_expires: Dec 22 02:04:06 2026 GMT
+- cert_expires: Feb 20 02:51:13 2027 GMT
   host: commsharbor.com
   hsts: true
   hsts_max_age: 63072000
@@ -220,7 +241,7 @@ slug: commsharbor-domain-security
 source_filename: commsharbor-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: commsharbor.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 22 02:04:06 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: commsharbor.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: commsharbor.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 02:51:13 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: commsharbor.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/commsharbor/security/commsharbor-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

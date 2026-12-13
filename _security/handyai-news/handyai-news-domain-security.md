@@ -41,5 +41,5 @@ tags:
 - News
 - Weekly
 - Updates
-- ModelDrops
+- Model Drops
 ---

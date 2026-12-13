@@ -51,12 +51,12 @@ summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Fintech
 - Digital Banking
-- virtual-bank
+- Virtual Bank
 - Open Banking
 - Hong Kong
 - Indonesia
 - Consumer Lending
 - Payments
-- hkma-open-api
+- Hkma Open API
 - Financial Services
 ---

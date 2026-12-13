@@ -51,11 +51,11 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Manufacturing
-- product-cost-management
-- design-for-manufacturability
-- should-cost
-- plm-integration
-- cost-engineering
+- Product Cost Management
+- Design for Manufacturability
+- Should Cost
+- Plm Integration
+- Cost Engineering
 - Digital Manufacturing
 - Sustainability
 - Workflow Automation

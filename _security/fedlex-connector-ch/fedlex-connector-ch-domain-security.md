@@ -35,5 +35,5 @@ tags:
 - MCP
 - Legal Tech
 - Open Source
-- SwissLaw
+- Swiss Law
 ---

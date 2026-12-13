@@ -552,28 +552,96 @@ api_specs:
   slug: incident-io-workflows-v2-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/incident-io/openapi/incident-io-workflows-v2-api-openapi.yml
-certification_count: 1
-certifications:
-- SOC 2
+- filename: incident-io-alert-attachments-v2-api-openapi.yml
+  format: yaml
+  label: Incident.io Alert Attachments V2 API
+  slug: incident-io-alert-attachments-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-alert-attachments-v2-api-openapi.yml
+- filename: incident-io-alert-grouping-preferences-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Alert Grouping Preferences V3 API
+  slug: incident-io-alert-grouping-preferences-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-alert-grouping-preferences-v3-api-openapi.yml
+- filename: incident-io-alert-rules-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Alert Rules V3 API
+  slug: incident-io-alert-rules-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-alert-rules-v3-api-openapi.yml
+- filename: incident-io-call-routes-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Call Routes V3 API
+  slug: incident-io-call-routes-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-call-routes-v3-api-openapi.yml
+- filename: incident-io-escalation-path-templates-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Escalation Path Templates V3 API
+  slug: incident-io-escalation-path-templates-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-escalation-path-templates-v3-api-openapi.yml
+- filename: incident-io-escalation-paths-v2-api-openapi.yml
+  format: yaml
+  label: Incident.io Escalation Paths V2 API
+  slug: incident-io-escalation-paths-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-escalation-paths-v2-api-openapi.yml
+- filename: incident-io-escalation-paths-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Escalation Paths V3 API
+  slug: incident-io-escalation-paths-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-escalation-paths-v3-api-openapi.yml
+- filename: incident-io-escalations-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Escalations V3 API
+  slug: incident-io-escalations-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-escalations-v3-api-openapi.yml
+- filename: incident-io-glossary-entries-v2-api-openapi.yml
+  format: yaml
+  label: Incident.io Glossary Entries V2 API
+  slug: incident-io-glossary-entries-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-glossary-entries-v2-api-openapi.yml
+- filename: incident-io-managed-resources-v2-api-openapi.yml
+  format: yaml
+  label: Incident.io Managed Resources V2 API
+  slug: incident-io-managed-resources-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-managed-resources-v2-api-openapi.yml
+- filename: incident-io-team-grouping-preferences-v3-api-openapi.yml
+  format: yaml
+  label: Incident.io Team Grouping Preferences V3 API
+  slug: incident-io-team-grouping-preferences-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/incident-io/openapi/incident-io-team-grouping-preferences-v3-api-openapi.yml
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: Incident.io Trust Center
 name_suffix: Trust Center
-overview: Incident.io maintains a public trust center documenting SOC 2 compliance.
+overview: Incident.io maintains a public trust center covering its security and compliance posture.
 provider_name: Incident.io
 provider_slug: incident-io
 slug: incident-io-trust-center
 source_filename: incident-io-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://trust.incident.io/\nurl: https://trust.incident.io/\ncertifications:\n- SOC 2\nevidence:\n- source: https://trust.incident.io/\n  keywords:\n  - soc2\n  - trust center\n"
+source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://trust.incident.io/\nurl: https://trust.incident.io/\nevidence:\n- source: https://trust.incident.io/\n  keywords:\n  - soc2\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/incident-io/security/incident-io-trust-center.yml
-summary_line: SOC 2
+summary_line: trust center published
 tags:
 - AIOps
 - Incident Management
 - Monitoring
 - Incident Response
+- Root Cause Analysis
+- Status Pages
+- Software Reliability
 trust_url: https://trust.incident.io/
 ---

@@ -28,7 +28,7 @@ tags:
 - 3D Assets
 - Custom Model Training
 - LoRA
-- ControlNet
+- Control Net
 - Creative AI
 - Asset Pipeline
 trust_url: https://trust.scenario.com/

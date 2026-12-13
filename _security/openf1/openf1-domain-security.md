@@ -66,21 +66,72 @@ api_specs:
   slug: openf1-weather-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openf1/openapi/openf1-weather-api-openapi.yml
+- filename: openf1-fastapi-api-openapi.yml
+  format: yaml
+  label: OpenF1 Fast API
+  slug: openf1-fastapi-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-fastapi-api-openapi.yml
+- filename: openf1-metrics-api-openapi.yml
+  format: yaml
+  label: OpenF1 Metrics API
+  slug: openf1-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-metrics-api-openapi.yml
+- filename: openf1-mqtt-api-openapi.yml
+  format: yaml
+  label: OpenF1 Mqtt API
+  slug: openf1-mqtt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-mqtt-api-openapi.yml
+- filename: openf1-race-lap-api-openapi.yml
+  format: yaml
+  label: OpenF1 Race Lap API
+  slug: openf1-race-lap-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-race-lap-api-openapi.yml
+- filename: openf1-stripe-api-openapi.yml
+  format: yaml
+  label: OpenF1 Stripe API
+  slug: openf1-stripe-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-stripe-api-openapi.yml
+- filename: openf1-subscription-cancel-api-openapi.yml
+  format: yaml
+  label: OpenF1 Subscription Cancel API
+  slug: openf1-subscription-cancel-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-subscription-cancel-api-openapi.yml
+- filename: openf1-subscription-success-api-openapi.yml
+  format: yaml
+  label: OpenF1 Subscription Success API
+  slug: openf1-subscription-success-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-subscription-success-api-openapi.yml
+- filename: openf1-token-api-openapi.yml
+  format: yaml
+  label: OpenF1 Token API
+  slug: openf1-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openf1/openapi/openf1-token-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: true
   domain: openf1.org
   spf: true
 hosts:
-- cert_expires: Sep 22 23:04:22 2026 GMT
+- cert_expires: Jan 21 04:07:22 2027 GMT
   host: openf1.org
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 20 15:06:58 2026 GMT
+- cert_expires: Jan 18 22:30:15 2027 GMT
   host: api.openf1.org
   hsts: null
   https: true
@@ -98,7 +149,7 @@ slug: openf1-domain-security
 source_filename: openf1-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: openf1.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 22 23:04:22 2026 GMT\n  hsts: false\n- host: api.openf1.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 15:06:58 2026 GMT\n  hsts: null\ndomains:\n- domain: openf1.org\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: openf1.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 04:07:22 2027 GMT\n  hsts: false\n- host: api.openf1.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 22:30:15 2027 GMT\n  hsts: null\ndomains:\n- domain: openf1.org\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/openf1/security/openf1-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

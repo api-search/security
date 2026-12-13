@@ -32,7 +32,7 @@ source_yaml_url: https://artifacts.apis.io/lowvyn-com/security/lowvyn-com-domain
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- Price-Tracking
+- Price Tracking
 - E-Commerce
 - Canada
 - Deals

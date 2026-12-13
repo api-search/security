@@ -37,11 +37,11 @@ tags:
 - Case Law
 - Legal AI
 - Generative AI
-- CoCounsel
+- CO Counsel
 - Parallel Search
-- AllSearch
+- All Search
 - Compose
-- SmartCite
+- Smart Cite
 - Document Review
 - Contract Analysis
 - Deposition Preparation

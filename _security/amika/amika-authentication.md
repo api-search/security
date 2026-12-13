@@ -111,6 +111,42 @@ api_specs:
   slug: amika-sandboxservices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amika/openapi/amika-sandboxservices-api-openapi.yml
+- filename: amika-cloud-accounts-api-openapi.yml
+  format: yaml
+  label: Amika Cloud accounts API
+  slug: amika-cloud-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amika/openapi/amika-cloud-accounts-api-openapi.yml
+- filename: amika-command-runs-api-openapi.yml
+  format: yaml
+  label: Amika Command runs API
+  slug: amika-command-runs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amika/openapi/amika-command-runs-api-openapi.yml
+- filename: amika-iam-api-openapi.yml
+  format: yaml
+  label: Amika IAM API
+  slug: amika-iam-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amika/openapi/amika-iam-api-openapi.yml
+- filename: amika-job-runs-api-openapi.yml
+  format: yaml
+  label: Amika Job runs API
+  slug: amika-job-runs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amika/openapi/amika-job-runs-api-openapi.yml
+- filename: amika-jobs-api-openapi.yml
+  format: yaml
+  label: Amika Jobs API
+  slug: amika-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amika/openapi/amika-jobs-api-openapi.yml
+- filename: amika-rigs-sandboxes-api-openapi.yml
+  format: yaml
+  label: Amika Rigs (sandboxes) API
+  slug: amika-rigs-sandboxes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/amika/openapi/amika-rigs-sandboxes-api-openapi.yml
 auth_types:
 - http
 - apiKey
@@ -171,5 +207,5 @@ tags:
 - Infrastructure
 - CI/CD
 - Automation
-- SoftwareFactory
+- Software Factory
 ---

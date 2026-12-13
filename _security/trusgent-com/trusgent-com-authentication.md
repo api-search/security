@@ -85,10 +85,10 @@ source_yaml: "generated: '2026-11-27'\nmethod: derived\nsource: openapi/trusgent
 source_yaml_url: https://artifacts.apis.io/trusgent-com/authentication/trusgent-com-authentication.yml
 summary_line: http · 1 scheme
 tags:
-- identity
-- trust layer
+- Identity
+- TrustLayer
 - AI verification
-- agent infrastructure
-- open API
+- Agent Infrastructure
+- OpenAPI
 - portable identifier
 ---

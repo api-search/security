@@ -123,6 +123,18 @@ api_specs:
   slug: terminal49-webhook-notifications-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/terminal49/openapi/terminal49-webhook-notifications-api-openapi.yml
+- filename: terminal49-account-api-openapi.yml
+  format: yaml
+  label: Terminal49 Account API
+  slug: terminal49-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/terminal49/openapi/terminal49-account-api-openapi.yml
+- filename: terminal49-trade-intelligence-api-openapi.yml
+  format: yaml
+  label: Terminal49 Trade Intelligence API
+  slug: terminal49-trade-intelligence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/terminal49/openapi/terminal49-trade-intelligence-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

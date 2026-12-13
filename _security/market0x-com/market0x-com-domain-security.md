@@ -35,5 +35,5 @@ tags:
 - DeFi
 - Blockchain
 - Marketplace
-- Non-Custodial
+- Non-custodial
 ---

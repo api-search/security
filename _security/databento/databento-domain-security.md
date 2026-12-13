@@ -1,23 +1,5 @@
 ---
 api_specs:
-- filename: databento-metadata-api-openapi.yml
-  format: yaml
-  label: Databento Metadata API
-  slug: databento-metadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/databento/openapi/databento-metadata-api-openapi.yml
-- filename: databento-symbology-api-openapi.yml
-  format: yaml
-  label: Databento Symbology API
-  slug: databento-symbology-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/databento/openapi/databento-symbology-api-openapi.yml
-- filename: databento-batch-api-openapi.yml
-  format: yaml
-  label: Databento Batch API
-  slug: databento-batch-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/databento/openapi/databento-batch-api-openapi.yml
 - filename: databento-reference-api-openapi.yml
   format: yaml
   label: Databento Reference API
@@ -132,6 +114,36 @@ api_specs:
   slug: databento-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/databento/openapi/databento-users-api-openapi.yml
+- filename: databento-oauth-api-openapi.yml
+  format: yaml
+  label: Databento OAuth API
+  slug: databento-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/databento/openapi/databento-oauth-api-openapi.yml
+- filename: databento-well-known-api-openapi.yml
+  format: yaml
+  label: Databento .well Known API
+  slug: databento-well-known-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/databento/openapi/databento-well-known-api-openapi.yml
+- filename: databento-batch-api-openapi.yml
+  format: yaml
+  label: Databento Batch API
+  slug: databento-batch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/databento/openapi/databento-batch-api-openapi.yml
+- filename: databento-metadata-api-openapi.yml
+  format: yaml
+  label: Databento Metadata API
+  slug: databento-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/databento/openapi/databento-metadata-api-openapi.yml
+- filename: databento-symbology-api-openapi.yml
+  format: yaml
+  label: Databento Symbology API
+  slug: databento-symbology-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/databento/openapi/databento-symbology-api-openapi.yml
 - filename: databento-time-series-api-openapi.yml
   format: yaml
   label: Databento Time Series API
@@ -143,38 +155,42 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: databento.com
   spf: true
 hosts:
-- cert_expires: Nov 18 23:59:59 2026 GMT
+- cert_expires: Apr  5 23:59:59 2027 GMT
   host: databento.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep 12 12:56:09 2026 GMT
-  host: hist.databento.com
-  hsts: null
+  hsts: true
+  hsts_max_age: 3600
   https: true
   tls_version: TLSv1.3
 - host: glbx.mdp3.lsg.databento.com
   https: false
+- cert_expires: Jan 28 01:53:37 2027 GMT
+  host: hist.databento.com
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Databento Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Databento, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Databento, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Databento
 provider_slug: databento
 slug: databento-domain-security
 source_filename: databento-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: databento.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 18 23:59:59 2026 GMT\n  hsts: false\n- host: hist.databento.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 12:56:09 2026 GMT\n  hsts: null\n- host: glbx.mdp3.lsg.databento.com\n  https: false\ndomains:\n- domain: databento.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: databento.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  5 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 3600\n- host: glbx.mdp3.lsg.databento.com\n  https: false\n- host: hist.databento.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 01:53:37 2027 GMT\n  hsts: null\ndomains:\n- domain: databento.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/databento/security/databento-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Market Data
 - Financial Data

@@ -36,6 +36,7 @@ source_yaml_url: https://artifacts.apis.io/mod_perl/security/mod_perl-domain-sec
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Apache
+- Mod Perl
 - Perl
 - Web Server
 - CGI

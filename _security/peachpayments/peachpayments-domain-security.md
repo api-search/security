@@ -38,68 +38,47 @@ api_specs:
   url: https://artifacts.apis.io/peachpayments/openapi/peachpayments-reconciliation-api-openapi.yml
 description: ''
 domains:
-- dmarc: true
+- caa: []
+  dmarc: true
   dmarc_policy: quarantine
-  dmarc_rua: mailto:security@peachpayments.com
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: peachpayments.com
   spf: true
-  spf_record: v=spf1 include:7856266.spf06.hubspotemail.net include:spf.mandrillapp.com include:_spf.google.com include:fdspfaus.freshemail.io ~all
 hosts:
-- cert_expires: Oct 10 19:19:52 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
+- cert_expires: Feb  5 20:48:45 2027 GMT
   host: www.peachpayments.com
   hsts: true
   hsts_max_age: 31536000
-  hsts_preload: true
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  3 22:07:24 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
+- cert_expires: Jan 30 09:36:10 2027 GMT
   host: developer.peachpayments.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 10 23:59:59 2026 GMT
-  cert_issuer: Sectigo Limited (Public Server Authentication CA DV R36)
+- cert_expires: May 31 23:59:59 2027 GMT
   host: dashboard.peachpayments.com
-  hsts: null
+  hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 10 23:59:59 2026 GMT
-  cert_issuer: Sectigo Limited (Public Server Authentication CA DV R36)
-  host: api-v2.peachpayments.com
-  http_status: 403
-  https: true
-  notes: 403 on bare GET; expected for OAuth/entityId-gated POST payment endpoint.
-- cert_expires: Dec 10 23:59:59 2026 GMT
-  cert_issuer: Sectigo Limited (Public Server Authentication CA DV R36)
-  host: payouts.peachpayments.com
-  http_status: 403
-  https: true
-  notes: 403 on bare GET; expected for Bearer-gated payout endpoint.
-- cert_expires: Dec 10 23:59:59 2026 GMT
-  cert_issuer: Sectigo Limited (Public Server Authentication CA DV R36)
-  host: secure.peachpayments.com
-  http_status: 403
-  https: true
-  notes: 403 on bare GET; expected for Bearer/entityId-gated Checkout endpoint.
-hosts_probed: 6
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Peach Payments Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Peach Payments, probed live across 6 host(s) and 1 registrable domain(s). 6 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Peach Payments, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Peach Payments
 provider_slug: peachpayments
 slug: peachpayments-domain-security
 source_filename: peachpayments-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.peachpayments.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: Google Trust Services (WE1)\n  cert_expires: Oct 10 19:19:52 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_preload: true\n- host: developer.peachpayments.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: Google Trust Services (WE1)\n  cert_expires: Oct  3 22:07:24 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: dashboard.peachpayments.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: Sectigo Limited (Public Server Authentication CA DV R36)\n  cert_expires: Dec 10 23:59:59 2026 GMT\n  hsts: null\n- host: api-v2.peachpayments.com\n  https: true\n  cert_issuer: Sectigo Limited (Public Server Authentication CA DV R36)\n  cert_expires: Dec 10 23:59:59 2026 GMT\n  http_status: 403\n  notes: 403 on bare GET; expected for OAuth/entityId-gated POST payment\
-  \ endpoint.\n- host: payouts.peachpayments.com\n  https: true\n  cert_issuer: Sectigo Limited (Public Server Authentication CA DV R36)\n  cert_expires: Dec 10 23:59:59 2026 GMT\n  http_status: 403\n  notes: 403 on bare GET; expected for Bearer-gated payout endpoint.\n- host: secure.peachpayments.com\n  https: true\n  cert_issuer: Sectigo Limited (Public Server Authentication CA DV R36)\n  cert_expires: Dec 10 23:59:59 2026 GMT\n  http_status: 403\n  notes: 403 on bare GET; expected for Bearer/entityId-gated Checkout endpoint.\ndomains:\n- domain: peachpayments.com\n  dnssec: false\n  spf: true\n  spf_record: v=spf1 include:7856266.spf06.hubspotemail.net include:spf.mandrillapp.com include:_spf.google.com include:fdspfaus.freshemail.io ~all\n  dmarc: true\n  dmarc_policy: quarantine\n  dmarc_rua: mailto:security@peachpayments.com\ncompliance:\n- PCI DSS Level 1\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.peachpayments.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 20:48:45 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.peachpayments.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 09:36:10 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: dashboard.peachpayments.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 31 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: peachpayments.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/peachpayments/security/peachpayments-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

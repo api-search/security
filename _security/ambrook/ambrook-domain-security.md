@@ -4,11 +4,14 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: ambrook.com
   spf: true
 hosts:
-- cert_expires: Aug 28 08:38:06 2026 GMT
+- cert_expires: Feb  8 12:54:38 2027 GMT
   host: ambrook.com
   hsts: false
   https: true
@@ -26,7 +29,7 @@ slug: ambrook-domain-security
 source_filename: ambrook-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ambrook.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 28 08:38:06 2026 GMT\n  hsts: false\ndomains:\n- domain: ambrook.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ambrook.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 12:54:38 2027 GMT\n  hsts: false\ndomains:\n- domain: ambrook.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ambrook/security/ambrook-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

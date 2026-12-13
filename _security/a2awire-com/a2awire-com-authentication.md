@@ -405,7 +405,7 @@ source_yaml_url: https://artifacts.apis.io/a2awire-com/authentication/a2awire-co
 summary_line: apiKey/http · 3 schemes
 tags:
 - Artificial Intelligence
-- AgentEconomy
+- Agent Economy
 - Commerce
 - TrustLayer
 - Platform

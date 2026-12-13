@@ -31,6 +31,6 @@ tags:
 - Life Sciences
 - Compliance
 - Artificial Intelligence
-- eClinical
+- E Clinical
 trust_url: https://runharbor.com/security
 ---

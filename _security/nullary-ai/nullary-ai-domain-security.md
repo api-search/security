@@ -38,6 +38,6 @@ source_yaml_url: https://artifacts.apis.io/nullary-ai/security/nullary-ai-domain
 summary_line: TLSv1.3 · HSTS
 tags:
 - Drug Discovery
-- Negative results
+- Negative Results
 - MCP Server
 ---

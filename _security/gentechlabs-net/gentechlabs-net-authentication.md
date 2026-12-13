@@ -67,7 +67,7 @@ source_yaml: "generated: '2026-11-09'\nmethod: derived\nsource: openapi/gentechl
 source_yaml_url: https://artifacts.apis.io/gentechlabs-net/authentication/gentechlabs-net-authentication.yml
 summary_line: http · 1 scheme
 tags:
-- AgentEconomy
+- Agent Economy
 - Blockchain
 - Payments
 - USDC

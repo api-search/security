@@ -37,6 +37,6 @@ tags:
 - Freight
 - Transportation
 - Supply Chain
-- FreightTech
+- Freight Tech
 - Artificial Intelligence
 ---

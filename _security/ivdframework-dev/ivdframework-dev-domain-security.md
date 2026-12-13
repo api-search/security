@@ -30,7 +30,7 @@ source_yaml_url: https://artifacts.apis.io/ivdframework-dev/security/ivdframewor
 summary_line: TLSv1.3
 tags:
 - Artificial Intelligence
-- IntentVerification
+- Intent Verification
 - Development Tools
 - Open Source
 - Compliance

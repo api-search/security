@@ -51,6 +51,24 @@ api_specs:
   slug: blotato-video-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/blotato/openapi/blotato-video-api-openapi.yml
+- filename: blotato-media-api-openapi.yml
+  format: yaml
+  label: Blotato Media API
+  slug: blotato-media-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/blotato/openapi/blotato-media-api-openapi.yml
+- filename: blotato-posts-api-openapi.yml
+  format: yaml
+  label: Blotato Posts API
+  slug: blotato-posts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/blotato/openapi/blotato-posts-api-openapi.yml
+- filename: blotato-visuals-api-openapi.yml
+  format: yaml
+  label: Blotato Visuals API
+  slug: blotato-visuals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/blotato/openapi/blotato-visuals-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

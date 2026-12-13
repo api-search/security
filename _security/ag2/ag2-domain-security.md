@@ -61,5 +61,5 @@ tags:
 - LLM
 - Group Chat
 - Tool Use
-- Human-in-the-Loop
+- Human-in-the-loop
 ---

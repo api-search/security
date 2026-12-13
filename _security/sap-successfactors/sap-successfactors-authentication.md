@@ -57,7 +57,7 @@ description: ''
 kind: authentication
 layout: security
 mechanism_count: 2
-method: derived
+method: searched
 name: SAP SuccessFactors Authentication
 name_suffix: Authentication
 oauth_flows:
@@ -74,19 +74,35 @@ schemes:
     tokenUrl: https://api.successfactors.com/oauth/token
   name: oauth2
   sources:
-  - openapi/sap-successfactors-openapi.yml
+  - openapi/sap-successfactors-empemployment-api-openapi.yml
+  - openapi/sap-successfactors-empjob-api-openapi.yml
+  - openapi/sap-successfactors-focompany-api-openapi.yml
+  - openapi/sap-successfactors-oauth-api-openapi.yml
+  - openapi/sap-successfactors-perperson-api-openapi.yml
+  - openapi/sap-successfactors-upsert-api-openapi.yml
+  - openapi/sap-successfactors-user-api-openapi.yml
+  - openapi/sap-successfactors-user-userid-api-openapi.yml
   type: oauth2
 - description: HTTP Basic auth with username@companyId and password.
   name: basicAuth
   scheme: basic
   sources:
-  - openapi/sap-successfactors-openapi.yml
+  - openapi/sap-successfactors-empemployment-api-openapi.yml
+  - openapi/sap-successfactors-empjob-api-openapi.yml
+  - openapi/sap-successfactors-focompany-api-openapi.yml
+  - openapi/sap-successfactors-oauth-api-openapi.yml
+  - openapi/sap-successfactors-perperson-api-openapi.yml
+  - openapi/sap-successfactors-upsert-api-openapi.yml
+  - openapi/sap-successfactors-user-api-openapi.yml
+  - openapi/sap-successfactors-user-userid-api-openapi.yml
   type: http
 slug: sap-successfactors-authentication
 source_filename: sap-successfactors-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/sap-successfactors-openapi.yml\nsummary:\n  types:\n  - http\n  - oauth2\n  oauth2_flows:\n  - clientCredentials\nschemes:\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: clientCredentials\n    tokenUrl: https://api.successfactors.com/oauth/token\n    scopes: 0\n  description: OAuth 2.0 SAML bearer assertion flow.\n  sources:\n  - openapi/sap-successfactors-openapi.yml\n- name: basicAuth\n  type: http\n  scheme: basic\n  description: HTTP Basic auth with username@companyId and password.\n  sources:\n  - openapi/sap-successfactors-openapi.yml\n"
+source_yaml: "generated: '2026-11-25'\nmethod: searched\nsource: https://help.sap.com/docs/successfactors-platform/sap-successfactors-api-reference-guide-odata-v2/authentication?locale=en-US&state=PRODUCTION&version=2611\nsummary:\n  types:\n  - http\n  - oauth2\n  oauth2_flows:\n  - clientCredentials\nschemes:\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: clientCredentials\n    tokenUrl: https://api.successfactors.com/oauth/token\n    scopes: 0\n  description: OAuth 2.0 SAML bearer assertion flow.\n  sources:\n  - openapi/sap-successfactors-empemployment-api-openapi.yml\n  - openapi/sap-successfactors-empjob-api-openapi.yml\n  - openapi/sap-successfactors-focompany-api-openapi.yml\n  - openapi/sap-successfactors-oauth-api-openapi.yml\n  - openapi/sap-successfactors-perperson-api-openapi.yml\n  - openapi/sap-successfactors-upsert-api-openapi.yml\n  - openapi/sap-successfactors-user-api-openapi.yml\n  - openapi/sap-successfactors-user-userid-api-openapi.yml\n- name: basicAuth\n  type:\
+  \ http\n  scheme: basic\n  description: HTTP Basic auth with username@companyId and password.\n  sources:\n  - openapi/sap-successfactors-empemployment-api-openapi.yml\n  - openapi/sap-successfactors-empjob-api-openapi.yml\n  - openapi/sap-successfactors-focompany-api-openapi.yml\n  - openapi/sap-successfactors-oauth-api-openapi.yml\n  - openapi/sap-successfactors-perperson-api-openapi.yml\n  - openapi/sap-successfactors-upsert-api-openapi.yml\n  - openapi/sap-successfactors-user-api-openapi.yml\n  - openapi/sap-successfactors-user-userid-api-openapi.yml\ndocs: https://help.sap.com/docs/successfactors-platform/sap-successfactors-api-reference-guide-odata-v2/authentication?locale=en-US&state=PRODUCTION&version=2611\ndocumented_methods:\n- name: OpenID Connect (OIDC)\n  note: for instances integrated with SAP Identity Authentication Services (IAS)\n- name: OAuth 2.0\n  note: SAML bearer assertion from a trusted identity provider\n- name: HTTP Basic Authentication\n  status: deprecated\n\
+  \  note: Accessing APIs using HTTP Basic Authentication has been deprecated and will soon be retired.\n"
 source_yaml_url: https://artifacts.apis.io/sap-successfactors/authentication/sap-successfactors-authentication.yml
 summary_line: http/oauth2 · 2 schemes
 tags:

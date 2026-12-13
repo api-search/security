@@ -1,4 +1,65 @@
 ---
+api_specs:
+- filename: redditapis-com-account-api-openapi.yml
+  format: yaml
+  label: redditapis-com Account API
+  slug: redditapis-com-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/redditapis-com/openapi/redditapis-com-account-api-openapi.yml
+- filename: redditapis-com-auth-api-openapi.yml
+  format: yaml
+  label: redditapis-com Auth API
+  slug: redditapis-com-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/redditapis-com/openapi/redditapis-com-auth-api-openapi.yml
+- filename: redditapis-com-direct-messages-api-openapi.yml
+  format: yaml
+  label: redditapis-com Direct Messages API
+  slug: redditapis-com-direct-messages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/redditapis-com/openapi/redditapis-com-direct-messages-api-openapi.yml
+- filename: redditapis-com-feedback-api-openapi.yml
+  format: yaml
+  label: redditapis-com Feedback API
+  slug: redditapis-com-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/redditapis-com/openapi/redditapis-com-feedback-api-openapi.yml
+- filename: redditapis-com-listings-search-api-openapi.yml
+  format: yaml
+  label: redditapis-com Listings & Search API
+  slug: redditapis-com-listings-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/redditapis-com/openapi/redditapis-com-listings-search-api-openapi.yml
+- filename: redditapis-com-monitoring-api-openapi.yml
+  format: yaml
+  label: redditapis-com Monitoring API
+  slug: redditapis-com-monitoring-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/redditapis-com/openapi/redditapis-com-monitoring-api-openapi.yml
+- filename: redditapis-com-posts-api-openapi.yml
+  format: yaml
+  label: redditapis-com Posts API
+  slug: redditapis-com-posts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/redditapis-com/openapi/redditapis-com-posts-api-openapi.yml
+- filename: redditapis-com-profile-api-openapi.yml
+  format: yaml
+  label: redditapis-com Profile API
+  slug: redditapis-com-profile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/redditapis-com/openapi/redditapis-com-profile-api-openapi.yml
+- filename: redditapis-com-users-api-openapi.yml
+  format: yaml
+  label: redditapis-com Users API
+  slug: redditapis-com-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/redditapis-com/openapi/redditapis-com-users-api-openapi.yml
+- filename: redditapis-com-write-api-openapi.yml
+  format: yaml
+  label: redditapis-com Write API
+  slug: redditapis-com-write-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/redditapis-com/openapi/redditapis-com-write-api-openapi.yml
 description: ''
 domains:
 - caa: []

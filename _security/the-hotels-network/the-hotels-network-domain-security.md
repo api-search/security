@@ -31,7 +31,7 @@ source_yaml: "generated: '2026-11-16'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/the-hotels-network/security/the-hotels-network-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
-- HotelTech
+- Hotel Tech
 - Artificial Intelligence
 - Direct Booking
 - Hospitality

@@ -1,14 +1,24 @@
 ---
+api_specs:
+- filename: rappi-openapi-generated.yml
+  format: yaml
+  label: Rappi API
+  slug: rappi-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rappi/openapi/_ae-authored/rappi-openapi-generated.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: rappi.com
   spf: true
 hosts:
-- cert_expires: Dec 21 23:59:59 2026 GMT
+- cert_expires: May 24 10:38:31 2027 GMT
   host: www.rappi.com
   hsts: false
   https: true
@@ -31,7 +41,7 @@ slug: rappi-domain-security
 source_filename: rappi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.rappi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 21 23:59:59 2026 GMT\n  hsts: false\n- host: dev-portal.rappi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 28 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: rappi.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.rappi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 24 10:38:31 2027 GMT\n  hsts: false\n- host: dev-portal.rappi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 28 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: rappi.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/rappi/security/rappi-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

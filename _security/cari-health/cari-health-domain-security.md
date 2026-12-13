@@ -31,6 +31,6 @@ summary_line: TLSv1.3
 tags:
 - Health Tech
 - Clinical Data
-- OpioidTreatment
+- Opioid Treatment
 - Personalized Medicine
 ---

@@ -380,7 +380,7 @@ tags:
 - Artificial Intelligence
 - Trust
 - Security
-- AgenticInternet
+- Agentic Internet
 - Platform
 trust_url: https://trust.mnemom.ai/
 ---

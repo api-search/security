@@ -75,6 +75,12 @@ api_specs:
   slug: decentro-payments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/decentro/openapi/decentro-payments-api-openapi.yml
+- filename: decentro-collections-api-openapi.yml
+  format: yaml
+  label: Decentro Collections API
+  slug: decentro-collections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/decentro/openapi/decentro-collections-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

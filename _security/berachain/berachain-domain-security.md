@@ -48,5 +48,5 @@ tags:
 - Proof of Liquidity
 - DeFi
 - JSON-RPC
-- BeaconKit
+- Beacon Kit
 ---

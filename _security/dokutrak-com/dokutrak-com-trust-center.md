@@ -17,10 +17,10 @@ source_yaml: "generated: '2026-11-05'\nmethod: searched\nprobe: true\nsource: ht
 source_yaml_url: https://artifacts.apis.io/dokutrak-com/security/dokutrak-com-trust-center.yml
 summary_line: trust center published
 tags:
-- DocumentCollection
-- NoLoginUpload
+- Document Collection
+- No Login Upload
 - AI Review
-- SecureDocs
+- Secure Docs
 - Software-as-a-Service
 trust_url: https://dokutrak.com/security
 ---

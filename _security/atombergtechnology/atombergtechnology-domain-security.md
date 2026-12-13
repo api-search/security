@@ -35,5 +35,5 @@ tags:
 - Smart Home
 - Appliances
 - India
-- EnergyEfficient
+- Energy Efficient
 ---

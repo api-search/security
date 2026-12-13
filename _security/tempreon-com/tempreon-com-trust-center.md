@@ -1,11 +1,4 @@
 ---
-api_specs:
-- filename: tempreon-com-openapi-generated.yml
-  format: yaml
-  label: Tempreon API
-  slug: tempreon-com-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tempreon-com/openapi/_ae-authored/tempreon-com-openapi-generated.yml
 certification_count: 6
 certifications:
 - SOC 2
@@ -31,9 +24,6 @@ source_yaml_url: https://artifacts.apis.io/tempreon-com/security/tempreon-com-tr
 summary_line: SOC 2, ISO 27001, ISO 27018, PCI DSS, HIPAA, GDPR
 tags:
 - Memory Layer
-- Knowledge Vault
-- File Vault
-- Enterprise Data
 - Developer Tools
 trust_url: https://tempreon.com/trust
 ---

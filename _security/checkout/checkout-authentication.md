@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: checkout-openapi-generated.yml
-  format: yaml
-  label: Checkout API
-  slug: checkout-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/checkout/openapi/_ae-authored/checkout-openapi-generated.yml
 - filename: checkout-checkout-api-api-openapi.yml
   format: yaml
   label: Checkout Checkout API

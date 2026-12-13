@@ -58,6 +58,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Compliance
 - Risk Screening
-- Investigations
+- Payments
+- AI Agents
 - Developer Tools
 ---

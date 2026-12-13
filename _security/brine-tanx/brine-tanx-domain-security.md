@@ -48,6 +48,6 @@ tags:
 - DeFi
 - Blockchain
 - Trading
-- StarkEx
+- Stark EX
 - Cross-Chain
 ---

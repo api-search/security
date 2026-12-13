@@ -33,7 +33,7 @@ tags:
 - Company
 - Telecommunications
 - 5G
-- mmWave
+- MM Wave
 - Wireless
 - Networking
 - Beamforming

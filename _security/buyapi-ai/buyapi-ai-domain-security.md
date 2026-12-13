@@ -39,6 +39,6 @@ summary_line: TLSv1.3 · HSTS · DNSSEC
 tags:
 - Developer Tools
 - MCP
-- VendorIntelligence
+- Vendor Intelligence
 - Platform
 ---

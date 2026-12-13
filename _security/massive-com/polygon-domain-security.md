@@ -414,6 +414,12 @@ api_specs:
   slug: massive-com-us-stocks-reference-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/massive-com/openapi/massive-com-us-stocks-reference-api-openapi.yml
+- filename: massive-com-default-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Default API
+  slug: massive-com-default-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-default-api-openapi.yml
 - filename: massive-com-corporate-actions-api-openapi.yml
   format: yaml
   label: Massive (formerly Polygon.io) Corporate Actions API

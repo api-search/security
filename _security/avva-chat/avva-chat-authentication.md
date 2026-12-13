@@ -30,7 +30,7 @@ source_yaml_url: https://artifacts.apis.io/avva-chat/authentication/avva-chat-au
 summary_line: 0 schemes
 tags:
 - Artificial Intelligence
-- DecisionModel
+- Decision-Model
 - Expertise
 - Platform
 - Barcelona

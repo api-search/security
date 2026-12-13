@@ -35,6 +35,6 @@ tags:
 - Norway
 - Open Data
 - Statistics
-- PxWeb
+- PX Web
 - Public Sector
 ---

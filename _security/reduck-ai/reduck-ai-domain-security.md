@@ -42,8 +42,8 @@ source_yaml_url: https://artifacts.apis.io/reduck-ai/security/reduck-ai-domain-s
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - AI Agents
-- Web Automation
+- Browser Automation
 - Browser Scripts
-- No-code Automation
-- SaaS
+- No-Code Automation
+- Software-as-a-Service
 ---

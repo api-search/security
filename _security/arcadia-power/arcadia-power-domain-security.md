@@ -108,28 +108,97 @@ api_specs:
   slug: arcadia-power-sandbox-statements-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-sandbox-statements-api-openapi.yml
+- filename: arcadia-power-auth-api-openapi.yml
+  format: yaml
+  label: Arcadia Auth API
+  slug: arcadia-power-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-auth-api-openapi.yml
+- filename: arcadia-power-bundle-beta-api-openapi.yml
+  format: yaml
+  label: Arcadia Bundle (Beta) API
+  slug: arcadia-power-bundle-beta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-bundle-beta-api-openapi.yml
+- filename: arcadia-power-bundle-webhook-events-api-openapi.yml
+  format: yaml
+  label: Arcadia Bundle Webhook Events API
+  slug: arcadia-power-bundle-webhook-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-bundle-webhook-events-api-openapi.yml
+- filename: arcadia-power-plug-api-openapi.yml
+  format: yaml
+  label: Arcadia Plug API
+  slug: arcadia-power-plug-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-plug-api-openapi.yml
+- filename: arcadia-power-spark-api-openapi.yml
+  format: yaml
+  label: Arcadia Spark API
+  slug: arcadia-power-spark-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-spark-api-openapi.yml
+- filename: arcadia-power-users-api-openapi.yml
+  format: yaml
+  label: Arcadia Users API
+  slug: arcadia-power-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-users-api-openapi.yml
+- filename: arcadia-power-utility-accounts-api-openapi.yml
+  format: yaml
+  label: Arcadia Utility Accounts API
+  slug: arcadia-power-utility-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-utility-accounts-api-openapi.yml
+- filename: arcadia-power-utility-credentials-api-openapi.yml
+  format: yaml
+  label: Arcadia Utility Credentials API
+  slug: arcadia-power-utility-credentials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-utility-credentials-api-openapi.yml
+- filename: arcadia-power-utility-meters-beta-api-openapi.yml
+  format: yaml
+  label: Arcadia Utility Meters (Beta) API
+  slug: arcadia-power-utility-meters-beta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-utility-meters-beta-api-openapi.yml
+- filename: arcadia-power-webhook-events-api-openapi.yml
+  format: yaml
+  label: Arcadia Webhook Events API
+  slug: arcadia-power-webhook-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-webhook-events-api-openapi.yml
+- filename: arcadia-power-webhook-endpoints-api-openapi.yml
+  format: yaml
+  label: Arcadia Webhook Endpoints API
+  slug: arcadia-power-webhook-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/arcadia-power/openapi/arcadia-power-webhook-endpoints-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: arcadia.com
   spf: true
 hosts:
-- cert_expires: Sep 23 22:05:19 2026 GMT
+- cert_expires: Jan 21 20:11:18 2027 GMT
   host: www.arcadia.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  2 03:20:02 2026 GMT
+- cert_expires: Feb 26 19:05:47 2027 GMT
   host: docs.arcadia.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  4 23:59:59 2026 GMT
+- cert_expires: Mar  3 23:59:59 2027 GMT
   host: api.arcadia.com
   hsts: null
   https: true
@@ -147,7 +216,7 @@ slug: arcadia-power-domain-security
 source_filename: arcadia-power-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.arcadia.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 23 22:05:19 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.arcadia.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  2 03:20:02 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.arcadia.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  4 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: arcadia.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.arcadia.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 20:11:18 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.arcadia.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 19:05:47 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.arcadia.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: arcadia.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/arcadia-power/security/arcadia-power-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -163,4 +232,7 @@ tags:
 - Decarbonization
 - Energy Intelligence
 - Utilities
+- Software-as-a-Service
+- Enterprise
+- Data
 ---

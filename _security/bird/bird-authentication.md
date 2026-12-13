@@ -471,6 +471,90 @@ api_specs:
   slug: bird-whatsapp-suppressions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bird/openapi/bird-whatsapp-suppressions-api-openapi.yml
+- filename: bird-access-restrictions-api-openapi.yml
+  format: yaml
+  label: Bird Access Restrictions API
+  slug: bird-access-restrictions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-access-restrictions-api-openapi.yml
+- filename: bird-asset-uploads-api-openapi.yml
+  format: yaml
+  label: Bird Asset Uploads API
+  slug: bird-asset-uploads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-asset-uploads-api-openapi.yml
+- filename: bird-attachments-api-openapi.yml
+  format: yaml
+  label: Bird Attachments API
+  slug: bird-attachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-attachments-api-openapi.yml
+- filename: bird-billing-api-openapi.yml
+  format: yaml
+  label: Bird Billing API
+  slug: bird-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-billing-api-openapi.yml
+- filename: bird-compliance-api-openapi.yml
+  format: yaml
+  label: Bird Compliance API
+  slug: bird-compliance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-compliance-api-openapi.yml
+- filename: bird-email-blocks-api-openapi.yml
+  format: yaml
+  label: Bird Email Blocks API
+  slug: bird-email-blocks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-email-blocks-api-openapi.yml
+- filename: bird-email-seeding-api-openapi.yml
+  format: yaml
+  label: Bird Email Seeding API
+  slug: bird-email-seeding-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-email-seeding-api-openapi.yml
+- filename: bird-labels-api-openapi.yml
+  format: yaml
+  label: Bird Labels API
+  slug: bird-labels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-labels-api-openapi.yml
+- filename: bird-quotas-api-openapi.yml
+  format: yaml
+  label: Bird Quotas API
+  slug: bird-quotas-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-quotas-api-openapi.yml
+- filename: bird-rate-limits-api-openapi.yml
+  format: yaml
+  label: Bird Rate Limits API
+  slug: bird-rate-limits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-rate-limits-api-openapi.yml
+- filename: bird-sms-messaging-profiles-api-openapi.yml
+  format: yaml
+  label: Bird Sms Messaging Profiles API
+  slug: bird-sms-messaging-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-sms-messaging-profiles-api-openapi.yml
+- filename: bird-sms-senders-api-openapi.yml
+  format: yaml
+  label: Bird Sms Senders API
+  slug: bird-sms-senders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-sms-senders-api-openapi.yml
+- filename: bird-voice-ring-groups-api-openapi.yml
+  format: yaml
+  label: Bird Voice Ring Groups API
+  slug: bird-voice-ring-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-voice-ring-groups-api-openapi.yml
+- filename: bird-whatsapp-conversations-api-openapi.yml
+  format: yaml
+  label: Bird Whatsapp Conversations API
+  slug: bird-whatsapp-conversations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bird/openapi/bird-whatsapp-conversations-api-openapi.yml
 - filename: bird-language-detection-api-openapi.yml
   format: yaml
   label: Bird Language Detection API

@@ -33,7 +33,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Cryptocurrency
-- TradingBots
+- Trading Bots
 - Automation
 - Finance
 ---

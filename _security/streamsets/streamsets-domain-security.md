@@ -1,21 +1,142 @@
 ---
+api_specs:
+- filename: streamsets-alerts-api-openapi.yml
+  format: yaml
+  label: StreamSets Alerts API
+  slug: streamsets-alerts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-alerts-api-openapi.yml
+- filename: streamsets-bannedemails-api-openapi.yml
+  format: yaml
+  label: StreamSets Banned Emails API
+  slug: streamsets-bannedemails-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-bannedemails-api-openapi.yml
+- filename: streamsets-connection-api-openapi.yml
+  format: yaml
+  label: StreamSets Connection API
+  slug: streamsets-connection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-connection-api-openapi.yml
+- filename: streamsets-connections-api-openapi.yml
+  format: yaml
+  label: StreamSets Connections API
+  slug: streamsets-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-connections-api-openapi.yml
+- filename: streamsets-csp-api-openapi.yml
+  format: yaml
+  label: StreamSets Csp API
+  slug: streamsets-csp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-csp-api-openapi.yml
+- filename: streamsets-el-api-openapi.yml
+  format: yaml
+  label: StreamSets El API
+  slug: streamsets-el-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-el-api-openapi.yml
+- filename: streamsets-events-api-openapi.yml
+  format: yaml
+  label: StreamSets Events API
+  slug: streamsets-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-events-api-openapi.yml
+- filename: streamsets-eventsubs-api-openapi.yml
+  format: yaml
+  label: StreamSets Eventsubs API
+  slug: streamsets-eventsubs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-eventsubs-api-openapi.yml
+- filename: streamsets-externalactions-api-openapi.yml
+  format: yaml
+  label: StreamSets External Actions API
+  slug: streamsets-externalactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-externalactions-api-openapi.yml
+- filename: streamsets-jobrunner-api-openapi.yml
+  format: yaml
+  label: StreamSets Job Runner API
+  slug: streamsets-jobrunner-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-jobrunner-api-openapi.yml
+- filename: streamsets-legacy-api-openapi.yml
+  format: yaml
+  label: StreamSets Legacy API
+  slug: streamsets-legacy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-legacy-api-openapi.yml
+- filename: streamsets-messaging-api-openapi.yml
+  format: yaml
+  label: StreamSets Messaging API
+  slug: streamsets-messaging-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-messaging-api-openapi.yml
+- filename: streamsets-pipelinestore-api-openapi.yml
+  format: yaml
+  label: StreamSets Pipeline Store API
+  slug: streamsets-pipelinestore-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-pipelinestore-api-openapi.yml
+- filename: streamsets-scheduler-api-openapi.yml
+  format: yaml
+  label: StreamSets Scheduler API
+  slug: streamsets-scheduler-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-scheduler-api-openapi.yml
+- filename: streamsets-security-api-openapi.yml
+  format: yaml
+  label: StreamSets Security API
+  slug: streamsets-security-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-security-api-openapi.yml
+- filename: streamsets-sequencing-api-openapi.yml
+  format: yaml
+  label: StreamSets Sequencing API
+  slug: streamsets-sequencing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-sequencing-api-openapi.yml
+- filename: streamsets-sla-api-openapi.yml
+  format: yaml
+  label: StreamSets Sla API
+  slug: streamsets-sla-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-sla-api-openapi.yml
+- filename: streamsets-topologies-api-openapi.yml
+  format: yaml
+  label: StreamSets Topologies API
+  slug: streamsets-topologies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-topologies-api-openapi.yml
+- filename: streamsets-time-series-api-openapi.yml
+  format: yaml
+  label: StreamSets Time Series API
+  slug: streamsets-time-series-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/streamsets/openapi/streamsets-time-series-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: ibm.com
   spf: true
 - caa:
-  - 0 issue "awstrust.com"
-  - 0 issue "identrust.com"
   - 0 issue "letsencrypt.org"
   - 0 issue "amazon.com"
   - 0 issue "amazonaws.com"
   - 0 issue "amazontrust.com"
+  - 0 issue "awstrust.com"
+  - 0 issue "identrust.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-11-25'
+    published: false
   dnssec: false
   domain: streamsets.com
   spf: true
@@ -26,7 +147,7 @@ hosts:
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 13 23:07:25 2026 GMT
+- cert_expires: Dec 11 23:09:51 2026 GMT
   host: cloud.streamsets.com
   hsts: true
   hsts_max_age: 15768000
@@ -45,7 +166,7 @@ slug: streamsets-domain-security
 source_filename: streamsets-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ibm.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  5 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: cloud.streamsets.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 13 23:07:25 2026 GMT\n  hsts: true\n  hsts_max_age: 15768000\ndomains:\n- domain: ibm.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: streamsets.com\n  dnssec: false\n  caa:\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"identrust.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ibm.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  5 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: cloud.streamsets.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 11 23:09:51 2026 GMT\n  hsts: true\n  hsts_max_age: 15768000\ndomains:\n- domain: ibm.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n- domain: streamsets.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"identrust.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/streamsets/security/streamsets-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

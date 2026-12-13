@@ -33,5 +33,5 @@ tags:
 - Sensors
 - Waste Management
 - IoT
-- DataInsights
+- Data Insights
 ---

@@ -2,28 +2,70 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: snov-io-email-verification-api-openapi.yml
+- filename: snov-io-authentication-api-openapi.yml
   format: yaml
-  label: Snov.io Email Verification API
-  slug: snovio-email-verification-api
+  label: Snov.io Authentication API
+  slug: snov-io-authentication-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/snov-io/openapi/snov-io-email-verification-api-openapi.yml
+  url: https://artifacts.apis.io/snov-io/openapi/snov-io-authentication-api-openapi.yml
 - filename: snov-io-campaigns-api-openapi.yml
   format: yaml
   label: Snov.io Campaigns API
-  slug: snovio-campaigns-api
+  slug: snov-io-campaigns-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/snov-io/openapi/snov-io-campaigns-api-openapi.yml
+- filename: snov-io-crm-pipeline-api-openapi.yml
+  format: yaml
+  label: Snov.io CRM Pipeline API
+  slug: snov-io-crm-pipeline-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/snov-io/openapi/snov-io-crm-pipeline-api-openapi.yml
+- filename: snov-io-domain-search-api-openapi.yml
+  format: yaml
+  label: Snov.io Domain Search API
+  slug: snov-io-domain-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/snov-io/openapi/snov-io-domain-search-api-openapi.yml
+- filename: snov-io-email-accounts-api-openapi.yml
+  format: yaml
+  label: Snov.io Email Accounts API
+  slug: snov-io-email-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/snov-io/openapi/snov-io-email-accounts-api-openapi.yml
+- filename: snov-io-email-finder-api-openapi.yml
+  format: yaml
+  label: Snov.io Email Finder API
+  slug: snov-io-email-finder-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/snov-io/openapi/snov-io-email-finder-api-openapi.yml
+- filename: snov-io-email-verification-api-openapi.yml
+  format: yaml
+  label: Snov.io Email Verification API
+  slug: snov-io-email-verification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/snov-io/openapi/snov-io-email-verification-api-openapi.yml
 - filename: snov-io-email-warm-up-api-openapi.yml
   format: yaml
   label: Snov.io Email Warm-up API
-  slug: snovio-email-warm-up-api
+  slug: snov-io-email-warm-up-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/snov-io/openapi/snov-io-email-warm-up-api-openapi.yml
+- filename: snov-io-prospects-api-openapi.yml
+  format: yaml
+  label: Snov.io Prospects API
+  slug: snov-io-prospects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/snov-io/openapi/snov-io-prospects-api-openapi.yml
+- filename: snov-io-user-api-openapi.yml
+  format: yaml
+  label: Snov.io User API
+  slug: snov-io-user-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/snov-io/openapi/snov-io-user-api-openapi.yml
 - filename: snov-io-webhooks-api-openapi.yml
   format: yaml
   label: Snov.io Webhooks API
-  slug: snovio-webhooks-api
+  slug: snov-io-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/snov-io/openapi/snov-io-webhooks-api-openapi.yml
 - filename: snov-io-openapi-generated.yml

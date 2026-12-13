@@ -168,6 +168,24 @@ api_specs:
   slug: kernel-vaults-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kernel/openapi/kernel-vaults-api-openapi.yml
+- filename: kernel-reports-api-openapi.yml
+  format: yaml
+  label: Kernel Reports API
+  slug: kernel-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kernel/openapi/kernel-reports-api-openapi.yml
+- filename: kernel-tasks-api-openapi.yml
+  format: yaml
+  label: Kernel Tasks API
+  slug: kernel-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kernel/openapi/kernel-tasks-api-openapi.yml
+- filename: kernel-workload-identity-api-openapi.yml
+  format: yaml
+  label: Kernel Workload Identity API
+  slug: kernel-workload-identity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/kernel/openapi/kernel-workload-identity-api-openapi.yml
 certification_count: 5
 certifications:
 - SOC 2
@@ -187,7 +205,7 @@ slug: kernel-trust-center
 source_filename: kernel-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: searched\nprobe: false\nurl: https://trust.kernel.sh\nplatform: Vanta\ncertifications: [SOC 2, ISO 27001, HIPAA, PCI, GDPR]\nsecurity_page: https://www.kernel.sh/security\nevidence:\n  - source: https://trust.kernel.sh\n    keywords: [trust center, vanta]\n    note: Vanta-hosted trust center (JS-rendered); certification list confirmed from the security page.\n  - source: https://www.kernel.sh/security\n    keywords: [soc 2, iso 27001, hipaa, pci, gdpr]\n"
+source_yaml: "generated: '2026-07-19'\nmethod: searched\nprobe: false\nurl: https://trust.kernel.sh\nplatform: vanta\ncertifications: [SOC 2, ISO 27001, HIPAA, PCI, GDPR]\nsource: https://trust.kernel.sh\nsecurity_page: https://www.kernel.sh/security\nevidence:\n  - source: https://trust.kernel.sh\n    keywords: [trust center, vanta]\n    note: Vanta-hosted trust center (JS-rendered); certification list confirmed from the security page.\n  - source: https://www.kernel.sh/security\n    keywords: [soc 2, iso 27001, hipaa, pci, gdpr]\n"
 source_yaml_url: https://artifacts.apis.io/kernel/security/kernel-trust-center.yml
 summary_line: SOC 2, ISO 27001, HIPAA, PCI, GDPR
 tags:

@@ -7,7 +7,7 @@ api_specs:
   label: AI21 Jamba Chat Completions API
   slug: chat-completions
   spec_type: AsyncAPI
-  url: https://artifacts.apis.io/ai21-labs/asyncapi/ai21-labs-asyncapi.yml
+  url: https://raw.githubusercontent.com/api-evangelist/ai21-labs/refs/heads/main/asyncapi/ai21-labs-asyncapi.yml
 - filename: ai21-labs-library-api-openapi.yml
   format: yaml
   label: AI21 Labs Library API
@@ -20,6 +20,72 @@ api_specs:
   slug: ai21-labs-maestro-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-maestro-api-openapi.yml
+- filename: ai21-labs-gateway-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Gateway API
+  slug: ai21-labs-gateway-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-gateway-api-openapi.yml
+- filename: ai21-labs-harness-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Harness API
+  slug: ai21-labs-harness-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-harness-api-openapi.yml
+- filename: ai21-labs-jamba-complete-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Jamba Complete API
+  slug: ai21-labs-jamba-complete-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-jamba-complete-api-openapi.yml
+- filename: ai21-labs-library-management-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Library management API
+  slug: ai21-labs-library-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-library-management-api-openapi.yml
+- filename: ai21-labs-rag-engine-api-openapi.yml
+  format: yaml
+  label: AI21 Labs RAG Engine API
+  slug: ai21-labs-rag-engine-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-rag-engine-api-openapi.yml
+- filename: ai21-labs-secrets-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Secrets API
+  slug: ai21-labs-secrets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-secrets-api-openapi.yml
+- filename: ai21-labs-solutions-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Solutions API
+  slug: ai21-labs-solutions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-solutions-api-openapi.yml
+- filename: ai21-labs-solutions-preview-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Solutions Preview API
+  slug: ai21-labs-solutions-preview-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-solutions-preview-api-openapi.yml
+- filename: ai21-labs-studio-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Studio API
+  slug: ai21-labs-studio-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-studio-api-openapi.yml
+- filename: ai21-labs-tokenwise-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Tokenwise API
+  slug: ai21-labs-tokenwise-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-tokenwise-api-openapi.yml
+- filename: ai21-labs-website-connector-api-openapi.yml
+  format: yaml
+  label: AI21 Labs Website Connector API
+  slug: ai21-labs-website-connector-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ai21-labs/openapi/ai21-labs-website-connector-api-openapi.yml
 - filename: ai21-labs-chat-completions-api-openapi.yml
   format: yaml
   label: AI21 Labs Chat Completions API

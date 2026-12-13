@@ -32,5 +32,5 @@ tags:
 - Chronic Kidney Disease
 - Clinical Trials
 - Life Sciences
-- content-api
+- Content API
 ---

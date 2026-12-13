@@ -462,6 +462,30 @@ api_specs:
   slug: microsoft-intune-users-devicemanagementtroubleshootingevent-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-users-devicemanagementtroubleshootingevent-api-openapi.yml
+- filename: microsoft-intune-device-compliance-policies-api-openapi.yml
+  format: yaml
+  label: Microsoft Intune Device Compliance Policies API
+  slug: microsoft-intune-device-compliance-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-device-compliance-policies-api-openapi.yml
+- filename: microsoft-intune-device-configurations-api-openapi.yml
+  format: yaml
+  label: Microsoft Intune Device Configurations API
+  slug: microsoft-intune-device-configurations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-device-configurations-api-openapi.yml
+- filename: microsoft-intune-managed-devices-api-openapi.yml
+  format: yaml
+  label: Microsoft Intune Managed Devices API
+  slug: microsoft-intune-managed-devices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-managed-devices-api-openapi.yml
+- filename: microsoft-intune-remote-actions-api-openapi.yml
+  format: yaml
+  label: Microsoft Intune Remote Actions API
+  slug: microsoft-intune-remote-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-intune/openapi/microsoft-intune-remote-actions-api-openapi.yml
 certification_count: 1
 certifications:
 - GDPR
@@ -477,7 +501,7 @@ slug: microsoft-intune-trust-center
 source_filename: microsoft-intune-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-11-04'\nmethod: searched\nprobe: true\nsource: https://www.microsoft.com/en-us/trust-center\nurl: https://www.microsoft.com/en-us/trust-center\ncertifications:\n- GDPR\nevidence:\n- source: https://www.microsoft.com/en-us/trust-center\n  keywords:\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-11-12'\nmethod: searched\nprobe: true\nsource: https://www.microsoft.com/en-us/trust-center\nurl: https://www.microsoft.com/en-us/trust-center\ncertifications:\n- GDPR\nevidence:\n- source: https://www.microsoft.com/en-us/trust-center\n  keywords:\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/microsoft-intune/security/microsoft-intune-trust-center.yml
 summary_line: GDPR
 tags:

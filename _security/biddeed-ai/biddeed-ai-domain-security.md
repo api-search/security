@@ -33,6 +33,6 @@ tags:
 - Real Estate
 - Artificial Intelligence
 - Foreclosure
-- TaxDeed
+- Tax Deed
 - Florida
 ---

@@ -1,11 +1,41 @@
 ---
 api_specs:
-- filename: lead-radar-fr-api-openapi.json
-  format: json
-  label: Lead Radar API API
-  slug: lead-radar-api-api
+- filename: lead-radar-fr-auth-api-openapi.yml
+  format: yaml
+  label: Lead Radar Auth API
+  slug: lead-radar-fr-auth-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/lead-radar-fr/openapi/_original/lead-radar-fr-api-openapi.json
+  url: https://artifacts.apis.io/lead-radar-fr/openapi/lead-radar-fr-auth-api-openapi.yml
+- filename: lead-radar-fr-credits-api-openapi.yml
+  format: yaml
+  label: Lead Radar Credits API
+  slug: lead-radar-fr-credits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lead-radar-fr/openapi/lead-radar-fr-credits-api-openapi.yml
+- filename: lead-radar-fr-keys-api-openapi.yml
+  format: yaml
+  label: Lead Radar Keys API
+  slug: lead-radar-fr-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lead-radar-fr/openapi/lead-radar-fr-keys-api-openapi.yml
+- filename: lead-radar-fr-leads-api-openapi.yml
+  format: yaml
+  label: Lead Radar Leads API
+  slug: lead-radar-fr-leads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lead-radar-fr/openapi/lead-radar-fr-leads-api-openapi.yml
+- filename: lead-radar-fr-searches-api-openapi.yml
+  format: yaml
+  label: Lead Radar Searches API
+  slug: lead-radar-fr-searches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lead-radar-fr/openapi/lead-radar-fr-searches-api-openapi.yml
+- filename: lead-radar-fr-stripe-api-openapi.yml
+  format: yaml
+  label: Lead Radar Stripe API
+  slug: lead-radar-fr-stripe-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lead-radar-fr/openapi/lead-radar-fr-stripe-api-openapi.yml
 description: ''
 domains:
 - caa: []

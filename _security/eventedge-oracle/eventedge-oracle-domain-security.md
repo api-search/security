@@ -71,7 +71,7 @@ tags:
 - AI Agents
 - Polymarket
 - Kalshi
-- market-context
+- Market Context
 - Decision Support
 - Finance
 - A2A

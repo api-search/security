@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: echorelay-openapi-generated.yml
-  format: yaml
-  label: EchoRelay API
-  slug: echorelay-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/echorelay/openapi/_ae-authored/echorelay-openapi-generated.yml
 - filename: echorelay-keys-api-openapi.yml
   format: yaml
   label: EchoRelay Keys API

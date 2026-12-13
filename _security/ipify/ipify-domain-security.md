@@ -23,6 +23,9 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: ipify.org
   spf: true
@@ -32,14 +35,14 @@ hosts:
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 26 03:07:45 2026 GMT
-  host: api.ipify.org
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep 26 03:07:45 2026 GMT
+- cert_expires: Jan 22 13:04:07 2027 GMT
   host: geo.ipify.org
   hsts: false
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jan 22 13:04:07 2027 GMT
+  host: api.ipify.org
+  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -55,7 +58,7 @@ slug: ipify-domain-security
 source_filename: ipify-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ipify.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 23:59:59 2027 GMT\n  hsts: false\n- host: api.ipify.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 03:07:45 2026 GMT\n  hsts: null\n- host: geo.ipify.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 03:07:45 2026 GMT\n  hsts: false\ndomains:\n- domain: ipify.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ipify.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 23:59:59 2027 GMT\n  hsts: false\n- host: geo.ipify.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 13:04:07 2027 GMT\n  hsts: false\n- host: api.ipify.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 13:04:07 2027 GMT\n  hsts: null\ndomains:\n- domain: ipify.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ipify/security/ipify-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

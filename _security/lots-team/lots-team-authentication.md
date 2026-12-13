@@ -38,7 +38,7 @@ source_yaml: "generated: '2026-11-17'\nmethod: searched\ngenerator: extract-docs
 source_yaml_url: https://artifacts.apis.io/lots-team/authentication/lots-team-authentication.yml
 summary_line: 2 schemes
 tags:
-- ProductOps
+- Product Ops
 - Artificial Intelligence
 - Feedback
 - Software-as-a-Service

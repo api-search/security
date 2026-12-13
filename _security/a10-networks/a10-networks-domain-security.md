@@ -35,17 +35,20 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-06'
+    published: false
   dnssec: false
   domain: a10networks.com
   spf: true
 hosts:
-- cert_expires: Oct  9 00:35:26 2026 GMT
+- cert_expires: Feb  4 00:12:27 2027 GMT
   host: www.a10networks.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 26 05:29:58 2026 GMT
+- cert_expires: Jan 17 05:52:51 2027 GMT
   host: documentation.a10networks.com
   hsts: true
   hsts_max_age: 2592000
@@ -64,7 +67,7 @@ slug: a10-networks-domain-security
 source_filename: a10-networks-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.a10networks.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 00:35:26 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: documentation.a10networks.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 26 05:29:58 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: a10networks.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.a10networks.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 00:12:27 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: documentation.a10networks.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 05:52:51 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: a10networks.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/a10-networks/security/a10-networks-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

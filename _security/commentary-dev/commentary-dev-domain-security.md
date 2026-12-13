@@ -195,7 +195,7 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - AI Agents
-- Human-in-the-Loop
+- Human-in-the-loop
 - Code Review
 - Document Review
 - Markdown

@@ -55,5 +55,5 @@ tags:
 - Cell Therapy
 - Clinical Stage
 - Functional Genomics
-- content-api
+- Content API
 ---

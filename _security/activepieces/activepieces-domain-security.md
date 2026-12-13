@@ -150,22 +150,55 @@ api_specs:
   slug: activepieces-variables-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/activepieces/openapi/activepieces-variables-api-openapi.yml
+- filename: activepieces-ai-capabilities-api-openapi.yml
+  format: yaml
+  label: Activepieces AI Capabilities API
+  slug: activepieces-ai-capabilities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/activepieces/openapi/activepieces-ai-capabilities-api-openapi.yml
+- filename: activepieces-ai-model-tiers-api-openapi.yml
+  format: yaml
+  label: Activepieces AI Model Tiers API
+  slug: activepieces-ai-model-tiers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/activepieces/openapi/activepieces-ai-model-tiers-api-openapi.yml
+- filename: activepieces-ai-providers-api-openapi.yml
+  format: yaml
+  label: Activepieces AI Providers API
+  slug: activepieces-ai-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/activepieces/openapi/activepieces-ai-providers-api-openapi.yml
+- filename: activepieces-ai-usage-api-openapi.yml
+  format: yaml
+  label: Activepieces AI Usage API
+  slug: activepieces-ai-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/activepieces/openapi/activepieces-ai-usage-api-openapi.yml
+- filename: activepieces-platform-configuration-api-openapi.yml
+  format: yaml
+  label: Activepieces Platform Configuration API
+  slug: activepieces-platform-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/activepieces/openapi/activepieces-platform-configuration-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: activepieces.com
   spf: true
 hosts:
-- cert_expires: Aug 31 09:42:47 2026 GMT
+- cert_expires: Feb 24 21:17:06 2027 GMT
   host: www.activepieces.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 12 15:15:31 2026 GMT
+- cert_expires: Feb  6 12:19:18 2027 GMT
   host: cloud.activepieces.com
   hsts: true
   hsts_max_age: 31536000
@@ -184,7 +217,7 @@ slug: activepieces-domain-security
 source_filename: activepieces-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.activepieces.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 31 09:42:47 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: cloud.activepieces.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 15:15:31 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: activepieces.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.activepieces.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 24 21:17:06 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: cloud.activepieces.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 12:19:18 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: activepieces.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/activepieces/security/activepieces-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

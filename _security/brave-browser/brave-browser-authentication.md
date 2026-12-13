@@ -45,6 +45,42 @@ api_specs:
   slug: brave-browser-web-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-web-api-openapi.yml
+- filename: brave-browser-admin-keys-api-openapi.yml
+  format: yaml
+  label: Brave Admin Keys API
+  slug: brave-browser-admin-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-admin-keys-api-openapi.yml
+- filename: brave-browser-api-keys-api-openapi.yml
+  format: yaml
+  label: Brave Api Keys API
+  slug: brave-browser-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-api-keys-api-openapi.yml
+- filename: brave-browser-llm-api-openapi.yml
+  format: yaml
+  label: Brave Llm API
+  slug: brave-browser-llm-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-llm-api-openapi.yml
+- filename: brave-browser-me-api-openapi.yml
+  format: yaml
+  label: Brave Me API
+  slug: brave-browser-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-me-api-openapi.yml
+- filename: brave-browser-usage-api-openapi.yml
+  format: yaml
+  label: Brave Usage API
+  slug: brave-browser-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-usage-api-openapi.yml
+- filename: brave-browser-chat-completions-api-openapi.yml
+  format: yaml
+  label: Brave Chat Completions API
+  slug: brave-browser-chat-completions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/brave-browser/openapi/brave-browser-chat-completions-api-openapi.yml
 - filename: brave-browser-spell-check-api-openapi.yml
   format: yaml
   label: Brave Spell Check API

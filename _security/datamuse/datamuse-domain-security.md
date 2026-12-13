@@ -17,16 +17,19 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-08'
+    published: false
   dnssec: false
   domain: datamuse.com
   spf: false
 hosts:
-- cert_expires: Dec 11 23:59:59 2026 GMT
+- cert_expires: Apr 28 23:59:59 2027 GMT
   host: www.datamuse.com
   hsts: false
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Dec 11 23:59:59 2026 GMT
+  tls_version: TLSv1.3
+- cert_expires: Apr 28 23:59:59 2027 GMT
   host: api.datamuse.com
   hsts: null
   https: true
@@ -37,16 +40,16 @@ layout: security
 method: probed
 name: Datamuse Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Datamuse, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.2); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=none).'
+overview: 'Domain security posture for Datamuse, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=none).'
 provider_name: Datamuse
 provider_slug: datamuse
 slug: datamuse-domain-security
 source_filename: datamuse-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.datamuse.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 11 23:59:59 2026 GMT\n  hsts: false\n- host: api.datamuse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 11 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: datamuse.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.datamuse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 28 23:59:59 2027 GMT\n  hsts: false\n- host: api.datamuse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 28 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: datamuse.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/datamuse/security/datamuse-domain-security.yml
-summary_line: TLSv1.2 · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Word Finding
 - Lexical Search

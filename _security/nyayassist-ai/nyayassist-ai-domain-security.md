@@ -41,5 +41,5 @@ tags:
 - Artificial Intelligence
 - India
 - Software-as-a-Service
-- LawStudents
+- Law Students
 ---

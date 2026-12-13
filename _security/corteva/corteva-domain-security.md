@@ -35,7 +35,7 @@ tags:
 - Agriscience
 - Biologicals
 - Crop Protection
-- DowDuPont
+- Dow DU Pont
 - Farm Management
 - Farming
 - Fortune 500

@@ -57,7 +57,7 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Artificial Intelligence
 - Tamagotchi
-- VirtualPet
+- Virtual Pet
 - Game
 - Autonomous Agents
 ---

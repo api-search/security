@@ -31,6 +31,6 @@ tags:
 - Weather
 - Citizen Science
 - Data Collection
-- PublicPrivatePartnership
+- Public Private Partnership
 - Community
 ---

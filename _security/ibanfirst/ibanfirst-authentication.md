@@ -166,7 +166,7 @@ tags:
 - SEPA
 - PSD2
 - Open Banking
-- currency-risk-management
+- Currency Risk Management
 - Webhook
 - MCP
 - Belgium

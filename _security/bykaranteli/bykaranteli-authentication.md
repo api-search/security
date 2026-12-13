@@ -14,12 +14,6 @@ api_specs:
   slug: bykaranteli-public-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bykaranteli/openapi/bykaranteli-public-api-openapi.yml
-- filename: bykaranteli-public-api-openapi.yml
-  format: yaml
-  label: ByKaranteli Public API
-  slug: bykaranteli-public-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/bykaranteli/openapi/bykaranteli-public-api-openapi.yml
 - filename: bykaranteli-series-api-openapi.yml
   format: yaml
   label: ByKaranteli Series API

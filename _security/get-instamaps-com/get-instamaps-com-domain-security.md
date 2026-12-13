@@ -86,7 +86,7 @@ tags:
 - Geocoding
 - Mapping
 - Route Planning
-- Google Sheets Add-on
+- Google Sheets Add‑on
 - Location Data
 - Field Service Management
 - Sales Territory

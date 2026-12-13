@@ -110,6 +110,36 @@ api_specs:
   slug: axiom-co-views-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/axiom-co/openapi/axiom-co-views-api-openapi.yml
+- filename: axiom-co-labels-api-openapi.yml
+  format: yaml
+  label: Axiom Labels API
+  slug: axiom-co-labels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/axiom-co/openapi/axiom-co-labels-api-openapi.yml
+- filename: axiom-co-orgs-api-openapi.yml
+  format: yaml
+  label: Axiom Orgs API
+  slug: axiom-co-orgs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/axiom-co/openapi/axiom-co-orgs-api-openapi.yml
+- filename: axiom-co-rbac-api-openapi.yml
+  format: yaml
+  label: Axiom Rbac API
+  slug: axiom-co-rbac-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/axiom-co/openapi/axiom-co-rbac-api-openapi.yml
+- filename: axiom-co-starred-api-openapi.yml
+  format: yaml
+  label: Axiom Starred API
+  slug: axiom-co-starred-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/axiom-co/openapi/axiom-co-starred-api-openapi.yml
+- filename: axiom-co-vfields-api-openapi.yml
+  format: yaml
+  label: Axiom Vfields API
+  slug: axiom-co-vfields-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/axiom-co/openapi/axiom-co-vfields-api-openapi.yml
 auth_types:
 - http
 description: ''
@@ -146,4 +176,8 @@ tags:
 - Tracing
 - Analytics
 - APL
+- Cloud-Native
+- Logging
+- Monitoring
+- Telemetry
 ---

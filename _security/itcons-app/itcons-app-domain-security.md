@@ -30,10 +30,10 @@ source_yaml: "generated: '2026-11-12'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/itcons-app/security/itcons-app-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- FieldWork
+- Field Work
 - Digital Platform
 - Construction
-- MunicipalServices
+- Municipal Services
 - Logistics
 - Gardening
 ---

@@ -32,26 +32,23 @@ api_specs:
   url: https://artifacts.apis.io/bloom-credit/openapi/bloom-credit-trade-lines-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "ssl.com"
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
-  - 0 issue "letsencrypt.org"
+- caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: true
   domain: bloomcredit.io
   spf: true
 hosts:
-- cert_expires: Sep 13 07:57:17 2026 GMT
+- cert_expires: Jan  9 11:49:06 2027 GMT
   host: bloomcredit.io
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep  9 02:59:49 2026 GMT
+- cert_expires: Mar  5 04:23:50 2027 GMT
   host: api.bloomcredit.io
   hsts: null
   https: true
@@ -71,7 +68,7 @@ slug: bloom-credit-domain-security
 source_filename: bloom-credit-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bloomcredit.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 13 07:57:17 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.bloomcredit.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 02:59:49 2026 GMT\n  hsts: null\n- host: api.sandbox.bloomcredit.io\n  https: false\ndomains:\n- domain: bloomcredit.io\n  dnssec: true\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bloomcredit.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  9 11:49:06 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.bloomcredit.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 04:23:50 2027 GMT\n  hsts: null\n- host: api.sandbox.bloomcredit.io\n  https: false\ndomains:\n- domain: bloomcredit.io\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bloom-credit/security/bloom-credit-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

@@ -105,36 +105,31 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lurkapi/openapi/lurkapi-truthsocial-api-openapi.yml
 auth_types: []
-description: Authentication methods for LurkAPI as documented.
+description: LurkAPI uses an API key that must be sent in the request header.
 kind: authentication
 layout: security
-mechanism_count: 2
+mechanism_count: 1
 method: searched
 name: LurkAPI Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: LurkAPI declares 2 security scheme(s) across its OpenAPI definitions.
+overview: LurkAPI declares 1 security scheme(s) across its OpenAPI definitions.
 provider_name: LurkAPI
 provider_slug: lurkapi
-scheme_count: 2
+scheme_count: 1
 schemes:
 - evidence: You send it with every request, so we know the call is yours.
-  header: x-api-key
-  how_to_obtain: Create a key on your dashboard after signing in.
+  how_to_obtain: Create a key on your dashboard (see "Get a free API key").
   location: header
   name: x-api-key
   type: apiKey
-- evidence: Paste this address, pick OAuth and sign in.
-  how_to_obtain: Sign in via the MCP OAuth flow; specific URLs not provided.
-  name: OAuth
-  type: oauth2
 slug: lurkapi-authentication
 source_filename: lurkapi-authentication.yml
 source_heading: Authentication Profile
 source_url: https://lurkapi.com/docs.md
-source_yaml: "generated: '2026-11-02'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://lurkapi.com/docs.md\nsources:\n- https://lurkapi.com/docs.md\n- https://lurkapi.com/docs\ndescription: Authentication methods for LurkAPI as documented.\nschemes:\n- type: apiKey\n  name: x-api-key\n  evidence: You send it with every request, so we know the call is yours.\n  location: header\n  header: x-api-key\n  how_to_obtain: Create a key on your dashboard after signing in.\n- type: oauth2\n  name: OAuth\n  evidence: Paste this address, pick OAuth and sign in.\n  how_to_obtain: Sign in via the MCP OAuth flow; specific URLs not provided.\ndocs: https://lurkapi.com/docs.md\n"
+source_yaml: "generated: '2026-12-04'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://lurkapi.com/docs.md\nsources:\n- https://lurkapi.com/docs.md\n- https://lurkapi.com/docs\ndescription: LurkAPI uses an API key that must be sent in the request header.\nschemes:\n- type: apiKey\n  name: x-api-key\n  evidence: You send it with every request, so we know the call is yours.\n  location: header\n  how_to_obtain: Create a key on your dashboard (see \"Get a free API key\").\ndocs: https://lurkapi.com/docs.md\n"
 source_yaml_url: https://artifacts.apis.io/lurkapi/authentication/lurkapi-authentication.yml
-summary_line: 2 schemes
+summary_line: 1 scheme
 tags:
 - Social Media
 - Data API

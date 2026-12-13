@@ -41,5 +41,5 @@ tags:
 - Media
 - Digital
 - Community
-- BlackCulture
+- Black Culture
 ---

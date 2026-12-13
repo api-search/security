@@ -262,6 +262,6 @@ tags:
 - Video
 - Artificial Intelligence
 - Open Source
-- ClipMaker
+- Clip Maker
 - Free
 ---

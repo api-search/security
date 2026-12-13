@@ -338,12 +338,6 @@ api_specs:
   slug: ebay-signing-key-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ebay/openapi/ebay-signing-key-api-openapi.yml
-- filename: ebay-subscription-api-openapi.yml
-  format: yaml
-  label: eBay Subscription API
-  slug: ebay-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ebay/openapi/ebay-subscription-api-openapi.yml
 - filename: ebay-task-api-openapi.yml
   format: yaml
   label: eBay Task API
@@ -386,6 +380,12 @@ api_specs:
   slug: ebay-video-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ebay/openapi/ebay-video-api-openapi.yml
+- filename: ebay-subscription-api-openapi.yml
+  format: yaml
+  label: eBay Subscription API
+  slug: ebay-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ebay/openapi/ebay-subscription-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

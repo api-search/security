@@ -203,5 +203,5 @@ tags:
 - Data Infrastructure
 - Canada
 - Public Record
-- SelfSovereign
+- Self Sovereign
 ---

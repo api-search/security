@@ -163,6 +163,5 @@ tags:
 - Company
 - Indonesian
 - Data
-- API
 - MCP
 ---

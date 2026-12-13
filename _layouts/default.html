@@ -277,17 +277,27 @@
          referring HOST (never the full URL), utm_source/medium/campaign, the landing path,
          the date — in a first-party cookie, ONCE, never overwritten. The sign-in Lambda copies
          it onto a new account as `signup_source` so signups can be counted by channel. No IDs,
-         nothing sent anywhere else; internal navigation and our own sites are not a source. -->
+         nothing sent anywhere else; navigation between apis.io pages is not a source (our other
+         sites are, since 2026-12-07 -- they show as "our sites" in the weekly review). -->
     <script>
       (function () {
         try {
-          if (document.cookie.indexOf('apisio_src=') !== -1) return;
+          // 2026-12-07: 18% of signups were "direct/unknown". Two causes fixed here:
+          //  * our OTHER sites (apievangelist.com, apicommons.org, apisjson.org, apis.how) were
+          //    blanked like internal navigation, so every referral from them went uncounted --
+          //    only apis.io itself is internal now (the review already has an "our sites" class);
+          //  * a direct arrival set nothing, losing its landing page. It now records ref= (empty),
+          //    and that DIRECT cookie -- and only that one -- yields to a later real referrer or utm.
+          var have = (document.cookie.match(/(?:^|; )apisio_src=([^;]*)/) || [])[1];
+          var haveDirect = have && /^ref%3D%7Cutm%3D%7C|^ref=\|utm=\|/.test(have);
           var ref = '';
           try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
-          if (/(^|\.)(apis\.io|apievangelist\.com|apis\.how|apicommons\.org|apisjson\.org)$/.test(ref)) ref = '';
+          if (/(^|\.)apis\.io$/.test(ref)) ref = '';
           var q = new URLSearchParams(location.search), utm = [q.get('utm_source'), q.get('utm_medium'), q.get('utm_campaign')]
             .map(function (v) { return (v || '').replace(/[^\w.\-+ ]/g, '').slice(0, 40); }).join('/').replace(/\/+$/, '');
-          if (!ref && !utm) return;   // direct / internal: leave it unset; the Lambda records direct/unknown
+          var internal = !ref && document.referrer;   // came from another apis.io page: not a source
+          if (have && !(haveDirect && (ref || utm))) return;   // first touch wins, except over direct
+          if (internal && !utm) return;
           var v = 'ref=' + ref + '|utm=' + utm + '|land=' + location.pathname.replace(/[^\w.\-\/]/g, '').slice(0, 80) +
                   '|d=' + new Date().toISOString().slice(0, 10);
           document.cookie = 'apisio_src=' + encodeURIComponent(v) + '; Domain=apis.io; Path=/; Max-Age=7776000; SameSite=Lax; Secure';

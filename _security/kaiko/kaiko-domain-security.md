@@ -29,6 +29,9 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: kaiko.com
   spf: true
@@ -40,23 +43,26 @@ domains:
   - 0 issue "ssl.com"
   - 0 issuewild "comodoca.com"
   dmarc: false
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: kaiko.io
   spf: false
 hosts:
-- cert_expires: Aug 30 10:53:54 2026 GMT
+- cert_expires: Jan 31 08:58:39 2027 GMT
   host: www.kaiko.com
   hsts: true
   hsts_max_age: 0
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 16 15:40:31 2026 GMT
+- cert_expires: Jan 12 19:59:45 2027 GMT
   host: docs.kaiko.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 24 02:27:14 2026 GMT
+- cert_expires: Feb 17 02:37:44 2027 GMT
   host: us.market-api.kaiko.io
   hsts: null
   https: true
@@ -74,7 +80,8 @@ slug: kaiko-domain-security
 source_filename: kaiko-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kaiko.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 30 10:53:54 2026 GMT\n  hsts: true\n  hsts_max_age: 0\n- host: docs.kaiko.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 15:40:31 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: us.market-api.kaiko.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 24 02:27:14 2026 GMT\n  hsts: null\ndomains:\n- domain: kaiko.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: kaiko.io\n  dnssec: false\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kaiko.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 08:58:39 2027 GMT\n  hsts: true\n  hsts_max_age: 0\n- host: docs.kaiko.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 19:59:45 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: us.market-api.kaiko.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 02:37:44 2027 GMT\n  hsts: null\ndomains:\n- domain: kaiko.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: kaiko.io\n  dnssec: false\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  spf: false\n  dmarc:\
+  \ false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/kaiko/security/kaiko-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

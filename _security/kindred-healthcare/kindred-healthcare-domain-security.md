@@ -36,6 +36,6 @@ tags:
 - LifePoint Health
 - Long-Term Care
 - Rehabilitation
-- ScionHealth
+- Scion Health
 - Fortune 500
 ---

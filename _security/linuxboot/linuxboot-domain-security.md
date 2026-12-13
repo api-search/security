@@ -43,6 +43,6 @@ tags:
 - Firmware
 - Hardware
 - Linux Foundation
-- u-root
+- U-root
 - UEFI
 ---

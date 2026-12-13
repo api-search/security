@@ -32,6 +32,6 @@ tags:
 - Collaboration
 - Artificial Intelligence
 - Productivity
-- FreeBeta
+- Free Beta
 - Teamwork
 ---

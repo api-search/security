@@ -128,6 +128,54 @@ api_specs:
   slug: hookdeck-topics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-topics-api-openapi.yml
+- filename: hookdeck-api-keys-api-openapi.yml
+  format: yaml
+  label: Hookdeck API Keys API
+  slug: hookdeck-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-api-keys-api-openapi.yml
+- filename: hookdeck-bulk-cancel-events-api-openapi.yml
+  format: yaml
+  label: Hookdeck Bulk cancel events API
+  slug: hookdeck-bulk-cancel-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-bulk-cancel-events-api-openapi.yml
+- filename: hookdeck-bulk-replay-requests-api-openapi.yml
+  format: yaml
+  label: Hookdeck Bulk replay requests API
+  slug: hookdeck-bulk-replay-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-bulk-replay-requests-api-openapi.yml
+- filename: hookdeck-bulk-retry-events-api-openapi.yml
+  format: yaml
+  label: Hookdeck Bulk retry events API
+  slug: hookdeck-bulk-retry-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-bulk-retry-events-api-openapi.yml
+- filename: hookdeck-bulk-retry-ignored-events-api-openapi.yml
+  format: yaml
+  label: Hookdeck Bulk retry ignored events API
+  slug: hookdeck-bulk-retry-ignored-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-bulk-retry-ignored-events-api-openapi.yml
+- filename: hookdeck-bulk-retry-requests-api-openapi.yml
+  format: yaml
+  label: Hookdeck Bulk retry requests API
+  slug: hookdeck-bulk-retry-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-bulk-retry-requests-api-openapi.yml
+- filename: hookdeck-organizations-api-openapi.yml
+  format: yaml
+  label: Hookdeck Organizations API
+  slug: hookdeck-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-organizations-api-openapi.yml
+- filename: hookdeck-projects-api-openapi.yml
+  format: yaml
+  label: Hookdeck Projects API
+  slug: hookdeck-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hookdeck/openapi/hookdeck-projects-api-openapi.yml
 auth_types:
 - http
 description: ''

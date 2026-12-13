@@ -33,8 +33,8 @@ source_yaml: "generated: '2026-11-27'\nmethod: probed\nsource: live DNS/TLS/HTTP
 source_yaml_url: https://artifacts.apis.io/userport-io/security/userport-io-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
-- Customer Support
-- SaaS
+- Customer Service
+- Software-as-a-Service
 - Outbound Messaging
 - Chat Widget
 - Cyprus

@@ -56,7 +56,7 @@ source_yaml_url: https://artifacts.apis.io/amazon-augmented-ai/security/amazon-a
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Amazon Augmented AI
-- Human-in-the-Loop
+- Human-in-the-loop
 - Machine Learning
 - AI Review
 - Amazon Web Services

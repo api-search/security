@@ -1,0 +1,67 @@
+---
+api_specs:
+- filename: remoteimpact-org-areas-api-openapi.yml
+  format: yaml
+  label: Remote Impact Areas API
+  slug: remoteimpact-org-areas-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/remoteimpact-org/openapi/remoteimpact-org-areas-api-openapi.yml
+- filename: remoteimpact-org-jobs-api-openapi.yml
+  format: yaml
+  label: Remote Impact Jobs API
+  slug: remoteimpact-org-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/remoteimpact-org/openapi/remoteimpact-org-jobs-api-openapi.yml
+- filename: remoteimpact-org-keys-api-openapi.yml
+  format: yaml
+  label: Remote Impact Keys API
+  slug: remoteimpact-org-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/remoteimpact-org/openapi/remoteimpact-org-keys-api-openapi.yml
+- filename: remoteimpact-org-organizations-api-openapi.yml
+  format: yaml
+  label: Remote Impact Organizations API
+  slug: remoteimpact-org-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/remoteimpact-org/openapi/remoteimpact-org-organizations-api-openapi.yml
+description: ''
+domains:
+- caa: []
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-11-23'
+    published: false
+  dnssec: false
+  domain: remoteimpact.org
+  spf: true
+hosts:
+- cert_expires: Jan 24 17:55:25 2027 GMT
+  host: remoteimpact.org
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+hosts_probed: 1
+kind: domain-security
+layout: security
+method: probed
+name: Remote Impact Domain Security
+name_suffix: Domain Security
+overview: 'Domain security posture for Remote Impact, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+provider_name: Remote Impact
+provider_slug: remoteimpact-org
+slug: remoteimpact-org-domain-security
+source_filename: remoteimpact-org-domain-security.yml
+source_heading: Domain Security
+source_url: ''
+source_yaml: "generated: '2026-11-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: remoteimpact.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 17:55:25 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: remoteimpact.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-23'\n    published: false\n"
+source_yaml_url: https://artifacts.apis.io/remoteimpact-org/security/remoteimpact-org-domain-security.yml
+summary_line: TLSv1.3 · HSTS · DMARC
+tags:
+- Company
+- Remote Jobs
+- Social Impact
+- Job Matching
+- Career Platform
+---

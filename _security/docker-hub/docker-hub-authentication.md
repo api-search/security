@@ -122,12 +122,6 @@ api_specs:
   slug: docker-hub-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-service-api-openapi.yml
-- filename: docker-hub-session-experimental-api-openapi.yml
-  format: yaml
-  label: Docker Hub Session (experimental) API
-  slug: docker-hub-session-experimental-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-session-experimental-api-openapi.yml
 - filename: docker-hub-swarm-api-openapi.yml
   format: yaml
   label: Docker Hub Swarm API
@@ -146,18 +140,30 @@ api_specs:
   slug: docker-hub-task-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-task-api-openapi.yml
-- filename: docker-hub-tasks-api-openapi.yml
-  format: yaml
-  label: Docker Hub Tasks API
-  slug: docker-hub-tasks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-tasks-api-openapi.yml
 - filename: docker-hub-volume-api-openapi.yml
   format: yaml
   label: Docker Hub Volume API
   slug: docker-hub-volume-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-volume-api-openapi.yml
+- filename: docker-hub-session-api-openapi.yml
+  format: yaml
+  label: Docker Hub Session API
+  slug: docker-hub-session-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-session-api-openapi.yml
+- filename: docker-hub-session-experimental-api-openapi.yml
+  format: yaml
+  label: Docker Hub Session (experimental) API
+  slug: docker-hub-session-experimental-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-session-experimental-api-openapi.yml
+- filename: docker-hub-tasks-api-openapi.yml
+  format: yaml
+  label: Docker Hub Tasks API
+  slug: docker-hub-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docker-hub/openapi/docker-hub-tasks-api-openapi.yml
 auth_types:
 - http
 description: ''
@@ -191,4 +197,5 @@ tags:
 - DevOps
 - Docker
 - Registry
+- CI/CD
 ---

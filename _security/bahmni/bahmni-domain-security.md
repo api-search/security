@@ -35,5 +35,5 @@ tags:
 - Open Source
 - Electronic Health Records
 - Hospital Information System
-- DigitalPublicGood
+- Digital Public Good
 ---

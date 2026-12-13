@@ -33,7 +33,7 @@ tags:
 - Company
 - Gaming
 - Video Games
-- StarCitizen
+- Star Citizen
 - Squadron42
 - Community
 ---

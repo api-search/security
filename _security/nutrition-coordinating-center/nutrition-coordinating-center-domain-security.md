@@ -33,7 +33,7 @@ tags:
 - Company
 - Nutrition
 - Dietary Assessment
-- food-composition
+- Food Composition
 - Research
 - University
 ---

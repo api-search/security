@@ -94,6 +94,6 @@ tags:
 - Blogging
 - Platform
 - Free
-- CustomDomain
+- Custom-Domain
 - Software-as-a-Service
 ---

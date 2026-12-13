@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: fused-openapi-generated.yml
-  format: yaml
-  label: Fused API
-  slug: fused-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fused/openapi/_ae-authored/fused-openapi-generated.yml
 - filename: fused-fc-your-canvas-token-api-openapi.yml
   format: yaml
   label: Fused Fc Your Canvas Token API

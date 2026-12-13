@@ -2,66 +2,12 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: dealboard-deals-api-openapi.yml
+- filename: dealboard-openapi.yml
   format: yaml
-  label: Dealboard Deals API
-  slug: dealboard-deals-api
+  label: Dealboard API
+  slug: dealboard-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/dealboard/openapi/dealboard-deals-api-openapi.yml
-- filename: dealboard-reports-api-openapi.yml
-  format: yaml
-  label: Dealboard Reports API
-  slug: dealboard-reports-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dealboard/openapi/dealboard-reports-api-openapi.yml
-- filename: dealboard-templates-api-openapi.yml
-  format: yaml
-  label: Dealboard Templates API
-  slug: dealboard-templates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dealboard/openapi/dealboard-templates-api-openapi.yml
-- filename: dealboard-auth-api-openapi.yml
-  format: yaml
-  label: Dealboard Auth API
-  slug: dealboard-auth-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dealboard/openapi/dealboard-auth-api-openapi.yml
-- filename: dealboard-boards-api-openapi.yml
-  format: yaml
-  label: Dealboard Boards API
-  slug: dealboard-boards-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dealboard/openapi/dealboard-boards-api-openapi.yml
-- filename: dealboard-dealboard-api-api-openapi.yml
-  format: yaml
-  label: Dealboard Dealboard API
-  slug: dealboard-dealboard-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dealboard/openapi/dealboard-dealboard-api-api-openapi.yml
-- filename: dealboard-leads-api-openapi.yml
-  format: yaml
-  label: Dealboard Leads API
-  slug: dealboard-leads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dealboard/openapi/dealboard-leads-api-openapi.yml
-- filename: dealboard-match-api-openapi.yml
-  format: yaml
-  label: Dealboard Match API
-  slug: dealboard-match-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dealboard/openapi/dealboard-match-api-openapi.yml
-- filename: dealboard-notes-api-openapi.yml
-  format: yaml
-  label: Dealboard Notes API
-  slug: dealboard-notes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dealboard/openapi/dealboard-notes-api-openapi.yml
-- filename: dealboard-webhooks-api-openapi.yml
-  format: yaml
-  label: Dealboard Webhooks API
-  slug: dealboard-webhooks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/dealboard/openapi/dealboard-webhooks-api-openapi.yml
+  url: https://artifacts.apis.io/dealboard/openapi/dealboard-openapi.yml
 auth_types:
 - http
 description: ''

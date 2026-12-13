@@ -36,26 +36,47 @@ api_specs:
   slug: printify-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/printify/openapi/printify-webhooks-api-openapi.yml
+- filename: printify-personalization-api-openapi.yml
+  format: yaml
+  label: Printify Personalization API
+  slug: printify-personalization-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printify/openapi/printify-personalization-api-openapi.yml
+- filename: printify-support-requests-api-openapi.yml
+  format: yaml
+  label: Printify Support Requests API
+  slug: printify-support-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printify/openapi/printify-support-requests-api-openapi.yml
+- filename: printify-v2-catalog-blueprints-api-openapi.yml
+  format: yaml
+  label: Printify V2 Catalog Blueprints API
+  slug: printify-v2-catalog-blueprints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/printify/openapi/printify-v2-catalog-blueprints-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-10'
+    published: false
   dnssec: false
   domain: printify.com
   spf: true
 hosts:
-- cert_expires: Sep 29 13:30:14 2026 GMT
+- cert_expires: Jan 12 23:43:17 2027 GMT
   host: printify.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 29 13:30:14 2026 GMT
+- cert_expires: Jan 12 23:43:17 2027 GMT
   host: developers.printify.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 29 13:30:14 2026 GMT
+- cert_expires: Jan 12 23:43:17 2027 GMT
   host: api.printify.com
   hsts: null
   https: true
@@ -73,7 +94,7 @@ slug: printify-domain-security
 source_filename: printify-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: printify.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 13:30:14 2026 GMT\n  hsts: false\n- host: developers.printify.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 13:30:14 2026 GMT\n  hsts: false\n- host: api.printify.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 13:30:14 2026 GMT\n  hsts: null\ndomains:\n- domain: printify.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: printify.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 23:43:17 2027 GMT\n  hsts: false\n- host: developers.printify.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 23:43:17 2027 GMT\n  hsts: false\n- host: api.printify.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 23:43:17 2027 GMT\n  hsts: null\ndomains:\n- domain: printify.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/printify/security/printify-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

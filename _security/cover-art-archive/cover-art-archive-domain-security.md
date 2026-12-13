@@ -32,5 +32,5 @@ tags:
 - Music
 - Open Data
 - Community
-- CoverArt
+- Cover Art
 ---

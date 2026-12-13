@@ -44,6 +44,30 @@ api_specs:
   slug: one-inch-gas-price-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/one-inch/openapi/one-inch-gas-price-api-openapi.yml
+- filename: one-inch-approve-api-openapi.yml
+  format: yaml
+  label: 1inch Approve API
+  slug: one-inch-approve-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/one-inch/openapi/one-inch-approve-api-openapi.yml
+- filename: one-inch-info-api-openapi.yml
+  format: yaml
+  label: 1inch Info API
+  slug: one-inch-info-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/one-inch/openapi/one-inch-info-api-openapi.yml
+- filename: one-inch-limit-order-v3-api-openapi.yml
+  format: yaml
+  label: 1inch Limit Order V3 API
+  slug: one-inch-limit-order-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/one-inch/openapi/one-inch-limit-order-v3-api-openapi.yml
+- filename: one-inch-tokens-api-openapi.yml
+  format: yaml
+  label: 1inch Tokens API
+  slug: one-inch-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/one-inch/openapi/one-inch-tokens-api-openapi.yml
 auth_types:
 - http
 description: ''

@@ -1,23 +1,5 @@
 ---
 api_specs:
-- filename: alayacare-tasks-api-openapi.yml
-  format: yaml
-  label: AlayaCare Tasks API
-  slug: alayacare-tasks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-tasks-api-openapi.yml
-- filename: alayacare-forms-api-openapi.yml
-  format: yaml
-  label: AlayaCare Forms API
-  slug: alayacare-forms-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-forms-api-openapi.yml
-- filename: alayacare-medication-api-openapi.yml
-  format: yaml
-  label: AlayaCare Medication API
-  slug: alayacare-medication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-medication-api-openapi.yml
 - filename: alayacare-accounts-api-openapi.yml
   format: yaml
   label: AlayaCare Accounts API
@@ -78,12 +60,6 @@ api_specs:
   slug: alayacare-billing-periods-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-billing-periods-api-openapi.yml
-- filename: alayacare-branches-api-openapi.yml
-  format: yaml
-  label: AlayaCare Branches API
-  slug: alayacare-branches-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-branches-api-openapi.yml
 - filename: alayacare-bulk-actions-api-openapi.yml
   format: yaml
   label: AlayaCare Bulk Actions API
@@ -270,12 +246,6 @@ api_specs:
   slug: alayacare-form-template-inbox-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-form-template-inbox-api-openapi.yml
-- filename: alayacare-forms-api-openapi.yml
-  format: yaml
-  label: AlayaCare Forms API
-  slug: alayacare-forms-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-forms-api-openapi.yml
 - filename: alayacare-funders-api-openapi.yml
   format: yaml
   label: AlayaCare Funders API
@@ -288,12 +258,6 @@ api_specs:
   slug: alayacare-goals-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-goals-api-openapi.yml
-- filename: alayacare-groups-api-openapi.yml
-  format: yaml
-  label: AlayaCare Groups API
-  slug: alayacare-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-groups-api-openapi.yml
 - filename: alayacare-interventions-api-openapi.yml
   format: yaml
   label: AlayaCare Interventions API
@@ -324,12 +288,6 @@ api_specs:
   slug: alayacare-medication-administration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-medication-administration-api-openapi.yml
-- filename: alayacare-medication-api-openapi.yml
-  format: yaml
-  label: AlayaCare Medication API
-  slug: alayacare-medication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-medication-api-openapi.yml
 - filename: alayacare-medication-settings-api-openapi.yml
   format: yaml
   label: AlayaCare Medication settings API
@@ -354,12 +312,6 @@ api_specs:
   slug: alayacare-message-sys-admin-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-message-sys-admin-api-openapi.yml
-- filename: alayacare-note-types-api-openapi.yml
-  format: yaml
-  label: AlayaCare Note Types API
-  slug: alayacare-note-types-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-note-types-api-openapi.yml
 - filename: alayacare-offer-inbox-api-openapi.yml
   format: yaml
   label: AlayaCare offer inbox API
@@ -414,12 +366,6 @@ api_specs:
   slug: alayacare-premiums-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-premiums-api-openapi.yml
-- filename: alayacare-profile-api-openapi.yml
-  format: yaml
-  label: AlayaCare Profile API
-  slug: alayacare-profile-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-profile-api-openapi.yml
 - filename: alayacare-progress-notes-api-openapi.yml
   format: yaml
   label: AlayaCare Progress Notes API
@@ -468,12 +414,6 @@ api_specs:
   slug: alayacare-sequence-sys-admin-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-sequence-sys-admin-api-openapi.yml
-- filename: alayacare-service-codes-api-openapi.yml
-  format: yaml
-  label: AlayaCare Service Codes API
-  slug: alayacare-service-codes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-service-codes-api-openapi.yml
 - filename: alayacare-service-forms-api-openapi.yml
   format: yaml
   label: AlayaCare Service Forms API
@@ -612,12 +552,6 @@ api_specs:
   slug: alayacare-visit-verification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-visit-verification-api-openapi.yml
-- filename: alayacare-visits-api-openapi.yml
-  format: yaml
-  label: AlayaCare Visits API
-  slug: alayacare-visits-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alayacare/openapi/alayacare-visits-api-openapi.yml
 - filename: alayacare-vital-metadata-api-openapi.yml
   format: yaml
   label: AlayaCare Vital Metadata API
@@ -642,6 +576,54 @@ api_specs:
   slug: alayacare-work-session-outbox-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alayacare/openapi/alayacare-work-session-outbox-api-openapi.yml
+- filename: alayacare-branches-api-openapi.yml
+  format: yaml
+  label: AlayaCare Branches API
+  slug: alayacare-branches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-branches-api-openapi.yml
+- filename: alayacare-forms-api-openapi.yml
+  format: yaml
+  label: AlayaCare Forms API
+  slug: alayacare-forms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-forms-api-openapi.yml
+- filename: alayacare-groups-api-openapi.yml
+  format: yaml
+  label: AlayaCare Groups API
+  slug: alayacare-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-groups-api-openapi.yml
+- filename: alayacare-medication-api-openapi.yml
+  format: yaml
+  label: AlayaCare Medication API
+  slug: alayacare-medication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-medication-api-openapi.yml
+- filename: alayacare-note-types-api-openapi.yml
+  format: yaml
+  label: AlayaCare Note Types API
+  slug: alayacare-note-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-note-types-api-openapi.yml
+- filename: alayacare-profile-api-openapi.yml
+  format: yaml
+  label: AlayaCare Profile API
+  slug: alayacare-profile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-profile-api-openapi.yml
+- filename: alayacare-service-codes-api-openapi.yml
+  format: yaml
+  label: AlayaCare Service Codes API
+  slug: alayacare-service-codes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-service-codes-api-openapi.yml
+- filename: alayacare-visits-api-openapi.yml
+  format: yaml
+  label: AlayaCare Visits API
+  slug: alayacare-visits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alayacare/openapi/alayacare-visits-api-openapi.yml
 description: ''
 domains:
 - caa:
@@ -652,11 +634,14 @@ domains:
   - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-07'
+    published: false
   dnssec: false
   domain: alayacare.com
   spf: true
 hosts:
-- cert_expires: Aug 18 11:43:59 2026 GMT
+- cert_expires: Feb 11 12:58:58 2027 GMT
   host: alayacare.com
   hsts: true
   hsts_max_age: 63072000
@@ -664,7 +649,7 @@ hosts:
   tls_version: TLSv1.3
 - host: api.prod.alayacare.com
   https: false
-- cert_expires: Oct  3 21:27:20 2026 GMT
+- cert_expires: Feb  1 05:53:48 2027 GMT
   host: acresi-api-docs.residential.alayacare.com
   hsts: false
   https: true
@@ -682,7 +667,7 @@ slug: alayacare-domain-security
 source_filename: alayacare-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: alayacare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 18 11:43:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.prod.alayacare.com\n  https: false\n- host: acresi-api-docs.residential.alayacare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 21:27:20 2026 GMT\n  hsts: false\ndomains:\n- domain: alayacare.com\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 iodef \"mailto:team-badwolf@alayacare.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: alayacare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 12:58:58 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.prod.alayacare.com\n  https: false\n- host: acresi-api-docs.residential.alayacare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 05:53:48 2027 GMT\n  hsts: false\ndomains:\n- domain: alayacare.com\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 iodef \"mailto:team-badwolf@alayacare.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/alayacare/security/alayacare-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

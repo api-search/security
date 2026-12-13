@@ -105,6 +105,18 @@ api_specs:
   slug: authgateway-getingeniousai-com-usage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/authgateway-getingeniousai-com/openapi/authgateway-getingeniousai-com-usage-api-openapi.yml
+- filename: authgateway-getingeniousai-com-attestations-api-openapi.yml
+  format: yaml
+  label: Agent Auth Gateway (Ingenious AI) Attestations API
+  slug: authgateway-getingeniousai-com-attestations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/authgateway-getingeniousai-com/openapi/authgateway-getingeniousai-com-attestations-api-openapi.yml
+- filename: authgateway-getingeniousai-com-proofs-api-openapi.yml
+  format: yaml
+  label: Agent Auth Gateway (Ingenious AI) Proofs API
+  slug: authgateway-getingeniousai-com-proofs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/authgateway-getingeniousai-com/openapi/authgateway-getingeniousai-com-proofs-api-openapi.yml
 auth_types:
 - apiKey
 - http
@@ -143,6 +155,6 @@ tags:
 - Artificial Intelligence
 - Authorization
 - Governance
-- SpendControl
+- Spend Control
 - Platform
 ---

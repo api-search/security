@@ -39,6 +39,24 @@ api_specs:
   slug: alchemy-token-metadata-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alchemy/openapi/alchemy-token-metadata-api-openapi.yml
+- filename: alchemy-content-api-openapi.yml
+  format: yaml
+  label: Alchemy Content API
+  slug: alchemy-content-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alchemy/openapi/alchemy-content-api-openapi.yml
+- filename: alchemy-faucets-api-openapi.yml
+  format: yaml
+  label: Alchemy Faucets API
+  slug: alchemy-faucets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alchemy/openapi/alchemy-faucets-api-openapi.yml
+- filename: alchemy-site-api-openapi.yml
+  format: yaml
+  label: Alchemy Site API
+  slug: alchemy-site-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alchemy/openapi/alchemy-site-api-openapi.yml
 auth_types:
 - apiKey
 - http

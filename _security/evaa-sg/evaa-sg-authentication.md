@@ -31,7 +31,7 @@ summary_line: 0 schemes
 tags:
 - Artificial Intelligence
 - Singapore
-- AvatarAgents
+- Avatar Agents
 - Enterprise AI
 - Global South
 - Research
