@@ -55,6 +55,7 @@
     {%- if include.badge %}<span class="card-badge" style="background: {{ include.color | default: '#6c757d' }};">{{ include.badge }}</span>{% endif %}
     {%- if item.provenance == 'modeled' %}<span class="card-badge" style="background: #6c757d;" title="A real API behind a partner or contract gate. There is no public reference, so API Evangelist modeled its shape.">MODELED, NO PUBLIC REFERENCE</span>
     {%- elsif item.provenance == 'unpublished' %}<span class="card-badge" style="background: #9ca3af;" title="The provider publishes no API for this. Listed for completeness and not counted.">NOT AN API</span>
+    {%- elsif item.provenance == 'marketplace-listing' and item.listing_surface == 'platform-site' %}<span class="card-badge" style="background: #b45309;" title="Built by {{ item.publisher | default: 'a third party' | escape }} on this platform's address, not a domain of its own. Listed, not rated, and not counted in the platform's own APIs.">SITE{% if item.publisher %} · {{ item.publisher | upcase | escape }}{% endif %}</span>
     {%- elsif item.provenance == 'marketplace-listing' %}<span class="card-badge" style="background: #b45309;" title="Built by {{ item.publisher | default: 'a third party' | escape }} and sold through this marketplace. Listed, not rated, and not counted in the marketplace's own APIs.">LISTING{% if item.publisher %} · {{ item.publisher | upcase | escape }}{% endif %}</span>{% endif %}
   </div>
   {%- endfor %}

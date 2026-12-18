@@ -15,14 +15,30 @@
   one binds by activity and almost never does. Profiles at
   <a href="https://regulations.apievangelist.com">API Evangelist</a>.</p>
   <ul class="reg-here-list">
-    {% for reg in reg_here %}
+    {% for reg in reg_here %}{% unless reg.moving %}
     <li>
       <a href="{{ reg.url }}">{{ reg.name }}</a>
       <span class="reg-here-scope {{ reg.scope }}">{{ reg.scope }}</span>
       {% if reg.jurisdiction %}<span class="reg-here-juris">{{ reg.jurisdiction }}</span>{% endif %}
     </li>
+    {% endunless %}{% endfor %}
+  </ul>
+  {% assign reg_moving = reg_here | where_exp: "r", "r.moving" %}
+  {% if reg_moving.size > 0 %}
+  <h3 class="reg-moving-h">Moving</h3>
+  <p class="reg-here-hint">Bills and laws not yet in force. Nothing here binds anyone today; it is
+  what is worth building toward. Stages are checked daily at the source.</p>
+  <ul class="reg-here-list">
+    {% for reg in reg_moving %}
+    <li>
+      <a href="{{ reg.url }}">{{ reg.name }}</a>
+      <span class="reg-here-scope moving">{{ reg.status_label }}</span>
+      {% if reg.jurisdiction %}<span class="reg-here-juris">{{ reg.jurisdiction }}</span>{% endif %}
+      {% if reg.effective %}<span class="reg-here-juris">effective {{ reg.effective }}</span>{% elsif reg.last_action %}<span class="reg-here-juris">{{ reg.last_action }}</span>{% endif %}
+    </li>
     {% endfor %}
   </ul>
+  {% endif %}
   <a class="reg-here-all" href="https://apis.io/regulations/">All regulations &rarr;</a>
 </div>
 <style>
@@ -38,6 +54,8 @@
   .reg-here-scope { font-family: monospace; font-size: .68rem; text-transform: uppercase; letter-spacing: .06em;
                     padding: .1rem .45rem; border-radius: 99px; background: #f1f5f9; color: #64748b; }
   .reg-here-scope.sectoral { background: #ede9fe; color: #5b21b6; }
+  .reg-here-scope.moving { background: #fef3c7; color: #92400e; text-transform: none; letter-spacing: 0; }
+  .reg-moving-h { font-size: .95rem; font-weight: 700; color: #92400e; margin: 1rem 0 .2rem; }
   .reg-here-juris { font-size: .78rem; color: #94a3b8; }
   .reg-here-all { font-size: .84rem; color: #5b21b6; text-decoration: none; }
 </style>

@@ -102,8 +102,22 @@ api_specs:
   slug: xai-videos-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xai/openapi/xai-videos-api-openapi.yml
-certification_count: 2
+- filename: xai-me-api-openapi.yml
+  format: yaml
+  label: xAI Me API
+  slug: xai-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xai/openapi/xai-me-api-openapi.yml
+- filename: xai-skills-api-openapi.yml
+  format: yaml
+  label: xAI Skills API
+  slug: xai-skills-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xai/openapi/xai-skills-api-openapi.yml
+certification_count: 4
 certifications:
+- SOC 2
+- ISO 27001
 - HIPAA
 - GDPR
 description: ''
@@ -111,16 +125,16 @@ kind: trust-center
 layout: security
 name: xAI Trust Center
 name_suffix: Trust Center
-overview: xAI maintains a public trust center documenting HIPAA and GDPR compliance.
+overview: xAI maintains a public trust center documenting SOC 2, ISO 27001, HIPAA, and GDPR compliance.
 provider_name: xAI
 provider_slug: xai
 slug: xai-trust-center
 source_filename: xai-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://x.ai/security\nurl: https://x.ai/security\ncertifications:\n- HIPAA\n- GDPR\nevidence:\n- source: https://x.ai/security\n  keywords:\n  - hipaa\n  - gdpr\n"
+source_yaml: "generated: '2026-12-16'\nmethod: searched\nprobe: true\nsource: https://spacexsi.com/security\nurl: https://spacexsi.com/security\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- GDPR\nevidence:\n- source: https://spacexsi.com/security\n  keywords:\n  - soc 2\n  - iso 27001\n  - hipaa\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/xai/security/xai-trust-center.yml
-summary_line: HIPAA, GDPR
+summary_line: SOC 2, ISO 27001, HIPAA, GDPR
 tags:
 - Artificial Intelligence
 - LLM
@@ -130,5 +144,5 @@ tags:
 - Real-Time
 - Image Generation
 - Video Generation
-trust_url: https://x.ai/security
+trust_url: https://spacexsi.com/security
 ---

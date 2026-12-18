@@ -2,18 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: replicate-accounts-api-openapi.yml
-  format: yaml
-  label: Replicate Accounts API
-  slug: replicate-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-accounts-api-openapi.yml
-- filename: replicate-cancel-api-openapi.yml
-  format: yaml
-  label: Replicate Cancel API
-  slug: replicate-cancel-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-cancel-api-openapi.yml
 - filename: replicate-collections-api-openapi.yml
   format: yaml
   label: Replicate Collections API
@@ -32,12 +20,6 @@ api_specs:
   slug: replicate-hardware-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/replicate/openapi/replicate-hardware-api-openapi.yml
-- filename: replicate-model-api-openapi.yml
-  format: yaml
-  label: Replicate Model API
-  slug: replicate-model-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-model-api-openapi.yml
 - filename: replicate-models-api-openapi.yml
   format: yaml
   label: Replicate Models API
@@ -50,18 +32,6 @@ api_specs:
   slug: replicate-predictions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/replicate/openapi/replicate-predictions-api-openapi.yml
-- filename: replicate-secrets-api-openapi.yml
-  format: yaml
-  label: Replicate Secrets API
-  slug: replicate-secrets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-secrets-api-openapi.yml
-- filename: replicate-training-api-openapi.yml
-  format: yaml
-  label: Replicate Training API
-  slug: replicate-training-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-training-api-openapi.yml
 - filename: replicate-trainings-api-openapi.yml
   format: yaml
   label: Replicate Trainings API

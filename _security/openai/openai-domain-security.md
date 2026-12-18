@@ -299,23 +299,26 @@ domains:
   - 0 issue "pki.goog; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-16'
+    published: false
   dnssec: false
   domain: openai.com
   spf: true
 hosts:
-- cert_expires: Dec 15 05:59:47 2026 GMT
+- cert_expires: Feb 12 06:25:38 2027 GMT
   host: openai.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec  4 22:31:50 2026 GMT
+- cert_expires: Feb  1 23:16:53 2027 GMT
   host: platform.openai.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov 13 16:25:38 2026 GMT
+- cert_expires: Mar 16 21:27:29 2027 GMT
   host: developers.openai.com
   hsts: true
   hsts_max_age: 63072000
@@ -334,7 +337,7 @@ slug: openai-domain-security
 source_filename: openai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: openai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 15 05:59:47 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: platform.openai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  4 22:31:50 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.openai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 13 16:25:38 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: openai.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: openai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 06:25:38 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: platform.openai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 23:16:53 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.openai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 16 21:27:29 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: openai.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-16'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/openai/security/openai-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

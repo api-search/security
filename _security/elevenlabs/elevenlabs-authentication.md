@@ -303,6 +303,60 @@ api_specs:
   slug: elevenlabs-workspace-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-workspace-api-openapi.yml
+- filename: elevenlabs-reception-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Reception API
+  slug: elevenlabs-reception-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-reception-api-openapi.yml
+- filename: elevenlabs-customer-support-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Customer Support API
+  slug: elevenlabs-customer-support-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-customer-support-api-openapi.yml
+- filename: elevenlabs-realtime-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Realtime API
+  slug: elevenlabs-realtime-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-realtime-api-openapi.yml
+- filename: elevenlabs-voice-changer-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Voice Changer API
+  slug: elevenlabs-voice-changer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-voice-changer-api-openapi.yml
+- filename: elevenlabs-audio-effects-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Audio Effects API
+  slug: elevenlabs-audio-effects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-audio-effects-api-openapi.yml
+- filename: elevenlabs-content-provenance-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Content Provenance API
+  slug: elevenlabs-content-provenance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-content-provenance-api-openapi.yml
+- filename: elevenlabs-smb-api-openapi.yml
+  format: yaml
+  label: ElevenLabs SMB API
+  slug: elevenlabs-smb-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-smb-api-openapi.yml
+- filename: elevenlabs-templates-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Templates API
+  slug: elevenlabs-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-templates-api-openapi.yml
+- filename: elevenlabs-lip-sync-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Lip Sync API
+  slug: elevenlabs-lip-sync-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-lip-sync-api-openapi.yml
 auth_types:
 - apiKey
 - oauth2

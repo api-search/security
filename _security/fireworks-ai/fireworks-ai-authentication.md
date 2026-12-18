@@ -38,7 +38,7 @@ description: ''
 kind: authentication
 layout: security
 mechanism_count: 1
-method: derived
+method: searched
 name: Fireworks AI Authentication
 name_suffix: Authentication
 oauth_flows: []
@@ -52,17 +52,18 @@ schemes:
   name: BearerAuth
   scheme: bearer
   sources:
-  - openapi/fireworks-ai-anthropic-messages-openapi.json
-  - openapi/fireworks-ai-gateway-openapi.yml
-  - openapi/fireworks-ai-merged-openapi.yml
-  - openapi/fireworks-ai-responses-openapi.yml
-  - openapi/fireworks-ai-text-completion-openapi.yml
+  - openapi/fireworks-ai-anthropic-messages-openapi-other-api-openapi.yml
+  - openapi/fireworks-ai-gateway-extra-openapi-gateway-api-openapi.yml
+  - openapi/fireworks-ai-gateway-openapi-gateway-api-openapi.yml
+  - openapi/fireworks-ai-responses-openapi-other-api-openapi.yml
+  - openapi/fireworks-ai-text-completion-openapi-other-api-openapi.yml
   type: http
 slug: fireworks-ai-authentication
 source_filename: fireworks-ai-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/fireworks-ai-anthropic-messages-openapi.json, openapi/fireworks-ai-gateway-openapi.yml,\n  openapi/fireworks-ai-merged-openapi.yml, openapi/fireworks-ai-responses-openapi.yml, openapi/fireworks-ai-text-completion-openapi.yml\nsummary:\n  types:\n  - http\nschemes:\n- name: BearerAuth\n  type: http\n  scheme: bearer\n  bearerFormat: API_KEY\n  description: 'Bearer authentication using your Fireworks API key. Format: Bearer <API_KEY>'\n  sources:\n  - openapi/fireworks-ai-anthropic-messages-openapi.json\n  - openapi/fireworks-ai-gateway-openapi.yml\n  - openapi/fireworks-ai-merged-openapi.yml\n  - openapi/fireworks-ai-responses-openapi.yml\n  - openapi/fireworks-ai-text-completion-openapi.yml\n"
+source_yaml: "generated: '2026-12-16'\nmethod: searched\nsource: https://docs.fireworks.ai/api-reference/introduction\nsummary:\n  types:\n  - http\nschemes:\n- name: BearerAuth\n  type: http\n  scheme: bearer\n  bearerFormat: API_KEY\n  description: 'Bearer authentication using your Fireworks API key. Format: Bearer <API_KEY>'\n  sources:\n  - openapi/fireworks-ai-anthropic-messages-openapi-other-api-openapi.yml\n  - openapi/fireworks-ai-gateway-extra-openapi-gateway-api-openapi.yml\n  - openapi/fireworks-ai-gateway-openapi-gateway-api-openapi.yml\n  - openapi/fireworks-ai-responses-openapi-other-api-openapi.yml\n  - openapi/fireworks-ai-text-completion-openapi-other-api-openapi.yml\nderived_from: openapi/fireworks-ai-anthropic-messages-openapi-other-api-openapi.yml, openapi/fireworks-ai-gateway-extra-openapi-gateway-api-openapi.yml, openapi/fireworks-ai-gateway-openapi-gateway-api-openapi.yml,\n  openapi/fireworks-ai-responses-openapi-other-api-openapi.yml, openapi/fireworks-ai-text-completion-openapi-other-api-openapi.yml\n\
+  docs: https://docs.fireworks.ai/api-reference/introduction\nnotes:\n- All requests must include an Authorization header with a valid Bearer token using your API key.\n- Keys are created with firectl api-key create or the dashboard; service accounts may use workload identity federation (https://docs.fireworks.ai/accounts/service-accounts).\n- Custom SSO (SAML) and SCIM user provisioning are documented for accounts (https://docs.fireworks.ai/accounts/sso).\n"
 source_yaml_url: https://artifacts.apis.io/fireworks-ai/authentication/fireworks-ai-authentication.yml
 summary_line: http · 1 scheme
 tags:

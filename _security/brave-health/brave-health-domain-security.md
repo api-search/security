@@ -5,7 +5,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-14'
     published: false
   dnssec: false
   domain: bebravehealth.com
@@ -30,9 +30,15 @@ slug: brave-health-domain-security
 source_filename: brave-health-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bebravehealth.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 05:12:23 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: bebravehealth.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
+source_yaml: "generated: '2026-12-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bebravehealth.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 05:12:23 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: bebravehealth.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-14'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/brave-health/security/brave-health-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
+- Healthcare
+- Mental Health
+- Telehealth
+- Behavioral Health
+- Online Therapy
+- Psychiatry
 ---

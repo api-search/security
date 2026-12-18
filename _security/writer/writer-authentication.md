@@ -44,6 +44,18 @@ api_specs:
   slug: writer-vision-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/writer/openapi/writer-vision-api-openapi.yml
+- filename: writer-consumption-api-api-openapi.yml
+  format: yaml
+  label: Writer Consumption API
+  slug: writer-consumption-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writer/openapi/writer-consumption-api-api-openapi.yml
+- filename: writer-logs-export-api-api-openapi.yml
+  format: yaml
+  label: Writer Logs Export API
+  slug: writer-logs-export-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writer/openapi/writer-logs-export-api-api-openapi.yml
 auth_types:
 - http
 description: ''
@@ -64,13 +76,21 @@ schemes:
   name: bearerAuth
   scheme: bearer
   sources:
-  - openapi/writer-openapi.yml
+  - openapi/writer-admin-api-openapi.yml
+  - openapi/writer-file-api-api-openapi.yml
+  - openapi/writer-generation-api-api-openapi.yml
+  - openapi/writer-kg-api-api-openapi.yml
+  - openapi/writer-template-api-openapi.yml
+  - openapi/writer-tools-api-api-openapi.yml
+  - openapi/writer-translation-api-openapi.yml
+  - openapi/writer-vision-api-openapi.yml
   type: http
 slug: writer-authentication
 source_filename: writer-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/writer-openapi.yml\nsummary:\n  types:\n  - http\nschemes:\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  bearerFormat: JWT\n  description: Bearer authentication header of the form `Bearer <token>`, where `<token>` is\n    your [Writer API key](https://dev.writer.com/api-reference/api-keys).\n  sources:\n  - openapi/writer-openapi.yml\n"
+source_yaml: "generated: '2026-12-16'\nmethod: derived\nsource: openapi/writer-admin-api-openapi.yml, openapi/writer-file-api-api-openapi.yml, openapi/writer-generation-api-api-openapi.yml,\n  openapi/writer-kg-api-api-openapi.yml, openapi/writer-template-api-openapi.yml, openapi/writer-tools-api-api-openapi.yml,\n  openapi/writer-translation-api-openapi.yml, openapi/writer-vision-api-openapi.yml\nsummary:\n  types:\n  - http\nschemes:\n- name: bearerAuth\n  type: http\n  scheme: bearer\n  bearerFormat: JWT\n  description: Bearer authentication header of the form `Bearer <token>`, where `<token>` is\n    your [Writer API key](https://dev.writer.com/api-reference/api-keys).\n  sources:\n  - openapi/writer-admin-api-openapi.yml\n  - openapi/writer-file-api-api-openapi.yml\n  - openapi/writer-generation-api-api-openapi.yml\n  - openapi/writer-kg-api-api-openapi.yml\n  - openapi/writer-template-api-openapi.yml\n  - openapi/writer-tools-api-api-openapi.yml\n  - openapi/writer-translation-api-openapi.yml\n\
+  \  - openapi/writer-vision-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/writer/authentication/writer-authentication.yml
 summary_line: http · 1 scheme
 tags:

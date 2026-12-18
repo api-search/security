@@ -58,11 +58,25 @@
 </p>
 {% include band-list.html bands=page.bands link_base='/providers/' %}
 
+{%- comment -%} Use cases only: providers whose own apis.yml names this use case but whose identity
+  tags do not -- general products that CAN be used for it. Listed, never dropped (roadmap#1180 rule).
+  Absent on every page that has no also_bands, so other sections render unchanged. {%- endcomment %}
+{% if page.also_bands and page.also_bands.size > 0 %}
+<h2 class="section-anchor" id="also-supports">Also Supports This {{ include.kind }}</h2>
+<p style="color:#6c757d; font-size:0.9rem; margin-bottom:0.5rem;">
+  {{ page.also_count }} provider{% if page.also_count != 1 %}s{% endif %} whose own <code>apis.yml</code> names this
+  {{ include.kind | downcase }}, but whose identity tags place them elsewhere &mdash; general-purpose products
+  that can be used for it, rather than ones built for it.
+</p>
+{% include band-list.html bands=page.also_bands link_base='/providers/' %}
+{% endif %}
+
 {% if page.raw_terms.size > 0 %}
 <h2 class="section-anchor" id="declared">What Providers Actually Declared</h2>
 <p style="color:#6c757d; font-size:0.9rem; margin-bottom:0.5rem;">
-  This {{ include.kind | downcase }} is a canonical term. These are the free-text strings
-  providers wrote in their own <code>apis.yml</code> that map onto it.
+  This {{ include.kind | downcase }} is a canonical term. These are what admitted providers to it: the free-text
+  strings they wrote in their own <code>apis.yml</code>, the identity tags (<code>tag:</code>) and the
+  first-party facts we measured (<code>evidence:</code>) that map onto it.
 </p>
 <div class="raw-terms">
   {% for r in page.raw_terms %}<span>{{ r }}</span>{% endfor %}

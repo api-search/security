@@ -300,28 +300,81 @@ api_specs:
   slug: elevenlabs-workspace-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-workspace-api-openapi.yml
-certification_count: 3
+- filename: elevenlabs-reception-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Reception API
+  slug: elevenlabs-reception-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-reception-api-openapi.yml
+- filename: elevenlabs-customer-support-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Customer Support API
+  slug: elevenlabs-customer-support-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-customer-support-api-openapi.yml
+- filename: elevenlabs-realtime-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Realtime API
+  slug: elevenlabs-realtime-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-realtime-api-openapi.yml
+- filename: elevenlabs-voice-changer-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Voice Changer API
+  slug: elevenlabs-voice-changer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-voice-changer-api-openapi.yml
+- filename: elevenlabs-audio-effects-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Audio Effects API
+  slug: elevenlabs-audio-effects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-audio-effects-api-openapi.yml
+- filename: elevenlabs-content-provenance-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Content Provenance API
+  slug: elevenlabs-content-provenance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-content-provenance-api-openapi.yml
+- filename: elevenlabs-smb-api-openapi.yml
+  format: yaml
+  label: ElevenLabs SMB API
+  slug: elevenlabs-smb-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-smb-api-openapi.yml
+- filename: elevenlabs-templates-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Templates API
+  slug: elevenlabs-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-templates-api-openapi.yml
+- filename: elevenlabs-lip-sync-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Lip Sync API
+  slug: elevenlabs-lip-sync-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-lip-sync-api-openapi.yml
+certification_count: 2
 certifications:
 - SOC 2
-- ISO 27001
 - HIPAA
 description: ''
 kind: trust-center
 layout: security
 name: ElevenLabs Trust Center
 name_suffix: Trust Center
-overview: ElevenLabs maintains a public trust center documenting SOC 2, ISO 27001, and HIPAA compliance.
+overview: ElevenLabs maintains a public trust center documenting SOC 2 and HIPAA compliance.
 provider_name: ElevenLabs
 provider_slug: elevenlabs
 slug: elevenlabs-trust-center
 source_filename: elevenlabs-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-09-17'\nmethod: searched\nsource: |\n  https://trust.elevenlabs.io/ (HTTP 301 -> https://compliance.elevenlabs.io/, HTTP 200,\n  page title \"ElevenLabs Trust Center\", Vanta-hosted), https://elevenlabs.io/llms.txt,\n  https://elevenlabs.io/pricing, https://elevenlabs.io/enterprise.\nurl: https://compliance.elevenlabs.io/\nalias: https://trust.elevenlabs.io/\nvendor: Vanta\nprobe:\n- url: https://trust.elevenlabs.io/\n  status: 301\n  location: https://compliance.elevenlabs.io/\n- url: https://compliance.elevenlabs.io/\n  status: 200\n  title: ElevenLabs Trust Center\ncertifications:\n- name: SOC 2\n  source: https://elevenlabs.io/llms.txt\n  verified: claimed\n- name: ISO 27001\n  source: null\n  verified: not-found\n  note: not named in the provider's llms.txt compliance line; not asserted here.\n- name: HIPAA\n  source: https://elevenlabs.io/llms.txt; corroborated by the pricing page (\"BAAs for HIPAA\n    customers\" on Enterprise) and by the ElevenAgents\
-  \ docs, which document a HIPAA-compliant\n    mode.\n  verified: claimed-corroborated\nregulatory_programs:\n- name: GDPR\n  source: https://elevenlabs.io/llms.txt\n  artifacts: Data Processing Agreement published at https://elevenlabs.io/dpa\n- name: EU AI Act\n  source: https://elevenlabs.io/llms.txt\n- name: DORA\n  source: https://elevenlabs.io/llms.txt\nsafety_program:\n  url: https://elevenlabs.io/safety\n  use_policy: https://elevenlabs.io/use-policy\n  measures:\n  - red-teaming\n  - KYC/KYB verification\n  - product safeguards and monitoring\n  - C2PA content provenance metadata and watermarking\n  - a public classifier for detecting ElevenLabs-generated content\n  source: https://elevenlabs.io/llms.txt and https://elevenlabs.io/safety\nverification_note: |\n  The trust center renders its certification tiles client-side (Vanta SPA), so individual\n  attestation documents were not machine-read in this pass. Everything above is recorded\n  with the provider surface it came from\
-  \ and flagged claimed vs corroborated. Nothing is\n  asserted from a report we did not see.\n"
+source_yaml: "generated: '2026-09-17'\nmethod: searched\nsource: 'https://trust.elevenlabs.io/ (HTTP 301 -> https://compliance.elevenlabs.io/, HTTP 200,\n\n  page title \"ElevenLabs Trust Center\", Vanta-hosted), https://elevenlabs.io/llms.txt,\n\n  https://elevenlabs.io/pricing, https://elevenlabs.io/enterprise.\n\n  '\nurl: https://compliance.elevenlabs.io/\nalias: https://trust.elevenlabs.io/\nvendor: Vanta\ncertifications:\n- SOC 2\n- HIPAA\nregulatory_programs:\n- name: GDPR\n  source: https://elevenlabs.io/llms.txt\n  artifacts: Data Processing Agreement published at https://elevenlabs.io/dpa\n- name: EU AI Act\n  source: https://elevenlabs.io/llms.txt\n- name: DORA\n  source: https://elevenlabs.io/llms.txt\nsafety_program:\n  url: https://elevenlabs.io/safety\n  use_policy: https://elevenlabs.io/use-policy\n  measures:\n  - red-teaming\n  - KYC/KYB verification\n  - product safeguards and monitoring\n  - C2PA content provenance metadata and watermarking\n  - a public classifier for\
+  \ detecting ElevenLabs-generated content\n  source: https://elevenlabs.io/llms.txt and https://elevenlabs.io/safety\nverification_note: 'The trust center renders its certification tiles client-side (Vanta SPA), so individual\n\n  attestation documents were not machine-read in this pass. Everything above is recorded\n\n  with the provider surface it came from and flagged claimed vs corroborated. Nothing is\n\n  asserted from a report we did not see.\n\n  '\nprobe_results:\n- url: https://trust.elevenlabs.io/\n  status: 301\n  location: https://compliance.elevenlabs.io/\n- url: https://compliance.elevenlabs.io/\n  status: 200\n  title: ElevenLabs Trust Center\ncertification_details:\n- name: SOC 2\n  source: https://elevenlabs.io/llms.txt\n  verified: claimed\n- name: ISO 27001\n  source: null\n  verified: not-found\n  note: not named in the provider's llms.txt compliance line; not asserted here.\n- name: HIPAA\n  source: https://elevenlabs.io/llms.txt; corroborated by the pricing page (\"\
+  BAAs for HIPAA customers\" on Enterprise) and by the ElevenAgents docs, which document a HIPAA-compliant mode.\n  verified: claimed-corroborated\n"
 source_yaml_url: https://artifacts.apis.io/elevenlabs/security/elevenlabs-trust-center.yml
-summary_line: SOC 2, ISO 27001, HIPAA
+summary_line: SOC 2, HIPAA
 tags:
 - Artificial Intelligence
 - Text-to-Speech

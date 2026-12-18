@@ -1,17 +1,5 @@
 ---
 api_specs:
-- filename: replicate-accounts-api-openapi.yml
-  format: yaml
-  label: Replicate Accounts API
-  slug: replicate-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-accounts-api-openapi.yml
-- filename: replicate-cancel-api-openapi.yml
-  format: yaml
-  label: Replicate Cancel API
-  slug: replicate-cancel-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-cancel-api-openapi.yml
 - filename: replicate-collections-api-openapi.yml
   format: yaml
   label: Replicate Collections API
@@ -30,12 +18,6 @@ api_specs:
   slug: replicate-hardware-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/replicate/openapi/replicate-hardware-api-openapi.yml
-- filename: replicate-model-api-openapi.yml
-  format: yaml
-  label: Replicate Model API
-  slug: replicate-model-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-model-api-openapi.yml
 - filename: replicate-models-api-openapi.yml
   format: yaml
   label: Replicate Models API
@@ -48,18 +30,6 @@ api_specs:
   slug: replicate-predictions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/replicate/openapi/replicate-predictions-api-openapi.yml
-- filename: replicate-secrets-api-openapi.yml
-  format: yaml
-  label: Replicate Secrets API
-  slug: replicate-secrets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-secrets-api-openapi.yml
-- filename: replicate-training-api-openapi.yml
-  format: yaml
-  label: Replicate Training API
-  slug: replicate-training-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/replicate/openapi/replicate-training-api-openapi.yml
 - filename: replicate-trainings-api-openapi.yml
   format: yaml
   label: Replicate Trainings API
@@ -96,13 +66,13 @@ domains:
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-16'
     published: false
   dnssec: true
   domain: replicate.com
   spf: true
 hosts:
-- cert_expires: Feb  8 21:55:07 2027 GMT
+- cert_expires: Feb 12 17:52:20 2027 GMT
   host: replicate.com
   hsts: true
   hsts_max_age: 15552000
@@ -126,7 +96,7 @@ slug: replicate-domain-security
 source_filename: replicate-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: replicate.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 21:55:07 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.replicate.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 22:51:27 2027 GMT\n  hsts: null\ndomains:\n- domain: replicate.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: replicate.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 17:52:20 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.replicate.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 22:51:27 2027 GMT\n  hsts: null\ndomains:\n- domain: replicate.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-16'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/replicate/security/replicate-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

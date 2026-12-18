@@ -75,10 +75,13 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "amazonaws.com"
   - 0 issue "pki.goog"
+  - 0 issue "amazonaws.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-16'
+    published: false
   dnssec: false
   domain: google.dev
   spf: true
@@ -86,23 +89,26 @@ domains:
   - 0 issue "pki.goog"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-16'
+    published: false
   dnssec: false
   domain: googleapis.com
   spf: true
 hosts:
-- cert_expires: Dec 30 19:07:42 2026 GMT
+- cert_expires: Feb 22 08:34:09 2027 GMT
   host: google.dev
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 30 19:07:42 2026 GMT
+- cert_expires: Feb 22 08:34:09 2027 GMT
   host: ai.google.dev
   hsts: true
   hsts_max_age: 2592000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 30 19:09:10 2026 GMT
+- cert_expires: Feb 22 08:36:04 2027 GMT
   host: generativelanguage.googleapis.com
   hsts: null
   https: true
@@ -120,7 +126,7 @@ slug: google-gemini-domain-security
 source_filename: google-gemini-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: google.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 19:07:42 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: ai.google.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 19:07:42 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: generativelanguage.googleapis.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 19:09:10 2026 GMT\n  hsts: null\ndomains:\n- domain: google.dev\n  dnssec: false\n  caa:\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: googleapis.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: google.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:34:09 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: ai.google.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:34:09 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: generativelanguage.googleapis.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:36:04 2027 GMT\n  hsts: null\ndomains:\n- domain: google.dev\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"amazonaws.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-16'\n    published: false\n- domain: googleapis.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-16'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/google-gemini/security/google-gemini-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

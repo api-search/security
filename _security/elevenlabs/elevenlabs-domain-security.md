@@ -300,28 +300,85 @@ api_specs:
   slug: elevenlabs-workspace-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-workspace-api-openapi.yml
+- filename: elevenlabs-reception-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Reception API
+  slug: elevenlabs-reception-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-reception-api-openapi.yml
+- filename: elevenlabs-customer-support-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Customer Support API
+  slug: elevenlabs-customer-support-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-customer-support-api-openapi.yml
+- filename: elevenlabs-realtime-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Realtime API
+  slug: elevenlabs-realtime-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-realtime-api-openapi.yml
+- filename: elevenlabs-voice-changer-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Voice Changer API
+  slug: elevenlabs-voice-changer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-voice-changer-api-openapi.yml
+- filename: elevenlabs-audio-effects-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Audio Effects API
+  slug: elevenlabs-audio-effects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-audio-effects-api-openapi.yml
+- filename: elevenlabs-content-provenance-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Content Provenance API
+  slug: elevenlabs-content-provenance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-content-provenance-api-openapi.yml
+- filename: elevenlabs-smb-api-openapi.yml
+  format: yaml
+  label: ElevenLabs SMB API
+  slug: elevenlabs-smb-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-smb-api-openapi.yml
+- filename: elevenlabs-templates-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Templates API
+  slug: elevenlabs-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-templates-api-openapi.yml
+- filename: elevenlabs-lip-sync-api-openapi.yml
+  format: yaml
+  label: ElevenLabs Lip Sync API
+  slug: elevenlabs-lip-sync-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/elevenlabs/openapi/elevenlabs-lip-sync-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-16'
+    published: false
   dnssec: true
   domain: elevenlabs.io
   spf: true
 hosts:
-- cert_expires: Nov  4 10:10:59 2026 GMT
+- cert_expires: Jan  5 05:02:06 2027 GMT
   host: www.elevenlabs.io
   hsts: true
   hsts_max_age: 1800
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov  4 10:10:59 2026 GMT
+- cert_expires: Jan  5 05:02:06 2027 GMT
   host: elevenlabs.io
   hsts: true
   hsts_max_age: 1800
   https: true
   tls_version: TLSv1.3
-- cert_expires: Nov  4 10:10:59 2026 GMT
+- cert_expires: Jan  5 05:02:06 2027 GMT
   host: api.elevenlabs.io
   hsts: null
   https: true
@@ -339,7 +396,7 @@ slug: elevenlabs-domain-security
 source_filename: elevenlabs-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.elevenlabs.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  4 10:10:59 2026 GMT\n  hsts: true\n  hsts_max_age: 1800\n- host: elevenlabs.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  4 10:10:59 2026 GMT\n  hsts: true\n  hsts_max_age: 1800\n- host: api.elevenlabs.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  4 10:10:59 2026 GMT\n  hsts: null\ndomains:\n- domain: elevenlabs.io\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.elevenlabs.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  5 05:02:06 2027 GMT\n  hsts: true\n  hsts_max_age: 1800\n- host: elevenlabs.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  5 05:02:06 2027 GMT\n  hsts: true\n  hsts_max_age: 1800\n- host: api.elevenlabs.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  5 05:02:06 2027 GMT\n  hsts: null\ndomains:\n- domain: elevenlabs.io\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-16'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/elevenlabs/security/elevenlabs-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

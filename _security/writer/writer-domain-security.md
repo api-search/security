@@ -42,28 +42,43 @@ api_specs:
   slug: writer-vision-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/writer/openapi/writer-vision-api-openapi.yml
+- filename: writer-consumption-api-api-openapi.yml
+  format: yaml
+  label: Writer Consumption API
+  slug: writer-consumption-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writer/openapi/writer-consumption-api-api-openapi.yml
+- filename: writer-logs-export-api-api-openapi.yml
+  format: yaml
+  label: Writer Logs Export API
+  slug: writer-logs-export-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/writer/openapi/writer-logs-export-api-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-16'
+    published: false
   dnssec: true
   domain: writer.com
   spf: true
 hosts:
-- cert_expires: Aug 13 00:20:15 2026 GMT
+- cert_expires: Mar  4 20:28:38 2027 GMT
   host: writer.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 24 05:11:07 2026 GMT
+- cert_expires: Jan 27 11:42:43 2027 GMT
   host: dev.writer.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 13 00:11:08 2026 GMT
+- cert_expires: Feb  5 23:24:17 2027 GMT
   host: api.writer.com
   hsts: true
   hsts_max_age: 31536000
@@ -82,7 +97,7 @@ slug: writer-domain-security
 source_filename: writer-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: writer.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 13 00:20:15 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: dev.writer.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 24 05:11:07 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.writer.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 13 00:11:08 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: writer.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: writer.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 20:28:38 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: dev.writer.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 11:42:43 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.writer.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 23:24:17 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: writer.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-16'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/writer/security/writer-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

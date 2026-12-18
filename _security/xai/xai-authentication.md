@@ -104,6 +104,18 @@ api_specs:
   slug: xai-videos-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xai/openapi/xai-videos-api-openapi.yml
+- filename: xai-me-api-openapi.yml
+  format: yaml
+  label: xAI Me API
+  slug: xai-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xai/openapi/xai-me-api-openapi.yml
+- filename: xai-skills-api-openapi.yml
+  format: yaml
+  label: xAI Skills API
+  slug: xai-skills-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xai/openapi/xai-skills-api-openapi.yml
 auth_types:
 - http
 description: ''

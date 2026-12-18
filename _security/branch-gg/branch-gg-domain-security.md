@@ -5,7 +5,7 @@ domains:
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-17'
     published: false
   dnssec: false
   domain: branch.gg
@@ -26,7 +26,7 @@ slug: branch-gg-domain-security
 source_filename: branch-gg-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: branch.gg\n  https: false\ndomains:\n- domain: branch.gg\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: branch.gg\n  https: false\ndomains:\n- domain: branch.gg\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/branch-gg/security/branch-gg-domain-security.yml
 summary_line: DMARC
 tags:

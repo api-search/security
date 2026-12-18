@@ -170,6 +170,120 @@ api_specs:
   slug: together-ai-chat-completions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/together-ai/openapi/together-ai-chat-completions-api-openapi.yml
+- filename: together-ai-abexperimentservice-api-openapi.yml
+  format: yaml
+  label: Together AI AB Experiment Service API
+  slug: together-ai-abexperimentservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-abexperimentservice-api-openapi.yml
+- filename: together-ai-account-api-openapi.yml
+  format: yaml
+  label: Together AI Account API
+  slug: together-ai-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-account-api-openapi.yml
+- filename: together-ai-billing-api-openapi.yml
+  format: yaml
+  label: Together AI Billing API
+  slug: together-ai-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-billing-api-openapi.yml
+- filename: together-ai-capacityservice-api-openapi.yml
+  format: yaml
+  label: Together AI Capacity Service API
+  slug: together-ai-capacityservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-capacityservice-api-openapi.yml
+- filename: together-ai-configservice-api-openapi.yml
+  format: yaml
+  label: Together AI Config Service API
+  slug: together-ai-configservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-configservice-api-openapi.yml
+- filename: together-ai-deploymentservice-api-openapi.yml
+  format: yaml
+  label: Together AI Deployment Service API
+  slug: together-ai-deploymentservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-deploymentservice-api-openapi.yml
+- filename: together-ai-endpointservice-api-openapi.yml
+  format: yaml
+  label: Together AI Endpoint Service API
+  slug: together-ai-endpointservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-endpointservice-api-openapi.yml
+- filename: together-ai-healthcheckservice-api-openapi.yml
+  format: yaml
+  label: Together AI Health Check Service API
+  slug: together-ai-healthcheckservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-healthcheckservice-api-openapi.yml
+- filename: together-ai-instanceclusteraddonservice-api-openapi.yml
+  format: yaml
+  label: Together AI Instance Cluster Add On Service API
+  slug: together-ai-instanceclusteraddonservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-instanceclusteraddonservice-api-openapi.yml
+- filename: together-ai-instancetypeservice-api-openapi.yml
+  format: yaml
+  label: Together AI Instance Type Service API
+  slug: together-ai-instancetypeservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-instancetypeservice-api-openapi.yml
+- filename: together-ai-placementprofileservice-api-openapi.yml
+  format: yaml
+  label: Together AI Placement Profile Service API
+  slug: together-ai-placementprofileservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-placementprofileservice-api-openapi.yml
+- filename: together-ai-projects-api-openapi.yml
+  format: yaml
+  label: Together AI Projects API
+  slug: together-ai-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-projects-api-openapi.yml
+- filename: together-ai-remediationservice-api-openapi.yml
+  format: yaml
+  label: Together AI Remediation Service API
+  slug: together-ai-remediationservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-remediationservice-api-openapi.yml
+- filename: together-ai-responses-api-openapi.yml
+  format: yaml
+  label: Together AI Responses API
+  slug: together-ai-responses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-responses-api-openapi.yml
+- filename: together-ai-rolloutservice-api-openapi.yml
+  format: yaml
+  label: Together AI Rollout Service API
+  slug: together-ai-rolloutservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-rolloutservice-api-openapi.yml
+- filename: together-ai-shadowexperimentservice-api-openapi.yml
+  format: yaml
+  label: Together AI Shadow Experiment Service API
+  slug: together-ai-shadowexperimentservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-shadowexperimentservice-api-openapi.yml
+- filename: together-ai-shaping-api-openapi.yml
+  format: yaml
+  label: Together AI Shaping API
+  slug: together-ai-shaping-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-shaping-api-openapi.yml
+- filename: together-ai-supportedmodelsservice-api-openapi.yml
+  format: yaml
+  label: Together AI Supported Models Service API
+  slug: together-ai-supportedmodelsservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-supportedmodelsservice-api-openapi.yml
+- filename: together-ai-volumeservice-api-openapi.yml
+  format: yaml
+  label: Together AI Volume Service API
+  slug: together-ai-volumeservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/together-ai/openapi/together-ai-volumeservice-api-openapi.yml
 auth_types:
 - http
 description: ''

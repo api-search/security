@@ -171,12 +171,6 @@ api_specs:
   slug: anthropic-vaults-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/anthropic/openapi/anthropic-vaults-api-openapi.yml
-- filename: anthropic-anthropic-api-api-openapi.yml
-  format: yaml
-  label: Anthropic Anthropic API
-  slug: anthropic-anthropic-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/anthropic/openapi/anthropic-anthropic-api-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

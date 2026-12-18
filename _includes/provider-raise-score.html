@@ -97,28 +97,72 @@
     <div style="font-size:.9rem">{{ _tsum }} agent-readiness points for about {{ _tdays }} days of work.{% if _top.size == 3 %} <a href="https://skills.apievangelist.com/priorities/?kits={{ _top | join: ',' }}&amp;provider={{ page.slug | default: page.aid | url_encode }}&amp;utm_source=apis.io&amp;utm_medium=top-three">All three skills, $119 &rarr;</a>{% endif %}{% if _kitrows.size > 3 %} The other {{ _kitrows.size | minus: 3 }} can wait.{% endif %}</div>
   </div>
   {%- endif %}
-  {%- if _unmet.size > 0 %}
-  <div style="margin:.4rem 0 .2rem">Agent readiness — checks not met, largest first (exact, from this profile):</div>
-  <ul style="margin:.2rem 0 .5rem 1.1rem;padding:0">
-    {%- for d in _unmet limit: 6 %}
-    <li><a href="https://apis.io/rating/dimensions/{{ d.id | replace: '_', '-' }}/">{{ d.label }}</a> <span style="color:#555">+{{ d.points }} pts</span> — {{ d.signal }} <a href="#raise-your-score" class="rys-ask" data-facet="{{ d.label | escape }}" style="font-size:.85rem;white-space:nowrap">Ask about this &rarr;</a> {%- assign _kit = site.data.fix_kits[d.id] -%}{%- if _kit %} <a href="https://skills.apievangelist.com/kits/{{ _kit }}/?provider={{ page.slug | default: page.aid | url_encode }}&amp;check={{ d.id }}&amp;utm_source=apis.io&amp;utm_medium=raise-your-score" class="rys-kit" style="font-size:.85rem;white-space:nowrap">Fix skill, $49 (check free) &rarr;</a>{%- endif -%}{%- for _mk in site.data.fix_kits_more[d.id] %} <a href="https://skills.apievangelist.com/kits/{{ _mk.slug }}/?provider={{ page.slug | default: page.aid | url_encode }}&amp;check={{ d.id }}&amp;utm_source=apis.io&amp;utm_medium=raise-your-score" class="rys-kit" style="font-size:.85rem;white-space:nowrap">{{ _mk.label }} skill &rarr;</a>{%- endfor %}</li>
-    {%- endfor %}
-  </ul>
-  {%- if _unmet.size > 6 %}<div style="font-size:.85rem;color:#555">{{ _unmet.size | minus: 6 }} more unmet check{% if _unmet.size != 7 %}s{% endif %} in the Agent Readiness table above.</div>{% endif %}
-  {%- endif %}
-  {%- if _ownspec %}
-  <div class="rys-ownspec" style="margin:.4rem 0 .2rem">Kin Score — your OpenAPI reads <strong>{{ _ownspec }}</strong>, so every OpenAPI check you pass is credited at {{ _ownspec_credit }}, not 1.00. <a href="https://skills.apievangelist.com/kits/publish-your-own-spec/?provider={{ page.slug | default: page.aid | url_encode }}&amp;check=openapi_provenance&amp;utm_source=apis.io&amp;utm_medium=raise-your-score" class="rys-kit" style="font-size:.85rem;white-space:nowrap">Publish Your Own Spec skill, $49 &rarr;</a> <span style="color:#555">Up to +{{ _ownspec_pts }} of {{ _ownspec_max }} Contract Quality check points, depending on which OpenAPI checks you already pass.</span></div>
-  {%- endif %}
-  {%- if _fac.size > 0 %}
-  <div style="margin:.4rem 0 .2rem">Kin Score — facets with the most composite points still available (weight &times; headroom):</div>
-  <ul style="margin:.2rem 0 .5rem 1.1rem;padding:0">
-    {%- for row in _fac limit: 3 %}{%- assign p = row | split: "|" -%}{%- assign _k = p[1] -%}
-    <li><a href="https://apis.io/rating/facets/{{ p[1] | replace: '_', '-' }}/">{{ _rub.facets[_k].label | default: _k }}</a> <span style="color:#555">scores {{ p[3] }} — up to +{{ p[2] }} composite points</span> <a href="#raise-your-score" class="rys-ask" data-facet="{{ _rub.facets[_k].label | default: _k | escape }}" style="font-size:.85rem;white-space:nowrap">Ask about this &rarr;</a>{%- assign _fk = site.data.fix_kits_facets[_k] -%}{%- assign _rid = page.score.regulatory.regime_id -%}{%- assign _fk2 = "" | split: "" -%}{%- for _x in _fk -%}{%- if _x.regimes == nil or _x.regimes contains _rid -%}{%- assign _fk2 = _fk2 | push: _x -%}{%- endif -%}{%- endfor -%}{%- assign _fk = _fk2 -%}{%- if _fk.size > 0 %} <span style="font-size:.85rem">Fix skills, $49 each:{%- for _x in _fk %} <a href="https://skills.apievangelist.com/kits/{{ _x.slug }}/?provider={{ page.slug | default: page.aid | url_encode }}&amp;check={{ _k }}&amp;utm_source=apis.io&amp;utm_medium=raise-your-score" class="rys-kit" style="white-space:nowrap">{{ _x.label }}</a>{%- unless forloop.last %} &middot;{%- endunless -%}{%- endfor %}</span>{%- endif %}</li>
-    {%- endfor %}
-  </ul>
-  {%- endif %}
+  {%- comment -%} TABLE (2026-12-15, Kin). One table, two groups -- Kin Score foundation, then agent
+    readiness -- with the same columns for every row: check (links to its rubric page), points,
+    description, Ask about this, and the skill that fixes it. Same rows and limits as the lists it
+    replaced; only the shape changed. {%- endcomment -%}
+  {%- assign _prov = page.slug | default: page.aid | url_encode -%}
+  {%- assign _cell = "padding:.4rem .5rem;border-top:1px solid #d6e6fa;vertical-align:top" -%}
+  <div style="overflow-x:auto;margin:.5rem 0">
+  <table class="rys-table" style="width:100%;border-collapse:collapse;background:#fff;font-size:.9rem;min-width:620px">
+    <thead>
+      <tr style="text-align:left;background:#e8f2ff">
+        <th scope="col" style="padding:.4rem .5rem">Check</th>
+        <th scope="col" style="padding:.4rem .5rem;white-space:nowrap">Points</th>
+        <th scope="col" style="padding:.4rem .5rem">Description</th>
+        <th scope="col" style="padding:.4rem .5rem;white-space:nowrap">Ask about this</th>
+        <th scope="col" style="padding:.4rem .5rem">Skill ($49)</th>
+      </tr>
+    </thead>
+    {%- if _ownspec or _fac.size > 0 %}
+    <tbody class="rys-group rys-kin">
+      <tr><th colspan="5" scope="colgroup" style="padding:.45rem .5rem;background:#f4f9ff;border-top:2px solid #4e9af5;text-align:left">Kin Score foundation <span style="font-weight:normal;color:#555;font-size:.85rem">&mdash; facets with the most composite points still available (weight &times; headroom)</span></th></tr>
+      {%- if _ownspec %}
+      <tr class="rys-ownspec">
+        <td style="{{ _cell }}"><a href="https://apis.io/rating/facets/contract-quality/">Publish your own OpenAPI</a></td>
+        <td style="{{ _cell }};white-space:nowrap">up to +{{ _ownspec_pts }}</td>
+        <td style="{{ _cell }}">Your OpenAPI reads <strong>{{ _ownspec }}</strong>, so every OpenAPI check you pass is credited at {{ _ownspec_credit }}, not 1.00. Up to +{{ _ownspec_pts }} of {{ _ownspec_max }} Contract Quality check points, depending on which OpenAPI checks you already pass.</td>
+        <td style="{{ _cell }}"><a href="#raise-your-score" class="rys-ask" data-facet="Publish your own OpenAPI" style="white-space:nowrap">Ask &rarr;</a></td>
+        <td style="{{ _cell }}"><a href="https://skills.apievangelist.com/kits/publish-your-own-spec/?provider={{ _prov }}&amp;check=openapi_provenance&amp;utm_source=apis.io&amp;utm_medium=raise-your-score" class="rys-kit">Publish Your Own Spec</a></td>
+      </tr>
+      {%- endif %}
+      {%- for row in _fac limit: 3 %}{%- assign p = row | split: "|" -%}{%- assign _k = p[1] -%}
+      {%- assign _flabel = _rub.facets[_k].label | default: _k -%}
+      {%- assign _sents = _rub.facets[_k].description | newline_to_br | strip_newlines | replace: "<br />", " " | split: ". " -%}{%- assign _fdesc = "" -%}{%- for _s in _sents -%}{%- assign _s = _s | strip -%}{%- assign _c0 = _s | slice: 0 -%}{%- assign _pre = _s | slice: 0, 8 -%}{%- if _s.size < 20 or "0123456789" contains _c0 or _pre == "roadmap#" -%}{%- continue -%}{%- endif -%}{%- assign _fdesc = _s -%}{%- break -%}{%- endfor -%}{%- if _fdesc contains "? " -%}{%- assign _fdesc = _fdesc | split: "? " | first | append: "?" -%}{%- endif -%}{%- assign _fdesc = _fdesc | truncatewords: 32 -%}{%- assign _c1 = _fdesc | slice: -1 -%}{%- unless _c1 == "." or _c1 == "?" or _fdesc == "" -%}{%- assign _fdesc = _fdesc | append: "." -%}{%- endunless -%}
+      {%- assign _fk = site.data.fix_kits_facets[_k] -%}{%- assign _rid = page.score.regulatory.regime_id -%}{%- assign _fk2 = "" | split: "" -%}{%- for _x in _fk -%}{%- if _x.regimes == nil or _x.regimes contains _rid -%}{%- assign _fk2 = _fk2 | push: _x -%}{%- endif -%}{%- endfor %}
+      <tr>
+        <td style="{{ _cell }}"><a href="https://apis.io/rating/facets/{{ _k | replace: '_', '-' }}/">{{ _flabel }}</a></td>
+        <td style="{{ _cell }};white-space:nowrap">up to +{{ p[2] }}</td>
+        <td style="{{ _cell }}">{{ _fdesc }} <span style="color:#555">Scores {{ p[3] }} today.</span></td>
+        <td style="{{ _cell }}"><a href="#raise-your-score" class="rys-ask" data-facet="{{ _flabel | escape }}" style="white-space:nowrap">Ask &rarr;</a></td>
+        <td style="{{ _cell }}">{%- if _fk2.size > 0 -%}{%- for _x in _fk2 %}<a href="https://skills.apievangelist.com/kits/{{ _x.slug }}/?provider={{ _prov }}&amp;check={{ _k }}&amp;utm_source=apis.io&amp;utm_medium=raise-your-score" class="rys-kit">{{ _x.label }}</a>{%- unless forloop.last %}<br>{% endunless -%}{%- endfor -%}{%- else -%}<span style="color:#888">&mdash;</span>{%- endif -%}</td>
+      </tr>
+      {%- endfor %}
+    </tbody>
+    {%- endif %}
+    {%- if _unmet.size > 0 %}
+    <tbody class="rys-group rys-agent">
+      <tr><th colspan="5" scope="colgroup" style="padding:.45rem .5rem;background:#f4f9ff;border-top:2px solid #4e9af5;text-align:left">Agent readiness <span style="font-weight:normal;color:#555;font-size:.85rem">&mdash; checks not met, largest first (exact, from this profile)</span></th></tr>
+      {%- for d in _unmet limit: 6 %}
+      {%- assign _sents = d.description | newline_to_br | strip_newlines | replace: "<br />", " " | split: ". " -%}{%- assign _ddesc = "" -%}{%- for _s in _sents -%}{%- assign _s = _s | strip -%}{%- assign _c0 = _s | slice: 0 -%}{%- assign _pre = _s | slice: 0, 8 -%}{%- if _s.size < 20 or "0123456789" contains _c0 or _pre == "roadmap#" -%}{%- continue -%}{%- endif -%}{%- assign _ddesc = _s -%}{%- break -%}{%- endfor -%}{%- if _ddesc contains "? " -%}{%- assign _ddesc = _ddesc | split: "? " | first | append: "?" -%}{%- endif -%}{%- assign _ddesc = _ddesc | truncatewords: 32 -%}{%- assign _c1 = _ddesc | slice: -1 -%}{%- unless _c1 == "." or _c1 == "?" or _ddesc == "" -%}{%- assign _ddesc = _ddesc | append: "." -%}{%- endunless -%}
+      {%- assign _kit = site.data.fix_kits[d.id] -%}{%- assign _more = site.data.fix_kits_more[d.id] %}
+      <tr>
+        <td style="{{ _cell }}"><a href="https://apis.io/rating/dimensions/{{ d.id | replace: '_', '-' }}/" title="Satisfied by: {{ d.signal | strip_newlines | escape }}">{{ d.label }}</a></td>
+        <td style="{{ _cell }};white-space:nowrap">+{{ d.points }}</td>
+        <td style="{{ _cell }}">{%- if _ddesc != "" -%}{{ _ddesc }}{%- else -%}{{ d.signal | truncatewords: 32 }}{%- endif -%}</td>
+        <td style="{{ _cell }}"><a href="#raise-your-score" class="rys-ask" data-facet="{{ d.label | escape }}" style="white-space:nowrap">Ask &rarr;</a></td>
+        <td style="{{ _cell }}">{%- if _kit -%}<a href="https://skills.apievangelist.com/kits/{{ _kit }}/?provider={{ _prov }}&amp;check={{ d.id }}&amp;utm_source=apis.io&amp;utm_medium=raise-your-score" class="rys-kit">{{ _kit | replace: '-', ' ' | capitalize }}</a> <span style="color:#555;font-size:.8rem">(check free)</span>{%- endif -%}{%- for _mk in _more %}{% if _kit or forloop.index > 1 %}<br>{% endif %}<a href="https://skills.apievangelist.com/kits/{{ _mk.slug }}/?provider={{ _prov }}&amp;check={{ d.id }}&amp;utm_source=apis.io&amp;utm_medium=raise-your-score" class="rys-kit">{{ _mk.label }}</a>{%- endfor -%}{%- unless _kit or _more -%}<span style="color:#888">&mdash;</span>{%- endunless -%}</td>
+      </tr>
+      {%- endfor %}
+      {%- if _unmet.size > 6 %}
+      <tr><td colspan="5" style="{{ _cell }};font-size:.85rem;color:#555">{{ _unmet.size | minus: 6 }} more unmet check{% if _unmet.size != 7 %}s{% endif %} in the Agent Readiness table above.</td></tr>
+      {%- endif %}
+    </tbody>
+    {%- endif %}
+  </table>
+  </div>
   <div style="font-size:.85rem">Each check links to what satisfies it. Publish the artifact, or <a href="https://github.com/api-evangelist/{{ page.slug }}/issues/new">tell us where it already lives</a>, and the score moves on the next scoring run.</div>
-  <div style="font-size:.85rem;margin-top:.35rem"><strong>Not sure how this applies to your stack?</strong> Ask about any one item. Kin Lane reads every question, looks at your profile and your situation, and replies with what a fix would take &mdash; scoped to that one area, priced up front, yours whether you ship it or not. <a href="#raise-your-score" class="rys-ask" data-facet="General question">Ask a question &rarr;</a> <a href="https://skills.apievangelist.com/?provider={{ page.slug | default: page.aid | url_encode }}&amp;utm_source=apis.io&amp;utm_medium=raise-your-score" class="rys-kit" style="white-space:nowrap">All 49 agent skills &rarr;</a></div>
+  <div style="font-size:.85rem;margin-top:.35rem"><strong>Not sure how this applies to your stack?</strong> Ask about any one item. Kin Lane reads every question, looks at your profile and your situation, and replies with what a fix would take &mdash; scoped to that one area, priced up front, yours whether you ship it or not. <a href="#raise-your-score" class="rys-ask" data-facet="General question">Ask a question &rarr;</a> <a href="https://skills.apievangelist.com/?provider={{ _prov }}&amp;utm_source=apis.io&amp;utm_medium=raise-your-score" class="rys-kit" style="white-space:nowrap">All 49 agent skills &rarr;</a></div>
 </div>
 
 <dialog id="rys-dialog" style="max-width:520px;width:calc(100% - 32px);border:1px solid #4e9af5;border-radius:8px;padding:1rem 1.1rem">
