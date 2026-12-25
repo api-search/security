@@ -1,0 +1,198 @@
+{%- comment -%}
+  apis.io/account/ (Kin, 2026-12-23): the whole account experience on the main site, replacing the
+  developer portal's account page. Vanilla JS over the same APIs the portal used:
+    GET  /api/v1/auth/providers, /api/v1/auth/login?provider=…&return_to=…   sign in (OAuth)
+    POST /api/v1/auth/email/signup                                            email sign-in link
+    GET  /api/v1/auth/me                                                      login, tier, API key
+    GET|PATCH /api/v1/me                                                      roles + personas
+    GET|POST|DELETE /api/v1/auth/me/identities[/…]                            ways to sign in
+    GET  /api/v1/me/stack                                                     stack counts by role
+  The Turnstile site key is public (same as the Add form); the secret is on the auth Lambda.
+{%- endcomment -%}
+<div id="acct-root"><p class="acct-muted">Loading…</p></div>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+<script>
+(function(){
+  var SITEKEY='0x4AAAAAAE8OtzayKemZlt6o', root=document.getElementById('acct-root');
+  var RET=location.origin+'/account/';
+  var LABEL={github:'GitHub',google:'Google',linkedin:'LinkedIn',microsoft:'Microsoft',email:'Email'};
+  var ROLE_HELP={provider:'I produce APIs',consumer:'I use APIs',operator:'I run agents'};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function j(url,opt){opt=opt||{};opt.credentials='include';if(opt.body&&typeof opt.body!=='string'){opt.headers={'content-type':'application/json'};opt.body=JSON.stringify(opt.body)}
+    return fetch(url,opt).then(function(r){return r.json().catch(function(){return {}}).then(function(b){return {status:r.status,ok:r.ok,body:b}})}).catch(function(){return {status:0,ok:false,body:{}}})}
+  function clearBannerCache(){try{sessionStorage.removeItem('apisio-me')}catch(e){}}
+  var q=new URLSearchParams(location.search);
+  if(q.get('error')){root.insertAdjacentHTML('beforebegin','<p class="acct-err">Sign-in did not finish: '+esc(q.get('error'))+'</p>')}
+  // A paid one-off lands here from Stripe (?one_off=paid&request=<uuid>), often with no account.
+  if(q.get('one_off')==='paid'&&/^[0-9a-f-]{36}$/.test(q.get('request')||'')){
+    root.insertAdjacentHTML('beforebegin','<div class="acct-card" style="border-color:#2e7d32"><strong>Payment received: your request is queued.</strong> Request <code>'+esc(q.get('request'))+'</code>. A person works it and emails the address you paid with when it is done. Your receipt comes from Stripe. Questions: <a href="mailto:info@apis.io">info@apis.io</a>, quoting the request id.</div>')}
+  // Sent here by a refusal (?access=1&from=<price key>): say which door they were turned away from.
+  if(q.get('access')&&q.get('from')){var fk=q.get('from');
+    j('/api/v1/prices').then(function(r){var p=((r.body&&r.body.prices)||[]).filter(function(x){return x.key===fk})[0]||{key:fk};
+      root.insertAdjacentHTML('beforebegin','<div class="acct-card" style="background:#f6f8fa"><strong>You were turned away from <code>'+esc(p.key)+'</code>.</strong>'+(typeof p.usd==='number'?' That call costs <strong>$'+p.usd+'</strong> on Access, pay per use.':'')+' Add a card under Access below and it works on the next request. If an agent sent you here, it cannot do this step itself: the key on this page is the one it calls with.</div>')})}
+
+  j('/api/v1/auth/me').then(function(r){ clearBannerCache(); if(r.ok&&r.body&&r.body.login) signedIn(r.body); else signedOut(); });
+
+  function signedOut(){
+    root.innerHTML='<div class="acct-card"><h2>Sign up or sign in</h2>'
+      +'<p>Get a free API key. Signing in shares your email address with us.</p><div id="acct-providers" class="acct-muted">Loading sign-in options…</div>'
+      +'<form id="acct-email" style="margin-top:1rem"><p><strong>Or use your email.</strong> No password: we email you a one-time sign-in link.</p>'
+      +'<input type="email" required id="acct-email-addr" placeholder="you@example.com" class="form-control" style="max-width:22rem;display:inline-block"> '
+      +'<button class="btn btn-primary btn-sm" id="acct-email-btn" disabled>Email me a link</button>'
+      +'<div id="acct-ts" style="margin-top:.5rem"></div>'
+      +'<label style="display:block;margin-top:.4rem"><input type="checkbox" id="acct-optin" checked> Subscribe me to the APIs.io and API Evangelist newsletters</label>'
+      +'<p id="acct-email-msg"></p></form></div>';
+    j('/api/v1/auth/providers').then(function(r){
+      var ps=(r.body&&r.body.providers)||[];
+      document.getElementById('acct-providers').innerHTML=ps.length?ps.map(function(p){
+        return '<a class="btn btn-outline-dark btn-sm acct-btn" href="/api/v1/auth/login?provider='+encodeURIComponent(p.id)+'&return_to='+encodeURIComponent(RET)+'">Continue with '+esc(p.label||LABEL[p.id]||p.id)+'</a>'}).join('')
+        :'<span class="acct-err">Could not load sign-in options.</span>';
+    });
+    var token='';
+    (function render(){ if(!window.turnstile) return setTimeout(render,200);
+      window.turnstile.render('#acct-ts',{sitekey:SITEKEY,theme:'light',callback:function(t){token=t;document.getElementById('acct-email-btn').disabled=false},'expired-callback':function(){token='';document.getElementById('acct-email-btn').disabled=true}}); })();
+    document.getElementById('acct-email').addEventListener('submit',function(e){
+      e.preventDefault(); var addr=document.getElementById('acct-email-addr').value, msg=document.getElementById('acct-email-msg');
+      msg.textContent='Sending…'; msg.className='acct-muted';
+      j('/api/v1/auth/email/signup',{method:'POST',body:{email:addr,marketing_optin:document.getElementById('acct-optin').checked,turnstile_token:token}}).then(function(r){
+        if(r.status===202){msg.className='acct-ok';msg.textContent='Check your email: we sent a sign-in link to '+addr+'. It works once, for 15 minutes. Open it in this browser.'}
+        else{msg.className='acct-err';msg.textContent=(r.body.detail||r.body.error||'Could not send the link.');if(window.turnstile)window.turnstile.reset('#acct-ts')}
+      });
+    });
+  }
+
+  function signedIn(me){
+    var plan=(me.plan&&me.plan.name)||me.tier||'Learn';
+    var key=me.apiKey, base=me.baseUrl||'https://apis.io/api/v1';
+    root.innerHTML=
+      '<div class="acct-card"><h2>Your API key</h2><p>Signed in as <strong>'+esc(me.login)+'</strong> · plan: <strong>'+esc(plan)+'</strong>'
+      +(me.usage?' · '+Number(me.usage.used||0).toLocaleString()+' requests ('+esc(me.usage.period)+')':'')+'</p>'
+      +(key?'<p>Send it as the <code>X-API-Key</code> header:</p><div class="acct-key" id="acct-key">'+esc(key)+'</div>'
+        +'<p style="margin-top:.5rem"><button class="btn btn-sm btn-outline-dark" id="acct-copy">Copy key</button></p>'
+        +'<pre class="acct-key">curl -H "X-API-Key: '+esc(key)+'" "'+esc(base)+'/search?q=payments&amp;limit=3"</pre>'
+        :'<p class="acct-err">This account has no API key. <a href="/api/v1/auth/logout">Log out</a> and sign back in to get one.</p>')
+      +'<p class="acct-muted"><a href="https://apis.io/developer/">API docs</a> · <a href="https://apis.io/developer/plans">Plans</a></p></div>'
+      +accessCard(me)
+      +'<div class="acct-card" id="acct-keys"><h2>All keys on this account</h2><p class="acct-muted">Loading…</p></div>'
+      +'<div class="acct-card" id="acct-who"><h2>Who you are</h2><p class="acct-muted">Loading…</p></div>'
+      +'<div class="acct-card" id="acct-stack"><h2>Your stack</h2><p class="acct-muted">Loading…</p></div>'
+      +'<div class="acct-card" id="acct-ids"><h2>Ways to sign in</h2><p class="acct-muted">Loading…</p></div>';
+    var c=document.getElementById('acct-copy'); if(c) c.onclick=function(){navigator.clipboard.writeText(key);c.textContent='Copied'};
+    root.insertAdjacentHTML('beforeend','<div class="acct-card"><h2>Billing and account</h2><p><button class="btn btn-sm btn-outline-dark" id="acct-portal">Manage billing</button> <a href="/api/v1/auth/logout">Log out</a></p>'
+      +'<p class="acct-muted" style="border-top:1px solid #eee;padding-top:.75rem"><button class="btn btn-sm btn-outline-danger" id="acct-delete">Delete account…</button> Permanently removes this account, its API keys, saved searches and lists, and OAuth grants. Active subscriptions must be cancelled first.</p></div>');
+    document.getElementById('acct-portal').onclick=function(){j('/api/v1/billing/portal',{method:'POST'}).then(function(r){if(r.body.url)location.href=r.body.url;else alert(r.body.error||'No billing account yet.')})};
+    document.getElementById('acct-delete').onclick=function(){
+      var typed=prompt('This permanently deletes your account: every API key stops authenticating, saved searches and lists are removed, and OAuth grants are revoked. It cannot be undone.\n\nType your login ('+me.login+') to confirm:');
+      if(typed==null)return;
+      j('/api/v1/auth/me',{method:'DELETE',body:{confirm:typed}}).then(function(r){
+        if(r.status===409&&r.body.portal){if(confirm((r.body.detail||'Cancel your subscription first.')+'\n\nOpen the billing portal now?'))location.href=r.body.portal;return}
+        if(!r.ok){alert(r.body.detail||r.body.error||'Could not delete the account');return}
+        clearBannerCache();alert(r.body.incomplete?'Account deleted, but some items could not be removed. Contact info@apis.io quoting: '+JSON.stringify(r.body.incomplete):'Account deleted. Your API keys no longer authenticate.');location.href='/'});
+    };
+    accessWire(me); keys(); who(); stack(); ids();
+    if(q.get('access')||q.get('upgraded')){var a=document.getElementById('access');if(a)a.scrollIntoView({behavior:'smooth',block:'start'})}
+  }
+
+  // ---- Access: card on file, balance, auto top-up mandate. The terms are FETCHED, never typed here:
+  // the server serves the wording and its version, and the client echoes the version it showed.
+  function accessCard(me){
+    var a=me.access; if(!a||!a.enabled) return '';
+    var bal=a.balance_usd==null?'—':'$'+Number(a.balance_usd).toFixed(3), c=a.caps||{};
+    return '<div class="acct-card" id="access" style="border:2px solid #2563eb;background:rgba(37,99,235,.04)"><h2>Access: pay per use</h2>'
+      +'<p>Balance: <strong>'+bal+'</strong> <span class="acct-muted">· '+(a.card_on_file?'card on file':'no card yet')+(a.autoTopUp&&a.current?' · auto top-up $'+a.top_up_usd+' at $'+a.floor_usd:'')+'</span></p>'
+      +(a.autoTopUp&&!a.current?'<p style="color:#a60">Our auto top-up terms have changed. Please review and agree again below; auto top-up is paused until you do.</p>':'')
+      +(a.reload_failures>0?'<p style="color:#a60">'+(a.reload_failures>=3?'Auto top-up is stopped after three declined charges. Add a new payment method below.':'Last top-up was declined ('+a.reload_failures+' of 3).')+'</p>':'')
+      +'<p class="acct-muted">Credit expires 12 months after purchase and is refundable on request.</p>'
+      +'<details id="acct-terms" style="margin:.5rem 0"><summary>Auto top-up terms</summary><p class="acct-muted">Loading…</p></details>'
+      +'<label style="display:block;margin:.5rem 0"><input type="checkbox" id="acct-agree"> I authorise the automatic top-up described above.</label>'
+      +'<button class="btn btn-primary" id="acct-card" disabled>'+(a.card_on_file?'Replace card / update terms':'Add a card')+'</button>'
+      +(a.card_on_file?' <button class="btn btn-outline-dark" id="acct-topup">Top up $'+a.top_up_usd+' now</button>'
+        +'<p style="margin-top:.75rem">Top up <select id="acct-amt">'+[10,25,50,100,250].map(function(v){return '<option'+(v==a.top_up_usd?' selected':'')+'>'+v+'</option>'}).join('')+'</select> dollars when the balance falls below <select id="acct-floor">'+[1,5,10,25].map(function(v){return '<option'+(v==a.floor_usd?' selected':'')+'>'+v+'</option>'}).join('')+'</select> '
+        +(a.autoTopUp?'<button class="btn btn-sm btn-outline-dark" id="acct-autooff">Turn off auto top-up</button> ':'')
+        +'<button class="btn btn-sm btn-outline-dark" id="acct-rmcard">Remove card</button></p>':'')
+      +'<p class="acct-muted">Spent today $'+Number(c.spent_today_usd||0).toFixed(2)+' of $'+c.day_usd+' · this month $'+Number(c.spent_month_usd||0).toFixed(2)+' of $'+c.month_usd+'.</p>'
+      +'<p class="acct-muted">Every price is published at <a href="/api/v1/prices">/api/v1/prices</a> and quoted in an <code>x-price-usd</code> header on the call that charged it.</p></div>';
+  }
+  function accessWire(me){
+    if(!document.getElementById('access')) return;
+    var terms=null, btn=document.getElementById('acct-card');
+    j('/api/v1/billing/access/terms').then(function(r){if(!r.ok)return;terms=r.body;btn.disabled=false;
+      document.getElementById('acct-terms').innerHTML='<summary>Auto top-up terms (version '+esc(terms.version)+')</summary><ul>'+(terms.terms||[]).map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul>'});
+    btn.onclick=function(){if(!terms)return;btn.disabled=true;btn.textContent='Opening Stripe…';
+      j('/api/v1/billing/access/setup',{method:'POST',body:{auto_topup:document.getElementById('acct-agree').checked,mandate_version:terms.version}}).then(function(r){if(r.body.url)location.href=r.body.url;else{btn.disabled=false;alert(r.body.detail||r.body.error||'Could not start card setup')}})};
+    function settings(patch,ask){if(ask&&!confirm(ask))return;j('/api/v1/billing/access/settings',{method:'POST',body:patch}).then(function(r){if(r.body.ok)location.reload();else alert(r.body.detail||r.body.error||'Could not save')})}
+    var t=document.getElementById('acct-topup'); if(t) t.onclick=function(){t.disabled=true;j('/api/v1/billing/access/topup',{method:'POST',body:{}}).then(function(r){
+      if(r.body.ok){alert('Topped up $'+(r.body.credited_usd!=null?r.body.credited_usd:r.body.amount_usd)+'.');location.reload()}else{t.disabled=false;alert(r.body.reason==='card_declined'?'Your card was declined. Add a new payment method.':(r.body.reason||r.body.error||'Top-up failed'))}})};
+    var am=document.getElementById('acct-amt'); if(am) am.onchange=function(){settings({amount_usd:Number(am.value)})};
+    var fl=document.getElementById('acct-floor'); if(fl) fl.onchange=function(){settings({floor_usd:Number(fl.value)})};
+    var off=document.getElementById('acct-autooff'); if(off) off.onclick=function(){settings({auto_topup:false},'Turn off automatic top-up? Your remaining balance stays spendable.')};
+    var rm=document.getElementById('acct-rmcard'); if(rm) rm.onclick=function(){settings({remove_card:true},'Remove your card? This also turns off automatic top-up. Your remaining balance stays spendable.')};
+  }
+
+  // ---- Keys: only the key in use is shown in full; revoke by HANDLE, never by the key itself.
+  function keys(){
+    var el=document.getElementById('acct-keys');
+    j('/api/v1/auth/keys').then(function(r){
+      var ks=(r.ok&&r.body&&r.body.keys)||[];
+      el.innerHTML='<h2>All keys on this account</h2>'+(!ks.length?'<p class="acct-muted">No keys yet.</p>':'<table class="table table-sm"><thead><tr><th>Key</th><th>Plan</th><th>Created</th><th>Status</th><th></th></tr></thead><tbody>'
+        +ks.map(function(k){return '<tr><td><code>'+esc(k.display)+'</code>'+(k.current?' <strong>in use</strong>':'')+'</td><td>'+esc(k.tier||'—')+'</td><td>'+esc(k.created?String(k.created).slice(0,10):'—')+'</td><td>'+(k.active?'active':'revoked '+esc(k.revoked?String(k.revoked).slice(0,10):''))+'</td><td>'
+          +(k.active?'<button class="btn btn-link btn-sm p-0" data-h="'+esc(k.handle)+'" data-cur="'+(k.current?1:0)+'" data-d="'+esc(k.display)+'">Revoke</button>':'')+'</td></tr>'}).join('')+'</tbody></table>')
+        +'<p class="acct-muted">Others are masked so a list read over someone\'s shoulder hands out no working credentials. Revoking takes effect immediately and cannot be undone. Revoking the key in use is safe: signing in again issues a new one.</p>';
+      el.querySelectorAll('[data-h]').forEach(function(b){b.onclick=function(){
+        var cur=b.dataset.cur==='1';
+        if(!confirm('Revoke '+(cur?'the key you are using right now':'the key shown as '+b.dataset.d)+'?\n\n'+(cur?'Your account will have no key until you sign in again, which issues a new one automatically.':'Anything still using it starts getting 401 immediately.')))return;
+        j('/api/v1/auth/keys',{method:'DELETE',body:{handle:b.dataset.h}}).then(function(r){if(!r.ok)alert(r.body.detail||r.body.error||'Could not revoke that key');clearBannerCache();location.reload()})}});
+    });
+  }
+
+  function who(){
+    var el=document.getElementById('acct-who');
+    j('/api/v1/me').then(function(r){
+      if(!r.ok){el.innerHTML='<h2>Who you are</h2><p class="acct-err">Could not load your profile ('+r.status+').</p>';return}
+      var p=r.body, a=p.allowed||{roles:[],personas:[]};
+      function box(kind,v,on,help){return '<label><input type="checkbox" data-k="'+kind+'" value="'+esc(v)+'"'+(on?' checked':'')+'> '+esc(v)+(help?' <span class="acct-muted">('+esc(help)+')</span>':'')+'</label>'}
+      el.innerHTML='<h2>Who you are</h2><p>This shapes what APIs.io shows you and filters Jobs to Be Done.</p>'
+        +'<p><strong>Roles</strong></p><div class="acct-grid">'+a.roles.map(function(v){return box('roles',v,(p.roles||[]).indexOf(v)>=0,ROLE_HELP[v])}).join('')+'</div>'
+        +'<p style="margin-top:.8rem"><strong>Personas</strong></p><div class="acct-grid">'+a.personas.map(function(v){return box('personas',v,(p.personas||[]).indexOf(v)>=0)}).join('')+'</div>'
+        +'<p style="margin-top:.8rem"><button class="btn btn-sm btn-primary" id="acct-who-save">Save</button> <span id="acct-who-msg"></span></p>';
+      document.getElementById('acct-who-save').onclick=function(){
+        var body={roles:[],personas:[]};
+        el.querySelectorAll('input[type=checkbox]').forEach(function(i){if(i.checked)body[i.dataset.k].push(i.value)});
+        var m=document.getElementById('acct-who-msg'); m.className='acct-muted'; m.textContent='Saving…';
+        j('/api/v1/me',{method:'PATCH',body:body}).then(function(r){m.className=r.ok?'acct-ok':'acct-err';m.textContent=r.ok?'Saved.':(r.body.detail||r.body.error||'Could not save.')});
+      };
+    });
+  }
+
+  function stack(){
+    var el=document.getElementById('acct-stack');
+    j('/api/v1/me/stack').then(function(r){
+      var items=(r.ok&&r.body&&r.body.items)||[], n={produces:0,consumes:0,operates:0};
+      items.forEach(function(i){var role=i.role||'consumes'; if(n[role]!=null)n[role]++});
+      el.innerHTML='<h2>Your stack</h2>'+(r.ok?'<p>You produce <strong>'+n.produces+'</strong>, consume <strong>'+n.consumes+'</strong> and operate <strong>'+n.operates+'</strong> agents.</p>':'<p class="acct-err">Could not load your stack ('+r.status+').</p>')
+        +'<p><a class="btn btn-sm btn-outline-dark" href="https://apis.io/stack/">Open your stack</a></p>';
+    });
+  }
+
+  function ids(){
+    var el=document.getElementById('acct-ids');
+    j('/api/v1/auth/me/identities').then(function(r){
+      if(!r.ok){el.innerHTML='<h2>Ways to sign in</h2><p class="acct-err">Could not load ('+r.status+').</p>';return}
+      var list=r.body.identities||[], have={}; list.forEach(function(i){have[i.provider]=1});
+      el.innerHTML='<h2>Ways to sign in</h2><p>Any of these signs you in to this same account.</p><ul>'
+        +list.map(function(i){return '<li><strong>'+esc(LABEL[i.provider]||i.provider)+'</strong> '+esc(i.login||i.email||'')+(i.primary?' <span class="acct-muted">(original)</span>':'')
+          +(list.length>1&&!i.primary?' <button class="btn btn-link btn-sm p-0" data-rm="'+esc(i.id)+'">Remove</button>':'')+'</li>'}).join('')+'</ul>'
+        +'<p>'+(r.body.linkable||[]).filter(function(p){return p!=='email'&&!have[p]}).map(function(p){return '<button class="btn btn-sm btn-outline-dark acct-btn" data-link="'+esc(p)+'">Link '+esc(LABEL[p]||p)+'</button>'}).join('')+'</p>'
+        +'<form id="acct-add-email"><input type="email" required placeholder="add an email address" class="form-control" style="max-width:18rem;display:inline-block"> <button class="btn btn-sm btn-outline-dark">Add email</button></form><p id="acct-ids-msg"></p>';
+      var msg=document.getElementById('acct-ids-msg');
+      el.querySelectorAll('[data-rm]').forEach(function(b){b.onclick=function(){
+        if(!confirm('Remove this way to sign in?'))return;
+        j('/api/v1/auth/me/identities/'+encodeURIComponent(b.dataset.rm),{method:'DELETE'}).then(function(r){if(r.ok)ids();else{msg.className='acct-err';msg.textContent=r.body.detail||r.body.error||'Could not remove it.'}})}});
+      el.querySelectorAll('[data-link]').forEach(function(b){b.onclick=function(){
+        j('/api/v1/auth/me/identities/'+encodeURIComponent(b.dataset.link),{method:'POST'}).then(function(r){if(r.body.authorize_url)location.href=r.body.authorize_url;else{msg.className='acct-err';msg.textContent=r.body.detail||r.body.error||'Could not start linking.'}})}});
+      document.getElementById('acct-add-email').addEventListener('submit',function(e){e.preventDefault();var addr=e.target.querySelector('input').value;
+        j('/api/v1/auth/me/identities/email',{method:'POST',body:{email:addr}}).then(function(r){msg.className=r.ok?'acct-ok':'acct-err';msg.textContent=r.ok?'Check '+addr+': open the link we sent, in this browser, to add it.':(r.body.detail||r.body.error||'Could not send the link.')})});
+    });
+  }
+})();
+</script>

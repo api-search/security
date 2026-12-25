@@ -1,0 +1,47 @@
+{%- comment -%} Device-flow approval (RFC 8628), ported from the Zudoku Activate component. {%- endcomment -%}
+<div id="act-root"><p>Loading…</p></div>
+<script>
+(function(){
+  var root=document.getElementById('act-root'), me=null, code='', pending=null, busy=false;
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  var q=new URLSearchParams(location.search).get('user_code'); if(q) code=q;
+  fetch('/api/v1/auth/me',{credentials:'include'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null}).then(function(m){me=m;render('')});
+  function render(err){
+    if(!me){root.innerHTML='<div class="act-box"><p><strong>Sign in first.</strong> Approving a device grants it access to your account at your plan, so we have to know who you are before you can approve anything.</p><p class="act-small">Your code is safe to leave in this page while you sign in — come back to this tab afterwards.</p><p><a href="/account/">Sign in on the account page →</a></p></div>';return}
+    var h='<div class="act-box"><p>Signed in as <strong>'+esc(me.login||me.email||'you')+'</strong> ('+esc(me.tier||'free')+').</p>'
+      +'<label style="display:block;font-weight:600;margin-bottom:.35rem">Code from the tool</label>'
+      +'<div style="display:flex;gap:.5rem;flex-wrap:wrap"><input id="act-code" class="act-code" placeholder="WDJB-MJHT" spellcheck="false" value="'+esc(code)+'"><button id="act-check" class="btn btn-primary"'+(busy||!code.trim()?' disabled':'')+'>'+(busy?'Checking…':'Check code')+'</button></div>'
+      +'<p class="act-small" style="margin-top:.4rem">Upper or lower case, with or without the dash — it does not matter.</p>'
+      +(err?'<p style="color:#cf222e">'+esc(err)+'</p>':'');
+    if(pending){h+='<div class="act-box"><p style="margin-top:0"><strong>'+esc(pending.client_name)+'</strong> is asking for access to your account.</p><ul>'
+      +'<li>Scope it would get: <code>'+esc(pending.scope_granted||'(none)')+'</code></li>'
+      +(pending.scope_requested!==pending.scope_granted?'<li style="opacity:.8">It asked for <code>'+esc(pending.scope_requested)+'</code>; your plan ('+esc(pending.tier)+') grants the narrower set above.</li>':'')
+      +'<li>Audience: <code>'+esc(pending.resource)+'</code></li></ul>'
+      +'<p class="act-small">Only approve this if you just started it yourself. If a code arrived any other way — an email, a message, someone reading it to you — decline.</p>'
+      +'<button id="act-yes" class="btn btn-primary"'+(busy?' disabled':'')+'>Approve</button> <button id="act-no" class="btn btn-outline-secondary"'+(busy?' disabled':'')+'>Decline</button></div>'}
+    root.innerHTML=h+'</div>';
+    var inp=document.getElementById('act-code'), btn=document.getElementById('act-check');
+    inp.oninput=function(){code=inp.value;btn.disabled=!code.trim();if(pending){pending=null;render('');var i=document.getElementById('act-code');i.focus();i.setSelectionRange(code.length,code.length)}};
+    btn.onclick=check;
+    if(pending){document.getElementById('act-yes').onclick=function(){decide(true)};document.getElementById('act-no').onclick=function(){decide(false)}}
+  }
+  function check(){
+    var c=code.trim(); if(!c) return; busy=true; pending=null; render('');
+    fetch('/api/v1/auth/device/pending?user_code='+encodeURIComponent(c),{credentials:'include'}).then(function(r){return r.json().catch(function(){return {}}).then(function(j){
+      busy=false;
+      if(!r.ok) return render(j.error==='expired_token'?'That code has expired or was never issued. Ask the tool to start again — codes last 15 minutes.':(j.error_description||'Could not look that code up.'));
+      pending=j; render('');
+    })}).catch(function(){busy=false;render('Could not reach APIs.io.')});
+  }
+  function decide(ok){
+    busy=true; render('');
+    fetch('/api/v1/auth/device/approve',{method:'POST',credentials:'include',headers:{'content-type':'application/x-www-form-urlencoded'},body:new URLSearchParams({user_code:code.trim(),approve:ok?'yes':'no'}).toString()})
+      .then(function(r){return r.json().catch(function(){return {}}).then(function(j){
+        busy=false;
+        if(!r.ok) return render(j.error_description||'That did not work.');
+        if(j.status==='approved') root.innerHTML='<div class="act-box"><p><strong>Approved.</strong> You can close this tab — the tool receives its token within a few seconds.</p><p class="act-small">It was granted <code>'+esc((pending&&pending.scope_granted)||'apis:read')+'</code> at your plan ('+esc((pending&&pending.tier)||'free')+'). To revoke it later, revoke the client from your <a href="/account/">account page</a>.</p></div>';
+        else root.innerHTML='<div class="act-box"><p><strong>Denied.</strong> Nothing was granted and the code is now dead. If you did not start this, you do not need to do anything else.</p></div>';
+      })}).catch(function(){busy=false;render('Could not reach APIs.io.')});
+  }
+})();
+</script>

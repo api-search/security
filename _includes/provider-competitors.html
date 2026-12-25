@@ -1,0 +1,47 @@
+{%- comment -%}
+  provider-competitors.html -- "Competition" on a provider page: the top peers, what each does, and
+  its Kin Score next to this provider's own.
+
+  Data: page.competitors, folded into front matter by scripts/build.py from _cache/competitors.json,
+  which apis-io-aws/scripts/build-competitors.mjs GENERATES from the live find_similar_providers
+  ranking (same code, so the page and the API agree). Same-estate sisters are excluded; a peer must
+  share at least one identity tag or area. Renders nothing when the provider has no competitors.
+{%- endcomment -%}
+{%- if page.competitors and page.competitors.size > 0 -%}
+<style>
+  .cmp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: .75rem; margin: .75rem 0 1rem; }
+  .cmp-card { border: 1px solid #e3e7ee; border-radius: 10px; padding: .8rem .9rem; background: #fff; display: flex; flex-direction: column; gap: .4rem; }
+  .cmp-head { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; }
+  .cmp-head a { font-weight: 700; color: #1a1a2e; text-decoration: none; }
+  .cmp-head a:hover { text-decoration: underline; }
+  .cmp-score { font-family: monospace; font-weight: 700; font-size: 1.05rem; white-space: nowrap; }
+  .cmp-delta { font-size: .72rem; font-weight: 600; margin-left: .25rem; }
+  .cmp-delta.up { color: #0f5132; } .cmp-delta.down { color: #842029; }
+  .cmp-desc { font-size: .85rem; color: #374151; margin: 0; }
+  .cmp-shared { font-size: .72rem; color: #64748b; }
+  .cmp-pill { display: inline-block; padding: .1em .55em; border-radius: 999px; font-size: .66rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; background: #f1f3f5; color: #6c757d; }
+  .cmp-pill.band-exemplar { background: #d1f7e0; color: #0f5132; }
+  .cmp-pill.band-strong { background: #cfe2ff; color: #0a3d91; }
+  .cmp-pill.band-developing { background: #fff3cd; color: #664d03; }
+  .cmp-pill.band-thin { background: #ffe0c2; color: #7a3e07; }
+  .cmp-pill.band-emerging { background: #f8d7da; color: #842029; }
+  .cmp-pill.band-minimal { background: #e9ecef; color: #495057; }
+</style>
+{%- assign _cmp_me = page.score.composite -%}
+<h2 class="section-anchor" id="competition"><a href="#competition">Competition</a> <span class="section-count">{{ page.competitors | size }}</span></h2>
+<p class="section-blurb">The providers closest to {{ page.name }} in the catalog, by shared tags, industries and areas, with what each does and its Kin Score{% if _cmp_me %} against {{ page.name }}'s {{ _cmp_me }}{% endif %}. The same ranking as the <code>find_similar_providers</code> tool; companies under the same owner are left out.</p>
+<div class="cmp-grid">
+  {%- for c in page.competitors %}
+  <div class="cmp-card">
+    <div class="cmp-head">
+      <a href="https://apis.io/providers/{{ c.slug }}/">{{ c.name }}</a>
+      <span class="cmp-score">{% if c.composite %}{{ c.composite }}{% if _cmp_me %}{% assign _d = c.composite | minus: _cmp_me | round: 1 %}<span class="cmp-delta {% if _d > 0 %}up{% elsif _d < 0 %}down{% endif %}">{% if _d > 0 %}+{% endif %}{{ _d }}</span>{% endif %}{% else %}<span class="text-muted small">unrated</span>{% endif %}</span>
+    </div>
+    {%- if c.band %}<div><span class="cmp-pill band-{{ c.band | downcase }}">{{ c.band }}</span></div>{% endif %}
+    {%- if c.description and c.description != "" %}<p class="cmp-desc">{{ c.description | escape }}</p>{% endif %}
+    {%- if c.shared and c.shared.size > 0 %}<div class="cmp-shared">Shared: {{ c.shared | join: ", " | escape }}</div>{% endif %}
+  </div>
+  {%- endfor %}
+</div>
+<p class="small"><a href="https://apis.io/compare/">Compare providers facet by facet &rarr;</a></p>
+{%- endif -%}

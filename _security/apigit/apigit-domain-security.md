@@ -18,34 +18,40 @@ api_specs:
   slug: apigit-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apigit/openapi/apigit-apis-api-openapi.yml
-- filename: apigit-tests-api-openapi.yml
-  format: yaml
-  label: APIGit Tests API
-  slug: apigit-tests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apigit/openapi/apigit-tests-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-07'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: apigit.com
+  mta_sts: false
+  mx: 6
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Jan  7 05:46:21 2027 GMT
+- cert_expires: Jun 24 16:36:28 2027 GMT
   host: apigit.com
   hsts: true
-  hsts_max_age: 63072000
+  hsts_max_age: 47304000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: May  1 23:59:59 2027 GMT
   host: app.apigit.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -60,7 +66,7 @@ slug: apigit-domain-security
 source_filename: apigit-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: apigit.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  7 05:46:21 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: app.apigit.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May  1 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: apigit.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: apigit.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 24 16:36:28 2027 GMT\n  hsts: true\n  hsts_max_age: 47304000\n- host: app.apigit.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May  1 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: apigit.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 6\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/apigit/security/apigit-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

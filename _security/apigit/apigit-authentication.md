@@ -21,12 +21,6 @@ api_specs:
   slug: apigit-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apigit/openapi/apigit-apis-api-openapi.yml
-- filename: apigit-tests-api-openapi.yml
-  format: yaml
-  label: APIGit Tests API
-  slug: apigit-tests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apigit/openapi/apigit-tests-api-openapi.yml
 auth_types:
 - apiKey
 description: ''
