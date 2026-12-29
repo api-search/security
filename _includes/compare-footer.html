@@ -1,5 +1,5 @@
 {%- comment -%}
-  compare-footer.html — the close of every /compare/ page: run-it-yourself (the Understanding
+  compare-footer.html — the close of every /compare/ page: run-it-yourself (the Access
   upsell), share links, the other comparisons, then the shared API / MCP / onboarding toolbar.
   Params: tool, args_json (the MCP arguments), curl (the REST path, no host).
 {%- endcomment -%}
@@ -10,13 +10,13 @@
 {%- if include.tool -%}
 <div class="cmp-call" id="run-it">
   <h2>Run this comparison yourself</h2>
-  <p>Everything above came from one call to <code>{{ include.tool }}</code>. Swap in any two {% if include.tool == 'compare_cohorts' %}tags, industries, regions, areas or VC portfolios{% else %}of the catalog's providers (three or more works too){% endif %} and you get the same answer for your own shortlist. It is an <strong>Understanding</strong> tool, included in the Understanding and Influence plans, or pay per call.</p>
+  <p>Everything above came from one call to <code>{{ include.tool }}</code>. Swap in any two {% if include.tool == 'compare_cohorts' %}tags, industries, regions, areas or VC portfolios{% else %}of the catalog's providers (three or more works too){% endif %} and you get the same answer for your own shortlist. It is an <strong>Access</strong> tool: a card on file, pay per call.</p>
   <span class="cmp-sub">From any MCP client connected to <code>https://apis.io/mcp</code>:</span>
   <pre><code>{"name": "{{ include.tool }}", "arguments": {{ include.args_json }}}</code></pre>
   <span class="cmp-sub">Over the REST API:</span>
   <pre><code>curl "https://apis.io/api/v1{{ include.curl }}" \
   -H "X-API-Key: $APIS_IO_KEY"</code></pre>
-  <a class="cmp-cta" href="/developer/plans/">See the Understanding plan</a>
+  <a class="cmp-cta" href="/developer/plans/">See the Access plan</a>
   <a href="/developer/mcp-server/">Connect the MCP server &rarr;</a>
 </div>
 {%- endif -%}

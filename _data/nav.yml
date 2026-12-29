@@ -131,6 +131,7 @@ header:
           # Provider command-line interfaces (2026-12-07), beside MCP Servers and Agent Skills.
           - { key: clis, label: CLIs, url: 'https://apis.io/clis/' }
           - { key: llms-txt, label: llms.txt, url: 'https://apis.io/llms-txt/' }
+          - { key: agents-md, label: AGENTS.md, url: 'https://apis.io/agents-md/' }
           - { key: ai-catalog, label: AI Catalog, url: 'https://apis.io/ai-catalog/' }
           - { key: agentic-commerce, label: Agentic Commerce, url: 'https://apis.io/agentic-commerce/' }
           - { key: api-catalog, label: API Catalog, url: 'https://apis.io/api-catalog/' }
@@ -151,6 +152,13 @@ header:
           - { key: device-authorization-grant, label: Device Authorization Grant, url: 'https://apis.io/device-authorization-grant/' }
           - { key: ciba, label: CIBA, url: 'https://apis.io/ciba/' }
           - { key: token-exchange, label: Token Exchange, url: 'https://apis.io/token-exchange/' }
+          - { key: dpop, label: DPoP, url: 'https://apis.io/dpop/' }
+          - { key: pushed-authorization-requests, label: Pushed Authorization Requests, url: 'https://apis.io/pushed-authorization-requests/' }
+          - { key: rich-authorization-requests, label: Rich Authorization Requests, url: 'https://apis.io/rich-authorization-requests/' }
+          - { key: mtls-bound-tokens, label: Certificate-Bound Tokens, url: 'https://apis.io/mtls-bound-tokens/' }
+          - { key: dnsid, label: DNSid, url: 'https://apis.io/dnsid/' }
+          - { key: shared-signals, label: Shared Signals, url: 'https://apis.io/shared-signals/' }
+          - { key: openid-federation, label: OpenID Federation, url: 'https://apis.io/openid-federation/' }
           - { key: web-bot-auth, label: Web Bot Auth, url: 'https://apis.io/web-bot-auth/' }
 
   # How safe / how expensive — the read-the-risk menu.
@@ -161,6 +169,7 @@ header:
       - header: Security
         items:
           - { key: security, label: Security Posture, url: 'https://apis.io/security/' }
+          - { key: security-txt, label: security.txt, url: 'https://apis.io/security-txt/' }
           - { key: scopes, label: OAuth Scopes, url: 'https://apis.io/scopes/' }
           - { key: agentic-access, label: Agentic Access, url: 'https://apis.io/agentic-access/' }
       - header: Commercial
@@ -186,9 +195,6 @@ header:
     label: Kin Score
     url: https://apis.io/rating/
 
-  - key: stack
-    label: Stack
-    url: https://apis.io/stack/
 
   # Everything that used to live only in the footer's Platform and APIs.io columns (Kin,
   # 2026-11-03: footer is copyright + legal only, so every destination has a header home,
@@ -199,12 +205,6 @@ header:
     label: Platform
     columns: 2
     groups:
-      - header: Developers
-        items:
-          - { key: developer, label: Developer Docs, url: 'https://apis.io/developer/' }
-          - { key: apis-io-use-cases, label: API + MCP Use Cases, url: 'https://apis.io/apis-io-use-cases/' }
-          - { key: playground, label: Agent Playground, url: 'https://apis.io/playground/' }
-          - { key: changelog, label: Changelog, url: 'https://apis.io/changelog/' }
       # /trust/, /onboarding/, /agent-signup/ and /blueprint/ are one system — keep them adjacent.
       - header: Trust Layer
         items:
@@ -226,6 +226,40 @@ header:
           - { key: support, label: Support, url: 'https://apis.io/support/' }
           - { key: github, label: GitHub, url: 'https://github.com/api-search' }
 
+  # Account (Kin, 2026-12-23): everything that lived only in the developer portal's sidebar —
+  # signup, the API key, plans, the API docs, the stack — one click off every page. Stack moved in
+  # here from a flat item: it is the user's own space, not a catalog section. Signed-in state is
+  # read client-side by _includes/nav.html (/api/v1/auth/me), which also renders the key banner.
+  - key: account
+    label: Account
+    columns: 3
+    groups:
+      - header: Your account
+        items:
+          - { key: account-signup, label: Overview and sign-in, url: 'https://apis.io/account/' }
+          - { key: account-key, label: API keys, url: 'https://apis.io/account/keys/' }
+          - { key: account-billing, label: Credits and billing, url: 'https://apis.io/account/billing/' }
+          - { key: account-usage, label: Usage, url: 'https://apis.io/account/usage/' }
+          - { key: stack, label: Your stack, url: 'https://apis.io/stack/' }
+          - { key: account-plans, label: Plans and pricing, url: 'https://apis.io/developer/plans' }
+          - { key: account-activate, label: Activate a device, url: 'https://apis.io/developer/activate' }
+      - header: Use the API
+        items:
+          - { key: developer, label: Getting started, url: 'https://apis.io/developer/' }
+          - { key: account-auth, label: Authentication, url: 'https://apis.io/developer/authentication' }
+          - { key: account-api, label: API reference, url: 'https://apis.io/developer/api' }
+          - { key: account-mcp, label: MCP server, url: 'https://apis.io/developer/mcp-server' }
+          - { key: account-limits, label: Rate limits, url: 'https://apis.io/developer/rate-limits' }
+          - { key: playground, label: Agent Playground, url: 'https://apis.io/playground/' }
+          - { key: apis-io-use-cases, label: API + MCP Use Cases, url: 'https://apis.io/apis-io-use-cases/' }
+      - header: Agents and operations
+        items:
+          - { key: account-register, label: Register an agent, url: 'https://apis.io/developer/register' }
+          - { key: account-onboarding, label: Onboarding API, url: 'https://apis.io/developer/onboarding' }
+          - { key: account-deprecation, label: Deprecation API, url: 'https://apis.io/developer/deprecation' }
+          - { key: account-security, label: Security API, url: 'https://apis.io/developer/security' }
+          - { key: changelog, label: Changelog, url: 'https://apis.io/changelog/' }
+
   - key: blog
     label: Blog
     url: https://apis.io/blog/
@@ -238,6 +272,13 @@ search:
 cta:
   label: Add your API
   url: https://apis.io/add/
+
+# Second masthead button (2026-12-23). nav.html swaps it to `signed_in_label` when /api/v1/auth/me
+# answers 200, so a signed-in visitor sees the way to their key instead of a signup prompt.
+signup:
+  label: Sign up
+  signed_in_label: Your account
+  url: https://apis.io/account/
 
 # ---------------------------------------------------------------------------
 # FOOTER

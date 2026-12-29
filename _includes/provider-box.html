@@ -18,6 +18,8 @@
     provider_slug page.slug — first path segment of each card link    [required]
     blurb        one-line description of the box                     [optional]
     path         link base: card title -> /{{path}}/{{slug}}/{{item.slug}}/
+                 an item's own `url` wins over it (roadmap#1319: skills that are not in a
+                 collection link to their file, not to a page no site builds)
                  omit for plain-text items (features, use cases)      [optional]
     badge        badge label shown on each card (uppercase)          [optional]
     color        accent colour — card left border + badge background [optional]
@@ -39,7 +41,7 @@
   {%- for item in include.items %}
   <div class="item-card"{% if include.color %} style="border-left: 3px solid {{ include.color }};"{% endif %}>
     {%- if item.name %}
-    <h4>{% if include.path %}<a href="https://apis.io/{{ include.path }}/{{ include.provider_slug }}/{{ item.slug }}/">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</h4>
+    <h4>{% if item.url %}<a href="{{ item.url }}">{{ item.name }}</a>{% elsif include.path %}<a href="https://apis.io/{{ include.path }}/{{ include.provider_slug }}/{{ item.slug }}/">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</h4>
     {%- if item.summary_line %}<p>{{ item.summary_line | strip_html | strip_newlines | truncate: 180 | escape }}</p>{% elsif item.description %}<p>{{ item.description | strip_html | strip_newlines | truncate: 180 | escape }}</p>{% endif %}
     {%- if item.class_count %}<p class="card-meta">{{ item.class_count }} classes &middot; {{ item.property_count | default: 0 }} properties</p>
     {%- elsif item.property_count %}<p class="card-meta">{{ item.property_count }} properties</p>

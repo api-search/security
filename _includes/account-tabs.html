@@ -1,0 +1,41 @@
+{%- comment -%}
+  Tab bar for the account section: /account/*, /developer/* and /stack/. Links live in
+  _data/account_nav.yml. The signed-in name and Log out button are filled by apisio-account.js.
+{%- endcomment -%}
+{%- assign _here = page.url | remove: '.html' | remove: 'index' -%}
+{%- assign _dev = false -%}{%- if _here contains '/developer/' -%}{%- assign _dev = true -%}{%- endif -%}
+<style>
+/* the tab bar carries the name and Log out here, so the site-wide green bar would repeat it */
+#apisio-signed-in{display:none!important}
+.acct-bar{display:flex;align-items:flex-end;gap:1rem;border-bottom:1px solid #e5e7eb;margin:.25rem 0 0}
+.acct-tabs{display:flex;gap:.15rem;overflow-x:auto;flex:1;min-width:0;scrollbar-width:thin}
+.acct-tabs a{white-space:nowrap;padding:.55rem .75rem;color:#4b5563;text-decoration:none;font-size:.93rem;border-bottom:3px solid transparent}
+.acct-tabs a:hover{color:#0b6e4f}
+.acct-tabs a[aria-current]{color:#0b6e4f;font-weight:600;border-bottom-color:#0b6e4f}
+.acct-me{display:flex;align-items:center;gap:.6rem;padding-bottom:.4rem;font-size:.85rem;color:#6b7280;white-space:nowrap}
+.acct-me[hidden]{display:none}
+.acct-docs{display:flex;flex-wrap:wrap;gap:.35rem;margin:.75rem 0 0}
+.acct-docs a{padding:.2rem .65rem;border:1px solid #e5e7eb;border-radius:999px;font-size:.83rem;color:#4b5563;text-decoration:none}
+.acct-docs a[aria-current]{background:#0b6e4f;border-color:#0b6e4f;color:#fff}
+.acct-wrap{max-width:62rem;margin:0 auto 1.25rem}
+@media (max-width:767px){.acct-bar{flex-direction:column-reverse;align-items:stretch;gap:.25rem}.acct-me{justify-content:flex-end;padding:0}}
+</style>
+<div class="acct-wrap"{% if include.wide %} style="max-width:none"{% endif %}>
+  <div class="acct-bar">
+    <nav class="acct-tabs" aria-label="Account">
+      {%- for t in site.data.account_nav.account -%}
+        {%- assign _on = false -%}{%- if _here == t.url -%}{%- assign _on = true -%}{%- elsif _dev and t.url == '/developer/' -%}{%- assign _on = true -%}{%- endif -%}
+        <a href="{{ t.url }}"{% if _on %} aria-current="page"{% endif %}>{{ t.label }}</a>
+      {%- endfor -%}
+    </nav>
+    <div class="acct-me" id="acct-me" hidden><span id="acct-me-name"></span><button type="button" class="btn btn-sm btn-outline-dark" id="acct-logout">Log out</button></div>
+  </div>
+  {%- if _dev -%}
+  <nav class="acct-docs" aria-label="Developer docs">
+    {%- for t in site.data.account_nav.docs -%}
+      <a href="{{ t.url }}"{% if _here == t.url %} aria-current="page"{% endif %}>{{ t.label }}</a>
+    {%- endfor -%}
+  </nav>
+  {%- endif -%}
+</div>
+<script src="/assets/js/apisio-account.js?v={{ site.data.account_nav | jsonify | size }}-1" defer></script>

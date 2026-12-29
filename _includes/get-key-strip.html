@@ -62,7 +62,7 @@
       btn.onclick = function () { try { navigator.clipboard.writeText(cmd); btn.textContent = 'Copied'; } catch (e) {} };
       var more = document.createElement('span'); more.style.color = '#374151';
       more.appendChild(document.createTextNode('Your key and usage live on '));
-      var a = document.createElement('a'); a.href = '/developer/account/'; a.textContent = 'your account'; more.appendChild(a);
+      var a = document.createElement('a'); a.href = '/account/'; a.textContent = 'your account'; more.appendChild(a);
       more.appendChild(document.createTextNode('; the same calls work from AI agents through the '));
       var m = document.createElement('a'); m.href = '/developer/'; m.textContent = 'APIs.io MCP server'; more.appendChild(m);
       more.appendChild(document.createTextNode('.'));

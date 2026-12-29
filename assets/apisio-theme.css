@@ -544,3 +544,6 @@ body .cap-head ~ h2, body .cap-subs ~ h2 { letter-spacing: -.025em; margin-top: 
   body .ph-v2 .score-header .score-axis { flex-wrap: wrap; white-space: normal; }
   body #api-operations .op-row > div:first-child > a[href^="#op-"] { display: none; }
 }
+
+/* signed-in bar must sit under the nav dropdowns (z-index 1000) */
+.apisio-signed-in{z-index:1 !important}
