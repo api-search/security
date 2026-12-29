@@ -6,8 +6,8 @@
   ONE action, named as the verb the reader would take, backed by ONE REST operation and the ONE
   MCP tool that wraps it — so the reader can make that single call, or email us about it.
 
-  Plans come from apis-io-docs/apis/apis-io-v1-openapi.yml: free / pro (= Understanding) /
-  business (= Influence), the same mapping as COST_PLAN in apis-io-aws/lambdas/mcp/index.mjs.
+  Plans come from apis-io-docs/apis/apis-io-v1-openapi.yml: free / starter (Learn) / paid (= Access; legacy
+  pro and business count as Access), the same mapping as COST_PLAN in apis-io-aws/lambdas/mcp/index.mjs.
   Do not add an action whose operation is not in that spec.
 
     {% include tier-actions.html kind="provider" %}   provider page (uses page.slug, page.name)
@@ -72,7 +72,7 @@
       <code class="ta-mcp">get_agent_readiness {"slug": "{{ _slug }}"}</code></div>
   </div>
   <div class="ta-plan">
-    <h4>Understanding &mdash; <a href="https://apis.io/developer/plans/" data-cta="tier-provider-understanding">see the plan</a></h4>
+    <h4>Access &mdash; <a href="https://apis.io/developer/plans/" data-cta="tier-provider-understanding">see the plan</a></h4>
     <div class="ta-act"><b>Break {{ _name }}'s Kin Score down facet by facet</b>
       <code>curl -H "X-API-Key: $APIS_IO_KEY" "{{ _base }}/providers/{{ _slug }}/rating/facets"</code>
       <code class="ta-mcp">get_provider_facets {"slug": "{{ _slug }}"}</code>
@@ -83,7 +83,7 @@
       <a class="ta-mail" href="mailto:info@apis.io?subject={{ _subj | append: ' — score history' | url_encode | replace: '+', '%20' }}" data-cta="tier-provider-understanding-history-email">Email about this &rarr;</a></div>
   </div>
   <div class="ta-plan">
-    <h4>Influence &mdash; <a href="https://apis.io/developer/plans/" data-cta="tier-provider-influence">see the plan</a></h4>
+    <h4>Access, your listing &mdash; <a href="https://apis.io/developer/plans/" data-cta="tier-provider-influence">see the plan</a></h4>
     <div class="ta-act"><b>Claim {{ _name }}'s listing as its owner</b>
       <code>curl -X POST -H "X-API-Key: $APIS_IO_KEY" "{{ _base }}/providers/{{ _slug }}/claim"</code>
       <code class="ta-mcp">claim_listing {"slug": "{{ _slug }}"}</code>
@@ -98,13 +98,13 @@
   {%- assign _csv = _top | join: ',' -%}
   {%- capture _json %}["{{ _top | join: '", "' }}"]{% endcapture %}
   <div class="ta-plan">
-    <h4>Free key &mdash; <a href="https://apis.io/developer/account/" data-cta="tier-tag-free">sign in</a></h4>
+    <h4>Free key &mdash; <a href="https://apis.io/account/" data-cta="tier-tag-free">sign in</a></h4>
     <div class="ta-act"><b>List every provider and API tagged {{ _name }}</b>
       <code>curl -H "X-API-Key: $APIS_IO_KEY" "{{ _base }}/tags/{{ _slug }}"</code>
       <code class="ta-mcp">get_tag {"slug": "{{ _slug }}"}</code></div>
   </div>
   <div class="ta-plan">
-    <h4>Understanding &mdash; <a href="https://apis.io/developer/plans/" data-cta="tier-tag-understanding">see the plan</a></h4>
+    <h4>Access &mdash; <a href="https://apis.io/developer/plans/" data-cta="tier-tag-understanding">see the plan</a></h4>
     <div class="ta-act"><b>Rank the {% include number.html n=_count %} providers tagged {{ _name }} on Kin Score and agent readiness</b>
       <code>curl -H "X-API-Key: $APIS_IO_KEY" "{{ _base }}/cohorts/tag/{{ _slug }}/rankings"</code>
       <code class="ta-mcp">cohort_rankings {"kind": "tag", "slug": "{{ _slug }}"}</code>
@@ -117,7 +117,7 @@
     {%- endif %}
   </div>
   <div class="ta-plan">
-    <h4>Influence &mdash; <a href="https://apis.io/developer/plans/" data-cta="tier-tag-influence">see the plan</a></h4>
+    <h4>Access, your listing &mdash; <a href="https://apis.io/developer/plans/" data-cta="tier-tag-influence">see the plan</a></h4>
     <div class="ta-act"><b>Get an alert when {{ _names | first }}'s score or band changes</b>
       <code>curl -X POST -H "X-API-Key: $APIS_IO_KEY" "{{ _base }}/me/watch/{{ _first }}"</code>
       <code class="ta-mcp">watch_listing {"slug": "{{ _first }}"}</code>

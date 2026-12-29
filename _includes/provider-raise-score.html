@@ -161,7 +161,7 @@
     {%- endif %}
   </table>
   </div>
-  <div style="font-size:.85rem">Each check links to what satisfies it. Publish the artifact, or <a href="https://github.com/api-evangelist/{{ page.slug }}/issues/new">tell us where it already lives</a>, and the score moves on the next scoring run.</div>
+  <div style="font-size:.85rem">Each check links to what satisfies it. Publish the artifact, or <a href="{% if prov_issue_new %}{{ prov_issue_new }}{% else %}https://github.com/api-evangelist/{{ page.slug }}/issues/new{% endif %}">tell us where it already lives</a>, and the score moves on the next scoring run.</div>
   <div style="font-size:.85rem;margin-top:.35rem"><strong>Not sure how this applies to your stack?</strong> Ask about any one item. Kin Lane reads every question, looks at your profile and your situation, and replies with what a fix would take &mdash; scoped to that one area, priced up front, yours whether you ship it or not. <a href="#raise-your-score" class="rys-ask" data-facet="General question">Ask a question &rarr;</a> <a href="https://skills.apievangelist.com/?provider={{ _prov }}&amp;utm_source=apis.io&amp;utm_medium=raise-your-score" class="rys-kit" style="white-space:nowrap">All 49 agent skills &rarr;</a></div>
 </div>
 

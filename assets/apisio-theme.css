@@ -285,8 +285,8 @@ html, body { overflow-x: clip; }
 
 /* Landing sections */
 #home-landing { max-width: 1120px; margin: 0 auto; }
-.ai-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--ai-border); border: 1px solid var(--ai-border); border-radius: 16px; overflow: hidden; margin: -2rem 0 4rem; position: relative; box-shadow: 0 10px 30px rgba(24,24,27,.06); }
-.ai-stats div { background: #fff; padding: 1.5rem 1.25rem; text-align: center; }
+.ai-stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: var(--ai-border); border: 1px solid var(--ai-border); border-radius: 16px; overflow: hidden; margin: -2rem 0 4rem; position: relative; box-shadow: 0 10px 30px rgba(24,24,27,.06); }
+.ai-stats div { background: #fff; padding: 1.5rem .5rem; text-align: center; }
 .ai-stats b { display: block; font-size: clamp(1.5rem, 3vw, 2.1rem); color: var(--ai-ink); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
 .ai-stats span { color: var(--ai-subtle); font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 600; }
 .ai-section { margin: 0 0 4rem; }
@@ -314,10 +314,10 @@ html, body { overflow-x: clip; }
 .ai-agents h2 { color: #fff; font-size: 1.75rem; margin: 0 0 .4rem; }
 .ai-agents p { margin: 0; max-width: 560px; }
 .ai-agents-actions { display: flex; gap: .75rem; flex-shrink: 0; }
-@media (max-width: 991.98px) { .ai-top, .ai-tiles { grid-template-columns: repeat(2, 1fr); } .ai-agents { flex-direction: column; align-items: flex-start; } }
+@media (max-width: 991.98px) { .ai-stats { grid-template-columns: repeat(6, 1fr); } .ai-stats div { grid-column: span 2; } .ai-stats div:nth-child(n+4) { grid-column: span 3; } .ai-top, .ai-tiles { grid-template-columns: repeat(2, 1fr); } .ai-agents { flex-direction: column; align-items: flex-start; } }
 @media (max-width: 575.98px) {
   .ai-hero.ai-hero-dark { padding: 3rem 1rem 2.5rem; }
-  .ai-stats { grid-template-columns: repeat(2, 1fr); margin-top: -1.25rem; }
+  .ai-stats { margin-top: -1.25rem; } .ai-stats div, .ai-stats div:nth-child(n+4) { grid-column: span 3; } .ai-stats div:last-child { grid-column: 1 / -1; }
   .ai-top, .ai-tiles { grid-template-columns: 1fr; }
   .ai-agents { padding: 1.75rem; } .ai-agents-actions { flex-wrap: wrap; }
 }
@@ -544,3 +544,6 @@ body .cap-head ~ h2, body .cap-subs ~ h2 { letter-spacing: -.025em; margin-top: 
   body .ph-v2 .score-header .score-axis { flex-wrap: wrap; white-space: normal; }
   body #api-operations .op-row > div:first-child > a[href^="#op-"] { display: none; }
 }
+
+/* signed-in bar must sit under the nav dropdowns (z-index 1000) */
+.apisio-signed-in{z-index:1 !important}

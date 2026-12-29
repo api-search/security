@@ -11,7 +11,7 @@
   <ul style="margin:.2rem 0 .3rem 1.1rem;padding:0;font-size:.92rem">
   {%- if _c.agent_payments %}
     {%- if _c.agent_payments.verdict == 'agent_payable' %}
-    <li><strong>Agent-payable:</strong> a documented operation answers with a {{ _c.agent_payments.protocols | join: ' / ' | escape }} payment challenge, so an agent can pay per request with no account.</li>
+    <li><strong>Agent-payable:</strong> a documented operation answers with a {{ _c.agent_payments.protocols | join: ' / ' | escape }} payment challenge, so an agent can pay per request with no account.{% if _c.agent_payments.settles %} The challenge accepts {{ _c.agent_payments.settles | escape }}.{% endif %}</li>
     {%- elsif _c.agent_payments.verdict == 'self_serve_key' %}
     <li><strong>Self-serve:</strong> a published price on a plan that does not require contacting sales.</li>
     {%- else %}

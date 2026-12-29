@@ -55,6 +55,19 @@
   {%- endfor -%}
   <tr><td><strong>Kin Score</strong></td><td class="num{% if R.best_overall == A.slug %} lead-cell{% endif %}">{{ A.composite }}</td><td class="num{% if R.best_overall == B.slug %} lead-cell{% endif %}">{{ B.composite }}</td><td>{% if R.best_overall == A.slug %}{{ A.name }}{% else %}{{ B.name }}{% endif %}</td></tr>
   <tr><td><strong>Agent readiness</strong></td><td class="num">{{ A.agent_readiness.score }} <span class="cmp-sub">{{ A.agent_readiness.band }}</span></td><td class="num">{{ B.agent_readiness.score }} <span class="cmp-sub">{{ B.agent_readiness.band }}</span></td><td>{% if A.agent_readiness.score > B.agent_readiness.score %}{{ A.name }}{% elsif B.agent_readiness.score > A.agent_readiness.score %}{{ B.name }}{% else %}Tie{% endif %}</td></tr>
+  {%- comment -%} The six agent readiness groups (roadmap#1378), read off the two provider pages and dated. {%- endcomment -%}
+  {%- assign ga = P.agent_groups[A.slug].groups -%}{%- assign gb = P.agent_groups[B.slug].groups -%}
+  {%- if ga and gb -%}
+  {%- assign da = P.agent_groups[A.slug].scored_at -%}{%- assign db = P.agent_groups[B.slug].scored_at %}
+  <tr><td colspan="4" class="cmp-sub">Agent readiness by group, 0 to 100, scored {{ da }}{% if da != db %} ({{ A.name }}) and {{ db }} ({{ B.name }}){% endif %}</td></tr>
+  {%- for g in site.data.scoring.agent_readiness.groups -%}
+  {%- assign va = ga[g.id] -%}{%- assign vb = gb[g.id] -%}
+  <tr><td title="{{ g.question | escape }}" style="padding-left:1.5rem">{{ g.label }}</td>
+    <td class="num{% if va and vb and va > vb %} lead-cell{% endif %}">{% if va %}<span class="cmp-meter"><i style="width:{{ va | times: 0.8 }}px"></i>{{ va }}</span>{% else %}n/a{% endif %}</td>
+    <td class="num{% if va and vb and vb > va %} lead-cell{% endif %}">{% if vb %}<span class="cmp-meter"><i style="width:{{ vb | times: 0.8 }}px"></i>{{ vb }}</span>{% else %}n/a{% endif %}</td>
+    <td>{% if va == nil or vb == nil %}&mdash;{% elsif va > vb %}{{ A.name }}{% elsif vb > va %}{{ B.name }}{% else %}Tie{% endif %}</td></tr>
+  {%- endfor -%}
+  {%- endif -%}
   </tbody>
 </table></div>
 
