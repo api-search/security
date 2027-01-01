@@ -22,9 +22,16 @@
 {%- assign _qs = "" | split: "" -%}
 {%- assign _as = "" | split: "" -%}
 
+{%- comment -%} An entry marked x-published: false is not an API (build.py _api_provenance). Counting it said
+  "Yes. APIs.io lists 4 APIs from vertciti" about a company that hosts none. {%- endcomment -%}
+{%- assign _apis = page.apis | where_exp: "a", "a.provenance != 'unpublished'" -%}
 {%- if page.apis.size > 0 -%}
   {%- capture _q -%}Does {{ _n }} have an API?{%- endcapture -%}
-  {%- capture _a -%}Yes. APIs.io lists {{ page.apis.size }} API{% if page.apis.size != 1 %}s{% endif %} from {{ _n }}{% assign _f = page.apis | slice: 0, 3 %}, including {% for x in _f %}{{ x.name }}{% unless forloop.last %}{% if forloop.rindex == 2 %} and {% else %}, {% endif %}{% endunless %}{% endfor %}{% if page.apis.size > 3 %}, and {{ page.apis.size | minus: 3 }} more{% endif %}.{%- endcapture -%}
+  {%- if _apis.size > 0 -%}
+  {%- capture _a -%}Yes. APIs.io lists {{ _apis.size }} API{% if _apis.size != 1 %}s{% endif %} from {{ _n }}{% assign _f = _apis | slice: 0, 3 %}, including {% for x in _f %}{{ x.name }}{% unless forloop.last %}{% if forloop.rindex == 2 %} and {% else %}, {% endif %}{% endunless %}{% endfor %}{% if _apis.size > 3 %}, and {{ _apis.size | minus: 3 }} more{% endif %}.{%- endcapture -%}
+  {%- else -%}
+  {%- capture _a -%}APIs.io has no published API on record for {{ _n }}. This page lists {{ page.apis.size }} other item{% if page.apis.size != 1 %}s{% endif %}{% assign _f = page.apis | slice: 0, 3 %}, including {% for x in _f %}{{ x.name }}{% unless forloop.last %}{% if forloop.rindex == 2 %} and {% else %}, {% endif %}{% endunless %}{% endfor %}.{%- endcapture -%}
+  {%- endif -%}
   {%- assign _qs = _qs | push: _q -%}{%- assign _as = _as | push: _a -%}
 {%- endif -%}
 
@@ -39,7 +46,7 @@
 {%- assign _ac = page.agent_readiness.dimensions.auth_clarity -%}
 {%- if _auth or _ac == "bearer" -%}
   {%- capture _q -%}How do I authenticate with the {{ _api_name }}?{%- endcapture -%}
-  {%- capture _a -%}{% assign _sl = _auth.summary_line | default: "" %}{% assign _key_only = false %}{% if _sl contains "apiKey" %}{% unless _sl contains "http" or _sl contains "oauth2" or _sl contains "openIdConnect" %}{% assign _key_only = true %}{% endunless %}{% endif %}{% if _key_only %}{{ _n }} uses API-key authentication{% elsif _ac == "bearer" %}{{ _n }} uses bearer-token authentication{% else %}{{ _n }} documents its authentication{% endif %}{% if _auth.summary_line %} ({{ _auth.summary_line }}){% endif %}. {% if _auth %}The details are profiled on APIs.io as {{ _auth.name }}.{% endif %}{%- endcapture -%}
+  {%- capture _a -%}{% assign _sl = _auth.summary_line | default: "" %}{% assign _key_only = false %}{% if _sl contains "apiKey" %}{% unless _sl contains "http" or _sl contains "oauth2" or _sl contains "openIdConnect" %}{% assign _key_only = true %}{% endunless %}{% endif %}{% if _key_only %}{{ _n }} uses API-key authentication{% elsif _ac == "bearer" and _sl contains "http" %}{{ _n }} uses bearer-token authentication{% else %}{{ _n }} documents its authentication{% endif %}{% if _auth.summary_line %} ({{ _auth.summary_line }}){% endif %}. {% if _auth %}The details are profiled on APIs.io as {{ _auth.name }}.{% endif %}{%- endcapture -%}
   {%- assign _qs = _qs | push: _q -%}{%- assign _as = _as | push: _a -%}
 {%- endif -%}
 

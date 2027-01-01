@@ -1,0 +1,58 @@
+{%- comment -%}
+  One job-to-be-done page: the home-page hero, wired to one top-level GET operation of the
+  apis.io API. The form, autocomplete, price, sign-in path and results are drawn by
+  /assets/js/apisio-jobs.js from the job record embedded below (from _data/jobs.json).
+{%- endcomment -%}
+{%- assign job = site.data.jobs.jobs | where: "slug", include.job | first -%}
+<link rel="stylesheet" href="/assets/css/apisio-jobs.css?v=2">
+<style>
+.navbar form[role="search"], .navbar .navbar-search { display: none !important; }
+.ai-hero-dark #jtbd-form .input-group > .form-control, .ai-hero-dark #jtbd-form .input-group > .form-select { border: 0; height: 64px; font-size: 1.1rem; padding-left: 1.25rem; border-radius: 14px 0 0 14px; }
+.jtbd-cost { display: flex; justify-content: center; align-items: center; gap: .5rem; flex-wrap: wrap; font-size: .85rem; margin: .25rem 0 .75rem; }
+.jtbd-pill { display: inline-block; border-radius: 999px; padding: .15rem .65rem; font-weight: 600; font-size: .78rem; }
+.jtbd-free { background: #d1f2dc; color: #0f5132; }
+.jtbd-paid { background: #fff0c2; color: #664d03; }
+.jtbd-adv { max-width: 820px; margin: 0 auto .5rem; text-align: left; }
+.jtbd-adv summary { text-align: center; font-size: .85rem; color: var(--ai-muted, #6c757d); cursor: pointer; }
+.jtbd-adv .row { margin-top: .75rem; }
+.jtbd-adv .form-text { font-size: .72rem; }
+.jtbd-results { max-width: 1000px; margin: 0 auto 3rem; }
+.jtbd-meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; font-size: .85rem; color: #6c757d; margin: 1rem 0; }
+.jtbd-meta code { word-break: break-all; }
+.jtbd-card { border: 1px solid #e5e5e5; border-radius: .5rem; padding: .85rem 1rem; margin-bottom: .6rem; background: #fff; }
+.jtbd-card h3 { font-size: 1.05rem; margin: 0 0 .2rem; }
+.jtbd-card .jtbd-sub { font-size: .8rem; color: #6c757d; }
+.jtbd-card p { font-size: .88rem; margin: .35rem 0 0; color: #333; }
+.jtbd-chips span { display: inline-block; font-size: .72rem; background: #f1f3f5; border-radius: .25rem; padding: .05rem .4rem; margin: .3rem .25rem 0 0; }
+.jtbd-gate { border: 1px solid #ffe08a; background: #fffbea; border-radius: .5rem; padding: 1.25rem; margin: 1rem 0; text-align: center; }
+.jtbd-table { font-size: .82rem; }
+.jtbd-table td, .jtbd-table th { max-width: 22rem; overflow: hidden; text-overflow: ellipsis; }
+</style>
+
+<div class="ai-hero ai-hero-dark">
+  <p class="ai-eyebrow">Jobs to be Done · {{ job.group_title }}</p>
+  <h1>{{ job.title }}.</h1>
+  <p id="search-stats">{{ job.summary | default: job.description | remove: ' (Pro)' | remove: ' (pro)' | remove: ' (owner)' | truncate: 220 }}</p>
+
+  <form id="jtbd-form" style="max-width: 820px; margin: 0 auto; position: relative;" autocomplete="off">
+    {% include jobs-picker.html current=job.slug %}
+    <div class="input-group mb-3">
+      <input type="text" class="form-control form-control-lg" id="jtbd-primary" aria-label="{{ job.primary }}">
+      <button class="btn btn-dark btn-lg" type="submit" id="jtbd-run">Run</button>
+    </div>
+    <div class="jtbd-cost" id="jtbd-cost"><span class="jtbd-pill {% if job.tier == 'free' %}jtbd-free{% else %}jtbd-paid{% endif %}">{% if job.tier == 'free' %}Free{% else %}Paid{% endif %}</span></div>
+    <details class="jtbd-adv" id="jtbd-adv">
+      <summary>Advanced parameters</summary>
+      <div class="row g-2" id="jtbd-params"></div>
+    </details>
+  </form>
+</div>
+
+<div class="container jtbd-results" id="jtbd-results" aria-live="polite"></div>
+
+<script>window.APISIO_JOB = {{ job | jsonify }};</script>
+<div class="container"><div data-apisio-feedback data-style="bar" data-job="{{ job.title | escape }}"></div></div>
+<script src="/assets/js/apisio-compare.js?v=8" defer></script>
+<script src="/assets/js/apisio-views.js?v=4" defer></script>
+<script src="/assets/js/apisio-jobs.js?v=6" defer></script>
+<script src="/assets/js/apisio-feedback.js?v=2" defer></script>

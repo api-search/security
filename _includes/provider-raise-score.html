@@ -171,7 +171,7 @@
       <strong>Ask about: <span id="rys-facet-label"></span></strong>
       <button type="button" id="rys-close" aria-label="Close" style="border:0;background:none;font-size:1.3rem;line-height:1">&times;</button>
     </div>
-    <div style="font-size:.85rem;color:#555;margin:.25rem 0 .6rem">{{ page.title | default: page.slug }} &middot; a person reads this and replies by email.</div>
+    <div style="font-size:.85rem;color:#555;margin:.25rem 0 .6rem">{{ page.name | default: page.title | default: page.slug }} &middot; a person reads this and replies by email.</div>
     <label class="form-label small fw-semibold" for="rys-email">Your email *</label>
     <input class="form-control form-control-sm mb-2" type="email" id="rys-email" autocomplete="email" required>
     <label class="form-label small fw-semibold" for="rys-role">Your role *</label>
@@ -224,7 +224,7 @@
     if (!role) return say('Pick the role closest to yours — it shapes the answer.');
     if (!q) return say('Ask your question.');
     var tok = (window.turnstile && tsId !== null) ? (turnstile.getResponse(tsId) || '') : '';
-    var body = { topic: 'score-question', name: {{ page.title | default: page.slug | jsonify }}, provider: {{ page.slug | jsonify }},
+    var body = { topic: 'score-question', name: {{ page.name | default: page.title | default: page.slug | jsonify }}, provider: {{ page.slug | jsonify }},
       url: location.href, facet: facet, role: role, contact: email, notes: q, website: $('rys-website').value };
     if (tok) body.turnstile_token = tok; else body.unverified = true;
     $('rys-send').disabled = true; say('Sending…', true);

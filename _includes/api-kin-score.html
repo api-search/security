@@ -10,6 +10,12 @@
   score.rb: c composite, b band, a agent score, ab agent band, f facets (array), d dims (trits),
   s scored_at, v rubric. No entry (unscored provider) renders nothing -- never a zero.
   The glyph is drawn by assets/js/kin-glyph.js, which reads the compact array/trit forms.
+
+  Phase 2 (Kin Score 0.45.0): THIS API's own contract checks. score.rb runs every per-document contract check
+  on every API page's document and, on --write, writes the pass/fail to site.data.api_checks (apis/_data/
+  api_checks.json): checks = [[id, label], ...]; apis["<provider dir>/<page>"] = [graded, [failed indexes]].
+  Kin, 2026-12-29: show it with a count ("17 of 23") plus the misses. It is evidence, never a per-API score:
+  no number here feeds the rating. No row (no OpenAPI, or not yet scored) renders nothing.
 {%- endcomment -%}
 {%- assign _ks = site.data.provider_scores[page.provider_slug] -%}
 {%- comment -%} roadmap#1254: a marketplace listing is not rated, and its host's score is not its score. {%- endcomment -%}
@@ -18,6 +24,12 @@
 {%- assign _ptypes = "" | split: "" -%}
 {%- for _p in page.properties -%}{%- if _p.type -%}{%- assign _ptypes = _ptypes | push: _p.type -%}{%- endif -%}{%- endfor -%}
 {%- assign _ptypes = _ptypes | uniq -%}
+{%- assign _ac = site.data.api_checks -%}
+{%- assign _arow = nil -%}
+{%- if _ac and _ac.apis -%}
+{%- assign _akey = page.path | remove_first: '_apis/' | remove: '.md' -%}
+{%- assign _arow = _ac.apis[_akey] -%}
+{%- endif -%}
 <section class="api-kin" aria-labelledby="api-kin-h" style="margin:1rem 0;padding:.75rem 1rem;border:1px solid #e3e7ee;border-radius:10px;background:#fff">
   <h2 id="api-kin-h" style="font-size:.8rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#6b7280;margin:0 0 .5rem">Kin Score &middot; {{ page.provider_name }}</h2>
   <div style="display:flex;align-items:center;gap:.75rem;flex-wrap:wrap">
@@ -44,6 +56,11 @@
       {%- elsif page.provenance == 'unpublished' %} none, a product area rather than an API
       {%- elsif has_openapi %} OpenAPI{% if page.operation_count %}, {{ page.operation_count }} operation{% if page.operation_count != 1 %}s{% endif %}{% endif %}
       {%- else %} no machine-readable contract on record{% endif %}</li>
+    {%- if _arow and _arow[0] > 0 %}
+    {%- assign _af = _arow[1] -%}
+    {%- assign _apass = _arow[0] | minus: _af.size %}
+    <li class="api-kin-checks"><strong>Contract checks:</strong> this API's document passes {{ _apass }} of {{ _arow[0] }} contract checks {{ page.provider_name }} is scored on{% if _af.size > 0 %}. Misses: {% for _i in _af %}{% assign _c = _ac.checks[_i] %}<a href="/rating/#check-{{ _c[0] }}">{{ _c[1] | escape }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}{% else %}, all of them{% endif %}.</li>
+    {%- endif %}
     {%- if page.certification and page.certification.operations %}
     <li><strong>Conformance:</strong> {{ page.certification.conformant }} of {{ page.certification.operations }} operations called with no credentials matched the contract ({{ page.certification.generated }})</li>
     {%- endif %}

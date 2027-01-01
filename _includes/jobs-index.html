@@ -1,0 +1,84 @@
+{%- comment -%}
+  /jobs-to-be-done/ — every job the APIs.io API gets done, grouped, one tile each.
+  Tiles, counts and the free/paid split all come from _data/jobs.json (scripts/build-jobs.py).
+  The filter is client-side and only hides tiles; every job stays a crawlable link.
+{%- endcomment -%}
+{%- assign all_jobs = site.data.jobs.jobs -%}
+{%- assign free_jobs = all_jobs | where: "tier", "free" -%}
+<link rel="stylesheet" href="/assets/css/apisio-jobs.css?v=2">
+<div class="ai-hero ai-hero-dark jx-hero">
+  <p class="ai-eyebrow">APIs.io · Jobs to be Done</p>
+  <h1>What do you need to get done?</h1>
+  <p id="search-stats">Everything the APIs.io catalog can answer, written as the job it gets done. Each job has its own page and link, and every answer opens with a summary instead of a raw list.</p>
+  <div class="jx-stats">
+    <span><b>{{ all_jobs.size | plus: 1 }}</b> jobs</span>
+    <span><b>{{ free_jobs.size | plus: 1 }}</b> free</span>
+    <span><b>{{ site.data.jobs.groups.size }}</b> groups</span>
+  </div>
+  <div class="jx-tools">
+    <input type="search" id="jx-filter" class="form-control form-control-lg" placeholder="Filter jobs: pricing, OpenAPI, compare, security…" aria-label="Filter jobs">
+    <button type="button" class="btn btn-light btn-lg jx-suggest" data-apisio-suggest>Suggest a job</button>
+  </div>
+  <div class="apisio-suggest-note" role="status" hidden></div>
+  <nav class="jx-jump" aria-label="Job groups">
+    {%- for g in site.data.jobs.groups %}<a href="#{{ g.key }}">{{ g.title }}</a>{% endfor -%}
+  </nav>
+</div>
+
+<div class="container jx-wrap">
+  {%- for g in site.data.jobs.groups %}
+  {%- assign gj = all_jobs | where: "group", g.key -%}
+  <section class="jx-group" id="{{ g.key }}">
+    <header class="jx-group-head">
+      <h2>{{ g.title }}</h2>
+      <span class="jx-count">{% if g.key == 'discover' %}{{ gj.size | plus: 1 }}{% else %}{{ gj.size }}{% endif %} jobs</span>
+    </header>
+    <div class="jx-grid">
+      {%- if g.key == 'discover' %}
+      <a class="jx-tile jx-tile-default" href="/">
+        <span class="jx-tile-top"><span class="jx-title">Search for APIs</span><span class="jx-pill jx-free">Free</span></span>
+        <span class="jx-sum">The default job: search the whole catalog by name, capability or tag.</span>
+      </a>
+      {%- endif %}
+      {%- for j in gj %}
+      <a class="jx-tile" href="/jobs-to-be-done/{{ j.slug }}/" data-text="{{ j.title | downcase | escape }} {{ j.summary | downcase | escape }} {{ g.title | downcase | escape }}">
+        <span class="jx-tile-top"><span class="jx-title">{{ j.title }}</span>{% if j.tier == 'free' %}<span class="jx-pill jx-free">Free</span>{% elsif j.tier == 'owner' %}<span class="jx-pill jx-owner">Owner</span>{% else %}<span class="jx-pill jx-paid">Paid</span>{% endif %}</span>
+        <span class="jx-sum">{{ j.summary | default: j.description | strip_html | remove: ' (Pro)' | remove: ' (owner)' | remove: ' (Pro)' | truncate: 120 }}</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endfor %}
+  <p class="jx-empty" id="jx-empty" hidden>No job matches that yet. <a href="#" data-apisio-suggest>Suggest it</a> and we will look at building it.</p>
+
+  <div class="jx-foot">
+    <div>
+      <h2>Pricing</h2>
+      <p>Free jobs need no account. Paid jobs cost a few cents per call on the Access plan: <a href="/account/">sign in or sign up</a>, then <a href="/account/billing/">add credits</a>. Each job page checks the live price when it loads. See <a href="/developer/plans/">plans</a>.</p>
+    </div>
+    <div>
+      <h2>Missing a job?</h2>
+      <p>Tell us what you are trying to get done and we will consider adding it.</p>
+      <button type="button" class="btn btn-dark btn-sm" data-apisio-suggest>Suggest a job</button>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var f = document.getElementById('jx-filter'); if (!f) return;
+  f.addEventListener('input', function () {
+    var q = f.value.trim().toLowerCase(), any = false;
+    document.querySelectorAll('.jx-group').forEach(function (g) {
+      var shown = 0;
+      g.querySelectorAll('.jx-tile').forEach(function (t) {
+        var hay = t.getAttribute('data-text') || t.textContent.toLowerCase();
+        var ok = !q || q.split(/\s+/).every(function (w) { return hay.indexOf(w) >= 0; });
+        t.hidden = !ok; if (ok) shown++;
+      });
+      g.hidden = !shown; if (shown) any = true;
+    });
+    document.getElementById('jx-empty').hidden = any;
+  });
+})();
+</script>
+<script src="/assets/js/apisio-feedback.js?v=2" defer></script>
