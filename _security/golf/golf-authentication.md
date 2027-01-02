@@ -50,6 +50,6 @@ tags:
 - MCP
 - Security
 - Governance
-- Gateway
+- Gateways
 - Developer Tools
 ---

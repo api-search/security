@@ -8,18 +8,6 @@ api_specs:
   slug: vapi-analytics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vapi/openapi/vapi-analytics-api-openapi.yml
-- filename: vapi-assistants-api-openapi.yml
-  format: yaml
-  label: Vapi Assistants API
-  slug: vapi-assistants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vapi/openapi/vapi-assistants-api-openapi.yml
-- filename: vapi-calls-api-openapi.yml
-  format: yaml
-  label: Vapi Calls API
-  slug: vapi-calls-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vapi/openapi/vapi-calls-api-openapi.yml
 - filename: vapi-campaigns-api-openapi.yml
   format: yaml
   label: Vapi Campaigns API
@@ -92,6 +80,72 @@ api_specs:
   slug: vapi-tools-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vapi/openapi/vapi-tools-api-openapi.yml
+- filename: vapi-assistants-api-openapi.yml
+  format: yaml
+  label: Vapi Assistants API
+  slug: vapi-assistants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vapi/openapi/vapi-assistants-api-openapi.yml
+- filename: vapi-board-api-openapi.yml
+  format: yaml
+  label: Vapi Board API
+  slug: vapi-board-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vapi/openapi/vapi-board-api-openapi.yml
+- filename: vapi-calls-api-openapi.yml
+  format: yaml
+  label: Vapi Calls API
+  slug: vapi-calls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vapi/openapi/vapi-calls-api-openapi.yml
+- filename: vapi-knowledge-bases-v2-api-openapi.yml
+  format: yaml
+  label: Vapi Knowledge Bases V2 API
+  slug: vapi-knowledge-bases-v2-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vapi/openapi/vapi-knowledge-bases-v2-api-openapi.yml
+- filename: vapi-simulation-personalities-api-openapi.yml
+  format: yaml
+  label: Vapi Simulation Personalities API
+  slug: vapi-simulation-personalities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vapi/openapi/vapi-simulation-personalities-api-openapi.yml
+- filename: vapi-simulation-run-items-api-openapi.yml
+  format: yaml
+  label: Vapi Simulation Run Items API
+  slug: vapi-simulation-run-items-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vapi/openapi/vapi-simulation-run-items-api-openapi.yml
+- filename: vapi-simulation-runs-api-openapi.yml
+  format: yaml
+  label: Vapi Simulation Runs API
+  slug: vapi-simulation-runs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vapi/openapi/vapi-simulation-runs-api-openapi.yml
+- filename: vapi-simulation-scenarios-api-openapi.yml
+  format: yaml
+  label: Vapi Simulation Scenarios API
+  slug: vapi-simulation-scenarios-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vapi/openapi/vapi-simulation-scenarios-api-openapi.yml
+- filename: vapi-simulation-suites-api-openapi.yml
+  format: yaml
+  label: Vapi Simulation Suites API
+  slug: vapi-simulation-suites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vapi/openapi/vapi-simulation-suites-api-openapi.yml
+- filename: vapi-simulations-api-openapi.yml
+  format: yaml
+  label: Vapi Simulations API
+  slug: vapi-simulations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vapi/openapi/vapi-simulations-api-openapi.yml
+- filename: vapi-traffic-allocations-api-openapi.yml
+  format: yaml
+  label: Vapi Traffic Allocations API
+  slug: vapi-traffic-allocations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vapi/openapi/vapi-traffic-allocations-api-openapi.yml
 auth_types:
 - http
 description: ''

@@ -53,5 +53,5 @@ tags:
 - Credentialing
 - Professional Network
 - Artificial Intelligence
-- Model Context Protocol
+- MCP
 ---

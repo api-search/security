@@ -1,45 +1,94 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
-  dmarc_note: DMARC policy is p=none — monitoring only. Neither quarantine nor reject is enforced, so spoofed mail from hubblecontacts.com is not rejected by receivers.
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: hubblecontacts.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - facebook
+  - google
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: shopify.dev
+  mta_sts: false
+  mx: 5
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications:
+  - ahrefs
+  - google
 hosts:
-- cert_expires: Jan 21 23:59:59 2027 GMT
+- cert_expires: Jun 24 05:27:16 2027 GMT
   host: www.hubblecontacts.com
-  hsts: null
+  hsts: false
   https: true
+  https_record:
+    alpn:
+    - h2
+    - h3
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 29 00:04:02 2026 GMT
+- cert_expires: Feb 25 00:03:50 2027 GMT
   host: account.hubblecontacts.com
   hsts: true
   hsts_max_age: 7889238
-  hsts_note: 'The mechanical probe recorded null; a direct HEAD and GET of https://account.hubblecontacts.com/ and /products.json both returned "strict-transport-security: max-age=7889238" on 2026-08-04, so the value is corrected here from direct observation. Note max-age is ~91 days, below the 31536000 (1 year) HSTS preload threshold, and no includeSubDomains or preload directive is set.'
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- host: api.hubblecontacts.com
+- cert_expires: Feb  5 07:53:28 2027 GMT
+  host: shopify.dev
+  hsts: true
+  hsts_max_age: 15552000
   https: true
-  note: Resolves and answers, but serves a Rails application shell with no discoverable API contract; every spec and /.well-known/ path probed returned 404.
-  probed: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Hubble Contacts Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Hubble Contacts, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Hubble Contacts, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Hubble Contacts
 provider_slug: hubble-contacts
 slug: hubble-contacts-domain-security
 source_filename: hubble-contacts-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.hubblecontacts.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 23:59:59 2027 GMT\n  hsts: null\n- host: account.hubblecontacts.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 29 00:04:02 2026 GMT\n  hsts: true\n  hsts_max_age: 7889238\n  hsts_note: >-\n    The mechanical probe recorded null; a direct HEAD and GET of\n    https://account.hubblecontacts.com/ and /products.json both returned\n    \"strict-transport-security: max-age=7889238\" on 2026-08-04, so the value is\n    corrected here from direct observation. Note max-age is ~91 days, below the\n    31536000 (1 year) HSTS preload threshold, and no includeSubDomains or preload\n    directive is set.\n- host: api.hubblecontacts.com\n  https: true\n  probed: true\n  note: >-\n    Resolves and answers, but serves a Rails application shell with no discoverable\n    API\
-  \ contract; every spec and /.well-known/ path probed returned 404.\ndomains:\n- domain: hubblecontacts.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dmarc_note: >-\n    DMARC policy is p=none — monitoring only. Neither quarantine nor reject is\n    enforced, so spoofed mail from hubblecontacts.com is not rejected by receivers.\ngaps:\n- no CAA record on hubblecontacts.com\n- no DNSSEC on hubblecontacts.com\n- DMARC policy is p=none rather than quarantine or reject\n- no HSTS header on www.hubblecontacts.com (present only on the storefront host)\n- no /.well-known/security.txt on any host (see security/ vulnerability disclosure)\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.hubblecontacts.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    - h3\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 24 05:27:16 2027 GMT\n  hsts: false\n- host: account.hubblecontacts.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 00:03:50 2027 GMT\n  hsts: true\n  hsts_max_age: 7889238\n- host: shopify.dev\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 07:53:28 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: hubblecontacts.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - facebook\n  - google\n  mx: 1\n \
+  \ null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: shopify.dev\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - ahrefs\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/hubble-contacts/security/hubble-contacts-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

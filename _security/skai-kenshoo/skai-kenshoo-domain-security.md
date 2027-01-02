@@ -296,56 +296,83 @@ api_specs:
   url: https://artifacts.apis.io/skai-kenshoo/openapi/skai-kenshoo-token-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
+  - 0 issue "godaddy.com"
   - 0 issue "awstrust.com"
   - 0 issue "letsencrypt.org"
-  - 0 issue "godaddy.com"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: skai.io
-  spf: true
-- caa:
+  mta_sts: false
+  mx: 2
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa:
+  - 0 issue "pki.goog"
   - 0 issue "letsencrypt.org"
-  - 0 issue "awstrust.com"
-  - 0 issue "godaddy.com"
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
-  domain: kenshoo.com
+  dnssec_validated: false
+  domain: vercel.app
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Nov  2 16:15:15 2026 GMT
+- cert_expires: Apr 18 16:15:34 2027 GMT
   host: skai.io
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov  2 16:15:15 2026 GMT
-  host: developers.skai.io
-  hsts: true
-  hsts_max_age: 7200
+- cert_expires: Jan 29 11:46:09 2027 GMT
+  host: skai-mcp-guide.vercel.app
+  hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov 20 13:48:51 2026 GMT
-  host: services.kenshoo.com
+- cert_expires: May 23 18:15:41 2027 GMT
+  host: mcp.kenshoo.com
   hsts: null
   https: true
-  tls_version: TLSv1.3
+  https_record:
+    present: false
+  tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Skai (Kenshoo) Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Skai (Kenshoo), probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Skai (Kenshoo), probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=none).'
 provider_name: Skai (Kenshoo)
 provider_slug: skai-kenshoo
 slug: skai-kenshoo-domain-security
 source_filename: skai-kenshoo-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: skai.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  2 16:15:15 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.skai.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  2 16:15:15 2026 GMT\n  hsts: true\n  hsts_max_age: 7200\n- host: services.kenshoo.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 20 13:48:51 2026 GMT\n  hsts: null\ndomains:\n- domain: skai.io\n  dnssec: false\n  caa:\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"godaddy.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: kenshoo.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"godaddy.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: skai.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 18 16:15:34 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: skai-mcp-guide.vercel.app\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 11:46:09 2027 GMT\n  hsts: false\n- host: mcp.kenshoo.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 23 18:15:41 2027 GMT\n  hsts: null\ndomains:\n- domain: skai.io\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: false\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published:\
+  \ false\n- domain: vercel.app\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/skai-kenshoo/security/skai-kenshoo-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

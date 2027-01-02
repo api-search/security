@@ -104,12 +104,6 @@ api_specs:
   slug: pexa-health-check-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pexa/openapi/pexa-health-check-api-openapi.yml
-- filename: pexa-notification-service-api-openapi.yml
-  format: yaml
-  label: PEXA Notification Service API
-  slug: pexa-notification-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/pexa/openapi/pexa-notification-service-api-openapi.yml
 auth_types:
 - oauth2
 - mutualTLS

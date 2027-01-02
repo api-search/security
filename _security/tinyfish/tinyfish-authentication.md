@@ -39,6 +39,12 @@ api_specs:
   slug: tinyfish-vault-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tinyfish/openapi/tinyfish-vault-api-openapi.yml
+- filename: tinyfish-fetch-api-openapi.yml
+  format: yaml
+  label: TinyFish Fetch API
+  slug: tinyfish-fetch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tinyfish/openapi/tinyfish-fetch-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

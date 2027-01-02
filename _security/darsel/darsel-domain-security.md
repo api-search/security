@@ -36,8 +36,8 @@ tags:
 - Company
 - Education
 - EdTech
-- Nonprofit
-- K12
+- Non-Profit
+- K-12
 - Personalized Learning
 - SMS
 - WhatsApp

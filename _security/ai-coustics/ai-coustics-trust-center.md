@@ -22,7 +22,7 @@ slug: ai-coustics-trust-center
 source_filename: ai-coustics-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://trust.ai-coustics.com/\nurl: https://trust.ai-coustics.com/\ncertifications:\n- SOC 2\n- GDPR\nevidence:\n- source: https://trust.ai-coustics.com/\n  keywords:\n  - soc 2\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-13'\nmethod: searched\nprobe: true\nsource: https://trust.ai-coustics.com/\nurl: https://trust.ai-coustics.com/\ncertifications:\n- SOC 2\n- GDPR\nevidence:\n- source: https://trust.ai-coustics.com/\n  keywords:\n  - soc 2\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/ai-coustics/security/ai-coustics-trust-center.yml
 summary_line: SOC 2, GDPR
 tags:

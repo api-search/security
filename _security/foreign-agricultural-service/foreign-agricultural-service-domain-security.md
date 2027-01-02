@@ -20,26 +20,49 @@ api_specs:
   url: https://artifacts.apis.io/foreign-agricultural-service/openapi/foreign-agricultural-service-psd-data-api-production-supply-and-distribution-forecast-data-of-world-agricultural-commodities-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
   - 0 issue "digicert.com"
-  - 0 issue "globalsign.com"
   - 0 iodef "mailto:icam_as_notify@ocio.usda.gov"
+  - 0 issue "identrust.com"
+  - 0 issue "globalsign.com"
   - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: usda.gov
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - amazon-ses
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
 hosts:
 - cert_expires: Jan 16 23:59:59 2027 GMT
   host: www.fas.usda.gov
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb 17 23:59:59 2027 GMT
   host: apps.fas.usda.gov
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 2
 kind: domain-security
@@ -54,8 +77,8 @@ slug: foreign-agricultural-service-domain-security
 source_filename: foreign-agricultural-service-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.fas.usda.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 23:59:59 2027 GMT\n  hsts: null\n- host: apps.fas.usda.gov\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 17 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: usda.gov\n  dnssec: true\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 iodef \"mailto:icam_as_notify@ocio.usda.gov\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\nobserved_on_api_path:\n  note: >-\n    Added 2026-09-10 from a direct probe of the API itself. The automated prober records\n    hsts: null for apps.fas.usda.gov because it probes the host root, which returns a 500\n    ASP.NET error page with no HSTS header. The API path DOES set it: responses from\n    https://apps.fas.usda.gov/OpenData/api/esr/regions carry\n    `strict-transport-security:\
-  \ max-age=31536000; includeSubdomains; preload` and\n    `x-content-type-options: nosniff`. Recorded here rather than by editing the machine-written\n    hosts[] block above, so the prober's own output stays honest about what it measured.\n  host: apps.fas.usda.gov\n  path: /OpenData/api/esr/regions\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  x_content_type_options: nosniff\n  fetched: '2026-09-10'\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.fas.usda.gov\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 23:59:59 2027 GMT\n  hsts: null\n- host: apps.fas.usda.gov\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 17 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: usda.gov\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 iodef \"mailto:icam_as_notify@ocio.usda.gov\"\n  - 0 issue \"identrust.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - amazon-ses\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n"
 source_yaml_url: https://artifacts.apis.io/foreign-agricultural-service/security/foreign-agricultural-service-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

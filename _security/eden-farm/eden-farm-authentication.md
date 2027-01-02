@@ -87,11 +87,11 @@ summary_line: apiKey · 3 schemes
 tags:
 - Company
 - Agriculture
-- Agritech
+- AgTech
 - Supply Chain
 - Food
 - Grocery
 - B2B
-- Restaurants
+- Restaurant
 - Indonesia
 ---

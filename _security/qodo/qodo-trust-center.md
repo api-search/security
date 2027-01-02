@@ -1,17 +1,11 @@
 ---
 api_specs:
-- filename: qodo-openapi.yml
+- filename: qodo-platform-api-openapi.yml
   format: yaml
-  label: Qodo Merge (PR-Agent)
-  slug: qodo-merge-pr-agent
+  label: Qodo Platform API
+  slug: qodo-platform-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/qodo/openapi/_original/qodo-openapi.yml
-- filename: qodo-openapi.yml
-  format: yaml
-  label: Qodo Hosted API
-  slug: qodo-hosted-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/qodo/openapi/_original/qodo-openapi.yml
+  url: https://artifacts.apis.io/qodo/openapi/qodo-platform-api-openapi.yml
 certification_count: 1
 certifications:
 - SOC 2

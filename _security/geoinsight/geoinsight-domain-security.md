@@ -80,22 +80,37 @@ api_specs:
   url: https://artifacts.apis.io/geoinsight/openapi/geoinsight-orders-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: geoinsight.ai
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Nov 12 07:12:37 2026 GMT
+- cert_expires: Mar 12 05:32:39 2027 GMT
   host: geoinsight.ai
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov 24 23:59:59 2026 GMT
+- cert_expires: May 24 23:59:59 2027 GMT
   host: api.geoinsight.ai
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -110,10 +125,7 @@ slug: geoinsight-domain-security
 source_filename: geoinsight-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: geoinsight.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 12 07:12:37 2026 GMT\n  hsts: false\n- host: api.geoinsight.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 24 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: geoinsight.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n\n# --- API Evangelist enrichment pass 2026-08-20 (same probed method; adds hosts the script does not\n# --- reach and corrects one HSTS reading the script recorded as null) ---\nx-additional-observations:\n  api_geoinsight_ai_hsts:\n    host: api.geoinsight.ai\n    hsts: true\n    hsts_header: max-age=15724800; includeSubDomains\n    note: >-\n      Recorded as null above because the automated probe uses HEAD, and this API answers HEAD / with\n      404 while answering GET / with 200. Observed on GET https://api.geoinsight.ai/collections?f=json,\n\
-  \      HTTP 200: strict-transport-security: max-age=15724800; includeSubDomains. max-age is 182 days,\n      below the 1-year value HSTS preload requires.\n  dead_or_misconfigured_hosts:\n    note: >-\n      Three GeoInsight subdomains resolve and accept TCP 443 but present a self-signed\n      \"O=Acme Co, CN=Kubernetes Ingress Controller Fake Certificate\" - the default certificate an\n      unconfigured ingress-nginx serves. An ordinary client cannot complete the handshake. Behind the\n      bad certificate every path returns a 404. Two of the three are load-bearing: the API's own root\n      document attributes to docs.geoinsight.ai, and the official PyPI package tells users to get their\n      credentials from dashboard.geoinsight.ai.\n    hosts:\n      - host: dggs.geoinsight.ai\n        ip: 62.113.194.100\n        tls: fake-kubernetes-ingress-certificate\n        cert_subject: O=Acme Co, CN=Kubernetes Ingress Controller Fake Certificate\n        cert_not_after: Jul 27 10:31:16 2027\
-  \ GMT\n        http_status_all_paths: 404\n        server: nginx\n        note: Host previously recorded as this provider's baseURL. Corrected to api.geoinsight.ai.\n      - host: docs.geoinsight.ai\n        ip: 62.113.194.100\n        tls: fake-kubernetes-ingress-certificate\n        http_status_all_paths: 404\n        server: nginx\n        note: Named in the API root document's own attribution field. Serves nothing.\n      - host: dashboard.geoinsight.ai\n        ip: 64.225.143.189\n        tls: fake-kubernetes-ingress-certificate\n        cert_not_after: Jun  5 16:58:26 2027 GMT\n        http_status_all_paths: 404\n        body: default backend - 404\n        note: >-\n          Named in the official PyPI geoinsight package README as where a GeoInsight Personal Token and\n          API Private Key are issued. Serves nothing, so the documented credential path is unreachable.\n  dggs_io:\n    host: dggs.io\n    https: true\n    note: >-\n      Separate domain, same operator - the site\
-  \ footer reads \"Powered by GeoInsight\" and links to\n      geoinsight.ai. Carries the DGGS tooling surface (API tester, zone browser, GeoParquet viewer).\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: geoinsight.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 05:32:39 2027 GMT\n  hsts: false\n- host: api.geoinsight.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 24 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: geoinsight.ai\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/geoinsight/security/geoinsight-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

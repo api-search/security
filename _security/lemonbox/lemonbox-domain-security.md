@@ -1,26 +1,52 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: lemonbox.com
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: lemonbox.com.cn
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct  9 23:59:59 2026 GMT
+- cert_expires: Mar 28 23:59:59 2027 GMT
   host: www.lemonbox.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
-- cert_expires: Nov 24 23:59:59 2026 GMT
+- cert_expires: May 28 23:59:59 2027 GMT
   host: www.lemonbox.com.cn
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 2
 kind: domain-security
@@ -35,7 +61,8 @@ slug: lemonbox-domain-security
 source_filename: lemonbox-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lemonbox.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct  9 23:59:59 2026 GMT\n  hsts: false\n- host: www.lemonbox.com.cn\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 24 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: lemonbox.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: lemonbox.com.cn\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lemonbox.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 28 23:59:59 2027 GMT\n  hsts: false\n- host: www.lemonbox.com.cn\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 28 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: lemonbox.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: lemonbox.com.cn\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n"
 source_yaml_url: https://artifacts.apis.io/lemonbox/security/lemonbox-domain-security.yml
 summary_line: TLSv1.2
 tags:

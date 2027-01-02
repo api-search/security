@@ -1,21 +1,37 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: 8i.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Sep 21 18:49:42 2026 GMT
+- cert_expires: Jan 18 11:24:30 2027 GMT
   host: 8i.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Mar  2 23:59:59 2027 GMT
   host: player.8i.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -30,7 +46,7 @@ slug: 8i-domain-security
 source_filename: 8i-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: 8i.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 21 18:49:42 2026 GMT\n  hsts: false\n- host: player.8i.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: 8i.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: 8i.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 11:24:30 2027 GMT\n  hsts: false\n- host: player.8i.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: 8i.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/8i/security/8i-domain-security.yml
 summary_line: TLSv1.3
 tags:

@@ -141,7 +141,7 @@ tags:
 - Agentic Finance
 - Transaction Signing
 - Spending Limits
-- Crypto
+- Cryptocurrency
 - Trading
 - Payments
 - MCP

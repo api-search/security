@@ -109,5 +109,7 @@ tags:
 - Fraud Prevention
 - Identity Verification
 - KYC
+- Verification
+- Compliance
 trust_url: https://withpersona.com/
 ---

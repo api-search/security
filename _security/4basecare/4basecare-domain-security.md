@@ -1,44 +1,55 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: 4basecare.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct  7 10:31:59 2026 GMT
+- cert_expires: Feb  2 12:18:59 2027 GMT
   host: www.4basecare.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov  7 08:14:48 2026 GMT
-  host: galens.4basecare.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Nov 25 08:14:43 2026 GMT
-  host: api.4basecare.com
-  hsts: false
-  https: true
-  note: Private application backend for the Galens single-page app; not in apis.yml hosts so the probe script did not reach it. Probed by hand 2026-09-05 with the same openssl/HEAD method.
-  tls_version: TLSv1.3
-hosts_probed: 3
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: 4baseCare Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for 4baseCare, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for 4baseCare, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: 4baseCare
 provider_slug: 4basecare
 slug: 4basecare-domain-security
 source_filename: 4basecare-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-05'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.4basecare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 10:31:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: galens.4basecare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  7 08:14:48 2026 GMT\n  hsts: false\n- host: api.4basecare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 25 08:14:43 2026 GMT\n  hsts: false\n  note: 'Private application backend for the Galens single-page app; not in apis.yml\n    hosts so the probe script did not reach it. Probed by hand 2026-09-05 with the\n    same openssl/HEAD method.'\ndomains:\n- domain: 4basecare.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.4basecare.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 12:18:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: 4basecare.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/4basecare/security/4basecare-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

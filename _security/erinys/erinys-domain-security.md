@@ -44,6 +44,6 @@ tags:
 - Legal
 - Law Firms
 - Artificial Intelligence
-- Legal Technology
+- Legal Tech
 - Y Combinator
 ---

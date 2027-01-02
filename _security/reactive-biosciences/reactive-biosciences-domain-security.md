@@ -1,48 +1,47 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
-  dmarc_record: v=DMARC1;p=reject;sp=reject;pct=100;ri=86400;fo=1;
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: reactivebio.com
-  mx: reactivebio-com.mail.protection.outlook.com
-  note: Email is on Microsoft 365; strong outbound email posture (SPF hard-fail plus DMARC p=reject). No CAA and no DNSSEC.
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:spf.protection.outlook.com -all
-- caa: []
-  dmarc: false
-  dnssec: false
-  domain: reactivebiosciences.com
-  note: Parked/for-sale lander (GoDaddy parking); returns HTTP 200 for every path including /.well-known/* and /security.txt, so those responses are not genuine endpoints. No API or developer surface.
-  spf: false
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
-- cert_cn: '*.wpengine.com'
-  cert_expires: Mar  2 23:59:59 2027 GMT
-  cert_matches_host: false
-  host: reactivebio.com
-  hsts: false
+- host: reactivebio.com
+  hsts: null
   https: true
-  note: TLS terminates on WP Engine with a wildcard *.wpengine.com certificate that does not match the host; the site returns HTTP 404 "not configured", i.e. the public website is not yet launched.
-  tls_version: TLSv1.3
+  https_record:
+    present: false
+  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for ''reactivebio'
 hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Reactive Biosciences Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Reactive Biosciences, probed live across 1 host(s) and 2 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Reactive Biosciences, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS; 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Reactive Biosciences
 provider_slug: reactive-biosciences
 slug: reactive-biosciences-domain-security
 source_filename: reactive-biosciences-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of the organization domain (apis.yml declares no\n  API hosts; company website is pre-launch, so the registrable org domain was probed\n  directly)\nhosts:\n- host: reactivebio.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 23:59:59 2027 GMT\n  cert_cn: '*.wpengine.com'\n  cert_matches_host: false\n  hsts: false\n  note: TLS terminates on WP Engine with a wildcard *.wpengine.com certificate that\n    does not match the host; the site returns HTTP 404 \"not configured\", i.e. the\n    public website is not yet launched.\ndomains:\n- domain: reactivebio.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: v=spf1 include:spf.protection.outlook.com -all\n  dmarc: true\n  dmarc_policy: reject\n  dmarc_record: v=DMARC1;p=reject;sp=reject;pct=100;ri=86400;fo=1;\n  mx: reactivebio-com.mail.protection.outlook.com\n  note: Email is on Microsoft 365; strong outbound email posture (SPF\
-  \ hard-fail plus\n    DMARC p=reject). No CAA and no DNSSEC.\n- domain: reactivebiosciences.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  note: Parked/for-sale lander (GoDaddy parking); returns HTTP 200 for every path\n    including /.well-known/* and /security.txt, so those responses are not genuine\n    endpoints. No API or developer surface.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: reactivebio.com\n  https_record:\n    present: false\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch,\n    certificate is not valid for ''reactivebio'\n  hsts: null\ndomains:\n- domain: reactivebio.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/reactive-biosciences/security/reactive-biosciences-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: DMARC
 tags:
 - Company
 ---

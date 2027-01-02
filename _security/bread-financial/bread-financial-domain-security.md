@@ -6,6 +6,12 @@ api_specs:
   slug: bread-financial-application-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bread-financial/openapi/bread-financial-application-api-openapi.yml
+- filename: bread-financial-application-api-openapi.yml
+  format: yaml
+  label: Foundations API
+  slug: foundations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bread-financial/openapi/bread-financial-application-api-openapi.yml
 - filename: bread-financial-as-low-as-api-openapi.yml
   format: yaml
   label: Bread Financial As Low As API
@@ -140,39 +146,80 @@ api_specs:
   url: https://artifacts.apis.io/bread-financial/openapi/bread-financial-virtual-card-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: breadfinancial.com
+  mta_sts: true
+  mx: 2
+  null_mx: false
   spf: true
-- caa:
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - apple
+  - atlassian
+  - docusign
+  - facebook
+  - globalsign
+  - google
+  - microsoft
+  - miro
+  - twilio
+- bimi: true
+  caa:
+  - 0 issuewild "globalsign.com"
   - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "sectigo.com"
+  - 0 issue "amazon.com"
   - 0 issue "globalsign.com"
   - 0 issue "letsencrypt.org"
-  - 0 issuewild "globalsign.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: breadpayments.com
+  mta_sts: true
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - apple
+  - atlassian
+  - facebook
+  - globalsign
+  - google
+  - microsoft
 hosts:
-- cert_expires: Aug 26 21:51:58 2026 GMT
+- cert_expires: Mar 15 20:19:22 2027 GMT
   host: www.breadfinancial.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  4 13:09:15 2026 GMT
-  host: platform-docs.breadpayments.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Aug 26 21:51:58 2026 GMT
+- host: developers.breadfinancial.com
+  https: false
+  https_record:
+    present: false
+- cert_expires: Mar 15 20:19:22 2027 GMT
   host: api.platform.breadpayments.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -180,14 +227,15 @@ layout: security
 method: probed
 name: Bread Financial Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Bread Financial, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Bread Financial, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Bread Financial
 provider_slug: bread-financial
 slug: bread-financial-domain-security
 source_filename: bread-financial-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.breadfinancial.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 26 21:51:58 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: platform-docs.breadpayments.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 13:09:15 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.platform.breadpayments.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 26 21:51:58 2026 GMT\n  hsts: null\ndomains:\n- domain: breadfinancial.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: breadpayments.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"globalsign.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.breadfinancial.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 15 20:19:22 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.breadfinancial.com\n  https_record:\n    present: false\n  https: false\n- host: api.platform.breadpayments.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 15 20:19:22 2027 GMT\n  hsts: null\ndomains:\n- domain: breadfinancial.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - atlassian\n  - docusign\n  - facebook\n  - globalsign\n  - google\n  - microsoft\n  - miro\n  - twilio\n  mx: 2\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n- domain: breadpayments.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issuewild \"globalsign.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - atlassian\n  - facebook\n  - globalsign\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bread-financial/security/bread-financial-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

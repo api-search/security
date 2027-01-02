@@ -32,31 +32,45 @@ api_specs:
   url: https://artifacts.apis.io/crawlbase/openapi/crawlbase-storage-api-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: crawlbase.com
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:emsd1.com include:spf.zoho.com include:zoho.com include:em8389.crawlbase.com include:zeptomail.net mx -all
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Aug 27 18:47:34 2026 GMT
-  cert_not_before: May 29 17:51:33 2026 GMT
+- cert_expires: Feb 20 23:59:45 2027 GMT
   host: crawlbase.com
   hsts: true
-  hsts_include_subdomains: true
   hsts_max_age: 31536000
-  hsts_preload: true
   https: true
-  server: cloudflare
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 1 16:01:33 2026 GMT
-  cert_not_before: Jul 3 16:01:34 2026 GMT
+- cert_expires: Jan 27 17:01:35 2027 GMT
   host: api.crawlbase.com
-  hsts: false
+  hsts: null
   https: true
-  note: Returns HTTP 400 to an unauthenticated root request, as expected for the token-gated API host.
-  server: PC-WS
+  https_record:
+    present: false
+  tls_version: TLSv1.2
 hosts_probed: 2
 kind: domain-security
 layout: security
@@ -70,7 +84,7 @@ slug: crawlbase-domain-security
 source_filename: crawlbase-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: crawlbase.com\n  https: true\n  tls_version: TLSv1.3\n  cert_not_before: May 29 17:51:33 2026 GMT\n  cert_expires: Aug 27 18:47:34 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  server: cloudflare\n- host: api.crawlbase.com\n  https: true\n  cert_not_before: Jul 3 16:01:34 2026 GMT\n  cert_expires: Oct 1 16:01:33 2026 GMT\n  hsts: false\n  server: PC-WS\n  note: Returns HTTP 400 to an unauthenticated root request, as expected for the token-gated API host.\ndomains:\n- domain: crawlbase.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: v=spf1 include:emsd1.com include:spf.zoho.com include:zoho.com include:em8389.crawlbase.com include:zeptomail.net mx -all\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: crawlbase.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 23:59:45 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.crawlbase.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 27 17:01:35 2027 GMT\n  hsts: null\ndomains:\n- domain: crawlbase.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/crawlbase/security/crawlbase-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

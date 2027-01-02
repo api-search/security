@@ -98,38 +98,48 @@ api_specs:
   url: https://artifacts.apis.io/bombora/openapi/bombora-account-lists-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: bombora.com
+  mta_sts: true
+  mx: 1
+  null_mx: false
   spf: true
-- caa:
-  - 0 issue "digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c"
-  - 0 issuewild "amazon.com"
-  - 0 issuewild "digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c"
-  - 0 issue "amazon.com"
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: atlassian.net
-  spf: true
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - apple
+  - atlassian
+  - google
+  - hubspot
 hosts:
-- cert_expires: Sep 28 18:04:07 2026 GMT
+- cert_expires: Feb  2 21:09:29 2027 GMT
   host: bombora.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  8 08:47:56 2026 GMT
+- cert_expires: Jan 22 11:30:38 2027 GMT
   host: developer.bombora.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Feb  6 23:59:59 2027 GMT
-  host: bombora-partners.atlassian.net
-  hsts: true
-  hsts_max_age: 63072000
+- cert_expires: Feb 26 11:39:09 2027 GMT
+  host: api.bombora.com
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -137,17 +147,16 @@ layout: security
 method: probed
 name: Bombora Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Bombora, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Bombora, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Bombora
 provider_slug: bombora
 slug: bombora-domain-security
 source_filename: bombora-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bombora.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 28 18:04:07 2026 GMT\n  hsts: false\n- host: developer.bombora.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  8 08:47:56 2026 GMT\n  hsts: null\n- host: bombora-partners.atlassian.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: bombora.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: atlassian.net\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy:\
-  \ reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bombora.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 21:09:29 2027 GMT\n  hsts: false\n- host: developer.bombora.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 11:30:38 2027 GMT\n  hsts: null\n- host: api.bombora.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 11:39:09 2027 GMT\n  hsts: null\ndomains:\n- domain: bombora.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - atlassian\n  - google\n  - hubspot\n  mx: 1\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bombora/security/bombora-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Intent Data
 - B2B Intent

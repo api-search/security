@@ -63,7 +63,7 @@ summary_line: GDPR
 tags:
 - Company
 - Voice AI
-- Text to Speech
+- Text-to-Speech
 - Speech Recognition
 - Speech to Speech
 - Audio

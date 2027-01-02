@@ -3,6 +3,13 @@ anonymous_access: false
 api_key_in:
 - header
 - path
+api_specs:
+- filename: football-charts-openapi.yml
+  format: yaml
+  label: Football Charts REST API
+  slug: football-charts-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/football-charts/openapi/football-charts-openapi.yml
 auth_types:
 - apiKey
 description: ''

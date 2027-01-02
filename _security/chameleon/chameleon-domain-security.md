@@ -104,35 +104,54 @@ api_specs:
   url: https://artifacts.apis.io/chameleon/openapi/chameleon-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issuewild "amazonaws.com"
-  - 0 iodef "mailto:caa-reports@chameleon.io"
-  - 0 issue "amazonaws.com"
+- bimi: false
+  caa:
   - 0 issue "certainly.com"
   - 0 issue "comodoca.com"
   - 0 issue "globalsign.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issuewild "amazonaws.com"
+  - 0 iodef "mailto:caa-reports@chameleon.io"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: chameleon.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - hubspot
 hosts:
-- cert_expires: Sep 15 04:33:16 2026 GMT
+- cert_expires: Mar 14 01:47:52 2027 GMT
   host: www.chameleon.io
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 11 00:30:25 2026 GMT
+- cert_expires: Mar 14 17:36:44 2027 GMT
   host: developers.chameleon.io
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep  7 20:33:06 2026 GMT
+- cert_expires: Mar  6 17:48:02 2027 GMT
   host: api.chameleon.io
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -147,7 +166,8 @@ slug: chameleon-domain-security
 source_filename: chameleon-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.chameleon.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 04:33:16 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.chameleon.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 11 00:30:25 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.chameleon.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  7 20:33:06 2026 GMT\n  hsts: null\ndomains:\n- domain: chameleon.io\n  dnssec: false\n  caa:\n  - 0 issuewild \"amazonaws.com\"\n  - 0 iodef \"mailto:caa-reports@chameleon.io\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"certainly.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"globalsign.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.chameleon.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 01:47:52 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.chameleon.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 17:36:44 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.chameleon.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 17:48:02 2027 GMT\n  hsts: null\ndomains:\n- domain: chameleon.io\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"certainly.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"amazonaws.com\"\n  - 0 iodef \"mailto:caa-reports@chameleon.io\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n\
+  \  - google\n  - hubspot\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/chameleon/security/chameleon-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

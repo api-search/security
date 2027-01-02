@@ -33,7 +33,7 @@ source_yaml_url: https://artifacts.apis.io/entangl/security/entangl-domain-secur
 summary_line: TLSv1.3
 tags:
 - Company
-- Data Centers
+- Data Center
 - Critical Infrastructure
 - Operational Technology
 - Industrial Monitoring

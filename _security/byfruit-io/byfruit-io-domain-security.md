@@ -44,10 +44,10 @@ source_yaml_url: https://artifacts.apis.io/byfruit-io/security/byfruit-io-domain
 summary_line: TLSv1.3
 tags:
 - Company
-- Model Context Protocol
+- MCP
 - AI Agents
 - Human Judgment
-- Human-in-the-Loop
-- Protocols
+- Human-in-the-loop
+- Protocol
 - Provenance
 ---

@@ -218,35 +218,56 @@ api_specs:
   url: https://artifacts.apis.io/adobe-launch/openapi/adobe-launch-states-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: adobe.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: adobe.io
-  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - cisco
+  - facebook
+  - github
+  - google
+  - miro
+  - openai
+  - postman
+  - stripe
 hosts:
-- cert_expires: Dec  7 23:59:59 2026 GMT
+- cert_expires: May 23 23:59:59 2027 GMT
+  host: www.adobe.com
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: May 28 23:59:59 2027 GMT
   host: developer.adobe.com
   hsts: true
   hsts_max_age: 31557600
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
-- cert_expires: Sep 30 23:59:59 2026 GMT
+- cert_expires: Mar  5 23:59:59 2027 GMT
   host: experienceleague.adobe.com
   hsts: true
   hsts_max_age: 86400
   https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 27 23:59:59 2026 GMT
-  host: reactor.adobe.io
-  hsts: null
-  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -254,16 +275,17 @@ layout: security
 method: probed
 name: Adobe Launch Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Adobe Launch, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.2); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Adobe Launch, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Adobe Launch
 provider_slug: adobe-launch
 slug: adobe-launch-domain-security
 source_filename: adobe-launch-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.adobe.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec  7 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: experienceleague.adobe.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 86400\n- host: reactor.adobe.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 27 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: adobe.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: adobe.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.adobe.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 23 23:59:59 2027 GMT\n  hsts: null\n- host: developer.adobe.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 28 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: experienceleague.adobe.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 86400\ndomains:\n- domain: adobe.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - cisco\n  - facebook\n  - github\n  - google\n  - miro\n  - openai\n  - postman\n  - stripe\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc:\
+  \ true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/adobe-launch/security/adobe-launch-domain-security.yml
-summary_line: TLSv1.2 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Data Collection
 - Edge Network

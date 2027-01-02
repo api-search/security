@@ -1,20 +1,28 @@
 ---
 description: ''
 domains:
-- caa:
-  - 0 issue "ssl.com"
-  - 0 issuewild "comodoca.com"
-  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
-  - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "ssl.com"
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: false
   domain: riverside.rocks
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
 - host: discord.riverside.rocks
   https: false
+  https_record:
+    present: false
 hosts_probed: 1
 kind: domain-security
 layout: security
@@ -28,7 +36,7 @@ slug: dangerous-discord-database-domain-security
 source_filename: dangerous-discord-database-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: discord.riverside.rocks\n  https: false\ndomains:\n- domain: riverside.rocks\n  dnssec: true\n  caa:\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: discord.riverside.rocks\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: riverside.rocks\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/dangerous-discord-database/security/dangerous-discord-database-domain-security.yml
 summary_line: DNSSEC
 tags:

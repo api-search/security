@@ -38,6 +38,18 @@ api_specs:
   slug: tradestation-reference-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tradestation/openapi/tradestation-reference-data-api-openapi.yml
+- filename: tradestation-brokerage-api-openapi.yml
+  format: yaml
+  label: TradeStation Brokerage API
+  slug: tradestation-brokerage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tradestation/openapi/tradestation-brokerage-api-openapi.yml
+- filename: tradestation-marketdata-api-openapi.yml
+  format: yaml
+  label: TradeStation Marketdata API
+  slug: tradestation-marketdata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tradestation/openapi/tradestation-marketdata-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

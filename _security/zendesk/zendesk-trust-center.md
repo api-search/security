@@ -18,24 +18,6 @@ api_specs:
   slug: zendesk-activity-stream-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-activity-stream-api-openapi.yml
-- filename: zendesk-approval-requests-api-openapi.yml
-  format: yaml
-  label: Zendesk Approval Requests API
-  slug: zendesk-approval-requests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-approval-requests-api-openapi.yml
-- filename: zendesk-assigneefieldassignableagents-api-openapi.yml
-  format: yaml
-  label: Zendesk AssigneeFieldAssignableAgents API
-  slug: zendesk-assigneefieldassignableagents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-assigneefieldassignableagents-api-openapi.yml
-- filename: zendesk-assigneefieldassignablegroups-api-openapi.yml
-  format: yaml
-  label: Zendesk AssigneeFieldAssignableGroups API
-  slug: zendesk-assigneefieldassignablegroups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-assigneefieldassignablegroups-api-openapi.yml
 - filename: zendesk-attachments-api-openapi.yml
   format: yaml
   label: Zendesk Attachments API
@@ -60,12 +42,6 @@ api_specs:
   slug: zendesk-automations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-automations-api-openapi.yml
-- filename: zendesk-basics-api-openapi.yml
-  format: yaml
-  label: Zendesk Basics API
-  slug: zendesk-basics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-basics-api-openapi.yml
 - filename: zendesk-bookmarks-api-openapi.yml
   format: yaml
   label: Zendesk Bookmarks API
@@ -102,12 +78,6 @@ api_specs:
   slug: zendesk-custom-object-fields-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-custom-object-fields-api-openapi.yml
-- filename: zendesk-custom-object-records-api-openapi.yml
-  format: yaml
-  label: Zendesk Custom Object Records API
-  slug: zendesk-custom-object-records-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-custom-object-records-api-openapi.yml
 - filename: zendesk-custom-objects-api-openapi.yml
   format: yaml
   label: Zendesk Custom Objects API
@@ -120,12 +90,6 @@ api_specs:
   slug: zendesk-custom-roles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-custom-roles-api-openapi.yml
-- filename: zendesk-custom-ticket-statuses-api-openapi.yml
-  format: yaml
-  label: Zendesk Custom Ticket Statuses API
-  slug: zendesk-custom-ticket-statuses-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-custom-ticket-statuses-api-openapi.yml
 - filename: zendesk-deletion-schedules-api-openapi.yml
   format: yaml
   label: Zendesk Deletion Schedules API
@@ -186,18 +150,6 @@ api_specs:
   slug: zendesk-groups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-groups-api-openapi.yml
-- filename: zendesk-incremental-export-api-openapi.yml
-  format: yaml
-  label: Zendesk Incremental Export API
-  slug: zendesk-incremental-export-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-incremental-export-api-openapi.yml
-- filename: zendesk-incremental-skill-based-routing-api-openapi.yml
-  format: yaml
-  label: Zendesk Incremental Skill Based Routing API
-  slug: zendesk-incremental-skill-based-routing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-incremental-skill-based-routing-api-openapi.yml
 - filename: zendesk-job-statuses-api-openapi.yml
   format: yaml
   label: Zendesk Job Statuses API
@@ -234,12 +186,6 @@ api_specs:
   slug: zendesk-oauth-tokens-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-oauth-tokens-api-openapi.yml
-- filename: zendesk-object-triggers-api-openapi.yml
-  format: yaml
-  label: Zendesk Object Triggers API
-  slug: zendesk-object-triggers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-object-triggers-api-openapi.yml
 - filename: zendesk-omnichannel-routing-queues-api-openapi.yml
   format: yaml
   label: Zendesk Omnichannel Routing Queues API
@@ -324,12 +270,6 @@ api_specs:
   slug: zendesk-sharing-agreements-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-sharing-agreements-api-openapi.yml
-- filename: zendesk-skill-based-routing-api-openapi.yml
-  format: yaml
-  label: Zendesk Skill Based Routing API
-  slug: zendesk-skill-based-routing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-skill-based-routing-api-openapi.yml
 - filename: zendesk-sla-policies-api-openapi.yml
   format: yaml
   label: Zendesk SLA Policies API
@@ -372,12 +312,6 @@ api_specs:
   slug: zendesk-ticket-audits-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-ticket-audits-api-openapi.yml
-- filename: zendesk-ticket-comments-api-openapi.yml
-  format: yaml
-  label: Zendesk Ticket Comments API
-  slug: zendesk-ticket-comments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-ticket-comments-api-openapi.yml
 - filename: zendesk-ticket-content-pins-api-openapi.yml
   format: yaml
   label: Zendesk Ticket Content Pins API
@@ -420,12 +354,6 @@ api_specs:
   slug: zendesk-ticket-metrics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-ticket-metrics-api-openapi.yml
-- filename: zendesk-ticket-skips-api-openapi.yml
-  format: yaml
-  label: Zendesk Ticket Skips API
-  slug: zendesk-ticket-skips-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/zendesk/openapi/zendesk-ticket-skips-api-openapi.yml
 - filename: zendesk-tickets-api-openapi.yml
   format: yaml
   label: Zendesk Tickets API
@@ -480,6 +408,78 @@ api_specs:
   slug: zendesk-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendesk/openapi/zendesk-workspaces-api-openapi.yml
+- filename: zendesk-approval-requests-api-openapi.yml
+  format: yaml
+  label: Zendesk Approval Requests API
+  slug: zendesk-approval-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-approval-requests-api-openapi.yml
+- filename: zendesk-assigneefieldassignableagents-api-openapi.yml
+  format: yaml
+  label: Zendesk Assignee Field Assignable Agents API
+  slug: zendesk-assigneefieldassignableagents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-assigneefieldassignableagents-api-openapi.yml
+- filename: zendesk-assigneefieldassignablegroups-api-openapi.yml
+  format: yaml
+  label: Zendesk Assignee Field Assignable Groups API
+  slug: zendesk-assigneefieldassignablegroups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-assigneefieldassignablegroups-api-openapi.yml
+- filename: zendesk-basics-api-openapi.yml
+  format: yaml
+  label: Zendesk Basics API
+  slug: zendesk-basics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-basics-api-openapi.yml
+- filename: zendesk-custom-object-records-api-openapi.yml
+  format: yaml
+  label: Zendesk Custom Object Records API
+  slug: zendesk-custom-object-records-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-custom-object-records-api-openapi.yml
+- filename: zendesk-custom-ticket-statuses-api-openapi.yml
+  format: yaml
+  label: Zendesk Custom Ticket Statuses API
+  slug: zendesk-custom-ticket-statuses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-custom-ticket-statuses-api-openapi.yml
+- filename: zendesk-incremental-export-api-openapi.yml
+  format: yaml
+  label: Zendesk Incremental Export API
+  slug: zendesk-incremental-export-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-incremental-export-api-openapi.yml
+- filename: zendesk-incremental-skill-based-routing-api-openapi.yml
+  format: yaml
+  label: Zendesk Incremental Skill Based Routing API
+  slug: zendesk-incremental-skill-based-routing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-incremental-skill-based-routing-api-openapi.yml
+- filename: zendesk-object-triggers-api-openapi.yml
+  format: yaml
+  label: Zendesk Object Triggers API
+  slug: zendesk-object-triggers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-object-triggers-api-openapi.yml
+- filename: zendesk-skill-based-routing-api-openapi.yml
+  format: yaml
+  label: Zendesk Skill Based Routing API
+  slug: zendesk-skill-based-routing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-skill-based-routing-api-openapi.yml
+- filename: zendesk-ticket-comments-api-openapi.yml
+  format: yaml
+  label: Zendesk Ticket Comments API
+  slug: zendesk-ticket-comments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-ticket-comments-api-openapi.yml
+- filename: zendesk-ticket-skips-api-openapi.yml
+  format: yaml
+  label: Zendesk Ticket Skips API
+  slug: zendesk-ticket-skips-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendesk/openapi/zendesk-ticket-skips-api-openapi.yml
 - filename: zendesk-x-channel-api-openapi.yml
   format: yaml
   label: Zendesk X Channel API
@@ -511,8 +511,8 @@ slug: zendesk-trust-center
 source_filename: zendesk-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-06-20'\nmethod: searched\nprobe: false\nurl: https://www.zendesk.com/trust-center/\nnotes: >-\n  Zendesk operates a public Trust Center and a Conveyor-hosted trust portal for\n  on-demand, self-serve access to security artifacts (certifications, audit\n  reports, completed security questionnaires). The certifications below are\n  named on the Trust Center and Zendesk help articles. HIPAA support is available\n  as a deployed add-on with a Business Associate Agreement on qualifying plans;\n  PCI DSS handling relies on redaction tooling; FedRAMP is authorized at the\n  LI-SaaS level. Product-in-scope varies by compliance program (see reference).\ncertifications:\n  - SOC 2 Type II\n  - ISO 27001\n  - ISO 27018\n  - ISO 27701\n  - ISO 42001\n  - Cyber Essentials Plus\n  - FedRAMP (LI-SaaS)\n  - HIPAA (via BAA, add-on)\n  - PCI DSS\n  - GDPR\n  - CCPA/CPRA\nreferences:\n  - title: Zendesk Trust Center\n    url: https://www.zendesk.com/trust-center/\n  - title:\
-  \ Zendesk products in scope by compliance program\n    url: https://support.zendesk.com/hc/en-us/articles/10070156146842-Zendesk-products-in-scope-by-compliance-program\n  - title: Commitment to ISO 27001, 27018, 27701, and 42001\n    url: https://support.zendesk.com/hc/en-us/articles/4408828745626\nevidence:\n  - source: https://www.zendesk.com/trust-center/\n    keywords: [soc 2, iso 27001, iso 27018, fedramp, hipaa, trust center]\n"
+source_yaml: "generated: '2026-06-20'\nmethod: searched\nprobe: false\nurl: https://www.zendesk.com/trust-center/\nsource: https://www.zendesk.com/trust-center/\nnotes: >-\n  Zendesk operates a public Trust Center and a Conveyor-hosted trust portal for\n  on-demand, self-serve access to security artifacts (certifications, audit\n  reports, completed security questionnaires). The certifications below are\n  named on the Trust Center and Zendesk help articles. HIPAA support is available\n  as a deployed add-on with a Business Associate Agreement on qualifying plans;\n  PCI DSS handling relies on redaction tooling; FedRAMP is authorized at the\n  LI-SaaS level. Product-in-scope varies by compliance program (see reference).\ncertifications:\n  - SOC 2 Type II\n  - ISO 27001\n  - ISO 27018\n  - ISO 27701\n  - ISO 42001\n  - Cyber Essentials Plus\n  - FedRAMP (LI-SaaS)\n  - HIPAA (via BAA, add-on)\n  - PCI DSS\n  - GDPR\n  - CCPA/CPRA\nreferences:\n  - title: Zendesk Trust Center\n    url: https://www.zendesk.com/trust-center/\n\
+  \  - title: Zendesk products in scope by compliance program\n    url: https://support.zendesk.com/hc/en-us/articles/10070156146842-Zendesk-products-in-scope-by-compliance-program\n  - title: Commitment to ISO 27001, 27018, 27701, and 42001\n    url: https://support.zendesk.com/hc/en-us/articles/4408828745626\nevidence:\n  - source: https://www.zendesk.com/trust-center/\n    keywords: [soc 2, iso 27001, iso 27018, fedramp, hipaa, trust center]\n"
 source_yaml_url: https://artifacts.apis.io/zendesk/security/zendesk-trust-center.yml
 summary_line: SOC 2 Type II, ISO 27001, ISO 27018, ISO 27701, ISO 42001, Cyber Essentials Plus, FedRAMP (LI-SaaS), HIPAA (via BAA, add-on), PCI DSS, GDPR, CCPA/CPRA
 tags:

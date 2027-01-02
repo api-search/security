@@ -39,12 +39,6 @@ api_specs:
   slug: prompeteer-ai-score-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/prompeteer-ai/openapi/prompeteer-ai-score-api-openapi.yml
-- filename: prompeteer-ai-plants-api-openapi.yml
-  format: yaml
-  label: Mantar Plants API
-  slug: prompeteer-ai-plants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/prompeteer-ai/openapi/prompeteer-ai-plants-api-openapi.yml
 auth_types:
 - apiKey
 - http

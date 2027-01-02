@@ -1,42 +1,44 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: aheadgene.com
-  mx:
-  - mxbiz1.qq.com
-  - mxbiz2.qq.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:spf.mail.qq.com ~all
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: null
-  host: aheadgene.com
-  hsts: null
-  https: false
-  note: Apex presents a SELF-SIGNED certificate (empty subject and issuer, notBefore 2026-06-08, notAfter 2036-06-05); the TLS handshake fails verification, so https://aheadgene.com/ is unreachable to any ordinary client. Only the www host is usable.
-  tls_version: null
-- cert_expires: Nov  8 23:59:59 2026 GMT
-  cert_issuer: TrustAsia DV TLS RSA CA 2024
+- cert_expires: Feb  6 00:59:59 2027 GMT
   host: www.aheadgene.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: AheadGene Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for AheadGene, probed live across 2 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for AheadGene, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: AheadGene
 provider_slug: aheadgene
 slug: aheadgene-domain-security
 source_filename: aheadgene-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: aheadgene.com\n  https: false\n  tls_version: null\n  cert_expires: null\n  hsts: null\n  note: >-\n    Apex presents a SELF-SIGNED certificate (empty subject and issuer, notBefore 2026-06-08,\n    notAfter 2036-06-05); the TLS handshake fails verification, so https://aheadgene.com/ is\n    unreachable to any ordinary client. Only the www host is usable.\n- host: www.aheadgene.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  8 23:59:59 2026 GMT\n  hsts: false\n  cert_issuer: TrustAsia DV TLS RSA CA 2024\ndomains:\n- domain: aheadgene.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  mx: [mxbiz1.qq.com, mxbiz2.qq.com]\n  spf_record: v=spf1 include:spf.mail.qq.com ~all\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.aheadgene.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 00:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: aheadgene.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/aheadgene/security/aheadgene-domain-security.yml
 summary_line: TLSv1.3
 tags:

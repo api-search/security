@@ -39,6 +39,6 @@ tags:
 - Sleep
 - Wellness
 - Mental Health
-- Consumer Apps
-- Mobile Apps
+- Consumer App
+- Mobile App
 ---

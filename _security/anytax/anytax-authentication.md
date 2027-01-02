@@ -105,12 +105,6 @@ api_specs:
   slug: anytax-supporting-documents-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/anytax/openapi/anytax-supporting-documents-api-openapi.yml
-- filename: anytax-e-r-api-api-openapi.yml
-  format: yaml
-  label: AnyTax EÜR API
-  slug: anytax-e-r-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/anytax/openapi/anytax-e-r-api-api-openapi.yml
 auth_types:
 - apiKey
 - http

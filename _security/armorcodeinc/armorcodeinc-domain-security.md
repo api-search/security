@@ -1,18 +1,34 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa:
+  - 0 issue "amazon.com"
+  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: armorcode.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
 hosts:
-- cert_expires: Nov 28 05:09:45 2026 GMT
+- cert_expires: Jan 26 06:21:09 2027 GMT
   host: www.armorcode.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -27,7 +43,7 @@ slug: armorcodeinc-domain-security
 source_filename: armorcodeinc-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.armorcode.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 28 05:09:45 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: armorcode.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.armorcode.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 06:21:09 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: armorcode.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/armorcodeinc/security/armorcodeinc-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

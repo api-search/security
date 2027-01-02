@@ -63,12 +63,12 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Sage Authentication
+name: Sage Group plc Authentication
 name_suffix: Authentication
 oauth_flows:
 - authorizationCode
-overview: Sage secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode flow(s).
-provider_name: Sage
+overview: Sage Group plc secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode flow(s).
+provider_name: Sage Group plc
 provider_slug: sage
 scheme_count: 1
 schemes:

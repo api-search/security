@@ -1,20 +1,33 @@
 ---
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
+  - 0 issue "amazon.com"
   - 0 issue "digicert.com"
   - 0 issue "letsencrypt.org"
-  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: anchorprotocol.com
+  mta_sts: false
+  mx: 6
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Sep  1 22:48:02 2026 GMT
+- cert_expires: Mar  6 09:21:44 2027 GMT
   host: anchorprotocol.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -29,7 +42,7 @@ slug: anchor-protocol-domain-security
 source_filename: anchor-protocol-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: anchorprotocol.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  1 22:48:02 2026 GMT\n  hsts: null\ndomains:\n- domain: anchorprotocol.com\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: anchorprotocol.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 09:21:44 2027 GMT\n  hsts: null\ndomains:\n- domain: anchorprotocol.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 6\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/anchor-protocol/security/anchor-protocol-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -81,7 +81,7 @@ tags:
 - Publishers
 - News
 - Text-to-Speech
-- AI-voice
+- AI Voice
 - Content Distribution
 - Monetization
 - Accessibility

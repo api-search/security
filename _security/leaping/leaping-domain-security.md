@@ -5,7 +5,7 @@ domains:
   caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-12-22'
+    checked: '2026-12-20'
     published: false
   dnssec: false
   dnssec_validated: false
@@ -39,15 +39,9 @@ slug: leaping-domain-security
 source_filename: leaping-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.leaping.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  6 11:55:46 2027 GMT\n  hsts: false\ndomains:\n- domain: leaping.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-22'\n    published: false\n"
+source_yaml: "generated: '2026-12-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.leaping.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  6 11:55:46 2027 GMT\n  hsts: false\ndomains:\n- domain: leaping.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-20'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/leaping/security/leaping-domain-security.yml
 summary_line: TLSv1.3
 tags:
 - Company
-- Developer Tools
-- Debugging
-- Bug Resolution
-- Artificial Intelligence
-- Python
-- Testing
 ---

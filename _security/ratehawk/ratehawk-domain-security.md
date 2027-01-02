@@ -38,34 +38,87 @@ api_specs:
   url: https://artifacts.apis.io/ratehawk/openapi/ratehawk-prebook-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: ratehawk.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - facebook
+  - google
+  - miro
+  - notion
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: emergingtravel.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - google
+  - miro
+  - notion
+  - postman
 hosts:
-- cert_expires: Oct  6 15:32:51 2026 GMT
+- cert_expires: Feb  1 15:27:05 2027 GMT
   host: www.ratehawk.com
   hsts: true
   hsts_max_age: 2592000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct  1 11:27:15 2026 GMT
+- cert_expires: Jan 27 17:01:30 2027 GMT
   host: docs.emergingtravel.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - cert_expires: Feb 23 09:17:17 2027 GMT
   host: api.worldota.net
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -80,7 +133,8 @@ slug: ratehawk-domain-security
 source_filename: ratehawk-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ratehawk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 15:32:51 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: docs.emergingtravel.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  1 11:27:15 2026 GMT\n  hsts: false\n- host: api.worldota.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 09:17:17 2027 GMT\n  hsts: false\ndomains:\n- domain: ratehawk.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: emergingtravel.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ratehawk.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 15:27:05 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: docs.emergingtravel.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 17:01:30 2027 GMT\n  hsts: false\n- host: api.worldota.net\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 09:17:17 2027 GMT\n  hsts: false\ndomains:\n- domain: ratehawk.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - facebook\n\
+  \  - google\n  - miro\n  - notion\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: emergingtravel.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - google\n  - miro\n  - notion\n  - postman\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ratehawk/security/ratehawk-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

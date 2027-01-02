@@ -169,5 +169,5 @@ tags:
 - Architecture
 - Change Management
 - MCP
-- SaaS
+- Software-as-a-Service
 ---

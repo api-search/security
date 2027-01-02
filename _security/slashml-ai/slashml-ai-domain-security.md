@@ -114,7 +114,7 @@ tags:
 - AI Agents
 - Agent Memory
 - Context Engineering
-- Model Context Protocol
+- MCP
 - Redaction
 - Code Search
 - Developer Tools

@@ -1,17 +1,36 @@
 ---
+api_specs:
+- filename: notary-openapi-generated.yml
+  format: yaml
+  label: Notary Project API
+  slug: notary-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notary/openapi/_ae-authored/notary-openapi-generated.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: notaryproject.dev
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Aug 16 16:37:38 2026 GMT
+- cert_expires: Feb 12 14:04:45 2027 GMT
   host: notaryproject.dev
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -26,7 +45,7 @@ slug: notary-domain-security
 source_filename: notary-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: notaryproject.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 16 16:37:38 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: notaryproject.dev\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: notaryproject.dev\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 14:04:45 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: notaryproject.dev\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/notary/security/notary-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:

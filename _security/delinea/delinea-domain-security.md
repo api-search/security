@@ -594,40 +594,231 @@ api_specs:
   slug: delinea-workflow-templates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/delinea/openapi/delinea-workflow-templates-api-openapi.yml
+- filename: centrify-apis-api-openapi.yml
+  format: yaml
+  label: Centrify APIs API
+  slug: centrify-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-apis-api-openapi.yml
+- filename: centrify-application-management-api-openapi.yml
+  format: yaml
+  label: Centrify Application Management API
+  slug: centrify-application-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-application-management-api-openapi.yml
+- filename: centrify-authentication-api-openapi.yml
+  format: yaml
+  label: Centrify Authentication API
+  slug: centrify-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-authentication-api-openapi.yml
+- filename: centrify-cloud-user-management-api-openapi.yml
+  format: yaml
+  label: Centrify Cloud User Management API
+  slug: centrify-cloud-user-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-cloud-user-management-api-openapi.yml
+- filename: centrify-core-services-api-openapi.yml
+  format: yaml
+  label: Centrify Core Services API
+  slug: centrify-core-services-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-core-services-api-openapi.yml
+- filename: centrify-dataset-api-openapi.yml
+  format: yaml
+  label: Centrify Dataset API
+  slug: centrify-dataset-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-dataset-api-openapi.yml
+- filename: centrify-device-management-api-openapi.yml
+  format: yaml
+  label: Centrify Device Management API
+  slug: centrify-device-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-device-management-api-openapi.yml
+- filename: centrify-directory-services-api-openapi.yml
+  format: yaml
+  label: Centrify Directory Services API
+  slug: centrify-directory-services-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-directory-services-api-openapi.yml
+- filename: centrify-file-api-openapi.yml
+  format: yaml
+  label: Centrify File API
+  slug: centrify-file-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-file-api-openapi.yml
+- filename: centrify-getdiscoveryprofiles-api-openapi.yml
+  format: yaml
+  label: Centrify Get Discovery Profiles API
+  slug: centrify-getdiscoveryprofiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-getdiscoveryprofiles-api-openapi.yml
+- filename: centrify-getdiscoverystatus-api-openapi.yml
+  format: yaml
+  label: Centrify Get Discovery Status API
+  slug: centrify-getdiscoverystatus-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-getdiscoverystatus-api-openapi.yml
+- filename: centrify-getroleapps-api-openapi.yml
+  format: yaml
+  label: Centrify Get Role Apps API
+  slug: centrify-getroleapps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-getroleapps-api-openapi.yml
+- filename: centrify-getscript-api-openapi.yml
+  format: yaml
+  label: Centrify Get Script API
+  slug: centrify-getscript-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-getscript-api-openapi.yml
+- filename: centrify-getssotoken-api-openapi.yml
+  format: yaml
+  label: Centrify Get SSO Token API
+  slug: centrify-getssotoken-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-getssotoken-api-openapi.yml
+- filename: centrify-handleappclick-api-openapi.yml
+  format: yaml
+  label: Centrify Handle App Click API
+  slug: centrify-handleappclick-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-handleappclick-api-openapi.yml
+- filename: centrify-jumpterm-api-openapi.yml
+  format: yaml
+  label: Centrify Jumpterm API
+  slug: centrify-jumpterm-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-jumpterm-api-openapi.yml
+- filename: centrify-reports-api-openapi.yml
+  format: yaml
+  label: Centrify Reports API
+  slug: centrify-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-reports-api-openapi.yml
+- filename: centrify-resource-management-api-openapi.yml
+  format: yaml
+  label: Centrify Resource Management API
+  slug: centrify-resource-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-resource-management-api-openapi.yml
+- filename: centrify-role-management-api-openapi.yml
+  format: yaml
+  label: Centrify Role Management API
+  slug: centrify-role-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-role-management-api-openapi.yml
+- filename: centrify-rules-api-openapi.yml
+  format: yaml
+  label: Centrify Rules API
+  slug: centrify-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-rules-api-openapi.yml
+- filename: centrify-rundiscovery-api-openapi.yml
+  format: yaml
+  label: Centrify Run Discovery API
+  slug: centrify-rundiscovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-rundiscovery-api-openapi.yml
+- filename: centrify-serveragent-api-openapi.yml
+  format: yaml
+  label: Centrify Server Agent API
+  slug: centrify-serveragent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-serveragent-api-openapi.yml
+- filename: centrify-setapplicationpermissions-api-openapi.yml
+  format: yaml
+  label: Centrify Set Application Permissions API
+  slug: centrify-setapplicationpermissions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-setapplicationpermissions-api-openapi.yml
+- filename: centrify-user-management-api-openapi.yml
+  format: yaml
+  label: Centrify User Management API
+  slug: centrify-user-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-user-management-api-openapi.yml
+- filename: centrify-workflow-management-api-openapi.yml
+  format: yaml
+  label: Centrify Workflow Management API
+  slug: centrify-workflow-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/delinea/openapi/centrify-workflow-management-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "pki.goog"
-  - 0 issue "sectigo.com"
-  - 0 issue "amazon.com"
+- bimi: true
+  caa:
   - 0 issue "digicert.com"
   - 0 issue "globalsign.com"
   - 0 issue "godaddy.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog"
+  - 0 issue "sectigo.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: delinea.com
+  mta_sts: true
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: true
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - openai
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: secretsvaultcloud.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Dec  2 16:06:38 2026 GMT
+- cert_expires: Jan 30 18:37:51 2027 GMT
   host: delinea.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov 24 23:59:59 2026 GMT
+- cert_expires: Apr 26 23:59:59 2027 GMT
   host: docs.delinea.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    - h3
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - host: secretsvaultcloud.com
   https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -641,7 +832,8 @@ slug: delinea-domain-security
 source_filename: delinea-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-03'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: delinea.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  2 16:06:38 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.delinea.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 24 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: secretsvaultcloud.com\n  https: false\ndomains:\n- domain: delinea.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"godaddy.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: secretsvaultcloud.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: delinea.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 18:37:51 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.delinea.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    - h3\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 26 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: secretsvaultcloud.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: delinea.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n\
+  \  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - openai\n  mx: 1\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: secretsvaultcloud.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/delinea/security/delinea-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -650,4 +842,11 @@ tags:
 - Identity Security
 - DevOps
 - Cybersecurity
+- Identity
+- Identity and Access Management
+- Authentication
+- SSO
+- Multi-Factor Authentication
+- Security
+- Zero Trust
 ---

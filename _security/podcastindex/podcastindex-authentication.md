@@ -76,11 +76,11 @@ kind: authentication
 layout: security
 mechanism_count: 4
 method: derived
-name: PodcastIndex Authentication
+name: Podcast Index LLC Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: PodcastIndex secures its APIs with apiKey across 4 declared security schemes, as derived from its OpenAPI definitions.
-provider_name: PodcastIndex
+overview: Podcast Index LLC secures its APIs with apiKey across 4 declared security schemes, as derived from its OpenAPI definitions.
+provider_name: Podcast Index LLC
 provider_slug: podcastindex
 scheme_count: 4
 schemes:
@@ -145,4 +145,6 @@ tags:
 - Podcast Index
 - Discovery
 - Open Data
+- OpenAPI
+- Free
 ---

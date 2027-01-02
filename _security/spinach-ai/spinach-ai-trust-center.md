@@ -21,12 +21,12 @@ source_yaml_url: https://artifacts.apis.io/spinach-ai/security/spinach-ai-trust-
 summary_line: SOC 2, HIPAA, GDPR
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - Meeting Assistant
 - Meeting Notes
 - Transcription
 - Productivity
-- Model Context Protocol
+- MCP
 - Collaboration
 trust_url: https://www.spinach.ai/security
 ---

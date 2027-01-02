@@ -38,7 +38,8 @@ api_specs:
   url: https://artifacts.apis.io/channable/openapi/channable-transporters-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
   - 0 issuewild "comodoca.com"
   - 0 issuewild "digicert.com"
   - 0 issuewild "letsencrypt.org"
@@ -47,24 +48,47 @@ domains:
   - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: channable.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - facebook
+  - google
+  - miro
+  - notion
+  - slack
 hosts:
-- cert_expires: Oct 14 16:21:36 2026 GMT
+- cert_expires: Feb 16 21:54:58 2027 GMT
   host: www.channable.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 25 16:35:19 2026 GMT
+- cert_expires: Jan 24 07:07:48 2027 GMT
   host: docs.channable.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 27 13:52:26 2026 GMT
+- cert_expires: Mar 12 18:05:10 2027 GMT
   host: api.channable.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -79,7 +103,8 @@ slug: channable-domain-security
 source_filename: channable-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.channable.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 14 16:21:36 2026 GMT\n  hsts: null\n- host: docs.channable.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 16:35:19 2026 GMT\n  hsts: false\n- host: api.channable.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 13:52:26 2026 GMT\n  hsts: false\ndomains:\n- domain: channable.com\n  dnssec: true\n  caa:\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.channable.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 21:54:58 2027 GMT\n  hsts: null\n- host: docs.channable.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 07:07:48 2027 GMT\n  hsts: false\n- host: api.channable.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 18:05:10 2027 GMT\n  hsts: false\ndomains:\n- domain: channable.com\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - facebook\n  - google\n  - miro\n\
+  \  - notion\n  - slack\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/channable/security/channable-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

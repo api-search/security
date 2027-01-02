@@ -470,27 +470,48 @@ api_specs:
   url: https://artifacts.apis.io/harri/openapi/harri-job-title-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: harri.com
+  mta_sts: true
+  mx: 4
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - anthropic
+  - google
+  - microsoft
+  - miro
 hosts:
-- cert_expires: Sep 15 23:59:59 2026 GMT
+- cert_expires: May 24 04:49:36 2027 GMT
   host: harri.com
-  hsts: null
+  hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Aug 29 08:21:56 2026 GMT
+- cert_expires: Jan 16 01:58:02 2027 GMT
   host: developer.harri.com
-  hsts: null
+  hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov  8 23:59:59 2026 GMT
+- cert_expires: Mar 26 23:59:59 2027 GMT
   host: gateway.harri.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -505,7 +526,7 @@ slug: harri-domain-security
 source_filename: harri-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: harri.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 23:59:59 2026 GMT\n  hsts: null\n- host: developer.harri.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 29 08:21:56 2026 GMT\n  hsts: null\n- host: gateway.harri.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  8 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: harri.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: harri.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 24 04:49:36 2027 GMT\n  hsts: false\n- host: developer.harri.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 01:58:02 2027 GMT\n  hsts: false\n- host: gateway.harri.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 26 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: harri.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - google\n  - microsoft\n  - miro\n  mx: 4\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/harri/security/harri-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

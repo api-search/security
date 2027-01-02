@@ -48,9 +48,10 @@ api_specs:
   slug: runpod-network-volumes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/runpod/openapi/runpod-network-volumes-api-openapi.yml
-certification_count: 3
+certification_count: 4
 certifications:
 - SOC 2
+- ISO 27001
 - HIPAA
 - GDPR
 description: ''
@@ -58,16 +59,16 @@ kind: trust-center
 layout: security
 name: RunPod Trust Center
 name_suffix: Trust Center
-overview: RunPod maintains a public trust center documenting SOC 2, HIPAA, and GDPR compliance.
+overview: RunPod maintains a public trust center documenting SOC 2, ISO 27001, HIPAA, and GDPR compliance.
 provider_name: RunPod
 provider_slug: runpod
 slug: runpod-trust-center
 source_filename: runpod-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://trust.runpod.io/\nurl: https://trust.runpod.io/\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://trust.runpod.io/\n  keywords:\n  - soc 2\n  - hipaa\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-12'\nmethod: searched\nprobe: true\nsource: https://trust.runpod.io/\nurl: https://trust.runpod.io/\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- GDPR\nevidence:\n- source: https://trust.runpod.io/\n  keywords:\n  - soc 2\n  - iso/iec 27001\n  - hipaa\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/runpod/security/runpod-trust-center.yml
-summary_line: SOC 2, HIPAA, GDPR
+summary_line: SOC 2, ISO 27001, HIPAA, GDPR
 tags:
 - Artificial Intelligence
 - Cloud

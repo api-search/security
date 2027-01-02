@@ -1,43 +1,43 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
-  dmarc_policy: null
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: speschina.com
-  mx:
-  - mxn.mxhichina.com
-  - mxw.mxhichina.com
-  mx_provider: Alibaba Cloud (Aliyun / mxhichina)
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- a_record: 118.178.138.165
-  cert_expires: '2027-03-08'
-  cert_issuer: C=CN, O=Beijing Xinchacha Credit Management Co., Ltd., CN=Xcc Trust DV SSL CA
+- cert_expires: Mar  8 01:33:25 2027 GMT
   host: www.speschina.com
-  hsts: false
-  hsts_max_age: null
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- host: speschina.com
-  https: false
-  note: apex resolves (121.43.159.115) but 443 connection times out; only the www host serves
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: SPES (speschina) Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for SPES (speschina), probed live across 2 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+overview: 'Domain security posture for SPES (speschina), probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
 provider_name: SPES (speschina)
 provider_slug: speschina
 slug: speschina-domain-security
 source_filename: speschina-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: dig + openssl s_client + curl HEAD (apex https://speschina.com times out on 443; www host serves)\nhosts:\n- host: www.speschina.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: 'C=CN, O=Beijing Xinchacha Credit Management Co., Ltd., CN=Xcc Trust DV SSL CA'\n  cert_expires: '2027-03-08'\n  hsts: false\n  hsts_max_age: null\n  a_record: 118.178.138.165\n- host: speschina.com\n  https: false\n  note: apex resolves (121.43.159.115) but 443 connection times out; only the www host serves\ndomains:\n- domain: speschina.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dmarc_policy: null\n  mx:\n  - mxn.mxhichina.com\n  - mxw.mxhichina.com\n  mx_provider: Alibaba Cloud (Aliyun / mxhichina)\nnotes: >-\n  Consumer brand marketing site (Vue/ElementUI SPA) hosted on Alibaba Cloud in China; no\n  public API surface. No HSTS, no CAA, no DNSSEC, and no SPF/DMARC email-authentication\n  records were published at probe\
-  \ time. Absence of these records is recorded data, not an error.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.speschina.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 01:33:25 2027 GMT\n  hsts: null\ndomains:\n- domain: speschina.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/speschina/security/speschina-domain-security.yml
 summary_line: TLSv1.3
 tags:

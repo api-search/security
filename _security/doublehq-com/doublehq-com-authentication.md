@@ -177,5 +177,5 @@ tags:
 - Month-End Close
 - Practice Management
 - Fintech
-- Model Context Protocol
+- MCP
 ---

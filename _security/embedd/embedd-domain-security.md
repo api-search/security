@@ -38,7 +38,7 @@ tags:
 - Semiconductors
 - Embedded Systems
 - Developer Tools
-- Digital Twins
+- Digital Twin
 - Device Tree
 - Hardware Abstraction Layer
 - Firmware

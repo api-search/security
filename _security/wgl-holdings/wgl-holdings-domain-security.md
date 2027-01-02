@@ -1,48 +1,77 @@
 ---
 description: ''
 domains:
-- caa: []
-  dmarc: false
-  dnssec: false
-  domain: wglholdings.com
-  spf: true
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
-  domain: washingtongas.com
+  dnssec_validated: false
+  domain: wglholdings.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: wglenergy.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
+  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Aug  2 20:27:37 2026 GMT
+- cert_expires: Jan 14 03:59:45 2027 GMT
   host: www.wglholdings.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep  6 03:00:22 2026 GMT
-  host: www.washingtongas.com
-  hsts: false
+- cert_expires: Apr 23 23:59:59 2027 GMT
+  host: www.wglenergy.com
+  hsts: true
+  hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- host: www.wglenergy.com
-  hsts: null
-  https: true
-  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)'
+- host: www.wgl.com
+  https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: WGL Holdings Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for WGL Holdings, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for WGL Holdings, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: WGL Holdings
 provider_slug: wgl-holdings
 slug: wgl-holdings-domain-security
 source_filename: wgl-holdings-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.wglholdings.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  2 20:27:37 2026 GMT\n  hsts: null\n- host: www.washingtongas.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 03:00:22 2026 GMT\n  hsts: false\n- host: www.wglenergy.com\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get\n    local issuer certificate (_ssl.c:1082)'\n  hsts: null\ndomains:\n- domain: wglholdings.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: washingtongas.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.wglholdings.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 03:59:45 2027 GMT\n  hsts: null\n- host: www.wglenergy.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 23 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.wgl.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: wglholdings.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: wglenergy.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\
+  \ []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/wgl-holdings/security/wgl-holdings-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Energy
 - Natural Gas

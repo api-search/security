@@ -84,6 +84,42 @@ api_specs:
   slug: deskcrew-io-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-webhooks-api-openapi.yml
+- filename: deskcrew-io-change-feed-api-openapi.yml
+  format: yaml
+  label: DeskCrew Change feed API
+  slug: deskcrew-io-change-feed-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-change-feed-api-openapi.yml
+- filename: deskcrew-io-deskcrew-apps-api-openapi.yml
+  format: yaml
+  label: DeskCrew DeskCrew apps API
+  slug: deskcrew-io-deskcrew-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-deskcrew-apps-api-openapi.yml
+- filename: deskcrew-io-error-reports-api-openapi.yml
+  format: yaml
+  label: DeskCrew Error reports API
+  slug: deskcrew-io-error-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-error-reports-api-openapi.yml
+- filename: deskcrew-io-feedback-api-openapi.yml
+  format: yaml
+  label: DeskCrew Feedback API
+  slug: deskcrew-io-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-feedback-api-openapi.yml
+- filename: deskcrew-io-help-articles-api-openapi.yml
+  format: yaml
+  label: DeskCrew Help articles API
+  slug: deskcrew-io-help-articles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-help-articles-api-openapi.yml
+- filename: deskcrew-io-rewards-api-openapi.yml
+  format: yaml
+  label: DeskCrew Rewards API
+  slug: deskcrew-io-rewards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/deskcrew-io/openapi/deskcrew-io-rewards-api-openapi.yml
 certification_count: 2
 certifications:
 - SOC 2
@@ -100,7 +136,7 @@ slug: deskcrew-io-trust-center
 source_filename: deskcrew-io-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-11-05'\nmethod: searched\nprobe: true\nsource: https://deskcrew.io/security\nurl: https://deskcrew.io/security\ncertifications:\n- SOC 2\n- ISO 27001\nevidence:\n- source: https://deskcrew.io/security\n  keywords:\n  - soc 2\n  - iso 27001\n"
+source_yaml: "generated: '2026-12-27'\nmethod: searched\nprobe: true\nsource: https://deskcrew.io/security\nurl: https://deskcrew.io/security\ncertifications:\n- SOC 2\n- ISO 27001\nevidence:\n- source: https://deskcrew.io/security\n  keywords:\n  - soc 2\n  - iso 27001\n"
 source_yaml_url: https://artifacts.apis.io/deskcrew-io/security/deskcrew-io-trust-center.yml
 summary_line: SOC 2, ISO 27001
 tags:

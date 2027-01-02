@@ -49,7 +49,7 @@ tags:
 - Contract Research Organization
 - Artificial Intelligence
 - AI Agents
-- Digital Twins
+- Digital Twin
 - Oncology
 - Healthcare
 - Life Sciences

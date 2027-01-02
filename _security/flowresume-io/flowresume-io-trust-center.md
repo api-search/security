@@ -392,11 +392,11 @@ source_yaml_url: https://artifacts.apis.io/flowresume-io/security/flowresume-io-
 summary_line: GDPR
 tags:
 - Company
-- Resumes
+- Resume
 - Careers
 - Job Search
 - Artificial Intelligence
-- Model Context Protocol
+- MCP
 - Cover Letters
 - Productivity
 trust_url: https://flowresume.io/trust/

@@ -44,77 +44,105 @@ api_specs:
   url: https://artifacts.apis.io/efi-bank/openapi/efi-bank-pix-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: sejaefi.com.br
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:spf.protection.outlook.com include:_spf.salesforce.com -all
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - amazon-ses
+  - anthropic
+  - apple
+  - atlassian
+  - dropbox
+  - google
+  - microsoft
+  - openai
+  - slack
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: efipay.com.br
+  mta_sts: false
+  mx: 1
+  null_mx: true
   spf: true
-  spf_record: v=spf1 -all
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - globalsign
+  - google
 hosts:
-- cert_expires: Aug 14 11:15:13 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
+- cert_expires: Feb  7 15:19:50 2027 GMT
   host: sejaefi.com.br
-  hsts: false
-  http_status: 200
+  hsts: null
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Aug 17 12:21:14 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
+- cert_expires: Feb 11 04:11:18 2027 GMT
   host: dev.efipay.com.br
   hsts: true
   hsts_max_age: 31536000
-  hsts_preload: true
-  http_status: 200
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Dec  6 17:16:54 2026 GMT
-  cert_issuer: GlobalSign RSA OV SSL CA 2018
+- cert_expires: May 27 19:28:21 2027 GMT
   host: pix.api.efipay.com.br
-  hsts: false
+  hsts: null
   https: true
-  mtls_required: true
-  note: Mutual TLS client certificate required; plain HTTPS request without a client cert does not return a normal HTTP response.
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Dec  6 17:16:54 2026 GMT
-  cert_issuer: GlobalSign RSA OV SSL CA 2018
-  host: cobrancas.api.efipay.com.br
-  hsts: false
-  http_status: 404
-  https: true
-  mtls_required: false
-  note: Root path returns 404; the API is served under versioned paths (e.g. /v1/authorize).
-  tls_version: TLSv1.3
-- cert_expires: Dec  6 17:16:54 2026 GMT
-  cert_issuer: GlobalSign RSA OV SSL CA 2018
-  host: openfinance.api.efipay.com.br
-  hsts: false
-  https: true
-  mtls_required: true
-  note: Mutual TLS client certificate required on every request.
-  tls_version: TLSv1.3
-hosts_probed: 5
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Efí Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Efí, probed live across 5 host(s) and 2 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Efí, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Efí
 provider_slug: efi-bank
 slug: efi-bank-domain-security
 source_filename: efi-bank-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: sejaefi.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: Google Trust Services (WE1)\n  cert_expires: Aug 14 11:15:13 2026 GMT\n  hsts: false\n  http_status: 200\n- host: dev.efipay.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: Google Trust Services (WE1)\n  cert_expires: Aug 17 12:21:14 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_preload: true\n  http_status: 200\n- host: pix.api.efipay.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: GlobalSign RSA OV SSL CA 2018\n  cert_expires: Dec  6 17:16:54 2026 GMT\n  hsts: false\n  mtls_required: true\n  note: Mutual TLS client certificate required; plain HTTPS request without a client cert does not return a normal HTTP response.\n- host: cobrancas.api.efipay.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: GlobalSign RSA OV SSL CA 2018\n  cert_expires:\
-  \ Dec  6 17:16:54 2026 GMT\n  hsts: false\n  mtls_required: false\n  http_status: 404\n  note: Root path returns 404; the API is served under versioned paths (e.g. /v1/authorize).\n- host: openfinance.api.efipay.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: GlobalSign RSA OV SSL CA 2018\n  cert_expires: Dec  6 17:16:54 2026 GMT\n  hsts: false\n  mtls_required: true\n  note: Mutual TLS client certificate required on every request.\ndomains:\n- domain: sejaefi.com.br\n  dnssec: true\n  caa: []\n  spf: true\n  spf_record: v=spf1 include:spf.protection.outlook.com include:_spf.salesforce.com -all\n  dmarc: true\n  dmarc_policy: reject\n- domain: efipay.com.br\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: v=spf1 -all\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: sejaefi.com.br\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 15:19:50 2027 GMT\n  hsts: null\n- host: dev.efipay.com.br\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 04:11:18 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: pix.api.efipay.com.br\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 27 19:28:21 2027 GMT\n  hsts: null\ndomains:\n- domain: sejaefi.com.br\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - amazon-ses\n \
+  \ - anthropic\n  - apple\n  - atlassian\n  - dropbox\n  - google\n  - microsoft\n  - openai\n  - slack\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: efipay.com.br\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - globalsign\n  - google\n  mx: 1\n  null_mx: true\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/efi-bank/security/efi-bank-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

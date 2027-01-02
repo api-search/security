@@ -1,0 +1,112 @@
+---
+api_specs:
+- filename: fivesocket-com-accounts-api-openapi.yml
+  format: yaml
+  label: FiveSocket Accounts API
+  slug: fivesocket-com-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fivesocket-com/openapi/fivesocket-com-accounts-api-openapi.yml
+- filename: fivesocket-com-market-api-openapi.yml
+  format: yaml
+  label: FiveSocket Market API
+  slug: fivesocket-com-market-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fivesocket-com/openapi/fivesocket-com-market-api-openapi.yml
+- filename: fivesocket-com-ready-api-openapi.yml
+  format: yaml
+  label: FiveSocket Ready API
+  slug: fivesocket-com-ready-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fivesocket-com/openapi/fivesocket-com-ready-api-openapi.yml
+- filename: fivesocket-com-server-verifications-api-openapi.yml
+  format: yaml
+  label: FiveSocket Server Verifications API
+  slug: fivesocket-com-server-verifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fivesocket-com/openapi/fivesocket-com-server-verifications-api-openapi.yml
+description: ''
+domains:
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-29'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: fivesocket.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
+hosts:
+- cert_expires: Feb 23 03:50:36 2027 GMT
+  host: fivesocket.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb  7 15:06:46 2027 GMT
+  host: docs.fivesocket.com
+  hsts: false
+  https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb  7 11:27:18 2027 GMT
+  host: api.fivesocket.com
+  hsts: null
+  https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+hosts_probed: 3
+kind: domain-security
+layout: security
+method: probed
+name: FiveSocket Domain Security
+name_suffix: Domain Security
+overview: 'Domain security posture for FiveSocket, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=none).'
+provider_name: FiveSocket
+provider_slug: fivesocket-com
+slug: fivesocket-com-domain-security
+source_filename: fivesocket-com-domain-security.yml
+source_heading: Domain Security
+source_url: ''
+source_yaml: "generated: '2026-12-29'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: fivesocket.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 03:50:36 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.fivesocket.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 15:06:46 2027 GMT\n  hsts: false\n- host: api.fivesocket.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 11:27:18 2027 GMT\n  hsts: null\ndomains:\n- domain: fivesocket.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  mx:\
+  \ 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-29'\n    published: false\n"
+source_yaml_url: https://artifacts.apis.io/fivesocket-com/security/fivesocket-com-domain-security.yml
+summary_line: TLSv1.3 · HSTS · DMARC
+tags:
+- Fintech
+- Trading
+- Meta Trader
+- Cloud
+- Forex
+- API
+- MetaTrader
+---

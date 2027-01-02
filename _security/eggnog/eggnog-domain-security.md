@@ -37,8 +37,8 @@ tags:
 - Company
 - Artificial Intelligence
 - Entertainment
-- Consumer Apps
+- Consumer App
 - Generative Video
-- Mobile Apps
+- Mobile App
 - Y Combinator
 ---

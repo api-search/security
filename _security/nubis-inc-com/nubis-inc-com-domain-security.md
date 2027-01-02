@@ -46,7 +46,7 @@ source_yaml_url: https://artifacts.apis.io/nubis-inc-com/security/nubis-inc-com-
 summary_line: TLSv1.2 · DMARC
 tags:
 - Company
-- Optical Interconnects
+- Optical Interconnect
 - Co-Packaged Optics
 - Data Center
 - Semiconductors

@@ -37,9 +37,9 @@ tags:
 - Company
 - Artificial Intelligence
 - AI Agents
-- CPG
+- Consumer Packaged Goods
 - E-Commerce
-- Inventory Management
+- Inventory
 - Order Management
 - Logistics
 - Y Combinator

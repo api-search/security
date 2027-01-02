@@ -12,18 +12,6 @@ api_specs:
   slug: microsoft-azure-bastion-bastionshareablelink-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-bastion/openapi/microsoft-azure-bastion-bastionshareablelink-api-openapi.yml
-- filename: microsoft-azure-bastion-bastion-hosts-api-openapi.yml
-  format: yaml
-  label: Azure Bastion Bastion Hosts API
-  slug: microsoft-azure-bastion-bastion-hosts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-bastion/openapi/microsoft-azure-bastion-bastion-hosts-api-openapi.yml
-- filename: microsoft-azure-bastion-operations-api-openapi.yml
-  format: yaml
-  label: Azure Bastion Operations API
-  slug: microsoft-azure-bastion-operations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-bastion/openapi/microsoft-azure-bastion-operations-api-openapi.yml
 certification_count: 1
 certifications:
 - GDPR
@@ -39,7 +27,7 @@ slug: microsoft-azure-bastion-trust-center
 source_filename: microsoft-azure-bastion-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-11-05'\nmethod: searched\nprobe: true\nsource: https://www.microsoft.com/en-us/trust-center\nurl: https://www.microsoft.com/en-us/trust-center\ncertifications:\n- GDPR\nevidence:\n- source: https://www.microsoft.com/en-us/trust-center\n  keywords:\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-11-12'\nmethod: searched\nprobe: true\nsource: https://www.microsoft.com/en-us/trust-center\nurl: https://www.microsoft.com/en-us/trust-center\ncertifications:\n- GDPR\nevidence:\n- source: https://www.microsoft.com/en-us/trust-center\n  keywords:\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/microsoft-azure-bastion/security/microsoft-azure-bastion-trust-center.yml
 summary_line: GDPR
 tags:

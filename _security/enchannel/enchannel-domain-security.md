@@ -1,19 +1,30 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-12-01'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: enchannel.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
-- cert_expires: Jan  3 05:18:42 2027 GMT
+- cert_expires: Mar  3 06:12:24 2027 GMT
   host: enchannel.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -28,7 +39,7 @@ slug: enchannel-domain-security
 source_filename: enchannel-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-01'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: enchannel.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  3 05:18:42 2027 GMT\n  hsts: false\ndomains:\n- domain: enchannel.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-01'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: enchannel.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 06:12:24 2027 GMT\n  hsts: false\ndomains:\n- domain: enchannel.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/enchannel/security/enchannel-domain-security.yml
 summary_line: TLSv1.3
 tags:

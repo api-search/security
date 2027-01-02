@@ -1,17 +1,31 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: bridgewire.cloud
-  spf: false
+  mta_sts: false
+  mx: 1
+  null_mx: false
+  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Dec 27 19:09:03 2026 GMT
+- cert_expires: Feb 25 18:19:28 2027 GMT
   host: bridgewire.cloud
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -19,14 +33,14 @@ layout: security
 method: probed
 name: Bridgewire Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Bridgewire, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=none).'
+overview: 'Domain security posture for Bridgewire, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Bridgewire
 provider_slug: bridgewire
 slug: bridgewire-domain-security
 source_filename: bridgewire-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bridgewire.cloud\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 27 19:09:03 2026 GMT\n  hsts: false\ndomains:\n- domain: bridgewire.cloud\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bridgewire.cloud\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 18:19:28 2027 GMT\n  hsts: false\ndomains:\n- domain: bridgewire.cloud\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bridgewire/security/bridgewire-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

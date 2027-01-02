@@ -20,7 +20,7 @@ source_yaml_url: https://artifacts.apis.io/crimson-law/security/crimson-law-trus
 summary_line: SOC 2, GDPR
 tags:
 - Company
-- Legal Technology
+- Legal Tech
 - Artificial Intelligence
 - Litigation
 - Arbitration

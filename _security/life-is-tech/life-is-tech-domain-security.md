@@ -1,61 +1,47 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: life-is-tech.com
+  mta_sts: false
+  mx: 7
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: none
-  dnssec: false
-  domain: lifeistech-lesson.jp
-  spf: false
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Oct 23 23:59:59 2026 GMT
+- cert_expires: Mar 25 23:59:59 2027 GMT
   host: life-is-tech.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 23 23:59:59 2026 GMT
-  host: camp.life-is-tech.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 23 23:59:59 2026 GMT
-  host: members.life-is-tech.com
-  hsts: true
-  hsts_max_age: 63072000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Nov 16 09:43:10 2026 GMT
-  host: dx.life-is-tech.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Jan  7 23:59:59 2027 GMT
-  host: lifeistech-lesson.jp
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 5
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Life is Tech Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Life is Tech, probed live across 5 host(s) and 2 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Life is Tech, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: Life is Tech
 provider_slug: life-is-tech
 slug: life-is-tech-domain-security
 source_filename: life-is-tech-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml hosts and the company's public product hosts\nnote: >-\n  Life is Tech publishes no API host, so there are no OpenAPI servers[] to probe. The hosts\n  below are the corporate site and the four public product sites linked from the homepage.\nhosts:\n- host: life-is-tech.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 23:59:59 2026 GMT\n  hsts: false\n- host: camp.life-is-tech.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 23:59:59 2026 GMT\n  hsts: false\n- host: members.life-is-tech.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: dx.life-is-tech.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 16 09:43:10 2026 GMT\n  hsts: false\n- host: lifeistech-lesson.jp\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  7 23:59:59 2027 GMT\n  hsts: false\n\
-  domains:\n- domain: life-is-tech.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: lifeistech-lesson.jp\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: life-is-tech.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 25 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: life-is-tech.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 7\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/life-is-tech/security/life-is-tech-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3
 tags:
 - Company
 - Education

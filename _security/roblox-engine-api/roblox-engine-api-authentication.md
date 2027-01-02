@@ -3,12 +3,6 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: roblox-engine-api-assets-api-openapi.yml
-  format: yaml
-  label: Roblox Engine API Assets API
-  slug: roblox-engine-api-assets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/roblox-engine-api/openapi/roblox-engine-api-assets-api-openapi.yml
 - filename: roblox-engine-api-groups-api-openapi.yml
   format: yaml
   label: Roblox Engine API Groups API
@@ -195,12 +189,6 @@ api_specs:
   slug: roblox-engine-api-private-servers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/roblox-engine-api/openapi/roblox-engine-api-private-servers-api-openapi.yml
-- filename: roblox-engine-api-recommendations-api-openapi.yml
-  format: yaml
-  label: Roblox Engine API Recommendations API
-  slug: roblox-engine-api-recommendations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/roblox-engine-api/openapi/roblox-engine-api-recommendations-api-openapi.yml
 - filename: roblox-engine-api-research-api-openapi.yml
   format: yaml
   label: Roblox Engine API Research API
@@ -237,12 +225,6 @@ api_specs:
   slug: roblox-engine-api-thumbnails-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/roblox-engine-api/openapi/roblox-engine-api-thumbnails-api-openapi.yml
-- filename: roblox-engine-api-toolbox-service-api-openapi.yml
-  format: yaml
-  label: Roblox Engine API Toolbox Service API
-  slug: roblox-engine-api-toolbox-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/roblox-engine-api/openapi/roblox-engine-api-toolbox-service-api-openapi.yml
 - filename: roblox-engine-api-trades-api-openapi.yml
   format: yaml
   label: Roblox Engine API Trades API
@@ -255,6 +237,12 @@ api_specs:
   slug: roblox-engine-api-user-profiles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/roblox-engine-api/openapi/roblox-engine-api-user-profiles-api-openapi.yml
+- filename: roblox-engine-api-assets-api-openapi.yml
+  format: yaml
+  label: Roblox Engine API Assets API
+  slug: roblox-engine-api-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/roblox-engine-api/openapi/roblox-engine-api-assets-api-openapi.yml
 - filename: roblox-engine-api-datastores-api-openapi.yml
   format: yaml
   label: Roblox Engine API Datastores API

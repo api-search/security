@@ -80,12 +80,6 @@ api_specs:
   slug: abound-w-9-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/abound/openapi/abound-w-9-api-openapi.yml
-- filename: abound-abound-api-v4-api-openapi.yml
-  format: yaml
-  label: Abound Abound API V4 API
-  slug: abound-abound-api-v4-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/abound/openapi/abound-abound-api-v4-api-openapi.yml
 auth_types:
 - http
 description: ''

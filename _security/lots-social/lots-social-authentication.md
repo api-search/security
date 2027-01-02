@@ -2,12 +2,12 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: lots-social-openapi-generated.yml
+- filename: lots-social-openapi.yml
   format: yaml
   label: LotsSocial API
   slug: lots-social-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/lots-social/openapi/_ae-authored/lots-social-openapi-generated.yml
+  url: https://artifacts.apis.io/lots-social/openapi/lots-social-openapi.yml
 auth_types: []
 description: Authentication methods for LotsSocial as described on the documentation pages.
 kind: authentication
@@ -41,4 +41,9 @@ summary_line: 2 schemes
 tags:
 - Social Media Scheduler
 - AI Integration
+- AI Agents
+- Analytics
+- MCP
+- Scheduling
+- Social Media
 ---

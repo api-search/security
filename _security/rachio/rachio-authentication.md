@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: rachio-public-api-openapi.yml
-  format: yaml
-  label: Rachio Public API
-  slug: rachio-public-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rachio/openapi/rachio-public-api-openapi.yml
 - filename: rachio-lightingservice-api-openapi.yml
   format: yaml
   label: Rachio Lighting Service API

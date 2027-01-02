@@ -48,7 +48,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-12'
     published: false
   dnssec: true
   domain: sterlingcheck.com
@@ -57,7 +57,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-12'
     published: false
   dnssec: true
   domain: sterlingcheck.app
@@ -90,7 +90,7 @@ slug: sterling-check-domain-security
 source_filename: sterling-check-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sterlingcheck.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 10:22:21 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: apidocs.sterlingcheck.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 03:00:04 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.sterlingcheck.app\n  https: false\ndomains:\n- domain: sterlingcheck.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n- domain: sterlingcheck.app\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sterlingcheck.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 10:22:21 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: apidocs.sterlingcheck.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 03:00:04 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.sterlingcheck.app\n  https: false\ndomains:\n- domain: sterlingcheck.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n- domain: sterlingcheck.app\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/sterling-check/security/sterling-check-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

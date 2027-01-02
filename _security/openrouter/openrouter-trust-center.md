@@ -258,6 +258,12 @@ api_specs:
   slug: openrouter-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openrouter/openapi/openrouter-workspaces-api-openapi.yml
+- filename: openrouter-provider-routing-api-openapi.yml
+  format: yaml
+  label: OpenRouter Provider Routing API
+  slug: openrouter-provider-routing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openrouter/openapi/openrouter-provider-routing-api-openapi.yml
 - filename: openrouter-chat-completions-api-openapi.yml
   format: yaml
   label: OpenRouter Chat Completions API
@@ -279,7 +285,7 @@ slug: openrouter-trust-center
 source_filename: openrouter-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://trust.openrouter.ai/\nurl: https://trust.openrouter.ai/\ncertifications:\n- SOC 2\nevidence:\n- source: https://trust.openrouter.ai/\n  keywords:\n  - soc 2\n  - trust center\n"
+source_yaml: "generated: '2026-12-11'\nmethod: searched\nprobe: true\nsource: https://trust.openrouter.ai/\nurl: https://trust.openrouter.ai/\ncertifications:\n- SOC 2\nevidence:\n- source: https://trust.openrouter.ai/\n  keywords:\n  - soc 2\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/openrouter/security/openrouter-trust-center.yml
 summary_line: SOC 2
 tags:

@@ -722,12 +722,6 @@ api_specs:
   slug: deel-com-screenings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/deel-com/openapi/deel-com-screenings-api-openapi.yml
-- filename: deel-com-endpoints-api-openapi.yml
-  format: yaml
-  label: Deel Endpoints API
-  slug: deel-com-endpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/deel-com/openapi/deel-com-endpoints-api-openapi.yml
 auth_types:
 - http
 description: ''

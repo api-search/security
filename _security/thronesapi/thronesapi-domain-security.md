@@ -1,17 +1,29 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: thronesapi.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Aug 16 06:35:52 2026 GMT
+- cert_expires: Feb 12 06:35:52 2027 GMT
   host: thronesapi.com
   hsts: true
   hsts_max_age: 2592000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 1
 kind: domain-security
@@ -26,7 +38,7 @@ slug: thronesapi-domain-security
 source_filename: thronesapi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: thronesapi.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Aug 16 06:35:52 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: thronesapi.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: thronesapi.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 12 06:35:52 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: thronesapi.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/thronesapi/security/thronesapi-domain-security.yml
 summary_line: TLSv1.2 · HSTS
 tags:

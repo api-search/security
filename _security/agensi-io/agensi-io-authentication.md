@@ -47,7 +47,5 @@ tags:
 - Agent Skills
 - Marketplace
 - MCP
-- Model Context Protocol
-- SKILL.md
 - Developer Tools
 ---

@@ -360,6 +360,24 @@ api_specs:
   slug: prefect-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/prefect/openapi/prefect-workspaces-api-openapi.yml
+- filename: prefect-admin-api-openapi.yml
+  format: yaml
+  label: Prefect Admin API
+  slug: prefect-admin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prefect/openapi/prefect-admin-api-openapi.yml
+- filename: prefect-csrf-token-api-openapi.yml
+  format: yaml
+  label: Prefect Csrf Token API
+  slug: prefect-csrf-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prefect/openapi/prefect-csrf-token-api-openapi.yml
+- filename: prefect-flow-run-notification-policies-api-openapi.yml
+  format: yaml
+  label: Prefect Flow Run Notification Policies API
+  slug: prefect-flow-run-notification-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prefect/openapi/prefect-flow-run-notification-policies-api-openapi.yml
 - filename: prefect-saved-searches-api-openapi.yml
   format: yaml
   label: Prefect Saved Searches API
@@ -369,14 +387,14 @@ api_specs:
 description: ''
 domains:
 - caa:
+  - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog"
   - 0 issue "amazon.com"
-  - 0 issue "letsencrypt.org"
   - 0 iodef "mailto:security-notifications@prefect.io"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-11'
     published: false
   dnssec: true
   domain: prefect.io
@@ -407,7 +425,7 @@ slug: prefect-domain-security
 source_filename: prefect-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.prefect.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 19:28:19 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.prefect.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 11:29:35 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: prefect.io\n  dnssec: true\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:security-notifications@prefect.io\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.prefect.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 19:28:19 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.prefect.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 11:29:35 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: prefect.io\n  dnssec: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  - 0 iodef \"mailto:security-notifications@prefect.io\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/prefect/security/prefect-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

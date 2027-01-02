@@ -99,6 +99,138 @@ api_specs:
   slug: stackexchange-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-users-api-openapi.yml
+- filename: stackexchange-answers-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Answers - Main API
+  slug: stackexchange-answers-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-answers-main-api-openapi.yml
+- filename: stackexchange-answers-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Answers - Teams API
+  slug: stackexchange-answers-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-answers-teams-api-openapi.yml
+- filename: stackexchange-articles-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Articles - Main API
+  slug: stackexchange-articles-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-articles-main-api-openapi.yml
+- filename: stackexchange-articles-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Articles - Teams API
+  slug: stackexchange-articles-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-articles-teams-api-openapi.yml
+- filename: stackexchange-collections-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Collections - Main API
+  slug: stackexchange-collections-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-collections-main-api-openapi.yml
+- filename: stackexchange-collections-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Collections - Teams API
+  slug: stackexchange-collections-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-collections-teams-api-openapi.yml
+- filename: stackexchange-comments-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Comments - Main API
+  slug: stackexchange-comments-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-comments-main-api-openapi.yml
+- filename: stackexchange-comments-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Comments - Teams API
+  slug: stackexchange-comments-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-comments-teams-api-openapi.yml
+- filename: stackexchange-communities-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Communities - Main API
+  slug: stackexchange-communities-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-communities-main-api-openapi.yml
+- filename: stackexchange-images-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Images - Main API
+  slug: stackexchange-images-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-images-main-api-openapi.yml
+- filename: stackexchange-images-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Images - Teams API
+  slug: stackexchange-images-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-images-teams-api-openapi.yml
+- filename: stackexchange-questions-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Questions - Main API
+  slug: stackexchange-questions-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-questions-main-api-openapi.yml
+- filename: stackexchange-questions-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Questions - Teams API
+  slug: stackexchange-questions-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-questions-teams-api-openapi.yml
+- filename: stackexchange-search-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Search - Main API
+  slug: stackexchange-search-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-search-main-api-openapi.yml
+- filename: stackexchange-search-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Search - Teams API
+  slug: stackexchange-search-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-search-teams-api-openapi.yml
+- filename: stackexchange-stacky-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Stacky - Main API
+  slug: stackexchange-stacky-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-stacky-main-api-openapi.yml
+- filename: stackexchange-tags-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Tags - Main API
+  slug: stackexchange-tags-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-tags-main-api-openapi.yml
+- filename: stackexchange-tags-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Tags - Teams API
+  slug: stackexchange-tags-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-tags-teams-api-openapi.yml
+- filename: stackexchange-usergroups-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange UserGroups - Main API
+  slug: stackexchange-usergroups-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-usergroups-main-api-openapi.yml
+- filename: stackexchange-usergroups-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange UserGroups - Teams API
+  slug: stackexchange-usergroups-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-usergroups-teams-api-openapi.yml
+- filename: stackexchange-users-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Users - Main API
+  slug: stackexchange-users-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-users-main-api-openapi.yml
+- filename: stackexchange-users-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Users - Teams API
+  slug: stackexchange-users-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-users-teams-api-openapi.yml
 auth_types:
 - apiKey
 - oauth2

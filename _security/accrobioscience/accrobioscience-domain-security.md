@@ -1,16 +1,30 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: accropeutics.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
 - host: www.accropeutics.com
   hsts: null
   https: true
-  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)'
+  https_record:
+    present: false
+  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1130)'
 hosts_probed: 1
 kind: domain-security
 layout: security
@@ -24,8 +38,7 @@ slug: accrobioscience-domain-security
 source_filename: accrobioscience-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nnote: >-\n  www.accropeutics.com negotiates TLSv1.3 but serves an INCOMPLETE certificate chain: the origin\n  presents only the leaf (CN=accropeutics.com, issued by Certum Domain Validation CA SHA2) and\n  omits the intermediate, so `openssl s_client` returns verify code 21, \"unable to verify the first\n  certificate\". Ordinary browsers recover via AIA fetching; strict clients — curl without -k,\n  Python urllib, and most server-side HTTP libraries — fail the handshake outright. The apex\n  publishes SPF but no DMARC record, no CAA records, and the accropeutics.com zone is not\n  DNSSEC-signed.\nhosts:\n- host: www.accropeutics.com\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get\n    local issuer certificate (_ssl.c:1082)'\n  hsts: null\ndomains:\n- domain: accropeutics.com\n  dnssec: false\n  caa: []\n  spf: true\n\
-  \  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.accropeutics.com\n  https_record:\n    present: false\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get\n    local issuer certificate (_ssl.c:1130)'\n  hsts: null\ndomains:\n- domain: accropeutics.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/accrobioscience/security/accrobioscience-domain-security.yml
 summary_line: no transport/DNS hardening detected
 tags:

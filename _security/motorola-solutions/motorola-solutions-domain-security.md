@@ -8,40 +8,74 @@ api_specs:
   url: https://artifacts.apis.io/motorola-solutions/openapi/motorola-solutions-public-safety-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: motorolasolutions.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - amazon-ses
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - facebook
+  - globalsign
+  - google
+  - microsoft
 hosts:
+- cert_expires: Mar 14 10:36:49 2027 GMT
+  host: motorolasolutions.com
+  hsts: true
+  hsts_max_age: 86400
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 - cert_expires: Jan 13 23:59:59 2027 GMT
   host: developer.motorolasolutions.com
   hsts: true
   hsts_max_age: 86400
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
-- cert_expires: Sep 16 12:30:24 2026 GMT
+- cert_expires: Mar 14 10:36:49 2027 GMT
   host: api.motorolasolutions.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Motorola Solutions Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Motorola Solutions, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Motorola Solutions, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Motorola Solutions
 provider_slug: motorola-solutions
 slug: motorola-solutions-domain-security
 source_filename: motorola-solutions-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.motorolasolutions.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 13 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 86400\n- host: api.motorolasolutions.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 12:30:24 2026 GMT\n  hsts: null\ndomains:\n- domain: motorolasolutions.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: motorolasolutions.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 10:36:49 2027 GMT\n  hsts: true\n  hsts_max_age: 86400\n- host: developer.motorolasolutions.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 13 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 86400\n- host: api.motorolasolutions.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 10:36:49 2027 GMT\n  hsts: null\ndomains:\n- domain: motorolasolutions.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - amazon-ses\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - facebook\n  - globalsign\n  - google\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n\
+  \  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/motorola-solutions/security/motorola-solutions-domain-security.yml
-summary_line: TLSv1.2 · HSTS · DNSSEC · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Public Safety
 - Communications

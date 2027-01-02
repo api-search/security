@@ -2,6 +2,12 @@
 api_specs:
 - filename: hm-land-registry-application-information-api-api-openapi.yml
   format: yaml
+  label: HM Land Registry Business Gateway API
+  slug: hm-land-registry-business-gateway-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/hm-land-registry/openapi/hm-land-registry-application-information-api-api-openapi.yml
+- filename: hm-land-registry-application-information-api-api-openapi.yml
+  format: yaml
   label: HM Land Registry Application information API
   slug: hm-land-registry-application-information-api-api
   spec_type: OpenAPI

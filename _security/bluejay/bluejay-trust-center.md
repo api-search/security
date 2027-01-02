@@ -731,7 +731,7 @@ slug: bluejay-trust-center
 source_filename: bluejay-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://getbluejay.ai/security\nurl: https://getbluejay.ai/security\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://getbluejay.ai/security\n  keywords:\n  - soc 2\n  - soc2\n  - hipaa\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-08'\nmethod: searched\nprobe: true\nsource: https://getbluejay.ai/security\nurl: https://getbluejay.ai/security\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://getbluejay.ai/security\n  keywords:\n  - soc 2\n  - soc2\n  - hipaa\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/bluejay/security/bluejay-trust-center.yml
 summary_line: SOC 2, HIPAA, GDPR
 tags:

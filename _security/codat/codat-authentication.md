@@ -513,24 +513,6 @@ api_specs:
   slug: codat-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/codat/openapi/codat-transactions-api-openapi.yml
-- filename: codat-bank-feeds-api-openapi.yml
-  format: yaml
-  label: Codat Bank Feeds API
-  slug: codat-bank-feeds-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/codat/openapi/codat-bank-feeds-api-openapi.yml
-- filename: codat-lending-api-openapi.yml
-  format: yaml
-  label: Codat Lending API
-  slug: codat-lending-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/codat/openapi/codat-lending-api-openapi.yml
-- filename: codat-platform-api-api-openapi.yml
-  format: yaml
-  label: Codat Platform API
-  slug: codat-platform-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/codat/openapi/codat-platform-api-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

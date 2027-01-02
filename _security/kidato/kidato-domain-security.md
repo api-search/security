@@ -6,7 +6,7 @@ domains:
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-22'
+    checked: '2026-12-18'
     published: false
   dnssec: false
   dnssec_validated: false
@@ -35,16 +35,9 @@ slug: kidato-domain-security
 source_filename: kidato-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kidato.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: kidato.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-22'\n    published: false\n"
+source_yaml: "generated: '2026-12-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kidato.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: kidato.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-18'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/kidato/security/kidato-domain-security.yml
 summary_line: DMARC
 tags:
 - Company
-- Education
-- EdTech
-- eLearning
-- K-12
-- Online School
-- Africa
-- Kenya
 ---

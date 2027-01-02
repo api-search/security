@@ -32,28 +32,47 @@ api_specs:
   url: https://artifacts.apis.io/segments-ai/openapi/segments-ai-label-sets-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: segments.ai
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
-- cert_expires: Sep 14 23:37:43 2026 GMT
+- cert_expires: Mar 13 21:00:32 2027 GMT
   host: segments.ai
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep  5 23:33:26 2026 GMT
+- cert_expires: Jan 17 07:25:46 2027 GMT
   host: docs.segments.ai
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep  3 03:55:56 2026 GMT
+- cert_expires: Mar  2 01:01:32 2027 GMT
   host: api.segments.ai
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -68,7 +87,7 @@ slug: segments-ai-domain-security
 source_filename: segments-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: segments.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 23:37:43 2026 GMT\n  hsts: false\n- host: docs.segments.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  5 23:33:26 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.segments.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  3 03:55:56 2026 GMT\n  hsts: null\ndomains:\n- domain: segments.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: segments.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 21:00:32 2027 GMT\n  hsts: false\n- host: docs.segments.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 07:25:46 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.segments.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 01:01:32 2027 GMT\n  hsts: null\ndomains:\n- domain: segments.ai\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/segments-ai/security/segments-ai-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

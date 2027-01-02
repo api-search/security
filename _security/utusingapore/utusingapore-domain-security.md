@@ -48,7 +48,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Travel
-- Tax Free Shopping
+- Tax-Free Shopping
 - Loyalty
 - Rewards
 - Retail

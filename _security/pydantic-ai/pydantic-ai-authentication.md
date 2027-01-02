@@ -104,6 +104,42 @@ api_specs:
   slug: pydantic-ai-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-oauth-api-openapi.yml
+- filename: pydantic-ai-gateway-api-openapi.yml
+  format: yaml
+  label: PydanticAI Gateway API
+  slug: pydantic-ai-gateway-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-gateway-api-openapi.yml
+- filename: pydantic-ai-integrations-api-openapi.yml
+  format: yaml
+  label: PydanticAI Integrations API
+  slug: pydantic-ai-integrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-integrations-api-openapi.yml
+- filename: pydantic-ai-notification-windows-api-openapi.yml
+  format: yaml
+  label: PydanticAI Notification windows API
+  slug: pydantic-ai-notification-windows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-notification-windows-api-openapi.yml
+- filename: pydantic-ai-signup-api-openapi.yml
+  format: yaml
+  label: PydanticAI Signup API
+  slug: pydantic-ai-signup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-signup-api-openapi.yml
+- filename: pydantic-ai-slos-api-openapi.yml
+  format: yaml
+  label: PydanticAI SLOs API
+  slug: pydantic-ai-slos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-slos-api-openapi.yml
+- filename: pydantic-ai-trust-policies-api-openapi.yml
+  format: yaml
+  label: PydanticAI Trust Policies API
+  slug: pydantic-ai-trust-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-trust-policies-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

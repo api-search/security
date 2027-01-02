@@ -1,25 +1,56 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: go-electra.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - facebook
+  - google
+  - microsoft
+  - miro
+  - notion
 hosts:
 - cert_expires: Feb 19 23:59:59 2027 GMT
   host: www.go-electra.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct  2 18:50:05 2026 GMT
-  host: ocpi.go-electra.com
   hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 63072000
-  hsts_note: 'The probe recorded null because the host root (/) returns 404 with no HSTS header. A follow-up HEAD of the real API route https://ocpi.go-electra.com/ocpi/cpo/versions on 2026-08-17 returned 200 with `strict-transport-security: max-age=63072000; includeSubDomains`, so HSTS is present with a two-year max-age on the API surface itself.'
+  hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Jan 29 13:46:04 2027 GMT
+  host: ocpi.go-electra.com
+  hsts: null
+  https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -34,8 +65,8 @@ slug: go-electra-domain-security
 source_filename: go-electra-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.go-electra.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 23:59:59 2027 GMT\n  hsts: false\n- host: ocpi.go-electra.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 18:50:05 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  hsts_include_subdomains: true\n  hsts_note: >-\n    The probe recorded null because the host root (/) returns 404 with no HSTS\n    header. A follow-up HEAD of the real API route\n    https://ocpi.go-electra.com/ocpi/cpo/versions on 2026-08-17 returned 200\n    with `strict-transport-security: max-age=63072000; includeSubDomains`, so\n    HSTS is present with a two-year max-age on the API surface itself.\nnotes:\n- >-\n  www.go-electra.com is a CloudFront + S3 static site (server: CloudFront on the\n  301, AmazonS3 on the 200) and serves no HSTS header, so the marketing host is\n  the weaker of\
-  \ the two. The API host ocpi.go-electra.com is behind Cloudflare\n  in front of a Rails application and does send HSTS.\n- >-\n  ocpi.go-electra.com also returns a restrictive Content-Security-Policy\n  (default-src 'self') on JSON API responses, and the standard Rails hardening\n  set (X-Frame-Options SAMEORIGIN, X-Content-Type-Options nosniff,\n  Referrer-Policy strict-origin-when-cross-origin,\n  X-Permitted-Cross-Domain-Policies none).\n- >-\n  The observed CSP connect-src on ocpi.go-electra.com includes\n  http://localhost:3004 and http://localhost:3035 — development origins left in\n  a production policy header. Recorded as observed; it is a hygiene note, not a\n  vulnerability finding.\ndomains:\n- domain: go-electra.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.go-electra.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: ocpi.go-electra.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 13:46:04 2027 GMT\n  hsts: null\ndomains:\n- domain: go-electra.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - facebook\n  - google\n  - microsoft\n  - miro\n  - notion\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n"
 source_yaml_url: https://artifacts.apis.io/go-electra/security/go-electra-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

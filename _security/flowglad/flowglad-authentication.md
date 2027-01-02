@@ -46,6 +46,6 @@ tags:
 - Automation
 - Workflows
 - MCP
-- Integrations
+- Integration
 - Y Combinator
 ---

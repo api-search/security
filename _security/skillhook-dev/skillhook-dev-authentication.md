@@ -110,7 +110,7 @@ summary_line: http/oauth2 · 3 schemes
 tags:
 - Company
 - AI Agents
-- Webhooks
+- Webhook
 - Agent Skills
 - Claude Code
 - Codex

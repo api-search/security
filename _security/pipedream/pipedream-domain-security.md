@@ -102,7 +102,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-11'
     published: false
   dnssec: false
   domain: pipedream.com
@@ -136,7 +136,7 @@ slug: pipedream-domain-security
 source_filename: pipedream-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.pipedream.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 27 10:13:38 2027 GMT\n  hsts: false\n- host: pipedream.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 11 23:59:59 2027 GMT\n  hsts: false\n- host: api.pipedream.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 29 00:47:55 2027 GMT\n  hsts: null\ndomains:\n- domain: pipedream.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.pipedream.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 27 10:13:38 2027 GMT\n  hsts: false\n- host: pipedream.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 11 23:59:59 2027 GMT\n  hsts: false\n- host: api.pipedream.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 29 00:47:55 2027 GMT\n  hsts: null\ndomains:\n- domain: pipedream.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/pipedream/security/pipedream-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
@@ -150,4 +150,6 @@ tags:
 - AI Agents
 - Workflow Automation
 - Integration
+- Health
+- Public APIs
 ---

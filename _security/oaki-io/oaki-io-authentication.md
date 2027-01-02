@@ -31,7 +31,7 @@ tags:
 - Artificial Intelligence
 - Job Search
 - Recruiting
-- Resumes
+- Resume
 - Careers
 - MCP
 ---

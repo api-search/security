@@ -87,6 +87,24 @@ api_specs:
   slug: talkpush-tokens-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/talkpush/openapi/talkpush-tokens-api-api-openapi.yml
+- filename: talkpush-ai-interviews-api-openapi.yml
+  format: yaml
+  label: TalkPush AI interviews API
+  slug: talkpush-ai-interviews-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/talkpush/openapi/talkpush-ai-interviews-api-openapi.yml
+- filename: talkpush-interviews-api-openapi.yml
+  format: yaml
+  label: TalkPush Interviews API
+  slug: talkpush-interviews-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/talkpush/openapi/talkpush-interviews-api-openapi.yml
+- filename: talkpush-media-api-openapi.yml
+  format: yaml
+  label: TalkPush Media API
+  slug: talkpush-media-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/talkpush/openapi/talkpush-media-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

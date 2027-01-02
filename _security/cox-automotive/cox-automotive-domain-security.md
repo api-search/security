@@ -176,93 +176,99 @@ api_specs:
   url: https://artifacts.apis.io/cox-automotive/openapi/cox-automotive-batch-jobs-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: coxautoinc.com
+  mta_sts: false
+  mx: 4
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - amazon-ses
+  - anthropic
+  - apple
+  - atlassian
+  - cisco
+  - docusign
+  - google
+  - microsoft
+  - openai
+  - postman
+  - stripe
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
-  dnssec: false
-  domain: kbb.com
-  spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: manheim.com
+  mta_sts: false
+  mx: 4
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - amazon-ses
+  - google
 hosts:
-- cert_expires: Dec  4 12:33:03 2026 GMT
+- cert_expires: Feb  4 11:34:38 2027 GMT
   host: www.coxautoinc.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Feb  2 23:59:59 2027 GMT
-  host: developer.kbb.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Dec 10 23:59:59 2026 GMT
-  host: idws.datasolutions.coxautoinc.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Jan 30 23:59:59 2027 GMT
+- cert_expires: Jul  3 05:11:11 2027 GMT
   host: developer.manheim.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Dec 26 23:59:59 2026 GMT
+- cert_expires: Jun 18 23:59:59 2027 GMT
   host: api.manheim.com
-  hsts: false
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 26 23:59:59 2026 GMT
-  host: uat.api.manheim.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Dec  2 14:47:50 2026 GMT
-  host: api.kbb.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Dec  2 14:46:11 2026 GMT
-  host: sandbox.api.kbb.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Mar  6 23:59:59 2027 GMT
-  host: developer.coxautoinc.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Jan 23 23:59:59 2027 GMT
-  host: api.coxautoinc.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 10
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Cox Automotive Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Cox Automotive, probed live across 10 host(s) and 3 registrable domain(s). 10 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Cox Automotive, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Cox Automotive
 provider_slug: cox-automotive
 slug: cox-automotive-domain-security
 source_filename: cox-automotive-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.coxautoinc.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  4 12:33:03 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.kbb.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 23:59:59 2027 GMT\n  hsts: false\n- host: idws.datasolutions.coxautoinc.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 10 23:59:59 2026 GMT\n  hsts: null\n- host: developer.manheim.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.manheim.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 26 23:59:59 2026 GMT\n  hsts: false\n- host: uat.api.manheim.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 26 23:59:59 2026 GMT\n  hsts: false\n- host: api.kbb.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires:\
-  \ Dec  2 14:47:50 2026 GMT\n  hsts: false\n- host: sandbox.api.kbb.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  2 14:46:11 2026 GMT\n  hsts: false\n- host: developer.coxautoinc.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 23:59:59 2027 GMT\n  hsts: false\n- host: api.coxautoinc.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: coxautoinc.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: kbb.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: manheim.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\nnote: Probed 2026-09-13. Ten hosts across three registrable domains. Every reachable host negotiates TLS 1.2 or better;\n  HSTS is present on www.coxautoinc.com and developer.manheim.com but absent from both API gateways (api.manheim.com,\n  api.kbb.com), from\
-  \ the Kelley Blue Book developer portal, and from the IDWS production host. No CAA record is published\n  on any of the three domains. manheim.com is DNSSEC-signed (a DS record is present); coxautoinc.com and kbb.com are\n  not. All three publish SPF and a DMARC p=reject policy.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.coxautoinc.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 11:34:38 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.manheim.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jul  3 05:11:11 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.manheim.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 18 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: coxautoinc.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - amazon-ses\n  - anthropic\n  - apple\n  - atlassian\n  - cisco\n  - docusign\n  - google\n  - microsoft\n  - openai\n \
+  \ - postman\n  - stripe\n  mx: 4\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: manheim.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - amazon-ses\n  - google\n  mx: 4\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cox-automotive/security/cox-automotive-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

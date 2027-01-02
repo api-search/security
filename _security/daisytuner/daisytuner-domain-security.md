@@ -44,7 +44,7 @@ tags:
 - Compilers
 - Performance Optimization
 - High Performance Computing
-- AI Inference
+- Inference
 - GPU
 - Machine Learning
 - Open Source

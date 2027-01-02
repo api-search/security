@@ -80,61 +80,74 @@ api_specs:
   url: https://artifacts.apis.io/cybelangel/openapi/cybelangel-workspaces-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: cybelangel.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
+  - openai
+  - slack
 hosts:
-- cert_expires: Nov 14 12:28:35 2026 GMT
+- cert_expires: Feb 11 03:27:48 2027 GMT
   host: www.cybelangel.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov 15 13:15:50 2026 GMT
+- cert_expires: Mar 13 15:00:37 2027 GMT
   host: developers.cybelangel.com
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: null
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct  2 16:29:26 2026 GMT
-  host: platform.cybelangel.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct  2 16:29:26 2026 GMT
+- cert_expires: Jan 30 14:34:42 2027 GMT
   host: api.cybelangel.com
-  hsts: false
-  hsts_max_age: null
+  hsts: null
   https: true
-  note: The API host for six of the seven published APIs. Added by hand — the probe script caps itself at three hosts. Root returns HTTP/2 404 text/plain "404 page not found" with x-content-type-options nosniff and NO Strict-Transport-Security header, so this host is the one gap in an otherwise HSTS-everywhere estate.
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 21 16:56:59 2026 GMT
-  host: auth.cybelangel.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  note: Auth0 tenant that mints every bearer token; serves OIDC discovery and JWKS. Added by hand for the same reason as api.cybelangel.com.
-  tls_version: TLSv1.3
-hosts_probed: 5
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: CybelAngel Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for CybelAngel, probed live across 5 host(s) and 1 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 4 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for CybelAngel, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: CybelAngel
 provider_slug: cybelangel
 slug: cybelangel-domain-security
 source_filename: cybelangel-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cybelangel.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 14 12:28:35 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.cybelangel.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 15 13:15:50 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: platform.cybelangel.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 16:29:26 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.cybelangel.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 16:29:26 2026 GMT\n  hsts: false\n  hsts_max_age: null\n  note: >-\n    The API host for six of the seven published APIs. Added by hand — the probe script\n    caps itself at three hosts. Root returns HTTP/2 404 text/plain \"404 page not found\"\n    with x-content-type-options nosniff and NO Strict-Transport-Security header,\
-  \ so this\n    host is the one gap in an otherwise HSTS-everywhere estate.\n- host: auth.cybelangel.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 21 16:56:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  note: >-\n    Auth0 tenant that mints every bearer token; serves OIDC discovery and JWKS.\n    Added by hand for the same reason as api.cybelangel.com.\ndomains:\n- domain: cybelangel.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cybelangel.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 03:27:48 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.cybelangel.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 15:00:37 2027 GMT\n  hsts: null\n- host: api.cybelangel.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 14:34:42 2027 GMT\n  hsts: null\ndomains:\n- domain: cybelangel.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  - openai\n  - slack\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt:\
+  \ false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cybelangel/security/cybelangel-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

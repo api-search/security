@@ -104,6 +104,18 @@ api_specs:
   slug: politecnico-di-torino-directory-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/politecnico-di-torino/openapi/politecnico-di-torino-directory-api-openapi.yml
+- filename: politecnico-di-torino-emergencies-api-openapi.yml
+  format: yaml
+  label: Politecnico di Torino Emergencies API
+  slug: politecnico-di-torino-emergencies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/politecnico-di-torino/openapi/politecnico-di-torino-emergencies-api-openapi.yml
+- filename: politecnico-di-torino-event-admissions-api-openapi.yml
+  format: yaml
+  label: Politecnico di Torino Event Admissions API
+  slug: politecnico-di-torino-event-admissions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/politecnico-di-torino/openapi/politecnico-di-torino-event-admissions-api-openapi.yml
 auth_types:
 - http
 description: ''

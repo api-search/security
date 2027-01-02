@@ -32,7 +32,7 @@ tags:
 - Generative Engine Optimization
 - Answer Engine Optimization
 - Agent Experience
-- Model Context Protocol
+- MCP
 - Agent Readiness
-- Search Engine Optimization
+- SEO
 ---

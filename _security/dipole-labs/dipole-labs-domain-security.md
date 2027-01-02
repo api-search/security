@@ -38,7 +38,7 @@ tags:
 - Photonics
 - Optical Networking
 - AI Infrastructure
-- Data Centers
+- Data Center
 - Hardware
 - Y Combinator
 ---

@@ -41,7 +41,7 @@ source_yaml_url: https://artifacts.apis.io/givefront/security/givefront-domain-s
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- Nonprofits
+- Non-Profit
 - Spend Management
 - Corporate Cards
 - Expense Management

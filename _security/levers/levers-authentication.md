@@ -96,10 +96,10 @@ summary_line: apiKey/http · 2 schemes
 tags:
 - Company
 - Accounts Receivable
-- Collections
+- Collection
 - B2B Payments
 - Fintech
 - Bank Reconciliation
-- Webhooks
-- AI
+- Webhook
+- Artificial Intelligence
 ---

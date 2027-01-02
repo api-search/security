@@ -182,9 +182,9 @@ tags:
 - Company
 - Payroll
 - Payments
-- Employer Of Record
+- Employer of Record
 - Contractors
-- HR
+- Human Resources
 - Global Payroll
 - Fintech
 ---

@@ -39,5 +39,5 @@ tags:
 - Buy Now Pay Later
 - Consumer Credit
 - South Africa
-- E-Commerce Checkout
+- Ecommerce Checkout
 ---

@@ -40,5 +40,5 @@ tags:
 - Personal Finance
 - Fintech
 - Women
-- Mobile Apps
+- Mobile App
 ---

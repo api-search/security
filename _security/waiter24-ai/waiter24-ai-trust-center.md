@@ -21,7 +21,7 @@ summary_line: PCI DSS, GDPR
 tags:
 - AI Chatbot
 - QR Menu
-- Restaurant ordering
+- Restaurant Ordering
 - Integration
 - Analytics
 trust_url: https://waiter24.ai/en/security

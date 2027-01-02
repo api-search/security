@@ -62,7 +62,7 @@ tags:
 - Company
 - Estate Settlement
 - Probate
-- Legal Technology
+- Legal Tech
 - Fintech
 - Asset Search
 - Consumer Services

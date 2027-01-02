@@ -10,6 +10,7 @@
 .acct-bar{display:flex;align-items:flex-end;gap:1rem;border-bottom:1px solid #e5e7eb;margin:.25rem 0 0}
 .acct-tabs{display:flex;gap:.15rem;overflow-x:auto;flex:1;min-width:0;scrollbar-width:thin}
 .acct-tabs a{white-space:nowrap;padding:.55rem .75rem;color:#4b5563;text-decoration:none;font-size:.93rem;border-bottom:3px solid transparent}
+.acct-tabs a[hidden]{display:none}
 .acct-tabs a:hover{color:#0b6e4f}
 .acct-tabs a[aria-current]{color:#0b6e4f;font-weight:600;border-bottom-color:#0b6e4f}
 .acct-me{display:flex;align-items:center;gap:.6rem;padding-bottom:.4rem;font-size:.85rem;color:#6b7280;white-space:nowrap}
@@ -25,9 +26,21 @@
     <nav class="acct-tabs" aria-label="Account">
       {%- for t in site.data.account_nav.account -%}
         {%- assign _on = false -%}{%- if _here == t.url -%}{%- assign _on = true -%}{%- elsif _dev and t.url == '/developer/' -%}{%- assign _on = true -%}{%- endif -%}
-        <a href="{{ t.url }}"{% if _on %} aria-current="page"{% endif %}>{{ t.label }}</a>
+        <a href="{{ t.url }}"{% if _on %} aria-current="page"{% endif %}{% if t.signed_in and _on == false %} data-signed-in hidden{% endif %}{% if t.signed_out %} data-label="{{ t.label }}"{% endif %}>{{ t.signed_out | default: t.label }}</a>
       {%- endfor -%}
     </nav>
+    <script>
+    /* roadmap#1366: tabs that need an account stay hidden until there is one. apisio-account.js calls this
+       once it knows; the note it leaves in this browser stops the tabs flickering on the next page. */
+    (function(){
+      window.apisioTabs=function(on){
+        document.querySelectorAll('.acct-tabs [data-signed-in]').forEach(function(a){a.hidden=!on});
+        document.querySelectorAll('.acct-tabs [data-label]').forEach(function(a){if(!a.dataset.out)a.dataset.out=a.textContent;a.textContent=on?a.dataset.label:a.dataset.out});
+        try{on?localStorage.setItem('apisio-in','1'):localStorage.removeItem('apisio-in')}catch(e){}
+      };
+      try{if(localStorage.getItem('apisio-in'))window.apisioTabs(true)}catch(e){}
+    })();
+    </script>
     <div class="acct-me" id="acct-me" hidden><span id="acct-me-name"></span><button type="button" class="btn btn-sm btn-outline-dark" id="acct-logout">Log out</button></div>
   </div>
   {%- if _dev -%}
@@ -38,4 +51,4 @@
   </nav>
   {%- endif -%}
 </div>
-<script src="/assets/js/apisio-account.js?v={{ site.data.account_nav | jsonify | size }}-1" defer></script>
+<script src="/assets/js/apisio-account.js?v={{ site.data.account_nav | jsonify | size }}-3" defer></script>

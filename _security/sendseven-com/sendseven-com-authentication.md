@@ -474,48 +474,43 @@ auth_types: []
 description: Authentication methods for SendSeven API
 kind: authentication
 layout: security
-mechanism_count: 3
+mechanism_count: 2
 method: searched
 name: SendSeven GmbH Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: SendSeven GmbH declares 3 security scheme(s) across its OpenAPI definitions.
+overview: SendSeven GmbH declares 2 security scheme(s) across its OpenAPI definitions.
 provider_name: SendSeven GmbH
 provider_slug: sendseven-com
-scheme_count: 3
+scheme_count: 2
 schemes:
 - evidence: 'Include the token in the `Authorization` header. No `X-Tenant-ID` is needed - the tenant is embedded in the token itself:'
   header: Authorization
-  how_to_obtain: Create tokens at Settings > API Tokens in the SendSeven app.
+  how_to_obtain: Create tokens at Settings > API Tokens (https://app.sendseven.com/settings/api-tokens).
   location: header
   name: API Token
   type: http-bearer
 - authorize_url: https://app.sendseven.com/oauth/consent
   evidence: This guide explains how to add "Login with SendSeven" to your application using the standard OAuth 2.0 Authorization Code flow.
-  flows:
-  - authorization_code
-  how_to_obtain: Create an OAuth App at Settings > OAuth Apps (receive a client ID and client secret).
+  header: Authorization
+  how_to_obtain: Create an OAuth App at Settings > OAuth Apps (https://app.sendseven.com/settings/oauth-apps).
+  location: header
   name: OAuth App
   scopes:
   - openid
   - profile
   - email
   - offline_access
+  token_url: https://api.sendseven.com/api/v1/oauth-apps/token
   type: oauth2
-- evidence: SendSeven web/mobile app sessions
-  header: Authorization
-  how_to_obtain: Obtained as part of a user session in the SendSeven web or mobile app.
-  location: header
-  name: Bearer Token (JWT)
-  type: http-bearer
 slug: sendseven-com-authentication
 source_filename: sendseven-com-authentication.yml
 source_heading: Authentication Profile
 source_url: https://docs.sendseven.com/getting-started/authentication.md
-source_yaml: "generated: '2026-12-11'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://docs.sendseven.com/getting-started/authentication.md\nsources:\n- https://docs.sendseven.com/getting-started/authentication.md\n- https://docs.sendseven.com/guides/oauth/login-with-sendseven.md\n- https://docs.sendseven.com:443/getting-started/authentication/\n- https://docs.sendseven.com:443/guides/oauth/login-with-sendseven/\ndescription: Authentication methods for SendSeven API\nschemes:\n- type: http-bearer\n  name: API Token\n  evidence: 'Include the token in the `Authorization` header. No `X-Tenant-ID` is needed - the tenant is embedded in the token itself:'\n  location: header\n  header: Authorization\n  how_to_obtain: Create tokens at Settings > API Tokens in the SendSeven app.\n- type: oauth2\n  name: OAuth App\n  evidence: This guide explains how to add \"Login with SendSeven\" to your application using the standard OAuth 2.0 Authorization Code flow.\n  flows:\n\
-  \  - authorization_code\n  authorize_url: https://app.sendseven.com/oauth/consent\n  scopes:\n  - openid\n  - profile\n  - email\n  - offline_access\n  how_to_obtain: Create an OAuth App at Settings > OAuth Apps (receive a client ID and client secret).\n- type: http-bearer\n  name: Bearer Token (JWT)\n  evidence: SendSeven web/mobile app sessions\n  location: header\n  header: Authorization\n  how_to_obtain: Obtained as part of a user session in the SendSeven web or mobile app.\ndocs: https://docs.sendseven.com/getting-started/authentication.md\n"
+source_yaml: "generated: '2026-12-11'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://docs.sendseven.com/getting-started/authentication.md\nsources:\n- https://docs.sendseven.com/getting-started/authentication.md\n- https://docs.sendseven.com/guides/oauth/login-with-sendseven.md\n- https://docs.sendseven.com:443/getting-started/authentication/\n- https://docs.sendseven.com:443/guides/oauth/login-with-sendseven/\ndescription: Authentication methods for SendSeven API\nschemes:\n- type: http-bearer\n  name: API Token\n  evidence: 'Include the token in the `Authorization` header. No `X-Tenant-ID` is needed - the tenant is embedded in the token itself:'\n  location: header\n  header: Authorization\n  how_to_obtain: Create tokens at Settings > API Tokens (https://app.sendseven.com/settings/api-tokens).\n- type: oauth2\n  name: OAuth App\n  evidence: This guide explains how to add \"Login with SendSeven\" to your application using the standard OAuth 2.0 Authorization\
+  \ Code flow.\n  location: header\n  header: Authorization\n  token_url: https://api.sendseven.com/api/v1/oauth-apps/token\n  authorize_url: https://app.sendseven.com/oauth/consent\n  scopes:\n  - openid\n  - profile\n  - email\n  - offline_access\n  how_to_obtain: Create an OAuth App at Settings > OAuth Apps (https://app.sendseven.com/settings/oauth-apps).\ndocs: https://docs.sendseven.com/getting-started/authentication.md\nnote: 1 extracted row(s) were dropped because their quote was not on the page.\n"
 source_yaml_url: https://artifacts.apis.io/sendseven-com/authentication/sendseven-com-authentication.yml
-summary_line: 3 schemes
+summary_line: 2 schemes
 tags:
 - Messaging
 - Communications

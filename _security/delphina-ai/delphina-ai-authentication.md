@@ -63,5 +63,5 @@ tags:
 - Data Warehouse
 - Business Intelligence
 - MCP
-- Text To SQL
+- Text-to-SQL
 ---

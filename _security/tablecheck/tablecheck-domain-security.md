@@ -86,46 +86,82 @@ api_specs:
   url: https://artifacts.apis.io/tablecheck/openapi/tablecheck-timetable-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
+  - 0 issue "amazontrust.com"
+  - 0 issue "awstrust.com"
+  - 0 issue "buypass.com"
+  - 0 issue "certainly.com"
   - 0 issue "letsencrypt.org"
   - 0 issue "sectigo.com"
-  - 0 issuewild "amazon.com"
-  - 0 issuewild "amazonaws.com"
-  - 0 issuewild "amazontrust.com"
-  - 0 issuewild "awstrust.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: tablecheck.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa:
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - ahrefs
+  - anthropic
+  - atlassian
+  - google
+  - twilio
+- bimi: false
+  caa:
+  - 0 issuewild "amazon.com"
   - 0 issuewild "digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c"
+  - 0 issuewild "pki.goog"
   - 0 issue "amazon.com"
   - 0 issue "digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c"
-  - 0 issuewild "amazon.com"
+  - 0 issue "pki.goog"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: atlassian.net
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Dec 22 23:59:59 2026 GMT
+- cert_expires: May 24 23:59:59 2027 GMT
   host: www.tablecheck.com
   hsts: true
   hsts_max_age: 31449600
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
-- cert_expires: Oct  8 23:59:59 2026 GMT
+- cert_expires: Feb  6 23:59:59 2027 GMT
   host: tablecheck.atlassian.net
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 22 23:59:59 2026 GMT
+- cert_expires: May 24 23:59:59 2027 GMT
   host: api.tablecheck.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -140,8 +176,8 @@ slug: tablecheck-domain-security
 source_filename: tablecheck-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tablecheck.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 22 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31449600\n- host: tablecheck.atlassian.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  8 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.tablecheck.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 22 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: tablecheck.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"sectigo.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"amazonaws.com\"\n  - 0 issuewild \"amazontrust.com\"\n  - 0 issuewild \"awstrust.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: atlassian.net\n  dnssec: false\n  caa:\n  - 0 issuewild \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\
-  \n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\n  - 0 issuewild \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tablecheck.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 24 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31449600\n- host: tablecheck.atlassian.net\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.tablecheck.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 24 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: tablecheck.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"buypass.com\"\n  - 0 issue \"certainly.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n\
+  \  - ahrefs\n  - anthropic\n  - atlassian\n  - google\n  - twilio\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: atlassian.net\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\n  - 0 issuewild \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/tablecheck/security/tablecheck-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:

@@ -38,7 +38,7 @@ tags:
 - Education
 - Careers
 - Externships
-- Online Learning
+- E-Learning
 - Higher Education
 - Artificial Intelligence
 ---

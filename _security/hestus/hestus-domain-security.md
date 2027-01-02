@@ -36,7 +36,6 @@ tags:
 - Company
 - Artificial Intelligence
 - CAD
-- Computer-Aided Design
 - Engineering
 - Design Tools
 - Copilot

@@ -36,8 +36,8 @@ tags:
 - Company
 - Social Audio
 - Voice Chat
-- Social Networking
-- Consumer Apps
-- Mobile Apps
+- Social Network
+- Consumer App
+- Mobile App
 - Live Audio
 ---

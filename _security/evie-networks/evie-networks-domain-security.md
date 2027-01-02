@@ -1,70 +1,53 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: evie.com.au
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: none
-  dmarc_record: v=DMARC1; p=none; pct=100; rua=mailto:dmarc@goevie.com.au
-  dnssec: false
-  domain: goevie.com.au
-  note: 'TXT records also disclose the app-side stack: firebase=prod-evie (Firebase
-
-    project), an Atlassian domain verification, a Google site verification and
-
-    Microsoft 365 mail. No CAA and no DNSSEC on this domain, and DMARC is
-
-    monitor-only (p=none) versus quarantine on evie.com.au.
-
-    '
-  spf: true
-  spf_record: v=spf1 include:spf.protection.outlook.com include:_spf.firebasemail.com include:spf.mandrillapp.com -all
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
 hosts:
-- cert_expires: Sep 26 05:34:11 2026 GMT
+- cert_expires: Jan 22 15:38:00 2027 GMT
   host: evie.com.au
-  hsts: false
+  hsts: true
+  hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 13 01:15:06 2026 GMT
-  cert_issuer: Google Trust Services WR3
-  host: api.goevie.com.au
-  hsts: false
-  http_version: HTTP/2
-  https: true
-  note: 'Undocumented production API gateway behind the Evie Charging mobile app.
-
-    Server headers identify Google Frontend with an Envoy/ESPv2 decorator
-
-    (x-envoy-decorator-operation: ingress UnknownOperationName), i.e. Google
-
-    Cloud Endpoints. Not listed in apis.yml because no public documentation,
-
-    contract, terms or onboarding exist for it.
-
-    '
-  tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Evie Networks Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Evie Networks, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Evie Networks, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Evie Networks
 provider_slug: evie-networks
 slug: evie-networks-domain-security
 source_filename: evie-networks-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts, extended by hand with the undocumented API host (api.goevie.com.au) found during review\nhosts:\n- host: evie.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 05:34:11 2026 GMT\n  hsts: false\n- host: api.goevie.com.au\n  https: true\n  http_version: HTTP/2\n  tls_version: TLSv1.3\n  cert_issuer: Google Trust Services WR3\n  cert_expires: Sep 13 01:15:06 2026 GMT\n  hsts: false\n  note: |\n    Undocumented production API gateway behind the Evie Charging mobile app.\n    Server headers identify Google Frontend with an Envoy/ESPv2 decorator\n    (x-envoy-decorator-operation: ingress UnknownOperationName), i.e. Google\n    Cloud Endpoints. Not listed in apis.yml because no public documentation,\n    contract, terms or onboarding exist for it.\ndomains:\n- domain: evie.com.au\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n\
-  - domain: goevie.com.au\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: v=spf1 include:spf.protection.outlook.com include:_spf.firebasemail.com include:spf.mandrillapp.com -all\n  dmarc: true\n  dmarc_policy: none\n  dmarc_record: v=DMARC1; p=none; pct=100; rua=mailto:dmarc@goevie.com.au\n  note: |\n    TXT records also disclose the app-side stack: firebase=prod-evie (Firebase\n    project), an Atlassian domain verification, a Google site verification and\n    Microsoft 365 mail. No CAA and no DNSSEC on this domain, and DMARC is\n    monitor-only (p=none) versus quarantine on evie.com.au.\nfindings: |\n  Both hosts serve TLS 1.3 with valid certificates. Neither host sets HSTS.\n  The corporate domain (evie.com.au) is DNSSEC-signed with a DMARC quarantine\n  policy; the API/app domain (goevie.com.au) is neither DNSSEC-signed nor\n  CAA-protected and runs DMARC in monitor-only mode. Absence of a record is\n  recorded data, not a failed probe.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: evie.com.au\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 15:38:00 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: evie.com.au\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/evie-networks/security/evie-networks-domain-security.yml
-summary_line: TLSv1.3 · DNSSEC · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Energy
 - Australia

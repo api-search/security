@@ -34,12 +34,6 @@ api_specs:
   slug: here-aliases-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-aliases-api-openapi.yml
-- filename: here-api-information-api-openapi.yml
-  format: yaml
-  label: HERE API Information API
-  slug: here-api-information-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-api-information-api-openapi.yml
 - filename: here-api-key-management-api-openapi.yml
   format: yaml
   label: HERE API Key Management API
@@ -148,12 +142,6 @@ api_specs:
   slug: here-config-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-config-api-openapi.yml
-- filename: here-cors-api-openapi.yml
-  format: yaml
-  label: HERE CORS API
-  slug: here-cors-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-cors-api-openapi.yml
 - filename: here-cross-realm-trusts-api-openapi.yml
   format: yaml
   label: HERE Cross Realm Trusts API
@@ -256,18 +244,6 @@ api_specs:
   slug: here-index-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-index-api-openapi.yml
-- filename: here-ingestion-api-openapi.yml
-  format: yaml
-  label: HERE Ingestion API
-  slug: here-ingestion-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-ingestion-api-openapi.yml
-- filename: here-isoline-api-openapi.yml
-  format: yaml
-  label: HERE Isoline API
-  slug: here-isoline-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-isoline-api-openapi.yml
 - filename: here-labels-api-openapi.yml
   format: yaml
   label: HERE Labels API
@@ -526,12 +502,6 @@ api_specs:
   slug: here-route-matching-v8-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-route-matching-v8-api-openapi.yml
-- filename: here-routing-api-openapi.yml
-  format: yaml
-  label: HERE Routing API
-  slug: here-routing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-routing-api-openapi.yml
 - filename: here-rules-api-openapi.yml
   format: yaml
   label: HERE Rules API
@@ -634,12 +604,6 @@ api_specs:
   slug: here-system-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-system-api-openapi.yml
-- filename: here-tiles-api-openapi.yml
-  format: yaml
-  label: HERE Tiles API
-  slug: here-tiles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-tiles-api-openapi.yml
 - filename: here-traces-api-openapi.yml
   format: yaml
   label: HERE Traces API
@@ -688,6 +652,24 @@ api_specs:
   slug: here-waypoints-sequence-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-waypoints-sequence-api-openapi.yml
+- filename: here-write-features-api-openapi.yml
+  format: yaml
+  label: HERE Write Features API
+  slug: here-write-features-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/here/openapi/here-write-features-api-openapi.yml
+- filename: here-isoline-api-openapi.yml
+  format: yaml
+  label: HERE Isoline API
+  slug: here-isoline-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/here/openapi/here-isoline-api-openapi.yml
+- filename: here-routing-api-openapi.yml
+  format: yaml
+  label: HERE Routing API
+  slug: here-routing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/here/openapi/here-routing-api-openapi.yml
 - filename: here-weather-alerts-api-openapi.yml
   format: yaml
   label: HERE Weather Alerts API
@@ -706,12 +688,24 @@ api_specs:
   slug: here-weather-report-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-weather-report-api-openapi.yml
-- filename: here-write-features-api-openapi.yml
+- filename: here-api-information-api-openapi.yml
   format: yaml
-  label: HERE Write Features API
-  slug: here-write-features-api
+  label: HERE API Information API
+  slug: here-api-information-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-write-features-api-openapi.yml
+  url: https://artifacts.apis.io/here/openapi/here-api-information-api-openapi.yml
+- filename: here-cors-api-openapi.yml
+  format: yaml
+  label: HERE CORS API
+  slug: here-cors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/here/openapi/here-cors-api-openapi.yml
+- filename: here-ingestion-api-openapi.yml
+  format: yaml
+  label: HERE Ingestion API
+  slug: here-ingestion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/here/openapi/here-ingestion-api-openapi.yml
 - filename: here-pipeline-templates-api-openapi.yml
   format: yaml
   label: HERE Pipeline Templates API
@@ -730,6 +724,12 @@ api_specs:
   slug: here-resource-profiles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-resource-profiles-api-openapi.yml
+- filename: here-tiles-api-openapi.yml
+  format: yaml
+  label: HERE Tiles API
+  slug: here-tiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/here/openapi/here-tiles-api-openapi.yml
 auth_types:
 - apiKey
 - http

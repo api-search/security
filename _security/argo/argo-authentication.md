@@ -80,6 +80,72 @@ api_specs:
   slug: argo-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/argo/openapi/argo-workflows-api-openapi.yml
+- filename: argo-archivedworkflowservice-api-openapi.yml
+  format: yaml
+  label: Argo Archived Workflow Service API
+  slug: argo-archivedworkflowservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argo/openapi/argo-archivedworkflowservice-api-openapi.yml
+- filename: argo-artifactservice-api-openapi.yml
+  format: yaml
+  label: Argo Artifact Service API
+  slug: argo-artifactservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argo/openapi/argo-artifactservice-api-openapi.yml
+- filename: argo-clusterworkflowtemplateservice-api-openapi.yml
+  format: yaml
+  label: Argo Cluster Workflow Template Service API
+  slug: argo-clusterworkflowtemplateservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argo/openapi/argo-clusterworkflowtemplateservice-api-openapi.yml
+- filename: argo-cronworkflowservice-api-openapi.yml
+  format: yaml
+  label: Argo Cron Workflow Service API
+  slug: argo-cronworkflowservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argo/openapi/argo-cronworkflowservice-api-openapi.yml
+- filename: argo-eventsourceservice-api-openapi.yml
+  format: yaml
+  label: Argo Event Source Service API
+  slug: argo-eventsourceservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argo/openapi/argo-eventsourceservice-api-openapi.yml
+- filename: argo-infoservice-api-openapi.yml
+  format: yaml
+  label: Argo Info Service API
+  slug: argo-infoservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argo/openapi/argo-infoservice-api-openapi.yml
+- filename: argo-sensorservice-api-openapi.yml
+  format: yaml
+  label: Argo Sensor Service API
+  slug: argo-sensorservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argo/openapi/argo-sensorservice-api-openapi.yml
+- filename: argo-syncservice-api-openapi.yml
+  format: yaml
+  label: Argo Sync Service API
+  slug: argo-syncservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argo/openapi/argo-syncservice-api-openapi.yml
+- filename: argo-workflowservice-api-openapi.yml
+  format: yaml
+  label: Argo Workflow Service API
+  slug: argo-workflowservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argo/openapi/argo-workflowservice-api-openapi.yml
+- filename: argo-workflowtemplateservice-api-openapi.yml
+  format: yaml
+  label: Argo Workflow Template Service API
+  slug: argo-workflowtemplateservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argo/openapi/argo-workflowtemplateservice-api-openapi.yml
+- filename: argo-event-service-api-openapi.yml
+  format: yaml
+  label: Argo Event Service API
+  slug: argo-event-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/argo/openapi/argo-event-service-api-openapi.yml
 auth_types:
 - http
 description: ''

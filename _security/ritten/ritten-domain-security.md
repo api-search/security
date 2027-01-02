@@ -92,38 +92,70 @@ api_specs:
   url: https://artifacts.apis.io/ritten/openapi/ritten-oauth-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa:
+  - 0 issue "pki.goog"
+  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: false
   domain: ritten.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - google
+  - microsoft
+  - notion
+  - twilio
+  - zoom
 hosts:
-- cert_expires: Oct 15 00:40:19 2026 GMT
+- cert_expires: Feb 10 05:41:32 2027 GMT
   host: ritten.io
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 10 23:59:59 2026 GMT
+- cert_expires: Mar  4 17:53:00 2027 GMT
+  host: docs.ritten.io
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Mar  4 17:53:00 2027 GMT
   host: api.ritten.io
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Ritten Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Ritten, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Ritten, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Ritten
 provider_slug: ritten
 slug: ritten-domain-security
 source_filename: ritten-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-15'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ritten.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 15 00:40:19 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.ritten.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 10 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: ritten.io\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ritten.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 05:41:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.ritten.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 17:53:00 2027 GMT\n  hsts: null\n- host: api.ritten.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 17:53:00 2027 GMT\n  hsts: null\ndomains:\n- domain: ritten.io\n  dnssec: true\n  dnssec_validated: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - google\n  - microsoft\n  - notion\n  - twilio\n  - zoom\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n\
+  \  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ritten/security/ritten-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

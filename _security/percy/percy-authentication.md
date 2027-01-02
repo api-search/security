@@ -33,7 +33,7 @@ description: ''
 kind: authentication
 layout: security
 mechanism_count: 2
-method: sourced
+method: searched
 name: Percy Authentication
 name_suffix: Authentication
 oauth_flows: []
@@ -61,7 +61,7 @@ slug: percy-authentication
 source_filename: percy-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: sourced\nsource: BrowserStack Percy API reference (builds, snapshots, projects, visual-git)\nsummary:\n  types:\n  - apiKey\n  - http\nschemes:\n- name: projectToken\n  type: apiKey\n  in: header\n  headerName: Authorization\n  description: >-\n    Per-project token used for read operations (list/get on projects, builds, and\n    snapshots, and all Visual Git calls). Passed in the Authorization header using\n    Percy's token scheme - literally `Authorization: Token token=<PROJECT_TOKEN>`.\n    The project token (PERCY_TOKEN) is the same value the Percy CLI/SDK uses to\n    upload snapshots during a build; find it in the project settings in the Percy /\n    BrowserStack dashboard.\n  sources:\n  - https://www.browserstack.com/docs/percy/api-reference/builds\n  - https://www.browserstack.com/docs/percy/api-reference/snapshots\n- name: browserstackBasic\n  type: http\n  scheme: basic\n  description: >-\n    BrowserStack HTTP Basic auth (base64\
+source_yaml: "generated: '2026-07-11'\nmethod: searched\nsource: BrowserStack Percy API reference (builds, snapshots, projects, visual-git)\nsummary:\n  types:\n  - apiKey\n  - http\nschemes:\n- name: projectToken\n  type: apiKey\n  in: header\n  headerName: Authorization\n  description: >-\n    Per-project token used for read operations (list/get on projects, builds, and\n    snapshots, and all Visual Git calls). Passed in the Authorization header using\n    Percy's token scheme - literally `Authorization: Token token=<PROJECT_TOKEN>`.\n    The project token (PERCY_TOKEN) is the same value the Percy CLI/SDK uses to\n    upload snapshots during a build; find it in the project settings in the Percy /\n    BrowserStack dashboard.\n  sources:\n  - https://www.browserstack.com/docs/percy/api-reference/builds\n  - https://www.browserstack.com/docs/percy/api-reference/snapshots\n- name: browserstackBasic\n  type: http\n  scheme: basic\n  description: >-\n    BrowserStack HTTP Basic auth (base64\
   \ of username:accesskey), required for review\n    and write operations - approving/unapproving/rejecting a build, manually failing\n    or deleting a build, and creating or updating a project. Uses your BrowserStack\n    username and access key.\n  sources:\n  - https://www.browserstack.com/docs/percy/api-reference/builds\n  - https://www.browserstack.com/docs/percy/api-reference/projects\nnotes: >-\n  Snapshot capture and upload during a build is performed by the open-source Percy\n  CLI/SDK using the same PERCY_TOKEN project token; that upload path is SDK-internal\n  and is not part of the documented public REST reference.\n"
 source_yaml_url: https://artifacts.apis.io/percy/authentication/percy-authentication.yml
 summary_line: apiKey/http · 2 schemes

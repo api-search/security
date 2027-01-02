@@ -140,32 +140,76 @@ api_specs:
   url: https://artifacts.apis.io/top-group/openapi/top-group-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: top.co
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: false
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: tonapi.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Jul 26 12:13:20 2026 GMT
+- cert_expires: Feb 11 20:19:44 2027 GMT
   host: top.co
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 29 11:41:16 2026 GMT
+- cert_expires: Jan 25 14:35:32 2027 GMT
   host: tonapi.io
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep  9 14:47:41 2026 GMT
-  host: docs.tonconsole.com
+- cert_expires: Jan 25 14:35:32 2027 GMT
+  host: rt.tonapi.io
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -180,7 +224,8 @@ slug: top-group-domain-security
 source_filename: top-group-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: top.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jul 26 12:13:20 2026 GMT\n  hsts: false\n- host: tonapi.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 11:41:16 2026 GMT\n  hsts: false\n- host: docs.tonconsole.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 14:47:41 2026 GMT\n  hsts: false\ndomains:\n- domain: top.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: tonapi.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: top.co\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 20:19:44 2027 GMT\n  hsts: false\n- host: tonapi.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 14:35:32 2027 GMT\n  hsts: false\n- host: rt.tonapi.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 14:35:32 2027 GMT\n  hsts: false\ndomains:\n- domain: top.co\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy:\
+  \ quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: tonapi.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/top-group/security/top-group-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -259,7 +259,7 @@ source_yaml_url: https://artifacts.apis.io/dna-nanobots/authentication/dna-nanob
 summary_line: http · 1 scheme
 tags:
 - Gene Therapy
-- Non‑Viral Delivery
+- Non-viral Delivery
 - DNA Origami
 - Preclinical Platform
 ---

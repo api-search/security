@@ -30,7 +30,7 @@ summary_line: 1 scheme
 tags:
 - Company
 - Artificial Intelligence
-- Ecommerce
+- E-Commerce
 - Product Information Management
 - Product Content
 - Content Generation

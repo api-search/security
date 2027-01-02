@@ -394,4 +394,12 @@ tags:
 - Canada
 - Australia
 - United States
+- New Zealand
+- France
+- United Kingdom
+- Ireland
+- Singapore
+- Netherlands
+- Germany
+- VAT
 ---

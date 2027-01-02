@@ -6,6 +6,18 @@ api_specs:
   slug: railway-app-logs-api
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/railway-app/asyncapi/railway-app-asyncapi.yml
+- filename: railway-app-oauth-api-openapi.yml
+  format: yaml
+  label: Railway OAuth API
+  slug: railway-app-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/railway-app/openapi/railway-app-oauth-api-openapi.yml
+- filename: railway-app-graph-ql-api-openapi.yml
+  format: yaml
+  label: Railway Graph QL API
+  slug: railway-app-graph-ql-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/railway-app/openapi/railway-app-graph-ql-api-openapi.yml
 certification_count: 3
 certifications:
 - SOC 2

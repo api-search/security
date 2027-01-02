@@ -33,6 +33,48 @@ api_specs:
   slug: soax-serp-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/soax/openapi/soax-serp-data-api-openapi.yml
+- filename: soax-account-api-openapi.yml
+  format: yaml
+  label: SOAX Account API
+  slug: soax-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-account-api-openapi.yml
+- filename: soax-analytics-api-openapi.yml
+  format: yaml
+  label: SOAX Analytics API
+  slug: soax-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-analytics-api-openapi.yml
+- filename: soax-api-keys-api-openapi.yml
+  format: yaml
+  label: SOAX API Keys API
+  slug: soax-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-api-keys-api-openapi.yml
+- filename: soax-firewall-api-openapi.yml
+  format: yaml
+  label: SOAX Firewall API
+  slug: soax-firewall-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-firewall-api-openapi.yml
+- filename: soax-locations-api-openapi.yml
+  format: yaml
+  label: SOAX Locations API
+  slug: soax-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-locations-api-openapi.yml
+- filename: soax-packages-api-openapi.yml
+  format: yaml
+  label: SOAX Packages API
+  slug: soax-packages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-packages-api-openapi.yml
+- filename: soax-stateful-sessions-api-openapi.yml
+  format: yaml
+  label: SOAX Stateful Sessions API
+  slug: soax-stateful-sessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-stateful-sessions-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

@@ -64,7 +64,7 @@ summary_line: http · 1 scheme
 tags:
 - Company
 - Fintech
-- Digital Wallets
+- Digital Wallet
 - Payments
 - Africa
 - Cryptocurrency

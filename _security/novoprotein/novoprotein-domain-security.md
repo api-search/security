@@ -1,34 +1,43 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
   domain: novoprotein.com.cn
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Nov 18 23:59:59 2026 GMT
-  host: novoprotein.com.cn
-  hsts: false
-  https: true
-  tls_version: TLSv1.2
+- host: novoprotein.com.cn
+  https: false
+  https_record:
+    present: false
 hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: novoprotein Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for novoprotein, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.2); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for novoprotein, probed live across 1 host(s) and 1 registrable domain(s). Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: novoprotein
 provider_slug: novoprotein
 slug: novoprotein-domain-security
 source_filename: novoprotein-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: novoprotein.com.cn\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 18 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: novoprotein.com.cn\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: novoprotein.com.cn\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: novoprotein.com.cn\n  dnssec: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/novoprotein/security/novoprotein-domain-security.yml
-summary_line: TLSv1.2 · DMARC
+summary_line: DMARC
 tags:
 - Company
 - Biotechnology

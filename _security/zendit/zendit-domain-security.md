@@ -48,27 +48,36 @@ api_specs:
   slug: zendit-vouchers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zendit/openapi/zendit-vouchers-api-openapi.yml
+- filename: zendit-zendit-api-openapi.yml
+  format: yaml
+  label: Zendit Zendit API
+  slug: zendit-zendit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zendit/openapi/zendit-zendit-api-openapi.yml
 description: ''
 domains:
 - caa:
+  - 0 issue "awstrust.com"
+  - 0 issue "comodoca.com"
+  - 0 issue "digicert.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issuewild "amazon.com"
   - 0 issuewild "amazonaws.com"
-  - 0 issuewild "amazontrust.com"
-  - 0 issuewild "awstrust.com"
-  - 0 issuewild "comodoca.com"
-  - 0 issuewild "digicert.com"
-  - 0 issuewild "letsencrypt.org"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-13'
+    published: false
   dnssec: false
   domain: zendit.io
   spf: true
 hosts:
-- cert_expires: Sep 29 05:23:06 2026 GMT
+- cert_expires: Jan 25 09:32:27 2027 GMT
   host: zendit.io
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec  4 23:59:59 2026 GMT
+- cert_expires: Apr 21 23:59:59 2027 GMT
   host: api.zendit.io
   hsts: null
   https: true
@@ -86,7 +95,7 @@ slug: zendit-domain-security
 source_filename: zendit-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: zendit.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 05:23:06 2026 GMT\n  hsts: false\n- host: api.zendit.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  4 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: zendit.io\n  dnssec: false\n  caa:\n  - 0 issuewild \"amazonaws.com\"\n  - 0 issuewild \"amazontrust.com\"\n  - 0 issuewild \"awstrust.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: zendit.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 09:32:27 2027 GMT\n  hsts: false\n- host: api.zendit.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 21 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: zendit.io\n  dnssec: false\n  caa:\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"amazonaws.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-13'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/zendit/security/zendit-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

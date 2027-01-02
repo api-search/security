@@ -872,33 +872,51 @@ api_specs:
   url: https://artifacts.apis.io/live-direct-marketing-online/openapi/live-direct-marketing-online-linked-in-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "letsencrypt.org"
+- bimi: true
+  caa:
   - 0 iodef "mailto:welcome@live-direct-marketing.online"
+  - 0 issue "letsencrypt.org"
   - 0 issuewild "letsencrypt.org"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: live-direct-marketing.online
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: true
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Oct 24 00:37:58 2026 GMT
+- cert_expires: Feb 21 18:26:52 2027 GMT
   host: live-direct-marketing.online
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov 13 19:09:05 2026 GMT
-  host: developers.live-direct-marketing.online
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Nov 13 19:08:37 2026 GMT
+- cert_expires: Mar 14 01:57:24 2027 GMT
   host: api.live-direct-marketing.online
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Mar 14 01:58:36 2027 GMT
+  host: developers.live-direct-marketing.online
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -913,7 +931,8 @@ slug: live-direct-marketing-online-domain-security
 source_filename: live-direct-marketing-online-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: live-direct-marketing.online\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 24 00:37:58 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.live-direct-marketing.online\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 13 19:09:05 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.live-direct-marketing.online\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 13 19:08:37 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: live-direct-marketing.online\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:welcome@live-direct-marketing.online\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: live-direct-marketing.online\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 18:26:52 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.live-direct-marketing.online\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 01:57:24 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.live-direct-marketing.online\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 01:58:36 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: live-direct-marketing.online\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 iodef \"mailto:welcome@live-direct-marketing.online\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n\
+  \  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: true\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/live-direct-marketing-online/security/live-direct-marketing-online-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

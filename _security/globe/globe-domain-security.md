@@ -36,10 +36,10 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Cryptocurrency
-- Crypto Exchange
+- Cryptocurrency Exchange
 - Derivatives
 - Perpetual Futures
 - Trading
 - Market Data
-- WebSockets
+- WebSocket
 ---

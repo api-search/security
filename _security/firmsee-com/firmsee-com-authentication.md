@@ -47,13 +47,16 @@ schemes:
   name: ApiKeyAuth
   parameter: X-API-Key
   sources:
-  - openapi/firmsee-com-openapi.json
+  - openapi/firmsee-com-companies-api-openapi.yml
+  - openapi/firmsee-com-enrichment-api-openapi.yml
+  - openapi/firmsee-com-meta-api-openapi.yml
+  - openapi/firmsee-com-tenders-api-openapi.yml
   type: apiKey
 slug: firmsee-com-authentication
 source_filename: firmsee-com-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-12-06'\nmethod: derived\nsource: openapi/firmsee-com-openapi.json\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\nschemes:\n- name: ApiKeyAuth\n  type: apiKey\n  in: header\n  parameter: X-API-Key\n  description: Key from the Firmsee account page.\n  sources:\n  - openapi/firmsee-com-openapi.json\n"
+source_yaml: "generated: '2026-12-19'\nmethod: derived\nsource: openapi/firmsee-com-companies-api-openapi.yml, openapi/firmsee-com-enrichment-api-openapi.yml,\n  openapi/firmsee-com-meta-api-openapi.yml, openapi/firmsee-com-tenders-api-openapi.yml\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\nschemes:\n- name: ApiKeyAuth\n  type: apiKey\n  in: header\n  parameter: X-API-Key\n  description: Key from the Firmsee account page.\n  sources:\n  - openapi/firmsee-com-companies-api-openapi.yml\n  - openapi/firmsee-com-enrichment-api-openapi.yml\n  - openapi/firmsee-com-meta-api-openapi.yml\n  - openapi/firmsee-com-tenders-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/firmsee-com/authentication/firmsee-com-authentication.yml
 summary_line: apiKey · 1 scheme
 tags:

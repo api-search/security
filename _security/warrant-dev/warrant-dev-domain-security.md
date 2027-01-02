@@ -32,38 +32,58 @@ api_specs:
   url: https://artifacts.apis.io/warrant-dev/openapi/warrant-dev-roles-permissions-api-openapi.yml
 description: ''
 domains:
-- caa: []
-  dmarc: unknown
-  dnssec: unknown
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
   domain: warrant.dev
-  note: Not reconciled; hosted service retired.
-  spf: unknown
+  mta_sts: false
+  mx: 5
+  null_mx: false
+  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - stripe
 hosts:
-- host: warrant.dev
+- cert_expires: Feb 26 07:09:19 2027 GMT
+  host: warrant.dev
+  hsts: false
   https: true
-  note: Marketing site remains and notes "Warrant -> Now WorkOS FGA".
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
 - host: api.warrant.dev
-  https: true
-  note: RETIRED - hosted API sunset 2025-11-15; not probed.
-- host: docs.warrant.dev
   https: false
-  note: No longer resolves (DNS ENOTFOUND at review time); docs moved to workos.com/docs/fga.
-hosts_probed: 3
+  https_record:
+    present: false
+hosts_probed: 2
 kind: domain-security
 layout: security
-method: modeled
+method: probed
 name: Warrant Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Warrant, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS; 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present.'
+overview: 'Domain security posture for Warrant, probed live across 2 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Warrant
 provider_slug: warrant-dev
 slug: warrant-dev-domain-security
 source_filename: warrant-dev-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: modeled\nsource: >-\n  Historical review of api.warrant.dev / warrant.dev. The standalone hosted\n  Warrant service was sunset 2025-11-15; live DNS/TLS/HTTP probes were not\n  performed because the hosted API host is retired and docs.warrant.dev no\n  longer resolves. Values below are not reconciled against live probes.\nhosts:\n- host: warrant.dev\n  https: true\n  note: Marketing site remains and notes \"Warrant -> Now WorkOS FGA\".\n- host: api.warrant.dev\n  https: true\n  note: RETIRED - hosted API sunset 2025-11-15; not probed.\n- host: docs.warrant.dev\n  https: false\n  note: No longer resolves (DNS ENOTFOUND at review time); docs moved to workos.com/docs/fga.\ndomains:\n- domain: warrant.dev\n  dnssec: unknown\n  caa: []\n  spf: unknown\n  dmarc: unknown\n  note: Not reconciled; hosted service retired.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: warrant.dev\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 07:09:19 2027 GMT\n  hsts: false\n- host: api.warrant.dev\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: warrant.dev\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - stripe\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/warrant-dev/security/warrant-dev-domain-security.yml
-summary_line: DNSSEC · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Access Control
 - Authorization

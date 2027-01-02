@@ -57,6 +57,102 @@ api_specs:
   slug: thirdweb-wallets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-wallets-api-openapi.yml
+- filename: thirdweb-accounts-api-openapi.yml
+  format: yaml
+  label: thirdweb Accounts API
+  slug: thirdweb-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-accounts-api-openapi.yml
+- filename: thirdweb-activity-logs-api-openapi.yml
+  format: yaml
+  label: thirdweb Activity Logs API
+  slug: thirdweb-activity-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-activity-logs-api-openapi.yml
+- filename: thirdweb-ai-api-openapi.yml
+  format: yaml
+  label: thirdweb AI API
+  slug: thirdweb-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-ai-api-openapi.yml
+- filename: thirdweb-blocks-api-openapi.yml
+  format: yaml
+  label: thirdweb Blocks API
+  slug: thirdweb-blocks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-blocks-api-openapi.yml
+- filename: thirdweb-bridge-api-openapi.yml
+  format: yaml
+  label: thirdweb Bridge API
+  slug: thirdweb-bridge-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-bridge-api-openapi.yml
+- filename: thirdweb-decode-api-openapi.yml
+  format: yaml
+  label: thirdweb Decode API
+  slug: thirdweb-decode-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-decode-api-openapi.yml
+- filename: thirdweb-events-api-openapi.yml
+  format: yaml
+  label: thirdweb Events API
+  slug: thirdweb-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-events-api-openapi.yml
+- filename: thirdweb-gateway-api-openapi.yml
+  format: yaml
+  label: thirdweb Gateway API
+  slug: thirdweb-gateway-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-gateway-api-openapi.yml
+- filename: thirdweb-nfts-api-openapi.yml
+  format: yaml
+  label: thirdweb Nfts API
+  slug: thirdweb-nfts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-nfts-api-openapi.yml
+- filename: thirdweb-read-api-openapi.yml
+  format: yaml
+  label: thirdweb Read API
+  slug: thirdweb-read-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-read-api-openapi.yml
+- filename: thirdweb-signature-api-openapi.yml
+  format: yaml
+  label: thirdweb Signature API
+  slug: thirdweb-signature-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-signature-api-openapi.yml
+- filename: thirdweb-solana-api-openapi.yml
+  format: yaml
+  label: thirdweb Solana API
+  slug: thirdweb-solana-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-solana-api-openapi.yml
+- filename: thirdweb-solana-transactions-api-openapi.yml
+  format: yaml
+  label: thirdweb Solana Transactions API
+  slug: thirdweb-solana-transactions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-solana-transactions-api-openapi.yml
+- filename: thirdweb-webhooks-api-openapi.yml
+  format: yaml
+  label: thirdweb Webhooks API
+  slug: thirdweb-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-webhooks-api-openapi.yml
+- filename: thirdweb-write-api-openapi.yml
+  format: yaml
+  label: thirdweb Write API
+  slug: thirdweb-write-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-write-api-openapi.yml
+- filename: thirdweb-x402-api-openapi.yml
+  format: yaml
+  label: thirdweb X402 API
+  slug: thirdweb-x402-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/thirdweb/openapi/thirdweb-x402-api-openapi.yml
 auth_types:
 - apiKey
 - http

@@ -116,6 +116,60 @@ api_specs:
   slug: zoho-cliq-threads-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zoho-cliq/openapi/zoho-cliq-threads-api-openapi.yml
+- filename: zoho-cliq-attachments-api-openapi.yml
+  format: yaml
+  label: Zoho Cliq Attachments API
+  slug: zoho-cliq-attachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-cliq/openapi/zoho-cliq-attachments-api-openapi.yml
+- filename: zoho-cliq-autoresponses-api-openapi.yml
+  format: yaml
+  label: Zoho Cliq Autoresponses API
+  slug: zoho-cliq-autoresponses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-cliq/openapi/zoho-cliq-autoresponses-api-openapi.yml
+- filename: zoho-cliq-buttons-api-openapi.yml
+  format: yaml
+  label: Zoho Cliq Buttons API
+  slug: zoho-cliq-buttons-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-cliq/openapi/zoho-cliq-buttons-api-openapi.yml
+- filename: zoho-cliq-channels-api-openapi.yml
+  format: yaml
+  label: Zoho Cliq Channels API
+  slug: zoho-cliq-channels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-cliq/openapi/zoho-cliq-channels-api-openapi.yml
+- filename: zoho-cliq-customdomain-api-openapi.yml
+  format: yaml
+  label: Zoho Cliq Customdomain API
+  slug: zoho-cliq-customdomain-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-cliq/openapi/zoho-cliq-customdomain-api-openapi.yml
+- filename: zoho-cliq-customemail-api-openapi.yml
+  format: yaml
+  label: Zoho Cliq Customemail API
+  slug: zoho-cliq-customemail-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-cliq/openapi/zoho-cliq-customemail-api-openapi.yml
+- filename: zoho-cliq-schedulers-api-openapi.yml
+  format: yaml
+  label: Zoho Cliq Schedulers API
+  slug: zoho-cliq-schedulers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-cliq/openapi/zoho-cliq-schedulers-api-openapi.yml
+- filename: zoho-cliq-tags-api-openapi.yml
+  format: yaml
+  label: Zoho Cliq Tags API
+  slug: zoho-cliq-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-cliq/openapi/zoho-cliq-tags-api-openapi.yml
+- filename: zoho-cliq-teams-api-openapi.yml
+  format: yaml
+  label: Zoho Cliq Teams API
+  slug: zoho-cliq-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zoho-cliq/openapi/zoho-cliq-teams-api-openapi.yml
 - filename: zoho-cliq-scheduled-messages-api-openapi.yml
   format: yaml
   label: Zoho Cliq Scheduled Messages API

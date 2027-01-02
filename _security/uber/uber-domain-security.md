@@ -30,12 +30,6 @@ api_specs:
   slug: uber-menus-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/uber/openapi/uber-menus-api-openapi.yml
-- filename: uber-orders-api-openapi.yml
-  format: yaml
-  label: Uber Orders API
-  slug: uber-orders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/uber/openapi/uber-orders-api-openapi.yml
 - filename: uber-organizations-api-openapi.yml
   format: yaml
   label: Uber Organizations API
@@ -114,15 +108,29 @@ api_specs:
   slug: uber-trips-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/uber/openapi/uber-trips-api-openapi.yml
+- filename: uber-orders-api-openapi.yml
+  format: yaml
+  label: Uber Orders API
+  slug: uber-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/uber/openapi/uber-orders-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-12'
+    published: false
   dnssec: false
   domain: uber.com
   spf: true
 hosts:
+- cert_expires: Feb 16 23:59:59 2027 GMT
+  host: uber.com
+  hsts: null
+  https: true
+  tls_version: TLSv1.3
 - cert_expires: Feb 16 23:59:59 2027 GMT
   host: developer.uber.com
   hsts: null
@@ -130,11 +138,6 @@ hosts:
   tls_version: TLSv1.3
 - cert_expires: Feb 16 23:59:59 2027 GMT
   host: api.uber.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Feb 16 23:59:59 2027 GMT
-  host: sandbox-api.uber.com
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -151,7 +154,7 @@ slug: uber-domain-security
 source_filename: uber-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.uber.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 23:59:59 2027 GMT\n  hsts: null\n- host: api.uber.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 23:59:59 2027 GMT\n  hsts: null\n- host: sandbox-api.uber.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: uber.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: uber.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 23:59:59 2027 GMT\n  hsts: null\n- host: developer.uber.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 23:59:59 2027 GMT\n  hsts: null\n- host: api.uber.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: uber.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/uber/security/uber-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

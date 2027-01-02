@@ -1,17 +1,31 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: nurabio.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
-- cert_expires: Oct 23 23:34:18 2026 GMT
+- cert_expires: Feb 19 05:40:40 2027 GMT
   host: nurabio.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -26,7 +40,7 @@ slug: nura-bio-domain-security
 source_filename: nura-bio-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: nurabio.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 23:34:18 2026 GMT\n  hsts: false\ndomains:\n- domain: nurabio.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\nnote: 'Probed 2026-08-26. Only nurabio.com is scored here. The probe script also walked developer.wordpress.org\n  because that is the humanURL of the content API entry (the upstream WordPress REST handbook, since Nura\n  Bio publishes no reference of its own); that result was removed because wordpress.org is not a domain Nura\n  Bio controls and its posture must not be credited or charged to Nura Bio. Findings: TLS 1.3 is served and\n  the certificate is current, SPF and DMARC are both published with a p=reject policy, but HSTS is not set,\n  DNSSEC is not enabled, and no CAA record is published. The site is WordPress on Kinsta behind Cloudflare.'\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: nurabio.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 05:40:40 2027 GMT\n  hsts: false\ndomains:\n- domain: nurabio.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/nura-bio/security/nura-bio-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

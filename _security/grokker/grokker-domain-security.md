@@ -41,7 +41,7 @@ tags:
 - Corporate Wellness
 - Employee Wellbeing
 - Health and Fitness
-- Video Content
+- Video-Content
 - Mental Health
 - Employee Benefits
 ---

@@ -1,35 +1,49 @@
 ---
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
+  - 0 issuewild "ssl.com"
   - 0 issue "certainly.com"
   - 0 issue "comodoca.com"
   - 0 issue "digicert.com; cansignhttpexchanges=yes"
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog; cansignhttpexchanges=yes"
-  - 0 issue "ssl.com"
-  - 0 issuewild "comodoca.com"
-  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
-  - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "ssl.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: beacons.ai
-  security_txt: false
-  security_txt_note: /.well-known/security.txt returns 404 on beacons.ai and account.beacons.ai; no vulnerability disclosure program was found.
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - facebook
+  - google
+  - openai
+  - slack
+  - stripe
+  - zoom
 hosts:
-- cert_expires: Oct  6 12:13:16 2026 GMT
+- cert_expires: Feb  1 19:15:45 2027 GMT
   host: beacons.ai
-  hsts: true
-  hsts_header: max-age=15552000; includeSubDomains; preload
-  hsts_include_subdomains: true
-  hsts_max_age: 15552000
-  hsts_note: Observed directly on GET https://beacons.ai/ and https://beacons.ai/llms.txt on 2026-08-13. The automated probe reports null here because the root answers a Cloudflare 403 bot challenge to non-browser user agents; the header is present on that response and on every 200.
-  hsts_preload: true
+  hsts: null
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -37,17 +51,16 @@ layout: security
 method: probed
 name: Beacons.ai Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Beacons.ai, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Beacons.ai, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Beacons.ai
 provider_slug: beaconsai
 slug: beaconsai-domain-security
 source_filename: beaconsai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + MCP hosts\nhosts:\n- host: beacons.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 12:13:16 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  hsts_header: max-age=15552000; includeSubDomains; preload\n  hsts_note: >-\n    Observed directly on GET https://beacons.ai/ and https://beacons.ai/llms.txt on\n    2026-08-13. The automated probe reports null here because the root answers a\n    Cloudflare 403 bot challenge to non-browser user agents; the header is present\n    on that response and on every 200.\ndomains:\n- domain: beacons.ai\n  dnssec: false\n  caa:\n  - 0 issue \"certainly.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\
-  \n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  security_txt: false\n  security_txt_note: /.well-known/security.txt returns 404 on beacons.ai and\n    account.beacons.ai; no vulnerability disclosure program was found.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: beacons.ai\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 19:15:45 2027 GMT\n  hsts: null\ndomains:\n- domain: beacons.ai\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"certainly.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - facebook\n  - google\n  - openai\n  - slack\n  - stripe\n  - zoom\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/beaconsai/security/beaconsai-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Creator Economy

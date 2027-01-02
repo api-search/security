@@ -33,11 +33,11 @@ source_yaml_url: https://artifacts.apis.io/cloudjobs-io/authentication/cloudjobs
 summary_line: 2 schemes
 tags:
 - Company
-- Jobs
+- Job
 - Careers
 - Cloud Computing
 - DevOps
-- Certifications
+- Certification
 - Salary Data
 - Open Data
 - MCP

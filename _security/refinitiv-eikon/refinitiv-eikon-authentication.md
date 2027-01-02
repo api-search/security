@@ -9,12 +9,6 @@ api_specs:
   slug: lseg-websocket-api
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/refinitiv-eikon/asyncapi/refinitiv-eikon-asyncapi.yml
-- filename: refinitiv-eikon-authentication-api-openapi.yml
-  format: yaml
-  label: Refinitiv Eikon Authentication API
-  slug: refinitiv-eikon-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/refinitiv-eikon/openapi/refinitiv-eikon-authentication-api-openapi.yml
 - filename: refinitiv-eikon-esg-api-openapi.yml
   format: yaml
   label: Refinitiv Eikon ESG API
@@ -75,12 +69,6 @@ api_specs:
   slug: refinitiv-eikon-schedules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/refinitiv-eikon/openapi/refinitiv-eikon-schedules-api-openapi.yml
-- filename: refinitiv-eikon-search-api-openapi.yml
-  format: yaml
-  label: Refinitiv Eikon Search API
-  slug: refinitiv-eikon-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/refinitiv-eikon/openapi/refinitiv-eikon-search-api-openapi.yml
 - filename: refinitiv-eikon-streaming-pricing-api-openapi.yml
   format: yaml
   label: Refinitiv Eikon Streaming Pricing API
@@ -93,6 +81,18 @@ api_specs:
   slug: refinitiv-eikon-symbology-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/refinitiv-eikon/openapi/refinitiv-eikon-symbology-api-openapi.yml
+- filename: refinitiv-eikon-authentication-api-openapi.yml
+  format: yaml
+  label: Refinitiv Eikon Authentication API
+  slug: refinitiv-eikon-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/refinitiv-eikon/openapi/refinitiv-eikon-authentication-api-openapi.yml
+- filename: refinitiv-eikon-search-api-openapi.yml
+  format: yaml
+  label: Refinitiv Eikon Search API
+  slug: refinitiv-eikon-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/refinitiv-eikon/openapi/refinitiv-eikon-search-api-openapi.yml
 auth_types:
 - apiKey
 - http

@@ -42,7 +42,6 @@ source_yaml_url: https://artifacts.apis.io/katelabs-io/authentication/katelabs-i
 summary_line: 4 schemes
 tags:
 - Company
-- Crypto
 - Cryptocurrency
 - News
 - Sentiment Analysis

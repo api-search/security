@@ -1,60 +1,52 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: dalcorpharma.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa:
-  - 0 issue "letsencrypt.org;validationmethods=dns-01;accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/53691143"
-  - 0 iodef "mailto:caa@wordpress.org"
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: wordpress.org
-  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Sep 27 03:05:17 2026 GMT
-  edge: cloudflare
+- cert_expires: Jan 23 04:43:23 2027 GMT
   host: dalcorpharma.com
   hsts: true
-  hsts_evidence: 'GET/HEAD https://dalcorpharma.com/ with a browser User-Agent, 2026-08-04 -> 200, strict-transport-security: max-age=31536000'
-  hsts_includesubdomains: false
   hsts_max_age: 31536000
-  hsts_preload: false
   https: true
-  other_security_headers:
-  - 'x-content-type-options: nosniff'
-  - 'x-frame-options: DENY'
-  - 'referrer-policy: no-referrer-when-downgrade'
-  - 'permissions-policy: geolocation=(), autoplay=(), camera=(), gyroscope=(), magnetometer=(), microphone=(), payment=()'
-  - 'content-security-policy: default-src https: ''unsafe-inline'' ''self'' data:;'
-  - 'x-xss-protection: 1; mode=block'
-  - 'x-download-options: noopen'
-  - 'cross-origin-resource-policy: cross-origin'
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 23 19:43:55 2026 GMT
-  host: developer.wordpress.org
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: DalCor Pharmaceuticals Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for DalCor Pharmaceuticals, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for DalCor Pharmaceuticals, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: DalCor Pharmaceuticals
 provider_slug: dalcor-pharmaceuticals
 slug: dalcor-pharmaceuticals-domain-security
 source_filename: dalcor-pharmaceuticals-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nnote: >-\n  dalcorpharma.com sits behind Cloudflare and answers a default/absent User-Agent with HTTP 403, so\n  the mechanical probe recorded hsts: null for the site host. A re-probe with a browser User-Agent\n  returned HTTP 200 with `strict-transport-security: max-age=31536000` on both GET and HEAD of the\n  site root — corrected below and recorded with its evidence. developer.wordpress.org is the\n  humanURL host (the upstream WordPress REST handbook), not a DalCor-operated host.\nhosts:\n- host: dalcorpharma.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 03:05:17 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_includesubdomains: false\n  hsts_preload: false\n  hsts_evidence: 'GET/HEAD https://dalcorpharma.com/ with a browser User-Agent, 2026-08-04 -> 200,\n    strict-transport-security: max-age=31536000'\n  edge: cloudflare\n  other_security_headers:\n\
-  \  - 'x-content-type-options: nosniff'\n  - 'x-frame-options: DENY'\n  - 'referrer-policy: no-referrer-when-downgrade'\n  - 'permissions-policy: geolocation=(), autoplay=(), camera=(), gyroscope=(), magnetometer=(),\n    microphone=(), payment=()'\n  - 'content-security-policy: default-src https: ''unsafe-inline'' ''self'' data:;'\n  - 'x-xss-protection: 1; mode=block'\n  - 'x-download-options: noopen'\n  - 'cross-origin-resource-policy: cross-origin'\n- host: developer.wordpress.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 19:43:55 2026 GMT\n  hsts: null\ndomains:\n- domain: dalcorpharma.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: wordpress.org\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org;validationmethods=dns-01;accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/53691143\"\n  - 0 iodef \"mailto:caa@wordpress.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dalcorpharma.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 04:43:23 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: dalcorpharma.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/dalcor-pharmaceuticals/security/dalcor-pharmaceuticals-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

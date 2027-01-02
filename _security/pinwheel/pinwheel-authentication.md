@@ -3,18 +3,6 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: pinwheel-accounts-api-openapi.yml
-  format: yaml
-  label: Pinwheel Accounts API
-  slug: pinwheel-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/pinwheel/openapi/pinwheel-accounts-api-openapi.yml
-- filename: pinwheel-api-keys-api-openapi.yml
-  format: yaml
-  label: Pinwheel API Keys API
-  slug: pinwheel-api-keys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/pinwheel/openapi/pinwheel-api-keys-api-openapi.yml
 - filename: pinwheel-company-connect-api-openapi.yml
   format: yaml
   label: Pinwheel Company Connect API
@@ -87,6 +75,18 @@ api_specs:
   slug: pinwheel-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pinwheel/openapi/pinwheel-webhooks-api-openapi.yml
+- filename: pinwheel-accounts-api-openapi.yml
+  format: yaml
+  label: Pinwheel Accounts API
+  slug: pinwheel-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinwheel/openapi/pinwheel-accounts-api-openapi.yml
+- filename: pinwheel-api-keys-api-openapi.yml
+  format: yaml
+  label: Pinwheel API Keys API
+  slug: pinwheel-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinwheel/openapi/pinwheel-api-keys-api-openapi.yml
 auth_types:
 - apiKey
 - http

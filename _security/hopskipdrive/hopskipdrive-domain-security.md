@@ -1,82 +1,53 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: hopskipdrive.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - google
+  - microsoft
+  - openai
+  - stripe
+  - twilio
 hosts:
-- cert_expires: Oct 24 19:03:47 2026 GMT
+- cert_expires: Mar  4 21:55:36 2027 GMT
   host: www.hopskipdrive.com
-  hsts: null
-  https: true
-  note: marketing site (Next.js); no Strict-Transport-Security header observed
-  tls_version: TLSv1.3
-- cert_expires: Oct  3 23:59:59 2026 GMT
-  host: api.hopskipdrive.com
   hsts: true
-  hsts_include_subdomains: false
-  hsts_max_age: 7776000
+  hsts_max_age: 63072000
   https: true
-  note: private RideIQ/app backend API host; every unauthenticated path probed returned 404
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  3 23:59:59 2026 GMT
-  host: rideiq.hopskipdrive.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 7776000
-  https: true
-  note: RideIQ single-page web application (account-gated)
-  server: nginx
-  tls_version: TLSv1.3
-- cert_expires: Oct  3 23:59:59 2026 GMT
-  host: events.hopskipdrive.com
-  hsts: null
-  https: true
-  note: WebSocket event stream host (wss://events.hopskipdrive.com/ws/sub)
-  tls_version: TLSv1.3
-- cert_expires: Nov  1 23:59:59 2026 GMT
-  host: status.hopskipdrive.com
-  hsts: null
-  https: true
-  note: Status.io-hosted public status page
-  tls_version: TLSv1.3
-- cert_expires: Sep 12 18:08:42 2026 GMT
-  host: trust.hopskipdrive.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  note: Vanta-hosted trust center
-  server: cloudflare
-  tls_version: TLSv1.3
-- cert_expires: Oct  2 23:50:46 2026 GMT
-  host: help.hopskipdrive.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 259200
-  https: true
-  note: Zendesk Guide help center
-  server: cloudflare
-  tls_version: TLSv1.3
-hosts_probed: 7
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: HopSkipDrive Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for HopSkipDrive, probed live across 7 host(s) and 1 registrable domain(s). 7 host(s) serve HTTPS (up to TLSv1.3); 4 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for HopSkipDrive, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: HopSkipDrive
 provider_slug: hopskipdrive
 slug: hopskipdrive-domain-security
 source_filename: hopskipdrive-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml hosts + hosts discovered in RideIQ env-config.js\nhosts:\n- host: www.hopskipdrive.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 24 19:03:47 2026 GMT\n  hsts: null\n  note: marketing site (Next.js); no Strict-Transport-Security header observed\n- host: api.hopskipdrive.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 7776000\n  hsts_include_subdomains: false\n  note: private RideIQ/app backend API host; every unauthenticated path probed returned 404\n- host: rideiq.hopskipdrive.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 7776000\n  hsts_include_subdomains: true\n  server: nginx\n  note: RideIQ single-page web application (account-gated)\n- host: events.hopskipdrive.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 23:59:59\
-  \ 2026 GMT\n  hsts: null\n  note: WebSocket event stream host (wss://events.hopskipdrive.com/ws/sub)\n- host: status.hopskipdrive.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  1 23:59:59 2026 GMT\n  hsts: null\n  note: Status.io-hosted public status page\n- host: trust.hopskipdrive.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 18:08:42 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  server: cloudflare\n  note: Vanta-hosted trust center\n- host: help.hopskipdrive.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 23:50:46 2026 GMT\n  hsts: true\n  hsts_max_age: 259200\n  hsts_include_subdomains: true\n  server: cloudflare\n  note: Zendesk Guide help center\ndomains:\n- domain: hopskipdrive.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\nx-evidence:\n  probed: '2026-08-04'\n  method: openssl s_client + curl -I + dig\n  notes: >-\n    Absence of a CAA record\
-  \ set and absence of HSTS on www/events/status is recorded\n    as observed fact, not inferred. api./rideiq. HSTS max-age is 7776000 (90 days),\n    below the 31536000 (1 year) HSTS-preload threshold.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.hopskipdrive.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 21:55:36 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: hopskipdrive.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - google\n  - microsoft\n  - openai\n  - stripe\n  - twilio\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/hopskipdrive/security/hopskipdrive-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

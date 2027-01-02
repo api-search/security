@@ -333,6 +333,66 @@ api_specs:
   slug: dokploy-vaultprovider-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dokploy/openapi/dokploy-vaultprovider-api-openapi.yml
+- filename: dokploy-azuredevops-api-openapi.yml
+  format: yaml
+  label: Dokploy Azure Devops API
+  slug: dokploy-azuredevops-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-azuredevops-api-openapi.yml
+- filename: dokploy-cloudserver-api-openapi.yml
+  format: yaml
+  label: Dokploy Cloud Server API
+  slug: dokploy-cloudserver-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-cloudserver-api-openapi.yml
+- filename: dokploy-mcp-api-openapi.yml
+  format: yaml
+  label: Dokploy MCP API
+  slug: dokploy-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-mcp-api-openapi.yml
+- filename: dokploy-ownershiptransfer-api-openapi.yml
+  format: yaml
+  label: Dokploy Ownership Transfer API
+  slug: dokploy-ownershiptransfer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-ownershiptransfer-api-openapi.yml
+- filename: dokploy-projectexportimport-api-openapi.yml
+  format: yaml
+  label: Dokploy Project Export Import API
+  slug: dokploy-projectexportimport-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-projectexportimport-api-openapi.yml
+- filename: dokploy-resourcelimitprofile-api-openapi.yml
+  format: yaml
+  label: Dokploy Resource Limit Profile API
+  slug: dokploy-resourcelimitprofile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-resourcelimitprofile-api-openapi.yml
+- filename: dokploy-sandbox-api-openapi.yml
+  format: yaml
+  label: Dokploy Sandbox API
+  slug: dokploy-sandbox-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-sandbox-api-openapi.yml
+- filename: dokploy-sensitiveaction-api-openapi.yml
+  format: yaml
+  label: Dokploy Sensitive Action API
+  slug: dokploy-sensitiveaction-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-sensitiveaction-api-openapi.yml
+- filename: dokploy-serversecurity-api-openapi.yml
+  format: yaml
+  label: Dokploy Server Security API
+  slug: dokploy-serversecurity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-serversecurity-api-openapi.yml
+- filename: dokploy-telemetryprovider-api-openapi.yml
+  format: yaml
+  label: Dokploy Telemetry Provider API
+  slug: dokploy-telemetryprovider-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dokploy/openapi/dokploy-telemetryprovider-api-openapi.yml
 - filename: dokploy-audit-log-api-openapi.yml
   format: yaml
   label: Dokploy Audit Log API
@@ -350,30 +410,38 @@ auth_types:
 description: ''
 kind: authentication
 layout: security
-mechanism_count: 1
-method: derived
+mechanism_count: 2
+method: searched
 name: Dokploy Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Dokploy secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
+overview: Dokploy secures its APIs with apiKey across 2 declared security schemes, as derived from its OpenAPI definitions.
 provider_name: Dokploy
 provider_slug: dokploy
-scheme_count: 1
+scheme_count: 2
 schemes:
-- description: API key authentication. Generate an API key from your Dokploy dashboard under Settings > API Keys.
+- description: 'The docs say: "The API uses API keys for authentication. You can generate one by going to the `/dashboard/settings/profile` page, in the **API/CLI Keys** section, and clicking `Generate New Key`. Send the key in the `x-api-key` header". By default users have no API access. Administrators grant users the ability to generate API keys. Keys act with the permissions (role) of the user who created them.'
   in: header
   name: apiKey
   parameter: x-api-key
   sources:
-  - openapi/dokploy-openapi.yml
+  - openapi/_original/dokploy-openapi.json
+  - https://docs.dokploy.com/docs/api
   type: apiKey
+- description: The SCIM 2.0 endpoint (https://your-dokploy-domain.com/api/auth/scim/v2) uses a per-provider Bearer token generated under Settings → SSO → Manage SCIM. It is an Enterprise feature and is not declared in the OpenAPI.
+  name: scimBearer
+  scheme: bearer
+  sources:
+  - https://docs.dokploy.com/docs/core/enterprise/scim
+  type: http
 slug: dokploy-authentication
 source_filename: dokploy-authentication.yml
 source_heading: Authentication Profile
-source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/dokploy-openapi.yml\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\nschemes:\n- name: apiKey\n  type: apiKey\n  in: header\n  parameter: x-api-key\n  description: API key authentication. Generate an API key from your Dokploy dashboard under\n    Settings > API Keys.\n  sources:\n  - openapi/dokploy-openapi.yml\n"
+source_url: https://docs.dokploy.com/docs/api
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nsource: https://docs.dokploy.com/docs/api\ndocs: https://docs.dokploy.com/docs/api\nsources:\n- https://docs.dokploy.com/docs/api\n- https://docs.dokploy.com/docs/cli/authentication\n- https://docs.dokploy.com/docs/core/enterprise/scim\n- openapi/_original/dokploy-openapi.json\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\nschemes:\n- name: apiKey\n  type: apiKey\n  in: header\n  parameter: x-api-key\n  description: 'The docs say: \"The API uses API keys for authentication. You can generate one by going to the `/dashboard/settings/profile` page, in the **API/CLI Keys** section, and clicking `Generate New Key`. Send the key in the `x-api-key` header\". By default users have no API access. Administrators grant users the ability to generate API keys. Keys act with the permissions (role) of the user who created them.'\n  sources:\n  - openapi/_original/dokploy-openapi.json\n  - https://docs.dokploy.com/docs/api\n- name: scimBearer\n\
+  \  type: http\n  scheme: bearer\n  description: 'The SCIM 2.0 endpoint (https://your-dokploy-domain.com/api/auth/scim/v2) uses a per-provider Bearer token generated under Settings → SSO → Manage SCIM. It is an Enterprise feature and is not declared in the OpenAPI.'\n  sources:\n  - https://docs.dokploy.com/docs/core/enterprise/scim\nnotes:\n- The dashboard user login supports SSO (OIDC / SAML), passkeys and 2FA. These cover the UI, not API key auth.\n- 'The same key works for the CLI (DOKPLOY_API_KEY), the SDK and the MCP server (DOKPLOY_API_KEY).'\n"
 source_yaml_url: https://artifacts.apis.io/dokploy/authentication/dokploy-authentication.yml
-summary_line: apiKey · 1 scheme
+summary_line: apiKey · 2 schemes
 tags:
 - Platform-as-a-Service
 - Self-Hosted

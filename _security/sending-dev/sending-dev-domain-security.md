@@ -134,11 +134,12 @@ api_specs:
   url: https://artifacts.apis.io/sending-dev/openapi/sending-dev-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
   dns_aid:
     agents: []
-    checked: '2026-11-24'
+    checked: '2026-12-17'
     index:
     - alpn:
       - h2
@@ -146,14 +147,24 @@ domains:
       target: sending.dev
     published: true
   dnssec: false
+  dnssec_validated: false
   domain: sending.dev
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Jan  3 01:13:31 2027 GMT
+- cert_expires: Mar  5 05:53:41 2027 GMT
   host: sending.dev
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -168,7 +179,7 @@ slug: sending-dev-domain-security
 source_filename: sending-dev-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-24'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: sending.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  3 01:13:31 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: sending.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-11-24'\n    published: true\n    index:\n    - target: sending.dev\n      alpn:\n      - h2\n      - h3\n    agents: []\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: sending.dev\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 05:53:41 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: sending.dev\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: true\n    index:\n    - target: sending.dev\n      alpn:\n      - h2\n      - h3\n    agents: []\n"
 source_yaml_url: https://artifacts.apis.io/sending-dev/security/sending-dev-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:

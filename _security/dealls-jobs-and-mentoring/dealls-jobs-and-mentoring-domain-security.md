@@ -35,7 +35,7 @@ source_yaml_url: https://artifacts.apis.io/dealls-jobs-and-mentoring/security/de
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- Jobs
+- Job
 - Recruiting
 - Career Mentoring
 - Job Board

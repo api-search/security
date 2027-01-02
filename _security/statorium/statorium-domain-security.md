@@ -50,21 +50,42 @@ api_specs:
   url: https://artifacts.apis.io/statorium/openapi/statorium-teams-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: statorium.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Oct  1 05:29:32 2026 GMT
+- cert_expires: Jan 27 08:22:22 2027 GMT
   host: statorium.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 29 11:48:40 2026 GMT
+- cert_expires: Jan 25 12:48:41 2027 GMT
   host: api.statorium.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -79,7 +100,7 @@ slug: statorium-domain-security
 source_filename: statorium-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: statorium.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  1 05:29:32 2026 GMT\n  hsts: false\n- host: api.statorium.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 11:48:40 2026 GMT\n  hsts: false\ndomains:\n- domain: statorium.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: statorium.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 08:22:22 2027 GMT\n  hsts: false\n- host: api.statorium.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 12:48:41 2027 GMT\n  hsts: false\ndomains:\n- domain: statorium.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/statorium/security/statorium-domain-security.yml
 summary_line: TLSv1.3
 tags:

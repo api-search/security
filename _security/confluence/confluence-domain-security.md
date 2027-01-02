@@ -1,215 +1,5 @@
 ---
 api_specs:
-- filename: confluence-content-properties-api-openapi.yml
-  format: yaml
-  label: Confluence Content Properties API
-  slug: confluence-content-properties-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-properties-api-openapi.yml
-- filename: confluence-search-api-openapi.yml
-  format: yaml
-  label: Confluence Search API
-  slug: confluence-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-search-api-openapi.yml
-- filename: confluence-content-api-openapi.yml
-  format: yaml
-  label: Confluence Content API
-  slug: confluence-content-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-api-openapi.yml
-- filename: confluence-space-api-openapi.yml
-  format: yaml
-  label: Confluence Space API
-  slug: confluence-space-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-space-api-openapi.yml
-- filename: confluence-content-labels-api-openapi.yml
-  format: yaml
-  label: Confluence Content Labels API
-  slug: confluence-content-labels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-labels-api-openapi.yml
-- filename: confluence-analytics-api-openapi.yml
-  format: yaml
-  label: Confluence Analytics API
-  slug: confluence-analytics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-analytics-api-openapi.yml
-- filename: confluence-audit-api-openapi.yml
-  format: yaml
-  label: Confluence Audit API
-  slug: confluence-audit-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-audit-api-openapi.yml
-- filename: confluence-template-api-openapi.yml
-  format: yaml
-  label: Confluence Template API
-  slug: confluence-template-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-template-api-openapi.yml
-- filename: confluence-group-api-openapi.yml
-  format: yaml
-  label: Confluence Group API
-  slug: confluence-group-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-group-api-openapi.yml
-- filename: confluence-users-api-openapi.yml
-  format: yaml
-  label: Confluence Users API
-  slug: confluence-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-users-api-openapi.yml
-- filename: confluence-content-states-api-openapi.yml
-  format: yaml
-  label: Confluence Content States API
-  slug: confluence-content-states-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-states-api-openapi.yml
-- filename: confluence-content-restrictions-api-openapi.yml
-  format: yaml
-  label: Confluence Content Restrictions API
-  slug: confluence-content-restrictions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-restrictions-api-openapi.yml
-- filename: confluence-space-permissions-api-openapi.yml
-  format: yaml
-  label: Confluence Space Permissions API
-  slug: confluence-space-permissions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-space-permissions-api-openapi.yml
-- filename: confluence-content-attachments-api-openapi.yml
-  format: yaml
-  label: Confluence Content Attachments API
-  slug: confluence-content-attachments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-attachments-api-openapi.yml
-- filename: confluence-content-body-api-openapi.yml
-  format: yaml
-  label: Confluence Content Body API
-  slug: confluence-content-body-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-body-api-openapi.yml
-- filename: confluence-content-children-and-descendants-api-openapi.yml
-  format: yaml
-  label: Confluence Content Children and Descendants API
-  slug: confluence-content-children-and-descendants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-children-and-descendants-api-openapi.yml
-- filename: confluence-content-macro-body-api-openapi.yml
-  format: yaml
-  label: Confluence Content Macro Body API
-  slug: confluence-content-macro-body-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-macro-body-api-openapi.yml
-- filename: confluence-content-permissions-api-openapi.yml
-  format: yaml
-  label: Confluence Content Permissions API
-  slug: confluence-content-permissions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-permissions-api-openapi.yml
-- filename: confluence-content-versions-api-openapi.yml
-  format: yaml
-  label: Confluence Content Versions API
-  slug: confluence-content-versions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-versions-api-openapi.yml
-- filename: confluence-content-watches-api-openapi.yml
-  format: yaml
-  label: Confluence Content Watches API
-  slug: confluence-content-watches-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-watches-api-openapi.yml
-- filename: confluence-dynamic-modules-api-openapi.yml
-  format: yaml
-  label: Confluence Dynamic Modules API
-  slug: confluence-dynamic-modules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-dynamic-modules-api-openapi.yml
-- filename: confluence-experimental-api-openapi.yml
-  format: yaml
-  label: Confluence Experimental API
-  slug: confluence-experimental-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-experimental-api-openapi.yml
-- filename: confluence-label-info-api-openapi.yml
-  format: yaml
-  label: Confluence Label Info API
-  slug: confluence-label-info-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-label-info-api-openapi.yml
-- filename: confluence-long-running-task-api-openapi.yml
-  format: yaml
-  label: Confluence Long-Running Task API
-  slug: confluence-long-running-task-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-long-running-task-api-openapi.yml
-- filename: confluence-relation-api-openapi.yml
-  format: yaml
-  label: Confluence Relation API
-  slug: confluence-relation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-relation-api-openapi.yml
-- filename: confluence-settings-api-openapi.yml
-  format: yaml
-  label: Confluence Settings API
-  slug: confluence-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-settings-api-openapi.yml
-- filename: confluence-space-settings-api-openapi.yml
-  format: yaml
-  label: Confluence Space Settings API
-  slug: confluence-space-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-space-settings-api-openapi.yml
-- filename: confluence-themes-api-openapi.yml
-  format: yaml
-  label: Confluence Themes API
-  slug: confluence-themes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-themes-api-openapi.yml
-- filename: confluence-user-properties-api-openapi.yml
-  format: yaml
-  label: Confluence User Properties API
-  slug: confluence-user-properties-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-user-properties-api-openapi.yml
-- filename: confluence-attachment-api-openapi.yml
-  format: yaml
-  label: Confluence Attachment API
-  slug: confluence-attachment-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-attachment-api-openapi.yml
-- filename: confluence-blog-post-api-openapi.yml
-  format: yaml
-  label: Confluence Blog Post API
-  slug: confluence-blog-post-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-blog-post-api-openapi.yml
-- filename: confluence-comment-api-openapi.yml
-  format: yaml
-  label: Confluence Comment API
-  slug: confluence-comment-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-comment-api-openapi.yml
-- filename: confluence-label-api-openapi.yml
-  format: yaml
-  label: Confluence Label API
-  slug: confluence-label-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-label-api-openapi.yml
-- filename: confluence-page-api-openapi.yml
-  format: yaml
-  label: Confluence Page API
-  slug: confluence-page-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-page-api-openapi.yml
-- filename: confluence-space-api-openapi.yml
-  format: yaml
-  label: Confluence Space API
-  slug: confluence-space-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-space-api-openapi.yml
 - filename: confluence-admin-key-api-openapi.yml
   format: yaml
   label: Confluence Admin Key API
@@ -504,58 +294,155 @@ api_specs:
   slug: confluence-whiteboard-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/confluence/openapi/confluence-whiteboard-api-openapi.yml
+- filename: confluence-attachment-api-openapi.yml
+  format: yaml
+  label: Confluence Attachment API
+  slug: confluence-attachment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/confluence/openapi/confluence-attachment-api-openapi.yml
+- filename: confluence-blog-post-api-openapi.yml
+  format: yaml
+  label: Confluence Blog Post API
+  slug: confluence-blog-post-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/confluence/openapi/confluence-blog-post-api-openapi.yml
+- filename: confluence-comment-api-openapi.yml
+  format: yaml
+  label: Confluence Comment API
+  slug: confluence-comment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/confluence/openapi/confluence-comment-api-openapi.yml
+- filename: confluence-label-api-openapi.yml
+  format: yaml
+  label: Confluence Label API
+  slug: confluence-label-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/confluence/openapi/confluence-label-api-openapi.yml
+- filename: confluence-page-api-openapi.yml
+  format: yaml
+  label: Confluence Page API
+  slug: confluence-page-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/confluence/openapi/confluence-page-api-openapi.yml
+- filename: confluence-space-api-openapi.yml
+  format: yaml
+  label: Confluence Space API
+  slug: confluence-space-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/confluence/openapi/confluence-space-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issuewild "amazon.com"
-  - 0 issuewild "digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c"
-  - 0 issuewild "globalsign.com"
-  - 0 issuewild "letsencrypt.org"
+- bimi: true
+  caa:
   - 0 issuewild "pki.goog"
   - 0 issue "amazon.com"
+  - 0 issue "digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c"
+  - 0 issue "globalsign.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-20'
+    published: false
   dnssec: true
+  dnssec_validated: false
   domain: atlassian.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa:
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - dropbox
+  - facebook
+  - google
+  - hubspot
+  - microsoft
+  - miro
+  - notion
+  - openai
+  - postman
+  - stripe
+  - twilio
+  - zoom
+- bimi: false
+  caa:
+  - 0 issue "pki.goog"
   - 0 issuewild "amazon.com"
   - 0 issuewild "digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c"
+  - 0 issuewild "pki.goog"
   - 0 issue "amazon.com"
   - 0 issue "digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-20'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: atlassian.net
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Jan  1 23:59:59 2027 GMT
+- cert_expires: Apr  8 23:59:59 2027 GMT
+  host: www.atlassian.com
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  https_record:
+    alpn:
+    - h2
+    - h3
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Jul  2 03:17:18 2027 GMT
   host: developer.atlassian.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  8 23:59:59 2026 GMT
+- cert_expires: Feb  6 23:59:59 2027 GMT
   host: your-domain.atlassian.net
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Confluence Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Confluence, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Confluence, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Confluence
 provider_slug: confluence
 slug: confluence-domain-security
 source_filename: confluence-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.atlassian.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  1 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: your-domain.atlassian.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  8 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: atlassian.com\n  dnssec: true\n  caa:\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\n  - 0 issuewild \"globalsign.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: atlassian.net\n  dnssec: false\n  caa:\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\
-  \n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.atlassian.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    - h3\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  8 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.atlassian.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jul  2 03:17:18 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: your-domain.atlassian.net\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: atlassian.com\n  dnssec: true\n  dnssec_validated: false\n  caa:\n  - 0 issuewild \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\
+  \n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - dropbox\n  - facebook\n  - google\n  - hubspot\n  - microsoft\n  - miro\n  - notion\n  - openai\n  - postman\n  - stripe\n  - twilio\n  - zoom\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-20'\n    published: false\n- domain: atlassian.net\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\n  - 0 issuewild \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n\
+  \  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-20'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/confluence/security/confluence-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

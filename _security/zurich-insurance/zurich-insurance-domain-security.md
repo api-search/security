@@ -1,24 +1,44 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: zurich.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - atlassian
+  - globalsign
+  - google
+  - postman
 hosts:
-- cert_expires: Sep  9 16:29:48 2026 GMT
+- cert_expires: Jan 19 16:28:31 2027 GMT
   host: www.zurich.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  6 01:13:02 2026 GMT
+- cert_expires: Mar  7 06:59:25 2027 GMT
   host: exchange.zurich.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -33,7 +53,7 @@ slug: zurich-insurance-domain-security
 source_filename: zurich-insurance-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.zurich.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 16:29:48 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: exchange.zurich.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 01:13:02 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: zurich.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.zurich.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 16:28:31 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: exchange.zurich.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 06:59:25 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: zurich.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - atlassian\n  - globalsign\n  - google\n  - postman\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/zurich-insurance/security/zurich-insurance-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

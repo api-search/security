@@ -1,17 +1,29 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: memo-therapeutics.com
-  spf: true
+  mta_sts: false
+  mx: 1
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
 - cert_expires: Feb 27 23:59:59 2027 GMT
   host: memo-therapeutics.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -19,15 +31,14 @@ layout: security
 method: probed
 name: Memo Therapeutics Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Memo Therapeutics, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Memo Therapeutics, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=reject).'
 provider_name: Memo Therapeutics
 provider_slug: memo-therapeutics
 slug: memo-therapeutics-domain-security
 source_filename: memo-therapeutics-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nnote: >-\n  Scoped to the host Memo Therapeutics controls. The probe also walked\n  developer.wordpress.org and wordpress.org because the apis[].humanURL points at the\n  upstream WordPress REST handbook that defines the wp/v2 contract; those results\n  describe the WordPress Foundation's posture, not Memo Therapeutics', and have been\n  removed so they are not read as this company's.\nfindings:\n  - memo-therapeutics.com serves TLS 1.3 with a certificate valid to 2027-02-27 but sends\n    no Strict-Transport-Security header.\n  - No DNSSEC and no CAA record on memo-therapeutics.com.\n  - SPF and DMARC are both published; the DMARC policy is p=reject. Mail is on Microsoft 365\n    (MX memotherapeutics-com01b.mail.protection.outlook.com).\nhosts:\n- host: memo-therapeutics.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: false\n\
-  domains:\n- domain: memo-therapeutics.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: memo-therapeutics.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: memo-therapeutics.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/memo-therapeutics/security/memo-therapeutics-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
@@ -37,7 +48,7 @@ tags:
 - Antibody Therapeutics
 - Rare Disease
 - Nephrology
-- transplantation
+- Transplantation
 - virology
 - Oncology
 - Clinical Trials

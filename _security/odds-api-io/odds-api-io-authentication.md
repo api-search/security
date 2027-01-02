@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: odds-api-io-arbitrage-bets-api-openapi.yml
-  format: yaml
-  label: Odds-API.io Arbitrage Bets API
-  slug: odds-api-io-arbitrage-bets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/odds-api-io/openapi/odds-api-io-arbitrage-bets-api-openapi.yml
 - filename: odds-api-io-bookmakers-api-openapi.yml
   format: yaml
   label: Odds-API.io Bookmakers API
@@ -92,6 +86,18 @@ api_specs:
   slug: odds-api-io-same-game-parlays-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/odds-api-io/openapi/odds-api-io-same-game-parlays-api-openapi.yml
+- filename: odds-api-io-arbitrage-bets-api-openapi.yml
+  format: yaml
+  label: Odds-API.io Arbitrage Bets API
+  slug: odds-api-io-arbitrage-bets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/odds-api-io/openapi/odds-api-io-arbitrage-bets-api-openapi.yml
+- filename: odds-api-io-websocket-api-openapi.yml
+  format: yaml
+  label: Odds-API.io WebSocket API
+  slug: odds-api-io-websocket-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/odds-api-io/openapi/odds-api-io-websocket-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication
@@ -123,4 +129,5 @@ tags:
 - Betting
 - Real-Time
 - Data
+- Sports Data
 ---

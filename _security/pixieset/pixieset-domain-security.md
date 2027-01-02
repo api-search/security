@@ -33,16 +33,16 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "ssl.com"
-  - 0 issue "amazon.com"
   - 0 issue "comodoca.com"
   - 0 issue "digicert.com; cansignhttpexchanges=yes"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
+  - 0 issue "ssl.com"
+  - 0 issuewild "amazon.com"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-11'
     published: false
   dnssec: true
   domain: pixieset.com
@@ -50,7 +50,7 @@ domains:
 hosts:
 - cert_expires: Feb 27 21:15:54 2027 GMT
   host: pixieset.com
-  hsts: false
+  hsts: null
   https: true
   tls_version: TLSv1.3
 - cert_expires: Feb 27 21:15:54 2027 GMT
@@ -60,7 +60,7 @@ hosts:
   tls_version: TLSv1.3
 - cert_expires: Feb 27 21:15:54 2027 GMT
   host: galleries.pixieset.com
-  hsts: false
+  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -76,7 +76,7 @@ slug: pixieset-domain-security
 source_filename: pixieset-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: pixieset.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 21:15:54 2027 GMT\n  hsts: false\n- host: studio.pixieset.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 21:15:54 2027 GMT\n  hsts: null\n- host: galleries.pixieset.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 21:15:54 2027 GMT\n  hsts: false\ndomains:\n- domain: pixieset.com\n  dnssec: true\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: pixieset.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 21:15:54 2027 GMT\n  hsts: null\n- host: studio.pixieset.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 21:15:54 2027 GMT\n  hsts: null\n- host: galleries.pixieset.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 21:15:54 2027 GMT\n  hsts: null\ndomains:\n- domain: pixieset.com\n  dnssec: true\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/pixieset/security/pixieset-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

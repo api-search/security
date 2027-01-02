@@ -5,7 +5,7 @@ domains:
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     published: false
   dnssec: false
   domain: amwell.com
@@ -17,7 +17,7 @@ hosts:
   hsts_max_age: 2592000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jan  8 22:03:17 2027 GMT
+- cert_expires: Mar  8 23:46:14 2027 GMT
   host: business.amwell.com
   hsts: true
   hsts_max_age: 2592000
@@ -36,7 +36,7 @@ slug: amwell-domain-security
 source_filename: amwell-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.amwell.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  4 18:20:29 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: business.amwell.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  8 22:03:17 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: amwell.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
+source_yaml: "generated: '2026-12-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.amwell.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  4 18:20:29 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: business.amwell.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 23:46:14 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: amwell.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-14'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/amwell/security/amwell-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -20,24 +20,6 @@ api_specs:
   slug: mailboxvalidator-disposable-email-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailboxvalidator/openapi/mailboxvalidator-disposable-email-api-openapi.yml
-- filename: mailboxvalidator-disposable-email-validation-api-openapi.yml
-  format: yaml
-  label: MailboxValidator Disposable Email Validation API
-  slug: mailboxvalidator-disposable-email-validation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mailboxvalidator/openapi/mailboxvalidator-disposable-email-validation-api-openapi.yml
-- filename: mailboxvalidator-free-email-validation-api-openapi.yml
-  format: yaml
-  label: MailboxValidator Free Email Validation API
-  slug: mailboxvalidator-free-email-validation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mailboxvalidator/openapi/mailboxvalidator-free-email-validation-api-openapi.yml
-- filename: mailboxvalidator-single-email-validation-api-openapi.yml
-  format: yaml
-  label: MailboxValidator Single Email Validation API
-  slug: mailboxvalidator-single-email-validation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mailboxvalidator/openapi/mailboxvalidator-single-email-validation-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication

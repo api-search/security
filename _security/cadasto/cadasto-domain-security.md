@@ -140,47 +140,81 @@ api_specs:
   url: https://artifacts.apis.io/cadasto/openapi/cadasto-versioned-party-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
   - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: cadasto.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa:
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
+- bimi: false
+  caa:
   - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: cadasto.io
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct 26 04:05:16 2026 GMT
+- cert_expires: Feb 23 05:07:29 2027 GMT
   host: www.cadasto.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 23 09:58:20 2026 GMT
+- cert_expires: Jan 21 09:11:47 2027 GMT
+  host: openehr-assistant-mcp.apps.cadasto.com
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Mar 16 19:19:18 2027 GMT
   host: docs.cadasto.io
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- host: api.customer.cadasto.io
-  https: false
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Cadasto Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Cadasto, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Cadasto, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Cadasto
 provider_slug: cadasto
 slug: cadasto-domain-security
 source_filename: cadasto-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cadasto.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 26 04:05:16 2026 GMT\n  hsts: false\n- host: docs.cadasto.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 09:58:20 2026 GMT\n  hsts: false\n- host: api.customer.cadasto.io\n  https: false\ndomains:\n- domain: cadasto.com\n  dnssec: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: cadasto.io\n  dnssec: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cadasto.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 05:07:29 2027 GMT\n  hsts: false\n- host: openehr-assistant-mcp.apps.cadasto.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 09:11:47 2027 GMT\n  hsts: null\n- host: docs.cadasto.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 16 19:19:18 2027 GMT\n  hsts: false\ndomains:\n- domain: cadasto.com\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain:\
+  \ cadasto.io\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cadasto/security/cadasto-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

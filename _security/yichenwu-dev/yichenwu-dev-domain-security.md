@@ -44,7 +44,6 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - MCP
-- Model Context Protocol
 - Testing
 - Browser Testing
 - Coding Agents

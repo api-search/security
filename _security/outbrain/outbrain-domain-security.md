@@ -134,7 +134,8 @@ api_specs:
   url: https://artifacts.apis.io/outbrain/openapi/outbrain-metadata-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: true
+  caa:
   - 0 issue "letsencrypt.org"
   - 0 issuewild "digicert.com"
   - 0 issuewild "letsencrypt.org"
@@ -142,38 +143,78 @@ domains:
   - 0 issue "digicert.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: outbrain.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa:
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - facebook
+  - google
+  - microsoft
+  - slack
+- bimi: true
+  caa:
+  - 0 issue "certainly.com"
+  - 0 issue "digicert.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog"
+  - 0 issuewild "amazon.com"
   - 0 issuewild "certainly.com"
-  - 0 issuewild "digicert.com"
-  - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog"
-  - 0 iodef "mailto:caa@teads.com"
-  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: teads.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
+  - miro
+  - slack
 hosts:
-- cert_expires: Oct 13 23:59:59 2026 GMT
+- cert_expires: Feb  2 23:23:53 2027 GMT
+  host: outbrain.com
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Apr 28 23:59:59 2027 GMT
   host: www.outbrain.com
   hsts: true
   hsts_max_age: 86400
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov  9 15:28:08 2026 GMT
+- cert_expires: Jan 18 14:30:41 2027 GMT
   host: www.teads.com
   hsts: true
   hsts_max_age: 300
   https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct  2 16:25:26 2026 GMT
-  host: developer.outbrain.com
-  hsts: false
-  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -188,8 +229,8 @@ slug: outbrain-domain-security
 source_filename: outbrain-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.outbrain.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 13 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 86400\n- host: www.teads.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  9 15:28:08 2026 GMT\n  hsts: true\n  hsts_max_age: 300\n- host: developer.outbrain.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 16:25:26 2026 GMT\n  hsts: false\ndomains:\n- domain: outbrain.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 iodef \"email:caa@teads.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: teads.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"certainly.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog\"\
-  \n  - 0 iodef \"mailto:caa@teads.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: outbrain.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 23:23:53 2027 GMT\n  hsts: null\n- host: www.outbrain.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 28 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 86400\n- host: www.teads.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 14:30:41 2027 GMT\n  hsts: true\n  hsts_max_age: 300\ndomains:\n- domain: outbrain.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 iodef \"email:caa@teads.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - facebook\n  - google\n  - microsoft\n  - slack\n\
+  \  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: teads.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"certainly.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"certainly.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  - miro\n  - slack\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/outbrain/security/outbrain-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

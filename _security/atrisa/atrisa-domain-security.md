@@ -5,7 +5,7 @@ domains:
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     published: false
   dnssec: false
   domain: atrisa.ai
@@ -29,7 +29,7 @@ slug: atrisa-domain-security
 source_filename: atrisa-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: atrisa.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:37:37 2027 GMT\n  hsts: false\ndomains:\n- domain: atrisa.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
+source_yaml: "generated: '2026-12-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: atrisa.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:37:37 2027 GMT\n  hsts: false\ndomains:\n- domain: atrisa.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-14'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/atrisa/security/atrisa-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

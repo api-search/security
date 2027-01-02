@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: lemonway-onboarding-api-openapi.yml
-  format: yaml
-  label: Lemonway Onboarding API
-  slug: lemonway-onboarding-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lemonway/openapi/lemonway-onboarding-api-openapi.yml
 - filename: lemonway-accounts-admin-api-openapi.yml
   format: yaml
   label: Lemonway Accounts | Admin API

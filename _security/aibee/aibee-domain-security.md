@@ -1,28 +1,43 @@
 ---
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
   - aibee.cn.a.bdydns.com.
   - opencdn.jomodns.com.
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
   domain: aibee.cn
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
 - cert_expires: Mar  7 23:59:59 2027 GMT
   host: www.aibee.cn
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Mar  7 23:59:59 2027 GMT
   host: map.aibee.cn
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 - cert_expires: Mar  7 23:59:59 2027 GMT
   host: deploy.aibee.cn
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
@@ -37,7 +52,7 @@ slug: aibee-domain-security
 source_filename: aibee-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.aibee.cn\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 23:59:59 2027 GMT\n  hsts: false\n- host: map.aibee.cn\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  7 23:59:59 2027 GMT\n  hsts: false\n- host: deploy.aibee.cn\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  7 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: aibee.cn\n  dnssec: true\n  caa:\n  - aibee.cn.a.bdydns.com.\n  - opencdn.jomodns.com.\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.aibee.cn\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 23:59:59 2027 GMT\n  hsts: false\n- host: map.aibee.cn\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  7 23:59:59 2027 GMT\n  hsts: false\n- host: deploy.aibee.cn\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  7 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: aibee.cn\n  dnssec: true\n  caa:\n  - aibee.cn.a.bdydns.com.\n  - opencdn.jomodns.com.\n  spf: false\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/aibee/security/aibee-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC
 tags:

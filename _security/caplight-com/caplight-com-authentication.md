@@ -150,7 +150,7 @@ summary_line: apiKey · 2 schemes
 tags:
 - Company
 - Private Markets
-- Secondary Markets
+- Secondary Market
 - Market Data
 - Financial Data
 - Venture Capital

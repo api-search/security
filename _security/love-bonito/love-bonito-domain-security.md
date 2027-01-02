@@ -1,49 +1,54 @@
 ---
 description: ''
 domains:
-- caa: []
-  caa_note: No CAA record published — any public CA may issue for this domain.
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: lovebonito.com
+  mta_sts: true
+  mx: 5
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:_spf.google.com include:spf.mandrillapp.com include:servers.mcsv.net include:mail.zendesk.com ~all
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - facebook
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct 12 19:56:19 2026 GMT
+- cert_expires: Feb  7 20:26:52 2027 GMT
   host: www.lovebonito.com
-  hsts: max-age=31536000; includeSubDomains
+  hsts: true
   hsts_max_age: 31536000
   https: true
-  note: Storefront is a Next.js app served through Cloudflare. HSTS is present on every response, including the WAF block pages. Cloudflare began answering 403 to repeated automated GETs partway through the pass, so some probe rows below record a challenge rather than an origin response.
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 12 19:56:19 2026 GMT
-  cert_issuer: Google Trust Services WE1
-  host: api.lovebonito.com
-  hsts: max-age=31536000; includeSubDomains
-  hsts_max_age: 31536000
-  https: true
-  note: First-party Kong API gateway (x-kong-response-latency header) fronted by Cloudflare. Every path probed returned HTTP 401 {"message":"Unauthorized"}. Not a published/documented API — it serves Love, Bonito's own storefront and mobile apps.
-  tls_version: TLSv1.3
-- host: admin.lovebonito.com
-  hsts: max-age=31536000; includeSubDomains
-  https: true
-  note: Administrative host; returns a Cloudflare 403 to anonymous requests.
-hosts_probed: 3
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Love Bonito Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Love Bonito, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Love Bonito, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Love Bonito
 provider_slug: love-bonito
 slug: love-bonito-domain-security
 source_filename: love-bonito-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of lovebonito.com hosts (probe-domain-security.py + manual curl, 2026-08-25)\nhosts:\n- host: www.lovebonito.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 12 19:56:19 2026 GMT\n  hsts: max-age=31536000; includeSubDomains\n  hsts_max_age: 31536000\n  note: >-\n    Storefront is a Next.js app served through Cloudflare. HSTS is present on every response,\n    including the WAF block pages. Cloudflare began answering 403 to repeated automated GETs\n    partway through the pass, so some probe rows below record a challenge rather than an origin\n    response.\n- host: api.lovebonito.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 12 19:56:19 2026 GMT\n  cert_issuer: Google Trust Services WE1\n  hsts: max-age=31536000; includeSubDomains\n  hsts_max_age: 31536000\n  note: >-\n    First-party Kong API gateway (x-kong-response-latency header) fronted by Cloudflare. Every\n    path\
-  \ probed returned HTTP 401 {\"message\":\"Unauthorized\"}. Not a published/documented API —\n    it serves Love, Bonito's own storefront and mobile apps.\n- host: admin.lovebonito.com\n  https: true\n  hsts: max-age=31536000; includeSubDomains\n  note: Administrative host; returns a Cloudflare 403 to anonymous requests.\ndomains:\n- domain: lovebonito.com\n  dnssec: true\n  caa: []\n  caa_note: No CAA record published — any public CA may issue for this domain.\n  spf: true\n  spf_record: v=spf1 include:_spf.google.com include:spf.mandrillapp.com include:servers.mcsv.net include:mail.zendesk.com ~all\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lovebonito.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 20:26:52 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: lovebonito.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - facebook\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/love-bonito/security/love-bonito-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

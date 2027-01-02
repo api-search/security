@@ -1,78 +1,89 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: hiscoxgroup.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: false
-- caa: []
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: hiscox.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: hiscox.co.uk
-  note: The UK domain enforces DMARC p=reject while the US/global hiscox.com domain is still at p=none (monitor only), and the group corporate domain hiscoxgroup.com publishes neither SPF nor DMARC.
-  spf: true
+  spf_all: none
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - miro
 hosts:
-- cert_expires: Dec 13 23:59:59 2026 GMT
+- cert_expires: Jun 10 23:59:59 2027 GMT
   host: www.hiscoxgroup.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep  1 17:16:49 2026 GMT
+- cert_expires: Feb 26 02:00:44 2027 GMT
   host: developer.hiscox.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov 22 23:59:59 2026 GMT
-  host: api.hiscox.com
-  hsts: true
-  hsts_max_age: 86400
-  https: true
-  note: Serves an Apigee proxy fault on every unauthenticated path; no routable public proxy. HSTS max-age of 86400 is well below the 31536000 used on the marketing hosts.
-  role: API gateway (Apigee)
-  tls_max_negotiated: TLSv1.2
-  tls_version: TLSv1.2
-- cert_expires: Sep 18 23:59:59 2026 GMT
-  host: www.hiscox.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  role: US retail website
-  tls_version: TLSv1.3
-- cert_expires: Oct 14 23:59:59 2026 GMT
-  host: www.hiscox.co.uk
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  role: UK retail website
-  tls_version: TLSv1.3
-hosts_probed: 5
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Hiscox Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Hiscox, probed live across 5 host(s) and 3 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 5 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+overview: 'Domain security posture for Hiscox, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
 provider_name: Hiscox
 provider_slug: hiscox
 slug: hiscox-domain-security
 source_filename: hiscox-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nnote: >-\n  The gateway host api.hiscox.com and the two retail websites were probed by hand\n  in the same round because they are not carried as baseURLs in apis.yml (Hiscox\n  documents no public base URL). The API gateway is the only Hiscox host that\n  caps at TLS 1.2, which corroborates the developer FAQ statement that TLS 1.2 is\n  the only supported version for SDBX and Production.\nhosts:\n- host: www.hiscoxgroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 13 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.hiscox.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  1 17:16:49 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.hiscox.com\n  role: API gateway (Apigee)\n  https: true\n  tls_version: TLSv1.2\n  tls_max_negotiated: TLSv1.2\n  cert_expires: Nov 22 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age:\
-  \ 86400\n  note: >-\n    Serves an Apigee proxy fault on every unauthenticated path; no routable\n    public proxy. HSTS max-age of 86400 is well below the 31536000 used on the\n    marketing hosts.\n- host: www.hiscox.com\n  role: US retail website\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.hiscox.co.uk\n  role: UK retail website\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 14 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\ndomains:\n- domain: hiscoxgroup.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n- domain: hiscox.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: hiscox.co.uk\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  note: >-\n    The UK domain enforces DMARC p=reject while the US/global hiscox.com domain\n    is still at p=none (monitor\
-  \ only), and the group corporate domain\n    hiscoxgroup.com publishes neither SPF nor DMARC.\nsecurity_txt:\n  published: false\n  probed:\n  - https://developer.hiscox.com/.well-known/security.txt\n  - https://www.hiscox.com/.well-known/security.txt\n  - https://www.hiscox.co.uk/.well-known/security.txt\n  - https://www.hiscoxgroup.com/.well-known/security.txt\n  - https://api.hiscox.com/.well-known/security.txt\n  result: all 404\nvulnerability_disclosure:\n  published: false\n  probed:\n  - https://hackerone.com/hiscox\n  - https://bugcrowd.com/hiscox\n  - https://www.hiscoxgroup.com/responsible-disclosure\n  - https://www.hiscoxgroup.com/security\n  - https://www.hiscoxgroup.com/vulnerability-disclosure\n  result: >-\n    All 404 (the www.hiscox.com equivalents return 403 to non-browser clients, so\n    they are inconclusive rather than confirmed absent). No coordinated\n    vulnerability disclosure programme, bug bounty or security contact could be\n    found for a company that itself\
-  \ sells cyber insurance and publishes an annual\n    Cyber Readiness Report.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.hiscoxgroup.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 10 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.hiscox.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 02:00:44 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: hiscoxgroup.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: hiscox.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\
+  \ []\n  spf: true\n  spf_all: none\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - miro\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/hiscox/security/hiscox-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -38,12 +38,6 @@ api_specs:
   slug: mailsenpai-account-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-account-api-openapi.yml
-- filename: mailsenpai-smtp-senpai-api-api-openapi.yml
-  format: yaml
-  label: MailSenpai SMTP Senpai API
-  slug: mailsenpai-smtp-senpai-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mailsenpai/openapi/mailsenpai-smtp-senpai-api-api-openapi.yml
 auth_types: []
 description: Authentication methods as published by the provider, per surface. The transactional REST API, the SMTP relay, the public diagnostic APIs and the marketing-platform MCP server each authenticate differently.
 kind: authentication

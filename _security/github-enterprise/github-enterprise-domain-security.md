@@ -318,42 +318,38 @@ api_specs:
   slug: github-enterprise-teams-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/github-enterprise/openapi/github-enterprise-teams-api-openapi.yml
-- filename: github-enterprise-organizations-api-openapi.yml
-  format: yaml
-  label: GitHub Enterprise Organizations API
-  slug: github-enterprise-organizations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github-enterprise/openapi/github-enterprise-organizations-api-openapi.yml
-- filename: github-enterprise-pull-requests-api-openapi.yml
-  format: yaml
-  label: GitHub Enterprise Pull Requests API
-  slug: github-enterprise-pull-requests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github-enterprise/openapi/github-enterprise-pull-requests-api-openapi.yml
-- filename: github-enterprise-repositories-api-openapi.yml
-  format: yaml
-  label: GitHub Enterprise Repositories API
-  slug: github-enterprise-repositories-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/github-enterprise/openapi/github-enterprise-repositories-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "digicert.com"
-  - 0 issue "letsencrypt.org;validationmethods=dns-01"
+- bimi: false
+  caa:
   - 0 issue "sectigo.com"
   - 0 issuewild "digicert.com"
+  - 0 issuewild "letsencrypt.org;validationmethods=dns-01"
   - 0 issuewild "sectigo.com"
+  - 0 issue "digicert.com"
+  - 0 issue "letsencrypt.org;validationmethods=dns-01"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: githubcopilot.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Dec 26 23:59:59 2026 GMT
+- cert_expires: Feb 23 23:59:59 2027 GMT
   host: api.githubcopilot.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -368,7 +364,7 @@ slug: github-enterprise-domain-security
 source_filename: github-enterprise-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-05'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: api.githubcopilot.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 26 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: githubcopilot.com\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org;validationmethods=dns-01\"\n  - 0 issue \"sectigo.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: api.githubcopilot.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: githubcopilot.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org;validationmethods=dns-01\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org;validationmethods=dns-01\"\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/github-enterprise/security/github-enterprise-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

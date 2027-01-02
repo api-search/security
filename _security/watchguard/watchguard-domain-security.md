@@ -68,31 +68,59 @@ api_specs:
   url: https://artifacts.apis.io/watchguard/openapi/watchguard-security-events-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 iodef "mailto:itoperations@watchguard.com"
-  - 0 issue "amazon.com"
+- bimi: true
+  caa:
   - 0 issue "cloudflare.com"
   - 0 issue "digicert.com"
   - 0 issue "letsencrypt.org"
+  - 0 iodef "mailto:itoperations@watchguard.com"
+  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: watchguard.com
+  mta_sts: true
+  mx: 4
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - amazon-ses
+  - anthropic
+  - apple
+  - atlassian
+  - microsoft
 hosts:
-- cert_expires: Jan 15 23:59:59 2027 GMT
+- cert_expires: Jun 18 23:59:59 2027 GMT
   host: www.watchguard.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Jan 21 23:59:59 2027 GMT
+- cert_expires: Jun 24 07:40:03 2027 GMT
   host: api.usa.cloud.watchguard.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - host: api.eu.cloud.watchguard.com
   https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -106,7 +134,8 @@ slug: watchguard-domain-security
 source_filename: watchguard-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.watchguard.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.usa.cloud.watchguard.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 23:59:59 2027 GMT\n  hsts: null\n- host: api.eu.cloud.watchguard.com\n  https: false\ndomains:\n- domain: watchguard.com\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:itoperations@watchguard.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"cloudflare.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.watchguard.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 18 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.usa.cloud.watchguard.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 24 07:40:03 2027 GMT\n  hsts: null\n- host: api.eu.cloud.watchguard.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: watchguard.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"cloudflare.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:itoperations@watchguard.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - amazon-ses\n  - anthropic\n  - apple\n\
+  \  - atlassian\n  - microsoft\n  mx: 4\n  null_mx: false\n  mta_sts: true\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/watchguard/security/watchguard-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

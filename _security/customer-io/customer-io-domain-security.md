@@ -284,30 +284,61 @@ api_specs:
   url: https://artifacts.apis.io/customer-io/openapi/customer-io-sms-link-and-publish-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    agents: []
+    checked: '2026-12-17'
+    index:
+    - alpn:
+      - h2
+      target: docs.customer.io
+    published: true
   dnssec: false
+  dnssec_validated: false
   domain: customer.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - docusign
+  - facebook
+  - google
+  - hubspot
+  - microsoft
+  - miro
+  - notion
+  - openai
+  - slack
 hosts:
-- cert_expires: Nov 22 23:52:30 2026 GMT
+- cert_expires: Jan 23 05:31:34 2027 GMT
   host: customer.io
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 24 03:33:42 2026 GMT
+- cert_expires: Feb 22 02:43:42 2027 GMT
   host: docs.customer.io
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 24 05:23:57 2026 GMT
-  host: track.customer.io
-  hsts: true
-  hsts_max_age: 31536000
+- cert_expires: Mar  4 00:22:12 2027 GMT
+  host: cdp.customer.io
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -315,14 +346,15 @@ layout: security
 method: probed
 name: Customer.io Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Customer.io, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Customer.io, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Customer.io
 provider_slug: customer-io
 slug: customer-io-domain-security
 source_filename: customer-io-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: customer.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 22 23:52:30 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.customer.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 24 03:33:42 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: track.customer.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 24 05:23:57 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: customer.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: customer.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 05:31:34 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.customer.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 02:43:42 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: cdp.customer.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 00:22:12 2027 GMT\n  hsts: null\ndomains:\n- domain: customer.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - docusign\n  - facebook\n  - google\n  - hubspot\n  - microsoft\n  - miro\n  - notion\n  - openai\n  - slack\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n\
+  \  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: true\n    index:\n    - target: docs.customer.io\n      alpn:\n      - h2\n    agents: []\n"
 source_yaml_url: https://artifacts.apis.io/customer-io/security/customer-io-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

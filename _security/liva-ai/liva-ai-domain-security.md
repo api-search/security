@@ -6,7 +6,7 @@ domains:
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-23'
+    checked: '2026-12-21'
     published: false
   dnssec: false
   dnssec_validated: false
@@ -47,15 +47,9 @@ slug: liva-ai-domain-security
 source_filename: liva-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.theliva.ai\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 00:51:02 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: theliva.ai\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-23'\n    published: false\n"
+source_yaml: "generated: '2026-12-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.theliva.ai\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 00:51:02 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: theliva.ai\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-21'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/liva-ai/security/liva-ai-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- Artificial Intelligence
-- AI Evaluation
-- Datasets
-- Social Intelligence
-- Human-AI Interaction
-- Y Combinator
 ---

@@ -48,7 +48,7 @@ tags:
 - Company
 - Robotics
 - Artificial Intelligence
-- Data Centers
+- Data Center
 - Manufacturing
 - Automation
 - Y Combinator

@@ -269,7 +269,7 @@ tags:
 - Image Generation
 - Video Generation
 - Speech
-- Text To Speech
+- Text-to-Speech
 - Media
 - LLM
 - MCP

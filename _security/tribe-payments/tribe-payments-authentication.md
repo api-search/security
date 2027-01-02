@@ -33,42 +33,12 @@ api_specs:
   slug: tribe-payments-authorization-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-authorization-api-openapi.yml
-- filename: tribe-payments-authorize-api-openapi.yml
-  format: yaml
-  label: Tribe Payments Authorize API
-  slug: tribe-payments-authorize-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-authorize-api-openapi.yml
 - filename: tribe-payments-bulk-payments-api-openapi.yml
   format: yaml
   label: Tribe Payments Bulk payments API
   slug: tribe-payments-bulk-payments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-bulk-payments-api-openapi.yml
-- filename: tribe-payments-cancel-api-openapi.yml
-  format: yaml
-  label: Tribe Payments Cancel API
-  slug: tribe-payments-cancel-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-cancel-api-openapi.yml
-- filename: tribe-payments-cancel-recurring-api-openapi.yml
-  format: yaml
-  label: Tribe Payments Cancel recurring API
-  slug: tribe-payments-cancel-recurring-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-cancel-recurring-api-openapi.yml
-- filename: tribe-payments-capture-api-openapi.yml
-  format: yaml
-  label: Tribe Payments Capture API
-  slug: tribe-payments-capture-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-capture-api-openapi.yml
-- filename: tribe-payments-credit-api-openapi.yml
-  format: yaml
-  label: Tribe Payments Credit API
-  slug: tribe-payments-credit-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-credit-api-openapi.yml
 - filename: tribe-payments-direct-payments-api-openapi.yml
   format: yaml
   label: Tribe Payments Direct payments API
@@ -81,12 +51,6 @@ api_specs:
   slug: tribe-payments-direct-payments-without-bank-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-direct-payments-without-bank-api-openapi.yml
-- filename: tribe-payments-disputes-api-openapi.yml
-  format: yaml
-  label: Tribe Payments Disputes API
-  slug: tribe-payments-disputes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-disputes-api-openapi.yml
 - filename: tribe-payments-event-data-api-openapi.yml
   format: yaml
   label: Tribe Payments Event Data API
@@ -123,42 +87,12 @@ api_specs:
   slug: tribe-payments-host-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-host-api-openapi.yml
-- filename: tribe-payments-incremental-authorize-api-openapi.yml
-  format: yaml
-  label: Tribe Payments Incremental authorize API
-  slug: tribe-payments-incremental-authorize-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-incremental-authorize-api-openapi.yml
-- filename: tribe-payments-order-status-api-openapi.yml
-  format: yaml
-  label: Tribe Payments Order status API
-  slug: tribe-payments-order-status-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-order-status-api-openapi.yml
-- filename: tribe-payments-payment-api-openapi.yml
-  format: yaml
-  label: Tribe Payments Payment API
-  slug: tribe-payments-payment-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-payment-api-openapi.yml
-- filename: tribe-payments-payments-api-openapi.yml
-  format: yaml
-  label: Tribe Payments API
-  slug: tribe-payments-payments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-payments-api-openapi.yml
 - filename: tribe-payments-performance-api-openapi.yml
   format: yaml
   label: Tribe Payments Performance API
   slug: tribe-payments-performance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-performance-api-openapi.yml
-- filename: tribe-payments-pre-authorize-api-openapi.yml
-  format: yaml
-  label: Tribe Payments Pre authorize API
-  slug: tribe-payments-pre-authorize-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-pre-authorize-api-openapi.yml
 - filename: tribe-payments-prepare-api-openapi.yml
   format: yaml
   label: Tribe Payments Prepare API
@@ -177,6 +111,96 @@ api_specs:
   slug: tribe-payments-prepare-success-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-prepare-success-api-openapi.yml
+- filename: tribe-payments-processor-api-openapi.yml
+  format: yaml
+  label: Tribe Payments Processor API
+  slug: tribe-payments-processor-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-processor-api-openapi.yml
+- filename: tribe-payments-status-api-openapi.yml
+  format: yaml
+  label: Tribe Payments Status API
+  slug: tribe-payments-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-status-api-openapi.yml
+- filename: tribe-payments-user-actions-trigger-api-openapi.yml
+  format: yaml
+  label: Tribe Payments User Actions Trigger API
+  slug: tribe-payments-user-actions-trigger-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-user-actions-trigger-api-openapi.yml
+- filename: tribe-payments-authorize-api-openapi.yml
+  format: yaml
+  label: Tribe Payments Authorize API
+  slug: tribe-payments-authorize-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-authorize-api-openapi.yml
+- filename: tribe-payments-cancel-api-openapi.yml
+  format: yaml
+  label: Tribe Payments Cancel API
+  slug: tribe-payments-cancel-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-cancel-api-openapi.yml
+- filename: tribe-payments-cancel-recurring-api-openapi.yml
+  format: yaml
+  label: Tribe Payments Cancel recurring API
+  slug: tribe-payments-cancel-recurring-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-cancel-recurring-api-openapi.yml
+- filename: tribe-payments-capture-api-openapi.yml
+  format: yaml
+  label: Tribe Payments Capture API
+  slug: tribe-payments-capture-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-capture-api-openapi.yml
+- filename: tribe-payments-credit-api-openapi.yml
+  format: yaml
+  label: Tribe Payments Credit API
+  slug: tribe-payments-credit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-credit-api-openapi.yml
+- filename: tribe-payments-disputes-api-openapi.yml
+  format: yaml
+  label: Tribe Payments Disputes API
+  slug: tribe-payments-disputes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-disputes-api-openapi.yml
+- filename: tribe-payments-incremental-authorize-api-openapi.yml
+  format: yaml
+  label: Tribe Payments Incremental authorize API
+  slug: tribe-payments-incremental-authorize-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-incremental-authorize-api-openapi.yml
+- filename: tribe-payments-order-status-api-openapi.yml
+  format: yaml
+  label: Tribe Payments Order Status API
+  slug: tribe-payments-order-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-order-status-api-openapi.yml
+- filename: tribe-payments-p2p-api-openapi.yml
+  format: yaml
+  label: Tribe Payments P2P API
+  slug: tribe-payments-p2p-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-p2p-api-openapi.yml
+- filename: tribe-payments-payment-api-openapi.yml
+  format: yaml
+  label: Tribe Payments Payment API
+  slug: tribe-payments-payment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-payment-api-openapi.yml
+- filename: tribe-payments-payments-api-openapi.yml
+  format: yaml
+  label: Tribe Payments Payments API
+  slug: tribe-payments-payments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-payments-api-openapi.yml
+- filename: tribe-payments-pre-authorize-api-openapi.yml
+  format: yaml
+  label: Tribe Payments Pre authorize API
+  slug: tribe-payments-pre-authorize-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-pre-authorize-api-openapi.yml
 - filename: tribe-payments-process-api-openapi.yml
   format: yaml
   label: Tribe Payments Process API
@@ -189,12 +213,6 @@ api_specs:
   slug: tribe-payments-processing-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-processing-accounts-api-openapi.yml
-- filename: tribe-payments-processor-api-openapi.yml
-  format: yaml
-  label: Tribe Payments Processor API
-  slug: tribe-payments-processor-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-processor-api-openapi.yml
 - filename: tribe-payments-refund-api-openapi.yml
   format: yaml
   label: Tribe Payments Refund API
@@ -207,30 +225,12 @@ api_specs:
   slug: tribe-payments-sale-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-sale-api-openapi.yml
-- filename: tribe-payments-status-api-openapi.yml
-  format: yaml
-  label: Tribe Payments Status API
-  slug: tribe-payments-status-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-status-api-openapi.yml
 - filename: tribe-payments-transactions-api-openapi.yml
   format: yaml
   label: Tribe Payments Transactions API
   slug: tribe-payments-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-transactions-api-openapi.yml
-- filename: tribe-payments-user-actions-trigger-api-openapi.yml
-  format: yaml
-  label: Tribe Payments User Actions Trigger API
-  slug: tribe-payments-user-actions-trigger-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-user-actions-trigger-api-openapi.yml
-- filename: tribe-payments-p2p-api-openapi.yml
-  format: yaml
-  label: Tribe Payments P2P API
-  slug: tribe-payments-p2p-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tribe-payments/openapi/tribe-payments-p2p-api-openapi.yml
 auth_types:
 - apiKey
 - http

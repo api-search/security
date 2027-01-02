@@ -50,33 +50,67 @@ api_specs:
   url: https://artifacts.apis.io/xendit/openapi/xendit-transactions-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: xendit.co
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - atlassian
+  - facebook
+  - globalsign
+  - google
+  - microsoft
+  - twilio
 hosts:
-- cert_expires: Oct  2 02:01:22 2026 GMT
-  host: api.xendit.co
-  hsts: false
-  https: true
-  note: Base API host. Returns HTTP 403 to unauthenticated root requests, as expected.
-  tls_version: TLSv1.3
-- cert_expires: Sep 25 14:27:55 2026 GMT
+- cert_expires: Jan 21 15:57:57 2027 GMT
   host: www.xendit.co
-  hsts: true
-  hsts_max_age: 31536000
-  hsts_preload: true
+  hsts: null
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 14 07:09:56 2026 GMT
+- cert_expires: Mar 10 07:45:18 2027 GMT
   host: docs.xendit.co
   hsts: true
-  hsts_include_subdomains: true
   hsts_max_age: 31536000
-  hsts_preload: true
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Jan 28 06:01:06 2027 GMT
+  host: api.xendit.co
+  hsts: null
+  https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -84,14 +118,15 @@ layout: security
 method: probed
 name: Xendit Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Xendit, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Xendit, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Xendit
 provider_slug: xendit
 slug: xendit-domain-security
 source_filename: xendit-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: api.xendit.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 02:01:22 2026 GMT\n  hsts: false\n  note: Base API host. Returns HTTP 403 to unauthenticated root requests, as expected.\n- host: www.xendit.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 14:27:55 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_preload: true\n- host: docs.xendit.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 07:09:56 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  hsts_preload: true\ndomains:\n- domain: xendit.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.xendit.co\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 15:57:57 2027 GMT\n  hsts: null\n- host: docs.xendit.co\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 07:45:18 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.xendit.co\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 06:01:06 2027 GMT\n  hsts: null\ndomains:\n- domain: xendit.co\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - atlassian\n  - facebook\n  -\
+  \ globalsign\n  - google\n  - microsoft\n  - twilio\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/xendit/security/xendit-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

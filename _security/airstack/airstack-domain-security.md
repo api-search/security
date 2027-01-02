@@ -80,27 +80,65 @@ api_specs:
   url: https://artifacts.apis.io/airstack/openapi/airstack-user-data-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: false
   domain: airstack.xyz
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - facebook
+  - google
+  - stripe
 hosts:
-- cert_expires: Sep 21 13:44:22 2026 GMT
+- cert_expires: Mar  6 22:19:21 2027 GMT
+  host: airstack.xyz
+  hsts: false
+  https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb 22 19:13:13 2027 GMT
   host: docs.airstack.xyz
-  hsts: null
+  hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 10 11:52:31 2026 GMT
+- cert_expires: Mar  7 09:53:46 2027 GMT
   host: api.airstack.xyz
-  hsts: null
+  hsts: false
   https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep  6 23:02:27 2026 GMT
-  host: hubs.airstack.xyz
-  hsts: null
-  https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -115,7 +153,8 @@ slug: airstack-domain-security
 source_filename: airstack-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: docs.airstack.xyz\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 21 13:44:22 2026 GMT\n  hsts: null\n- host: api.airstack.xyz\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 10 11:52:31 2026 GMT\n  hsts: null\n- host: hubs.airstack.xyz\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 23:02:27 2026 GMT\n  hsts: null\ndomains:\n- domain: airstack.xyz\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: airstack.xyz\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 22:19:21 2027 GMT\n  hsts: false\n- host: docs.airstack.xyz\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 19:13:13 2027 GMT\n  hsts: false\n- host: api.airstack.xyz\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 09:53:46 2027 GMT\n  hsts: false\ndomains:\n- domain: airstack.xyz\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - facebook\n  - google\n  - stripe\n\
+  \  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/airstack/security/airstack-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

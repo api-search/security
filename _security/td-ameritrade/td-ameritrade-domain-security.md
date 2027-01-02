@@ -80,19 +80,43 @@ api_specs:
   url: https://artifacts.apis.io/td-ameritrade/openapi/td-ameritrade-watchlist-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: tdameritrade.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - atlassian
+  - docusign
+  - facebook
+  - google
+  - microsoft
+  - webex
 hosts:
+- host: tdameritrade.com
+  https: false
+  https_record:
+    present: false
 - host: developer.tdameritrade.com
   https: false
+  https_record:
+    present: false
 - host: api.tdameritrade.com
   https: false
-- host: streamer-ws.tdameritrade.com
-  https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -106,7 +130,7 @@ slug: td-ameritrade-domain-security
 source_filename: td-ameritrade-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.tdameritrade.com\n  https: false\n- host: api.tdameritrade.com\n  https: false\n- host: streamer-ws.tdameritrade.com\n  https: false\ndomains:\n- domain: tdameritrade.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: tdameritrade.com\n  https_record:\n    present: false\n  https: false\n- host: developer.tdameritrade.com\n  https_record:\n    present: false\n  https: false\n- host: api.tdameritrade.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: tdameritrade.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - atlassian\n  - docusign\n  - facebook\n  - google\n  - microsoft\n  - webex\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/td-ameritrade/security/td-ameritrade-domain-security.yml
 summary_line: DMARC
 tags:

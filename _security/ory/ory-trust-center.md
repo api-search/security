@@ -150,12 +150,6 @@ api_specs:
   slug: ory-workspace-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ory/openapi/ory-workspace-api-openapi.yml
-- filename: ory-api-keys-api-openapi.yml
-  format: yaml
-  label: Ory API Keys API
-  slug: ory-api-keys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/ory/openapi/ory-api-keys-api-openapi.yml
 - filename: ory-courier-api-openapi.yml
   format: yaml
   label: Ory Courier API
@@ -168,6 +162,12 @@ api_specs:
   slug: ory-metadata-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ory/openapi/ory-metadata-api-openapi.yml
+- filename: ory-api-keys-api-openapi.yml
+  format: yaml
+  label: Ory API Keys API
+  slug: ory-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ory/openapi/ory-api-keys-api-openapi.yml
 certification_count: 4
 certifications:
 - SOC 2
@@ -186,7 +186,7 @@ slug: ory-trust-center
 source_filename: ory-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://www.ory.com/security\nurl: https://www.ory.com/security\ncertifications:\n- SOC 2\n- ISO 27001\n- PCI DSS\n- GDPR\nevidence:\n- source: https://www.ory.com/security\n  keywords:\n  - soc 2\n  - iso 27001\n  - pci dss\n  - gdpr\n"
+source_yaml: "generated: '2026-12-11'\nmethod: searched\nprobe: true\nsource: https://www.ory.com/security\nurl: https://www.ory.com/security\ncertifications:\n- SOC 2\n- ISO 27001\n- PCI DSS\n- GDPR\nevidence:\n- source: https://www.ory.com/security\n  keywords:\n  - soc 2\n  - iso 27001\n  - pci dss\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/ory/security/ory-trust-center.yml
 summary_line: SOC 2, ISO 27001, PCI DSS, GDPR
 tags:

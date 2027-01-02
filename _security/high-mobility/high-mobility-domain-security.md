@@ -26,29 +26,51 @@ api_specs:
   url: https://artifacts.apis.io/high-mobility/openapi/high-mobility-vehicle-eligibility-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: high-mobility.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - atlassian
+  - globalsign
+  - google
+  - microsoft
+  - postman
 hosts:
-- cert_expires: Sep 29 01:02:51 2026 GMT
+- cert_expires: Jan 25 02:05:16 2027 GMT
   host: high-mobility.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 13 09:38:59 2026 GMT
+- cert_expires: Feb  8 06:23:34 2027 GMT
   host: api.high-mobility.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep  6 23:48:20 2026 GMT
+- cert_expires: Feb  3 21:52:03 2027 GMT
   host: sandbox.api.high-mobility.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -63,7 +85,8 @@ slug: high-mobility-domain-security
 source_filename: high-mobility-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: high-mobility.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 01:02:51 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.high-mobility.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 13 09:38:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: sandbox.api.high-mobility.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 23:48:20 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: high-mobility.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: high-mobility.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 02:05:16 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.high-mobility.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 06:23:34 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: sandbox.api.high-mobility.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 21:52:03 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: high-mobility.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - atlassian\n  - globalsign\n  - google\n  - microsoft\n  - postman\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n\
+  \  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/high-mobility/security/high-mobility-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:

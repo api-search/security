@@ -36,7 +36,7 @@ tags:
 - Fintech
 - Consumer Finance
 - Credit Building
-- Debit Card
+- Debit Cards
 - Gen Z
 - Personal Finance
 - Artificial Intelligence

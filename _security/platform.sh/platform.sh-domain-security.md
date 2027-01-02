@@ -362,73 +362,74 @@ api_specs:
   url: https://artifacts.apis.io/platform.sh/openapi/platform.sh-phone-number-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa:
+  - 0 issue "digicert.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog"
+  - 0 issue "sectigo.com"
+  - 0 issue "amazontrust.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: upsun.com
+  mta_sts: true
+  mx: 5
+  null_mx: false
   spf: true
-- caa:
-  - pki.goog
-  - sectigo.com
-  - amazontrust.com
-  - digicert.com
-  - letsencrypt.org
-  dmarc: true
-  dmarc_policy: quarantine
-  dnssec: false
-  domain: platform.sh
-  note: Probed 2026-08-26 via dig/openssl. No DS record published, so DNSSEC is not enabled on platform.sh.
-  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - openai
+  - stripe
 hosts:
-- cert_expires: Nov  2 03:17:46 2026 GMT
+- cert_expires: Mar  3 19:49:09 2027 GMT
   host: upsun.com
   hsts: true
   hsts_max_age: 31557600
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 11 13:16:30 2026 GMT
+- cert_expires: Feb 12 21:46:08 2027 GMT
   host: developer.upsun.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov  8 19:07:59 2026 GMT
+- cert_expires: Feb 10 07:34:42 2027 GMT
   host: api.upsun.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov 17 11:12:08 2026 GMT
-  host: platform.sh
-  hsts: true
-  hsts_max_age: 31557600
-  https: true
-  note: Legacy brand host. Serves /.well-known/security.txt directly (200); / 301s to upsun.com.
-  tls_version: TLSv1.3
-- cert_expires: Nov 12 07:48:36 2026 GMT
-  host: auth.api.platform.sh
-  hsts: true
-  hsts_max_age: 31536000
-  hsts_preload: true
-  https: true
-  note: OAuth 2.0 authorization server for the REST API; still on the platform.sh domain after the Upsun rebrand.
-  tls_version: TLSv1.3
-hosts_probed: 5
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Platform.sh Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Platform.sh, probed live across 5 host(s) and 2 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 5 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Platform.sh, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Platform.sh
 provider_slug: platform.sh
 slug: platform.sh-domain-security
 source_filename: platform.sh-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts, plus manual dig/openssl probes of platform.sh and\n  auth.api.platform.sh\nhosts:\n- host: upsun.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  2 03:17:46 2026 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: developer.upsun.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 11 13:16:30 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.upsun.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  8 19:07:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: platform.sh\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 17 11:12:08 2026 GMT\n  hsts: true\n  hsts_max_age: 31557600\n  note: Legacy brand host. Serves /.well-known/security.txt directly (200); / 301s to upsun.com.\n- host: auth.api.platform.sh\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 12 07:48:36 2026 GMT\n  hsts: true\n  hsts_max_age:\
-  \ 31536000\n  hsts_preload: true\n  note: OAuth 2.0 authorization server for the REST API; still on the platform.sh domain after the Upsun rebrand.\ndomains:\n- domain: upsun.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: platform.sh\n  dnssec: false\n  caa:\n  - pki.goog\n  - sectigo.com\n  - amazontrust.com\n  - digicert.com\n  - letsencrypt.org\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  note: Probed 2026-08-26 via dig/openssl. No DS record published, so DNSSEC is not enabled on platform.sh.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: upsun.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 19:49:09 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: developer.upsun.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 21:46:08 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.upsun.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 07:34:42 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: upsun.com\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"amazontrust.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - google\n\
+  \  - openai\n  - stripe\n  mx: 5\n  null_mx: false\n  mta_sts: true\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/platform.sh/security/platform.sh-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

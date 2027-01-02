@@ -1,19 +1,39 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: tutorabc.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-  spf_record: v=spf1 mx mx:spam.tutorabc.com ip4:60.251.28.84 ip4:60.251.28.85 ip4:210.242.31.58 ip4:61.219.187.0/24 ip4:211.72.13.0/24 ip4:60.251.53.0/24 ip4:60.251.28.0/24 ip4:152.101.54.122 -all
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
+  - openai
 hosts:
-- cert_valid: true
+- cert_expires: May 13 23:59:59 2027 GMT
   host: www.tutorabc.com
   hsts: true
   hsts_max_age: 157670188
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -28,7 +48,7 @@ slug: tutorabc-domain-security
 source_filename: tutorabc-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: dig + TLS/HTTP HEAD probe of tutorabc.com hosts\nhosts:\n  - host: www.tutorabc.com\n    https: true\n    tls_version: TLSv1.3\n    cert_valid: true\n    hsts: true\n    hsts_max_age: 157670188\ndomains:\n  - domain: tutorabc.com\n    dnssec: false\n    caa: []\n    spf: true\n    spf_record: \"v=spf1 mx mx:spam.tutorabc.com ip4:60.251.28.84 ip4:60.251.28.85 ip4:210.242.31.58 ip4:61.219.187.0/24 ip4:211.72.13.0/24 ip4:60.251.53.0/24 ip4:60.251.28.0/24 ip4:152.101.54.122 -all\"\n    dmarc: true\n    dmarc_policy: none\nnotes: >-\n  The apis.yml Website host tutorabc.com.cn does not resolve; the live consumer\n  platform is served from www.tutorabc.com (redirects to /site/zh-tw). Probe run\n  against the resolving production host.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tutorabc.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 13 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 157670188\ndomains:\n- domain: tutorabc.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - microsoft\n  - openai\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/tutorabc/security/tutorabc-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

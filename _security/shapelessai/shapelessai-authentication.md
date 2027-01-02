@@ -242,18 +242,6 @@ api_specs:
   slug: shapelessai-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-webhooks-api-openapi.yml
-- filename: shapelessai-identity-api-openapi.yml
-  format: yaml
-  label: ShapelessAI Identity API
-  slug: shapelessai-identity-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-identity-api-openapi.yml
-- filename: shapelessai-shapelessai-api-api-openapi.yml
-  format: yaml
-  label: ShapelessAI ShapelessAI API
-  slug: shapelessai-shapelessai-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/shapelessai/openapi/shapelessai-shapelessai-api-api-openapi.yml
 auth_types: []
 description: Authentication methods for ShapelessAI
 kind: authentication

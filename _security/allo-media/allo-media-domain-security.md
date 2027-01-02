@@ -1,42 +1,78 @@
 ---
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
   - 0 issue "letsencrypt.org"
   - 0 issue "digicert.com"
   - 0 issue "comodoca.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: uh.live
+  mta_sts: true
+  mx: 8
+  null_mx: false
   spf: true
-- caa:
-  - 0 issue "comodoca.com"
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - google
+- bimi: false
+  caa:
+  - 0 issuewild "digicert.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issuewild "letsencrypt.org"
   - 0 issuewild "comodoca.com"
   - 0 issue "digicert.com"
-  - 0 issuewild "digicert.com"
-  - 0 issuewild "letsencrypt.org"
-  - 0 issue "letsencrypt.org"
+  - 0 issue "comodoca.com"
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: allo-media.net
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Nov 15 09:34:08 2026 GMT
+- cert_expires: Jan 18 12:10:41 2027 GMT
   host: uh.live
   hsts: true
-  hsts_max_age: 16000000
+  hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  6 16:59:19 2026 GMT
+- cert_expires: Feb  2 00:58:12 2027 GMT
   host: docs.allo-media.net
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov 15 09:34:08 2026 GMT
+- cert_expires: Jan 31 09:33:21 2027 GMT
   host: activate.uh.live
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -51,9 +87,8 @@ slug: allo-media-domain-security
 source_filename: allo-media-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nnote: >-\n  Probed 2026-08-17. Findings worth reading rather than just recording:\n  TLS 1.3 on all three reachable hosts with valid certs. HSTS is enabled on the\n  marketing host uh.live (max-age 16,000,000 ~ 185 days) but NOT on the API host\n  activate.uh.live or the docs host — the inverse of the priority you would want,\n  since the API host is where bearer tokens travel.\n  The two registrable domains are managed to different standards: allo-media.net\n  has DNSSEC enabled but NO DMARC record, while uh.live has DMARC at p=reject\n  (strong) but no DNSSEC. Each domain has the control the other is missing, which\n  is the signature of a rebrand where DNS hygiene was rebuilt rather than\n  carried across. Both publish SPF and both publish CAA (uh.live pins Let's\n  Encrypt, DigiCert and Comodo; allo-media.net pins the same three including\n  wildcards).\n  Reachability\
-  \ caveat: api.uh.live and hermes.allo-media.net could not be probed\n  in this pass because the provider's edge intermittently refuses connections\n  from a single source IP after a short burst; their absence below is our\n  limitation, not a provider defect.\nhosts:\n- host: uh.live\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 15 09:34:08 2026 GMT\n  hsts: true\n  hsts_max_age: 16000000\n- host: docs.allo-media.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 16:59:19 2026 GMT\n  hsts: false\n- host: activate.uh.live\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 15 09:34:08 2026 GMT\n  hsts: false\ndomains:\n- domain: uh.live\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"comodoca.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: allo-media.net\n  dnssec: true\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issue \"digicert.com\"\n  -\
-  \ 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: uh.live\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 12:10:41 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.allo-media.net\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 00:58:12 2027 GMT\n  hsts: false\n- host: activate.uh.live\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 09:33:21 2027 GMT\n  hsts: false\ndomains:\n- domain: uh.live\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"comodoca.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 8\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi:\
+  \ false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: allo-media.net\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issuewild \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"comodoca.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/allo-media/security/allo-media-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

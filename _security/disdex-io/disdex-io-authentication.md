@@ -49,7 +49,7 @@ tags:
 - Company
 - Discord
 - Search
-- Communities
+- Community
 - Social
 - Open Data
 - MCP

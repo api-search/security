@@ -288,6 +288,12 @@ api_specs:
   slug: openai-chat-completions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openai/openapi/openai-chat-completions-api-openapi.yml
+- filename: openai-openai-api-api-openapi.yml
+  format: yaml
+  label: OpenAI OpenAI API
+  slug: openai-openai-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openai/openapi/openai-openai-api-api-openapi.yml
 certification_count: 8
 certifications:
 - SOC 2

@@ -65,7 +65,7 @@ tags:
 - Company
 - Cryptocurrency
 - Blockchain
-- SocialFi
+- Social FI
 - Token Launchpad
 - DeFi
 - x402

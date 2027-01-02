@@ -73,4 +73,10 @@ tags:
 - Shipping
 - Freight Forwarding
 - EDI
+- Ocean Freight
+- Air Freight
+- Rail Freight
+- Sustainability
+- Artificial Intelligence
+- Platform
 ---

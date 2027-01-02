@@ -38,7 +38,7 @@ tags:
 - Semiconductors
 - Memory
 - Ferroelectric Memory
-- Persistent Memory
+- Persistent-Memory
 - Artificial Intelligence
 - Data Center
 - Hardware

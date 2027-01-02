@@ -26,63 +26,80 @@ api_specs:
   url: https://artifacts.apis.io/toronto-hydro/openapi/toronto-hydro-usagepoint-api-openapi.yml
 description: ''
 domains:
-- caa: []
-  dmarc: true
-  dmarc_policy: none
-  dnssec: false
-  domain: torontohydro.com
-  spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: greenbuttonalliance.org
-  spf: true
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
-  domain: savagedata.com
-  note: Platform vendor domain hosting Toronto Hydro's Green Button third-party onboarding application.
-  probed_manually: true
+  dnssec_validated: false
+  domain: torontohydro.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - globalsign
+  - microsoft
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: greenbuttonalliance.org
+  mta_sts: false
+  mx: 5
+  null_mx: false
+  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Sep 23 06:32:21 2026 GMT
+- cert_expires: Jan 21 09:27:40 2027 GMT
   host: www.torontohydro.com
   hsts: true
   hsts_max_age: 157680000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 28 20:26:53 2026 GMT
+- cert_expires: Jan 24 21:27:54 2027 GMT
   host: sandbox.greenbuttonalliance.org
   hsts: null
   https: true
-  note: servers[] host of the harvested Green Button Alliance OpenAPI in this repo. Not a Toronto Hydro host.
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov 17 14:06:38 2026 GMT
-  host: torontoonboarding.savagedata.com
-  hsts: true
-  hsts_max_age: 2592000
-  https: true
-  note: Added by hand because the host is carried as DeveloperPortal/SignUp rather than Website, so the automated host collector did not reach it. This is the third-party Green Button onboarding application Toronto Hydro links to from its public Green Button page, operated by its platform vendor Savage Data Systems. It negotiates TLSv1.2 only (no TLSv1.3) and advertises a 30-day HSTS max-age — a weaker posture than Toronto Hydro's own www host, on the surface a developer must actually use.
-  probed_manually: true
-  server: Microsoft-IIS/10.0
-  tls_version: TLSv1.2
-hosts_probed: 3
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Toronto Hydro Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Toronto Hydro, probed live across 3 host(s) and 3 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Toronto Hydro, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Toronto Hydro
 provider_slug: toronto-hydro
 slug: toronto-hydro-domain-security
 source_filename: toronto-hydro-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.torontohydro.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 23 06:32:21 2026 GMT\n  hsts: true\n  hsts_max_age: 157680000\n- host: sandbox.greenbuttonalliance.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 28 20:26:53 2026 GMT\n  hsts: null\n  note: >-\n    servers[] host of the harvested Green Button Alliance OpenAPI in this repo. Not a\n    Toronto Hydro host.\n- host: torontoonboarding.savagedata.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 17 14:06:38 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n  server: Microsoft-IIS/10.0\n  probed_manually: true\n  note: >-\n    Added by hand because the host is carried as DeveloperPortal/SignUp rather than\n    Website, so the automated host collector did not reach it. This is the third-party\n    Green Button onboarding application Toronto Hydro links to\
-  \ from its public Green\n    Button page, operated by its platform vendor Savage Data Systems. It negotiates\n    TLSv1.2 only (no TLSv1.3) and advertises a 30-day HSTS max-age — a weaker posture\n    than Toronto Hydro's own www host, on the surface a developer must actually use.\ndomains:\n- domain: torontohydro.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: greenbuttonalliance.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: savagedata.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  probed_manually: true\n  note: Platform vendor domain hosting Toronto Hydro's Green Button third-party onboarding application.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.torontohydro.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 09:27:40 2027 GMT\n  hsts: true\n  hsts_max_age: 157680000\n- host: sandbox.greenbuttonalliance.org\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 21:27:54 2027 GMT\n  hsts: null\ndomains:\n- domain: torontohydro.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - globalsign\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: greenbuttonalliance.org\n  dnssec: false\n  dnssec_validated: false\n\
+  \  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/toronto-hydro/security/toronto-hydro-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

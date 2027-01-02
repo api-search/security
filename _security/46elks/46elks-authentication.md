@@ -2,18 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: 46elks-calls-api-openapi.yml
-  format: yaml
-  label: 46elks Calls API
-  slug: 46elks-calls-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/46elks/openapi/46elks-calls-api-openapi.yml
-- filename: 46elks-media-api-openapi.yml
-  format: yaml
-  label: 46elks Media API
-  slug: 46elks-media-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/46elks/openapi/46elks-media-api-openapi.yml
 - filename: 46elks-mms-api-openapi.yml
   format: yaml
   label: 46elks MMS API
@@ -32,6 +20,30 @@ api_specs:
   slug: 46elks-sms-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/46elks/openapi/46elks-sms-api-openapi.yml
+- filename: 46elks-account-api-openapi.yml
+  format: yaml
+  label: 46elks AB Account API
+  slug: 46elks-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/46elks/openapi/46elks-account-api-openapi.yml
+- filename: 46elks-calls-api-openapi.yml
+  format: yaml
+  label: 46elks AB Calls API
+  slug: 46elks-calls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/46elks/openapi/46elks-calls-api-openapi.yml
+- filename: 46elks-media-api-openapi.yml
+  format: yaml
+  label: 46elks AB Media API
+  slug: 46elks-media-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/46elks/openapi/46elks-media-api-openapi.yml
+- filename: 46elks-sub-account-api-openapi.yml
+  format: yaml
+  label: 46elks AB Sub Account API
+  slug: 46elks-sub-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/46elks/openapi/46elks-sub-account-api-openapi.yml
 auth_types:
 - http
 description: ''
@@ -39,11 +51,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: 46elks Authentication
+name: 46elks AB Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: 46elks secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: 46elks
+overview: 46elks AB secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: 46elks AB
 provider_slug: 46elks
 scheme_count: 1
 schemes:

@@ -106,7 +106,7 @@ slug: astrada-trust-center
 source_filename: astrada-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://astrada.co/security\nurl: https://astrada.co/security\ncertifications:\n- PCI DSS\n- GDPR\nevidence:\n- source: https://astrada.co/security\n  keywords:\n  - pci dss\n  - gdpr\n"
+source_yaml: "generated: '2026-12-14'\nmethod: searched\nprobe: true\nsource: https://astrada.co/security\nurl: https://astrada.co/security\ncertifications:\n- PCI DSS\n- GDPR\nevidence:\n- source: https://astrada.co/security\n  keywords:\n  - pci dss\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/astrada/security/astrada-trust-center.yml
 summary_line: PCI DSS, GDPR
 tags:

@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: chef-software-applicationsservice-api-openapi.yml
-  format: yaml
-  label: Chef Software ApplicationsService API
-  slug: chef-software-applicationsservice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-applicationsservice-api-openapi.yml
 - filename: chef-software-authorization-api-openapi.yml
   format: yaml
   label: Chef Software Authorization API
@@ -24,18 +18,6 @@ api_specs:
   slug: chef-software-chefingester-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-chefingester-api-openapi.yml
-- filename: chef-software-comp-assets-api-openapi.yml
-  format: yaml
-  label: Chef Software Comp_Assets API
-  slug: chef-software-comp-assets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-comp-assets-api-openapi.yml
-- filename: chef-software-configmgmt-api-openapi.yml
-  format: yaml
-  label: Chef Software ConfigMgmt API
-  slug: chef-software-configmgmt-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-configmgmt-api-openapi.yml
 - filename: chef-software-datafeedservice-api-openapi.yml
   format: yaml
   label: Chef Software DatafeedService API
@@ -48,12 +30,6 @@ api_specs:
   slug: chef-software-datalifecycle-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-datalifecycle-api-openapi.yml
-- filename: chef-software-eventfeedservice-api-openapi.yml
-  format: yaml
-  label: Chef Software EventFeedService API
-  slug: chef-software-eventfeedservice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-eventfeedservice-api-openapi.yml
 - filename: chef-software-infraproxy-api-openapi.yml
   format: yaml
   label: Chef Software InfraProxy API
@@ -78,48 +54,18 @@ api_specs:
   slug: chef-software-nodesservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-nodesservice-api-openapi.yml
-- filename: chef-software-policies-api-openapi.yml
-  format: yaml
-  label: Chef Software Policies API
-  slug: chef-software-policies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-policies-api-openapi.yml
 - filename: chef-software-profilesservice-api-openapi.yml
   format: yaml
   label: Chef Software ProfilesService API
   slug: chef-software-profilesservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-profilesservice-api-openapi.yml
-- filename: chef-software-projects-api-openapi.yml
-  format: yaml
-  label: Chef Software Projects API
-  slug: chef-software-projects-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-projects-api-openapi.yml
-- filename: chef-software-reportingservice-api-openapi.yml
-  format: yaml
-  label: Chef Software ReportingService API
-  slug: chef-software-reportingservice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-reportingservice-api-openapi.yml
 - filename: chef-software-reportmanagerservice-api-openapi.yml
   format: yaml
   label: Chef Software ReportManagerService API
   slug: chef-software-reportmanagerservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-reportmanagerservice-api-openapi.yml
-- filename: chef-software-retention-api-openapi.yml
-  format: yaml
-  label: Chef Software Retention API
-  slug: chef-software-retention-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-retention-api-openapi.yml
-- filename: chef-software-roles-api-openapi.yml
-  format: yaml
-  label: Chef Software Roles API
-  slug: chef-software-roles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-roles-api-openapi.yml
 - filename: chef-software-rules-api-openapi.yml
   format: yaml
   label: Chef Software Rules API
@@ -132,12 +78,6 @@ api_specs:
   slug: chef-software-secretsservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-secretsservice-api-openapi.yml
-- filename: chef-software-service-groups-api-openapi.yml
-  format: yaml
-  label: Chef Software Service Groups API
-  slug: chef-software-service-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-service-groups-api-openapi.yml
 - filename: chef-software-statsservice-api-openapi.yml
   format: yaml
   label: Chef Software StatsService API
@@ -264,6 +204,30 @@ api_specs:
   slug: chef-software-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-user-api-openapi.yml
+- filename: chef-software-applicationsservice-api-openapi.yml
+  format: yaml
+  label: Chef Software Applications Service API
+  slug: chef-software-applicationsservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-applicationsservice-api-openapi.yml
+- filename: chef-software-comp-assets-api-openapi.yml
+  format: yaml
+  label: Chef Software Comp Assets API
+  slug: chef-software-comp-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-comp-assets-api-openapi.yml
+- filename: chef-software-configmgmt-api-openapi.yml
+  format: yaml
+  label: Chef Software Config Mgmt API
+  slug: chef-software-configmgmt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-configmgmt-api-openapi.yml
+- filename: chef-software-eventfeedservice-api-openapi.yml
+  format: yaml
+  label: Chef Software Event Feed Service API
+  slug: chef-software-eventfeedservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-eventfeedservice-api-openapi.yml
 - filename: chef-software-hidden-api-openapi.yml
   format: yaml
   label: Chef Software Hidden API
@@ -276,35 +240,92 @@ api_specs:
   slug: chef-software-job-scheduler-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-job-scheduler-api-openapi.yml
+- filename: chef-software-policies-api-openapi.yml
+  format: yaml
+  label: Chef Software Policies API
+  slug: chef-software-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-policies-api-openapi.yml
+- filename: chef-software-projects-api-openapi.yml
+  format: yaml
+  label: Chef Software Projects API
+  slug: chef-software-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-projects-api-openapi.yml
+- filename: chef-software-reportingservice-api-openapi.yml
+  format: yaml
+  label: Chef Software Reporting Service API
+  slug: chef-software-reportingservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-reportingservice-api-openapi.yml
+- filename: chef-software-retention-api-openapi.yml
+  format: yaml
+  label: Chef Software Retention API
+  slug: chef-software-retention-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-retention-api-openapi.yml
+- filename: chef-software-roles-api-openapi.yml
+  format: yaml
+  label: Chef Software Roles API
+  slug: chef-software-roles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-roles-api-openapi.yml
+- filename: chef-software-service-groups-api-openapi.yml
+  format: yaml
+  label: Chef Software Service Groups API
+  slug: chef-software-service-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-service-groups-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: chef.io
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - google
 hosts:
 - cert_expires: Mar  1 06:32:50 2027 GMT
   host: www.chef.io
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb 16 20:13:41 2027 GMT
   host: docs.chef.io
   hsts: true
   hsts_max_age: 2592000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - cert_expires: May 31 18:45:16 2027 GMT
   host: automate.chef.io
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
@@ -319,7 +340,8 @@ slug: chef-software-domain-security
 source_filename: chef-software-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.chef.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 06:32:50 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.chef.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 20:13:41 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: automate.chef.io\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 31 18:45:16 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: chef.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.chef.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 06:32:50 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.chef.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 20:13:41 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: automate.chef.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 31 18:45:16 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: chef.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - apple\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy:\
+  \ quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/chef-software/security/chef-software-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

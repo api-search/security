@@ -171,7 +171,7 @@ tags:
 - Media
 - Video
 - Collaboration
-- Review and Approval
+- Review And Approval
 - Media Production
 - Adobe
 - Content

@@ -19,5 +19,9 @@ source_yaml_url: https://artifacts.apis.io/fivecast/security/fivecast-trust-cent
 summary_line: GDPR
 tags:
 - Company
+- OSINT
+- Intelligence
+- Security
+- Artificial Intelligence
 trust_url: https://www.fivecast.com/news/security-and-policing-2026/
 ---

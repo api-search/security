@@ -241,10 +241,10 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - MCP
-- AI Assistants
+- AI Assistant
 - AI Agents
 - Telegram
 - Smart Home
 - Education
-- Jobs
+- Job
 ---

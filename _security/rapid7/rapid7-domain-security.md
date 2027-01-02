@@ -284,34 +284,62 @@ api_specs:
   url: https://artifacts.apis.io/rapid7/openapi/rapid7-vulnerability-result-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: true
+  caa:
+  - 0 issuewild "pki.goog"
+  - 0 issue "amazon.com"
   - 0 issue "digicert.com"
   - 0 issue "godaddy.com"
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog"
-  - 0 issuewild "amazon.com"
-  - 0 issuewild "digicert.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: rapid7.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - amazon-ses
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - miro
+  - openai
+  - slack
 hosts:
-- cert_expires: Oct 29 23:59:59 2026 GMT
+- cert_expires: Mar 16 23:59:59 2027 GMT
   host: www.rapid7.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Jan 11 23:59:59 2027 GMT
+- cert_expires: Jun 14 10:02:52 2027 GMT
   host: help.rapid7.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Jan 12 23:59:59 2027 GMT
+- cert_expires: Jun 15 00:29:20 2027 GMT
   host: us.api.insight.rapid7.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -326,7 +354,8 @@ slug: rapid7-domain-security
 source_filename: rapid7-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.rapid7.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 29 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: help.rapid7.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 11 23:59:59 2027 GMT\n  hsts: false\n- host: us.api.insight.rapid7.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: rapid7.com\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.rapid7.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 16 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: help.rapid7.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 14 10:02:52 2027 GMT\n  hsts: false\n- host: us.api.insight.rapid7.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 15 00:29:20 2027 GMT\n  hsts: null\ndomains:\n- domain: rapid7.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issuewild \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - amazon-ses\n  - anthropic\n  - apple\n  - atlassian\n\
+  \  - docusign\n  - google\n  - microsoft\n  - miro\n  - openai\n  - slack\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/rapid7/security/rapid7-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

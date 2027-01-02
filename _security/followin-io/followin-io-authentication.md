@@ -36,7 +36,7 @@ source_yaml_url: https://artifacts.apis.io/followin-io/authentication/followin-i
 summary_line: 1 scheme
 tags:
 - Company
-- Crypto
+- Cryptocurrency
 - Market Data
 - News
 - MCP

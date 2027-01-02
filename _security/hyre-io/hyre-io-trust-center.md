@@ -333,11 +333,11 @@ source_yaml_url: https://artifacts.apis.io/hyre-io/security/hyre-io-trust-center
 summary_line: SOC 2, ISO 27001
 tags:
 - Company
-- Recruitment
+- Recruiting
 - Applicant Tracking
 - Artificial Intelligence
 - AI Agents
-- Model Context Protocol
+- MCP
 - CRM
 - Netherlands
 trust_url: https://hyre.io/security

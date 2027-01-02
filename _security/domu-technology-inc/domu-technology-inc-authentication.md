@@ -26,7 +26,7 @@ tags:
 - Company
 - Artificial Intelligence
 - Voice AI
-- Collections
+- Collection
 - Financial Services
 - Compliance
 - Fintech

@@ -35,7 +35,8 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - DevOps
-- Deployments
+- Deployment
+- Amazon Web Services
 - Kubernetes
 - Continuous Deployment
 - Ephemeral Environments

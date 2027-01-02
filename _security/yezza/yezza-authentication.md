@@ -88,9 +88,9 @@ tags:
 - Company
 - Healthcare
 - Clinic Management
-- Electronic Medical Records
+- Electronic Health Records
 - Practice Management
-- SaaS
+- Software-as-a-Service
 - Malaysia
 - E-Invoicing
 ---

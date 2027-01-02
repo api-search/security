@@ -38,72 +38,98 @@ api_specs:
   url: https://artifacts.apis.io/sourcepoint/openapi/sourcepoint-u-s-multi-state-privacy-reporting-api-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: sourcepoint.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - atlassian
+  - google
+  - hubspot
+  - openai
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: readme.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: false
-  dmarc_policy: null
-  dnssec: false
-  domain: privacy-mgmt.com
-  note: The CMP delivery domain that serves the consent APIs and the web wrapper. No SPF, no DMARC, no CAA and no DS record - it is a service domain, not a mail domain, but the missing CAA leaves certificate issuance unconstrained on the host that fronts every consent call.
-  spf: false
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
+  - openai
 hosts:
-- cert_expires: Sep 24 06:18:31 2026 GMT
+- cert_expires: Jan 20 16:27:35 2027 GMT
   host: www.sourcepoint.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov  9 23:43:29 2026 GMT
+- cert_expires: Mar  9 23:42:40 2027 GMT
   host: docs.sourcepoint.com
   hsts: true
   hsts_max_age: 259200
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  9 13:12:37 2026 GMT
+- cert_expires: Feb  4 18:12:49 2027 GMT
   host: sourcepoint-public-api.readme.io
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Jan 22 23:59:59 2027 GMT
-  host: cdn.privacy-mgmt.com
-  hsts: true
-  hsts_max_age: 15552000
-  https: true
-  note: 'Production consent API host (OpenAPI servers[]). HSTS observed on an API response: max-age=15552000; includeSubDomains. Added by the enrichment pass because probe-domain-security.py caps at the first three hosts.'
-  tls_version: TLSv1.3
-- cert_expires: Feb 24 23:59:59 2027 GMT
-  host: portal.sourcepoint.com
-  hsts: true
-  hsts_max_age: 63072000
-  https: true
-  note: 'Production reporting API + portal host. HSTS on an API response: max-age=63072000; includeSubDomains; preload. Added by the enrichment pass.'
-  tls_version: TLSv1.3
-hosts_probed: 5
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Sourcepoint Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Sourcepoint, probed live across 5 host(s) and 3 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 4 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Sourcepoint, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Sourcepoint
 provider_slug: sourcepoint
 slug: sourcepoint-domain-security
 source_filename: sourcepoint-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sourcepoint.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 24 06:18:31 2026 GMT\n  hsts: false\n- host: docs.sourcepoint.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  9 23:43:29 2026 GMT\n  hsts: true\n  hsts_max_age: 259200\n- host: sourcepoint-public-api.readme.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 13:12:37 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: cdn.privacy-mgmt.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n  note: 'Production consent API host (OpenAPI servers[]). HSTS observed on an API response: max-age=15552000;\n    includeSubDomains. Added by the enrichment pass because probe-domain-security.py caps at the first\n    three hosts.'\n- host: portal.sourcepoint.com\n  https: true\n  tls_version:\
-  \ TLSv1.3\n  cert_expires: Feb 24 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  note: 'Production reporting API + portal host. HSTS on an API response: max-age=63072000; includeSubDomains;\n    preload. Added by the enrichment pass.'\ndomains:\n- domain: sourcepoint.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: readme.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: privacy-mgmt.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dmarc_policy: null\n  note: The CMP delivery domain that serves the consent APIs and the web wrapper. No SPF, no DMARC, no\n    CAA and no DS record - it is a service domain, not a mail domain, but the missing CAA leaves certificate\n    issuance unconstrained on the host that fronts every consent call.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sourcepoint.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 16:27:35 2027 GMT\n  hsts: false\n- host: docs.sourcepoint.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 23:42:40 2027 GMT\n  hsts: true\n  hsts_max_age: 259200\n- host: sourcepoint-public-api.readme.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 18:12:49 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: sourcepoint.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - atlassian\n  - google\n \
+  \ - hubspot\n  - openai\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: readme.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - microsoft\n  - openai\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/sourcepoint/security/sourcepoint-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

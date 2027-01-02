@@ -21,11 +21,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Suno Authentication
+name: Suno, Inc. Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Suno secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: Suno
+overview: Suno, Inc. secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Suno, Inc.
 provider_slug: suno
 scheme_count: 1
 schemes:

@@ -1,50 +1,45 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: iecure.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa:
-  - 0 iodef "mailto:caa@wordpress.org"
-  - 0 issue "letsencrypt.org;validationmethods=dns-01;accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/53691143"
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: wordpress.org
-  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct 24 15:08:36 2026 GMT
+- cert_expires: Feb 19 23:33:01 2027 GMT
   host: iecure.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 23 19:43:55 2026 GMT
-  host: developer.wordpress.org
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Nov 20 08:42:07 2026 GMT
-  host: oembed.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 3
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: iECURE Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for iECURE, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for iECURE, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: iECURE
 provider_slug: iecure
 slug: iecure-domain-security
 source_filename: iecure-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: iecure.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 24 15:08:36 2026 GMT\n  hsts: false\n- host: developer.wordpress.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 19:43:55 2026 GMT\n  hsts: false\n- host: oembed.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 20 08:42:07 2026 GMT\n  hsts: false\ndomains:\n- domain: iecure.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: wordpress.org\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:caa@wordpress.org\"\n  - 0 issue \"letsencrypt.org;validationmethods=dns-01;accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/53691143\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: iecure.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 23:33:01 2027 GMT\n  hsts: false\ndomains:\n- domain: iecure.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/iecure/security/iecure-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

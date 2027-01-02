@@ -60,5 +60,5 @@ tags:
 - CRM
 - E-Commerce
 - MCP
-- AI Assistants
+- AI Assistant
 ---

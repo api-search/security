@@ -80,38 +80,35 @@ api_specs:
   slug: sketchfab-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sketchfab/openapi/sketchfab-oauth-api-openapi.yml
-auth_types:
-- oauth2
+auth_types: []
 description: ''
 kind: authentication
 layout: security
-mechanism_count: 1
-method: derived
+mechanism_count: 2
+method: searched
 name: Sketchfab Authentication
 name_suffix: Authentication
-oauth_flows:
-- authorizationCode
-overview: Sketchfab secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode flow(s).
+oauth_flows: []
+overview: Sketchfab declares 2 security scheme(s) across its OpenAPI definitions.
 provider_name: Sketchfab
 provider_slug: sketchfab
-scheme_count: 1
+scheme_count: 2
 schemes:
-- flows:
-  - authorizationUrl: https://sketchfab.com/oauth2/authorize/
-    flow: authorizationCode
-    scopes: 1
-    tokenUrl: https://sketchfab.com/oauth2/token/
-  name: OAuth2
-  sources:
-  - openapi/sketchfab-download-api-openapi.yml
+- authorizationUrl: https://sketchfab.com/oauth2/authorize/
+  flow: implicit
+  scopes: {}
   type: oauth2
+- description: 'Token authentication using API Token: Authorization: Token {TOKEN}'
+  in: header
+  name: Authorization
+  type: apiKey
 slug: sketchfab-authentication
 source_filename: sketchfab-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/sketchfab-download-api-openapi.yml\nsummary:\n  types:\n  - oauth2\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: OAuth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://sketchfab.com/oauth2/authorize/\n    tokenUrl: https://sketchfab.com/oauth2/token/\n    scopes: 1\n  sources:\n  - openapi/sketchfab-download-api-openapi.yml\n"
+source_yaml: "generated: '2026-12-12'\nmethod: searched\nsource: https://sketchfab.com/developers/oauth\nschemes:\n  - type: oauth2\n    flow: implicit\n    authorizationUrl: https://sketchfab.com/oauth2/authorize/\n    scopes: {}\n  - type: apiKey\n    name: Authorization\n    in: header\n    description: 'Token authentication using API Token: Authorization: Token {TOKEN}'\n"
 source_yaml_url: https://artifacts.apis.io/sketchfab/authentication/sketchfab-authentication.yml
-summary_line: oauth2 · 1 scheme
+summary_line: 2 schemes
 tags:
 - 3D
 - Models

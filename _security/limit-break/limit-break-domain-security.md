@@ -1,78 +1,52 @@
 ---
-description: Domain security posture probed for the Limit Break corporate site and the Apptokens documentation host. Absence of a record is recorded as observed data, not as an error.
-domains: []
-hosts:
-- caa:
+description: ''
+domains:
+- bimi: false
+  caa:
+  - 0 issue "digitrust.com"
   - 0 issue "godaddy.com"
   - 0 issue "letsencrypt.org"
   - 0 iodef "mailto:security@limitbreak.com"
   - 0 issue "amazon.com"
   - 0 issue "cloudflare.com"
-  - 0 issue "digitrust.com"
-  cert_expires: Feb 16 17:22:00 2027 GMT
-  cert_issuer: GoDaddy.com, Inc.
-  dmarc:
-  - '"v=DMARC1; p=reject; pct=100; rua=mailto:dmarc-reports-limitbreak@limitbreak.com"'
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: false
+  domain: limitbreak.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications: []
+hosts:
+- cert_expires: Feb 16 17:22:00 2027 GMT
   host: limitbreak.com
-  hsts: true
-  hsts_header: max-age=31536000; includeSubDomains; preload
-  http_status: 403
+  hsts: null
   https: true
-  spf:
-  - '"v=spf1 include:secureserver.net include:_spf.google.com ~all"'
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- caa:
-  - 0 issue "amazon.com"
-  - 0 issue "cloudflare.com"
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
-  - 0 issue "ssl.com"
-  - 0 issuewild "amazon.com amazontrust.com awstrust.com amazonaws.com"
-  - 0 issuewild "amazon.com"
-  - 0 issuewild "amazonaws.com"
-  - 0 issuewild "amazontrust.com"
-  - 0 issuewild "awstrust.com"
-  - 0 issuewild "cloudflare.com"
-  - 0 issuewild "comodoca.com"
-  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
-  - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "ssl.com"
-  - 0 iodef "mailto:security@limitbreak.com"
-  cert_expires: Sep 17 02:22:08 2026 GMT
-  cert_issuer: Google Trust Services
-  dmarc:
-  - '"v=DMARC1; p=reject; pct=100; rua=mailto:dmarc-reports-apptokens@limitbreak.com"'
-  dnssec: false
-  host: apptokens.com
-  hsts: true
-  hsts_header: max-age=31536000; includeSubDomains; preload
-  http_status: 200
-  https: true
-  spf:
-  - '"v=spf1 -all"'
-  tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Limit Break Domain Security
 name_suffix: Domain Security
-overview: Domain security posture for Limit Break, probed live across 2 host(s) and 0 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS.
+overview: 'Domain security posture for Limit Break, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF absent, DMARC present (p=reject).'
 provider_name: Limit Break
 provider_slug: limit-break
 slug: limit-break-domain-security
 source_filename: limit-break-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live TLS/HTTP/DNS probe\ndescription: Domain security posture probed for the Limit Break corporate site and the Apptokens documentation host.\n  Absence of a record is recorded as observed data, not as an error.\nhosts:\n- host: limitbreak.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 17:22:00 2027 GMT\n  cert_issuer: GoDaddy.com, Inc.\n  http_status: 403\n  hsts: true\n  hsts_header: max-age=31536000; includeSubDomains; preload\n  dnssec: true\n  caa:\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@limitbreak.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"cloudflare.com\"\n  - 0 issue \"digitrust.com\"\n  spf:\n  - '\"v=spf1 include:secureserver.net include:_spf.google.com ~all\"'\n  dmarc:\n  - '\"v=DMARC1; p=reject; pct=100; rua=mailto:dmarc-reports-limitbreak@limitbreak.com\"'\n- host: apptokens.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires:\
-  \ Sep 17 02:22:08 2026 GMT\n  cert_issuer: Google Trust Services\n  http_status: 200\n  hsts: true\n  hsts_header: max-age=31536000; includeSubDomains; preload\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"cloudflare.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"amazon.com amazontrust.com awstrust.com amazonaws.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"amazonaws.com\"\n  - 0 issuewild \"amazontrust.com\"\n  - 0 issuewild \"awstrust.com\"\n  - 0 issuewild \"cloudflare.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 iodef \"mailto:security@limitbreak.com\"\n  spf:\n  - '\"v=spf1 -all\"'\n  dmarc:\n  -\
-  \ '\"v=DMARC1; p=reject; pct=100; rua=mailto:dmarc-reports-apptokens@limitbreak.com\"'\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: limitbreak.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 17:22:00 2027 GMT\n  hsts: null\ndomains:\n- domain: limitbreak.com\n  dnssec: true\n  dnssec_validated: false\n  caa:\n  - 0 issue \"digitrust.com\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@limitbreak.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"cloudflare.com\"\n  spf: false\n  txt_verifications: []\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/limit-break/security/limit-break-domain-security.yml
-summary_line: TLSv1.3 · HSTS
+summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Company
 - Gaming

@@ -24,6 +24,6 @@ tags:
 - Fintech
 - Artificial Intelligence
 - RegTech
-- Credit Unions
+- Credit Union
 trust_url: https://trust.hickory.co/
 ---

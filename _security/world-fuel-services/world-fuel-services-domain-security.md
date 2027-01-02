@@ -1,58 +1,55 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: world-kinect.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: wfscorp.com
-  note: DMARC reports route to tenant.admin@worldfuelservices.onmicrosoft.com.
-  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
+  - miro
+  - twilio
 hosts:
-- cert_expires: Nov 13 04:09:42 2026 GMT
+- cert_expires: Feb  9 09:04:29 2027 GMT
   host: www.world-kinect.com
   hsts: true
-  hsts_max_age: 15768000
+  hsts_max_age: 300
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov 25 21:34:29 2026 GMT
-  host: auth.wfscorp.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  http_version: HTTP/2
-  https: true
-  note: OIDC issuer for the myWorld portal; serves /.well-known/openid-configuration.
-- cert_expires: Nov  9 20:56:35 2026 GMT
-  host: myworld.wfscorp.com
-  hsts: false
-  http_version: HTTP/2
-  https: true
-  note: Customer portal SPA. No Strict-Transport-Security header observed on the document response, and the host answers 200 with the SPA shell for every /.well-known/* path.
-- host: www.world-fuel-services.com
-  https: false
-  note: DNS does not resolve (NXDOMAIN) — the domain in the previous apis.yml Website pointer.
-hosts_probed: 4
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: World Fuel Services Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for World Fuel Services, probed live across 4 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for World Fuel Services, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: World Fuel Services
 provider_slug: world-fuel-services
 slug: world-fuel-services-domain-security
 source_filename: world-fuel-services-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-29'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + brand hosts (2026-08-29)\nnote: >-\n  probe-domain-security.py covered the corporate host; auth.wfscorp.com (the Auth0-backed\n  identity host behind the myWorld customer portal) and myworld.wfscorp.com were probed by\n  hand in the same pass and appended here with their observed values. The legacy pointer host\n  www.world-fuel-services.com does not resolve at all (NXDOMAIN) and was removed from apis.yml.\nhosts:\n- host: www.world-kinect.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 13 04:09:42 2026 GMT\n  hsts: true\n  hsts_max_age: 15768000\n- host: auth.wfscorp.com\n  https: true\n  http_version: HTTP/2\n  cert_expires: Nov 25 21:34:29 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  note: OIDC issuer for the myWorld portal; serves /.well-known/openid-configuration.\n- host: myworld.wfscorp.com\n  https: true\n  http_version: HTTP/2\n\
-  \  cert_expires: Nov  9 20:56:35 2026 GMT\n  hsts: false\n  note: >-\n    Customer portal SPA. No Strict-Transport-Security header observed on the document\n    response, and the host answers 200 with the SPA shell for every /.well-known/* path.\n- host: www.world-fuel-services.com\n  https: false\n  note: DNS does not resolve (NXDOMAIN) — the domain in the previous apis.yml Website pointer.\ndomains:\n- domain: world-kinect.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: wfscorp.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  note: DMARC reports route to tenant.admin@worldfuelservices.onmicrosoft.com.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.world-kinect.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 09:04:29 2027 GMT\n  hsts: true\n  hsts_max_age: 300\ndomains:\n- domain: world-kinect.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - microsoft\n  - miro\n  - twilio\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/world-fuel-services/security/world-fuel-services-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -1,18 +1,33 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: 1000satellites.de
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - microsoft
 hosts:
-- cert_expires: Nov  8 14:57:49 2026 GMT
+- cert_expires: Mar  7 19:39:15 2027 GMT
   host: 1000satellites.de
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -27,7 +42,7 @@ slug: 1000satellitescoworking-domain-security
 source_filename: 1000satellitescoworking-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-05'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: 1000satellites.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  8 14:57:49 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: 1000satellites.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: 1000satellites.de\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 19:39:15 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: 1000satellites.de\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/1000satellitescoworking/security/1000satellitescoworking-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

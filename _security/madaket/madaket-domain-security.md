@@ -344,22 +344,39 @@ api_specs:
   url: https://artifacts.apis.io/madaket/openapi/madaket-workentry-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: madakethealth.com
+  mta_sts: false
+  mx: 7
+  null_mx: false
   spf: true
+  spf_all: ?all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct 18 17:24:36 2026 GMT
+- cert_expires: Mar  3 15:55:25 2027 GMT
   host: www.madakethealth.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Feb 13 23:59:59 2027 GMT
+- cert_expires: Jul  2 13:10:18 2027 GMT
   host: provider.madakethealth.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 2
 kind: domain-security
@@ -374,7 +391,7 @@ slug: madaket-domain-security
 source_filename: madaket-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.madakethealth.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 18 17:24:36 2026 GMT\n  hsts: false\n- host: provider.madakethealth.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 13 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: madakethealth.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.madakethealth.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 15:55:25 2027 GMT\n  hsts: false\n- host: provider.madakethealth.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jul  2 13:10:18 2027 GMT\n  hsts: null\ndomains:\n- domain: madakethealth.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ?all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 7\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/madaket/security/madaket-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
@@ -388,4 +405,7 @@ tags:
 - Health Insurance
 - Licensing
 - Healthcare Administration
+- Data
+- Platform
+- Providers
 ---

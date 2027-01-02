@@ -218,34 +218,62 @@ api_specs:
   url: https://artifacts.apis.io/egym/openapi/egym-oauth-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "letsencrypt.org"
-  - 0 iodef "mailto:security-caa@egym.com"
-  - 0 issue "pki.goog"
-  - 0 issue "digicert.com"
+- bimi: true
+  caa:
   - 0 iodef "mailto:it-infrastructure-team@egym.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "digicert.com"
+  - 0 issue "pki.goog"
+  - 0 issue "awstrust.com"
   - 0 issuewild "digicert.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: egym.com
+  mta_sts: true
+  mx: 7
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: true
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - facebook
+  - google
+  - microsoft
+  - notion
+  - openai
+  - stripe
+  - zendesk
 hosts:
-- cert_expires: Sep 14 13:04:13 2026 GMT
+- cert_expires: Feb 23 14:28:10 2027 GMT
   host: egym.com
   hsts: true
   hsts_max_age: 1000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 30 16:14:44 2026 GMT
+- cert_expires: Jan 28 08:08:42 2027 GMT
   host: developer.egym.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 15 12:14:57 2026 GMT
+- cert_expires: Jan 31 07:05:09 2027 GMT
   host: mms.api.egym.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -260,7 +288,8 @@ slug: egym-domain-security
 source_filename: egym-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: egym.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 13:04:13 2026 GMT\n  hsts: true\n  hsts_max_age: 1000\n- host: developer.egym.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 16:14:44 2026 GMT\n  hsts: false\n- host: mms.api.egym.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 15 12:14:57 2026 GMT\n  hsts: null\ndomains:\n- domain: egym.com\n  dnssec: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:security-caa@egym.com\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"digicert.com\"\n  - 0 iodef \"mailto:it-infrastructure-team@egym.com\"\n  - 0 issuewild \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: egym.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 14:28:10 2027 GMT\n  hsts: true\n  hsts_max_age: 1000\n- host: developer.egym.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 08:08:42 2027 GMT\n  hsts: false\n- host: mms.api.egym.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 07:05:09 2027 GMT\n  hsts: null\ndomains:\n- domain: egym.com\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 iodef \"mailto:it-infrastructure-team@egym.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"awstrust.com\"\n  - 0 issuewild \"digicert.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  -\
+  \ docusign\n  - facebook\n  - google\n  - microsoft\n  - notion\n  - openai\n  - stripe\n  - zendesk\n  mx: 7\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/egym/security/egym-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

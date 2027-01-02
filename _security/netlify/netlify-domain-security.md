@@ -248,47 +248,73 @@ api_specs:
   url: https://artifacts.apis.io/netlify/openapi/netlify-split-test-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: true
+  caa:
   - 128 issue "amazon.com"
   - 128 iodef "mailto:security@netlify.com"
   - 128 issue "digicert.com;account=2d83e9ac9b6776c3f215150f6ebceea8cefe3bc2e1fb5efffb1d71e200575226"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: netlify.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: true
+  txt_verifications:
+  - anthropic
+  - google
+  - microsoft
+  - miro
+  - notion
+  - openai
+  - stripe
 hosts:
+- cert_expires: Feb  5 23:59:59 2027 GMT
+  host: www.netlify.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 - cert_expires: Feb  5 23:59:59 2027 GMT
   host: app.netlify.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb  5 23:59:59 2027 GMT
   host: docs.netlify.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 27 23:59:59 2026 GMT
-  host: api.netlify.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Netlify Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Netlify, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Netlify, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Netlify
 provider_slug: netlify
 slug: netlify-domain-security
 source_filename: netlify-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: app.netlify.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.netlify.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.netlify.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 27 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: netlify.com\n  dnssec: false\n  caa:\n  - 128 issue \"amazon.com\"\n  - 128 iodef \"mailto:security@netlify.com\"\n  - 128 issue \"digicert.com;account=2d83e9ac9b6776c3f215150f6ebceea8cefe3bc2e1fb5efffb1d71e200575226\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.netlify.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: app.netlify.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.netlify.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: netlify.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 128 issue \"amazon.com\"\n  - 128 iodef \"mailto:security@netlify.com\"\n  - 128 issue \"digicert.com;account=2d83e9ac9b6776c3f215150f6ebceea8cefe3bc2e1fb5efffb1d71e200575226\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n\
+  \  - google\n  - microsoft\n  - miro\n  - notion\n  - openai\n  - stripe\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: true\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/netlify/security/netlify-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

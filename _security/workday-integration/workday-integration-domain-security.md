@@ -360,12 +360,6 @@ api_specs:
   slug: workday-integration-prospects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-prospects-api-openapi.yml
-- filename: workday-integration-reference-data-api-openapi.yml
-  format: yaml
-  label: Workday Integration Reference Data API
-  slug: workday-integration-reference-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-reference-data-api-openapi.yml
 - filename: workday-integration-requests-api-openapi.yml
   format: yaml
   label: Workday Integration Requests API
@@ -480,12 +474,6 @@ api_specs:
   slug: workday-integration-validations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-validations-api-openapi.yml
-- filename: workday-integration-workers-api-openapi.yml
-  format: yaml
-  label: Workday Integration Workers API
-  slug: workday-integration-workers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-workers-api-openapi.yml
 - filename: workday-integration-workforce-planning-api-openapi.yml
   format: yaml
   label: Workday Integration Workforce Planning API
@@ -504,30 +492,46 @@ api_specs:
   slug: workday-integration-wql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-wql-api-openapi.yml
+- filename: workday-integration-reference-data-api-openapi.yml
+  format: yaml
+  label: Workday Integration Reference Data API
+  slug: workday-integration-reference-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-reference-data-api-openapi.yml
+- filename: workday-integration-workers-api-openapi.yml
+  format: yaml
+  label: Workday Integration Workers API
+  slug: workday-integration-workers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-workers-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-13'
+    published: false
   dnssec: false
   domain: workday.com
   spf: true
 hosts:
-- cert_expires: Aug 21 03:09:01 2026 GMT
-  host: developer.workday.com
-  hsts: true
-  hsts_max_age: 15638400
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 23 23:59:59 2026 GMT
+- cert_expires: Mar 10 23:59:59 2027 GMT
   host: www.workday.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 10 23:59:59 2026 GMT
+- cert_expires: Feb 26 04:12:15 2027 GMT
+  host: developer.workday.com
+  hsts: true
+  hsts_max_age: 15638400
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Jun 29 00:09:34 2027 GMT
   host: community.workday.com
-  hsts: null
+  hsts: true
+  hsts_max_age: 31557600
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -536,14 +540,14 @@ layout: security
 method: probed
 name: Workday Integration Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Workday Integration, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Workday Integration, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Workday Integration
 provider_slug: workday-integration
 slug: workday-integration-domain-security
 source_filename: workday-integration-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.workday.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 21 03:09:01 2026 GMT\n  hsts: true\n  hsts_max_age: 15638400\n- host: www.workday.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: community.workday.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 10 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: workday.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.workday.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.workday.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 04:12:15 2027 GMT\n  hsts: true\n  hsts_max_age: 15638400\n- host: community.workday.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 29 00:09:34 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\ndomains:\n- domain: workday.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-13'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/workday-integration/security/workday-integration-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

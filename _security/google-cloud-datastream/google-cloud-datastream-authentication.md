@@ -8,6 +8,24 @@ api_specs:
   slug: google-cloud-datastream-projects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-cloud-datastream/openapi/google-cloud-datastream-projects-api-openapi.yml
+- filename: google-cloud-datastream-operations-api-openapi.yml
+  format: yaml
+  label: Google Cloud Datastream Operations API
+  slug: google-cloud-datastream-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-datastream/openapi/google-cloud-datastream-operations-api-openapi.yml
+- filename: google-cloud-datastream-streams-api-openapi.yml
+  format: yaml
+  label: Google Cloud Datastream Streams API
+  slug: google-cloud-datastream-streams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-datastream/openapi/google-cloud-datastream-streams-api-openapi.yml
+- filename: google-cloud-datastream-connection-profiles-api-openapi.yml
+  format: yaml
+  label: Google Cloud Datastream Connection Profiles API
+  slug: google-cloud-datastream-connection-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-datastream/openapi/google-cloud-datastream-connection-profiles-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

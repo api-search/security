@@ -37,7 +37,7 @@ tags:
 - Construction
 - Construction Technology
 - Disaster Intelligence
-- Climate Resilience
+- Climate-Resilience
 - Advanced Materials
 - Artificial Intelligence
 - Critical Infrastructure

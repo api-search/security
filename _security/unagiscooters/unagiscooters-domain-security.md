@@ -51,7 +51,7 @@ tags:
 - Electric Scooters
 - Micromobility
 - Transportation
-- Subscriptions
+- Subscription
 - Consumer Electronics
 - E-Commerce
 ---

@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: gatiflow-intelligence-api-openapi.yml
-  format: yaml
-  label: GatiFlow Intelligence API
-  slug: gatiflow-intelligence-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/gatiflow/openapi/gatiflow-intelligence-api-openapi.yml
 - filename: gatiflow-public-api-openapi.yml
   format: yaml
   label: GatiFlow Public API
@@ -30,6 +24,12 @@ api_specs:
   slug: gatiflow-agent-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/gatiflow/openapi/gatiflow-agent-api-openapi.yml
+- filename: gatiflow-intelligence-api-openapi.yml
+  format: yaml
+  label: GatiFlow Intelligence API
+  slug: gatiflow-intelligence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/gatiflow/openapi/gatiflow-intelligence-api-openapi.yml
 certification_count: 0
 certifications: []
 description: ''

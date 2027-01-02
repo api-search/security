@@ -108,24 +108,6 @@ api_specs:
   slug: solaris-zones-statistics-retrieval-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-statistics-retrieval-api-openapi.yml
-- filename: solaris-zones-system-statistics-api-openapi.yml
-  format: yaml
-  label: Solaris Zones System Statistics API
-  slug: solaris-zones-system-statistics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-system-statistics-api-openapi.yml
-- filename: solaris-zones-zone-info-api-openapi.yml
-  format: yaml
-  label: Solaris Zones Zone Info API
-  slug: solaris-zones-zone-info-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zone-info-api-openapi.yml
-- filename: solaris-zones-zone-manager-api-openapi.yml
-  format: yaml
-  label: Solaris Zones Zone Manager API
-  slug: solaris-zones-zone-manager-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zone-manager-api-openapi.yml
 - filename: solaris-zones-zone-migration-api-openapi.yml
   format: yaml
   label: Solaris Zones Zone Migration API
@@ -144,6 +126,24 @@ api_specs:
   slug: solaris-zones-zone-state-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zone-state-api-openapi.yml
+- filename: solaris-zones-system-statistics-api-openapi.yml
+  format: yaml
+  label: Solaris Zones System Statistics API
+  slug: solaris-zones-system-statistics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-system-statistics-api-openapi.yml
+- filename: solaris-zones-zone-info-api-openapi.yml
+  format: yaml
+  label: Solaris Zones Zone Info API
+  slug: solaris-zones-zone-info-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zone-info-api-openapi.yml
+- filename: solaris-zones-zone-manager-api-openapi.yml
+  format: yaml
+  label: Solaris Zones Zone Manager API
+  slug: solaris-zones-zone-manager-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zone-manager-api-openapi.yml
 - filename: solaris-zones-zone-statistics-api-openapi.yml
   format: yaml
   label: Solaris Zones Zone Statistics API
@@ -152,26 +152,48 @@ api_specs:
   url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zone-statistics-api-openapi.yml
 - filename: solaris-zones-zones-api-openapi.yml
   format: yaml
-  label: Solaris Zones API
+  label: Solaris Zones Zones API
   slug: solaris-zones-zones-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zones-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "pki.goog"
+- bimi: false
+  caa:
   - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog"
   - 0 issue "digicert.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: oracle.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - amazon-ses
+  - anthropic
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - webex
+  - zoom
 hosts:
-- cert_expires: Nov 15 23:59:59 2026 GMT
+- cert_expires: Apr  3 23:59:59 2027 GMT
   host: docs.oracle.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -186,7 +208,7 @@ slug: solaris-zones-domain-security
 source_filename: solaris-zones-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: docs.oracle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 15 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: oracle.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: docs.oracle.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  3 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: oracle.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - amazon-ses\n  - anthropic\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - webex\n  - zoom\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/solaris-zones/security/solaris-zones-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -141,6 +141,24 @@ api_specs:
   slug: pinecone-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pinecone/openapi/pinecone-users-api-openapi.yml
+- filename: pinecone-document-operations-api-openapi.yml
+  format: yaml
+  label: Pinecone Document Operations API
+  slug: pinecone-document-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-document-operations-api-openapi.yml
+- filename: pinecone-metrics-api-openapi.yml
+  format: yaml
+  label: Pinecone Metrics API
+  slug: pinecone-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-metrics-api-openapi.yml
+- filename: pinecone-oauth-api-openapi.yml
+  format: yaml
+  label: Pinecone OAuth API
+  slug: pinecone-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-oauth-api-openapi.yml
 - filename: pinecone-manage-assistants-api-openapi.yml
   format: yaml
   label: Pinecone Manage Assistants API

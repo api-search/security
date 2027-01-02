@@ -60,7 +60,7 @@ summary_line: 3 schemes
 tags:
 - Company
 - Artificial Intelligence
-- Model Context Protocol
+- MCP
 - AI Agents
 - Browser Automation
 - Desktop Automation

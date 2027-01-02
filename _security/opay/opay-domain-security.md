@@ -20,31 +20,60 @@ api_specs:
   url: https://artifacts.apis.io/opay/openapi/opay-refunds-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: opayweb.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: opaycheckout.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Nov 20 23:59:59 2026 GMT
+- cert_expires: Apr  8 23:59:59 2027 GMT
   host: www.opayweb.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep  2 23:59:59 2026 GMT
+- cert_expires: Mar 10 23:59:59 2027 GMT
   host: documentation.opaycheckout.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep  2 23:59:59 2026 GMT
+- cert_expires: Mar 10 23:59:59 2027 GMT
   host: liveapi.opaycheckout.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -59,7 +88,8 @@ slug: opay-domain-security
 source_filename: opay-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.opayweb.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 20 23:59:59 2026 GMT\n  hsts: false\n- host: documentation.opaycheckout.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  2 23:59:59 2026 GMT\n  hsts: false\n- host: liveapi.opaycheckout.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  2 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: opayweb.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: opaycheckout.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.opayweb.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  8 23:59:59 2027 GMT\n  hsts: false\n- host: documentation.opaycheckout.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 23:59:59 2027 GMT\n  hsts: false\n- host: liveapi.opaycheckout.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: opayweb.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: opaycheckout.com\n  dnssec: false\n  dnssec_validated: false\n\
+  \  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/opay/security/opay-domain-security.yml
 summary_line: TLSv1.3
 tags:

@@ -86,41 +86,80 @@ api_specs:
   url: https://artifacts.apis.io/reefapi/openapi/reefapi-utilities-ai-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: reefapi.com
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Nov  3 01:42:48 2026 GMT
+- cert_expires: Mar  1 13:56:21 2027 GMT
+  host: www.reefapi.com
+  hsts: null
+  https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Mar  1 13:56:21 2027 GMT
   host: reefapi.com
   hsts: true
   hsts_max_age: 15552000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov  3 01:42:48 2026 GMT
+- cert_expires: Mar  1 13:56:21 2027 GMT
   host: api.reefapi.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 15552000
-  hsts_note: 'Re-probed 2026-08-31. The automated pass recorded hsts null because GET https://api.reefapi.com/ returns 404 (the API is POST-only, path-scoped); the 404 response nevertheless carries ''strict-transport-security: max-age=15552000; includeSubDomains'', as does a POST to a real operation. HSTS is served.'
+  hsts: null
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: ReefAPI Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for ReefAPI, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for ReefAPI, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: ReefAPI
 provider_slug: reefapi
 slug: reefapi-domain-security
 source_filename: reefapi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-31'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: reefapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  3 01:42:48 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.reefapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  3 01:42:48 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n  hsts_include_subdomains: true\n  hsts_note: >-\n    Re-probed 2026-08-31. The automated pass recorded hsts null because\n    GET https://api.reefapi.com/ returns 404 (the API is POST-only, path-scoped);\n    the 404 response nevertheless carries\n    'strict-transport-security: max-age=15552000; includeSubDomains',\n    as does a POST to a real operation. HSTS is served.\ndomains:\n- domain: reefapi.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.reefapi.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 13:56:21 2027 GMT\n  hsts: null\n- host: reefapi.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 13:56:21 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.reefapi.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 13:56:21 2027 GMT\n  hsts: null\ndomains:\n- domain: reefapi.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n\
+  \  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/reefapi/security/reefapi-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

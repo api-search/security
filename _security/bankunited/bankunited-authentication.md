@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: bankunited-openapi-generated.yml
+  format: yaml
+  label: BankUnited API
+  slug: bankunited-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bankunited/openapi/_ae-authored/bankunited-openapi-generated.yml
 auth_types:
 - oauth2
 - openIdConnect

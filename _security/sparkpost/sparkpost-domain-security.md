@@ -74,30 +74,51 @@ api_specs:
   url: https://artifacts.apis.io/sparkpost/openapi/sparkpost-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: sparkpost.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: none
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - apple
+  - atlassian
+  - google
 hosts:
-- cert_expires: Dec 23 23:59:59 2026 GMT
+- cert_expires: May 10 23:59:59 2027 GMT
   host: www.sparkpost.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 13 22:13:51 2026 GMT
+- cert_expires: Mar 12 22:03:53 2027 GMT
   host: developers.sparkpost.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 13 23:59:59 2026 GMT
+- cert_expires: May 15 23:59:59 2027 GMT
   host: api.sparkpost.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
@@ -112,7 +133,8 @@ slug: sparkpost-domain-security
 source_filename: sparkpost-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sparkpost.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 23 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.sparkpost.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 13 22:13:51 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.sparkpost.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 13 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: sparkpost.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sparkpost.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 10 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.sparkpost.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 22:03:53 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.sparkpost.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 15 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: sparkpost.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: none\n  txt_verifications:\n  - adobe\n  - apple\n  - atlassian\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n\
+  \    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/sparkpost/security/sparkpost-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

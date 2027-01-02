@@ -44,46 +44,49 @@ api_specs:
   url: https://artifacts.apis.io/drycleancloud/openapi/drycleancloud-products-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: cleancloudapp.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: none
-  dnssec: false
-  domain: cleancloud.com
-  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - hubspot
 hosts:
-- cert_expires: Jan 12 23:59:59 2027 GMT
+- cert_expires: May 31 00:23:02 2027 GMT
   host: cleancloudapp.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
-- cert_expires: Sep 21 13:46:35 2026 GMT
-  host: help.cleancloud.com
-  hsts: true
-  hsts_max_age: 15552000
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: CleanCloud Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for CleanCloud, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for CleanCloud, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.2); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: CleanCloud
 provider_slug: drycleancloud
 slug: drycleancloud-domain-security
 source_filename: drycleancloud-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cleancloudapp.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 12 23:59:59 2027 GMT\n  hsts: false\n- host: help.cleancloud.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 21 13:46:35 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: cleancloudapp.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: cleancloud.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cleancloudapp.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 31 00:23:02 2027 GMT\n  hsts: false\ndomains:\n- domain: cleancloudapp.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - hubspot\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/drycleancloud/security/drycleancloud-domain-security.yml
-summary_line: TLSv1.2 · HSTS · DMARC
+summary_line: TLSv1.2 · DMARC
 tags:
 - Dry Cleaning
 - Laundry

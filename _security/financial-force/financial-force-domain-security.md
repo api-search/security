@@ -1,21 +1,46 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-01'
+    checked: '2026-12-17'
     published: false
   dnssec: true
+  dnssec_validated: true
   domain: certinia.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - cisco
+  - docusign
+  - google
+  - microsoft
+  - openai
+  - slack
 hosts:
 - cert_expires: Jan 27 19:47:41 2027 GMT
   host: www.certinia.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -30,7 +55,7 @@ slug: financial-force-domain-security
 source_filename: financial-force-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-01'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.certinia.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 19:47:41 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: certinia.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-01'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.certinia.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 19:47:41 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: certinia.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - cisco\n  - docusign\n  - google\n  - microsoft\n  - openai\n  - slack\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/financial-force/security/financial-force-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

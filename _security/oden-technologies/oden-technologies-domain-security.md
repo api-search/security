@@ -74,39 +74,69 @@ api_specs:
   url: https://artifacts.apis.io/oden-technologies/openapi/oden-technologies-targets-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "comodoca.com"
+- bimi: false
+  caa:
+  - 0 issue "digicert.com"
   - 0 issuewild "pki.goog"
-  - 0 issuewild "letsencrypt.org"
   - 0 issuewild "comodoca.com"
   - 0 issuewild "certificatemanager.goog"
-  - 0 issue "letsencrypt.org"
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: oden.io
-  spf: true
-- caa:
   - 0 issue "certificatemanager.goog"
-  - 0 issuewild "pki.goog"
-  - 0 issue "pki.goog"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "digicert.com"
-  - 0 issue "comodoca.com"
-  dmarc: false
+  - 0 issuewild "letsencrypt.org"
+  dmarc: true
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
+  domain: oden.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
+  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - google
+  - twilio
+- bimi: false
+  caa:
+  - 0 issue "certificatemanager.goog"
+  - 0 issuewild "comodoca.com"
+  - 0 issue "comodoca.com"
+  - 0 issue "digicert.com"
+  - 0 issue "pki.goog"
+  - 0 issuewild "pki.goog"
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
   domain: oden.app
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Sep 10 01:59:20 2026 GMT
+- cert_expires: Mar  6 06:37:47 2027 GMT
   host: oden.io
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 26 14:53:39 2026 GMT
+- cert_expires: Mar  9 02:50:21 2027 GMT
   host: api.oden.app
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -114,14 +144,15 @@ layout: security
 method: probed
 name: Oden Technologies Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Oden Technologies, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Oden Technologies, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Oden Technologies
 provider_slug: oden-technologies
 slug: oden-technologies-domain-security
 source_filename: oden-technologies-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: oden.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 10 01:59:20 2026 GMT\n  hsts: false\n- host: api.oden.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 14:53:39 2026 GMT\n  hsts: null\ndomains:\n- domain: oden.io\n  dnssec: false\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issuewild \"pki.goog\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"certificatemanager.goog\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: oden.app\n  dnssec: false\n  caa:\n  - 0 issue \"certificatemanager.goog\"\n  - 0 issuewild \"pki.goog\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"comodoca.com\"\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: oden.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 06:37:47 2027 GMT\n  hsts: false\n- host: api.oden.app\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 02:50:21 2027 GMT\n  hsts: null\ndomains:\n- domain: oden.io\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issuewild \"pki.goog\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"certificatemanager.goog\"\n  - 0 issue \"certificatemanager.goog\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - google\n  - twilio\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published:\
+  \ false\n- domain: oden.app\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"certificatemanager.goog\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"pki.goog\"\n  - 0 issuewild \"pki.goog\"\n  spf: false\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/oden-technologies/security/oden-technologies-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

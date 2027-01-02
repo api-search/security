@@ -96,26 +96,23 @@ api_specs:
   slug: glean-verification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/glean/openapi/glean-verification-api-openapi.yml
-certification_count: 3
-certifications:
-- SOC 2
-- HIPAA
-- GDPR
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: Glean Trust Center
 name_suffix: Trust Center
-overview: Glean maintains a public trust center documenting SOC 2, HIPAA, and GDPR compliance.
+overview: Glean maintains a public trust center covering its security and compliance posture.
 provider_name: Glean
 provider_slug: glean
 slug: glean-trust-center
 source_filename: glean-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://www.glean.com/platform/security\nurl: https://www.glean.com/platform/security\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://www.glean.com/platform/security\n  keywords:\n  - soc 2\n  - hipaa\n  - gdpr\n"
+source_yaml: "generated: '2026-12-20'\nmethod: searched\nprobe: true\nsource: https://www.glean.com/platform/security\nurl: https://www.glean.com/platform/security\nevidence:\n- source: https://www.glean.com/platform/security\n  keywords:\n  - soc 2\n  - hipaa\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/glean/security/glean-trust-center.yml
-summary_line: SOC 2, HIPAA, GDPR
+summary_line: trust center published
 tags:
 - Agents
 - Artificial Intelligence

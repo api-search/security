@@ -33,8 +33,8 @@ source_yaml_url: https://artifacts.apis.io/dimorder/security/dimorder-domain-sec
 summary_line: TLSv1.3
 tags:
 - Company
-- Restaurants
-- Point of Sale
+- Restaurant
+- Point-of-Sale
 - Food Delivery
 - Ordering
 - Hospitality

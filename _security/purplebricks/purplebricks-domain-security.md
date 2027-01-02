@@ -42,12 +42,6 @@ api_specs:
   slug: purplebricks-auth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-auth-api-openapi.yml
-- filename: purplebricks-bland-api-openapi.yml
-  format: yaml
-  label: Purplebricks Bland API
-  slug: purplebricks-bland-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-bland-api-openapi.yml
 - filename: purplebricks-conveyancingquote-api-openapi.yml
   format: yaml
   label: Purplebricks Conveyancing Quote API
@@ -204,12 +198,6 @@ api_specs:
   slug: purplebricks-properties-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-properties-api-openapi.yml
-- filename: purplebricks-property-api-openapi.yml
-  format: yaml
-  label: Purplebricks Property API
-  slug: purplebricks-property-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-property-api-openapi.yml
 - filename: purplebricks-propertybox-api-openapi.yml
   format: yaml
   label: Purplebricks Property Box API
@@ -294,12 +282,6 @@ api_specs:
   slug: purplebricks-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-user-api-openapi.yml
-- filename: purplebricks-users-api-openapi.yml
-  format: yaml
-  label: Purplebricks Users API
-  slug: purplebricks-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-users-api-openapi.yml
 - filename: purplebricks-valuation-api-openapi.yml
   format: yaml
   label: Purplebricks Valuation API
@@ -330,6 +312,18 @@ api_specs:
   slug: purplebricks-zooplabranch-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-zooplabranch-api-openapi.yml
+- filename: purplebricks-buyerscore-api-openapi.yml
+  format: yaml
+  label: Purplebricks Buyer Score API
+  slug: purplebricks-buyerscore-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-buyerscore-api-openapi.yml
+- filename: purplebricks-bland-api-openapi.yml
+  format: yaml
+  label: Purplebricks Bland API
+  slug: purplebricks-bland-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-bland-api-openapi.yml
 - filename: purplebricks-contact-us-api-openapi.yml
   format: yaml
   label: Purplebricks Contact Us API
@@ -348,25 +342,60 @@ api_specs:
   slug: purplebricks-post-code-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-post-code-api-openapi.yml
+- filename: purplebricks-property-api-openapi.yml
+  format: yaml
+  label: Purplebricks Property API
+  slug: purplebricks-property-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-property-api-openapi.yml
+- filename: purplebricks-sign-in-api-openapi.yml
+  format: yaml
+  label: Purplebricks Sign In API
+  slug: purplebricks-sign-in-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-sign-in-api-openapi.yml
+- filename: purplebricks-users-api-openapi.yml
+  format: yaml
+  label: Purplebricks Users API
+  slug: purplebricks-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/purplebricks/openapi/purplebricks-users-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: purplebricks.co.uk
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - facebook
+  - google
 hosts:
-- cert_expires: Nov 12 23:59:59 2026 GMT
+- cert_expires: Mar 24 23:59:59 2027 GMT
   host: www.purplebricks.co.uk
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov 15 23:59:59 2026 GMT
+- cert_expires: Mar 27 23:59:59 2027 GMT
   host: api.purplebricks.co.uk
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -381,7 +410,7 @@ slug: purplebricks-domain-security
 source_filename: purplebricks-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.purplebricks.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 12 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.purplebricks.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 15 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: purplebricks.co.uk\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.purplebricks.co.uk\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 24 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.purplebricks.co.uk\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 27 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: purplebricks.co.uk\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - facebook\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/purplebricks/security/purplebricks-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -273,36 +273,24 @@ api_specs:
   slug: red-hat-3scale-accounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-3scale/openapi/red-hat-3scale-accounts-api-openapi.yml
-- filename: red-hat-3scale-applications-api-openapi.yml
-  format: yaml
-  label: Red Hat 3scale Applications API
-  slug: red-hat-3scale-applications-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-3scale/openapi/red-hat-3scale-applications-api-openapi.yml
 - filename: red-hat-3scale-invoices-api-openapi.yml
   format: yaml
   label: Red Hat 3scale Invoices API
   slug: red-hat-3scale-invoices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-3scale/openapi/red-hat-3scale-invoices-api-openapi.yml
+- filename: red-hat-3scale-applications-api-openapi.yml
+  format: yaml
+  label: Red Hat 3scale Applications API
+  slug: red-hat-3scale-applications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/red-hat-3scale/openapi/red-hat-3scale-applications-api-openapi.yml
 - filename: red-hat-3scale-services-api-openapi.yml
   format: yaml
   label: Red Hat 3scale Services API
   slug: red-hat-3scale-services-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/red-hat-3scale/openapi/red-hat-3scale-services-api-openapi.yml
-- filename: red-hat-3scale-authorization-api-openapi.yml
-  format: yaml
-  label: Red Hat 3scale Authorization API
-  slug: red-hat-3scale-authorization-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-3scale/openapi/red-hat-3scale-authorization-api-openapi.yml
-- filename: red-hat-3scale-reporting-api-openapi.yml
-  format: yaml
-  label: Red Hat 3scale Reporting API
-  slug: red-hat-3scale-reporting-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/red-hat-3scale/openapi/red-hat-3scale-reporting-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

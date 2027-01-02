@@ -96,43 +96,220 @@ api_specs:
   slug: stackexchange-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-users-api-openapi.yml
+- filename: stackexchange-answers-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Answers - Main API
+  slug: stackexchange-answers-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-answers-main-api-openapi.yml
+- filename: stackexchange-answers-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Answers - Teams API
+  slug: stackexchange-answers-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-answers-teams-api-openapi.yml
+- filename: stackexchange-articles-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Articles - Main API
+  slug: stackexchange-articles-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-articles-main-api-openapi.yml
+- filename: stackexchange-articles-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Articles - Teams API
+  slug: stackexchange-articles-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-articles-teams-api-openapi.yml
+- filename: stackexchange-collections-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Collections - Main API
+  slug: stackexchange-collections-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-collections-main-api-openapi.yml
+- filename: stackexchange-collections-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Collections - Teams API
+  slug: stackexchange-collections-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-collections-teams-api-openapi.yml
+- filename: stackexchange-comments-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Comments - Main API
+  slug: stackexchange-comments-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-comments-main-api-openapi.yml
+- filename: stackexchange-comments-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Comments - Teams API
+  slug: stackexchange-comments-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-comments-teams-api-openapi.yml
+- filename: stackexchange-communities-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Communities - Main API
+  slug: stackexchange-communities-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-communities-main-api-openapi.yml
+- filename: stackexchange-images-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Images - Main API
+  slug: stackexchange-images-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-images-main-api-openapi.yml
+- filename: stackexchange-images-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Images - Teams API
+  slug: stackexchange-images-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-images-teams-api-openapi.yml
+- filename: stackexchange-questions-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Questions - Main API
+  slug: stackexchange-questions-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-questions-main-api-openapi.yml
+- filename: stackexchange-questions-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Questions - Teams API
+  slug: stackexchange-questions-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-questions-teams-api-openapi.yml
+- filename: stackexchange-search-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Search - Main API
+  slug: stackexchange-search-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-search-main-api-openapi.yml
+- filename: stackexchange-search-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Search - Teams API
+  slug: stackexchange-search-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-search-teams-api-openapi.yml
+- filename: stackexchange-stacky-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Stacky - Main API
+  slug: stackexchange-stacky-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-stacky-main-api-openapi.yml
+- filename: stackexchange-tags-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Tags - Main API
+  slug: stackexchange-tags-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-tags-main-api-openapi.yml
+- filename: stackexchange-tags-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Tags - Teams API
+  slug: stackexchange-tags-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-tags-teams-api-openapi.yml
+- filename: stackexchange-usergroups-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange UserGroups - Main API
+  slug: stackexchange-usergroups-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-usergroups-main-api-openapi.yml
+- filename: stackexchange-usergroups-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange UserGroups - Teams API
+  slug: stackexchange-usergroups-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-usergroups-teams-api-openapi.yml
+- filename: stackexchange-users-main-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Users - Main API
+  slug: stackexchange-users-main-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-users-main-api-openapi.yml
+- filename: stackexchange-users-teams-api-openapi.yml
+  format: yaml
+  label: Stack Exchange Users - Teams API
+  slug: stackexchange-users-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/stackexchange/openapi/stackexchange-users-teams-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
-  - 0 issue "sectigo.com"
+- bimi: false
+  caa:
   - 0 issue "ssl.com"
   - 0 issuewild "comodoca.com"
   - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
+  - 0 issuewild "sectigo.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: stackexchange.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: stackoverflowteams.help
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Sep 16 06:02:09 2026 GMT
+- cert_expires: Mar 12 05:49:35 2027 GMT
   host: stackexchange.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep  4 22:33:35 2026 GMT
-  host: api.stackexchange.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep  3 19:16:28 2026 GMT
+- cert_expires: Feb 28 00:38:50 2027 GMT
   host: stackoverflowteams.help
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Mar  1 02:51:27 2027 GMT
+  host: api.stackexchange.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -147,8 +324,8 @@ slug: stackexchange-domain-security
 source_filename: stackexchange-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: stackexchange.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 06:02:09 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.stackexchange.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  4 22:33:35 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: stackoverflowteams.help\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  3 19:16:28 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: stackexchange.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: stackoverflowteams.help\n  dnssec: false\n  caa: []\n  spf: true\n\
-  \  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: stackexchange.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 05:49:35 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: stackoverflowteams.help\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 00:38:50 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.stackexchange.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 02:51:27 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: stackexchange.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue\
+  \ \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"sectigo.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: stackoverflowteams.help\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/stackexchange/security/stackexchange-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

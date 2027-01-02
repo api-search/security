@@ -1,26 +1,53 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: iexcloud.io
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
-- caa: []
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: iexapis.com
-  spf: false
+  mta_sts: false
+  mx: 0
+  null_mx: false
+  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct 16 03:27:23 2026 GMT
+- host: iexcloud.io
+  https: false
+  https_record:
+    present: false
+- cert_expires: Feb 11 13:31:58 2027 GMT
   host: www.iexcloud.io
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- host: iexcloud.io
-  https: false
 - host: cloud.iexapis.com
   https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -34,7 +61,7 @@ slug: iex-cloud-domain-security
 source_filename: iex-cloud-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nnotes: >-\n  IEX Cloud sunset 2024-08-31. The iexcloud.io domain has lapsed out of IEX\n  Group's control - www.iexcloud.io now serves a Namecheap domain-parking lander,\n  so its TLS certificate and DNS posture below describe the parking service, not\n  IEX Group. cloud.iexapis.com (former API host) no longer answers HTTPS.\nhosts:\n- host: www.iexcloud.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 16 03:27:23 2026 GMT\n  hsts: false\n- host: iexcloud.io\n  https: false\n- host: cloud.iexapis.com\n  https: false\ndomains:\n- domain: iexcloud.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n- domain: iexapis.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: iexcloud.io\n  https_record:\n    present: false\n  https: false\n- host: www.iexcloud.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 13:31:58 2027 GMT\n  hsts: false\n- host: cloud.iexapis.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: iexcloud.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: iexapis.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/iex-cloud/security/iex-cloud-domain-security.yml
 summary_line: TLSv1.3
 tags:

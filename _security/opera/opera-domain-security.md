@@ -44,34 +44,56 @@ api_specs:
   url: https://artifacts.apis.io/opera/openapi/opera-file-management-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 iodef "mailto:hostmaster@opera.com"
-  - 0 issue "globalsign.com"
-  - 0 issue "digicert.com"
-  - 0 issue "trust-provider.com"
+- bimi: false
+  caa:
   - 0 issue "sectigo.com"
+  - 0 issue "digicert.com"
+  - 0 issue "globalsign.com"
+  - 0 issue "trust-provider.com"
+  - 0 iodef "mailto:hostmaster@opera.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: opera.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - adobe
+  - apple
+  - facebook
+  - google
+  - openai
 hosts:
 - cert_expires: Feb  6 23:59:59 2027 GMT
   host: opera.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Jan  6 23:59:59 2027 GMT
   host: doc.adx.opera.com
   hsts: false
   https: true
-  tls_version: TLSv1.2
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 - cert_expires: Jan  6 23:59:59 2027 GMT
-  host: ofa.adx.opera.com
+  host: ofp.adx.opera.com
   hsts: true
   hsts_max_age: 31536000
   https: true
-  tls_version: TLSv1.2
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -85,7 +107,8 @@ slug: opera-domain-security
 source_filename: opera-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: opera.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 23:59:59 2027 GMT\n  hsts: null\n- host: doc.adx.opera.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan  6 23:59:59 2027 GMT\n  hsts: false\n- host: ofa.adx.opera.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: opera.com\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:hostmaster@opera.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"trust-provider.com\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: opera.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 23:59:59 2027 GMT\n  hsts: null\n- host: doc.adx.opera.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  6 23:59:59 2027 GMT\n  hsts: false\n- host: ofp.adx.opera.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: opera.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"trust-provider.com\"\n  - 0 iodef \"mailto:hostmaster@opera.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - apple\n  - facebook\n  - google\n  - openai\n  mx: 5\n  null_mx:\
+  \ false\n  mta_sts: false\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/opera/security/opera-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

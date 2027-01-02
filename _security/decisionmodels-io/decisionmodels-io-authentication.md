@@ -152,5 +152,5 @@ tags:
 - Decision Models
 - Machine Learning
 - Ticket Routing
-- EU Hosted
+- EU-hosted
 ---

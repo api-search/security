@@ -1,39 +1,59 @@
 ---
 description: ''
 domains:
-- caa: null
-  dmarc: null
-  dmarc_policy: null
-  dnssec: null
-  domain: btisystems.com
-  resolves: false
-  spf: null
+- bimi: true
+  caa:
+  - 128 issue "digicert.com"
+  - 128 issue "letsencrypt.org"
+  - 128 issue "sectigo.com"
+  - 128 issue "amazon.com"
+  - 128 issue "ZScaler.com"
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: juniper.net
+  mta_sts: false
+  mx: 6
+  null_mx: false
+  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - miro
 hosts:
-- dns_a_records: []
-  host: btisystems.com
+- cert_expires: Apr 25 23:59:59 2027 GMT
+  host: www.juniper.net
   hsts: null
-  http_status: null
-  https: false
-  resolves: false
-  role: historical-corporate-domain
-  tls_version: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: BTI Systems (Juniper) Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for BTI Systems (Juniper), probed live across 1 host(s) and 1 registrable domain(s). Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+overview: 'Domain security posture for BTI Systems (Juniper), probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: BTI Systems (Juniper)
 provider_slug: bti-systems-juniper
 slug: bti-systems-juniper-domain-security
 source_filename: bti-systems-juniper-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: dig + HTTPS probe, 2026-07-20\nnote: BTI Systems has no independent operating domain following the 2016 Juniper Networks\n  acquisition. The historical corporate domain btisystems.com no longer resolves. The similarly\n  named bti-systems.com and bti.net are unrelated third-party businesses and are deliberately\n  NOT attributed to this company. Corporate domain security for the acquiring entity is probed\n  in the juniper-networks profile, not here.\nhosts:\n- host: btisystems.com\n  role: historical-corporate-domain\n  dns_a_records: []\n  resolves: false\n  https: false\n  http_status: null\n  tls_version: null\n  hsts: null\ndomains:\n- domain: btisystems.com\n  resolves: false\n  dnssec: null\n  caa: null\n  spf: null\n  dmarc: null\n  dmarc_policy: null\nexcluded_hosts:\n- host: bti-systems.com\n  reason: unrelated IT services company, name collision only\n- host: bti.net\n  reason: unrelated third-party domain, name collision\
-  \ only\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.juniper.net\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 25 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: juniper.net\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 128 issue \"digicert.com\"\n  - 128 issue \"letsencrypt.org\"\n  - 128 issue \"sectigo.com\"\n  - 128 issue \"amazon.com\"\n  - 128 issue \"ZScaler.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - miro\n  mx: 6\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bti-systems-juniper/security/bti-systems-juniper-domain-security.yml
-summary_line: no transport/DNS hardening detected
+summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Networking

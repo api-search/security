@@ -32,27 +32,63 @@ api_specs:
   url: https://artifacts.apis.io/smarthealthit/openapi/smarthealthit-smart-app-launch-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: smarthealthit.org
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa:
+  - 0 issue "letsencrypt.org"
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: smarthealth.cards
+  mta_sts: false
+  mx: 3
+  null_mx: false
+  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Aug 18 08:44:01 2026 GMT
+- cert_expires: Feb 11 15:32:51 2027 GMT
   host: smarthealthit.org
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 29 16:23:57 2026 GMT
-  host: r4.smarthealthit.org
-  hsts: null
+- cert_expires: Jan 27 11:01:51 2027 GMT
+  host: smarthealth.cards
+  hsts: true
+  hsts_max_age: 31556952
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Aug 17 23:24:48 2026 GMT
-  host: launch.smarthealthit.org
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Jan 28 05:49:19 2027 GMT
+  host: spec.smarthealth.cards
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -60,16 +96,17 @@ layout: security
 method: probed
 name: SMART Health IT Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for SMART Health IT, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for SMART Health IT, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: SMART Health IT
 provider_slug: smarthealthit
 slug: smarthealthit-domain-security
 source_filename: smarthealthit-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: smarthealthit.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 18 08:44:01 2026 GMT\n  hsts: false\n- host: r4.smarthealthit.org\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 29 16:23:57 2026 GMT\n  hsts: null\n- host: launch.smarthealthit.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 17 23:24:48 2026 GMT\n  hsts: false\ndomains:\n- domain: smarthealthit.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: smarthealthit.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 15:32:51 2027 GMT\n  hsts: false\n- host: smarthealth.cards\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 11:01:51 2027 GMT\n  hsts: true\n  hsts_max_age: 31556952\n- host: spec.smarthealth.cards\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 05:49:19 2027 GMT\n  hsts: false\ndomains:\n- domain: smarthealthit.org\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: smarthealth.cards\n  dnssec: false\n\
+  \  dnssec_validated: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/smarthealthit/security/smarthealthit-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - SMART on FHIR
 - FHIR

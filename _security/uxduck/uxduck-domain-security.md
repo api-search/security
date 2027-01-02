@@ -156,7 +156,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Drones
-- ArduPilot
+- Ardu Pilot
 - Ground Control Station
 - Robotics
 - Flight Testing

@@ -450,6 +450,78 @@ api_specs:
   slug: ringcentral-webinars-and-sessions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-webinars-and-sessions-api-openapi.yml
+- filename: ringcentral-ai-conversation-expert-api-openapi.yml
+  format: yaml
+  label: RingCentral AI Conversation Expert API
+  slug: ringcentral-ai-conversation-expert-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-ai-conversation-expert-api-openapi.yml
+- filename: ringcentral-call-flip-api-openapi.yml
+  format: yaml
+  label: RingCentral Call Flip API
+  slug: ringcentral-call-flip-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-call-flip-api-openapi.yml
+- filename: ringcentral-cost-centers-api-openapi.yml
+  format: yaml
+  label: RingCentral Cost Centers API
+  slug: ringcentral-cost-centers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-cost-centers-api-openapi.yml
+- filename: ringcentral-forwarding-targets-api-openapi.yml
+  format: yaml
+  label: RingCentral Forwarding Targets API
+  slug: ringcentral-forwarding-targets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-forwarding-targets-api-openapi.yml
+- filename: ringcentral-interaction-rules-api-openapi.yml
+  format: yaml
+  label: RingCentral Interaction Rules API
+  slug: ringcentral-interaction-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-interaction-rules-api-openapi.yml
+- filename: ringcentral-message-threads-api-openapi.yml
+  format: yaml
+  label: RingCentral Message Threads API
+  slug: ringcentral-message-threads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-message-threads-api-openapi.yml
+- filename: ringcentral-ms-teams-direct-routing-api-openapi.yml
+  format: yaml
+  label: RingCentral MS Teams Direct Routing API
+  slug: ringcentral-ms-teams-direct-routing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-ms-teams-direct-routing-api-openapi.yml
+- filename: ringcentral-oauth-and-oidc-api-openapi.yml
+  format: yaml
+  label: RingCentral OAuth and OIDC API
+  slug: ringcentral-oauth-and-oidc-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-oauth-and-oidc-api-openapi.yml
+- filename: ringcentral-sms-brands-campaigns-api-openapi.yml
+  format: yaml
+  label: RingCentral SMS Brands/Campaigns API
+  slug: ringcentral-sms-brands-campaigns-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-sms-brands-campaigns-api-openapi.yml
+- filename: ringcentral-sms-consents-api-openapi.yml
+  format: yaml
+  label: RingCentral SMS Consents API
+  slug: ringcentral-sms-consents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-sms-consents-api-openapi.yml
+- filename: ringcentral-state-based-rules-api-openapi.yml
+  format: yaml
+  label: RingCentral State-based Rules API
+  slug: ringcentral-state-based-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-state-based-rules-api-openapi.yml
+- filename: ringcentral-states-api-openapi.yml
+  format: yaml
+  label: RingCentral States API
+  slug: ringcentral-states-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-states-api-openapi.yml
 certification_count: 6
 certifications:
 - SOC 2

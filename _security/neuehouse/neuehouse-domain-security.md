@@ -1,42 +1,53 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: neuehouse.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - google
 hosts:
-- cert_expires: Nov 14 20:42:50 2026 GMT
+- cert_expires: Mar 13 07:52:51 2027 GMT
   host: www.neuehouse.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_cn: '*.netlify.app'
-  cert_issuer_org: Netlify, Inc
-  cert_valid_for_host: false
-  finding: 'DEFECT — TLS name mismatch. This host serves a real NeueHouse site (HTML title "NeueHouse: Bradbury", 28KB, HTTP 200 when verification is disabled) from Netlify, but presents a *.netlify.app certificate. subjectAltName does not match bradbury.neuehouse.com, so every standards-compliant client fails the handshake: curl returns exit 60 and browsers show a full-page interstitial. The host is reachable ONLY by disabling certificate verification. NeueHouse links to it from its own live content API (location record id 6421), so the broken link is self-referential. Fix is a custom-domain certificate on the Netlify site.'
-  host: bradbury.neuehouse.com
-  hsts: null
-  https: true
-  probed: '2026-08-26'
-  tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: NeueHouse Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for NeueHouse, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for NeueHouse, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: NeueHouse
 provider_slug: neuehouse
 slug: neuehouse-domain-security
 source_filename: neuehouse-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.neuehouse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 14 20:42:50 2026 GMT\n  hsts: false\n- host: bradbury.neuehouse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_valid_for_host: false\n  cert_cn: '*.netlify.app'\n  cert_issuer_org: Netlify, Inc\n  hsts: null\n  finding: 'DEFECT — TLS name mismatch. This host serves a real NeueHouse site (HTML title \"NeueHouse:\n    Bradbury\", 28KB, HTTP 200 when verification is disabled) from Netlify, but presents a *.netlify.app\n    certificate. subjectAltName does not match bradbury.neuehouse.com, so every standards-compliant client\n    fails the handshake: curl returns exit 60 and browsers show a full-page interstitial. The host is\n    reachable ONLY by disabling certificate verification. NeueHouse links to it from its own live content\n    API (location record id 6421), so the broken\
-  \ link is self-referential. Fix is a custom-domain certificate\n    on the Netlify site.'\n  probed: '2026-08-26'\ndomains:\n- domain: neuehouse.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\nnote: 'forgeglobal.com was removed from this probe set: it is a secondary-market share-listing page that\n  seeded this repo, not a host NeueHouse operates. Hosts probed are the ones NeueHouse actually serves.'\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.neuehouse.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 07:52:51 2027 GMT\n  hsts: false\ndomains:\n- domain: neuehouse.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/neuehouse/security/neuehouse-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

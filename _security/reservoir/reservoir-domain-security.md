@@ -116,36 +116,69 @@ api_specs:
   url: https://artifacts.apis.io/reservoir/openapi/reservoir-x-deprecated-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: reservoir.dev
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: reservoir.tools
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - stripe
 hosts:
 - host: reservoir.dev
   https: false
+  https_record:
+    present: false
 - host: api.reservoir.tools
   https: false
-hosts_probed: 2
+  https_record:
+    present: false
+- host: api-polygon.reservoir.tools
+  https: false
+  https_record:
+    present: false
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Reservoir Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Reservoir, probed live across 2 host(s) and 2 registrable domain(s). Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Reservoir, probed live across 3 host(s) and 2 registrable domain(s). Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: Reservoir
 provider_slug: reservoir
 slug: reservoir-domain-security
 source_filename: reservoir-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: reservoir.dev\n  https: false\n- host: api.reservoir.tools\n  https: false\ndomains:\n- domain: reservoir.dev\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: reservoir.tools\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: reservoir.dev\n  https_record:\n    present: false\n  https: false\n- host: api.reservoir.tools\n  https_record:\n    present: false\n  https: false\n- host: api-polygon.reservoir.tools\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: reservoir.dev\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: reservoir.tools\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - stripe\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published:\
+  \ false\n"
 source_yaml_url: https://artifacts.apis.io/reservoir/security/reservoir-domain-security.yml
 summary_line: DMARC
 tags:

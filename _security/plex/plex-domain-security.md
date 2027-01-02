@@ -176,59 +176,72 @@ api_specs:
   url: https://artifacts.apis.io/plex/openapi/plex-updater-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: true
+  caa:
+  - 0 iodef "mailto:misissue@plex.tv"
   - 0 issue "amazon.com"
   - 0 issue "digicert.com"
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog; cansignhttpexchanges=yes"
   - 0 issuewild "digicert.com"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: plex.tv
+  mta_sts: true
+  mx: 5
+  null_mx: false
   spf: true
-- caa:
-  - 0 issuewild "digicert.com"
-  - 0 issue ";"
-  - 0 iodef "mailto:misissue@plex.tv"
-  - 0 issuewild "letsencrypt.org"
-  dmarc: false
-  dnssec: false
-  domain: plex.direct
-  spf: false
+  spf_all: -all
+  tls_rpt: true
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Oct  5 23:16:59 2026 GMT
+- cert_expires: Feb  1 01:12:12 2027 GMT
   host: www.plex.tv
   hsts: true
   hsts_max_age: 31536000
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Oct  5 23:16:59 2026 GMT
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Feb  1 01:12:12 2027 GMT
   host: developer.plex.tv
   hsts: true
   hsts_max_age: 31536000
   https: true
-  tls_version: TLSv1.2
-- host: 1-2-3-4.0123456789abcdef0123456789abcdef.plex.direct
-  https: false
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Feb  1 01:12:12 2027 GMT
+  host: clients.plex.tv
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Plex Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Plex, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.2); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Plex, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Plex
 provider_slug: plex
 slug: plex-domain-security
 source_filename: plex-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-05'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.plex.tv\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct  5 23:16:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.plex.tv\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct  5 23:16:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: 1-2-3-4.0123456789abcdef0123456789abcdef.plex.direct\n  https: false\ndomains:\n- domain: plex.tv\n  dnssec: true\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: plex.direct\n  dnssec: false\n  caa:\n  - 0 issuewild \"digicert.com\"\n  - 0 issue \";\"\n  - 0 iodef \"mailto:misissue@plex.tv\"\n  - 0 issuewild \"letsencrypt.org\"\
-  \n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.plex.tv\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 01:12:12 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.plex.tv\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 01:12:12 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: clients.plex.tv\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 01:12:12 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: plex.tv\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 iodef \"mailto:misissue@plex.tv\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"digicert.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n\
+  \  - google\n  mx: 5\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/plex/security/plex-domain-security.yml
-summary_line: TLSv1.2 · HSTS · DNSSEC · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
 - Media

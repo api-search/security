@@ -104,6 +104,18 @@ api_specs:
   slug: citeladder-com-visibility-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/citeladder-com/openapi/citeladder-com-visibility-api-openapi.yml
+- filename: citeladder-com-rank-tracking-api-openapi.yml
+  format: yaml
+  label: CiteLadder Rank Tracking API
+  slug: citeladder-com-rank-tracking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citeladder-com/openapi/citeladder-com-rank-tracking-api-openapi.yml
+- filename: citeladder-com-urls-api-openapi.yml
+  format: yaml
+  label: CiteLadder URLs API
+  slug: citeladder-com-urls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/citeladder-com/openapi/citeladder-com-urls-api-openapi.yml
 auth_types: []
 description: CiteLadder authentication uses browser sign‑in (OAuth) with the read scope citeladder:read, plus citeladder:write when allowed.
 kind: authentication

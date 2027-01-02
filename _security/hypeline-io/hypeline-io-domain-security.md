@@ -49,6 +49,6 @@ tags:
 - AI Agents
 - Web Monitoring
 - Change Detection
-- Feeds
-- Events
+- Feed
+- Event
 ---

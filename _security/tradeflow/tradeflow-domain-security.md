@@ -52,5 +52,5 @@ tags:
 - Reconciliation
 - Artificial Intelligence
 - AI Agents
-- FinTech
+- Fintech
 ---

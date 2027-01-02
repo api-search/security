@@ -43,7 +43,7 @@ source_yaml_url: https://artifacts.apis.io/tastien/security/tastien-domain-secur
 summary_line: TLSv1.3
 tags:
 - Company
-- Restaurants
+- Restaurant
 - Fast Food
 - Food Service
 - Franchising

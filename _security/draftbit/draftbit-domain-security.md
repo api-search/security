@@ -36,9 +36,9 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
 - AI App Builder
-- Low Code
-- Mobile Apps
-- Web Apps
+- Low-Code
+- Mobile App
+- Web App
 - Visual Development
 - MCP
 - Developer Tools

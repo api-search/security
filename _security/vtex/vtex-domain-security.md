@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: vtex-account-api-openapi.yml
-  format: yaml
-  label: VTEX Account API
-  slug: vtex-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-account-api-openapi.yml
 - filename: vtex-addresses-api-openapi.yml
   format: yaml
   label: VTEX Addresses API
@@ -30,24 +24,6 @@ api_specs:
   slug: vtex-attachment-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vtex/openapi/vtex-attachment-api-openapi.yml
-- filename: vtex-authentication-api-openapi.yml
-  format: yaml
-  label: VTEX Authentication API
-  slug: vtex-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-authentication-api-openapi.yml
-- filename: vtex-autocomplete-api-openapi.yml
-  format: yaml
-  label: VTEX Autocomplete API
-  slug: vtex-autocomplete-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-autocomplete-api-openapi.yml
-- filename: vtex-brand-api-openapi.yml
-  format: yaml
-  label: VTEX Brand API
-  slug: vtex-brand-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-brand-api-openapi.yml
 - filename: vtex-bulk-import-api-openapi.yml
   format: yaml
   label: VTEX Bulk Import API
@@ -66,12 +42,6 @@ api_specs:
   slug: vtex-cart-attachments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vtex/openapi/vtex-cart-attachments-api-openapi.yml
-- filename: vtex-category-api-openapi.yml
-  format: yaml
-  label: VTEX Category API
-  slug: vtex-category-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-category-api-openapi.yml
 - filename: vtex-category-specification-api-openapi.yml
   format: yaml
   label: VTEX Category Specification API
@@ -114,12 +84,6 @@ api_specs:
   slug: vtex-commercial-conditions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vtex/openapi/vtex-commercial-conditions-api-openapi.yml
-- filename: vtex-configuration-api-openapi.yml
-  format: yaml
-  label: VTEX Configuration API
-  slug: vtex-configuration-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-configuration-api-openapi.yml
 - filename: vtex-configuration-flow-api-openapi.yml
   format: yaml
   label: VTEX Configuration Flow API
@@ -288,12 +252,6 @@ api_specs:
   slug: vtex-inventory-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vtex/openapi/vtex-inventory-api-openapi.yml
-- filename: vtex-invoice-api-openapi.yml
-  format: yaml
-  label: VTEX Invoice API
-  slug: vtex-invoice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-invoice-api-openapi.yml
 - filename: vtex-invoices-api-openapi.yml
   format: yaml
   label: VTEX Invoices API
@@ -342,12 +300,6 @@ api_specs:
   slug: vtex-note-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vtex/openapi/vtex-note-api-openapi.yml
-- filename: vtex-notification-api-openapi.yml
-  format: yaml
-  label: VTEX Notification API
-  slug: vtex-notification-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-notification-api-openapi.yml
 - filename: vtex-oauth-flow-api-openapi.yml
   format: yaml
   label: VTEX OAuth Flow API
@@ -390,12 +342,6 @@ api_specs:
   slug: vtex-pages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vtex/openapi/vtex-pages-api-openapi.yml
-- filename: vtex-payment-api-openapi.yml
-  format: yaml
-  label: VTEX Payment API
-  slug: vtex-payment-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-payment-api-openapi.yml
 - filename: vtex-payment-flow-api-openapi.yml
   format: yaml
   label: VTEX Payment Flow API
@@ -450,12 +396,6 @@ api_specs:
   slug: vtex-pricing-hub-prices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vtex/openapi/vtex-pricing-hub-prices-api-openapi.yml
-- filename: vtex-product-api-openapi.yml
-  format: yaml
-  label: VTEX Product API
-  slug: vtex-product-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-product-api-openapi.yml
 - filename: vtex-product-indexing-api-openapi.yml
   format: yaml
   label: VTEX Product Indexing API
@@ -552,24 +492,12 @@ api_specs:
   slug: vtex-scheduled-delivery-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vtex/openapi/vtex-scheduled-delivery-api-openapi.yml
-- filename: vtex-schemas-api-openapi.yml
-  format: yaml
-  label: VTEX Schemas API
-  slug: vtex-schemas-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-schemas-api-openapi.yml
 - filename: vtex-scroll-api-openapi.yml
   format: yaml
   label: VTEX Scroll API
   slug: vtex-scroll-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vtex/openapi/vtex-scroll-api-openapi.yml
-- filename: vtex-search-api-openapi.yml
-  format: yaml
-  label: VTEX Search API
-  slug: vtex-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-search-api-openapi.yml
 - filename: vtex-segment-api-openapi.yml
   format: yaml
   label: VTEX Segment API
@@ -642,12 +570,6 @@ api_specs:
   slug: vtex-similar-category-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vtex/openapi/vtex-similar-category-api-openapi.yml
-- filename: vtex-sku-api-openapi.yml
-  format: yaml
-  label: VTEX SKU API
-  slug: vtex-sku-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-sku-api-openapi.yml
 - filename: vtex-sku-approval-settings-api-openapi.yml
   format: yaml
   label: VTEX SKU Approval Settings API
@@ -792,24 +714,12 @@ api_specs:
   slug: vtex-task-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vtex/openapi/vtex-task-api-openapi.yml
-- filename: vtex-tracking-api-openapi.yml
-  format: yaml
-  label: VTEX Tracking API
-  slug: vtex-tracking-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-tracking-api-openapi.yml
 - filename: vtex-trade-policy-api-openapi.yml
   format: yaml
   label: VTEX Trade Policy API
   slug: vtex-trade-policy-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vtex/openapi/vtex-trade-policy-api-openapi.yml
-- filename: vtex-transaction-api-openapi.yml
-  format: yaml
-  label: VTEX Transaction API
-  slug: vtex-transaction-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vtex/openapi/vtex-transaction-api-openapi.yml
 - filename: vtex-transaction-flow-api-openapi.yml
   format: yaml
   label: VTEX Transaction Flow API
@@ -852,31 +762,157 @@ api_specs:
   slug: vtex-warehouses-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vtex/openapi/vtex-warehouses-api-openapi.yml
+- filename: vtex-account-api-openapi.yml
+  format: yaml
+  label: VTEX Account API
+  slug: vtex-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-account-api-openapi.yml
+- filename: vtex-authentication-api-openapi.yml
+  format: yaml
+  label: VTEX Authentication API
+  slug: vtex-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-authentication-api-openapi.yml
+- filename: vtex-autocomplete-api-openapi.yml
+  format: yaml
+  label: VTEX Autocomplete API
+  slug: vtex-autocomplete-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-autocomplete-api-openapi.yml
+- filename: vtex-brand-api-openapi.yml
+  format: yaml
+  label: VTEX Brand API
+  slug: vtex-brand-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-brand-api-openapi.yml
+- filename: vtex-category-api-openapi.yml
+  format: yaml
+  label: VTEX Category API
+  slug: vtex-category-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-category-api-openapi.yml
+- filename: vtex-configuration-api-openapi.yml
+  format: yaml
+  label: VTEX Configuration API
+  slug: vtex-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-configuration-api-openapi.yml
+- filename: vtex-invoice-api-openapi.yml
+  format: yaml
+  label: VTEX Invoice API
+  slug: vtex-invoice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-invoice-api-openapi.yml
+- filename: vtex-notification-api-openapi.yml
+  format: yaml
+  label: VTEX Notification API
+  slug: vtex-notification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-notification-api-openapi.yml
+- filename: vtex-payment-api-openapi.yml
+  format: yaml
+  label: VTEX Payment API
+  slug: vtex-payment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-payment-api-openapi.yml
+- filename: vtex-product-api-openapi.yml
+  format: yaml
+  label: VTEX Product API
+  slug: vtex-product-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-product-api-openapi.yml
+- filename: vtex-schemas-api-openapi.yml
+  format: yaml
+  label: VTEX Schemas API
+  slug: vtex-schemas-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-schemas-api-openapi.yml
+- filename: vtex-search-api-openapi.yml
+  format: yaml
+  label: VTEX Search API
+  slug: vtex-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-search-api-openapi.yml
+- filename: vtex-sku-api-openapi.yml
+  format: yaml
+  label: VTEX Sku API
+  slug: vtex-sku-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-sku-api-openapi.yml
+- filename: vtex-tracking-api-openapi.yml
+  format: yaml
+  label: VTEX Tracking API
+  slug: vtex-tracking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-tracking-api-openapi.yml
+- filename: vtex-transaction-api-openapi.yml
+  format: yaml
+  label: VTEX Transaction API
+  slug: vtex-transaction-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vtex/openapi/vtex-transaction-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: vtex.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - amazon-ses
+  - anthropic
+  - apple
+  - docusign
+  - google
+  - microsoft
+  - miro
+  - notion
+  - slack
 hosts:
-- cert_expires: Sep 24 17:23:43 2026 GMT
+- cert_expires: Jan 20 14:34:20 2027 GMT
+  host: www.vtex.com
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Jan 22 15:43:42 2027 GMT
   host: developers.vtex.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct  2 16:33:48 2026 GMT
-  host: help.vtex.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 18 23:59:59 2026 GMT
+- cert_expires: Apr  2 23:59:59 2027 GMT
   host: api.vtex.com
   hsts: null
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -891,7 +927,8 @@ slug: vtex-domain-security
 source_filename: vtex-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developers.vtex.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 24 17:23:43 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: help.vtex.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 16:33:48 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.vtex.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 18 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: vtex.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.vtex.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 14:34:20 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.vtex.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 15:43:42 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.vtex.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  2 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: vtex.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - amazon-ses\n  - anthropic\n  - apple\n  - docusign\n  - google\n  - microsoft\n\
+  \  - miro\n  - notion\n  - slack\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/vtex/security/vtex-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

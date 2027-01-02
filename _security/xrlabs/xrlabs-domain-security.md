@@ -59,6 +59,6 @@ tags:
 - Healthcare
 - Extended Reality
 - Computer Vision
-- Digital Twins
+- Digital Twin
 - Neurosurgery
 ---

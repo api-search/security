@@ -39,11 +39,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Goethena Authentication
+name: Ethena Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Goethena secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: Goethena
+overview: Ethena secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Ethena
 provider_slug: goethena
 scheme_count: 1
 schemes:

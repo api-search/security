@@ -44,7 +44,7 @@ slug: knackjay-trust-center
 source_filename: knackjay-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-18'\nmethod: searched\nprobe: true\nsource: https://knackjay.com/trust\nurl: https://knackjay.com/trust\ncertifications_not_held:\n- SOC 2\n- ISO 27001\ncertification_quotes:\n  SOC 2: badges. | No third-party audit or certification (SOC 2, ISO 27001) yet. Nothing on\n    this page has been independently verified. It is our\n  ISO 27001: badges. | No third-party audit or certification (SOC 2, ISO 27001) yet. Nothing\n    on this page has been independently verified. It is our\nevidence:\n- source: https://knackjay.com/trust\n  keywords:\n  - soc 2\n  - iso 27001\n"
+source_yaml: "generated: '2026-11-28'\nmethod: searched\nprobe: true\nsource: https://knackjay.com/trust\nurl: https://knackjay.com/trust\ncertifications_not_held:\n- SOC 2\n- ISO 27001\ncertification_quotes:\n  SOC 2: badges. | No third-party audit or certification (SOC 2, ISO 27001) yet. Nothing on\n    this page has been independently verified. It is our\n  ISO 27001: badges. | No third-party audit or certification (SOC 2, ISO 27001) yet. Nothing\n    on this page has been independently verified. It is our\nevidence:\n- source: https://knackjay.com/trust\n  keywords:\n  - soc 2\n  - iso 27001\n"
 source_yaml_url: https://artifacts.apis.io/knackjay/security/knackjay-trust-center.yml
 summary_line: trust center published
 tags:
@@ -55,6 +55,6 @@ tags:
 - Platform
 - AI Agents
 - Agent Skills
-- Model Context Protocol
+- MCP
 trust_url: https://knackjay.com/trust
 ---

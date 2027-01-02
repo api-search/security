@@ -37,9 +37,9 @@ summary_line: 0 schemes
 tags:
 - Company
 - AI Agents
-- Model Context Protocol
+- MCP
 - Developer Tools
 - Open Source
 - Agent Memory
-- Local First
+- Local-First
 ---

@@ -92,34 +92,50 @@ api_specs:
   url: https://artifacts.apis.io/loyverse/openapi/loyverse-taxes-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
+  - 0 issue "amazon.com"
   - 0 issue "globalsign.com"
   - 0 iodef "mailto:dmarc_rua@loyverse.com"
-  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: loyverse.com
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - stripe
 hosts:
-- cert_expires: Jan 30 23:59:59 2027 GMT
+- cert_expires: Jul  3 13:30:07 2027 GMT
   host: loyverse.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb 27 23:59:59 2027 GMT
   host: developer.loyverse.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 - cert_expires: Feb 27 23:59:59 2027 GMT
   host: api.loyverse.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
@@ -134,7 +150,8 @@ slug: loyverse-domain-security
 source_filename: loyverse-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: loyverse.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 23:59:59 2027 GMT\n  hsts: false\n- host: developer.loyverse.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.loyverse.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: loyverse.com\n  dnssec: false\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 iodef \"mailto:dmarc_rua@loyverse.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: loyverse.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jul  3 13:30:07 2027 GMT\n  hsts: false\n- host: developer.loyverse.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.loyverse.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: loyverse.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 iodef \"mailto:dmarc_rua@loyverse.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - stripe\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy:\
+  \ reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/loyverse/security/loyverse-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

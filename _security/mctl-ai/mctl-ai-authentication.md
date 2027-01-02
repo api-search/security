@@ -249,10 +249,10 @@ summary_line: http/oauth2 · 4 schemes
 tags:
 - Company
 - MCP
-- AI Assistants
+- AI Assistant
 - AI Agents
 - Telegram
 - Smart Home
 - Education
-- Jobs
+- Job
 ---

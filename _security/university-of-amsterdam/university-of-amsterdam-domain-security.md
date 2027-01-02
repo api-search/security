@@ -686,48 +686,91 @@ api_specs:
   url: https://artifacts.apis.io/university-of-amsterdam/openapi/university-of-amsterdam-passthrough-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issuewild ";"
+- bimi: false
+  caa:
   - 0 iodef "mailto:scs-ra@uva.nl"
   - 0 issue "harica.gr"
   - 0 issue "sectigo.com"
+  - 0 issuewild ";"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: uva.nl
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - amazon-ses
+  - atlassian
+  - google
+  - microsoft
+- bimi: false
+  caa:
+  - 0 issue "letsencrypt.org"
+  - 0 issue "harica.gr"
+  - 0 iodef "mailto:surfconext-beheer@surf.nl"
+  dmarc: true
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: true
+  domain: surfconext.nl
+  mta_sts: false
+  mx: 1
+  null_mx: false
+  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
-- cert_expires: Aug  6 23:59:59 2026 GMT
+- cert_expires: Feb  4 23:59:59 2027 GMT
   host: www.uva.nl
   hsts: true
-  hsts_max_age: 31536000
+  hsts_max_age: 15552000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 15 23:59:59 2026 GMT
-  host: lod.uba.uva.nl
+- cert_expires: Jun 20 06:24:12 2027 GMT
+  host: metadata.surfconext.nl
   hsts: true
-  hsts_max_age: 31536000
+  hsts_max_age: 34214400
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 15 23:59:59 2026 GMT
-  host: api.lod.uba.uva.nl
+- cert_expires: May  9 23:59:59 2027 GMT
+  host: login.uva.nl
   hsts: null
   https: true
-  tls_version: TLSv1.3
+  https_record:
+    present: false
+  tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: University of Amsterdam Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for University of Amsterdam, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for University of Amsterdam, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: University of Amsterdam
 provider_slug: university-of-amsterdam
 slug: university-of-amsterdam-domain-security
 source_filename: university-of-amsterdam-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.uva.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  6 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: lod.uba.uva.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 15 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.lod.uba.uva.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 15 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: uva.nl\n  dnssec: true\n  caa:\n  - 0 issuewild \";\"\n  - 0 iodef \"mailto:scs-ra@uva.nl\"\n  - 0 issue \"harica.gr\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.uva.nl\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: metadata.surfconext.nl\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 20 06:24:12 2027 GMT\n  hsts: true\n  hsts_max_age: 34214400\n- host: login.uva.nl\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May  9 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: uva.nl\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 iodef \"mailto:scs-ra@uva.nl\"\n  - 0 issue \"harica.gr\"\n  - 0 issue \"sectigo.com\"\n  - 0 issuewild \";\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - amazon-ses\n  - atlassian\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt:\
+  \ false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: surfconext.nl\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"harica.gr\"\n  - 0 iodef \"mailto:surfconext-beheer@surf.nl\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/university-of-amsterdam/security/university-of-amsterdam-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

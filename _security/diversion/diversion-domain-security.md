@@ -135,7 +135,6 @@ tags:
 - Version Control
 - Game Development
 - Developer Tools
-- Source Control
 - Unreal Engine
 - Unity
 - Cloud

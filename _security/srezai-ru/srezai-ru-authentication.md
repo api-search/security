@@ -14,11 +14,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: searched
-name: srezai-ru Authentication
+name: срезAI Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: srezai-ru declares 1 security scheme(s) across its OpenAPI definitions.
-provider_name: srezai-ru
+overview: срезAI declares 1 security scheme(s) across its OpenAPI definitions.
+provider_name: срезAI
 provider_slug: srezai-ru
 scheme_count: 1
 schemes:
@@ -38,4 +38,8 @@ tags:
 - Search
 - Artificial Intelligence
 - Russia
+- MCP
+- Web Search
+- RAG
+- Web Scraping
 ---

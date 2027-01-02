@@ -2,18 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: microsoft-azure-machine-learning-operations-api-openapi.yml
-  format: yaml
-  label: Azure Machine Learning Operations API
-  slug: microsoft-azure-machine-learning-operations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-operations-api-openapi.yml
-- filename: microsoft-azure-machine-learning-workspaces-api-openapi.yml
-  format: yaml
-  label: Azure Machine Learning Workspaces API
-  slug: microsoft-azure-machine-learning-workspaces-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-workspaces-api-openapi.yml
 - filename: microsoft-azure-machine-learning-batchdeployments-api-openapi.yml
   format: yaml
   label: Azure Machine Learning Batch Deployments API
@@ -248,25 +236,139 @@ api_specs:
   slug: microsoft-azure-machine-learning-workspaceconnectionpropertiesv2basicresources-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-workspaceconnectionpropertiesv2basicresources-api-openapi.yml
+- filename: microsoft-azure-machine-learning-artifact-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Artifact API
+  slug: microsoft-azure-machine-learning-artifact-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-artifact-api-openapi.yml
+- filename: microsoft-azure-machine-learning-asset-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Asset API
+  slug: microsoft-azure-machine-learning-asset-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-asset-api-openapi.yml
+- filename: microsoft-azure-machine-learning-data-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Data API
+  slug: microsoft-azure-machine-learning-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-data-api-openapi.yml
+- filename: microsoft-azure-machine-learning-dataset-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Dataset API
+  slug: microsoft-azure-machine-learning-dataset-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-dataset-api-openapi.yml
+- filename: microsoft-azure-machine-learning-datastore-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Data Store API
+  slug: microsoft-azure-machine-learning-datastore-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-datastore-api-openapi.yml
+- filename: microsoft-azure-machine-learning-datastoredefault-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Data Store Default API
+  slug: microsoft-azure-machine-learning-datastoredefault-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-datastoredefault-api-openapi.yml
+- filename: microsoft-azure-machine-learning-execution-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Execution API
+  slug: microsoft-azure-machine-learning-execution-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-execution-api-openapi.yml
+- filename: microsoft-azure-machine-learning-history-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning History API
+  slug: microsoft-azure-machine-learning-history-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-history-api-openapi.yml
+- filename: microsoft-azure-machine-learning-hyperdriveexperiment-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Hyper Drive Experiment API
+  slug: microsoft-azure-machine-learning-hyperdriveexperiment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-hyperdriveexperiment-api-openapi.yml
+- filename: microsoft-azure-machine-learning-keys-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Keys API
+  slug: microsoft-azure-machine-learning-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-keys-api-openapi.yml
+- filename: microsoft-azure-machine-learning-metric-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Metric API
+  slug: microsoft-azure-machine-learning-metric-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-metric-api-openapi.yml
+- filename: microsoft-azure-machine-learning-model-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Model API
+  slug: microsoft-azure-machine-learning-model-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-model-api-openapi.yml
+- filename: microsoft-azure-machine-learning-modelregistry-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Modelregistry API
+  slug: microsoft-azure-machine-learning-modelregistry-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-modelregistry-api-openapi.yml
+- filename: microsoft-azure-machine-learning-profile-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Profile API
+  slug: microsoft-azure-machine-learning-profile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-profile-api-openapi.yml
+- filename: microsoft-azure-machine-learning-registrymanagement-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Registrymanagement API
+  slug: microsoft-azure-machine-learning-registrymanagement-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-registrymanagement-api-openapi.yml
+- filename: microsoft-azure-machine-learning-service-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Service API
+  slug: microsoft-azure-machine-learning-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-service-api-openapi.yml
+- filename: microsoft-azure-machine-learning-token-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Token API
+  slug: microsoft-azure-machine-learning-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-token-api-openapi.yml
 - filename: microsoft-azure-machine-learning-model-versions-api-openapi.yml
   format: yaml
   label: Azure Machine Learning Model Versions API
   slug: microsoft-azure-machine-learning-model-versions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-model-versions-api-openapi.yml
+- filename: microsoft-azure-machine-learning-operations-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Operations API
+  slug: microsoft-azure-machine-learning-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-operations-api-openapi.yml
 - filename: microsoft-azure-machine-learning-private-endpoint-connections-api-openapi.yml
   format: yaml
   label: Azure Machine Learning Private Endpoint Connections API
   slug: microsoft-azure-machine-learning-private-endpoint-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-private-endpoint-connections-api-openapi.yml
+- filename: microsoft-azure-machine-learning-workspaces-api-openapi.yml
+  format: yaml
+  label: Azure Machine Learning Workspaces API
+  slug: microsoft-azure-machine-learning-workspaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure-machine-learning/openapi/microsoft-azure-machine-learning-workspaces-api-openapi.yml
 auth_types:
 - oauth2
 description: ''
 kind: authentication
 layout: security
 mechanism_count: 1
-method: derived
+method: searched
 name: Azure Machine Learning Authentication
 name_suffix: Authentication
 oauth_flows:
@@ -283,15 +385,61 @@ schemes:
     scopes: 1
   name: azure_auth
   sources:
-  - openapi/microsoft-azure-machine-learning-openapi.yml
-  - openapi/_superseded/microsoft-azure-machine-learning-operations-api-openapi.yml
-  - openapi/_superseded/microsoft-azure-machine-learning-workspaces-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-batchdeployments-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-batchendpoints-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-capabilityhosts-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-codecontaineroperationgroup-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-codecontainers-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-codeversionoperationgroup-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-codeversions-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-componentcontaineroperationgroup-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-componentcontainers-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-componentversionoperationgroup-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-componentversions-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-computeresources-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-datacontaineroperationgroup-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-datacontainers-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-datastores-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-dataversionbases-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-dataversions-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-environmentcontaineroperationgroup-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-environmentcontainers-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-environmentversionoperationgroup-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-environmentversions-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-features-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-featuresetcontainers-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-featuresetversions-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-featurestoreentitycontainers-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-featurestoreentityversions-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-jobbases-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-marketplacesubscriptions-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-model-versions-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-modelcontaineroperationgroup-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-modelcontainers-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-modelversionoperationgroup-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-onlinedeployments-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-onlineendpoints-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-operations-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-outboundrulebasicresources-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-private-endpoint-connections-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-registries-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-schedules-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-serverlessendpoints-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-subscriptions-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-workspaceconnectionpropertiesv2basicresources-api-openapi.yml
+  - openapi/microsoft-azure-machine-learning-workspaces-api-openapi.yml
   type: oauth2
 slug: microsoft-azure-machine-learning-authentication
 source_filename: microsoft-azure-machine-learning-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-11-04'\nmethod: derived\nsource: openapi/microsoft-azure-machine-learning-openapi.yml, openapi/_superseded/microsoft-azure-machine-learning-operations-api-openapi.yml,\n  openapi/_superseded/microsoft-azure-machine-learning-workspaces-api-openapi.yml\nsummary:\n  types:\n  - oauth2\n  oauth2_flows:\n  - implicit\nschemes:\n- name: azure_auth\n  type: oauth2\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n    scopes: 1\n  description: Azure Active Directory OAuth2 Flow.\n  sources:\n  - openapi/microsoft-azure-machine-learning-openapi.yml\n  - openapi/_superseded/microsoft-azure-machine-learning-operations-api-openapi.yml\n  - openapi/_superseded/microsoft-azure-machine-learning-workspaces-api-openapi.yml\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nsource: https://learn.microsoft.com/en-us/azure/machine-learning/how-to-setup-authentication\nsummary:\n  types:\n  - oauth2\n  oauth2_flows:\n  - implicit\nschemes:\n- name: azure_auth\n  type: oauth2\n  flows:\n  - flow: implicit\n    authorizationUrl: https://login.microsoftonline.com/common/oauth2/authorize\n    scopes: 1\n  description: Azure Active Directory OAuth2 Flow.\n  sources:\n  - openapi/microsoft-azure-machine-learning-batchdeployments-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-batchendpoints-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-capabilityhosts-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-codecontaineroperationgroup-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-codecontainers-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-codeversionoperationgroup-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-codeversions-api-openapi.yml\n\
+  \  - openapi/microsoft-azure-machine-learning-componentcontaineroperationgroup-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-componentcontainers-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-componentversionoperationgroup-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-componentversions-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-computeresources-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-datacontaineroperationgroup-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-datacontainers-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-datastores-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-dataversionbases-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-dataversions-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-environmentcontaineroperationgroup-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-environmentcontainers-api-openapi.yml\n\
+  \  - openapi/microsoft-azure-machine-learning-environmentversionoperationgroup-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-environmentversions-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-features-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-featuresetcontainers-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-featuresetversions-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-featurestoreentitycontainers-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-featurestoreentityversions-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-jobbases-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-marketplacesubscriptions-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-model-versions-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-modelcontaineroperationgroup-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-modelcontainers-api-openapi.yml\n  -\
+  \ openapi/microsoft-azure-machine-learning-modelversionoperationgroup-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-onlinedeployments-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-onlineendpoints-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-operations-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-outboundrulebasicresources-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-private-endpoint-connections-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-registries-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-schedules-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-serverlessendpoints-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-subscriptions-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-workspaceconnectionpropertiesv2basicresources-api-openapi.yml\n  - openapi/microsoft-azure-machine-learning-workspaces-api-openapi.yml\nderived_source: openapi/microsoft-azure-machine-learning-batchdeployments-api-openapi.yml,\
+  \ openapi/microsoft-azure-machine-learning-batchendpoints-api-openapi.yml, openapi/microsoft-azure-machine-learning-capabilityhosts-api-openapi.yml,\n  openapi/microsoft-azure-machine-learning-codecontaineroperationgroup-api-openapi.yml, openapi/microsoft-azure-machine-learning-codecontainers-api-openapi.yml, openapi/microsoft-azure-machine-learning-codeversionoperationgroup-api-openapi.yml,\n  openapi/microsoft-azure-machine-learning-codeversions-api-openapi.yml, openapi/microsoft-azure-machine-learning-componentcontaineroperationgroup-api-openapi.yml, openapi/microsoft-azure-machine-learning-componentcontainers-api-openapi.yml,\n  openapi/microsoft-azure-machine-learning-componentversionoperationgroup-api-openapi.yml, openapi/microsoft-azure-machine-learning-componentversions-api-openapi.yml, openapi/microsoft-azure-machine-learning-computeresources-api-openapi.yml\n  ...\ndocs: https://learn.microsoft.com/en-us/azure/machine-learning/how-to-setup-authentication\ndocumented:\n  control_plane:\n\
+  \    scheme: Microsoft Entra ID OAuth 2.0 bearer token\n    header: 'Authorization: Bearer <token>'\n    resource: https://management.azure.com\n    scope: https://management.azure.com/.default\n    workflows:\n    - Interactive\n    - Service principal\n    - Azure CLI session\n    - Managed identity\n    quote: Authentication to your Azure Machine Learning workspace is based on Microsoft Entra ID for most things.\n    token_lifetime_quote: The response provides an access token that's valid for one hour\n  non_interactive: Service principal (client_credentials) and managed identity; tokens also obtainable via az account get-access-token --resource https://management.azure.com\n  online_endpoint_data_plane:\n    modes:\n    - key\n    - aml_token\n    - aad_token\n    quote: 'score data by using one of three authentication modes: key, Azure Machine Learning token ( aml_token ), or Microsoft Entra token ( aad_token ).'\n    note: Microsoft Entra token (aad_token) authentication is supported\
+  \ for managed online endpoints only; Kubernetes online endpoints use key or aml_token.\ndocs_additional:\n- https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-rest\n- https://learn.microsoft.com/en-us/azure/machine-learning/how-to-authenticate-online-endpoint\n"
 source_yaml_url: https://artifacts.apis.io/microsoft-azure-machine-learning/authentication/microsoft-azure-machine-learning-authentication.yml
 summary_line: oauth2 · 1 scheme
 tags:

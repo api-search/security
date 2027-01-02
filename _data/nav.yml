@@ -38,19 +38,22 @@
 # 2026-12-28 (Kin, after Steve Willmott's developer walkthrough): the masthead is flat links only.
 # 2026-12-29: Score added (points at /rating/). Until a full build ships this file everywhere, a
 # bridge at the end of assets/js-yaml.min.js swaps the menu on older pages; change both together.
+# 2026-12-29: Jobs to be Done added first (points at /jobs-to-be-done/), same bridge.
+# 2026-12-31: Tools removed (Kin): open-source tools read as MCP tools. /tools/ stays, linked from
+# footer.sitemap below. Same bridge.
 # Every other section lives on /sitemap/, rendered from footer.sitemap below. It sits under
 # `footer:` on purpose: build_well_known_catalog.py walks header + footer, so every section
 # stays inside the api-catalog completeness gate.
 header:
+- key: jobs-to-be-done
+  label: Jobs to be Done
+  url: https://apis.io/jobs-to-be-done/
 - key: providers
   label: Providers
   url: https://apis.io/providers/
 - key: apis
   label: APIs
   url: https://apis.io/apis/
-- key: tools
-  label: Tools
-  url: https://apis.io/tools/
 - key: tags
   label: Tags
   url: https://apis.io/tags/
@@ -73,6 +76,8 @@ cta:
 footer:
   copyright: © APIs.io
   legal:
+  - label: Pricing
+    url: https://apis.io/pricing/
   - label: Sitemap
     url: https://apis.io/sitemap/
   - label: APIs.json
@@ -88,28 +93,43 @@ footer:
   sitemap:
   - key: start
     header: Start here
-    intro: The four ways into the catalog, and the blog.
+    intro: The main ways into the catalog.
+    style: tiles          # sitemap.html draws these as cards and shows each note
     groups:
     - header: Catalog
       items:
+      - key: jobs-to-be-done
+        label: Jobs to be Done
+        url: https://apis.io/jobs-to-be-done/
+        note: Start from what you need to get done.
       - key: providers
         label: Providers
         url: https://apis.io/providers/
+        note: The companies that publish APIs.
       - key: apis
         label: APIs
         url: https://apis.io/apis/
-      - key: tools
-        label: Tools
-        url: https://apis.io/tools/
+        note: Every API, with its OpenAPI where one exists.
       - key: tags
         label: Tags
         url: https://apis.io/tags/
+        note: Browse providers and APIs by subject.
       - key: rating
         label: Kin Score
         url: https://apis.io/rating/
+        note: How providers are rated, and what counts.
+      - key: tools
+        label: Tools
+        url: https://apis.io/tools/
+        note: Open-source tools that providers publish.
       - key: blog
         label: Blog
         url: https://apis.io/blog/
+        note: Stories and comparisons from the catalog.
+      - key: add
+        label: Add your API
+        url: https://apis.io/add/
+        note: Submit an API that is not listed yet.
   - key: browse
     header: Browse the catalog
     intro: Slice providers and APIs by taxonomy, business, geography and market.
@@ -303,6 +323,9 @@ footer:
       - key: id-jag
         label: ID-JAG
         url: https://apis.io/id-jag/
+      - key: workload-authorization-grant
+        label: WAG
+        url: https://apis.io/workload-authorization-grant/
       - key: device-authorization-grant
         label: Device Authorization Grant
         url: https://apis.io/device-authorization-grant/
@@ -461,8 +484,11 @@ footer:
       - key: priorities
         label: Your priorities
         url: https://apis.io/priorities/
+      - key: pricing
+        label: Pricing
+        url: https://apis.io/pricing/
       - key: account-plans
-        label: Plans and pricing
+        label: Plans in detail
         url: https://apis.io/developer/plans
       - key: account-activate
         label: Activate a device

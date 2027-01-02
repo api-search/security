@@ -1,26 +1,58 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: insidesales.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - amazon-ses
+  - apple
+  - google
 hosts:
-- cert_expires: Sep 30 16:20:29 2026 GMT
+- cert_expires: Jan 26 15:35:21 2027 GMT
   host: www.insidesales.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct  2 04:17:12 2026 GMT
+- cert_expires: Jan 28 04:19:31 2027 GMT
   host: helpcenter.insidesales.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - host: callrecordings.insidesales.com
   https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -34,8 +66,8 @@ slug: insidesales-com-domain-security
 source_filename: insidesales-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.insidesales.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 16:20:29 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: helpcenter.insidesales.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 04:17:12 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: callrecordings.insidesales.com\n  https: false\ndomains:\n- domain: insidesales.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\nunresolvable_hosts:\n- {host: api.insidesales.com, dns: NXDOMAIN, record: 'CNAME tyk-gateway-103411294.us-east-1.elb.amazonaws.com', note: 'Dangling CNAME into a deleted AWS elastic load balancer — the record survives, the target does not. This is a subdomain-takeover vector as well as a dead API host.'}\n- {host: callrecordings.insidesales.com, dns: SERVFAIL, note: 'The host every Playbooks call-recording URL is built\
-  \ on, per the live help article.'}\n- {host: ci-global-api.pdlmpapis.insidesales.com, dns: SERVFAIL, note: 'The API reference host linked from the live Call Recording API article. Parent zone pdlmpapis.insidesales.com also SERVFAILs.'}\n- {host: playbooksmanager.insidesales.com, dns: NODATA, record: 'CNAME d3d22imzfrt4mj.cloudfront.net', note: 'Playbooks Manager App, where an administrator mints the API access key. CloudFront distribution returns no address record.'}\nprobe_note: >-\n  Confirmed against 1.1.1.1 and 8.8.8.8 on 2026-08-23. insidesales.com is served from Route 53\n  (ns-477.awsdns-59.com et al); the marketing, help-center and resources hosts are WP Engine\n  (wp.wpenginepowered.com) and the status host is Atlassian Statuspage.\ndmarc_note: >-\n  No _dmarc.insidesales.com TXT record exists, and no CAA record and no DNSSEC DS record are\n  published for the registrable domain, while the domain does carry live Google Workspace MX. SPF\n  is present.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.insidesales.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 15:35:21 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: helpcenter.insidesales.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 04:19:31 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: callrecordings.insidesales.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: insidesales.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - amazon-ses\n  - apple\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n\
+  \  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/insidesales-com/security/insidesales-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:

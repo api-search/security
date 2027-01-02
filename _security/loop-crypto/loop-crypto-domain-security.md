@@ -1,33 +1,37 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
-  dmarc_pct: 100
   dmarc_policy: reject
-  dmarc_record: v=DMARC1; p=reject; sp=reject; rua=mailto:dmarc_reports@loopcrypto.xyz,mailto:mike@loopcrypto.xyz; ruf=mailto:dmarc_reports@loopcrypto.xyz,mailto:mike@loopcrypto.xyz; rf=afrf; pct=100; ri=86400
-  dmarc_subdomain_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
-  dnssec_ds: 36245 13 1 737EF604740A71957D585EE77AE131395D48BDEB
+  dnssec_validated: true
   domain: loopcrypto.xyz
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:_spf.google.com include:22357071.spf04.hubspotemail.net mx ~all
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- host: www.loopcrypto.xyz
-  hsts: null
-  https: null
-  note: no A record resolvable
-  tls_version: null
-- host: api.loopcrypto.xyz
-  hsts: null
-  https: null
-  note: no A record resolvable
-  tls_version: null
+- host: loopcrypto.xyz
+  https: false
+  https_record:
+    present: false
 - host: docs.loopcrypto.xyz
-  hsts: null
-  https: null
-  note: no A record resolvable
-  tls_version: null
+  https: false
+  https_record:
+    present: false
+- host: api.loopcrypto.xyz
+  https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -41,8 +45,7 @@ slug: loop-crypto-domain-security
 source_filename: loop-crypto-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: dig against public resolvers (1.1.1.1, 8.8.8.8) and the registrar authoritative nameservers\nnote: >-\n  Loop Crypto is winding down (folding into Lead, service sunset 2026-02-13). As of this\n  probe the apex and subdomain A records no longer resolve on public resolvers, so the live\n  TLS/HSTS posture of the hosts could not be measured. The DNS zone (TXT/SPF/DMARC/DNSSEC)\n  is still published. Absence of A records is recorded as observed, not inferred.\nhosts:\n  - {host: www.loopcrypto.xyz, https: null, tls_version: null, hsts: null, note: no A record resolvable}\n  - {host: api.loopcrypto.xyz, https: null, tls_version: null, hsts: null, note: no A record resolvable}\n  - {host: docs.loopcrypto.xyz, https: null, tls_version: null, hsts: null, note: no A record resolvable}\ndomains:\n  - domain: loopcrypto.xyz\n    dnssec: true\n    dnssec_ds: 36245 13 1 737EF604740A71957D585EE77AE131395D48BDEB\n    caa: []\n    spf: true\n\
-  \    spf_record: \"v=spf1 include:_spf.google.com include:22357071.spf04.hubspotemail.net mx ~all\"\n    dmarc: true\n    dmarc_policy: reject\n    dmarc_subdomain_policy: reject\n    dmarc_pct: 100\n    dmarc_record: \"v=DMARC1; p=reject; sp=reject; rua=mailto:dmarc_reports@loopcrypto.xyz,mailto:mike@loopcrypto.xyz; ruf=mailto:dmarc_reports@loopcrypto.xyz,mailto:mike@loopcrypto.xyz; rf=afrf; pct=100; ri=86400\"\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: loopcrypto.xyz\n  https_record:\n    present: false\n  https: false\n- host: docs.loopcrypto.xyz\n  https_record:\n    present: false\n  https: false\n- host: api.loopcrypto.xyz\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: loopcrypto.xyz\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/loop-crypto/security/loop-crypto-domain-security.yml
 summary_line: DNSSEC · DMARC
 tags:

@@ -116,16 +116,34 @@ api_specs:
   url: https://artifacts.apis.io/agentcheck-care/openapi/agentcheck-care-well-known-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: agentcheck.care
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Nov 29 08:12:11 2026 GMT
+- cert_expires: Feb  1 09:23:39 2027 GMT
   host: agentcheck.care
-  hsts: null
+  hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -140,7 +158,7 @@ slug: agentcheck-care-domain-security
 source_filename: agentcheck-care-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: agentcheck.care\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 29 08:12:11 2026 GMT\n  hsts: null\ndomains:\n- domain: agentcheck.care\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: agentcheck.care\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 09:23:39 2027 GMT\n  hsts: false\ndomains:\n- domain: agentcheck.care\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/agentcheck-care/security/agentcheck-care-domain-security.yml
 summary_line: TLSv1.3
 tags:

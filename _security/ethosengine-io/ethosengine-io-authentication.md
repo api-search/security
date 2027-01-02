@@ -30,7 +30,7 @@ tags:
 - Marketing
 - SEO
 - AI Visibility
-- Digital PR
+- Digital-PR
 - Answer Engine Optimization
 - MCP
 ---

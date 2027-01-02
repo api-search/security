@@ -78,25 +78,24 @@ scheme_count: 2
 schemes:
 - evidence: Requests can be authenticated using HTTP Basic Authentication . You can use your HTTP library’s Basic Auth feature to pass your credentials.
   header: Authorization
-  how_to_obtain: Use your username and password or an API key and secret pair. Documentation on how to create and manage API keys can be found here.
+  how_to_obtain: Users may use their username and password or an API key and secret pair to authenticate using Basic Authentication.
   location: header
   name: HTTP Basic Authentication
   type: http-basic
-- authorize_url: https://soda.demo.socrata.com/oauth/authorize?client_id=YOUR_AUTH_TOKEN&response_type=code&redirect_uri=YOUR_REDIRECT_URI
+- authorize_url: https://soda.demo.socrata.com/oauth/authorize
   evidence: We support a subset of OAuth 2.0 — the server-based flow with a callback URL — which we believe is more secure than the other flows in the specification.
-  flows:
-  - authorization_code
   header: Authorization
   how_to_obtain: Register your application to obtain an app token (client_id) and a secret token (client_secret).
   location: header
   name: OAuth 2.0
+  token_url: https://soda.demo.socrata.com/oauth/access_token
   type: oauth2
 slug: cdc-gov-authentication
 source_filename: cdc-gov-authentication.yml
 source_heading: Authentication Profile
 source_url: https://dev.socrata.com/docs/other/api-keys.html
-source_yaml: "generated: '2026-12-09'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://dev.socrata.com/docs/other/api-keys.html\nsources:\n- https://dev.socrata.com/docs/other/api-keys.html\n- https://dev.socrata.com/docs/authentication.html\n- https://dev.socrata.com/docs/authentication\n- https://dev.socrata.com/blog/2014/10/15/app-tokens-registrations-developer-spotlight.html\ndescription: Authentication methods for Socrata APIs\nschemes:\n- type: http-basic\n  name: HTTP Basic Authentication\n  evidence: Requests can be authenticated using HTTP Basic Authentication . You can use your HTTP library’s Basic Auth feature to pass your credentials.\n  location: header\n  header: Authorization\n  how_to_obtain: Use your username and password or an API key and secret pair. Documentation on how to create and manage API keys can be found\n    here.\n- type: oauth2\n  name: OAuth 2.0\n  evidence: We support a subset of OAuth 2.0 — the server-based flow with a callback\
-  \ URL — which we believe is more secure than the other flows\n    in the specification.\n  location: header\n  header: Authorization\n  flows:\n  - authorization_code\n  authorize_url: https://soda.demo.socrata.com/oauth/authorize?client_id=YOUR_AUTH_TOKEN&response_type=code&redirect_uri=YOUR_REDIRECT_URI\n  how_to_obtain: Register your application to obtain an app token (client_id) and a secret token (client_secret).\ndocs: https://dev.socrata.com/docs/other/api-keys.html\n"
+source_yaml: "generated: '2026-12-13'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://dev.socrata.com/docs/other/api-keys.html\nsources:\n- https://dev.socrata.com/docs/other/api-keys.html\n- https://dev.socrata.com/docs/authentication.html\n- https://dev.socrata.com/docs/authentication\n- https://dev.socrata.com/blog/2014/10/15/app-tokens-registrations-developer-spotlight.html\ndescription: Authentication methods for Socrata APIs\nschemes:\n- type: http-basic\n  name: HTTP Basic Authentication\n  evidence: Requests can be authenticated using HTTP Basic Authentication . You can use your HTTP library’s Basic Auth feature to pass your credentials.\n  location: header\n  header: Authorization\n  how_to_obtain: Users may use their username and password or an API key and secret pair to authenticate using Basic Authentication.\n- type: oauth2\n  name: OAuth 2.0\n  evidence: We support a subset of OAuth 2.0 — the server-based flow with a callback URL — which we\
+  \ believe is more secure than the other flows\n    in the specification.\n  location: header\n  header: Authorization\n  token_url: https://soda.demo.socrata.com/oauth/access_token\n  authorize_url: https://soda.demo.socrata.com/oauth/authorize\n  how_to_obtain: Register your application to obtain an app token (client_id) and a secret token (client_secret).\ndocs: https://dev.socrata.com/docs/other/api-keys.html\n"
 source_yaml_url: https://artifacts.apis.io/cdc-gov/authentication/cdc-gov-authentication.yml
 summary_line: 2 schemes
 tags:

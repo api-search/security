@@ -35,9 +35,9 @@ source_yaml_url: https://artifacts.apis.io/dripos/security/dripos-domain-securit
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- Point of Sale
+- Point-of-Sale
 - Coffee Shops
-- Restaurants
+- Restaurant
 - Online Ordering
 - Kitchen Display System
 - Hospitality

@@ -38,6 +38,6 @@ tags:
 - Pet Care
 - Healthcare
 - Membership
-- Mobile Apps
+- Mobile App
 - San Francisco
 ---

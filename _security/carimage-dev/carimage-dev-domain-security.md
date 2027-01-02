@@ -146,10 +146,10 @@ tags:
 - Company
 - Automotive
 - Vehicle Images
-- Images
+- Image
 - Car Data
 - VIN Decoding
 - Dealers
-- Marketplaces
+- Marketplace
 - MCP
 ---

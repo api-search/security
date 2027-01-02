@@ -32,6 +32,60 @@ api_specs:
   slug: personio-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/personio/openapi/personio-webhooks-api-openapi.yml
+- filename: personio-absences-api-openapi.yml
+  format: yaml
+  label: Personio Absences API
+  slug: personio-absences-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/personio/openapi/personio-absences-api-openapi.yml
+- filename: personio-application-api-openapi.yml
+  format: yaml
+  label: Personio Application API
+  slug: personio-application-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/personio/openapi/personio-application-api-openapi.yml
+- filename: personio-application-documents-api-openapi.yml
+  format: yaml
+  label: Personio Application Documents API
+  slug: personio-application-documents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/personio/openapi/personio-application-documents-api-openapi.yml
+- filename: personio-attendances-api-openapi.yml
+  format: yaml
+  label: Personio Attendances API
+  slug: personio-attendances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/personio/openapi/personio-attendances-api-openapi.yml
+- filename: personio-custom-reports-api-openapi.yml
+  format: yaml
+  label: Personio Custom Reports API
+  slug: personio-custom-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/personio/openapi/personio-custom-reports-api-openapi.yml
+- filename: personio-deprecated-applicant-api-openapi.yml
+  format: yaml
+  label: Personio [DEPRECATED] Applicant API
+  slug: personio-deprecated-applicant-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/personio/openapi/personio-deprecated-applicant-api-openapi.yml
+- filename: personio-documents-api-openapi.yml
+  format: yaml
+  label: Personio Documents API
+  slug: personio-documents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/personio/openapi/personio-documents-api-openapi.yml
+- filename: personio-employees-api-openapi.yml
+  format: yaml
+  label: Personio Employees API
+  slug: personio-employees-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/personio/openapi/personio-employees-api-openapi.yml
+- filename: personio-xml-api-openapi.yml
+  format: yaml
+  label: Personio XML API
+  slug: personio-xml-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/personio/openapi/personio-xml-api-openapi.yml
 auth_types:
 - http
 description: ''

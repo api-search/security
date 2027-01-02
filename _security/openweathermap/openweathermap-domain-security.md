@@ -86,30 +86,46 @@ api_specs:
   url: https://artifacts.apis.io/openweathermap/openapi/openweathermap-weather-maps-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: openweathermap.org
+  mta_sts: false
+  mx: 6
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
 - cert_expires: Mar 10 08:28:32 2027 GMT
   host: openweathermap.org
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Mar 25 23:59:59 2027 GMT
   host: history.openweathermap.org
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Mar 25 23:59:59 2027 GMT
   host: api.openweathermap.org
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -124,7 +140,7 @@ slug: openweathermap-domain-security
 source_filename: openweathermap-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: openweathermap.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 08:28:32 2027 GMT\n  hsts: false\n- host: history.openweathermap.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 25 23:59:59 2027 GMT\n  hsts: false\n- host: api.openweathermap.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 25 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: openweathermap.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: openweathermap.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 08:28:32 2027 GMT\n  hsts: false\n- host: history.openweathermap.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 25 23:59:59 2027 GMT\n  hsts: false\n- host: api.openweathermap.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 25 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: openweathermap.org\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 6\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/openweathermap/security/openweathermap-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

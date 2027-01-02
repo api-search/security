@@ -39,6 +39,6 @@ tags:
 - Language Learning
 - Artificial Intelligence
 - Speech
-- Mobile Apps
+- Mobile App
 - English
 ---

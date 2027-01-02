@@ -38,35 +38,63 @@ api_specs:
   url: https://artifacts.apis.io/stonex/openapi/stonex-trading-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: false
   domain: stonex.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: stonex.io
-  spf: false
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - atlassian
+  - google
+  - postman
 hosts:
-- cert_expires: Aug 16 23:11:03 2026 GMT
+- cert_expires: Feb 10 00:55:17 2027 GMT
   host: www.stonex.com
+  hsts: null
+  https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb  5 02:21:51 2027 GMT
+  host: futures-media.stonex.com
+  hsts: null
+  https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb  5 02:21:34 2027 GMT
+  host: developer.stonex.com
   hsts: true
   hsts_max_age: 31536000
   https: true
-  tls_version: TLSv1.3
-- cert_expires: Aug 17 11:47:18 2026 GMT
-  host: docs.payments.stonex.io
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Aug 24 23:59:59 2026 GMT
-  host: docs.clearing.stonex.com
-  hsts: true
-  hsts_max_age: 10886400
-  https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -74,16 +102,17 @@ layout: security
 method: probed
 name: StoneX Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for StoneX, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for StoneX, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: StoneX
 provider_slug: stonex
 slug: stonex-domain-security
 source_filename: stonex-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.stonex.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 16 23:11:03 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.payments.stonex.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 17 11:47:18 2026 GMT\n  hsts: null\n- host: docs.clearing.stonex.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 24 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 10886400\ndomains:\n- domain: stonex.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: stonex.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.stonex.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 00:55:17 2027 GMT\n  hsts: null\n- host: futures-media.stonex.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 02:21:51 2027 GMT\n  hsts: null\n- host: developer.stonex.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 02:21:34 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: stonex.com\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - atlassian\n  - google\n\
+  \  - postman\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/stonex/security/stonex-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Finance
 - Financial Services

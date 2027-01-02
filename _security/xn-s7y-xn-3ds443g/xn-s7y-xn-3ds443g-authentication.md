@@ -4,37 +4,37 @@ api_key_in: []
 api_specs:
 - filename: xn-s7y-xn-3ds443g-analytics-api-openapi.yml
   format: yaml
-  label: Arasaka Oy Analytics API
+  label: 短.在线 Analytics API
   slug: xn-s7y-xn-3ds443g-analytics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xn-s7y-xn-3ds443g/openapi/xn-s7y-xn-3ds443g-analytics-api-openapi.yml
 - filename: xn-s7y-xn-3ds443g-campaign-packs-api-openapi.yml
   format: yaml
-  label: Arasaka Oy Campaign packs API
+  label: 短.在线 Campaign packs API
   slug: xn-s7y-xn-3ds443g-campaign-packs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xn-s7y-xn-3ds443g/openapi/xn-s7y-xn-3ds443g-campaign-packs-api-openapi.yml
 - filename: xn-s7y-xn-3ds443g-discovery-api-openapi.yml
   format: yaml
-  label: Arasaka Oy Discovery API
+  label: 短.在线 Discovery API
   slug: xn-s7y-xn-3ds443g-discovery-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xn-s7y-xn-3ds443g/openapi/xn-s7y-xn-3ds443g-discovery-api-openapi.yml
 - filename: xn-s7y-xn-3ds443g-links-api-openapi.yml
   format: yaml
-  label: Arasaka Oy Links API
+  label: 短.在线 Links API
   slug: xn-s7y-xn-3ds443g-links-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xn-s7y-xn-3ds443g/openapi/xn-s7y-xn-3ds443g-links-api-openapi.yml
 - filename: xn-s7y-xn-3ds443g-mcp-api-openapi.yml
   format: yaml
-  label: Arasaka Oy MCP API
+  label: 短.在线 MCP API
   slug: xn-s7y-xn-3ds443g-mcp-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xn-s7y-xn-3ds443g/openapi/xn-s7y-xn-3ds443g-mcp-api-openapi.yml
 - filename: xn-s7y-xn-3ds443g-oauth-api-openapi.yml
   format: yaml
-  label: Arasaka Oy OAuth API
+  label: 短.在线 OAuth API
   slug: xn-s7y-xn-3ds443g-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xn-s7y-xn-3ds443g/openapi/xn-s7y-xn-3ds443g-oauth-api-openapi.yml
@@ -44,11 +44,11 @@ kind: authentication
 layout: security
 mechanism_count: 2
 method: searched
-name: Arasaka Oy Authentication
+name: 短.在线 Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Arasaka Oy declares 2 security scheme(s) across its OpenAPI definitions.
-provider_name: Arasaka Oy
+overview: 短.在线 declares 2 security scheme(s) across its OpenAPI definitions.
+provider_name: 短.在线
 provider_slug: xn-s7y-xn-3ds443g
 scheme_count: 2
 schemes:

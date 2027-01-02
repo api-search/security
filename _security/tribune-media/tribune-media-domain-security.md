@@ -62,47 +62,73 @@ api_specs:
   url: https://artifacts.apis.io/tribune-media/openapi/tribune-media-theatres-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: tribunemedia.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
+- bimi: false
+  caa:
+  - 0 issue "globalsign.com"
+  - 0 issuewild "globalsign.com"
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: tmsapi.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Sep  3 05:23:37 2026 GMT
+- cert_expires: Jan 17 05:23:34 2027 GMT
   host: www.tribunemedia.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 31 13:11:20 2026 GMT
-  host: developer.tmsapi.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Dec 31 13:11:20 2026 GMT
+- cert_expires: Jun 28 09:21:17 2027 GMT
   host: data.tmsapi.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 3
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Tribune Media Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Tribune Media, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Tribune Media, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Tribune Media
 provider_slug: tribune-media
 slug: tribune-media-domain-security
 source_filename: tribune-media-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tribunemedia.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  3 05:23:37 2026 GMT\n  hsts: false\n- host: developer.tmsapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 31 13:11:20 2026 GMT\n  hsts: false\n- host: data.tmsapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 31 13:11:20 2026 GMT\n  hsts: null\ndomains:\n- domain: tribunemedia.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: tmsapi.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tribunemedia.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 05:23:34 2027 GMT\n  hsts: false\n- host: data.tmsapi.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 28 09:21:17 2027 GMT\n  hsts: null\ndomains:\n- domain: tribunemedia.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: tmsapi.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 issuewild \"globalsign.com\"\n  spf: false\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx:\
+  \ false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/tribune-media/security/tribune-media-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

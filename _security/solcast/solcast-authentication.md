@@ -2,42 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: solcast-aggregations-api-openapi.yml
-  format: yaml
-  label: Solcast Aggregations API
-  slug: solcast-aggregations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solcast/openapi/solcast-aggregations-api-openapi.yml
-- filename: solcast-forecast-data-api-openapi.yml
-  format: yaml
-  label: Solcast Forecast Data API
-  slug: solcast-forecast-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solcast/openapi/solcast-forecast-data-api-openapi.yml
-- filename: solcast-historic-data-api-openapi.yml
-  format: yaml
-  label: Solcast Historic Data API
-  slug: solcast-historic-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solcast/openapi/solcast-historic-data-api-openapi.yml
-- filename: solcast-live-data-api-openapi.yml
-  format: yaml
-  label: Solcast Live Data API
-  slug: solcast-live-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solcast/openapi/solcast-live-data-api-openapi.yml
-- filename: solcast-pv-power-sites-api-openapi.yml
-  format: yaml
-  label: Solcast PV Power Sites API
-  slug: solcast-pv-power-sites-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solcast/openapi/solcast-pv-power-sites-api-openapi.yml
-- filename: solcast-tmy-data-api-openapi.yml
-  format: yaml
-  label: Solcast TMY Data API
-  slug: solcast-tmy-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solcast/openapi/solcast-tmy-data-api-openapi.yml
 - filename: solcast-forecast-api-openapi.yml
   format: yaml
   label: Solcast Forecast API

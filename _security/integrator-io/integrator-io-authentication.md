@@ -435,6 +435,6 @@ tags:
 - Automation
 - Workflows
 - Enterprise
-- AI
+- Artificial Intelligence
 - MCP
 ---

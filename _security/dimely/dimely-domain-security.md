@@ -39,6 +39,6 @@ tags:
 - Revenue Recognition
 - Finance Operations
 - Contract Management
-- SaaS
+- Software-as-a-Service
 - Artificial Intelligence
 ---

@@ -290,33 +290,92 @@ api_specs:
   url: https://artifacts.apis.io/nyuchi-com/openapi/nyuchi-com-workspaces-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    agents: []
+    checked: '2026-12-17'
+    index:
+    - alpn:
+      - https
+      - h2
+      target: tools.nyuchi.com
+    published: true
   dnssec: true
+  dnssec_validated: true
   domain: nyuchi.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - facebook
+  - google
+  - twilio
 hosts:
-- cert_expires: Jan 16 04:27:43 2027 GMT
+- cert_expires: Jan 19 13:09:58 2027 GMT
+  host: www.nyuchi.com
+  hsts: true
+  hsts_max_age: 15552000
+  https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb 10 23:53:30 2027 GMT
   host: nyuchi.com
   hsts: true
-  hsts_max_age: 63072000
+  hsts_max_age: 15552000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: Feb 16 11:18:47 2027 GMT
+  host: docs.nyuchi.com
+  hsts: true
+  hsts_max_age: 15552000
+  https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Nyuchi Africa Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Nyuchi Africa, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Nyuchi Africa, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Nyuchi Africa
 provider_slug: nyuchi-com
 slug: nyuchi-com-domain-security
 source_filename: nyuchi-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: nyuchi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 04:27:43 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: nyuchi.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.nyuchi.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 13:09:58 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: nyuchi.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 23:53:30 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: docs.nyuchi.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 11:18:47 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: nyuchi.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all:\
+  \ ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - facebook\n  - google\n  - twilio\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: true\n    index:\n    - target: tools.nyuchi.com\n      alpn:\n      - https\n      - h2\n    agents: []\n"
 source_yaml_url: https://artifacts.apis.io/nyuchi-com/security/nyuchi-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

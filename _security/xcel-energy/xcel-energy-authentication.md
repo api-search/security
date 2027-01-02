@@ -146,12 +146,6 @@ api_specs:
   slug: xcel-energy-time-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xcel-energy/openapi/xcel-energy-time-api-openapi.yml
-- filename: xcel-energy-usagepoint-api-openapi.yml
-  format: yaml
-  label: Xcel Energy UsagePoint API
-  slug: xcel-energy-usagepoint-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/xcel-energy/openapi/xcel-energy-usagepoint-api-openapi.yml
 - filename: xcel-energy-demand-response-api-openapi.yml
   format: yaml
   label: Xcel Energy Demand Response API
@@ -176,6 +170,12 @@ api_specs:
   slug: xcel-energy-service-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xcel-energy/openapi/xcel-energy-service-status-api-openapi.yml
+- filename: xcel-energy-usagepoint-api-openapi.yml
+  format: yaml
+  label: Xcel Energy Usage Point API
+  slug: xcel-energy-usagepoint-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xcel-energy/openapi/xcel-energy-usagepoint-api-openapi.yml
 auth_types:
 - http
 - mutualTLS

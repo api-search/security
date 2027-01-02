@@ -40,5 +40,5 @@ tags:
 - Workflow Automation
 - Low-Code
 - Open Source
-- Programming Languages
+- Programming Language
 ---

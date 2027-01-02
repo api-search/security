@@ -14,43 +14,72 @@ api_specs:
   url: https://artifacts.apis.io/aptargroup/openapi/aptargroup-products-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: aptar.com
+  mta_sts: true
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - globalsign
+  - google
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: aptargroup.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - globalsign
 hosts:
-- cert_expires: Oct 31 21:30:39 2026 GMT
+- cert_expires: Jun 26 13:03:25 2027 GMT
   host: www.aptar.com
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - host: api.aptargroup.com
   https: false
+  https_record:
+    present: false
 hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: AptarGroup Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for AptarGroup, probed live across 2 host(s) and 2 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for AptarGroup, probed live across 2 host(s) and 2 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: AptarGroup
 provider_slug: aptargroup
 slug: aptargroup-domain-security
 source_filename: aptargroup-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.aptar.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 31 21:30:39 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.aptargroup.com\n  https: false\ndomains:\n- domain: aptar.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: aptargroup.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.aptar.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 26 13:03:25 2027 GMT\n  hsts: null\n- host: api.aptargroup.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: aptar.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - globalsign\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: aptargroup.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - globalsign\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n"
 source_yaml_url: https://artifacts.apis.io/aptargroup/security/aptargroup-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Packaging
 - Dispensing

@@ -38,7 +38,7 @@ tags:
 - Task Queue
 - PostgreSQL
 - Background Jobs
-- Workflow
+- Workflows
 - Open Source
 - Developer Tools
 - Python

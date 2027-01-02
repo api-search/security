@@ -1,33 +1,79 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: edools.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: myedools.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct  3 00:58:43 2026 GMT
+- cert_expires: Jan 29 07:29:17 2027 GMT
   host: edools.com
-  hsts: false
+  hsts: true
+  hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 16 06:45:16 2026 GMT
+- cert_expires: Feb 11 00:12:40 2027 GMT
   host: docs.edools.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 13 18:22:39 2026 GMT
+- cert_expires: Feb  8 21:30:29 2027 GMT
   host: sua-escola.myedools.com
   hsts: true
   hsts_max_age: 2592000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -35,14 +81,15 @@ layout: security
 method: probed
 name: Edools Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Edools, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Edools, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Edools
 provider_slug: edools
 slug: edools-domain-security
 source_filename: edools-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: edools.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 00:58:43 2026 GMT\n  hsts: false\n- host: docs.edools.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 06:45:16 2026 GMT\n  hsts: false\n- host: sua-escola.myedools.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 13 18:22:39 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: edools.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: myedools.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: edools.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 07:29:17 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.edools.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 00:12:40 2027 GMT\n  hsts: false\n- host: sua-escola.myedools.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 21:30:29 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: edools.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n\
+  \  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: myedools.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/edools/security/edools-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

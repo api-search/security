@@ -1,45 +1,51 @@
 ---
 description: ''
 domains:
-- caa: []
-  dmarc: false
-  dmarc_policy: null
-  dnssec: false
-  domain: likeplum.com
-  spf: true
-  spf_record: v=spf1 include:spf.protection.outlook.com -all
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: studypool.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Jan 20 14:22:03 2027 GMT
-  host: likeplum.com
-  hsts: false
-  https: true
-  redirects_to: https://www.studypool.com/
-  tls_version: TLSv1.3
-- cert_expires: Oct  9 23:40:36 2026 GMT
+- cert_expires: Feb  5 02:11:25 2027 GMT
   host: studypool.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Likeplum Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Likeplum, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Likeplum, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Likeplum
 provider_slug: likeplum
 slug: likeplum-domain-security
 source_filename: likeplum-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml hosts (likeplum.com + successor studypool.com)\nnotes: >-\n  likeplum.com still resolves and serves TLS, but 301-redirects all traffic to\n  www.studypool.com, the surviving property of the former Createpool network.\n  Both hosts are probed here.\nhosts:\n- host: likeplum.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 14:22:03 2027 GMT\n  hsts: false\n  redirects_to: https://www.studypool.com/\n- host: studypool.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 23:40:36 2026 GMT\n  hsts: false\ndomains:\n- domain: likeplum.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: v=spf1 include:spf.protection.outlook.com -all\n  dmarc: false\n  dmarc_policy: null\n- domain: studypool.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: studypool.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 02:11:25 2027 GMT\n  hsts: false\ndomains:\n- domain: studypool.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/likeplum/security/likeplum-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

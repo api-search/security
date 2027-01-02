@@ -56,7 +56,7 @@ source_yaml_url: https://artifacts.apis.io/dexi-net/authentication/dexi-net-auth
 summary_line: 2 schemes
 tags:
 - Knowledge Management
-- Personal-Productivity
+- Personal Productivity
 - Note Taking
 - Bookmarking
 - RSS-Feeds

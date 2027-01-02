@@ -1,6 +1,7 @@
 ---
 anonymous_access: false
-api_key_in: []
+api_key_in:
+- header
 api_specs:
 - filename: paga-business-api-openapi.yml
   format: yaml
@@ -26,69 +27,145 @@ api_specs:
   slug: paga-reference-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/paga/openapi/paga-reference-api-openapi.yml
+- filename: paga-airtime-and-data-api-openapi.yml
+  format: yaml
+  label: Paga Airtime and data API
+  slug: paga-airtime-and-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-airtime-and-data-api-openapi.yml
+- filename: paga-bank-transfer-ach-wire-and-swift-api-openapi.yml
+  format: yaml
+  label: Paga Bank Transfer (ACH, Wire and Swift) API
+  slug: paga-bank-transfer-ach-wire-and-swift-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-bank-transfer-ach-wire-and-swift-api-openapi.yml
+- filename: paga-bank-ussd-api-openapi.yml
+  format: yaml
+  label: Paga Bank USSD API
+  slug: paga-bank-ussd-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-bank-ussd-api-openapi.yml
+- filename: paga-bill-payment-api-openapi.yml
+  format: yaml
+  label: Paga Bill payment API
+  slug: paga-bill-payment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-bill-payment-api-openapi.yml
+- filename: paga-checkout-api-openapi.yml
+  format: yaml
+  label: Paga Checkout API
+  slug: paga-checkout-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-checkout-api-openapi.yml
+- filename: paga-direct-debit-open-banking-api-openapi.yml
+  format: yaml
+  label: Paga Direct Debit (Open Banking) API
+  slug: paga-direct-debit-open-banking-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-direct-debit-open-banking-api-openapi.yml
+- filename: paga-dynamic-virtual-account-api-openapi.yml
+  format: yaml
+  label: Paga Dynamic virtual account API
+  slug: paga-dynamic-virtual-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-dynamic-virtual-account-api-openapi.yml
+- filename: paga-money-transfer-api-openapi.yml
+  format: yaml
+  label: Paga Money transfer API
+  slug: paga-money-transfer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-money-transfer-api-openapi.yml
+- filename: paga-paga-wallet-api-openapi.yml
+  format: yaml
+  label: Paga Paga Wallet API
+  slug: paga-paga-wallet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-paga-wallet-api-openapi.yml
+- filename: paga-refunds-api-openapi.yml
+  format: yaml
+  label: Paga Refunds API
+  slug: paga-refunds-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-refunds-api-openapi.yml
+- filename: paga-subsidiary-accounts-api-openapi.yml
+  format: yaml
+  label: Paga Subsidiary Accounts API
+  slug: paga-subsidiary-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-subsidiary-accounts-api-openapi.yml
+- filename: paga-your-business-account-api-openapi.yml
+  format: yaml
+  label: Paga Your business account API
+  slug: paga-your-business-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/paga/openapi/paga-your-business-account-api-openapi.yml
 auth_types:
-- http
 - apiKey
+- http
 description: ''
 kind: authentication
 layout: security
 mechanism_count: 4
-method: modeled-from-docs
+method: searched
 name: Paga Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Paga secures its APIs with http and apiKey across 4 declared security schemes, as derived from its OpenAPI definitions.
+overview: Paga secures its APIs with apiKey and http across 4 declared security schemes, as derived from its OpenAPI definitions.
 provider_name: Paga
 provider_slug: paga
 scheme_count: 4
 schemes:
-- appliesTo:
-  - Paga Collect API
-  - Paga Direct Debit API
-  description: Collect API and Direct Debit API authenticate with HTTP Basic using base64(publicKey:secretKey) - the account principal (public key) and credential (secret key).
-  name: basic_auth
+- description: Collect API and Direct Debit API use HTTP Basic authentication with base64(publicKey:secretKey), where publicKey is the account principal and secretKey is the account credential.
+  name: basicAuth
   scheme: basic
   sources:
-  - https://developer-docs.paga.com/docs/paga-collect-api
+  - openapi/paga-business-api-openapi.yml
+  - openapi/paga-collect-api-openapi.yml
+  - openapi/paga-direct-debit-api-openapi.yml
+  - openapi/paga-engine-openapi.yml
+  - openapi/paga-reference-api-openapi.yml
   type: http
-- appliesTo:
-  - Paga Business API
-  description: Business API public key (principal / merchant public ID), sent as a header.
-  headerName: principal
+- description: Business API public key (principal / merchant public ID).
   in: header
-  name: principal
+  name: pagaPrincipal
+  parameter: principal
   sources:
-  - https://developer-docs.paga.com/docs/introduction
+  - openapi/paga-business-api-openapi.yml
+  - openapi/paga-collect-api-openapi.yml
+  - openapi/paga-direct-debit-api-openapi.yml
+  - openapi/paga-engine-openapi.yml
+  - openapi/paga-reference-api-openapi.yml
   type: apiKey
-- appliesTo:
-  - Paga Business API
-  description: Business API secret key (credential / password), sent as a header.
-  headerName: credentials
+- description: Business API secret key (credential / password).
   in: header
-  name: credentials
+  name: pagaCredentials
+  parameter: credentials
   sources:
-  - https://developer-docs.paga.com/docs/introduction
+  - openapi/paga-business-api-openapi.yml
+  - openapi/paga-collect-api-openapi.yml
+  - openapi/paga-direct-debit-api-openapi.yml
+  - openapi/paga-engine-openapi.yml
+  - openapi/paga-reference-api-openapi.yml
   type: apiKey
-- appliesTo:
-  - Paga Business API
-  - Paga Collect API
-  - Paga Direct Debit API
-  description: 'Every operation additionally requires a SHA-512 hash header computed over an operation-specific ordered concatenation of request parameters followed by the account hash key (HMAC key from the Business dashboard), joined with no separators. Example order for Deposit To Bank: referenceNumber + amount + destinationBankUUID + destinationBankAccountNumber + hashKey. The hash key itself is never transmitted.'
-  headerName: hash
+- description: SHA-512 hash of an operation-specific ordered concatenation of request parameters plus the account hash key. Required on every operation.
   in: header
-  name: hash
+  name: pagaHash
+  parameter: hash
   sources:
-  - https://developer-docs.paga.com/docs/handling-hash
+  - openapi/paga-business-api-openapi.yml
+  - openapi/paga-collect-api-openapi.yml
+  - openapi/paga-direct-debit-api-openapi.yml
+  - openapi/paga-reference-api-openapi.yml
   type: apiKey
 slug: paga-authentication
 source_filename: paga-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: modeled-from-docs\nsource: https://developer-docs.paga.com/docs/introduction\nsummary:\n  types:\n  - http\n  - apiKey\nschemes:\n- name: basic_auth\n  type: http\n  scheme: basic\n  description: >-\n    Collect API and Direct Debit API authenticate with HTTP Basic using\n    base64(publicKey:secretKey) - the account principal (public key) and\n    credential (secret key).\n  appliesTo:\n  - Paga Collect API\n  - Paga Direct Debit API\n  sources:\n  - https://developer-docs.paga.com/docs/paga-collect-api\n- name: principal\n  type: apiKey\n  in: header\n  headerName: principal\n  description: Business API public key (principal / merchant public ID), sent as a header.\n  appliesTo:\n  - Paga Business API\n  sources:\n  - https://developer-docs.paga.com/docs/introduction\n- name: credentials\n  type: apiKey\n  in: header\n  headerName: credentials\n  description: Business API secret key (credential / password), sent as a header.\n  appliesTo:\n\
-  \  - Paga Business API\n  sources:\n  - https://developer-docs.paga.com/docs/introduction\n- name: hash\n  type: apiKey\n  in: header\n  headerName: hash\n  description: >-\n    Every operation additionally requires a SHA-512 hash header computed over an\n    operation-specific ordered concatenation of request parameters followed by\n    the account hash key (HMAC key from the Business dashboard), joined with no\n    separators. Example order for Deposit To Bank: referenceNumber + amount +\n    destinationBankUUID + destinationBankAccountNumber + hashKey. The hash key\n    itself is never transmitted.\n  appliesTo:\n  - Paga Business API\n  - Paga Collect API\n  - Paga Direct Debit API\n  sources:\n  - https://developer-docs.paga.com/docs/handling-hash\nnotes: >-\n  Credentials (public key, secret key, hash key) are issued from the Paga\n  Business Account dashboard under Developer Tools > API keys, with separate\n  test and live sets. The Business API additionally requires the caller's\
-  \ IP\n  address to be whitelisted before access is granted. Paga Connect is a\n  separate OAuth 2.0 hosted-checkout flow and is not covered by the hash scheme\n  above.\nregions:\n- Nigeria\ncurrency: NGN\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nsource: https://developer-docs.paga.com/docs/authentication + openapi/paga-business-api-openapi.yml, openapi/paga-collect-api-openapi.yml,\n  openapi/paga-direct-debit-api-openapi.yml, openapi/paga-engine-openapi.yml, openapi/paga-reference-api-openapi.yml\nsummary:\n  types:\n  - apiKey\n  - http\n  api_key_in:\n  - header\nschemes:\n- name: basicAuth\n  type: http\n  scheme: basic\n  description: Collect API and Direct Debit API use HTTP Basic authentication with base64(publicKey:secretKey),\n    where publicKey is the account principal and secretKey is the account credential.\n  sources:\n  - openapi/paga-business-api-openapi.yml\n  - openapi/paga-collect-api-openapi.yml\n  - openapi/paga-direct-debit-api-openapi.yml\n  - openapi/paga-engine-openapi.yml\n  - openapi/paga-reference-api-openapi.yml\n- name: pagaPrincipal\n  type: apiKey\n  in: header\n  parameter: principal\n  description: Business API public key (principal / merchant\
+  \ public ID).\n  sources:\n  - openapi/paga-business-api-openapi.yml\n  - openapi/paga-collect-api-openapi.yml\n  - openapi/paga-direct-debit-api-openapi.yml\n  - openapi/paga-engine-openapi.yml\n  - openapi/paga-reference-api-openapi.yml\n- name: pagaCredentials\n  type: apiKey\n  in: header\n  parameter: credentials\n  description: Business API secret key (credential / password).\n  sources:\n  - openapi/paga-business-api-openapi.yml\n  - openapi/paga-collect-api-openapi.yml\n  - openapi/paga-direct-debit-api-openapi.yml\n  - openapi/paga-engine-openapi.yml\n  - openapi/paga-reference-api-openapi.yml\n- name: pagaHash\n  type: apiKey\n  in: header\n  parameter: hash\n  description: SHA-512 hash of an operation-specific ordered concatenation of request parameters plus the account\n    hash key. Required on every operation.\n  sources:\n  - openapi/paga-business-api-openapi.yml\n  - openapi/paga-collect-api-openapi.yml\n  - openapi/paga-direct-debit-api-openapi.yml\n  - openapi/paga-reference-api-openapi.yml\n\
+  docs: https://developer-docs.paga.com/docs/authentication\ndocs_summary:\n  http_basic: Most APIs use HTTP Basic. Only the Business API, on `mypaga.com`, uses credential headers.\n  basic_detail: '`-u` sends `Authorization: Basic base64(publicKey:secretKey)` for you.'\n  business_api: Send your public key and secret key as the `principal` and `credentials` headers, plus the `hash`\n    header.\n  request_signing: 'Every request needs a `hash` header: a SHA-512 hash of specific request values, in a set order,\n    followed by your hash key. Your hash key itself is never sent.'\n  environments: Keys from one environment won’t work in the other.\n  ip_whitelisting: Live server IP addresses must be whitelisted (https://developer-docs.paga.com/docs/ip-whitelisting).\n  oauth: Not used; no OAuth flow is documented for the merchant APIs.\n"
 source_yaml_url: https://artifacts.apis.io/paga/authentication/paga-authentication.yml
-summary_line: http/apiKey · 4 schemes
+summary_line: apiKey/http · 4 schemes
 tags:
 - Payments
 - Mobile Money

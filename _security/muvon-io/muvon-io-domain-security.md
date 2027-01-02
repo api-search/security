@@ -54,7 +54,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
 - Artificial Intelligence
-- Model Context Protocol
+- MCP
 - Code Search
 - Semantic Search
 - AI Agents

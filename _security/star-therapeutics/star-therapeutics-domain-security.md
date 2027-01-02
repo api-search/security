@@ -1,26 +1,35 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: star-therapeutics.com
-  nameservers:
-  - ns59.domaincontrol.com
-  - ns60.domaincontrol.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - docusign
+  - microsoft
+  - openai
 hosts:
-- cert_expires: Sep 30 09:32:46 2026 GMT
+- cert_expires: Jan 26 19:44:07 2027 GMT
   host: star-therapeutics.com
   hsts: false
-  http3: true
-  http_to_https_redirect: 301
   https: true
-  origin: WP Engine (x-powered-by response header observed)
-  server: cloudflare
+  https_record:
+    present: false
   tls_version: TLSv1.3
-  www_redirect: 301 to apex
 hosts_probed: 1
 kind: domain-security
 layout: security
@@ -34,9 +43,7 @@ slug: star-therapeutics-domain-security
 source_filename: star-therapeutics-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-05'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of the star-therapeutics.com host and registrable domain\nnote: >-\n  Probed 2026-08-05 by the API Evangelist enrichment pipeline. Only Star Therapeutics' own host and\n  registrable domain are recorded. The apis.yml humanURL for the content API points at\n  developer.wordpress.org (the upstream WordPress REST handbook that documents the wp/v2 contract);\n  that host is not operated by Star Therapeutics and its posture is deliberately excluded so it is\n  not misattributed to this provider. The site is hosted on WP Engine and fronted by Cloudflare.\n  HTTPS is enforced by redirect (http:// and www. both 301 to https://star-therapeutics.com/) but\n  no Strict-Transport-Security header is sent, so the redirect is the only downgrade protection.\n  No CAA records and no DNSSEC are published; DNS is delegated to GoDaddy (domaincontrol.com).\nhosts:\n- host: star-therapeutics.com\n  https: true\n  tls_version:\
-  \ TLSv1.3\n  cert_expires: Sep 30 09:32:46 2026 GMT\n  hsts: false\n  server: cloudflare\n  origin: WP Engine (x-powered-by response header observed)\n  http_to_https_redirect: 301\n  www_redirect: 301 to apex\n  http3: true\ndomains:\n- domain: star-therapeutics.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  nameservers:\n  - ns59.domaincontrol.com\n  - ns60.domaincontrol.com\nobservations:\n- >-\n  DMARC aggregate reporting is misconfigured. The published record is\n  \"v=DMARC1; p=none; rua=mailto:admin@star-therapeutisc.com; ruf=mailto:admin@star-therapeutics.com\"\n  — the rua (aggregate report) address is a transposed-letter typo of the company's own domain,\n  \"star-therapeutisc.com\", which has no nameservers and does not resolve. Aggregate DMARC reports\n  are therefore being sent to a non-existent domain and are silently lost, while the ruf (forensic)\n  address is spelled correctly. Combined with p=none this means the domain has neither\
-  \ enforcement\n  nor working visibility.\n- No Strict-Transport-Security header on the site root.\n- No Content-Security-Policy header on the site root.\n- No X-Content-Type-Options, X-Frame-Options, Referrer-Policy or Permissions-Policy header on the site root.\n- >-\n  API responses under /wp-json do send x-content-type-options nosniff and x-robots-tag noindex, and\n  expose Access-Control-Expose-Headers for X-WP-Total, X-WP-TotalPages, Link, Jet-Query-Total and\n  Jet-Query-Pages.\n- No /.well-known/security.txt (RFC 9116) published — see well-known/star-therapeutics-well-known.yml.\n- >-\n  No api., developer., docs., status., trust., mcp., support. or portal. subdomain resolves for\n  star-therapeutics.com (NXDOMAIN on all eight).\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: star-therapeutics.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 19:44:07 2027 GMT\n  hsts: false\ndomains:\n- domain: star-therapeutics.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - docusign\n  - microsoft\n  - openai\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/star-therapeutics/security/star-therapeutics-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

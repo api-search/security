@@ -46,7 +46,7 @@ source_yaml_url: https://artifacts.apis.io/mydesigns-io/authentication/mydesigns
 summary_line: 2 schemes
 tags:
 - Company
-- Print On Demand
+- Print on Demand
 - E-Commerce
 - Digital Products
 - Generative AI

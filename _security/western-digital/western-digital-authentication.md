@@ -75,4 +75,11 @@ source_yaml_url: https://artifacts.apis.io/western-digital/authentication/wester
 summary_line: http · 1 scheme
 tags:
 - Fortune 500
+- Storage
+- Hard Drives
+- Data Center
+- Gaming
+- Surveillance
+- Enterprise
+- NAS - Fortune 500
 ---

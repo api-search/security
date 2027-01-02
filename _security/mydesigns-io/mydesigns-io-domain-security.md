@@ -52,7 +52,7 @@ source_yaml_url: https://artifacts.apis.io/mydesigns-io/security/mydesigns-io-do
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- Print On Demand
+- Print on Demand
 - E-Commerce
 - Digital Products
 - Generative AI

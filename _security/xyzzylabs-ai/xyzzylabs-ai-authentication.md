@@ -34,8 +34,8 @@ summary_line: 1 scheme
 tags:
 - Company
 - AI Research
-- Model Context Protocol
-- MCP Servers
+- MCP
+- MCP Server
 - Open Source
 - JavaScript
 - ECMAScript

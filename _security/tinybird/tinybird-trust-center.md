@@ -60,31 +60,31 @@ api_specs:
   slug: tinybird-tokens-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tinybird/openapi/tinybird-tokens-api-openapi.yml
-certification_count: 3
-certifications:
-- SOC 2
-- HIPAA
-- GDPR
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: Tinybird Trust Center
 name_suffix: Trust Center
-overview: Tinybird maintains a public trust center documenting SOC 2, HIPAA, and GDPR compliance.
+overview: Tinybird maintains a public trust center covering its security and compliance posture.
 provider_name: Tinybird
 provider_slug: tinybird
 slug: tinybird-trust-center
 source_filename: tinybird-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://www.tinybird.co/security\nurl: https://www.tinybird.co/security\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://www.tinybird.co/security\n  keywords:\n  - soc 2\n  - soc2\n  - hipaa\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nprobe: true\nsource: https://trust.tinybird.co/\nurl: https://trust.tinybird.co/\nevidence:\n- source: https://trust.tinybird.co/\n  keywords:\n  - soc 2\n  - hipaa\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/tinybird/security/tinybird-trust-center.yml
-summary_line: SOC 2, HIPAA, GDPR
+summary_line: trust center published
 tags:
 - Analytics
 - Data
 - Real-Time
 - SQL
 - Streaming
-trust_url: https://www.tinybird.co/security
+- ClickHouse
+- Database
+- Ingestion
+trust_url: https://trust.tinybird.co/
 ---

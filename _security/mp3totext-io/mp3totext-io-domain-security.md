@@ -46,9 +46,9 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - Transcription
-- Speech To Text
+- Speech-to-Text
 - Audio
 - Artificial Intelligence
 - Subtitles
-- Model Context Protocol
+- MCP
 ---

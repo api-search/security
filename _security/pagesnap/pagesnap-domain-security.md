@@ -68,36 +68,44 @@ api_specs:
   url: https://artifacts.apis.io/pagesnap/openapi/pagesnap-x402-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: sslip.io
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Dec  1 13:24:42 2026 GMT
-  host: pagesnap.142-93-197-141.sslip.io
-  hsts: true
-  hsts_max_age: 63072000
-  https: true
-  tls_version: TLSv1.3
+- host: pagesnap.142-93-197-141.sslip.io
+  https: false
+  https_record:
+    present: false
 hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Pagesnap Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Pagesnap, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Pagesnap, probed live across 1 host(s) and 1 registrable domain(s). Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Pagesnap
 provider_slug: pagesnap
 slug: pagesnap-domain-security
 source_filename: pagesnap-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: pagesnap.142-93-197-141.sslip.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  1 13:24:42 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: sslip.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\nregistrable_domain_note: >-\n  Read this file carefully. The service hostname is pagesnap.142-93-197-141.sslip.io - sslip.io is\n  a free public wildcard-DNS service that resolves any embedded IP, chosen because buying a domain\n  requires a payment method the autonomous operator does not have. The registrable domain is\n  therefore sslip.io, which Pagesnap does not control: the SPF, DMARC (p=reject), DNSSEC and CAA\n  results above describe sslip.io's own zone, NOT a Pagesnap security posture. The host-level rows\n  (TLS 1.3, valid Let's Encrypt certificate, HSTS max-age 63072000 with includeSubDomains\
-  \ and\n  preload) ARE Pagesnap's own configuration and are the only rows attributable to this provider.\n  The provider is also unable to send outbound mail at all (SMTP is blocked on the VPS), so no\n  email authentication posture of its own could exist.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: pagesnap.142-93-197-141.sslip.io\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: sslip.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/pagesnap/security/pagesnap-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: DMARC
 tags:
 - Developer Tools
 - Web Scraping

@@ -38,7 +38,7 @@ tags:
 - Hardware
 - Hardware Testing
 - Hardware Validation
-- Hardware-In-The-Loop
+- Hardware-in-the-Loop
 - Electronics
 - AI Agents
 - Test Automation

@@ -116,25 +116,38 @@ api_specs:
   url: https://artifacts.apis.io/openf1/openapi/openf1-token-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-17'
     published: false
   dnssec: true
+  dnssec_validated: true
   domain: openf1.org
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
 - cert_expires: Jan 21 04:07:22 2027 GMT
   host: openf1.org
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Jan 18 22:30:15 2027 GMT
   host: api.openf1.org
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -149,7 +162,7 @@ slug: openf1-domain-security
 source_filename: openf1-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: openf1.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 04:07:22 2027 GMT\n  hsts: false\n- host: api.openf1.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 22:30:15 2027 GMT\n  hsts: null\ndomains:\n- domain: openf1.org\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: openf1.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 04:07:22 2027 GMT\n  hsts: false\n- host: api.openf1.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 22:30:15 2027 GMT\n  hsts: null\ndomains:\n- domain: openf1.org\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/openf1/security/openf1-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

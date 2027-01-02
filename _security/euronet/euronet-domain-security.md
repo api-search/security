@@ -152,45 +152,77 @@ api_specs:
   url: https://artifacts.apis.io/euronet/openapi/euronet-transaction-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issuewild ";"
-  - 0 issue "letsencrypt.org"
-  - 0 issuewild "amazonaws.com"
-  - 0 issue "digicert.com"
-  - 0 issuewild "digicert.com"
+- bimi: false
+  caa:
+  - 0 issue "amazonaws.com"
+  - 0 iodef "mailto:noc@us.epayworldwide.com"
+  - 0 issuewild "globalsign.com"
   - 0 issuewild "amazon.com"
+  - 0 issuewild ";"
+  - 0 issue "globalsign.com"
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: euronet.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - google
+  - microsoft
+  - openai
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: dandelionpayments.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
 hosts:
 - cert_expires: Jan 31 14:34:27 2027 GMT
   host: www.euronet.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb  6 23:59:59 2027 GMT
   host: public.dandelionpayments.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Jun 21 10:47:59 2027 GMT
   host: xecdapi.xe.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -205,8 +237,8 @@ slug: euronet-domain-security
 source_filename: euronet-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.euronet.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 14:34:27 2027 GMT\n  hsts: false\n- host: public.dandelionpayments.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 23:59:59 2027 GMT\n  hsts: null\n- host: xecdapi.xe.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 21 10:47:59 2027 GMT\n  hsts: null\ndomains:\n- domain: euronet.com\n  dnssec: false\n  caa:\n  - 0 issuewild \";\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"amazonaws.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: dandelionpayments.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n\
-  \    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.euronet.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 14:34:27 2027 GMT\n  hsts: false\n- host: public.dandelionpayments.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 23:59:59 2027 GMT\n  hsts: null\n- host: xecdapi.xe.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 21 10:47:59 2027 GMT\n  hsts: null\ndomains:\n- domain: euronet.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazonaws.com\"\n  - 0 iodef \"mailto:noc@us.epayworldwide.com\"\n  - 0 issuewild \"globalsign.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \";\"\n  - 0 issue \"globalsign.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - google\n  - microsoft\n\
+  \  - openai\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: dandelionpayments.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/euronet/security/euronet-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

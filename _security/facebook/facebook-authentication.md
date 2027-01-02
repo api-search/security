@@ -122,12 +122,6 @@ api_specs:
   slug: facebook-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/facebook/openapi/facebook-users-api-openapi.yml
-- filename: facebook-publishing-api-openapi.yml
-  format: yaml
-  label: Facebook Publishing API
-  slug: facebook-publishing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/facebook/openapi/facebook-publishing-api-openapi.yml
 auth_types:
 - http
 description: ''

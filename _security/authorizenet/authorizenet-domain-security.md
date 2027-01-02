@@ -13,7 +13,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-07'
+    checked: '2026-12-14'
     published: false
   dnssec: false
   domain: authorize.net
@@ -49,7 +49,7 @@ slug: authorizenet-domain-security
 source_filename: authorizenet-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.authorize.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  5 05:27:51 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.authorize.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  5 19:49:37 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.authorize.net\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 10 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: authorize.net\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:hostmaster@visa.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
+source_yaml: "generated: '2026-12-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.authorize.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  5 05:27:51 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.authorize.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  5 19:49:37 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.authorize.net\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 10 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: authorize.net\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:hostmaster@visa.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-14'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/authorizenet/security/authorizenet-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

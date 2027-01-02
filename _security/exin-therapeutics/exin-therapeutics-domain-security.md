@@ -35,7 +35,7 @@ tags:
 - Company
 - Biotechnology
 - Neuroscience
-- NeuroAI
+- Neuro AI
 - Drug Discovery
 - Therapeutics
 - Y Combinator

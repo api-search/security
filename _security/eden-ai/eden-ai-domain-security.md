@@ -482,35 +482,68 @@ api_specs:
   url: https://artifacts.apis.io/eden-ai/openapi/eden-ai-question-answer-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "comodoca.com"
+- bimi: false
+  caa:
   - 0 issue "digicert.com; cansignhttpexchanges=yes"
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog; cansignhttpexchanges=yes"
   - 0 issue "ssl.com"
   - 0 issuewild "comodoca.com"
+  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: reject
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: false
   domain: edenai.co
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa:
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
+- bimi: false
+  caa:
   - 0 issue "amazon.com"
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: edenai.run
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Dec  5 15:04:10 2026 GMT
+- cert_expires: Feb  2 20:09:27 2027 GMT
   host: www.edenai.co
   hsts: true
-  hsts_max_age: 31536000
+  hsts_max_age: 2592000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Jan  4 23:59:59 2027 GMT
+- cert_expires: May 22 23:59:59 2027 GMT
   host: api.edenai.run
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -518,16 +551,17 @@ layout: security
 method: probed
 name: Eden AI Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Eden AI, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Eden AI, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Eden AI
 provider_slug: eden-ai
 slug: eden-ai-domain-security
 source_filename: eden-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.edenai.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  5 15:04:10 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.edenai.run\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  4 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: edenai.co\n  dnssec: false\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: edenai.run\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.edenai.co\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 20:09:27 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: api.edenai.run\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 22 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: edenai.co\n  dnssec: true\n  dnssec_validated: false\n  caa:\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: false\n\
+  \  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: edenai.run\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazon.com\"\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/eden-ai/security/eden-ai-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Artificial Intelligence
 - AI Gateway

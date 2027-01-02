@@ -69,7 +69,6 @@ tags:
 - Video Translation
 - Lip Sync
 - Dubbing
-- Text to Video
 - MCP
-- Pay As You Go
+- Pay-as-you-go
 ---

@@ -37,10 +37,9 @@ tags:
 - Company
 - Artificial Intelligence
 - LLM
-- Large Language Models
 - Inference
 - Fine-Tuning
 - Latency
-- OpenAI Compatible
+- OpenAI-Compatible
 - Y Combinator
 ---

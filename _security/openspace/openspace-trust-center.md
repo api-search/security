@@ -31,5 +31,9 @@ tags:
 - Artificial Intelligence
 - Software-as-a-Service
 - San Francisco
+- Enterprise
+- Construction
+- Machine Learning
+- Reality Capture
 trust_url: https://security.openspace.ai/
 ---

@@ -33,7 +33,7 @@ slug: fama-trust-center
 source_filename: fama-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://trust.fama.io/\nurl: https://trust.fama.io/\ncertifications:\n- SOC 2\nevidence:\n- source: https://trust.fama.io/\n  keywords:\n  - soc 2\n  - trust center\n"
+source_yaml: "generated: '2026-12-14'\nmethod: searched\nprobe: true\nsource: https://trust.fama.io/\nurl: https://trust.fama.io/\ncertifications:\n- SOC 2\nevidence:\n- source: https://trust.fama.io/\n  keywords:\n  - soc 2\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/fama/security/fama-trust-center.yml
 summary_line: SOC 2
 tags:

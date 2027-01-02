@@ -14,47 +14,100 @@ api_specs:
   url: https://artifacts.apis.io/ledge/openapi/ledge-transactions-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: ledge.co
+  mta_sts: false
+  mx: 6
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: false
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - google
+  - microsoft
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: goledge.io
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
-- cert_expires: Sep  5 02:40:20 2026 GMT
+- cert_expires: Mar  1 05:46:54 2027 GMT
   host: www.ledge.co
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov 21 23:59:59 2026 GMT
-  host: api.goledge.io
+- cert_expires: Mar 10 04:43:09 2027 GMT
+  host: app.goledge.io
   hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  hsts_preload: true
+  hsts_max_age: 63072000
   https: true
-  note: 'The generic probe of / returns 404 without the HSTS header; probing the documented API path GET /v1/api/{orgId}/sources returns HTTP 401 with `strict-transport-security: max-age=31536000; includeSubDomains; preload`. Recorded from that observed response.'
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-hosts_probed: 2
+- cert_expires: Feb 16 04:34:10 2027 GMT
+  host: docs.ledge.co
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Ledge Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Ledge, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Ledge, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Ledge
 provider_slug: ledge
 slug: ledge-domain-security
 source_filename: ledge-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ledge.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  5 02:40:20 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.goledge.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 21 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  note: >-\n    The generic probe of / returns 404 without the HSTS header; probing the\n    documented API path GET /v1/api/{orgId}/sources returns HTTP 401 with\n    `strict-transport-security: max-age=31536000; includeSubDomains; preload`.\n    Recorded from that observed response.\ndomains:\n- domain: ledge.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: goledge.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ledge.co\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 05:46:54 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: app.goledge.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 04:43:09 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.ledge.co\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 04:34:10 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: ledge.co\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n\
+  \  txt_verifications:\n  - anthropic\n  - google\n  - microsoft\n  mx: 6\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: goledge.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ledge/security/ledge-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

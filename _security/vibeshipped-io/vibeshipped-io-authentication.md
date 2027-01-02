@@ -1,66 +1,66 @@
 ---
-anonymous_access: false
+anonymous_access: true
 api_key_in: []
 api_specs:
-- filename: vibeshipped-io-agent-tools-api-openapi.yml
-  format: yaml
-  label: Vibe Shipped Agent Tools API
-  slug: vibeshipped-io-agent-tools-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-agent-tools-api-openapi.yml
 - filename: vibeshipped-io-apps-api-openapi.yml
   format: yaml
   label: Vibe Shipped Apps API
   slug: vibeshipped-io-apps-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-apps-api-openapi.yml
-- filename: vibeshipped-io-ard-api-openapi.yml
-  format: yaml
-  label: Vibe Shipped Ard API
-  slug: vibeshipped-io-ard-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-ard-api-openapi.yml
-- filename: vibeshipped-io-ask-api-openapi.yml
-  format: yaml
-  label: Vibe Shipped Ask API
-  slug: vibeshipped-io-ask-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-ask-api-openapi.yml
 - filename: vibeshipped-io-changes-api-openapi.yml
   format: yaml
   label: Vibe Shipped Changes API
   slug: vibeshipped-io-changes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-changes-api-openapi.yml
-- filename: vibeshipped-io-data-api-openapi.yml
-  format: yaml
-  label: Vibe Shipped Data API
-  slug: vibeshipped-io-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-data-api-openapi.yml
 - filename: vibeshipped-io-directory-api-openapi.yml
   format: yaml
   label: Vibe Shipped Directory API
   slug: vibeshipped-io-directory-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-directory-api-openapi.yml
-- filename: vibeshipped-io-harnesses-api-openapi.yml
+- filename: vibeshipped-io-agent-discovery-api-openapi.yml
   format: yaml
-  label: Vibe Shipped Harnesses API
-  slug: vibeshipped-io-harnesses-api
+  label: Vibe Shipped Agent discovery API
+  slug: vibeshipped-io-agent-discovery-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-harnesses-api-openapi.yml
-- filename: vibeshipped-io-tools-api-openapi.yml
+  url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-agent-discovery-api-openapi.yml
+- filename: vibeshipped-io-audit-api-openapi.yml
   format: yaml
-  label: Vibe Shipped Tools API
-  slug: vibeshipped-io-tools-api
+  label: Vibe Shipped Audit API
+  slug: vibeshipped-io-audit-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-tools-api-openapi.yml
+  url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-audit-api-openapi.yml
+- filename: vibeshipped-io-operations-api-openapi.yml
+  format: yaml
+  label: Vibe Shipped Operations API
+  slug: vibeshipped-io-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-operations-api-openapi.yml
+- filename: vibeshipped-io-search-api-openapi.yml
+  format: yaml
+  label: Vibe Shipped Search API
+  slug: vibeshipped-io-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-search-api-openapi.yml
+- filename: vibeshipped-io-submissions-api-openapi.yml
+  format: yaml
+  label: Vibe Shipped Submissions API
+  slug: vibeshipped-io-submissions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-submissions-api-openapi.yml
+- filename: vibeshipped-io-tools-harnesses-api-openapi.yml
+  format: yaml
+  label: Vibe Shipped Tools & harnesses API
+  slug: vibeshipped-io-tools-harnesses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vibeshipped-io/openapi/vibeshipped-io-tools-harnesses-api-openapi.yml
 auth_types: []
-description: 'Authentication: None'
+description: No authentication. The REST API, dataset and MCP server need no API key, token or account.
 kind: authentication
 layout: security
-mechanism_count: 1
+mechanism_count: 0
 method: searched
 name: Vibe Shipped Authentication
 name_suffix: Authentication
@@ -70,14 +70,17 @@ provider_name: Vibe Shipped
 provider_slug: vibeshipped-io
 scheme_count: 1
 schemes:
-- evidence: 'Authentication: None'
+- evidence: 'None. The REST API, dataset and MCP server need no API key, token or account. Do not send credentials. Pricing: free.'
   name: none
-  type: other
+  sources:
+  - 'https://vibeshipped.io/openapi.json (security: [])'
+  - 'https://vibeshipped.io/.well-known/mcp/server-card.json (authentication.required: false)'
+  type: none
 slug: vibeshipped-io-authentication
 source_filename: vibeshipped-io-authentication.yml
 source_heading: Authentication Profile
-source_url: https://vibeshipped.io/agents#hermes
-source_yaml: "generated: '2026-11-28'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://vibeshipped.io/agents#hermes\nsources:\n- https://vibeshipped.io/agents#hermes\ndescription: 'Authentication: None'\nschemes:\n- type: other\n  name: none\n  evidence: 'Authentication: None'\ndocs: https://vibeshipped.io/agents#hermes\n"
+source_url: ''
+source_yaml: "generated: '2026-12-25'\nmethod: searched\nsource: https://vibeshipped.io/developers#authentication\ndescription: No authentication. The REST API, dataset and MCP server need no API key, token or account.\nschemes:\n- type: none\n  name: none\n  evidence: 'None. The REST API, dataset and MCP server need no API key, token or account. Do not send credentials.\n    Pricing: free.'\n  sources:\n  - 'https://vibeshipped.io/openapi.json (security: [])'\n  - 'https://vibeshipped.io/.well-known/mcp/server-card.json (authentication.required: false)'\ndocs: https://vibeshipped.io/developers#authentication\n"
 source_yaml_url: https://artifacts.apis.io/vibeshipped-io/authentication/vibeshipped-io-authentication.yml
 summary_line: 1 scheme
 tags:
@@ -86,4 +89,5 @@ tags:
 - Data
 - Marketplace
 - OpenAPI
+- MCP
 ---

@@ -48,6 +48,7 @@ tags:
 - Company
 - High Performance Computing
 - Cloud Computing
+- Amazon Web Services
 - Benchmarking
 - MCP
 - Developer Tools

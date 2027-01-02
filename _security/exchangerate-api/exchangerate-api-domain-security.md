@@ -68,30 +68,57 @@ api_specs:
   url: https://artifacts.apis.io/exchangerate-api/openapi/exchangerate-api-exchange-rates-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: exchangerate-api.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Jan 10 19:51:14 2027 GMT
+- cert_expires: Feb  8 21:02:07 2027 GMT
   host: www.exchangerate-api.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Jan 10 19:51:14 2027 GMT
+- cert_expires: Feb  8 21:02:07 2027 GMT
   host: v6.exchangerate-api.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - cert_expires: Feb 22 13:09:58 2027 GMT
   host: api.exchangerate-api.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -106,7 +133,8 @@ slug: exchangerate-api-domain-security
 source_filename: exchangerate-api-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.exchangerate-api.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 10 19:51:14 2027 GMT\n  hsts: false\n- host: v6.exchangerate-api.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 10 19:51:14 2027 GMT\n  hsts: false\n- host: api.exchangerate-api.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 13:09:58 2027 GMT\n  hsts: false\ndomains:\n- domain: exchangerate-api.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.exchangerate-api.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 21:02:07 2027 GMT\n  hsts: false\n- host: v6.exchangerate-api.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 21:02:07 2027 GMT\n  hsts: false\n- host: api.exchangerate-api.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 13:09:58 2027 GMT\n  hsts: false\ndomains:\n- domain: exchangerate-api.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n\
+  \  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/exchangerate-api/security/exchangerate-api-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

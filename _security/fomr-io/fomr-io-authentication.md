@@ -118,5 +118,5 @@ tags:
 - MCP
 - AI Agents
 - Surveys
-- No Code
+- No-Code
 ---

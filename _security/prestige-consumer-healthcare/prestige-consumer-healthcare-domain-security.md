@@ -1,26 +1,42 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: prestigeconsumerhealthcare.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct  9 06:37:58 2026 GMT
+- cert_expires: Mar  6 06:51:24 2027 GMT
   host: www.prestigeconsumerhealthcare.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  9 07:01:14 2026 GMT
+- cert_expires: Mar  6 07:04:38 2027 GMT
   host: developer.prestigeconsumerhealthcare.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  9 07:01:14 2026 GMT
+- cert_expires: Mar  6 07:04:38 2027 GMT
   host: api.prestigeconsumerhealthcare.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -35,7 +51,7 @@ slug: prestige-consumer-healthcare-domain-security
 source_filename: prestige-consumer-healthcare-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.prestigeconsumerhealthcare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 06:37:58 2026 GMT\n  hsts: null\n- host: developer.prestigeconsumerhealthcare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 07:01:14 2026 GMT\n  hsts: null\n- host: api.prestigeconsumerhealthcare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 07:01:14 2026 GMT\n  hsts: null\ndomains:\n- domain: prestigeconsumerhealthcare.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.prestigeconsumerhealthcare.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 06:51:24 2027 GMT\n  hsts: null\n- host: developer.prestigeconsumerhealthcare.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 07:04:38 2027 GMT\n  hsts: null\n- host: api.prestigeconsumerhealthcare.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 07:04:38 2027 GMT\n  hsts: null\ndomains:\n- domain: prestigeconsumerhealthcare.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/prestige-consumer-healthcare/security/prestige-consumer-healthcare-domain-security.yml
 summary_line: TLSv1.3
 tags:

@@ -63,6 +63,6 @@ tags:
 - AI Agents
 - MCP
 - Inbox
-- Webhooks
+- Webhook
 - Bulk Email
 ---

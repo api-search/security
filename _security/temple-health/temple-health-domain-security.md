@@ -56,25 +56,42 @@ api_specs:
   url: https://artifacts.apis.io/temple-health/openapi/temple-health-patient-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
+  - 0 issue "entrust.net"
   - 0 issue "letsencrypt.org"
   - 0 issue "digicert.com"
-  - 0 issue "entrust.net"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
   domain: templehealth.org
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - google
+  - microsoft
 hosts:
-- cert_expires: Nov 12 00:46:51 2026 GMT
+- cert_expires: Mar 10 00:02:38 2027 GMT
   host: www.templehealth.org
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb  2 23:59:59 2027 GMT
   host: epicaccess.templehealth.org
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 2
 kind: domain-security
@@ -89,8 +106,7 @@ slug: temple-health-domain-security
 source_filename: temple-health-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-15'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.templehealth.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 12 00:46:51 2026 GMT\n  hsts: false\n- host: epicaccess.templehealth.org\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb  2 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: templehealth.org\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"entrust.net\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\nnotes:\n- 'HSTS discrepancy, observed 2026-08-15: the mechanical probe records hsts:false for epicaccess.templehealth.org\n  because the origin-root 404 page carries no HSTS header. The FHIR API paths on that same host DO return\n  \"strict-transport-security: max-age=31536000; includeSubDomains\" on both 200 and 401 responses. The\n  API surface is HSTS-protected; the host root is not.'\n- 'my.templehealth.org\
-  \ (the myTempleHealth/MyChart portal) is not in the probed host list because it is\n  carried as a PatientPortal property rather than a baseURL. Probed separately 2026-08-15: HTTPS, TLSv1.2,\n  HSTS present with max-age 31536000.'\n- No security.txt on any Temple Health host, so no RFC 9116 contact exists for reporting a finding against\n  these hosts. See well-known/temple-health-well-known.yml.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.templehealth.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 00:02:38 2027 GMT\n  hsts: false\n- host: epicaccess.templehealth.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb  2 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: templehealth.org\n  dnssec: false\n  caa:\n  - 0 issue \"entrust.net\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - google\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/temple-health/security/temple-health-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

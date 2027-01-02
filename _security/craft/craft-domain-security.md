@@ -1,11 +1,18 @@
 ---
+api_specs:
+- filename: craft-openapi-generated.yml
+  format: yaml
+  label: Craft API
+  slug: craft-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/craft/openapi/_ae-authored/craft-openapi-generated.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-13'
     published: false
   dnssec: false
   domain: craft.do
@@ -34,7 +41,7 @@ slug: craft-domain-security
 source_filename: craft-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.craft.do\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 12:51:57 2027 GMT\n  hsts: false\n- host: connect.craft.do\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 06:40:36 2027 GMT\n  hsts: null\ndomains:\n- domain: craft.do\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
+source_yaml: "generated: '2026-12-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.craft.do\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 12:51:57 2027 GMT\n  hsts: false\n- host: connect.craft.do\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 06:40:36 2027 GMT\n  hsts: null\ndomains:\n- domain: craft.do\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-13'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/craft/security/craft-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -368,28 +368,53 @@ api_specs:
   url: https://artifacts.apis.io/fabric-com/openapi/fabric-com-line-items-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: true
   domain: fabric.inc
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - ahrefs
+  - apple
+  - facebook
+  - google
+  - microsoft
+  - notion
+  - openai
+  - postman
 hosts:
-- cert_expires: Sep 13 21:40:32 2026 GMT
+- cert_expires: May 25 18:30:08 2027 GMT
+  host: www.fabric.inc
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Jan 16 22:58:43 2027 GMT
   host: developer.fabric.inc
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 30 23:59:59 2026 GMT
+- cert_expires: Jun  2 00:00:40 2027 GMT
   host: api.fabric.inc
   hsts: null
   https: true
-  tls_version: TLSv1.3
-- cert_expires: Jan 20 23:59:59 2027 GMT
-  host: live.copilot.fabric.inc
-  hsts: false
-  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -397,16 +422,17 @@ layout: security
 method: probed
 name: fabric Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for fabric, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for fabric, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: fabric
 provider_slug: fabric-com
 slug: fabric-com-domain-security
 source_filename: fabric-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.fabric.inc\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 13 21:40:32 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.fabric.inc\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 23:59:59 2026 GMT\n  hsts: null\n- host: live.copilot.fabric.inc\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: fabric.inc\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.fabric.inc\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 25 18:30:08 2027 GMT\n  hsts: false\n- host: developer.fabric.inc\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 22:58:43 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.fabric.inc\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  2 00:00:40 2027 GMT\n  hsts: null\ndomains:\n- domain: fabric.inc\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - ahrefs\n  - apple\n  - facebook\n  - google\n  - microsoft\n  - notion\n  - openai\n  - postman\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked:\
+  \ '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/fabric-com/security/fabric-com-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Commerce
 - Composable Commerce

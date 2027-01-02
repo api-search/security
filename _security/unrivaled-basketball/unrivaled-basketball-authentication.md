@@ -81,7 +81,7 @@ tags:
 - Consumer
 - Basketball
 - Sports
-- Womens Sports
+- Women's Sports
 - Sports Data
 - Media
 - League

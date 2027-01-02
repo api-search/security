@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: trellix-epo-api-openapi.yml
-  format: yaml
-  label: Trellix ePO API
-  slug: trellix-epo-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/trellix/openapi/trellix-epo-api-openapi.yml
 - filename: trellix-action-history-api-openapi.yml
   format: yaml
   label: Trellix Action History API

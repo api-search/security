@@ -24,12 +24,6 @@ api_specs:
   slug: unity-build-targets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/unity/openapi/unity-build-targets-api-openapi.yml
-- filename: unity-builds-api-openapi.yml
-  format: yaml
-  label: Unity Builds API
-  slug: unity-builds-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/unity/openapi/unity-builds-api-openapi.yml
 - filename: unity-config-api-openapi.yml
   format: yaml
   label: Unity Config API
@@ -126,12 +120,6 @@ api_specs:
   slug: unity-player-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/unity/openapi/unity-player-data-api-openapi.yml
-- filename: unity-players-api-openapi.yml
-  format: yaml
-  label: Unity Players API
-  slug: unity-players-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/unity/openapi/unity-players-api-openapi.yml
 - filename: unity-purchases-api-openapi.yml
   format: yaml
   label: Unity Purchases API
@@ -186,32 +174,36 @@ api_specs:
   slug: unity-tickets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/unity/openapi/unity-tickets-api-openapi.yml
-certification_count: 9
+- filename: unity-builds-api-openapi.yml
+  format: yaml
+  label: Unity Builds API
+  slug: unity-builds-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unity/openapi/unity-builds-api-openapi.yml
+- filename: unity-players-api-openapi.yml
+  format: yaml
+  label: Unity Players API
+  slug: unity-players-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unity/openapi/unity-players-api-openapi.yml
+certification_count: 1
 certifications:
 - SOC 2
-- ISO 27001
-- ISO 27017
-- ISO 27018
-- PCI DSS
-- HIPAA
-- FedRAMP
-- GDPR
-- CSA STAR
 description: ''
 kind: trust-center
 layout: security
 name: Unity Trust Center
 name_suffix: Trust Center
-overview: Unity maintains a public trust center documenting SOC 2, ISO 27001, ISO 27017, ISO 27018, PCI DSS, HIPAA, FedRAMP, GDPR, and CSA STAR compliance.
+overview: Unity maintains a public trust center documenting SOC 2 compliance.
 provider_name: Unity
 provider_slug: unity
 slug: unity-trust-center
 source_filename: unity-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://trust.unity.com/\nurl: https://trust.unity.com/\ncertifications:\n- SOC 2\n- ISO 27001\n- ISO 27017\n- ISO 27018\n- PCI DSS\n- HIPAA\n- FedRAMP\n- GDPR\n- CSA STAR\nevidence:\n- source: https://trust.unity.com/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - pci dss\n  - pci-dss\n  - hipaa\n  - fedramp\n  - trust center\n"
+source_yaml: "generated: '2026-12-12'\nmethod: searched\nprobe: true\nsource: https://trust.unity.com/\nurl: https://trust.unity.com/\ncertifications:\n- SOC 2\nevidence:\n- source: https://trust.unity.com/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - pci dss\n  - pci-dss\n  - hipaa\n  - fedramp\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/unity/security/unity-trust-center.yml
-summary_line: SOC 2, ISO 27001, ISO 27017, ISO 27018, PCI DSS, HIPAA, FedRAMP, GDPR, CSA STAR
+summary_line: SOC 2
 tags:
 - Game Development
 - Real-Time 3D

@@ -1,39 +1,54 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
-  dnssec: false
+  dns_aid:
+    agents: []
+    checked: '2026-12-17'
+    index:
+    - alpn:
+      - h2
+      - http/1.1
+      target: www.toonimo.com
+    published: true
+  dnssec: true
+  dnssec_validated: true
   domain: toonimo.com
-  mx: google-workspace
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:_spf.google.com include:26161334.spf03.hubspotemail.net -all
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- host: www.toonimo.com
+- cert_expires: May 12 23:59:59 2027 GMT
+  host: www.toonimo.com
   hsts: true
-  hsts_include_subdomains: true
   hsts_max_age: 31536000
-  hsts_preload: true
-  http_version: '1.1'
   https: true
-  tls_verified: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Toonimo Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Toonimo, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS; 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Toonimo, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
 provider_name: Toonimo
 provider_slug: toonimo
 slug: toonimo-domain-security
 source_filename: toonimo-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: live probe of toonimo.com (curl TLS/HTTP HEAD + dig)\nhosts:\n  - host: www.toonimo.com\n    https: true\n    http_version: \"1.1\"\n    tls_verified: true\n    hsts: true\n    hsts_max_age: 31536000\n    hsts_include_subdomains: true\n    hsts_preload: true\ndomains:\n  - domain: toonimo.com\n    dnssec: false\n    caa: []\n    spf: true\n    spf_record: \"v=spf1 include:_spf.google.com include:26161334.spf03.hubspotemail.net -all\"\n    dmarc: true\n    dmarc_policy: none\n    mx: google-workspace\nnotes: >-\n  HSTS is strong (max-age 31536000, includeSubDomains, preload). No DNSSEC and\n  no CAA records published. SPF present; DMARC published but policy is p=none\n  (monitor-only, not enforcing). Email handled by Google Workspace + HubSpot.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.toonimo.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 12 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: toonimo.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: true\n    index:\n    - target: www.toonimo.com\n      alpn:\n      - h2\n      - http/1.1\n    agents: []\n"
 source_yaml_url: https://artifacts.apis.io/toonimo/security/toonimo-domain-security.yml
-summary_line: HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
 - Digital Adoption

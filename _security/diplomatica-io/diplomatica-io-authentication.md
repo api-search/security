@@ -99,6 +99,6 @@ tags:
 - Geography
 - Demographics
 - MCP
-- JSON API
+- JSON:API
 - AI Agents
 ---

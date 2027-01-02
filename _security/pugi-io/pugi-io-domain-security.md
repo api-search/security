@@ -57,7 +57,7 @@ tags:
 - AI Agents
 - App Builder
 - Website Builder
-- No Code
+- No-Code
 - MCP
 - CLI
 - Security Scanning

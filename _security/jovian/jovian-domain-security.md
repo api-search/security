@@ -35,7 +35,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Education
-- Online Learning
+- E-Learning
 - Data Science
 - Machine Learning
 - Programming Courses

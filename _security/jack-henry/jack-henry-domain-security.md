@@ -230,38 +230,74 @@ api_specs:
   url: https://artifacts.apis.io/jack-henry/openapi/jack-henry-wire-transfers-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: jackhenry.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - atlassian
+  - cisco
+  - docusign
+  - facebook
+  - google
+  - hubspot
+  - twilio
+- bimi: false
+  caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: jackhenry.dev
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Jan 12 20:54:32 2027 GMT
+- cert_expires: Feb 10 23:51:54 2027 GMT
   host: www.jackhenry.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - cert_expires: Feb  3 06:45:39 2027 GMT
   host: jackhenry.dev
   hsts: true
   hsts_max_age: 31556952
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - host: events.jackhenry.com
   https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -275,7 +311,8 @@ slug: jack-henry-domain-security
 source_filename: jack-henry-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.jackhenry.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 20:54:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: jackhenry.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 06:45:39 2027 GMT\n  hsts: true\n  hsts_max_age: 31556952\n- host: events.jackhenry.com\n  https: false\ndomains:\n- domain: jackhenry.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: jackhenry.dev\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.jackhenry.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 23:51:54 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: jackhenry.dev\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 06:45:39 2027 GMT\n  hsts: true\n  hsts_max_age: 31556952\n- host: events.jackhenry.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: jackhenry.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - atlassian\n  - cisco\n  - docusign\n  - facebook\n  - google\n  - hubspot\n  - twilio\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy:\
+  \ reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: jackhenry.dev\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/jack-henry/security/jack-henry-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -54,6 +54,6 @@ tags:
 - Escrow
 - MCP
 - A2A
-- Agent Commerce
+- Agentic Commerce
 - Python
 ---

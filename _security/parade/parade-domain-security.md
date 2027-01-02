@@ -50,28 +50,51 @@ api_specs:
   url: https://artifacts.apis.io/parade/openapi/parade-search-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: parade.ai
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - google
+  - microsoft
+  - openai
+  - slack
 hosts:
-- cert_expires: Sep 25 23:53:34 2026 GMT
+- cert_expires: Jan 29 15:07:06 2027 GMT
   host: parade.ai
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep  9 11:21:37 2026 GMT
-  host: api.capacity.stage.parade.ai
+- cert_expires: Jan 16 12:23:51 2027 GMT
+  host: docs.syndication.parade.ai
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep  3 15:09:01 2026 GMT
-  host: api.syndication.stage.parade.ai
-  hsts: null
+- cert_expires: Feb  7 14:08:47 2027 GMT
+  host: api.capacity.parade.ai
+  hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -86,7 +109,8 @@ slug: parade-domain-security
 source_filename: parade-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: parade.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 23:53:34 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.capacity.stage.parade.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 11:21:37 2026 GMT\n  hsts: false\n- host: api.syndication.stage.parade.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  3 15:09:01 2026 GMT\n  hsts: null\ndomains:\n- domain: parade.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: parade.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 15:07:06 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.syndication.parade.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 12:23:51 2027 GMT\n  hsts: false\n- host: api.capacity.parade.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 14:08:47 2027 GMT\n  hsts: false\ndomains:\n- domain: parade.ai\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - google\n  - microsoft\n  - openai\n  - slack\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n"
 source_yaml_url: https://artifacts.apis.io/parade/security/parade-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -33,18 +33,6 @@ api_specs:
   slug: amazon-medialive-operations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/amazon-medialive/openapi/amazon-medialive-operations-api-openapi.yml
-- filename: amazon-medialive-programs-api-openapi.yml
-  format: yaml
-  label: Amazon MediaLive Medialive Programs API
-  slug: amazon-medialive-programs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amazon-medialive/openapi/amazon-medialive-programs-api-openapi.yml
-- filename: amazon-medialive-schedule-api-openapi.yml
-  format: yaml
-  label: Amazon MediaLive Medialive Schedule API
-  slug: amazon-medialive-schedule-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/amazon-medialive/openapi/amazon-medialive-schedule-api-openapi.yml
 - filename: amazon-medialive-start-api-openapi.yml
   format: yaml
   label: Amazon MediaLive Medialive Start API
@@ -91,4 +79,10 @@ tags:
 - Broadcasting
 - Media Processing
 - Media
+- Media Services
+- Live Video Encoding
+- Broadcast
+- Streaming
+- Cloud Computing
+- Pay-as-you-go
 ---

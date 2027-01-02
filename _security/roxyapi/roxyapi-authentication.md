@@ -169,7 +169,7 @@ tags:
 - Vastu
 - Kabbalah
 - Ayurveda
-- spiritual
+- Spiritual
 - Wellness
 - MCP Server
 - OpenAPI

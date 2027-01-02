@@ -86,7 +86,7 @@ tags:
 - Company
 - E-Commerce
 - Product Personalization
-- Print On Demand
+- Print on Demand
 - Shopify
 - Customization
 - Product Customizer

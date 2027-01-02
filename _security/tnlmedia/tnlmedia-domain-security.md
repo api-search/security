@@ -1,35 +1,63 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: tnlmediagene.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - google
+- bimi: false
+  caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
-  domain: ad2iction.com
-  nameservers: cloudflare
+  dnssec_validated: false
+  domain: prebid.org
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-  spf_record: v=spf1 mx include:amazonses.com include:mailgun.org ?all
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Sep 24 17:07:58 2026 GMT
+- cert_expires: Mar  6 21:21:32 2027 GMT
   host: www.tnlmediagene.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 11 23:59:59 2026 GMT
+- cert_expires: Jan 18 21:28:19 2027 GMT
+  host: docs.prebid.org
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Mar  3 18:39:42 2027 GMT
   host: ads.ad2iction.com
-  hsts: false
+  hsts: null
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Sep 13 11:41:22 2026 GMT
-  host: www.ad2iction.com
-  hsts: false
-  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -44,8 +72,8 @@ slug: tnlmedia-domain-security
 source_filename: tnlmedia-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of the TNL Mediagene and Ad2iction hosts named in apis.yml\nnote: >-\n  docs.prebid.org is the humanURL for the Ad2iction bidder reference but is operated\n  by Prebid.org, not by TNL Mediagene, so it is deliberately excluded from these\n  results — probing it would credit or penalise this company for a domain it does\n  not control.\nhosts:\n- host: www.tnlmediagene.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 24 17:07:58 2026 GMT\n  hsts: false\n- host: ads.ad2iction.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 11 23:59:59 2026 GMT\n  hsts: false\n- host: www.ad2iction.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 13 11:41:22 2026 GMT\n  hsts: false\ndomains:\n- domain: tnlmediagene.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: ad2iction.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record:\
-  \ 'v=spf1 mx include:amazonses.com include:mailgun.org ?all'\n  dmarc: true\n  dmarc_policy: none\n  nameservers: cloudflare\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tnlmediagene.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 21:21:32 2027 GMT\n  hsts: false\n- host: docs.prebid.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 21:28:19 2027 GMT\n  hsts: false\n- host: ads.ad2iction.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 18:39:42 2027 GMT\n  hsts: null\ndomains:\n- domain: tnlmediagene.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: prebid.org\n  dnssec: false\n  dnssec_validated:\
+  \ false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/tnlmedia/security/tnlmedia-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

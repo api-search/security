@@ -57,12 +57,6 @@ api_specs:
   slug: mixrank-ios-sdks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mixrank/openapi/mixrank-ios-sdks-api-openapi.yml
-- filename: mixrank-people-api-openapi.yml
-  format: yaml
-  label: MixRank People API
-  slug: mixrank-people-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mixrank/openapi/mixrank-people-api-openapi.yml
 - filename: mixrank-play-store-apps-api-openapi.yml
   format: yaml
   label: MixRank Play Store Apps API
@@ -114,19 +108,19 @@ provider_name: MixRank
 provider_slug: mixrank
 scheme_count: 1
 schemes:
-- description: API key passed as a URL path segment. Not expressible as a standard OpenAPI apiKey securityScheme (which supports header/query/cookie only), so it is modeled as a server variable in openapi/mixrank-openapi.yml and documented here.
+- description: API key passed as a URL path segment. OpenAPI apiKey schemes only support header, query and cookie, so MixRank models it as the api_key server variable and declares no securitySchemes.
   in: path
   name: ApiKeyPath
   parameter: api_key
   sources:
-  - https://mixrank.com/api/documentation
+  - https://mixrank.com/openapi.json
   type: apiKey
 slug: mixrank-authentication
 source_filename: mixrank-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: searched\nsource: https://mixrank.com/api/documentation\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - path\n  oauth2_flows: []\n  notes: >-\n    MixRank authenticates every request with an API key supplied as a segment of\n    the request URL path (https://api.mixrank.com/v2/json/{api_key}/...), rather\n    than an Authorization header or query parameter. There is no OAuth surface.\n    An API key is obtained by logging in or requesting API access; the /echo\n    endpoint validates a key and /usage reports remaining quota.\nschemes:\n- name: ApiKeyPath\n  type: apiKey\n  in: path\n  parameter: api_key\n  description: >-\n    API key passed as a URL path segment. Not expressible as a standard OpenAPI\n    apiKey securityScheme (which supports header/query/cookie only), so it is\n    modeled as a server variable in openapi/mixrank-openapi.yml and documented\n    here.\n  sources:\n  - https://mixrank.com/api/documentation\nobtain:\n  url:\
-  \ https://mixrank.com/login\n  request_access: https://mixrank.com/get-started/\nvalidate_operation: echo\nusage_operation: getUsage\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nsource:\n- https://mixrank.com/openapi.json\n- https://mixrank.com/api/documentation\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - path\n  oauth2_flows: []\n  notes: MixRank authenticates every request with an API key supplied as a segment of the request URL path (https://api.mixrank.com/v2/json/{api_key}/...),\n    rather than an Authorization header or query parameter. There is no OAuth surface. An API key is obtained by\n    logging in or requesting API access; the /echo endpoint validates a key and /usage reports remaining quota.\nschemes:\n- name: ApiKeyPath\n  type: apiKey\n  in: path\n  parameter: api_key\n  description: API key passed as a URL path segment. OpenAPI apiKey schemes only support header, query and cookie,\n    so MixRank models it as the api_key server variable and declares no securitySchemes.\n  sources:\n  - https://mixrank.com/openapi.json\nobtain:\n  url: https://mixrank.com/login\n  request_access: https://mixrank.com/get-started/\n\
+  validate_operation: get-echo\nusage_operation: get-usage\npermissions:\n  model: Named permissions such as playstore.apps or email.validate.bulk are granted to the user associated with\n    the key; each operation description lists the ones it requires.\n  denied_status: 403\n"
 source_yaml_url: https://artifacts.apis.io/mixrank/authentication/mixrank-authentication.yml
 summary_line: apiKey · 1 scheme
 tags:

@@ -51,7 +51,7 @@ summary_line: 2 schemes
 tags:
 - Text-to-Speech
 - Speech Synthesis
-- AI-voice
+- AI Voice
 - Audio
 - Media
 - Accessibility

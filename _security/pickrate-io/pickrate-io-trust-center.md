@@ -28,7 +28,7 @@ summary_line: SOC 2, GDPR
 tags:
 - Analytics
 - AI Agents
-- Web traffic
+- Web Traffic
 - Agent Monitoring
 trust_url: https://pickrate.io/trust
 ---

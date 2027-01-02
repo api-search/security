@@ -50,7 +50,7 @@ tags:
 - Kubernetes
 - Internal Developer Platform
 - DevOps
-- Cloud Native
+- Cloud-Native
 - Platform Engineering
 - Open Source
 ---

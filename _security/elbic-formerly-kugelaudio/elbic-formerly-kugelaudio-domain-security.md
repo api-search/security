@@ -78,7 +78,7 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - Voice AI
-- Text to Speech
+- Text-to-Speech
 - Speech Recognition
 - Speech to Speech
 - Audio

@@ -35,7 +35,7 @@ domains:
 - caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-12'
     published: false
   dnssec: true
   domain: robinai.com
@@ -58,7 +58,7 @@ slug: robin-ai-domain-security
 source_filename: robin-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: robinai.com\n  https: false\n- host: api.robinai.com\n  https: false\ndomains:\n- domain: robinai.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: robinai.com\n  https: false\n- host: api.robinai.com\n  https: false\ndomains:\n- domain: robinai.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/robin-ai/security/robin-ai-domain-security.yml
 summary_line: DNSSEC
 tags:

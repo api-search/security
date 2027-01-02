@@ -119,24 +119,27 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-12'
+    published: false
   dnssec: true
   domain: census.gov
   spf: true
 hosts:
-- cert_expires: Oct  2 23:56:12 2026 GMT
+- cert_expires: Jan 29 00:29:01 2027 GMT
   host: www.census.gov
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Feb  5 23:59:59 2027 GMT
+- cert_expires: Jan 28 12:27:52 2027 GMT
   host: api.census.gov
   hsts: true
   hsts_max_age: 31536000
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Dec 18 23:59:59 2026 GMT
-  host: tigerweb.geo.census.gov
+  tls_version: TLSv1.3
+- cert_expires: Jan 22 23:59:59 2027 GMT
+  host: geocoding.geo.census.gov
   hsts: true
   hsts_max_age: 31536000
   https: true
@@ -154,7 +157,7 @@ slug: us-census-bureau-domain-security
 source_filename: us-census-bureau-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.census.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 23:56:12 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.census.gov\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb  5 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: tigerweb.geo.census.gov\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 18 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: census.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.census.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 00:29:01 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.census.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 12:27:52 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: geocoding.geo.census.gov\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 22 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: census.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/us-census-bureau/security/us-census-bureau-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
@@ -169,4 +172,5 @@ tags:
 - Government Data
 - Federal Government
 - Population
+- Public APIs
 ---

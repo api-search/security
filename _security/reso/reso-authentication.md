@@ -2,6 +2,49 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: reso-entityevent-api-openapi.yml
+  format: yaml
+  label: RESO (Real Estate Standards Organization) Entityevent API
+  slug: reso-entityevent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reso/openapi/reso-entityevent-api-openapi.yml
+- filename: reso-lookup-api-openapi.yml
+  format: yaml
+  label: RESO (Real Estate Standards Organization) Lookup API
+  slug: reso-lookup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reso/openapi/reso-lookup-api-openapi.yml
+- filename: reso-member-api-openapi.yml
+  format: yaml
+  label: RESO (Real Estate Standards Organization) Member API
+  slug: reso-member-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reso/openapi/reso-member-api-openapi.yml
+- filename: reso-property-api-openapi.yml
+  format: yaml
+  label: RESO (Real Estate Standards Organization) Property API
+  slug: reso-property-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reso/openapi/reso-property-api-openapi.yml
+- filename: reso-resourcenotfound-api-openapi.yml
+  format: yaml
+  label: RESO (Real Estate Standards Organization) Resourcenotfound API
+  slug: reso-resourcenotfound-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reso/openapi/reso-resourcenotfound-api-openapi.yml
+- filename: reso-rules-api-openapi.yml
+  format: yaml
+  label: RESO (Real Estate Standards Organization) Rules API
+  slug: reso-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reso/openapi/reso-rules-api-openapi.yml
+- filename: reso-webhooks-api-openapi.yml
+  format: yaml
+  label: RESO (Real Estate Standards Organization) Webhooks API
+  slug: reso-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/reso/openapi/reso-webhooks-api-openapi.yml
 auth_types:
 - oauth2
 - http

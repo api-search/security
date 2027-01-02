@@ -254,42 +254,70 @@ api_specs:
   url: https://artifacts.apis.io/slack/openapi/slack-user-groups-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-11-25'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: slack.dev
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
-- caa:
-  - 0 issue "amazon.com"
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa:
   - 0 issue "digicert.com; account=455b15ed272bed097725c6ea50e89921fc57379c5338a29305c05771df65fff1"
   - 0 issue "letsencrypt.org; accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/1532134906"
   - 0 iodef "mailto:hostmaster@slack-corp.com"
+  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-11-25'
+    checked: '2026-12-17'
     published: false
   dnssec: true
+  dnssec_validated: true
   domain: slack.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - hubspot
 hosts:
 - cert_expires: Feb  5 13:39:33 2027 GMT
   host: slack.dev
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Jan  5 08:37:07 2027 GMT
+- cert_expires: Mar 10 16:43:46 2027 GMT
   host: api.slack.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb 23 20:08:41 2027 GMT
   host: docs.slack.dev
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -304,8 +332,8 @@ slug: slack-domain-security
 source_filename: slack-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: slack.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 13:39:33 2027 GMT\n  hsts: false\n- host: api.slack.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  5 08:37:07 2027 GMT\n  hsts: false\n- host: docs.slack.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 20:08:41 2027 GMT\n  hsts: false\ndomains:\n- domain: slack.dev\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n- domain: slack.com\n  dnssec: true\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com; account=455b15ed272bed097725c6ea50e89921fc57379c5338a29305c05771df65fff1\"\n  - 0 issue \"letsencrypt.org; accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/1532134906\"\n  - 0 iodef \"mailto:hostmaster@slack-corp.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy:\
-  \ reject\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: slack.dev\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 13:39:33 2027 GMT\n  hsts: false\n- host: api.slack.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 16:43:46 2027 GMT\n  hsts: false\n- host: docs.slack.dev\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 20:08:41 2027 GMT\n  hsts: false\ndomains:\n- domain: slack.dev\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: slack.com\n  dnssec: true\n  dnssec_validated: true\n\
+  \  caa:\n  - 0 issue \"digicert.com; account=455b15ed272bed097725c6ea50e89921fc57379c5338a29305c05771df65fff1\"\n  - 0 issue \"letsencrypt.org; accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/1532134906\"\n  - 0 iodef \"mailto:hostmaster@slack-corp.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - hubspot\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/slack/security/slack-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

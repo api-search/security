@@ -209,7 +209,7 @@ source_yaml_url: https://artifacts.apis.io/evrythng/security/evrythng-domain-sec
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- Internet of Things
+- IoT
 - Product Cloud
 - Digital Identity
 - GS1 Digital Link

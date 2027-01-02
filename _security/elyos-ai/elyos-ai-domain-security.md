@@ -39,7 +39,7 @@ tags:
 - AI Agents
 - Voice AI
 - Field Service Management
-- Trades
+- Trade
 - Customer Service
 - Scheduling
 ---

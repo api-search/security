@@ -176,12 +176,72 @@ api_specs:
   slug: vantage-sh-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vantage-sh/openapi/vantage-sh-workspaces-api-openapi.yml
+- filename: vantage-sh-annotations-api-openapi.yml
+  format: yaml
+  label: Vantage Annotations API
+  slug: vantage-sh-annotations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vantage-sh/openapi/vantage-sh-annotations-api-openapi.yml
+- filename: vantage-sh-customcalculations-api-openapi.yml
+  format: yaml
+  label: Vantage Custom Calculations API
+  slug: vantage-sh-customcalculations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vantage-sh/openapi/vantage-sh-customcalculations-api-openapi.yml
+- filename: vantage-sh-dashboardnotifications-api-openapi.yml
+  format: yaml
+  label: Vantage Dashboard Notifications API
+  slug: vantage-sh-dashboardnotifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vantage-sh/openapi/vantage-sh-dashboardnotifications-api-openapi.yml
+- filename: vantage-sh-enrichmentsources-api-openapi.yml
+  format: yaml
+  label: Vantage Enrichment Sources API
+  slug: vantage-sh-enrichmentsources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vantage-sh/openapi/vantage-sh-enrichmentsources-api-openapi.yml
+- filename: vantage-sh-enrichmentstatistics-api-openapi.yml
+  format: yaml
+  label: Vantage Enrichment Statistics API
+  slug: vantage-sh-enrichmentstatistics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vantage-sh/openapi/vantage-sh-enrichmentstatistics-api-openapi.yml
+- filename: vantage-sh-ingesttokens-api-openapi.yml
+  format: yaml
+  label: Vantage Ingest Tokens API
+  slug: vantage-sh-ingesttokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vantage-sh/openapi/vantage-sh-ingesttokens-api-openapi.yml
+- filename: vantage-sh-networkflowlogs-api-openapi.yml
+  format: yaml
+  label: Vantage Network Flow Logs API
+  slug: vantage-sh-networkflowlogs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vantage-sh/openapi/vantage-sh-networkflowlogs-api-openapi.yml
+- filename: vantage-sh-reportforecasts-api-openapi.yml
+  format: yaml
+  label: Vantage Report Forecasts API
+  slug: vantage-sh-reportforecasts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vantage-sh/openapi/vantage-sh-reportforecasts-api-openapi.yml
+- filename: vantage-sh-scenariomodels-api-openapi.yml
+  format: yaml
+  label: Vantage Scenario Models API
+  slug: vantage-sh-scenariomodels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vantage-sh/openapi/vantage-sh-scenariomodels-api-openapi.yml
 - filename: vantage-sh-access-grants-api-openapi.yml
   format: yaml
   label: Vantage Access Grants API
   slug: vantage-sh-access-grants-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vantage-sh/openapi/vantage-sh-access-grants-api-openapi.yml
+- filename: vantage-sh-access-policies-api-openapi.yml
+  format: yaml
+  label: Vantage Access Policies API
+  slug: vantage-sh-access-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vantage-sh/openapi/vantage-sh-access-policies-api-openapi.yml
 - filename: vantage-sh-anomaly-alerts-api-openapi.yml
   format: yaml
   label: Vantage Anomaly Alerts API

@@ -201,6 +201,48 @@ api_specs:
   slug: virustotal-yara-hunting-rules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/virustotal/openapi/virustotal-yara-hunting-rules-api-openapi.yml
+- filename: virustotal-alert-analysis-api-openapi.yml
+  format: yaml
+  label: VirusTotal Alert Analysis API
+  slug: virustotal-alert-analysis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/virustotal/openapi/virustotal-alert-analysis-api-openapi.yml
+- filename: virustotal-alert-audit-api-openapi.yml
+  format: yaml
+  label: VirusTotal Alert Audit API
+  slug: virustotal-alert-audit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/virustotal/openapi/virustotal-alert-audit-api-openapi.yml
+- filename: virustotal-dtm-alerts-api-openapi.yml
+  format: yaml
+  label: VirusTotal DTM Alerts API
+  slug: virustotal-dtm-alerts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/virustotal/openapi/virustotal-dtm-alerts-api-openapi.yml
+- filename: virustotal-dtm-docs-api-openapi.yml
+  format: yaml
+  label: VirusTotal DTM Docs API
+  slug: virustotal-dtm-docs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/virustotal/openapi/virustotal-dtm-docs-api-openapi.yml
+- filename: virustotal-email-settings-api-openapi.yml
+  format: yaml
+  label: VirusTotal Email Settings API
+  slug: virustotal-email-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/virustotal/openapi/virustotal-email-settings-api-openapi.yml
+- filename: virustotal-monitors-api-openapi.yml
+  format: yaml
+  label: VirusTotal Monitors API
+  slug: virustotal-monitors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/virustotal/openapi/virustotal-monitors-api-openapi.yml
+- filename: virustotal-verified-domains-api-openapi.yml
+  format: yaml
+  label: VirusTotal Verified Domains API
+  slug: virustotal-verified-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/virustotal/openapi/virustotal-verified-domains-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

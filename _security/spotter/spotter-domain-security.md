@@ -1,67 +1,53 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: spotter.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: quarantine
-  dnssec: false
-  domain: spotterstudio.com
-  note: DMARC rua reports route to dmarc@spotter.la, the corporate domain.
-  spf: false
-- caa: []
-  dmarc: true
-  dmarc_policy: quarantine
-  dnssec: false
-  domain: spotter.la
-  note: Corporate domain behind Spotter (privacy policy on www.spotter.com links to spotter.la/privacy-policy); www.spotter.la redirects to www.spotter.com.
-  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Sep 29 22:43:04 2026 GMT
+- cert_expires: Jan 25 23:28:23 2027 GMT
   host: www.spotter.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov  9 18:30:29 2026 GMT
-  host: www.spotterstudio.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  note: Spotter Studio marketing site (Webflow behind Cloudflare)
-  tls_version: TLSv1.3
-- cert_expires: Oct 18 00:21:54 2026 GMT
-  host: app.spotterstudio.com
-  hsts: true
-  hsts_max_age: 63072000
-  https: true
-  note: Spotter Studio single-page application
-  tls_version: TLSv1.3
-- host: help.spotterstudio.com
-  hsts: null
-  https: unknown
-  note: Intercom-hosted help center (CNAME us.intercomhelpcenter.com). The edge refused the TLS handshake from both LibreSSL 3.3.6 and Python/OpenSSL clients (SSLV3_ALERT_HANDSHAKE_FAILURE), so no posture could be recorded. Reachable in a browser; recorded as unknown rather than as a failure.
-  tls_version: null
-hosts_probed: 4
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Spotter Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Spotter, probed live across 4 host(s) and 3 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Spotter, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Spotter
 provider_slug: spotter
 slug: spotter-domain-security
 source_filename: spotter-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + product hosts\nhosts:\n- host: www.spotter.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 22:43:04 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.spotterstudio.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  9 18:30:29 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  note: Spotter Studio marketing site (Webflow behind Cloudflare)\n- host: app.spotterstudio.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 18 00:21:54 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  note: Spotter Studio single-page application\n- host: help.spotterstudio.com\n  https: unknown\n  tls_version: null\n  hsts: null\n  note: >-\n    Intercom-hosted help center (CNAME us.intercomhelpcenter.com). The edge refused the\n    TLS handshake from both LibreSSL 3.3.6 and Python/OpenSSL clients\n    (SSLV3_ALERT_HANDSHAKE_FAILURE), so no posture could\
-  \ be recorded. Reachable in a\n    browser; recorded as unknown rather than as a failure.\ndomains:\n- domain: spotter.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: spotterstudio.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: quarantine\n  note: DMARC rua reports route to dmarc@spotter.la, the corporate domain.\n- domain: spotter.la\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  note: >-\n    Corporate domain behind Spotter (privacy policy on www.spotter.com links to\n    spotter.la/privacy-policy); www.spotter.la redirects to www.spotter.com.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.spotter.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 23:28:23 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: spotter.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/spotter/security/spotter-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -102,6 +102,42 @@ api_specs:
   slug: pydantic-ai-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-oauth-api-openapi.yml
+- filename: pydantic-ai-gateway-api-openapi.yml
+  format: yaml
+  label: PydanticAI Gateway API
+  slug: pydantic-ai-gateway-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-gateway-api-openapi.yml
+- filename: pydantic-ai-integrations-api-openapi.yml
+  format: yaml
+  label: PydanticAI Integrations API
+  slug: pydantic-ai-integrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-integrations-api-openapi.yml
+- filename: pydantic-ai-notification-windows-api-openapi.yml
+  format: yaml
+  label: PydanticAI Notification windows API
+  slug: pydantic-ai-notification-windows-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-notification-windows-api-openapi.yml
+- filename: pydantic-ai-signup-api-openapi.yml
+  format: yaml
+  label: PydanticAI Signup API
+  slug: pydantic-ai-signup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-signup-api-openapi.yml
+- filename: pydantic-ai-slos-api-openapi.yml
+  format: yaml
+  label: PydanticAI SLOs API
+  slug: pydantic-ai-slos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-slos-api-openapi.yml
+- filename: pydantic-ai-trust-policies-api-openapi.yml
+  format: yaml
+  label: PydanticAI Trust Policies API
+  slug: pydantic-ai-trust-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pydantic-ai/openapi/pydantic-ai-trust-policies-api-openapi.yml
 certification_count: 3
 certifications:
 - SOC 2
@@ -119,7 +155,7 @@ slug: pydantic-ai-trust-center
 source_filename: pydantic-ai-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://pydantic.dev/security\nurl: https://pydantic.dev/security\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://pydantic.dev/security\n  keywords:\n  - soc 2\n  - hipaa\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nprobe: true\nsource: https://pydantic.dev/security\nurl: https://pydantic.dev/security\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://pydantic.dev/security\n  keywords:\n  - soc 2\n  - soc2\n  - hipaa\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/pydantic-ai/security/pydantic-ai-trust-center.yml
 summary_line: SOC 2, HIPAA, GDPR
 tags:

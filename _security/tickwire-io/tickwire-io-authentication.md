@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: tickwire-io-openapi.yml
+  format: yaml
+  label: Tickwire API
+  slug: tickwire-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tickwire-io/openapi/tickwire-io-openapi.yml
 auth_types: []
 description: Authentication schemes as published on Tickwire documentation.
 kind: authentication

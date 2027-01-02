@@ -317,11 +317,11 @@ summary_line: apiKey/oauth2 · 2 schemes
 tags:
 - Company
 - Recruiting
-- Applicant Tracking System
+- Applicant Tracking
 - CRM
 - Staffing
 - Artificial Intelligence
-- HR Tech
-- Webhooks
+- Human Resources
+- Webhook
 - MCP
 ---

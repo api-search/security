@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: adagasolutions-lu-mcp-api-openapi.yml
+  format: yaml
+  label: Adaga solutions MCP API
+  slug: adagasolutions-lu-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/adagasolutions-lu/openapi/adagasolutions-lu-mcp-api-openapi.yml
 auth_types: []
 description: Authentication using an Apify API token
 kind: authentication

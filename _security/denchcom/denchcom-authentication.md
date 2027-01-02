@@ -308,7 +308,7 @@ tags:
 - Sales
 - Artificial Intelligence
 - AI Agents
-- Go To Market
+- Go-To-Market
 - Outreach
 - MCP
 ---

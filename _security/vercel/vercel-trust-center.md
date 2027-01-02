@@ -24,6 +24,12 @@ api_specs:
   slug: vercel-models-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vercel/openapi/vercel-models-api-openapi.yml
+- filename: vercel-perimeters-api-openapi.yml
+  format: yaml
+  label: Vercel Perimeters API
+  slug: vercel-perimeters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vercel/openapi/vercel-perimeters-api-openapi.yml
 - filename: vercel-chat-completions-api-openapi.yml
   format: yaml
   label: Vercel Chat Completions API

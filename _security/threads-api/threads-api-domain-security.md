@@ -66,19 +66,19 @@ domains:
   - 0 issue "digicert.com; account=271b0beda0771d006aa3a6c11b05187d456d6c239b46cb5241196095b09c92af"
   dmarc: false
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-12'
     published: false
   dnssec: false
   domain: threads.net
   spf: true
 hosts:
-- cert_expires: Dec 18 23:59:59 2026 GMT
+- cert_expires: Dec 20 23:59:59 2026 GMT
   host: www.threads.net
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec 18 23:59:59 2026 GMT
+- cert_expires: Dec 20 23:59:59 2026 GMT
   host: graph.threads.net
   hsts: null
   https: true
@@ -96,7 +96,7 @@ slug: threads-api-domain-security
 source_filename: threads-api-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.threads.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 18 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: graph.threads.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 18 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: threads.net\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com; account=271b0beda0771d006aa3a6c11b05187d456d6c239b46cb5241196095b09c92af\"\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.threads.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 20 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: graph.threads.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 20 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: threads.net\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com; account=271b0beda0771d006aa3a6c11b05187d456d6c239b46cb5241196095b09c92af\"\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/threads-api/security/threads-api-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:

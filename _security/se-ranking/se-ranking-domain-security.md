@@ -56,23 +56,48 @@ api_specs:
   url: https://artifacts.apis.io/se-ranking/openapi/se-ranking-website-audit-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: seranking.com
+  mta_sts: false
+  mx: 6
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - facebook
+  - google
+  - microsoft
+  - postman
 hosts:
-- cert_expires: Oct 12 22:17:43 2026 GMT
+- cert_expires: Feb  8 05:27:41 2027 GMT
   host: seranking.com
   hsts: true
   hsts_max_age: 15768000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct  8 05:46:42 2026 GMT
+- cert_expires: Feb  5 22:22:58 2027 GMT
   host: api.seranking.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -87,7 +112,7 @@ slug: se-ranking-domain-security
 source_filename: se-ranking-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: seranking.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 12 22:17:43 2026 GMT\n  hsts: true\n  hsts_max_age: 15768000\n- host: api.seranking.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  8 05:46:42 2026 GMT\n  hsts: null\ndomains:\n- domain: seranking.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: seranking.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 05:27:41 2027 GMT\n  hsts: true\n  hsts_max_age: 15768000\n- host: api.seranking.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 22:22:58 2027 GMT\n  hsts: null\ndomains:\n- domain: seranking.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - facebook\n  - google\n  - microsoft\n  - postman\n  mx: 6\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/se-ranking/security/se-ranking-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

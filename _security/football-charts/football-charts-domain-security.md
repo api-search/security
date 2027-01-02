@@ -1,40 +1,54 @@
 ---
+api_specs:
+- filename: football-charts-openapi.yml
+  format: yaml
+  label: Football Charts REST API
+  slug: football-charts-rest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/football-charts/openapi/football-charts-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: football-charts.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa:
-  - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 iodef "mailto:security+caafailure@render.com"
-  - 0 issue "digicert.com"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
-  dmarc: true
-  dmarc_policy: none
-  dnssec: false
-  domain: onrender.com
-  spf: false
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - postman
 hosts:
-- cert_expires: Oct 26 15:29:17 2026 GMT
+- cert_expires: Feb 27 10:28:21 2027 GMT
   host: www.football-charts.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 22 21:54:17 2026 GMT
-  host: footballcharts-backend.onrender.com
+- cert_expires: Feb 19 12:12:56 2027 GMT
+  host: api.football-charts.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov 17 13:36:21 2026 GMT
+- cert_expires: Feb 13 12:00:15 2027 GMT
   host: mcp.football-charts.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -42,15 +56,14 @@ layout: security
 method: probed
 name: Football Charts Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Football Charts, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Football Charts, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Football Charts
 provider_slug: football-charts
 slug: football-charts-domain-security
 source_filename: football-charts-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.football-charts.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 26 15:29:17 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: footballcharts-backend.onrender.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 22 21:54:17 2026 GMT\n  hsts: false\n- host: mcp.football-charts.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 17 13:36:21 2026 GMT\n  hsts: false\ndomains:\n- domain: football-charts.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: onrender.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 iodef \"mailto:security+caafailure@render.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  spf: false\n  dmarc:\
-  \ true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.football-charts.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 10:28:21 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.football-charts.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 12:12:56 2027 GMT\n  hsts: false\n- host: mcp.football-charts.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 12:00:15 2027 GMT\n  hsts: false\ndomains:\n- domain: football-charts.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - postman\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/football-charts/security/football-charts-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

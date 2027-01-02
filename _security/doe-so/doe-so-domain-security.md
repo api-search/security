@@ -40,6 +40,6 @@ tags:
 - Enterprise
 - Productivity
 - Knowledge Management
-- Integrations
+- Integration
 - Y Combinator
 ---

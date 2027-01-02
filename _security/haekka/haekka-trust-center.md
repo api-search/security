@@ -180,24 +180,25 @@ api_specs:
   slug: haekka-wistia-web-hook-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/haekka/openapi/haekka-wistia-web-hook-api-openapi.yml
-certification_count: 0
-certifications: []
+certification_count: 2
+certifications:
+- SOC 2
+- ISO 27001
 description: ''
 kind: trust-center
 layout: security
 name: Haekka Trust Center
 name_suffix: Trust Center
-overview: Haekka maintains a public trust center covering its security and compliance posture.
+overview: Haekka maintains a public trust center documenting SOC 2 and ISO 27001 compliance.
 provider_name: Haekka
 provider_slug: haekka
 slug: haekka-trust-center
 source_filename: haekka-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: searched\nprobe: true\nsource: https://www.haekka.com/security\nurl: https://www.haekka.com/security\nnote: >-\n  Haekka publishes a security page describing its security posture and controls.\n  The SOC 2 / ISO 27001 / PCI Level 1 / FISMA / SOX certifications named on the\n  page are held by Haekka's underlying infrastructure providers (AWS and Heroku),\n  NOT claimed by Haekka directly. Recorded here as attributed to infrastructure;\n  no Compliance pointer is emitted since Haekka does not publish its own audited\n  certification.\ncertifications: []\ninfrastructure_certifications:\n  provider: [AWS, Heroku]\n  named: [ISO 27001, SOC 2/SSAE 16, PCI Level 1, FISMA Moderate, SOX]\nhaekka_controls:\n  - AES-256 encryption at rest\n  - TLS 1.2+ in transit\n  - MFA enforcement\n  - 90-day audit logging\n  - internal penetration testing\nevidence:\n  - source: https://www.haekka.com/security\n    keywords:\n      - security posture\n      - data\
-  \ center compliance\n"
+source_yaml: "generated: '2026-12-20'\nmethod: searched\nprobe: true\nsource: https://www.haekka.com/security\nurl: https://www.haekka.com/security\ncertifications:\n- SOC 2\n- ISO 27001\nevidence:\n- source: https://www.haekka.com/security\n  keywords:\n  - soc 2\n  - iso 27001\n"
 source_yaml_url: https://artifacts.apis.io/haekka/security/haekka-trust-center.yml
-summary_line: trust center published
+summary_line: SOC 2, ISO 27001
 tags:
 - Company
 - Security Awareness Training

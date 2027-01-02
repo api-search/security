@@ -44,39 +44,69 @@ api_specs:
   url: https://artifacts.apis.io/hubilo/openapi/hubilo-user-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: hubilo.com
+  mta_sts: false
+  mx: 7
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - ahrefs
+  - atlassian
+  - google
+  - postman
 hosts:
-- cert_expires: Sep 26 01:13:27 2026 GMT
-  host: hubilo.com
+- host: hubilo.com
+  https: false
+  https_record:
+    present: false
+- cert_expires: Feb  9 08:14:15 2027 GMT
+  host: developer.hubilo.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 14 23:59:59 2026 GMT
+- cert_expires: Mar  1 23:59:59 2027 GMT
   host: api.hubilo.com
   hsts: true
   hsts_max_age: 15552000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: hubilo Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for hubilo, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for hubilo, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: hubilo
 provider_slug: hubilo
 slug: hubilo-domain-security
 source_filename: hubilo-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: hubilo.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 01:13:27 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.hubilo.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 14 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: hubilo.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: hubilo.com\n  https_record:\n    present: false\n  https: false\n- host: developer.hubilo.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 08:14:15 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.hubilo.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  1 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: hubilo.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - ahrefs\n  - atlassian\n  - google\n  - postman\n  mx: 7\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published:\
+  \ false\n"
 source_yaml_url: https://artifacts.apis.io/hubilo/security/hubilo-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

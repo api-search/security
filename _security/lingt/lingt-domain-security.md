@@ -6,7 +6,7 @@ domains:
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-23'
+    checked: '2026-12-20'
     published: false
   dnssec: false
   dnssec_validated: false
@@ -39,7 +39,7 @@ slug: lingt-domain-security
 source_filename: lingt-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lingt.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 13:06:45 2027 GMT\n  hsts: false\ndomains:\n- domain: lingt.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-23'\n    published: false\n"
+source_yaml: "generated: '2026-12-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lingt.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 13:06:45 2027 GMT\n  hsts: false\ndomains:\n- domain: lingt.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-20'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/lingt/security/lingt-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
@@ -47,6 +47,6 @@ tags:
 - Education
 - EdTech
 - Language Learning
-- Assessments
+- Assessment
 - Speaking Practice
 ---

@@ -2,12 +2,12 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: lots-team-openapi-generated.yml
+- filename: lots-team-openapi.yml
   format: yaml
   label: LotsTeam API
   slug: lots-team-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/lots-team/openapi/_ae-authored/lots-team-openapi-generated.yml
+  url: https://artifacts.apis.io/lots-team/openapi/lots-team-openapi.yml
 auth_types: []
 description: Authentication methods for LotsTeam MCP
 kind: authentication

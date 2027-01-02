@@ -58,9 +58,9 @@ summary_line: 1 scheme
 tags:
 - Company
 - AI App Builder
-- Low Code
-- Mobile Apps
-- Web Apps
+- Low-Code
+- Mobile App
+- Web App
 - Visual Development
 - MCP
 - Developer Tools

@@ -260,36 +260,91 @@ api_specs:
   url: https://artifacts.apis.io/block/openapi/block-webhook-subscriptions-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: block.xyz
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - miro
+  - notion
+  - openai
+  - postman
+  - stripe
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: squareup.com
+  mta_sts: false
+  mx: 7
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - facebook
+  - github
+  - google
+  - microsoft
+  - miro
+  - postman
+  - stripe
 hosts:
-- cert_expires: Aug 20 15:48:54 2026 GMT
+- cert_expires: Feb 16 13:03:18 2027 GMT
   host: www.block.xyz
   hsts: true
   hsts_max_age: 631152000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Aug 14 09:11:31 2026 GMT
+- cert_expires: Feb  7 10:59:51 2027 GMT
   host: developer.squareup.com
   hsts: true
   hsts_max_age: 631152000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct  6 22:16:18 2026 GMT
+- cert_expires: Feb  6 22:26:11 2027 GMT
   host: connect.squareup.com
   hsts: true
   hsts_max_age: 631152000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -304,7 +359,8 @@ slug: block-domain-security
 source_filename: block-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.block.xyz\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 20 15:48:54 2026 GMT\n  hsts: true\n  hsts_max_age: 631152000\n- host: developer.squareup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 14 09:11:31 2026 GMT\n  hsts: true\n  hsts_max_age: 631152000\n- host: connect.squareup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 22:16:18 2026 GMT\n  hsts: true\n  hsts_max_age: 631152000\ndomains:\n- domain: block.xyz\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: squareup.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.block.xyz\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 13:03:18 2027 GMT\n  hsts: true\n  hsts_max_age: 631152000\n- host: developer.squareup.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 10:59:51 2027 GMT\n  hsts: true\n  hsts_max_age: 631152000\n- host: connect.squareup.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 22:26:11 2027 GMT\n  hsts: true\n  hsts_max_age: 631152000\ndomains:\n- domain: block.xyz\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - miro\n  - notion\n  - openai\n\
+  \  - postman\n  - stripe\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: squareup.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - facebook\n  - github\n  - google\n  - microsoft\n  - miro\n  - postman\n  - stripe\n  mx: 7\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/block/security/block-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

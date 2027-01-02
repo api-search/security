@@ -1,74 +1,68 @@
 ---
 description: ''
 domains:
-- caa:
-  - 0 issue "globalsign.com"
+- bimi: false
+  caa:
   - 0 issue "amazon.com"
-  - 0 issue "pki.goog"
-  - 0 issue "digicert.com"
+  - 0 issue "globalsign.com"
   - 0 issue "sectigo.com"
   - 0 issue "letsencrypt.org"
+  - 0 issue "digicert.com"
+  - 0 issue "pki.goog"
   dmarc: true
   dmarc_policy: quarantine
-  dmarc_record: v=DMARC1;p=quarantine;pct=100;rua=mailto:dmarc-reports@parsleyhealth.com
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: true
   domain: parsleyhealth.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:helpscoutemail.com include:_spf.google.com include:sendgrid.net include:shops.shopify.com include:mailgun.org ~all
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - atlassian
+  - facebook
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct  3 22:23:12 2026 GMT
-  cert_issuer: Google Trust Services (WR3)
+- cert_expires: Jan 30 06:25:11 2027 GMT
   host: www.parsleyhealth.com
-  hsts: false
+  hsts: true
+  hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 28 23:26:32 2026 GMT
-  cert_issuer: Let's Encrypt (YE1)
+- cert_expires: Feb 25 09:38:49 2027 GMT
   host: store.parsleyhealth.com
   hsts: true
-  hsts_header: max-age=7889238
+  hsts_max_age: 7889238
   https: true
-  note: Shopify-hosted storefront. Carries the only live machine surfaces on this company — the UCP/MCP endpoint and the Storefront GraphQL endpoint.
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  1 16:44:48 2026 GMT
-  cert_issuer: Let's Encrypt (YE2)
-  host: help.parsleyhealth.com
-  hsts: true
-  hsts_header: max-age=31536000; includeSubDomains; preload
-  https: true
-  note: Help Scout Docs help centre.
-  tls_version: TLSv1.3
-- cert_expires: Sep 28 04:18:48 2026 GMT
-  host: my.parsleyhealth.com
-  hsts: false
-  https: true
-  note: authenticated member application (Google Frontend); no HSTS response header observed
-  tls_version: TLSv1.3
-- cert_expires: Sep 18 21:14:35 2026 GMT
-  host: app.parsleyhealth.com
-  hsts: false
-  https: true
-  note: authenticated member application (Google Frontend); no HSTS response header observed
-  tls_version: TLSv1.3
-hosts_probed: 5
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Parsley Health Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Parsley Health, probed live across 5 host(s) and 1 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Parsley Health, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Parsley Health
 provider_slug: parsley-health
 slug: parsley-health-domain-security
 source_filename: parsley-health-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-15'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of every Parsley Health host (2026-08-15; supersedes 2026-08-02)\nnote: >-\n  Re-probed and extended. Two findings changed since the 2026-08-02 pass. First, two hosts\n  previously recorded as \"does not resolve\" actually publish DANGLING CNAME records\n  pointing at deprovisioned infrastructure — api.parsleyhealth.com at a dead Aptible load\n  balancer and docs.parsleyhealth.com at a CloudFront distribution with no addresses. Both\n  are advertised in DNS with nothing behind them. Second, two hosts the earlier pass never\n  saw were added: store.parsleyhealth.com (Shopify) and help.parsleyhealth.com (Help\n  Scout), and both, unlike the marketing site, do send HSTS. The apex marketing site still\n  sends no HSTS header and the zone is still unsigned.\nhosts:\n- host: www.parsleyhealth.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: Google Trust Services (WR3)\n  cert_expires: Oct  3 22:23:12\
-  \ 2026 GMT\n  hsts: false\n- host: store.parsleyhealth.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: Let's Encrypt (YE1)\n  cert_expires: Oct 28 23:26:32 2026 GMT\n  hsts: true\n  hsts_header: max-age=7889238\n  note: >-\n    Shopify-hosted storefront. Carries the only live machine surfaces on this company —\n    the UCP/MCP endpoint and the Storefront GraphQL endpoint.\n- host: help.parsleyhealth.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: Let's Encrypt (YE2)\n  cert_expires: Oct  1 16:44:48 2026 GMT\n  hsts: true\n  hsts_header: max-age=31536000; includeSubDomains; preload\n  note: Help Scout Docs help centre.\n- host: my.parsleyhealth.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 28 04:18:48 2026 GMT\n  hsts: false\n  note: authenticated member application (Google Frontend); no HSTS response header observed\n- host: app.parsleyhealth.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 21:14:35 2026 GMT\n  hsts: false\n  note:\
-  \ authenticated member application (Google Frontend); no HSTS response header observed\ndangling_cnames:\n- host: api.parsleyhealth.com\n  cname: elb-parsley-17779.aptible.in\n  target_dns_status: NXDOMAIN\n  severity_note: >-\n    A CNAME is published for a hostname whose target no longer exists. Nothing answers on\n    this name today. Recorded as an observed DNS fact; no takeover attempt was made and\n    none should be. Withdrawing the record is the provider's fix.\n  probed: '2026-08-15'\n- host: docs.parsleyhealth.com\n  cname: d3sqky83ufbfgj.cloudfront.net\n  target_dns_status: NOERROR, no address records\n  severity_note: >-\n    CNAME published for a CloudFront distribution that returns no addresses. Same posture\n    and same fix as api.parsleyhealth.com.\n  probed: '2026-08-15'\ndomains:\n- domain: parsleyhealth.com\n  dnssec: false\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"sectigo.com\"\
-  \n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_record: 'v=spf1 include:helpscoutemail.com include:_spf.google.com include:sendgrid.net include:shops.shopify.com include:mailgun.org ~all'\n  dmarc: true\n  dmarc_policy: quarantine\n  dmarc_record: 'v=DMARC1;p=quarantine;pct=100;rua=mailto:dmarc-reports@parsleyhealth.com'\nsecurity_txt:\n  published: false\n  probed_hosts: [www.parsleyhealth.com, store.parsleyhealth.com, help.parsleyhealth.com]\n  result: 404 on all\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.parsleyhealth.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 06:25:11 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: store.parsleyhealth.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 09:38:49 2027 GMT\n  hsts: true\n  hsts_max_age: 7889238\ndomains:\n- domain: parsleyhealth.com\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - atlassian\n  - facebook\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n\
+  \  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/parsley-health/security/parsley-health-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
 - Health

@@ -1,50 +1,49 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: false
   domain: jswonemsme.com
-  note: DMARC published at p=none (monitor only), rua=dmarc-reports@jswonemsme.com. No CAA record.
+  mta_sts: false
+  mx: 6
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: none
-  dnssec: false
-  domain: jswonehomes.com
-  note: No SPF TXT record and no DNSSEC DS record. DMARC reports route to dmarc-reports@jswonemsme.com, confirming shared operation with the marketplace domain.
-  spf: false
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct 30 17:42:32 2026 GMT
+- cert_expires: Feb 14 04:21:56 2027 GMT
   host: www.jswonemsme.com
   hsts: false
   https: true
-  note: No Strict-Transport-Security header observed on the JSW One MSME marketplace host.
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 10 05:14:41 2026 GMT
-  host: www.jswonehomes.com
-  hsts: true
-  hsts_header: max-age=31536000; includeSubDomains; preload
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: JSW One Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for JSW One, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for JSW One, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
 provider_name: JSW One
 provider_slug: jsw-one
 slug: jsw-one-domain-security
 source_filename: jsw-one-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of every JSW One consumer web host (no API host exists to probe)\nhosts:\n- host: www.jswonemsme.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 30 17:42:32 2026 GMT\n  hsts: false\n  note: No Strict-Transport-Security header observed on the JSW One MSME marketplace host.\n- host: www.jswonehomes.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 10 05:14:41 2026 GMT\n  hsts: true\n  hsts_header: max-age=31536000; includeSubDomains; preload\ndomains:\n- domain: jswonemsme.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  note: DMARC published at p=none (monitor only), rua=dmarc-reports@jswonemsme.com. No CAA record.\n- domain: jswonehomes.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: none\n  note: No SPF TXT record and no DNSSEC DS record. DMARC reports route to dmarc-reports@jswonemsme.com,\n    confirming\
-  \ shared operation with the marketplace domain.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.jswonemsme.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 04:21:56 2027 GMT\n  hsts: false\ndomains:\n- domain: jswonemsme.com\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 6\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/jsw-one/security/jsw-one-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
+summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Company
 - B2B Commerce

@@ -126,35 +126,169 @@ api_specs:
   slug: provecart-com-x402-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-x402-api-openapi.yml
+- filename: provecart-com-club-api-openapi.yml
+  format: yaml
+  label: ProveCart Club API
+  slug: provecart-com-club-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-club-api-openapi.yml
+- filename: provecart-com-club-test-api-openapi.yml
+  format: yaml
+  label: ProveCart Club Test API
+  slug: provecart-com-club-test-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-club-test-api-openapi.yml
+- filename: provecart-com-digital-service-mandates-api-openapi.yml
+  format: yaml
+  label: ProveCart Digital Service Mandates API
+  slug: provecart-com-digital-service-mandates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-digital-service-mandates-api-openapi.yml
+- filename: provecart-com-emblems-api-openapi.yml
+  format: yaml
+  label: ProveCart Emblems API
+  slug: provecart-com-emblems-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-emblems-api-openapi.yml
+- filename: provecart-com-faces-api-openapi.yml
+  format: yaml
+  label: ProveCart Faces API
+  slug: provecart-com-faces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-faces-api-openapi.yml
+- filename: provecart-com-invoice-mandates-api-openapi.yml
+  format: yaml
+  label: ProveCart Invoice Mandates API
+  slug: provecart-com-invoice-mandates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-invoice-mandates-api-openapi.yml
+- filename: provecart-com-machine-assets-api-openapi.yml
+  format: yaml
+  label: ProveCart Machine Assets API
+  slug: provecart-com-machine-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-machine-assets-api-openapi.yml
+- filename: provecart-com-machine-js-api-openapi.yml
+  format: yaml
+  label: ProveCart Machine.js API
+  slug: provecart-com-machine-js-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-machine-js-api-openapi.yml
+- filename: provecart-com-message-send-api-openapi.yml
+  format: yaml
+  label: ProveCart Message:send API
+  slug: provecart-com-message-send-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-message-send-api-openapi.yml
+- filename: provecart-com-monitor-api-openapi.yml
+  format: yaml
+  label: ProveCart Monitor API
+  slug: provecart-com-monitor-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-monitor-api-openapi.yml
+- filename: provecart-com-okx-api-openapi.yml
+  format: yaml
+  label: ProveCart Okx API
+  slug: provecart-com-okx-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-okx-api-openapi.yml
+- filename: provecart-com-owners-api-openapi.yml
+  format: yaml
+  label: ProveCart Owners API
+  slug: provecart-com-owners-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-owners-api-openapi.yml
+- filename: provecart-com-photos-api-openapi.yml
+  format: yaml
+  label: ProveCart Photos API
+  slug: provecart-com-photos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-photos-api-openapi.yml
+- filename: provecart-com-provecart-verification-api-api-openapi.yml
+  format: yaml
+  label: ProveCart ProveCart Verification API
+  slug: provecart-com-provecart-verification-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-provecart-verification-api-api-openapi.yml
+- filename: provecart-com-robots-txt-api-openapi.yml
+  format: yaml
+  label: ProveCart Robots.txt API
+  slug: provecart-com-robots-txt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-robots-txt-api-openapi.yml
+- filename: provecart-com-unlock-api-openapi.yml
+  format: yaml
+  label: ProveCart Unlock API
+  slug: provecart-com-unlock-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-unlock-api-openapi.yml
+- filename: provecart-com-verify-digital-service-api-openapi.yml
+  format: yaml
+  label: ProveCart Verify Digital Service API
+  slug: provecart-com-verify-digital-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-verify-digital-service-api-openapi.yml
+- filename: provecart-com-verify-invoice-api-openapi.yml
+  format: yaml
+  label: ProveCart Verify Invoice API
+  slug: provecart-com-verify-invoice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-verify-invoice-api-openapi.yml
+- filename: provecart-com-wall-api-openapi.yml
+  format: yaml
+  label: ProveCart Wall API
+  slug: provecart-com-wall-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/provecart-com/openapi/provecart-com-wall-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: provecart.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
 - cert_expires: Feb  1 07:54:16 2027 GMT
   host: provecart.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: Feb  1 21:44:39 2027 GMT
+  host: api.provecart.com
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: ProveCart Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for ProveCart, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for ProveCart, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: ProveCart
 provider_slug: provecart-com
 slug: provecart-com-domain-security
 source_filename: provecart-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-05'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: provecart.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 07:54:16 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: provecart.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: provecart.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 07:54:16 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.provecart.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 21:44:39 2027 GMT\n  hsts: null\ndomains:\n- domain: provecart.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/provecart-com/security/provecart-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

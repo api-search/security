@@ -1,35 +1,17 @@
 ---
 api_specs:
-- filename: hireeli-io-buyer-agent-api-openapi.yml
+- filename: hireeli-io-partner-api-openapi.yml
   format: yaml
-  label: Eli Buyer Agent API
-  slug: hireeli-io-buyer-agent-api
+  label: Eli Partner API
+  slug: hireeli-io-partner-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/hireeli-io/openapi/hireeli-io-buyer-agent-api-openapi.yml
-- filename: hireeli-io-legacy-api-openapi.yml
+  url: https://artifacts.apis.io/hireeli-io/openapi/hireeli-io-partner-api-openapi.yml
+- filename: hireeli-io-hub-api-openapi.yml
   format: yaml
-  label: Eli Legacy API
-  slug: hireeli-io-legacy-api
+  label: Eli Hub public API
+  slug: hireeli-io-hub-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/hireeli-io/openapi/hireeli-io-legacy-api-openapi.yml
-- filename: hireeli-io-own-site-execution-api-openapi.yml
-  format: yaml
-  label: Eli Own-site execution API
-  slug: hireeli-io-own-site-execution-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hireeli-io/openapi/hireeli-io-own-site-execution-api-openapi.yml
-- filename: hireeli-io-public-api-openapi.yml
-  format: yaml
-  label: Eli Public API
-  slug: hireeli-io-public-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hireeli-io/openapi/hireeli-io-public-api-openapi.yml
-- filename: hireeli-io-workspace-reads-api-openapi.yml
-  format: yaml
-  label: Eli Workspace reads API
-  slug: hireeli-io-workspace-reads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/hireeli-io/openapi/hireeli-io-workspace-reads-api-openapi.yml
+  url: https://artifacts.apis.io/hireeli-io/openapi/hireeli-io-hub-api-openapi.yml
 certification_count: 0
 certifications: []
 description: ''
@@ -48,10 +30,12 @@ source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: ht
 source_yaml_url: https://artifacts.apis.io/hireeli-io/security/hireeli-io-trust-center.yml
 summary_line: trust center published
 tags:
+- Agentic Commerce
 - Artificial Intelligence
-- Growth
-- SEO
-- Automation
-- B2B
+- E-Commerce
+- Shopping
+- MCP
+- Product Search
+- Partners
 trust_url: https://www.hireeli.io/trust
 ---

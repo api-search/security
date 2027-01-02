@@ -386,37 +386,85 @@ api_specs:
   url: https://artifacts.apis.io/progress-software/openapi/progress-software-server-info-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: progress.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - amazon-ses
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - miro
+  - openai
+  - postman
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
-  domain: chef.io
+  dnssec_validated: false
+  domain: sharefile.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - dropbox
+  - facebook
+  - google
+  - microsoft
 hosts:
-- cert_expires: Nov  9 23:06:16 2026 GMT
+- cert_expires: Mar  8 00:46:48 2027 GMT
   host: www.progress.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 19 21:53:41 2026 GMT
+- cert_expires: Apr 10 23:59:59 2027 GMT
+  host: api.sharefile.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.2
+- cert_expires: Feb 16 20:13:41 2027 GMT
   host: docs.chef.io
   hsts: true
   hsts_max_age: 2592000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Dec 28 19:40:25 2026 GMT
-  host: automate.chef.io
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -430,7 +478,8 @@ slug: progress-software-domain-security
 source_filename: progress-software-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.progress.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  9 23:06:16 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.chef.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 19 21:53:41 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: automate.chef.io\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 28 19:40:25 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: progress.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: chef.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.progress.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 00:46:48 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.sharefile.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr 10 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.chef.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 20:13:41 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: progress.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - amazon-ses\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - miro\n\
+  \  - openai\n  - postman\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: sharefile.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - dropbox\n  - facebook\n  - google\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/progress-software/security/progress-software-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

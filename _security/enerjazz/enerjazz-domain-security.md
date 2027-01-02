@@ -36,7 +36,7 @@ tags:
 - Company
 - Electric Vehicles
 - Battery Swapping
-- Lithium-ion Batteries
+- Lithium-Ion Batteries
 - Energy Storage
 - India
 ---

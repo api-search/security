@@ -99,7 +99,7 @@ slug: hollyhr-com-trust-center
 source_filename: hollyhr-com-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-11-11'\nmethod: searched\nprobe: true\nsource: https://www.hollyhr.com/security\nurl: https://www.hollyhr.com/security\ncertifications:\n- GDPR\ncertifications_not_held:\n- SOC 2\n- ISO 27001\ncertification_quotes:\n  SOC 2: ification | HollyHR is not currently certified to ISO 27001, SOC 2 or Cyber Essentials,\n    and does not currently publish an external penet\n  ISO 27001: ification | HollyHR is not currently certified to ISO 27001, SOC 2 or Cyber Essentials,\n    and does not currently publish an external penet\nevidence:\n- source: https://www.hollyhr.com/security\n  keywords:\n  - soc 2\n  - iso 27001\n  - gdpr\n"
+source_yaml: "generated: '2026-12-17'\nmethod: searched\nprobe: true\nsource: https://www.hollyhr.com/security\nurl: https://www.hollyhr.com/security\ncertifications:\n- GDPR\ncertifications_not_held:\n- SOC 2\n- ISO 27001\ncertification_quotes:\n  SOC 2: tration-tested? | No. HollyHR is not certified to ISO 27001, SOC 2 or Cyber Essentials\n    and has not had an external penetration test. | I\n  ISO 27001: tration-tested? | No. HollyHR is not certified to ISO 27001, SOC 2 or Cyber Essentials\n    and has not had an external penetration test. | I\nevidence:\n- source: https://www.hollyhr.com/security\n  keywords:\n  - soc 2\n  - iso 27001\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/hollyhr-com/security/hollyhr-com-trust-center.yml
 summary_line: GDPR
 tags:

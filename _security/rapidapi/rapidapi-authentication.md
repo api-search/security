@@ -27,18 +27,6 @@ api_specs:
   slug: rapidapi-authentication-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-authentication-api-openapi.yml
-- filename: rapidapi-categories-api-openapi.yml
-  format: yaml
-  label: RapidAPI Categories API
-  slug: rapidapi-categories-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-categories-api-openapi.yml
-- filename: rapidapi-collections-api-openapi.yml
-  format: yaml
-  label: RapidAPI Collections API
-  slug: rapidapi-collections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-collections-api-openapi.yml
 - filename: rapidapi-definitions-api-openapi.yml
   format: yaml
   label: RapidAPI Definitions API
@@ -135,12 +123,6 @@ api_specs:
   slug: rapidapi-snippets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-snippets-api-openapi.yml
-- filename: rapidapi-subscriptions-api-openapi.yml
-  format: yaml
-  label: RapidAPI Subscriptions API
-  slug: rapidapi-subscriptions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-subscriptions-api-openapi.yml
 - filename: rapidapi-tags-api-openapi.yml
   format: yaml
   label: RapidAPI Tags API
@@ -165,30 +147,12 @@ api_specs:
   slug: rapidapi-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-users-api-openapi.yml
-- filename: rapidapi-apis-api-openapi.yml
-  format: yaml
-  label: RapidAPI APIS API
-  slug: rapidapi-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-apis-api-openapi.yml
-- filename: rapidapi-graph-ql-api-openapi.yml
-  format: yaml
-  label: RapidAPI Graph QL API
-  slug: rapidapi-graph-ql-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-graph-ql-api-openapi.yml
 - filename: access-file-extractor.postman_collection.json
   format: json
   label: Access File Extractor by Flamingo APIs
   slug: flamingo-apis-access-file-extractor
   spec_type: Postman
   url: https://raw.githubusercontent.com/israeldi/flamingo-api-examples/main/postman/access-file-extractor.postman_collection.json
-- filename: openapi.json
-  format: json
-  label: CreativePack by Flamingo APIs
-  slug: flamingo-apis-creativepack
-  spec_type: OpenAPI
-  url: https://creativepack.flamingoapis.synology.me:8443/openapi.json
 - filename: patterncopy-pdf.postman_collection.json
   format: json
   label: PatternCopy PDF by Flamingo APIs
@@ -213,6 +177,36 @@ api_specs:
   slug: flamingo-apis-archiveproof
   spec_type: Postman
   url: https://raw.githubusercontent.com/israeldi/flamingo-api-examples/main/postman/archiveproof.postman_collection.json
+- filename: rapidapi-apis-api-openapi.yml
+  format: yaml
+  label: RapidAPI APIs API
+  slug: rapidapi-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-apis-api-openapi.yml
+- filename: rapidapi-categories-api-openapi.yml
+  format: yaml
+  label: RapidAPI Categories API
+  slug: rapidapi-categories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-categories-api-openapi.yml
+- filename: rapidapi-collections-api-openapi.yml
+  format: yaml
+  label: RapidAPI Collections API
+  slug: rapidapi-collections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-collections-api-openapi.yml
+- filename: rapidapi-graph-ql-api-openapi.yml
+  format: yaml
+  label: RapidAPI Graph QL API
+  slug: rapidapi-graph-ql-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-graph-ql-api-openapi.yml
+- filename: rapidapi-subscriptions-api-openapi.yml
+  format: yaml
+  label: RapidAPI Subscriptions API
+  slug: rapidapi-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-subscriptions-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

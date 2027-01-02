@@ -15,14 +15,14 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "harica.gr"
-  - 0 issuemail "harica.gr"
-  - 0 issue "letsencrypt.org"
   - 0 iodef "mailto:scs-ra@utwente.nl"
+  - 0 issue "letsencrypt.org"
+  - 0 issuemail "harica.gr"
+  - 0 issue "harica.gr"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-13'
     published: false
   dnssec: true
   domain: utwente.nl
@@ -57,7 +57,7 @@ slug: university-of-twente-domain-security
 source_filename: university-of-twente-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.utwente.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 27 05:23:48 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: energydata.utwente.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 02:22:11 2027 GMT\n  hsts: false\n- host: energyapi.utwente.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 02:22:19 2027 GMT\n  hsts: null\ndomains:\n- domain: utwente.nl\n  dnssec: true\n  caa:\n  - 0 issue \"harica.gr\"\n  - 0 issuemail \"harica.gr\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:scs-ra@utwente.nl\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
+source_yaml: "generated: '2026-12-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.utwente.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 27 05:23:48 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: energydata.utwente.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 02:22:11 2027 GMT\n  hsts: false\n- host: energyapi.utwente.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 02:22:19 2027 GMT\n  hsts: null\ndomains:\n- domain: utwente.nl\n  dnssec: true\n  caa:\n  - 0 iodef \"mailto:scs-ra@utwente.nl\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuemail \"harica.gr\"\n  - 0 issue \"harica.gr\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-13'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/university-of-twente/security/university-of-twente-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

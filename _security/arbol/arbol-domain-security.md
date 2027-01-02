@@ -1,56 +1,55 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: arbol.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: false
-  dnssec: true
-  domain: arbol.uk
-  spf: false
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct  1 11:52:44 2026 GMT
+- cert_expires: Jan 27 15:13:53 2027 GMT
   host: www.arbol.io
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 12 13:20:03 2026 GMT
-  host: insurance.arbol.io
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep 12 00:44:23 2026 GMT
-  host: insurance.arbol.uk
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Dec 30 23:59:59 2026 GMT
-  host: app.arbol.io
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 4
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Arbol Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Arbol, probed live across 4 host(s) and 2 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Arbol, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Arbol
 provider_slug: arbol
 slug: arbol-domain-security
 source_filename: arbol-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.arbol.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  1 11:52:44 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: insurance.arbol.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 13:20:03 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: insurance.arbol.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 00:44:23 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: app.arbol.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: arbol.io\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: arbol.uk\n  dnssec: true\n  caa: []\n  spf: false\n  dmarc: false\nx-note: >-\n  www.arbol.io was probed by 0-working/probe-domain-security.py from apis.yml\n  hosts; insurance.arbol.io, insurance.arbol.uk\
-  \ and app.arbol.io were probed\n  manually on the same date because Arbol has no apis[] entries for the script\n  to walk. app.arbol.io — the authenticated broker/agent platform — is the one\n  host with no HSTS header. arbol.uk publishes no SPF or DMARC record.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.arbol.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 15:13:53 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: arbol.io\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/arbol/security/arbol-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

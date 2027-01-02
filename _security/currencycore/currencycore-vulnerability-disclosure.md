@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: currencycore-currencycore-api-openapi.yml
+  format: yaml
+  label: CurrencyCore API
+  slug: currencycore-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/currencycore/openapi/currencycore-currencycore-api-openapi.yml
 - filename: currencycore-ai-api-openapi.yml
   format: yaml
   label: CurrencyCore AI API
@@ -18,12 +24,6 @@ api_specs:
   slug: currencycore-conversion-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/currencycore/openapi/currencycore-conversion-api-openapi.yml
-- filename: currencycore-currencycore-api-openapi.yml
-  format: yaml
-  label: CurrencyCore Currency Core API
-  slug: currencycore-currencycore-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/currencycore/openapi/currencycore-currencycore-api-openapi.yml
 - filename: currencycore-history-api-openapi.yml
   format: yaml
   label: CurrencyCore History API

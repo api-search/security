@@ -80,49 +80,99 @@ api_specs:
   url: https://artifacts.apis.io/roivant-sciences/openapi/roivant-sciences-vitals-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: roivant.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - cisco
+  - docusign
+  - google
+  - microsoft
+  - miro
+  - notion
+  - openai
+  - slack
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: datavant.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
+  - miro
+  - openai
+  - postman
 hosts:
-- cert_expires: Aug 20 21:32:37 2026 GMT
+- cert_expires: Feb 16 20:31:28 2027 GMT
+  host: www.roivant.com
+  hsts: true
+  hsts_max_age: 300
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Feb 16 20:31:28 2027 GMT
   host: roivant.com
   hsts: true
   hsts_max_age: 300
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 16 02:30:59 2026 GMT
+- cert_expires: Feb 10 04:20:20 2027 GMT
   host: www.datavant.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 11 23:59:59 2026 GMT
-  host: api.healthjump.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Roivant Sciences Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Roivant Sciences, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Roivant Sciences, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Roivant Sciences
 provider_slug: roivant-sciences
 slug: roivant-sciences-domain-security
 source_filename: roivant-sciences-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: roivant.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 20 21:32:37 2026 GMT\n  hsts: true\n  hsts_max_age: 300\n- host: www.datavant.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 02:30:59 2026 GMT\n  hsts: false\n- host: api.healthjump.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 11 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: roivant.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: datavant.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.roivant.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 20:31:28 2027 GMT\n  hsts: true\n  hsts_max_age: 300\n- host: roivant.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 20:31:28 2027 GMT\n  hsts: true\n  hsts_max_age: 300\n- host: www.datavant.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 04:20:20 2027 GMT\n  hsts: false\ndomains:\n- domain: roivant.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - cisco\n  - docusign\n  - google\n  - microsoft\n  - miro\n  - notion\n  - openai\n  - slack\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n\
+  \  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: datavant.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  - miro\n  - openai\n  - postman\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/roivant-sciences/security/roivant-sciences-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

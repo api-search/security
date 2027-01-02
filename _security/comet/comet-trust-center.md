@@ -252,6 +252,54 @@ api_specs:
   slug: comet-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/comet/openapi/comet-workspaces-api-openapi.yml
+- filename: comet-agent-insights-enrollment-api-openapi.yml
+  format: yaml
+  label: Comet Agent Insights enrollment API
+  slug: comet-agent-insights-enrollment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-agent-insights-enrollment-api-openapi.yml
+- filename: comet-analytics-queries-api-openapi.yml
+  format: yaml
+  label: Comet Analytics queries API
+  slug: comet-analytics-queries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-analytics-queries-api-openapi.yml
+- filename: comet-dashboard-saved-queries-api-openapi.yml
+  format: yaml
+  label: Comet Dashboard saved queries API
+  slug: comet-dashboard-saved-queries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-dashboard-saved-queries-api-openapi.yml
+- filename: comet-guardrail-models-api-openapi.yml
+  format: yaml
+  label: Comet Guardrail models API
+  slug: comet-guardrail-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-guardrail-models-api-openapi.yml
+- filename: comet-guardrail-policies-api-openapi.yml
+  format: yaml
+  label: Comet Guardrail policies API
+  slug: comet-guardrail-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-guardrail-policies-api-openapi.yml
+- filename: comet-model-prices-api-openapi.yml
+  format: yaml
+  label: Comet Model Prices API
+  slug: comet-model-prices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-model-prices-api-openapi.yml
+- filename: comet-topics-api-openapi.yml
+  format: yaml
+  label: Comet Topics API
+  slug: comet-topics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-topics-api-openapi.yml
+- filename: comet-views-api-openapi.yml
+  format: yaml
+  label: Comet Views API
+  slug: comet-views-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-views-api-openapi.yml
 certification_count: 2
 certifications:
 - SOC 2

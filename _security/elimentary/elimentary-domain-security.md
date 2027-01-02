@@ -38,7 +38,7 @@ tags:
 - Artificial Intelligence
 - AI Agents
 - Private Credit
-- Structured Credit
+- Structured-Credit
 - Fund Operations
 - Financial Services
 - Portfolio Monitoring

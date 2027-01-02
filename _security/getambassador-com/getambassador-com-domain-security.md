@@ -58,5 +58,5 @@ tags:
 - Affiliate Marketing
 - Customer Loyalty
 - Marketing Automation
-- SaaS
+- Software-as-a-Service
 ---

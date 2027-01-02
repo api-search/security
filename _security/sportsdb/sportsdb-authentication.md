@@ -57,6 +57,48 @@ api_specs:
   slug: sportsdb-seasons-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sportsdb/openapi/sportsdb-seasons-api-openapi.yml
+- filename: sportsdb-v2-api-all-api-openapi.yml
+  format: yaml
+  label: TheSportsDB V2 API All API
+  slug: sportsdb-v2-api-all-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sportsdb/openapi/sportsdb-v2-api-all-api-openapi.yml
+- filename: sportsdb-v2-api-filter-api-openapi.yml
+  format: yaml
+  label: TheSportsDB V2 API Filter API
+  slug: sportsdb-v2-api-filter-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sportsdb/openapi/sportsdb-v2-api-filter-api-openapi.yml
+- filename: sportsdb-v2-api-list-api-openapi.yml
+  format: yaml
+  label: TheSportsDB V2 API List API
+  slug: sportsdb-v2-api-list-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sportsdb/openapi/sportsdb-v2-api-list-api-openapi.yml
+- filename: sportsdb-v2-api-livescores-api-openapi.yml
+  format: yaml
+  label: TheSportsDB V2 API Livescores API
+  slug: sportsdb-v2-api-livescores-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sportsdb/openapi/sportsdb-v2-api-livescores-api-openapi.yml
+- filename: sportsdb-v2-api-lookup-api-openapi.yml
+  format: yaml
+  label: TheSportsDB V2 API Lookup API
+  slug: sportsdb-v2-api-lookup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sportsdb/openapi/sportsdb-v2-api-lookup-api-openapi.yml
+- filename: sportsdb-v2-api-schedule-api-openapi.yml
+  format: yaml
+  label: TheSportsDB V2 API Schedule API
+  slug: sportsdb-v2-api-schedule-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sportsdb/openapi/sportsdb-v2-api-schedule-api-openapi.yml
+- filename: sportsdb-v2-api-search-api-openapi.yml
+  format: yaml
+  label: TheSportsDB V2 API Search API
+  slug: sportsdb-v2-api-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/sportsdb/openapi/sportsdb-v2-api-search-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

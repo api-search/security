@@ -200,23 +200,46 @@ api_specs:
   url: https://artifacts.apis.io/posit/openapi/posit-vanity-urls-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: posit.co
+  mta_sts: true
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - adobe
+  - anthropic
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - miro
+  - stripe
 hosts:
 - cert_expires: Mar  9 23:59:59 2027 GMT
   host: posit.co
   hsts: true
   hsts_max_age: 31622400
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Jan 31 23:59:59 2027 GMT
   host: docs.posit.co
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -231,7 +254,7 @@ slug: posit-domain-security
 source_filename: posit-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-03'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: posit.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31622400\n- host: docs.posit.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: posit.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: posit.co\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31622400\n- host: docs.posit.co\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: posit.co\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - miro\n  - stripe\n  mx: 5\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/posit/security/posit-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

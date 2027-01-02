@@ -152,36 +152,64 @@ api_specs:
   url: https://artifacts.apis.io/tightly-io/openapi/tightly-io-wholesale-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-11-26'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: tightly.io
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
+  - slack
+  - twilio
 hosts:
 - cert_expires: Feb  8 06:55:25 2027 GMT
   host: tightly.io
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: May 25 07:07:32 2027 GMT
+  host: docs.tightly.io
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Jun  4 07:38:09 2027 GMT
+  host: api.app.tightly.io
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Tightly Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Tightly, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Tightly, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Tightly
 provider_slug: tightly-io
 slug: tightly-io-domain-security
 source_filename: tightly-io-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: tightly.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 06:55:25 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: tightly.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-11-26'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: tightly.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 06:55:25 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.tightly.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 25 07:07:32 2027 GMT\n  hsts: false\n- host: api.app.tightly.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  4 07:38:09 2027 GMT\n  hsts: null\ndomains:\n- domain: tightly.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - microsoft\n  - slack\n  - twilio\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/tightly-io/security/tightly-io-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

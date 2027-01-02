@@ -116,7 +116,7 @@ tags:
 - Verification Codes
 - Twilio
 - Telnyx
-- Webhooks
+- Webhook
 - AI Agents
 - MCP
 ---

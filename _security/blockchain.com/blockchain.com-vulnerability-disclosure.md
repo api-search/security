@@ -60,12 +60,6 @@ api_specs:
   slug: blockchain.com-unauthenticated-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/blockchain.com/openapi/blockchain.com-unauthenticated-api-openapi.yml
-- filename: blockchain-com-asyncapi.yml
-  format: yaml
-  label: Blockchain.com WebSocket APIs
-  slug: blockchaincom-websocket-apis
-  spec_type: AsyncAPI
-  url: https://artifacts.apis.io/blockchain.com/asyncapi/blockchain-com-asyncapi.yml
 - filename: blockchain.com-addresses-api-openapi.yml
   format: yaml
   label: Blockchain.com Addresses API

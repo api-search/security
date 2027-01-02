@@ -246,43 +246,191 @@ api_specs:
   slug: workos-workos-connect-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/workos/openapi/workos-workos-connect-api-openapi.yml
+- filename: workos-agents-blueprints-api-openapi.yml
+  format: yaml
+  label: WorkOS Agents.blueprints API
+  slug: workos-agents-blueprints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-agents-blueprints-api-openapi.yml
+- filename: workos-agents-blueprints-tokens-api-openapi.yml
+  format: yaml
+  label: WorkOS Agents.blueprints.tokens API
+  slug: workos-agents-blueprints-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-agents-blueprints-tokens-api-openapi.yml
+- filename: workos-agents-instances-api-openapi.yml
+  format: yaml
+  label: WorkOS Agents.instances API
+  slug: workos-agents-instances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-agents-instances-api-openapi.yml
+- filename: workos-agents-registrations-api-openapi.yml
+  format: yaml
+  label: WorkOS Agents.registrations API
+  slug: workos-agents-registrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-agents-registrations-api-openapi.yml
+- filename: workos-agents-sessions-api-openapi.yml
+  format: yaml
+  label: WorkOS Agents.sessions API
+  slug: workos-agents-sessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-agents-sessions-api-openapi.yml
+- filename: workos-client-api-openapi.yml
+  format: yaml
+  label: WorkOS Client API
+  slug: workos-client-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-client-api-openapi.yml
+- filename: workos-organizations-authorized-applications-api-openapi.yml
+  format: yaml
+  label: WorkOS Organizations.authorized Applications API
+  slug: workos-organizations-authorized-applications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-organizations-authorized-applications-api-openapi.yml
+- filename: workos-organizations-data-providers-api-openapi.yml
+  format: yaml
+  label: WorkOS Organizations.data Providers API
+  slug: workos-organizations-data-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-organizations-data-providers-api-openapi.yml
+- filename: workos-organizations-issuer-trusts-api-openapi.yml
+  format: yaml
+  label: WorkOS Organizations.issuer Trusts API
+  slug: workos-organizations-issuer-trusts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-organizations-issuer-trusts-api-openapi.yml
+- filename: workos-organizations-it-contacts-api-openapi.yml
+  format: yaml
+  label: WorkOS Organizations.it Contacts API
+  slug: workos-organizations-it-contacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-organizations-it-contacts-api-openapi.yml
+- filename: workos-platform-teams-api-openapi.yml
+  format: yaml
+  label: WorkOS Platform.teams API
+  slug: workos-platform-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-platform-teams-api-openapi.yml
+- filename: workos-protected-resources-api-openapi.yml
+  format: yaml
+  label: WorkOS Protected Resources API
+  slug: workos-protected-resources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-protected-resources-api-openapi.yml
+- filename: workos-user-management-authkit-oauth-resources-api-openapi.yml
+  format: yaml
+  label: WorkOS User Management.authkit OAUTH Resources API
+  slug: workos-user-management-authkit-oauth-resources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-user-management-authkit-oauth-resources-api-openapi.yml
+- filename: workos-user-management-logout-uris-api-openapi.yml
+  format: yaml
+  label: WorkOS User Management.logout Uris API
+  slug: workos-user-management-logout-uris-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-user-management-logout-uris-api-openapi.yml
+- filename: workos-user-management-waitlists-api-openapi.yml
+  format: yaml
+  label: WorkOS User Management.waitlists API
+  slug: workos-user-management-waitlists-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-user-management-waitlists-api-openapi.yml
+- filename: workos-vault-api-openapi.yml
+  format: yaml
+  label: WorkOS Vault API
+  slug: workos-vault-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workos/openapi/workos-vault-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: false
   domain: workos.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa:
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
+  - openai
+  - postman
+  - slack
+  - stripe
+- bimi: false
+  caa:
+  - 0 issue "amazon.com"
+  - 0 issue "comodoca.com"
+  - 0 issue "digicert.com; cansignhttpexchanges=yes"
+  - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog; cansignhttpexchanges=yes"
   - 0 issue "ssl.com"
-  - 0 issuewild "comodoca.com"
-  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
-  - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: workos-test.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Sep  2 19:29:52 2026 GMT
+- cert_expires: Feb 16 20:04:19 2027 GMT
   host: workos.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep  4 07:11:00 2026 GMT
+- cert_expires: Feb  4 17:09:26 2027 GMT
   host: api.workos.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct  9 10:20:32 2026 GMT
+- cert_expires: Feb  4 16:21:01 2027 GMT
   host: api.workos-test.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -297,8 +445,8 @@ slug: workos-domain-security
 source_filename: workos-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: workos.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  2 19:29:52 2026 GMT\n  hsts: false\n- host: api.workos.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  4 07:11:00 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.workos-test.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 10:20:32 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: workos.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: workos-test.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy:\
-  \ none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: workos.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 20:04:19 2027 GMT\n  hsts: false\n- host: api.workos.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 17:09:26 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.workos-test.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 16:21:01 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: workos.com\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n\
+  \  - apple\n  - atlassian\n  - google\n  - microsoft\n  - openai\n  - postman\n  - slack\n  - stripe\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: workos-test.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/workos/security/workos-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

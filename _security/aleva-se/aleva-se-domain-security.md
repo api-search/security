@@ -104,35 +104,62 @@ api_specs:
   url: https://artifacts.apis.io/aleva-se/openapi/aleva-se-web-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: false
   domain: aleva.se
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Dec 26 17:41:29 2026 GMT
+- cert_expires: Feb  5 01:50:40 2027 GMT
   host: aleva.se
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: Feb  3 06:27:31 2027 GMT
+  host: api.aleva.se
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Feb  3 00:13:32 2027 GMT
+  host: dev-api.aleva.se
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Aleva Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Aleva, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Aleva, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
 provider_name: Aleva
 provider_slug: aleva-se
 slug: aleva-se-domain-security
 source_filename: aleva-se-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-01'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: aleva.se\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 26 17:41:29 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: aleva.se\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: aleva.se\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 01:50:40 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.aleva.se\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 06:27:31 2027 GMT\n  hsts: null\n- host: dev-api.aleva.se\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 00:13:32 2027 GMT\n  hsts: null\ndomains:\n- domain: aleva.se\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/aleva-se/security/aleva-se-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Swedish
 - Data Infrastructure

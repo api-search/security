@@ -37,7 +37,7 @@ tags:
 - Agriculture
 - Food Supply Chain
 - Produce
-- Restaurants
+- Restaurant
 - Food Waste
 - India
 ---

@@ -1,17 +1,30 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: osgeo.org
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Dec 15 15:47:00 2026 GMT
+- cert_expires: Feb 13 17:43:22 2027 GMT
   host: www.osgeo.org
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -26,7 +39,7 @@ slug: open-source-geospatial-foundation-osgeo-domain-security
 source_filename: open-source-geospatial-foundation-osgeo-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.osgeo.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 15 15:47:00 2026 GMT\n  hsts: false\ndomains:\n- domain: osgeo.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.osgeo.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 17:43:22 2027 GMT\n  hsts: false\ndomains:\n- domain: osgeo.org\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/open-source-geospatial-foundation-osgeo/security/open-source-geospatial-foundation-osgeo-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

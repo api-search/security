@@ -39,16 +39,16 @@ api_specs:
 description: ''
 domains:
 - caa:
+  - 0 issue "digicert.com"
+  - 0 issue "entrust.net"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
   - 0 issue "ssl.com"
   - 0 issuewild "digicert.com"
-  - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "ssl.com"
-  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-11'
     published: false
   dnssec: false
   domain: pointclickcare.com
@@ -81,7 +81,7 @@ slug: pointclickcare-domain-security
 source_filename: pointclickcare-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.pointclickcare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.pointclickcare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 05:24:54 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.pointclickcare.com\n  https: false\ndomains:\n- domain: pointclickcare.com\n  dnssec: false\n  caa:\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.pointclickcare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.pointclickcare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 05:24:54 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.pointclickcare.com\n  https: false\ndomains:\n- domain: pointclickcare.com\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"entrust.net\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/pointclickcare/security/pointclickcare-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

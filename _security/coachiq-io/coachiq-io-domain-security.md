@@ -51,9 +51,9 @@ tags:
 - Coaching
 - Scheduling
 - Payments
-- Memberships
+- Membership
 - CRM
-- Webhooks
+- Webhook
 - MCP
-- SaaS
+- Software-as-a-Service
 ---

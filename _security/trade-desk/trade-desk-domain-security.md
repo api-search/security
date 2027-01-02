@@ -32,105 +32,77 @@ api_specs:
   url: https://artifacts.apis.io/trade-desk/openapi/trade-desk-third-party-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: thetradedesk.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: adsrvr.org
-  spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: sincera.io
-  spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: uidapi.com
-  spf: false
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - facebook
+  - google
+  - microsoft
+  - miro
+  - openai
+  - stripe
 hosts:
-- cert_expires: Oct 23 20:55:21 2026 GMT
+- cert_expires: Feb 19 03:06:11 2027 GMT
   host: www.thetradedesk.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Apr  2 07:59:59 2027 GMT
+- cert_expires: May 15 23:59:59 2027 GMT
   host: partner.thetradedesk.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Apr  2 07:59:59 2027 GMT
+- cert_expires: May 15 23:59:59 2027 GMT
   host: api.thetradedesk.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Apr  2 07:59:59 2027 GMT
-  host: open.thetradedesk.com
-  hsts: false
-  hsts_max_age: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Apr  2 07:59:59 2027 GMT
-  host: auth.thetradedesk.com
-  hsts: false
-  hsts_max_age: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Apr  2 07:59:59 2027 GMT
-  host: usw-data.adsrvr.org
-  hsts: false
-  hsts_max_age: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Apr  2 07:59:59 2027 GMT
-  host: offlineattrib.adsrvr.org
-  hsts: false
-  hsts_max_age: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Apr  2 07:59:59 2027 GMT
-  host: insight.adsrvr.org
-  hsts: false
-  hsts_max_age: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 27 08:23:39 2026 GMT
-  host: open.sincera.io
-  hsts: false
-  hsts_max_age: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Jan 23 23:59:59 2027 GMT
-  host: prod.uidapi.com
-  hsts: false
-  hsts_max_age: null
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 10
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: The Trade Desk Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for The Trade Desk, probed live across 10 host(s) and 4 registrable domain(s). 10 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for The Trade Desk, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: The Trade Desk
 provider_slug: trade-desk
 slug: trade-desk-domain-security
 source_filename: trade-desk-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.thetradedesk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 20:55:21 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: partner.thetradedesk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  2 07:59:59 2027 GMT\n  hsts: null\n- host: api.thetradedesk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  2 07:59:59 2027 GMT\n  hsts: null\n- host: open.thetradedesk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  2 07:59:59 2027 GMT\n  hsts: false\n  hsts_max_age: null\n- host: auth.thetradedesk.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  2 07:59:59 2027 GMT\n  hsts: false\n  hsts_max_age: null\n- host: usw-data.adsrvr.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  2 07:59:59 2027 GMT\n  hsts: false\n  hsts_max_age: null\n- host: offlineattrib.adsrvr.org\n\
-  \  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  2 07:59:59 2027 GMT\n  hsts: false\n  hsts_max_age: null\n- host: insight.adsrvr.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  2 07:59:59 2027 GMT\n  hsts: false\n  hsts_max_age: null\n- host: open.sincera.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 27 08:23:39 2026 GMT\n  hsts: false\n  hsts_max_age: null\n- host: prod.uidapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 23:59:59 2027 GMT\n  hsts: false\n  hsts_max_age: null\ndomains:\n- domain: thetradedesk.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: adsrvr.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: sincera.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: uidapi.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: reject\nnote: The mechanical probe\
-  \ caps at three hosts and one registrable domain. The additional hosts and domains\n  below were probed by hand on 2026-08-13 with the same method, to cover the API, auth, data-ingest, OpenSincera\n  and UID2 operator surfaces. No HSTS on any host except www.thetradedesk.com; no CAA and no DNSSEC on\n  any Trade Desk domain. DMARC is p=reject across thetradedesk.com, adsrvr.org, sincera.io and uidapi.com,\n  with adsrvr.org and uidapi.com aggregate reports routing to secops@thetradedesk.com — which is a useful\n  ownership signal for those two non-thetradedesk.com domains.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.thetradedesk.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 03:06:11 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: partner.thetradedesk.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 15 23:59:59 2027 GMT\n  hsts: null\n- host: api.thetradedesk.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 15 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: thetradedesk.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - facebook\n  - google\n  - microsoft\n  - miro\n  - openai\n  - stripe\n  mx: 1\n\
+  \  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/trade-desk/security/trade-desk-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

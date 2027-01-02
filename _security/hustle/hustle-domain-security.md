@@ -62,22 +62,42 @@ api_specs:
   url: https://artifacts.apis.io/hustle/openapi/hustle-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: hustle.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - docusign
+  - google
+  - microsoft
 hosts:
-- cert_expires: Sep 14 23:20:26 2026 GMT
+- cert_expires: Feb  9 11:34:54 2027 GMT
   host: hustle.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Mar  3 23:59:59 2027 GMT
   host: api.hustle.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 2
 kind: domain-security
@@ -92,7 +112,7 @@ slug: hustle-domain-security
 source_filename: hustle-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: hustle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 23:20:26 2026 GMT\n  hsts: false\n- host: api.hustle.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  3 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: hustle.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: hustle.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 11:34:54 2027 GMT\n  hsts: false\n- host: api.hustle.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  3 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: hustle.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/hustle/security/hustle-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

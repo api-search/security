@@ -131,7 +131,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Expert Marketplace
-- Pay Per Minute
+- Pay-per-minute
 - Video Calls
 - Voice Calls
 - Paid Meetings

@@ -351,6 +351,54 @@ api_specs:
   slug: windmill-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/windmill/openapi/windmill-oauth-api-openapi.yml
+- filename: windmill-ai-api-openapi.yml
+  format: yaml
+  label: Windmill AI API
+  slug: windmill-ai-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/windmill/openapi/windmill-ai-api-openapi.yml
+- filename: windmill-ai-evals-api-openapi.yml
+  format: yaml
+  label: Windmill AI Evals API
+  slug: windmill-ai-evals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/windmill/openapi/windmill-ai-evals-api-openapi.yml
+- filename: windmill-amqp-trigger-api-openapi.yml
+  format: yaml
+  label: Windmill Amqp Trigger API
+  slug: windmill-amqp-trigger-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/windmill/openapi/windmill-amqp-trigger-api-openapi.yml
+- filename: windmill-data-metric-api-openapi.yml
+  format: yaml
+  label: Windmill Data Metric API
+  slug: windmill-data-metric-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/windmill/openapi/windmill-data-metric-api-openapi.yml
+- filename: windmill-dbt-api-openapi.yml
+  format: yaml
+  label: Windmill Dbt API
+  slug: windmill-dbt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/windmill/openapi/windmill-dbt-api-openapi.yml
+- filename: windmill-hubpublish-api-openapi.yml
+  format: yaml
+  label: Windmill Hub Publish API
+  slug: windmill-hubpublish-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/windmill/openapi/windmill-hubpublish-api-openapi.yml
+- filename: windmill-slack-agents-api-openapi.yml
+  format: yaml
+  label: Windmill Slack Agents API
+  slug: windmill-slack-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/windmill/openapi/windmill-slack-agents-api-openapi.yml
+- filename: windmill-trash-api-openapi.yml
+  format: yaml
+  label: Windmill Trash API
+  slug: windmill-trash-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/windmill/openapi/windmill-trash-api-openapi.yml
 - filename: windmill-open-api-api-openapi.yml
   format: yaml
   label: Windmill Open API

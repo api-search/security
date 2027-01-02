@@ -98,29 +98,62 @@ api_specs:
   url: https://artifacts.apis.io/demandbase/openapi/demandbase-user-management-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: demandbase.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - amazon-ses
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - hubspot
+  - miro
+  - openai
 hosts:
-- cert_expires: Sep 28 20:40:15 2026 GMT
-  host: developer.demandbase.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Nov  6 23:23:40 2026 GMT
+- cert_expires: Mar  5 06:49:41 2027 GMT
   host: www.demandbase.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Feb  8 23:59:59 2027 GMT
-  host: api.demandbase.com
+- cert_expires: Jan 24 21:26:07 2027 GMT
+  host: developer.demandbase.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Apr 27 23:59:59 2027 GMT
+  host: gateway.demandbase.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -135,7 +168,8 @@ slug: demandbase-domain-security
 source_filename: demandbase-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.demandbase.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 28 20:40:15 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.demandbase.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  6 23:23:40 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.demandbase.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: demandbase.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.demandbase.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 06:49:41 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.demandbase.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 21:26:07 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: gateway.demandbase.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 27 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: demandbase.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - amazon-ses\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - hubspot\n  - miro\n\
+  \  - openai\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/demandbase/security/demandbase-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

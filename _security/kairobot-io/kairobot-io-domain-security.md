@@ -55,8 +55,8 @@ tags:
 - Scheduling
 - Group Scheduling
 - Calendar
-- Events
+- Event
 - Tournaments
 - MCP
-- AI Assistants
+- AI Assistant
 ---

@@ -38,5 +38,5 @@ tags:
 - Cardiology
 - ECG Monitoring
 - Wearables
-- Telemedicine
+- Telehealth
 ---

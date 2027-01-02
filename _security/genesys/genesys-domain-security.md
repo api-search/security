@@ -522,42 +522,93 @@ api_specs:
   slug: genesys-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/genesys/openapi/genesys-oauth-api-openapi.yml
+- filename: genesys-anomaly-detection-api-openapi.yml
+  format: yaml
+  label: Genesys Anomaly Detection API
+  slug: genesys-anomaly-detection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/genesys/openapi/genesys-anomaly-detection-api-openapi.yml
+- filename: genesys-dependencies-api-openapi.yml
+  format: yaml
+  label: Genesys Dependencies API
+  slug: genesys-dependencies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/genesys/openapi/genesys-dependencies-api-openapi.yml
+- filename: genesys-virtual-agents-api-openapi.yml
+  format: yaml
+  label: Genesys Virtual Agents API
+  slug: genesys-virtual-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/genesys/openapi/genesys-virtual-agents-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: genesys.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - miro
+  - openai
+  - stripe
+  - twilio
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-17'
     published: false
   dnssec: true
+  dnssec_validated: true
   domain: genesys.cloud
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
 - cert_expires: Apr 28 23:59:59 2027 GMT
   host: www.genesys.com
-  hsts: true
-  hsts_max_age: 15552000
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Apr 19 23:59:59 2027 GMT
   host: developer.genesys.cloud
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Apr 30 23:59:59 2027 GMT
   host: api.mypurecloud.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -565,16 +616,17 @@ layout: security
 method: probed
 name: Genesys Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Genesys, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Genesys, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Genesys
 provider_slug: genesys
 slug: genesys-domain-security
 source_filename: genesys-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.genesys.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 28 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: developer.genesys.cloud\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 19 23:59:59 2027 GMT\n  hsts: false\n- host: api.mypurecloud.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 30 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: genesys.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: genesys.cloud\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.genesys.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 28 23:59:59 2027 GMT\n  hsts: null\n- host: developer.genesys.cloud\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 19 23:59:59 2027 GMT\n  hsts: false\n- host: api.mypurecloud.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 30 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: genesys.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - miro\n  - openai\n  - stripe\n  - twilio\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n\
+  \  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: genesys.cloud\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/genesys/security/genesys-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
+summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Company
 - Software

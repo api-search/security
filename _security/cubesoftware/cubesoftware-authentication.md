@@ -232,25 +232,25 @@ api_specs:
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-workflow-api-openapi.yml
 - filename: cubesoftware-chat-messages-api-openapi.yml
   format: yaml
-  label: Cube Chat Messages API
+  label: Cube Planning, Inc. Chat Messages API
   slug: cubesoftware-chat-messages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-chat-messages-api-openapi.yml
 - filename: cubesoftware-chat-sessions-api-openapi.yml
   format: yaml
-  label: Cube Chat Sessions API
+  label: Cube Planning, Inc. Chat Sessions API
   slug: cubesoftware-chat-sessions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-chat-sessions-api-openapi.yml
 - filename: cubesoftware-content-type-api-openapi.yml
   format: yaml
-  label: Cube Content Type API
+  label: Cube Planning, Inc. Content Type API
   slug: cubesoftware-content-type-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-content-type-api-openapi.yml
 - filename: cubesoftware-permission-sets-api-openapi.yml
   format: yaml
-  label: Cube Permission Sets API
+  label: Cube Planning, Inc. Permission Sets API
   slug: cubesoftware-permission-sets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-permission-sets-api-openapi.yml
@@ -261,12 +261,12 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: searched
-name: Cube Authentication
+name: Cube Planning, Inc. Authentication
 name_suffix: Authentication
 oauth_flows:
 - authorizationCode
-overview: Cube secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode flow(s).
-provider_name: Cube
+overview: Cube Planning, Inc. secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode flow(s).
+provider_name: Cube Planning, Inc.
 provider_slug: cubesoftware
 scheme_count: 1
 schemes:

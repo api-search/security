@@ -55,7 +55,7 @@ tags:
 - Virtual Browser
 - Cloud Browser
 - Co-Browsing
-- Embedding
+- Embeddings
 - Streaming
 - Multiplayer
 - Developer Tools

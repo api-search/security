@@ -5,7 +5,7 @@ domains:
   caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-12-22'
+    checked: '2026-12-18'
     published: false
   dnssec: false
   dnssec_validated: false
@@ -39,15 +39,9 @@ slug: kiwi-domain-security
 source_filename: kiwi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: withkiwi.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 22:57:07 2027 GMT\n  hsts: false\ndomains:\n- domain: withkiwi.ai\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-22'\n    published: false\n"
+source_yaml: "generated: '2026-12-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: withkiwi.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 22:57:07 2027 GMT\n  hsts: false\ndomains:\n- domain: withkiwi.ai\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-18'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/kiwi/security/kiwi-domain-security.yml
 summary_line: TLSv1.3
 tags:
 - Company
-- Artificial Intelligence
-- AI Agents
-- Go-To-Market
-- Sales
-- CRM
-- Y Combinator
 ---

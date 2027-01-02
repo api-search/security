@@ -2,6 +2,19 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: 3d-look-persons-api-openapi.yml
+  format: yaml
+  label: 3DLOOK Persons API
+  slug: 3d-look-persons-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/3d-look/openapi/3d-look-persons-api-openapi.yml
+- filename: 3d-look-rest-auth-api-openapi.yml
+  format: yaml
+  label: 3DLOOK Rest Auth API
+  slug: 3d-look-rest-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/3d-look/openapi/3d-look-rest-auth-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

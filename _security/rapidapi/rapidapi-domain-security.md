@@ -24,18 +24,6 @@ api_specs:
   slug: rapidapi-authentication-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-authentication-api-openapi.yml
-- filename: rapidapi-categories-api-openapi.yml
-  format: yaml
-  label: RapidAPI Categories API
-  slug: rapidapi-categories-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-categories-api-openapi.yml
-- filename: rapidapi-collections-api-openapi.yml
-  format: yaml
-  label: RapidAPI Collections API
-  slug: rapidapi-collections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-collections-api-openapi.yml
 - filename: rapidapi-definitions-api-openapi.yml
   format: yaml
   label: RapidAPI Definitions API
@@ -132,12 +120,6 @@ api_specs:
   slug: rapidapi-snippets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-snippets-api-openapi.yml
-- filename: rapidapi-subscriptions-api-openapi.yml
-  format: yaml
-  label: RapidAPI Subscriptions API
-  slug: rapidapi-subscriptions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-subscriptions-api-openapi.yml
 - filename: rapidapi-tags-api-openapi.yml
   format: yaml
   label: RapidAPI Tags API
@@ -162,30 +144,12 @@ api_specs:
   slug: rapidapi-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-users-api-openapi.yml
-- filename: rapidapi-apis-api-openapi.yml
-  format: yaml
-  label: RapidAPI APIS API
-  slug: rapidapi-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-apis-api-openapi.yml
-- filename: rapidapi-graph-ql-api-openapi.yml
-  format: yaml
-  label: RapidAPI Graph QL API
-  slug: rapidapi-graph-ql-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-graph-ql-api-openapi.yml
 - filename: access-file-extractor.postman_collection.json
   format: json
   label: Access File Extractor by Flamingo APIs
   slug: flamingo-apis-access-file-extractor
   spec_type: Postman
   url: https://raw.githubusercontent.com/israeldi/flamingo-api-examples/main/postman/access-file-extractor.postman_collection.json
-- filename: openapi.json
-  format: json
-  label: CreativePack by Flamingo APIs
-  slug: flamingo-apis-creativepack
-  spec_type: OpenAPI
-  url: https://creativepack.flamingoapis.synology.me:8443/openapi.json
 - filename: patterncopy-pdf.postman_collection.json
   format: json
   label: PatternCopy PDF by Flamingo APIs
@@ -210,42 +174,78 @@ api_specs:
   slug: flamingo-apis-archiveproof
   spec_type: Postman
   url: https://raw.githubusercontent.com/israeldi/flamingo-api-examples/main/postman/archiveproof.postman_collection.json
+- filename: rapidapi-apis-api-openapi.yml
+  format: yaml
+  label: RapidAPI APIs API
+  slug: rapidapi-apis-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-apis-api-openapi.yml
+- filename: rapidapi-categories-api-openapi.yml
+  format: yaml
+  label: RapidAPI Categories API
+  slug: rapidapi-categories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-categories-api-openapi.yml
+- filename: rapidapi-collections-api-openapi.yml
+  format: yaml
+  label: RapidAPI Collections API
+  slug: rapidapi-collections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-collections-api-openapi.yml
+- filename: rapidapi-graph-ql-api-openapi.yml
+  format: yaml
+  label: RapidAPI Graph QL API
+  slug: rapidapi-graph-ql-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-graph-ql-api-openapi.yml
+- filename: rapidapi-subscriptions-api-openapi.yml
+  format: yaml
+  label: RapidAPI Subscriptions API
+  slug: rapidapi-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/rapidapi/openapi/rapidapi-subscriptions-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
   domain: rapidapi.com
   spf: true
 hosts:
-- cert_expires: Sep 18 08:42:50 2026 GMT
+- cert_expires: Feb 12 08:51:30 2027 GMT
   host: rapidapi.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  4 08:49:03 2026 GMT
+- cert_expires: Jan 30 17:57:36 2027 GMT
   host: docs.rapidapi.com
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- host: gateway.rapidapi.com
-  https: false
+- cert_expires: Feb  3 23:59:59 2027 GMT
+  host: brazilian-invoice-receipt-pdf-api-cpf-cnpj.p.rapidapi.com
+  hsts: null
+  https: true
+  tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: RapidAPI Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for RapidAPI, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC absent.'
+overview: 'Domain security posture for RapidAPI, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC absent.'
 provider_name: RapidAPI
 provider_slug: rapidapi
 slug: rapidapi-domain-security
 source_filename: rapidapi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: rapidapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 18 08:42:50 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.rapidapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 08:49:03 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: gateway.rapidapi.com\n  https: false\ndomains:\n- domain: rapidapi.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: rapidapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 08:51:30 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.rapidapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 17:57:36 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: brazilian-invoice-receipt-pdf-api-cpf-cnpj.p.rapidapi.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb  3 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: rapidapi.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/rapidapi/security/rapidapi-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC
 tags:

@@ -1,17 +1,5 @@
 ---
 api_specs:
-- filename: pinwheel-accounts-api-openapi.yml
-  format: yaml
-  label: Pinwheel Accounts API
-  slug: pinwheel-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/pinwheel/openapi/pinwheel-accounts-api-openapi.yml
-- filename: pinwheel-api-keys-api-openapi.yml
-  format: yaml
-  label: Pinwheel API Keys API
-  slug: pinwheel-api-keys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/pinwheel/openapi/pinwheel-api-keys-api-openapi.yml
 - filename: pinwheel-company-connect-api-openapi.yml
   format: yaml
   label: Pinwheel Company Connect API
@@ -84,6 +72,18 @@ api_specs:
   slug: pinwheel-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pinwheel/openapi/pinwheel-webhooks-api-openapi.yml
+- filename: pinwheel-accounts-api-openapi.yml
+  format: yaml
+  label: Pinwheel Accounts API
+  slug: pinwheel-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinwheel/openapi/pinwheel-accounts-api-openapi.yml
+- filename: pinwheel-api-keys-api-openapi.yml
+  format: yaml
+  label: Pinwheel API Keys API
+  slug: pinwheel-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinwheel/openapi/pinwheel-api-keys-api-openapi.yml
 certification_count: 0
 certifications: []
 description: ''
@@ -98,7 +98,7 @@ slug: pinwheel-trust-center
 source_filename: pinwheel-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: searched\nprobe: true\nsource: https://trust.pinwheelapi.com/\nurl: https://trust.pinwheelapi.com/\nevidence:\n- source: https://trust.pinwheelapi.com/\n  keywords:\n  - soc 2\n  - iso 27001\n  - pci dss\n  - trust center\n"
+source_yaml: "generated: '2026-12-11'\nmethod: searched\nprobe: true\nsource: https://trust.pinwheelapi.com/\nurl: https://trust.pinwheelapi.com/\nevidence:\n- source: https://trust.pinwheelapi.com/\n  keywords:\n  - soc 2\n  - iso 27001\n  - pci dss\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/pinwheel/security/pinwheel-trust-center.yml
 summary_line: trust center published
 tags:

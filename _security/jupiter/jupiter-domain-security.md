@@ -37,7 +37,7 @@ tags:
 - Company
 - Influencer Marketing
 - Creator Economy
-- CPG
+- Consumer Packaged Goods
 - Food and Beverage
 - Marketing Analytics
 - Retail Media

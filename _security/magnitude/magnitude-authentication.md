@@ -111,8 +111,8 @@ tags:
 - Artificial Intelligence
 - Local Inference
 - Open Source
-- Large Language Models
+- LLM
 - Developer Tools
 - CLI
-- OpenAI Compatible
+- OpenAI-Compatible
 ---

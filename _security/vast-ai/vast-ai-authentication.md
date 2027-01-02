@@ -64,6 +64,12 @@ api_specs:
   slug: vast-ai-volumes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vast-ai/openapi/vast-ai-volumes-api-openapi.yml
+- filename: vast-ai-notifications-api-openapi.yml
+  format: yaml
+  label: Vast.ai Notifications API
+  slug: vast-ai-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vast-ai/openapi/vast-ai-notifications-api-openapi.yml
 auth_types:
 - apiKey
 - http

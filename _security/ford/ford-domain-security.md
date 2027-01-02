@@ -38,27 +38,55 @@ api_specs:
   url: https://artifacts.apis.io/ford/openapi/ford-oauth-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: ford.com
+  mta_sts: false
+  mx: 4
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - miro
+  - openai
+  - postman
+  - webex
 hosts:
 - cert_expires: Feb 20 16:08:13 2027 GMT
   host: developer.ford.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 21 10:48:50 2026 GMT
+- cert_expires: Jul  1 18:25:42 2027 GMT
+  host: developerportal.ford.com
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Mar  8 12:44:26 2027 GMT
   host: www.ford.com
   hsts: null
   https: true
-  tls_version: TLSv1.3
-- cert_expires: Dec 21 11:35:01 2026 GMT
-  host: api.mps.ford.com
-  hsts: null
-  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -73,7 +101,8 @@ slug: ford-domain-security
 source_filename: ford-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.ford.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 16:08:13 2027 GMT\n  hsts: false\n- host: www.ford.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 21 10:48:50 2026 GMT\n  hsts: null\n- host: api.mps.ford.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 21 11:35:01 2026 GMT\n  hsts: null\ndomains:\n- domain: ford.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.ford.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 16:08:13 2027 GMT\n  hsts: false\n- host: developerportal.ford.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jul  1 18:25:42 2027 GMT\n  hsts: false\n- host: www.ford.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 12:44:26 2027 GMT\n  hsts: null\ndomains:\n- domain: ford.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - miro\n  - openai\n  - postman\n  - webex\n  mx: 4\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n\
+  \    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ford/security/ford-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

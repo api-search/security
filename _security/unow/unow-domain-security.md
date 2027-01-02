@@ -1,52 +1,45 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
-  dmarc_policy: null
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: unow.com
-  mx:
-  - smtp.google.com
-  nameservers:
-  - dns101.register.com
-  - dns102.register.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expired: true
-  cert_issuer: Sectigo RSA Domain Validation Secure Server CA
-  cert_not_after: '2022-09-12'
-  cert_subject_cn: '*.hostingplatform.com'
-  cert_valid: false
-  host: unow.com
-  hsts: true
-  hsts_max_age: 31536000
+- host: unow.com
+  hsts: null
   https: true
-  redirect_status: 301
-  redirect_target_status: 404
-  redirects_to: http://www.newuni.com/
-- cert_subject_cn: '*.hostingplatform.com'
-  cert_valid: false
-  host: www.unow.com
-  https: true
-  redirects_to: http://www.newuni.com/
-hosts_probed: 2
+  https_record:
+    present: false
+  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1130)'
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: uNow (UniversityNow) Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for uNow (UniversityNow), probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS; 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+overview: 'Domain security posture for uNow (UniversityNow), probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS; 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
 provider_name: uNow (UniversityNow)
 provider_slug: unow
 slug: unow-domain-security
 source_filename: unow-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: live probe of unow.com (dig + openssl s_client + curl)\nnote: >-\n  Company website is defunct. unow.com resolves and answers HTTPS but serves an\n  invalid, expired certificate (CN=*.hostingplatform.com, Sectigo, expired\n  2022-09-12) and 301-redirects everything to http://www.newuni.com/, which is a\n  Wix \"ConnectYourDomain Error\" 404 page. Google Workspace MX records remain\n  active on the domain.\nhosts:\n  - host: unow.com\n    https: true\n    cert_valid: false\n    cert_subject_cn: '*.hostingplatform.com'\n    cert_issuer: Sectigo RSA Domain Validation Secure Server CA\n    cert_expired: true\n    cert_not_after: '2022-09-12'\n    hsts: true\n    hsts_max_age: 31536000\n    redirects_to: http://www.newuni.com/\n    redirect_status: 301\n    redirect_target_status: 404\n  - host: www.unow.com\n    https: true\n    cert_valid: false\n    cert_subject_cn: '*.hostingplatform.com'\n    redirects_to: http://www.newuni.com/\n\
-  domains:\n  - domain: unow.com\n    dnssec: false\n    caa: []\n    spf: false\n    dmarc: false\n    dmarc_policy: null\n    mx: [smtp.google.com]\n    nameservers: [dns101.register.com, dns102.register.com]\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: unow.com\n  https_record:\n    present: false\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get\n    local issuer certificate (_ssl.c:1130)'\n  hsts: null\ndomains:\n- domain: unow.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/unow/security/unow-domain-security.yml
-summary_line: HSTS
+summary_line: no transport/DNS hardening detected
 tags:
 - Company
 - Education

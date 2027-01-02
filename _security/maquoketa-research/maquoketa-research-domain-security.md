@@ -1,41 +1,54 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
-  dmarc_policy: null
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: maquoketa.net
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:spf.protection.outlook.com -all
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
-- cert_expires: '2026-10-07'
+- cert_expires: Feb  3 13:25:09 2027 GMT
   host: www.maquoketa.net
-  hsts: false
-  hsts_max_age: null
+  hsts: true
+  hsts_max_age: 31536000
   https: true
-  server: cloudflare
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- host: maquoketa.net
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Maquoketa Research Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Maquoketa Research, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Maquoketa Research, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: Maquoketa Research
 provider_slug: maquoketa-research
 slug: maquoketa-research-domain-security
 source_filename: maquoketa-research-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: live TLS/HTTP HEAD + dig on maquoketa.net hosts\nhosts:\n  - host: www.maquoketa.net\n    https: true\n    tls_version: TLSv1.3\n    cert_expires: '2026-10-07'\n    hsts: false\n    hsts_max_age: null\n    server: cloudflare\n  - host: maquoketa.net\n    https: true\n    tls_version: TLSv1.3\n    hsts: false\ndomains:\n  - domain: maquoketa.net\n    dnssec: false\n    caa: []\n    spf: true\n    spf_record: v=spf1 include:spf.protection.outlook.com -all\n    dmarc: false\n    dmarc_policy: null\nnotes: >-\n  No DNSSEC (no DS record), no CAA policy, and no DMARC record published as of\n  the probe date. SPF is published for Microsoft 365 / Outlook mail. Site is\n  served behind Cloudflare.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.maquoketa.net\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  3 13:25:09 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: maquoketa.net\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/maquoketa-research/security/maquoketa-research-domain-security.yml
-summary_line: TLSv1.3
+summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - Defense

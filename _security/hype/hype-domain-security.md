@@ -34,10 +34,10 @@ source_yaml_url: https://artifacts.apis.io/hype/security/hype-domain-security.ym
 summary_line: TLSv1.3 · HSTS
 tags:
 - Company
-- Crypto
+- Cryptocurrency
 - Trading
 - Onchain
-- Memecoins
+- Meme Coins
 - Wallet Tracking
 - Perpetual Futures
 - Mobile App

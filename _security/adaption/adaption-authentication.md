@@ -8,12 +8,6 @@ api_specs:
   slug: adaption-datasets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/adaption/openapi/adaption-datasets-api-openapi.yml
-- filename: adaption-upload-api-openapi.yml
-  format: yaml
-  label: Adaption Upload API
-  slug: adaption-upload-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adaption/openapi/adaption-upload-api-openapi.yml
 - filename: adaption-autoscientist-api-openapi.yml
   format: yaml
   label: Adaption Autoscientist API

@@ -450,19 +450,93 @@ api_specs:
   slug: ringcentral-webinars-and-sessions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-webinars-and-sessions-api-openapi.yml
+- filename: ringcentral-ai-conversation-expert-api-openapi.yml
+  format: yaml
+  label: RingCentral AI Conversation Expert API
+  slug: ringcentral-ai-conversation-expert-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-ai-conversation-expert-api-openapi.yml
+- filename: ringcentral-call-flip-api-openapi.yml
+  format: yaml
+  label: RingCentral Call Flip API
+  slug: ringcentral-call-flip-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-call-flip-api-openapi.yml
+- filename: ringcentral-cost-centers-api-openapi.yml
+  format: yaml
+  label: RingCentral Cost Centers API
+  slug: ringcentral-cost-centers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-cost-centers-api-openapi.yml
+- filename: ringcentral-forwarding-targets-api-openapi.yml
+  format: yaml
+  label: RingCentral Forwarding Targets API
+  slug: ringcentral-forwarding-targets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-forwarding-targets-api-openapi.yml
+- filename: ringcentral-interaction-rules-api-openapi.yml
+  format: yaml
+  label: RingCentral Interaction Rules API
+  slug: ringcentral-interaction-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-interaction-rules-api-openapi.yml
+- filename: ringcentral-message-threads-api-openapi.yml
+  format: yaml
+  label: RingCentral Message Threads API
+  slug: ringcentral-message-threads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-message-threads-api-openapi.yml
+- filename: ringcentral-ms-teams-direct-routing-api-openapi.yml
+  format: yaml
+  label: RingCentral MS Teams Direct Routing API
+  slug: ringcentral-ms-teams-direct-routing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-ms-teams-direct-routing-api-openapi.yml
+- filename: ringcentral-oauth-and-oidc-api-openapi.yml
+  format: yaml
+  label: RingCentral OAuth and OIDC API
+  slug: ringcentral-oauth-and-oidc-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-oauth-and-oidc-api-openapi.yml
+- filename: ringcentral-sms-brands-campaigns-api-openapi.yml
+  format: yaml
+  label: RingCentral SMS Brands/Campaigns API
+  slug: ringcentral-sms-brands-campaigns-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-sms-brands-campaigns-api-openapi.yml
+- filename: ringcentral-sms-consents-api-openapi.yml
+  format: yaml
+  label: RingCentral SMS Consents API
+  slug: ringcentral-sms-consents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-sms-consents-api-openapi.yml
+- filename: ringcentral-state-based-rules-api-openapi.yml
+  format: yaml
+  label: RingCentral State-based Rules API
+  slug: ringcentral-state-based-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-state-based-rules-api-openapi.yml
+- filename: ringcentral-states-api-openapi.yml
+  format: yaml
+  label: RingCentral States API
+  slug: ringcentral-states-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ringcentral/openapi/ringcentral-states-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: ringcentral.com
   spf: true
 hosts:
 - cert_expires: Feb 15 23:59:59 2027 GMT
   host: www.ringcentral.com
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: false
   https: true
   tls_version: TLSv1.3
 - cert_expires: Feb 15 23:59:59 2027 GMT
@@ -481,16 +555,16 @@ layout: security
 method: probed
 name: RingCentral Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for RingCentral, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for RingCentral, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: RingCentral
 provider_slug: ringcentral
 slug: ringcentral-domain-security
 source_filename: ringcentral-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ringcentral.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: platform.ringcentral.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 23:59:59 2027 GMT\n  hsts: null\n- host: media.ringcentral.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 15 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: ringcentral.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ringcentral.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 23:59:59 2027 GMT\n  hsts: false\n- host: platform.ringcentral.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 23:59:59 2027 GMT\n  hsts: null\n- host: media.ringcentral.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 15 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: ringcentral.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ringcentral/security/ringcentral-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Communications
 - UCaaS

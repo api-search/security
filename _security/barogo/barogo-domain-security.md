@@ -32,58 +32,81 @@ api_specs:
   url: https://artifacts.apis.io/barogo/openapi/barogo-stores-api-openapi.yml
 description: ''
 domains:
-- caa: []
-  dmarc: false
-  dmarc_policy: null
-  dnssec: false
+- bimi: false
+  caa:
+  - production-homepage-lb-2000987377.ap-northeast-2.elb.amazonaws.com.
+  dmarc: true
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: false
   domain: barogo.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-  spf_record: v=spf1 ip4:18.168.51.200 ip4:18.168.140.58 include:mail.stibee.com include:spf.protection.outlook.com include:amazonses.com ~all
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
+- bimi: false
+  caa: []
   dmarc: false
-  dmarc_policy: null
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: gorelas.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Dec  2 23:59:59 2026 GMT
+- cert_expires: May  4 23:59:59 2027 GMT
   host: www.barogo.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  7 23:59:59 2026 GMT
+- cert_expires: Feb 22 23:59:59 2027 GMT
   host: developer.gorelas.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  7 23:59:59 2026 GMT
+- cert_expires: Feb 22 23:59:59 2027 GMT
   host: api-interlocker.gorelas.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  7 23:59:59 2026 GMT
-  host: staging-api-interlocker.gorelas.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 4
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Barogo Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Barogo, probed live across 4 host(s) and 2 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Barogo, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
 provider_name: Barogo
 provider_slug: barogo
 slug: barogo-domain-security
 source_filename: barogo-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.barogo.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  2 23:59:59 2026 GMT\n  hsts: false\n- host: developer.gorelas.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 23:59:59 2026 GMT\n  hsts: false\n- host: api-interlocker.gorelas.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 23:59:59 2026 GMT\n  hsts: null\n- host: staging-api-interlocker.gorelas.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: barogo.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: v=spf1 ip4:18.168.51.200 ip4:18.168.140.58 include:mail.stibee.com include:spf.protection.outlook.com\n    include:amazonses.com ~all\n  dmarc: false\n  dmarc_policy: null\n- domain: gorelas.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dmarc_policy: null\n\
-  findings:\n- No HSTS on any host, including the production API host and the developer portal.\n- No CAA record on either domain, so certificate issuance is unconstrained.\n- No DNSSEC on either domain.\n- barogo.com publishes SPF but no DMARC record, so there is no policy on spoofed mail from the\n  brand domain. gorelas.com — the domain that carries the API, the developer portal and the\n  admin consoles — publishes neither SPF nor DMARC.\n- TLS 1.3 with valid certificates everywhere probed. That part is clean.\ncorrections:\n- field: barogo.com dnssec / caa\n  detail: >-\n    An automated pass initially recorded dnssec:true and a CAA value of\n    \"production-homepage-lb-2000987377.ap-northeast-2.elb.amazonaws.com.\" for barogo.com. That\n    is wrong. barogo.com is a CNAME at the apex pointing at an AWS ELB, so `dig DNSKEY` and\n    `dig CAA` both follow the CNAME and echo the target hostname. Re-verified directly: no\n    DNSKEY, no CAA record. Corrected to false / [].\n  corrected:\
-  \ '2026-08-06'\nx-evidence:\n  fetched: '2026-08-06'\n  method: dig + TLS handshake + HTTP HEAD\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.barogo.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May  4 23:59:59 2027 GMT\n  hsts: false\n- host: developer.gorelas.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 23:59:59 2027 GMT\n  hsts: false\n- host: api-interlocker.gorelas.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: barogo.com\n  dnssec: true\n  dnssec_validated: false\n  caa:\n  - production-homepage-lb-2000987377.ap-northeast-2.elb.amazonaws.com.\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n- domain: gorelas.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/barogo/security/barogo-domain-security.yml
-summary_line: TLSv1.3
+summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Company
 - Delivery

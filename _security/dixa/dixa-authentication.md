@@ -123,6 +123,30 @@ api_specs:
   slug: dixa-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dixa/openapi/dixa-webhooks-api-openapi.yml
+- filename: dixa-ai-agents-api-openapi.yml
+  format: yaml
+  label: Dixa AI Agents API
+  slug: dixa-ai-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dixa/openapi/dixa-ai-agents-api-openapi.yml
+- filename: dixa-commerce-events-api-openapi.yml
+  format: yaml
+  label: Dixa Commerce Events API
+  slug: dixa-commerce-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dixa/openapi/dixa-commerce-events-api-openapi.yml
+- filename: dixa-intelligence-api-openapi.yml
+  format: yaml
+  label: Dixa Intelligence API
+  slug: dixa-intelligence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dixa/openapi/dixa-intelligence-api-openapi.yml
+- filename: dixa-whatsapp-templates-api-openapi.yml
+  format: yaml
+  label: Dixa WhatsApp Templates API
+  slug: dixa-whatsapp-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dixa/openapi/dixa-whatsapp-templates-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

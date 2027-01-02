@@ -21,6 +21,12 @@ api_specs:
   slug: wageningen-university-research-raster-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wageningen-university-research/openapi/wageningen-university-research-raster-api-openapi.yml
+- filename: wageningen-university-research-oai-pmh-api-openapi.yml
+  format: yaml
+  label: Wageningen University & Research OAI PMH API
+  slug: wageningen-university-research-oai-pmh-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wageningen-university-research/openapi/wageningen-university-research-oai-pmh-api-openapi.yml
 - filename: wageningen-university-research-retrieve-api-openapi.yml
   format: yaml
   label: Wageningen University & Research Retrieve API
@@ -33,12 +39,6 @@ api_specs:
   slug: wageningen-university-research-return-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wageningen-university-research/openapi/wageningen-university-research-return-api-openapi.yml
-- filename: wageningen-university-research-oai-pmh-api-openapi.yml
-  format: yaml
-  label: Wageningen University & Research OAI PMH API
-  slug: wageningen-university-research-oai-pmh-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wageningen-university-research/openapi/wageningen-university-research-oai-pmh-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

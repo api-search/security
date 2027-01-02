@@ -1,18 +1,37 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: flaretx.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - microsoft
+  - openai
 hosts:
-- cert_expires: Oct 26 19:28:00 2026 GMT
+- cert_expires: Mar  7 22:27:14 2027 GMT
   host: www.flaretx.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -27,7 +46,7 @@ slug: flare-therapeutics-domain-security
 source_filename: flare-therapeutics-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nnote: >-\n  Probed by 0-working/probe-domain-security.py on 2026-08-12. Only hosts Flare Therapeutics controls\n  are recorded. The probe also walked developer.wordpress.org / wordpress.org because the content\n  API entry uses the upstream WordPress REST handbook as its humanURL; those rows were removed\n  because they describe the WordPress Foundation's posture, not Flare's, and leaving them in would\n  credit or debit this provider for a domain it does not own. flaretx.com serves HSTS with a\n  two-year max-age but publishes no DNSSEC and no CAA records.\nhosts:\n- host: www.flaretx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 26 19:28:00 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: flaretx.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.flaretx.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 22:27:14 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: flaretx.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - microsoft\n  - openai\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/flare-therapeutics/security/flare-therapeutics-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

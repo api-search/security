@@ -1,54 +1,56 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: adaptiveinsurance.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - google
+  - microsoft
 hosts:
-- cert_expires: Nov 28 23:21:28 2026 GMT
+- cert_expires: Jan 27 03:16:54 2027 GMT
   host: www.adaptiveinsurance.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov 25 00:28:41 2026 GMT
-  host: auth.adaptiveinsurance.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  note: Auth0 custom-domain identity tenant; serves the OIDC and RFC 8414 discovery documents
-  tls_version: TLSv1.3
-- cert_expires: Mar  6 23:59:59 2027 GMT
-  host: api.adaptiveinsurance.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  note: Application backend. Sends helmet-style hardening headers (CSP default-src 'self', COOP/CORP same-origin, X-Content-Type-Options nosniff, X-Frame-Options SAMEORIGIN). Negotiated TLS 1.2 only on probe.
-  tls_version: TLSv1.2
-- cert_expires: Mar  6 23:59:59 2027 GMT
-  host: app.adaptiveinsurance.com
-  hsts: false
-  https: true
-  note: Agent and broker portal single-page app; no Strict-Transport-Security header observed
-  tls_version: TLSv1.2
-hosts_probed: 4
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Adaptive Insurance Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Adaptive Insurance, probed live across 4 host(s) and 1 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Adaptive Insurance, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Adaptive Insurance
 provider_slug: adaptive-insurance
 slug: adaptive-insurance-domain-security
 source_filename: adaptive-insurance-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-07'\nmethod: probed\nsource: >-\n  live DNS/TLS/HTTP probes of apis.yml hosts (probe-domain-security.py), extended by hand\n  with the identity, portal and application-backend hosts found during contract discovery\nhosts:\n- host: www.adaptiveinsurance.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 28 23:21:28 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: auth.adaptiveinsurance.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 25 00:28:41 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  note: Auth0 custom-domain identity tenant; serves the OIDC and RFC 8414 discovery documents\n- host: api.adaptiveinsurance.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  note: >-\n    Application backend. Sends helmet-style hardening headers (CSP default-src 'self',\n    COOP/CORP same-origin, X-Content-Type-Options nosniff, X-Frame-Options SAMEORIGIN).\n\
-  \    Negotiated TLS 1.2 only on probe.\n- host: app.adaptiveinsurance.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  6 23:59:59 2027 GMT\n  hsts: false\n  note: Agent and broker portal single-page app; no Strict-Transport-Security header observed\ndomains:\n- domain: adaptiveinsurance.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.adaptiveinsurance.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 03:16:54 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: adaptiveinsurance.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/adaptive-insurance/security/adaptive-insurance-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

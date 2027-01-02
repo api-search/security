@@ -76,5 +76,5 @@ tags:
 - Marketplace
 - Achievements
 - MCP
-- Crypto
+- Cryptocurrency
 ---

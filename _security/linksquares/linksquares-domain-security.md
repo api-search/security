@@ -32,42 +32,53 @@ api_specs:
   url: https://artifacts.apis.io/linksquares/openapi/linksquares-metadata-and-smart-values-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: linksquares.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:_spf.google.com include:mail.zendesk.com include:amazonses.com include:_spf.salesforce.com include:6934676.spf56.hubspotemail.net include:stspg-customer.com ~all
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - dropbox
+  - google
 hosts:
-- cert_expires: Sep 20 16:14:10 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
+- cert_expires: Jan 28 18:01:55 2027 GMT
   host: linksquares.com
   hsts: true
   hsts_max_age: 63072000
-  http_status: 200
   https: true
-  server: cloudflare
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov 20 23:59:59 2026 GMT
-  cert_issuer: Amazon RSA 2048 M04
-  host: api.linksquares.com
-  hsts: false
-  http_status: 403
-  https: true
-  note: Production API gateway. Returns 403 without a valid x-api-key header, as expected for a customer-gated API. HSTS header not present on the 403 gateway response.
-  tls_version: TLSv1.3
-- cert_expires: Nov 20 23:59:59 2026 GMT
-  cert_issuer: Amazon RSA 2048 M04
-  host: developer.linksquares.com
+- cert_expires: Feb 15 15:28:04 2027 GMT
+  host: help.linksquares.com
   hsts: true
-  hsts_include_subdomains: true
   hsts_max_age: 31536000
-  http_status: 200
   https: true
-  note: Interactive developer/API reference portal (login-gated).
-  server: nginx
-  tls_version: TLSv1.2
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Apr 22 23:59:59 2027 GMT
+  host: api.linksquares.com
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -81,8 +92,8 @@ slug: linksquares-domain-security
 source_filename: linksquares-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: linksquares.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: Google Trust Services (WE1)\n  cert_expires: Sep 20 16:14:10 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  server: cloudflare\n  http_status: 200\n- host: api.linksquares.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: Amazon RSA 2048 M04\n  cert_expires: Nov 20 23:59:59 2026 GMT\n  hsts: false\n  http_status: 403\n  note: >-\n    Production API gateway. Returns 403 without a valid x-api-key header, as\n    expected for a customer-gated API. HSTS header not present on the 403 gateway\n    response.\n- host: developer.linksquares.com\n  https: true\n  tls_version: TLSv1.2\n  cert_issuer: Amazon RSA 2048 M04\n  cert_expires: Nov 20 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  server: nginx\n  http_status: 200\n  note: Interactive\
-  \ developer/API reference portal (login-gated).\ndomains:\n- domain: linksquares.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: v=spf1 include:_spf.google.com include:mail.zendesk.com include:amazonses.com include:_spf.salesforce.com include:6934676.spf56.hubspotemail.net include:stspg-customer.com ~all\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: linksquares.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 18:01:55 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: help.linksquares.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 15:28:04 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.linksquares.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 22 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: linksquares.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - dropbox\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n\
+  \    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/linksquares/security/linksquares-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

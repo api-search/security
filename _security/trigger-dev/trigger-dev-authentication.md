@@ -56,6 +56,12 @@ api_specs:
   slug: trigger-dev-waitpoints-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/trigger-dev/openapi/trigger-dev-waitpoints-api-openapi.yml
+- filename: trigger-dev-events-api-openapi.yml
+  format: yaml
+  label: Trigger.dev Events API
+  slug: trigger-dev-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/trigger-dev/openapi/trigger-dev-events-api-openapi.yml
 auth_types:
 - http
 description: ''

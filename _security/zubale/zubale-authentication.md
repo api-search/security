@@ -98,4 +98,7 @@ summary_line: http/oauth2 · 3 schemes
 tags:
 - Company
 - E-Commerce
+- Retail
+- Latin America
+- Software-as-a-Service
 ---

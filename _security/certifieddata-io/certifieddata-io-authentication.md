@@ -184,6 +184,6 @@ tags:
 - Cryptographic Signatures
 - EU AI Act
 - Synthetic Data
-- Agent Commerce
+- Agentic Commerce
 - Verification
 ---

@@ -106,7 +106,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - AI Agents
-- Webhooks
+- Webhook
 - Agent Skills
 - Claude Code
 - Codex

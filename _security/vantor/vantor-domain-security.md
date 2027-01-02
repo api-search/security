@@ -146,35 +146,62 @@ api_specs:
   url: https://artifacts.apis.io/vantor/openapi/vantor-collections-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: vantor.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - apple
+  - atlassian
+  - google
+  - microsoft
+  - openai
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: maxar.com
-  spf: true
+  mta_sts: false
+  mx: 2
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
 - cert_expires: Feb  5 20:13:49 2027 GMT
   host: vantor.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - host: securewatch.maxar.com
   https: false
+  https_record:
+    present: false
 - host: doc.content.maxar.com
   https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -188,7 +215,8 @@ slug: vantor-domain-security
 source_filename: vantor-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: vantor.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 20:13:49 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: securewatch.maxar.com\n  https: false\n- host: doc.content.maxar.com\n  https: false\ndomains:\n- domain: vantor.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: maxar.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: vantor.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 20:13:49 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: securewatch.maxar.com\n  https_record:\n    present: false\n  https: false\n- host: doc.content.maxar.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: vantor.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  - openai\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: maxar.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 2\n  null_mx:\
+  \ false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/vantor/security/vantor-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

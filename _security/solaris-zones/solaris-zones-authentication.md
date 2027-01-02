@@ -111,24 +111,6 @@ api_specs:
   slug: solaris-zones-statistics-retrieval-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-statistics-retrieval-api-openapi.yml
-- filename: solaris-zones-system-statistics-api-openapi.yml
-  format: yaml
-  label: Solaris Zones System Statistics API
-  slug: solaris-zones-system-statistics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-system-statistics-api-openapi.yml
-- filename: solaris-zones-zone-info-api-openapi.yml
-  format: yaml
-  label: Solaris Zones Zone Info API
-  slug: solaris-zones-zone-info-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zone-info-api-openapi.yml
-- filename: solaris-zones-zone-manager-api-openapi.yml
-  format: yaml
-  label: Solaris Zones Zone Manager API
-  slug: solaris-zones-zone-manager-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zone-manager-api-openapi.yml
 - filename: solaris-zones-zone-migration-api-openapi.yml
   format: yaml
   label: Solaris Zones Zone Migration API
@@ -147,6 +129,24 @@ api_specs:
   slug: solaris-zones-zone-state-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zone-state-api-openapi.yml
+- filename: solaris-zones-system-statistics-api-openapi.yml
+  format: yaml
+  label: Solaris Zones System Statistics API
+  slug: solaris-zones-system-statistics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-system-statistics-api-openapi.yml
+- filename: solaris-zones-zone-info-api-openapi.yml
+  format: yaml
+  label: Solaris Zones Zone Info API
+  slug: solaris-zones-zone-info-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zone-info-api-openapi.yml
+- filename: solaris-zones-zone-manager-api-openapi.yml
+  format: yaml
+  label: Solaris Zones Zone Manager API
+  slug: solaris-zones-zone-manager-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zone-manager-api-openapi.yml
 - filename: solaris-zones-zone-statistics-api-openapi.yml
   format: yaml
   label: Solaris Zones Zone Statistics API
@@ -155,7 +155,7 @@ api_specs:
   url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zone-statistics-api-openapi.yml
 - filename: solaris-zones-zones-api-openapi.yml
   format: yaml
-  label: Solaris Zones API
+  label: Solaris Zones Zones API
   slug: solaris-zones-zones-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/solaris-zones/openapi/solaris-zones-zones-api-openapi.yml

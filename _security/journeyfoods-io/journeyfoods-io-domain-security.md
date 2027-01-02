@@ -122,7 +122,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Food
-- CPG
+- Consumer Packaged Goods
 - Supply Chain
 - Ingredients
 - Nutrition

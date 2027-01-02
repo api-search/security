@@ -50,7 +50,7 @@ tags:
 - Fintech
 - Banking
 - Credit Building
-- Remittance
+- Remittances
 - Immigrants
 - India
 - Y Combinator

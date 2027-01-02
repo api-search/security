@@ -477,6 +477,12 @@ api_specs:
   slug: 0xarchive-hyperliquid-usdc-flows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-hyperliquid-usdc-flows-api-openapi.yml
+- filename: 0xarchive-sec-filings-api-openapi.yml
+  format: yaml
+  label: 0xArchive SEC Filings API
+  slug: 0xarchive-sec-filings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/0xarchive/openapi/0xarchive-sec-filings-api-openapi.yml
 - filename: 0xarchive-sports-odds-api-openapi.yml
   format: yaml
   label: 0xArchive Sports Odds API
@@ -578,7 +584,7 @@ source_yaml: "generated: '2026-09-01'\nmethod: searched\ndocs: https://docs.0xar
   \ through the host environment or secret store\n  - surface: Hosted MCP server\n    credential: client-managed OAuth; no 0xArchive API key\n  - surface: Browser applications\n    credential: call your own backend - the docs say never expose a 0xArchive key to users\nkey_lifecycle:\n  create: https://0xarchive.io/dashboard\n  create_alternative: >-\n    A wallet can obtain an account and key with no dashboard visit at all, via the x402 path -\n    POST /v1/web3/subscribe settles a USDC payment on Base and issues the key on settlement.\n  storage_guidance: >-\n    Load from an environment variable or secret manager; never in checked-in code, notebooks,\n    prompts, logs, screenshots or public issue text.\n  rotation: >-\n    Replace keys when a workflow, machine, environment or teammate no longer needs access. The\n    docs recommend a separate key per environment (local, CI, staging, production, agent tooling)\n    so that a leaked development key cannot expose a production workflow.\n\
   \  revocation:\n    operation: web3RevokeKey\n    path: POST /v1/web3/keys/revoke\n    auth: SIWE signed message + key_id\n    reversible: false\n    note: No un-revoke path is documented. See the reversibility block in conventions/.\n  key_limits_by_tier:\n    Free: 1\n    Build: 10\n    Pro: 100\n    Scale: 200\n    Enterprise: 200\nunauthenticated_surface:\n- url: https://api.0xarchive.io/health\n  operation: healthCheck\n  http_status: 200\n  note: The only unauthenticated route on the API host; every other path returns 401, not 404.\n- url: https://0xarchive.io/.well-known/data-samples.json\n  note: Fixed public Parquet samples with checksums and reconstruction proofs. No account, no key.\n- url: https://0xarchive.io/.well-known/data-coverage.json\n  note: Public coverage manifest.\n- url: https://api.0xarchive.io/.well-known/oauth-authorization-server\n  note: Deliberately exempted from the API host's blanket 401 so an MCP client can discover the AS.\n"
 source_yaml_url: https://artifacts.apis.io/0xarchive/authentication/0xarchive-authentication.yml
-summary_line: apiKey/oauth2/siwe · 4 schemes
+summary_line: apiKey/oauth2/siwe · header ApiKeyAuth · 4 schemes
 tags:
 - Market Data
 - Historical Data

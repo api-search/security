@@ -18,12 +18,6 @@ api_specs:
   slug: microsoft-edge-pages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-edge/openapi/microsoft-edge-pages-api-openapi.yml
-- filename: microsoft-edge-products-api-openapi.yml
-  format: yaml
-  label: Microsoft Edge Products API
-  slug: microsoft-edge-products-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-edge/openapi/microsoft-edge-products-api-openapi.yml
 - filename: microsoft-edge-publishing-api-openapi.yml
   format: yaml
   label: Microsoft Edge Publishing API

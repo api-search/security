@@ -104,7 +104,6 @@ source_yaml_url: https://artifacts.apis.io/hunterkiller-io/authentication/hunter
 summary_line: apiKey/http · 3 schemes
 tags:
 - Company
-- Crypto
 - Cryptocurrency
 - Derivatives
 - Liquidations

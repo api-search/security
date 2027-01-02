@@ -40,5 +40,5 @@ tags:
 - Fintech
 - Artificial Intelligence
 - RegTech
-- Credit Unions
+- Credit Union
 ---

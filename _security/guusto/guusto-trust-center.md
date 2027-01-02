@@ -34,7 +34,7 @@ slug: guusto-trust-center
 source_filename: guusto-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://security.guusto.com/\nurl: https://security.guusto.com/\ncertifications:\n- SOC 2\n- PCI DSS\nevidence:\n- source: https://security.guusto.com/\n  keywords:\n  - soc 2\n  - pci dss\n"
+source_yaml: "generated: '2026-12-21'\nmethod: searched\nprobe: true\nsource: https://security.guusto.com/\nurl: https://security.guusto.com/\ncertifications:\n- SOC 2\n- PCI DSS\nevidence:\n- source: https://security.guusto.com/\n  keywords:\n  - soc 2\n  - soc2\n  - pci dss\n"
 source_yaml_url: https://artifacts.apis.io/guusto/security/guusto-trust-center.yml
 summary_line: SOC 2, PCI DSS
 tags:

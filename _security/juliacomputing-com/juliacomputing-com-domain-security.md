@@ -35,7 +35,7 @@ summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Company
 - Julia
-- Programming Languages
+- Programming Language
 - Scientific Computing
 - Modeling and Simulation
 - Cloud Computing

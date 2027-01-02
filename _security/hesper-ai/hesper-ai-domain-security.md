@@ -178,7 +178,7 @@ tags:
 - Claims Automation
 - Artificial Intelligence
 - AI Agents
-- Fraud Detection
+- Fraud Prevention
 - Subrogation
-- InsurTech
+- Insurtech
 ---

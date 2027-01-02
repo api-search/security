@@ -60,7 +60,7 @@ tags:
 - Company
 - AI Agents
 - Agent Memory
-- Model Context Protocol
+- MCP
 - Retrieval
 - Knowledge Graph
 - Open Source

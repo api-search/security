@@ -50,7 +50,7 @@ source_yaml_url: https://artifacts.apis.io/stafbook/security/stafbook-domain-sec
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- HR
+- Human Resources
 - HRIS
 - Payroll
 - Attendance

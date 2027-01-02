@@ -45,22 +45,22 @@ api_specs:
 certification_count: 2
 certifications:
 - SOC 2
-- ISO 27001
+- GDPR
 description: ''
 kind: trust-center
 layout: security
 name: Workleap Trust Center
 name_suffix: Trust Center
-overview: Workleap maintains a public trust center documenting SOC 2 and ISO 27001 compliance.
+overview: Workleap maintains a public trust center documenting SOC 2 and GDPR compliance.
 provider_name: Workleap
 provider_slug: workleap
 slug: workleap-trust-center
 source_filename: workleap-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://security.workleap.com/\nurl: https://security.workleap.com/\ncertifications:\n- SOC 2\n- ISO 27001\nevidence:\n- source: https://security.workleap.com/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - trust center\n"
+source_yaml: "generated: '2026-12-20'\nmethod: searched\nprobe: true\nsource: https://security.workleap.com/\nurl: https://security.workleap.com/\ncertifications:\n- SOC 2\n- GDPR\nevidence:\n- source: https://security.workleap.com/\n  keywords:\n  - soc 2\n  - soc2\n  - trust center\n  - compliance certification\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/workleap/security/workleap-trust-center.yml
-summary_line: SOC 2, ISO 27001
+summary_line: SOC 2, GDPR
 tags:
 - Employee Experience
 - Human Resources

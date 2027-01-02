@@ -369,11 +369,11 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Recruiting
-- Applicant Tracking System
+- Applicant Tracking
 - CRM
 - Staffing
 - Artificial Intelligence
-- HR Tech
-- Webhooks
+- Human Resources
+- Webhook
 - MCP
 ---

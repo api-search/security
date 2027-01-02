@@ -138,6 +138,24 @@ api_specs:
   slug: pinecone-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pinecone/openapi/pinecone-users-api-openapi.yml
+- filename: pinecone-document-operations-api-openapi.yml
+  format: yaml
+  label: Pinecone Document Operations API
+  slug: pinecone-document-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-document-operations-api-openapi.yml
+- filename: pinecone-metrics-api-openapi.yml
+  format: yaml
+  label: Pinecone Metrics API
+  slug: pinecone-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-metrics-api-openapi.yml
+- filename: pinecone-oauth-api-openapi.yml
+  format: yaml
+  label: Pinecone OAuth API
+  slug: pinecone-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pinecone/openapi/pinecone-oauth-api-openapi.yml
 - filename: pinecone-manage-assistants-api-openapi.yml
   format: yaml
   label: Pinecone Manage Assistants API
@@ -146,36 +164,57 @@ api_specs:
   url: https://artifacts.apis.io/pinecone/openapi/pinecone-manage-assistants-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "pki.goog"
-  - 0 iodef "mailto:security@pinecone.io"
+- bimi: false
+  caa:
   - 0 issue "amazon.com"
   - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog"
+  - 0 iodef "mailto:security@pinecone.io"
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-17'
     published: false
   dnssec: true
+  dnssec_validated: true
   domain: pinecone.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - ahrefs
+  - anthropic
+  - apple
+  - google
+  - microsoft
+  - notion
+  - slack
 hosts:
 - cert_expires: Mar  3 00:22:10 2027 GMT
   host: www.pinecone.io
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Jan 15 22:21:19 2027 GMT
   host: docs.pinecone.io
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Jan 16 13:06:19 2027 GMT
+- cert_expires: Mar 12 10:23:18 2027 GMT
   host: api.pinecone.io
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -190,7 +229,8 @@ slug: pinecone-domain-security
 source_filename: pinecone-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.pinecone.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 00:22:10 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.pinecone.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 22:21:19 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.pinecone.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 13:06:19 2027 GMT\n  hsts: null\ndomains:\n- domain: pinecone.io\n  dnssec: true\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 iodef \"mailto:security@pinecone.io\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.pinecone.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 00:22:10 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.pinecone.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 22:21:19 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.pinecone.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 10:23:18 2027 GMT\n  hsts: null\ndomains:\n- domain: pinecone.io\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 iodef \"mailto:security@pinecone.io\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - ahrefs\n  - anthropic\n  - apple\n  - google\n  - microsoft\n  - notion\n  - slack\n\
+  \  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/pinecone/security/pinecone-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

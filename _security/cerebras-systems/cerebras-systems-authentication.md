@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: cerebras-systems-completions-api-openapi.yml
-  format: yaml
-  label: Cerebras Systems Completions API
-  slug: cerebras-systems-completions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/cerebras-systems/openapi/cerebras-systems-completions-api-openapi.yml
 - filename: cerebras-systems-models-api-openapi.yml
   format: yaml
   label: Cerebras Systems Models API
@@ -26,6 +20,12 @@ api_specs:
   slug: cerebras-systems-tcp-warming-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cerebras-systems/openapi/cerebras-systems-tcp-warming-api-openapi.yml
+- filename: cerebras-systems-completions-api-openapi.yml
+  format: yaml
+  label: Cerebras Systems Completions API
+  slug: cerebras-systems-completions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/cerebras-systems/openapi/cerebras-systems-completions-api-openapi.yml
 - filename: cerebras-systems-chat-completions-api-openapi.yml
   format: yaml
   label: Cerebras Systems Chat Completions API

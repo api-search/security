@@ -38,7 +38,6 @@ source_yaml_url: https://artifacts.apis.io/flott-hq/security/flott-hq-domain-sec
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- Operations
 - ERP
 - Logistics
 - Operational Control

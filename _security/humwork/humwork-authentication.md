@@ -244,8 +244,8 @@ summary_line: http/apiKey/oauth2/payment · 7 schemes
 tags:
 - Company
 - AI Agents
-- Model Context Protocol
-- Human in the Loop
+- MCP
+- Human-in-the-loop
 - Expert Network
 - Developer Tools
 - Y Combinator

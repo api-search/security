@@ -1,15 +1,29 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: selkirkpharma.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - docusign
 hosts:
 - host: www.selkirkpharma.com
   https: false
+  https_record:
+    present: false
 hosts_probed: 1
 kind: domain-security
 layout: security
@@ -23,8 +37,7 @@ slug: selkirk-pharma-domain-security
 source_filename: selkirk-pharma-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nnote: >-\n  www.selkirkpharma.com and selkirkpharma.com (Webflow, proxy-ssl.webflow.com / AWS Global\n  Accelerator) REFUSED the TLS handshake from every client available to this probe — curl\n  (LibreSSL 3.3.6), python ssl and openssl s_client 3.6.2 all received alert 40\n  (handshake_failure) at both TLSv1.2 and TLSv1.3, with and without ALPN. `https: false` above\n  therefore records what OUR probe observed, NOT a claim that the site does not serve HTTPS: port\n  80 answers 301 to the https:// URL, and the site is reachable in an ordinary browser. Treat the\n  https/tls_version/hsts fields for this host as unmeasured rather than absent. DNS records were\n  measured directly and are reliable: SPF present (Proofpoint Essentials + Microsoft 365 +\n  ConnectWise + HubSpot), DMARC present at p=none (no enforcement, no rua/ruf reporting address),\n  no CAA record, no DNSSEC (DS\
-  \ absent), nameservers ns71/ns72.domaincontrol.com (GoDaddy), mail\n  at mx1/mx2-us1.ppe-hosted.com.\nhosts:\n- host: www.selkirkpharma.com\n  https: false\ndomains:\n- domain: selkirkpharma.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.selkirkpharma.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: selkirkpharma.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - docusign\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/selkirk-pharma/security/selkirk-pharma-domain-security.yml
 summary_line: DMARC
 tags:

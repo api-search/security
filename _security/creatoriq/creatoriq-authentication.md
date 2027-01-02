@@ -180,7 +180,7 @@ tags:
 - Social Media
 - Marketing
 - Campaign Management
-- Creator Crm
+- Creator CRM
 - Social Analytics
 - Brand Safety
 - Affiliate Marketing

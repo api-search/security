@@ -1,20 +1,29 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: aiforcetech.com
-  note: No _dmarc.aiforcetech.com TXT record and no CAA record at the apex. Mail is Alibaba Cloud (mxhichina.com).
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:spf.mxhichina.com -all
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct  2 02:23:46 2026 GMT
-  cert_issuer: Let's Encrypt (YE1)
+- cert_expires: Dec 18 03:33:22 2026 GMT
   host: www.aiforcetech.com
-  hsts: null
+  hsts: false
   https: true
-  note: HSTS could not be read — the Alibaba Cloud (Tengine/kunlun) edge answered every HEAD/GET with HTTP 429 after the first handful of probes, so no response headers were observable. Recorded as unknown rather than false.
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -29,7 +38,7 @@ slug: aiforcetech-domain-security
 source_filename: aiforcetech-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of the aiforcetech.com marketing host (the company publishes\n  no API host); TLS values read directly with openssl s_client after probe-domain-security.py\n  recorded a transient socket failure against the Alibaba Cloud CDN edge.\nhosts:\n- host: www.aiforcetech.com\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: \"Let's Encrypt (YE1)\"\n  cert_expires: Oct  2 02:23:46 2026 GMT\n  hsts: null\n  note: HSTS could not be read — the Alibaba Cloud (Tengine/kunlun) edge answered every\n    HEAD/GET with HTTP 429 after the first handful of probes, so no response headers\n    were observable. Recorded as unknown rather than false.\ndomains:\n- domain: aiforcetech.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: v=spf1 include:spf.mxhichina.com -all\n  dmarc: false\n  note: No _dmarc.aiforcetech.com TXT record and no CAA record at the apex. Mail is\n    Alibaba Cloud (mxhichina.com).\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.aiforcetech.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 18 03:33:22 2026 GMT\n  hsts: false\ndomains:\n- domain: aiforcetech.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/aiforcetech/security/aiforcetech-domain-security.yml
 summary_line: TLSv1.3
 tags:

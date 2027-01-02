@@ -33,6 +33,42 @@ api_specs:
   slug: ubiquiti-sites-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ubiquiti/openapi/ubiquiti-sites-api-openapi.yml
+- filename: ubiquiti-access-points-api-openapi.yml
+  format: yaml
+  label: Ubiquiti Access Points API
+  slug: ubiquiti-access-points-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ubiquiti/openapi/ubiquiti-access-points-api-openapi.yml
+- filename: ubiquiti-assets-api-openapi.yml
+  format: yaml
+  label: Ubiquiti Assets API
+  slug: ubiquiti-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ubiquiti/openapi/ubiquiti-assets-api-openapi.yml
+- filename: ubiquiti-floor-plans-api-openapi.yml
+  format: yaml
+  label: Ubiquiti Floor Plans API
+  slug: ubiquiti-floor-plans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ubiquiti/openapi/ubiquiti-floor-plans-api-openapi.yml
+- filename: ubiquiti-inventory-api-openapi.yml
+  format: yaml
+  label: Ubiquiti Inventory API
+  slug: ubiquiti-inventory-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ubiquiti/openapi/ubiquiti-inventory-api-openapi.yml
+- filename: ubiquiti-project-api-openapi.yml
+  format: yaml
+  label: Ubiquiti Project API
+  slug: ubiquiti-project-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ubiquiti/openapi/ubiquiti-project-api-openapi.yml
+- filename: ubiquiti-switches-api-openapi.yml
+  format: yaml
+  label: Ubiquiti Switches API
+  slug: ubiquiti-switches-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ubiquiti/openapi/ubiquiti-switches-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

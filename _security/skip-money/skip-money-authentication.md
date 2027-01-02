@@ -55,6 +55,6 @@ tags:
 - Cross-Chain
 - Interoperability
 - DeFi
-- Oracles
+- Oracle
 - Web3
 ---

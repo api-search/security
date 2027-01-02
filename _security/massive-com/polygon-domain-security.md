@@ -42,12 +42,42 @@ api_specs:
   slug: polygonio-futures-api
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/massive-com/asyncapi/polygon-io-asyncapi.yml
+- filename: massive-com-markets-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Markets API
+  slug: massive-com-markets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-markets-api-openapi.yml
+- filename: massive-com-news-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) News API
+  slug: massive-com-news-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-news-api-openapi.yml
+- filename: massive-com-summaries-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Summaries API
+  slug: massive-com-summaries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-summaries-api-openapi.yml
+- filename: massive-com-tickers-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Tickers API
+  slug: massive-com-tickers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-tickers-api-openapi.yml
 - filename: massive-com-benzinga-api-openapi.yml
   format: yaml
   label: Massive (formerly Polygon.io) Benzinga API
   slug: massive-com-benzinga-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/massive-com/openapi/massive-com-benzinga-api-openapi.yml
+- filename: massive-com-corporate-actions-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Corporate Actions API
+  slug: massive-com-corporate-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-corporate-actions-api-openapi.yml
 - filename: massive-com-crypto-aggregates-api-openapi.yml
   format: yaml
   label: Massive (formerly Polygon.io) Crypto:aggregates API
@@ -168,18 +198,6 @@ api_specs:
   slug: massive-com-indices-snapshot-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/massive-com/openapi/massive-com-indices-snapshot-api-openapi.yml
-- filename: massive-com-markets-api-openapi.yml
-  format: yaml
-  label: Massive (formerly Polygon.io) Markets API
-  slug: massive-com-markets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/massive-com/openapi/massive-com-markets-api-openapi.yml
-- filename: massive-com-news-api-openapi.yml
-  format: yaml
-  label: Massive (formerly Polygon.io) News API
-  slug: massive-com-news-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/massive-com/openapi/massive-com-news-api-openapi.yml
 - filename: massive-com-options-aggregates-api-openapi.yml
   format: yaml
   label: Massive (formerly Polygon.io) Options:aggregates API
@@ -372,18 +390,6 @@ api_specs:
   slug: massive-com-stocks-trades-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/massive-com/openapi/massive-com-stocks-trades-api-openapi.yml
-- filename: massive-com-summaries-api-openapi.yml
-  format: yaml
-  label: Massive (formerly Polygon.io) Summaries API
-  slug: massive-com-summaries-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/massive-com/openapi/massive-com-summaries-api-openapi.yml
-- filename: massive-com-tickers-api-openapi.yml
-  format: yaml
-  label: Massive (formerly Polygon.io) Tickers API
-  slug: massive-com-tickers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/massive-com/openapi/massive-com-tickers-api-openapi.yml
 - filename: massive-com-tmx-api-openapi.yml
   format: yaml
   label: Massive (formerly Polygon.io) Tmx API
@@ -414,18 +420,6 @@ api_specs:
   slug: massive-com-us-stocks-reference-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/massive-com/openapi/massive-com-us-stocks-reference-api-openapi.yml
-- filename: massive-com-default-api-openapi.yml
-  format: yaml
-  label: Massive (formerly Polygon.io) Default API
-  slug: massive-com-default-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/massive-com/openapi/massive-com-default-api-openapi.yml
-- filename: massive-com-corporate-actions-api-openapi.yml
-  format: yaml
-  label: Massive (formerly Polygon.io) Corporate Actions API
-  slug: massive-com-corporate-actions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/massive-com/openapi/massive-com-corporate-actions-api-openapi.yml
 description: ''
 domains:
 - caa: []

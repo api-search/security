@@ -51,8 +51,8 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Healthcare
-- Healthcare Technology
-- EHR
+- Health Tech
+- Electronic Health Records
 - Medical Billing
 - Revenue Cycle Management
 - Patient Communication

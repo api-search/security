@@ -1,37 +1,53 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
-  dmarc_policy: quarantine
+  dmarc_policy: none
   dns_aid:
-    checked: '2026-12-03'
+    checked: '2026-12-22'
     published: false
   dnssec: false
-  domain: equityzen.com
+  dnssec_validated: false
+  domain: gustusvitae.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Jun 13 23:59:59 2027 GMT
-  host: equityzen.com
-  hsts: null
+- cert_expires: Feb 24 11:58:53 2027 GMT
+  host: gustusvitae.com
+  hsts: true
+  hsts_max_age: 7889238
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
-name: Gustusvitae Domain Security
+name: Gustus Vitae Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Gustusvitae, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
-provider_name: Gustusvitae
+overview: 'Domain security posture for Gustus Vitae, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+provider_name: Gustus Vitae
 provider_slug: gustusvitae
 slug: gustusvitae-domain-security
 source_filename: gustusvitae-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-03'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: equityzen.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 13 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: equityzen.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-03'\n    published: false\n"
+source_yaml: "generated: '2026-12-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: gustusvitae.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 24 11:58:53 2027 GMT\n  hsts: true\n  hsts_max_age: 7889238\ndomains:\n- domain: gustusvitae.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-22'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/gustusvitae/security/gustusvitae-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
+- Gourmet
+- Seasonings
+- E-Commerce
+- Food
 ---

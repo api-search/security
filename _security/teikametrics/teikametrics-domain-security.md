@@ -1,48 +1,49 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: teikametrics.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - atlassian
+  - docusign
+  - google
+  - slack
 hosts:
-- cert_expires: Oct  2 19:38:45 2026 GMT
+- cert_expires: Feb 15 20:01:48 2027 GMT
   host: www.teikametrics.com
   hsts: false
   https: true
-  role: website
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 26 23:59:59 2026 GMT
-  host: help.teikametrics.com
-  hsts: false
-  https: true
-  note: Intercom-hosted help centre (CNAME d3noi0rmtp7b0c.cloudfront.net).
-  role: documentation
-  tls_version: TLSv1.3
-- cert_expires: Oct 26 23:59:59 2026 GMT
-  host: app.teikametrics.com
-  hsts: false
-  https: true
-  note: CloudFront-fronted SPA (app.production.teikametrics.com).
-  role: application
-  tls_version: TLSv1.3
-hosts_probed: 3
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Teikametrics Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Teikametrics, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Teikametrics, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Teikametrics
 provider_slug: teikametrics
 slug: teikametrics-domain-security
 source_filename: teikametrics-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.teikametrics.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 19:38:45 2026 GMT\n  hsts: false\n  role: website\n- host: help.teikametrics.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 26 23:59:59 2026 GMT\n  hsts: false\n  role: documentation\n  note: Intercom-hosted help centre (CNAME d3noi0rmtp7b0c.cloudfront.net).\n- host: app.teikametrics.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 26 23:59:59 2026 GMT\n  hsts: false\n  role: application\n  note: CloudFront-fronted SPA (app.production.teikametrics.com).\nfindings:\n- No HSTS on any Teikametrics host (website, help centre or application).\n- No CAA record on teikametrics.com — certificate issuance is unrestricted.\n- DNSSEC not enabled on teikametrics.com.\n- DMARC present but at p=quarantine rather than p=reject.\n- No API host exists — api./developer./docs.teikametrics.com\
-  \ are all NXDOMAIN.\ndomains:\n- domain: teikametrics.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.teikametrics.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 20:01:48 2027 GMT\n  hsts: false\ndomains:\n- domain: teikametrics.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - atlassian\n  - docusign\n  - google\n  - slack\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/teikametrics/security/teikametrics-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

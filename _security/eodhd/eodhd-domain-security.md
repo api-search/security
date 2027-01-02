@@ -164,37 +164,64 @@ api_specs:
   url: https://artifacts.apis.io/eodhd/openapi/eodhd-user-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: eodhd.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - facebook
+  - google
+  - postman
+- bimi: false
+  caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: eodhistoricaldata.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - facebook
+  - google
 hosts:
 - cert_expires: Jan 22 04:14:20 2027 GMT
   host: eodhd.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Jan 12 18:35:33 2027 GMT
+- cert_expires: Mar 13 17:41:22 2027 GMT
   host: ws.eodhistoricaldata.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb  5 16:50:55 2027 GMT
   host: eodhistoricaldata.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -209,7 +236,8 @@ slug: eodhd-domain-security
 source_filename: eodhd-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: eodhd.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 04:14:20 2027 GMT\n  hsts: false\n- host: ws.eodhistoricaldata.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 12 18:35:33 2027 GMT\n  hsts: null\n- host: eodhistoricaldata.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 16:50:55 2027 GMT\n  hsts: false\ndomains:\n- domain: eodhd.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: eodhistoricaldata.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: eodhd.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 04:14:20 2027 GMT\n  hsts: false\n- host: ws.eodhistoricaldata.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 17:41:22 2027 GMT\n  hsts: null\n- host: eodhistoricaldata.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 16:50:55 2027 GMT\n  hsts: false\ndomains:\n- domain: eodhd.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - facebook\n  - google\n  - postman\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: eodhistoricaldata.com\n  dnssec: false\n  dnssec_validated:\
+  \ false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - facebook\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/eodhd/security/eodhd-domain-security.yml
 summary_line: TLSv1.3
 tags:

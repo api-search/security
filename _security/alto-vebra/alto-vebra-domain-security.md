@@ -176,44 +176,76 @@ api_specs:
   url: https://artifacts.apis.io/alto-vebra/openapi/alto-vebra-work-orders-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-07'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: altosoftware.co.uk
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa:
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - dropbox
+  - google
+  - microsoft
+- bimi: false
+  caa:
+  - 0 issue "amazontrust.com"
   - 0 issue "awstrust.com"
   - 0 issue "godaddy.com"
   - 0 issue "letsencrypt.org"
   - 0 issue "amazon.com"
   - 0 issue "amazonaws.com"
-  - 0 issue "amazontrust.com"
   dmarc: false
   dns_aid:
-    checked: '2026-12-07'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: vebraalto.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Jan  8 21:34:26 2027 GMT
+- cert_expires: Mar  9 00:14:42 2027 GMT
   host: www.altosoftware.co.uk
   hsts: true
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - cert_expires: Jun 23 00:26:33 2027 GMT
   host: connect.vebraalto.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Mar 10 23:59:59 2027 GMT
   host: developers.vebraalto.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -228,8 +260,8 @@ slug: alto-vebra-domain-security
 source_filename: alto-vebra-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.altosoftware.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  8 21:34:26 2027 GMT\n  hsts: true\n- host: connect.vebraalto.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 23 00:26:33 2027 GMT\n  hsts: false\n- host: developers.vebraalto.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: altosoftware.co.uk\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: vebraalto.com\n  dnssec: false\n  caa:\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-07'\n    published:\
-  \ false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.altosoftware.co.uk\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 00:14:42 2027 GMT\n  hsts: true\n- host: connect.vebraalto.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 23 00:26:33 2027 GMT\n  hsts: false\n- host: developers.vebraalto.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: altosoftware.co.uk\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - dropbox\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy:\
+  \ quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: vebraalto.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  spf: false\n  txt_verifications:\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/alto-vebra/security/alto-vebra-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -130,7 +130,7 @@ slug: finix-trust-center
 source_filename: finix-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://trust.finix.com/\nurl: https://trust.finix.com/\ncertifications:\n- SOC 2\n- PCI DSS\nevidence:\n- source: https://trust.finix.com/\n  keywords:\n  - soc 2\n  - pci dss\n  - trust center\n  - compliance certification\n"
+source_yaml: "generated: '2026-12-13'\nmethod: searched\nprobe: true\nsource: https://trust.finix.com/\nurl: https://trust.finix.com/\ncertifications:\n- SOC 2\n- PCI DSS\nevidence:\n- source: https://trust.finix.com/\n  keywords:\n  - soc 2\n  - pci dss\n  - trust center\n  - compliance certification\n"
 source_yaml_url: https://artifacts.apis.io/finix/security/finix-trust-center.yml
 summary_line: SOC 2, PCI DSS
 tags:

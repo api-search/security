@@ -6,7 +6,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-22'
+    checked: '2026-12-18'
     published: false
   dnssec: false
   dnssec_validated: false
@@ -44,15 +44,9 @@ slug: koru-kids-domain-security
 source_filename: koru-kids-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.korukids.co.uk\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 23:47:12 2027 GMT\n  hsts: false\ndomains:\n- domain: korukids.co.uk\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - facebook\n  - google\n  - twilio\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-22'\n    published: false\n"
+source_yaml: "generated: '2026-12-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.korukids.co.uk\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 23:47:12 2027 GMT\n  hsts: false\ndomains:\n- domain: korukids.co.uk\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - facebook\n  - google\n  - twilio\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-18'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/koru-kids/security/koru-kids-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- Childcare
-- Nannies
-- Marketplace
-- Payroll
-- United Kingdom
-- Family Services
 ---

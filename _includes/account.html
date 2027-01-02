@@ -5,4 +5,5 @@
 {%- endcomment -%}
 <div id="acct-notice" role="status"></div>
 <div id="acct-root" data-view="{{ include.view }}"><p class="acct-muted">Loading…</p></div>
+{% if include.view == "overview" %}<script src="/assets/js/apisio-track.js" defer></script>{% endif %}
 <noscript><p>This page needs JavaScript. Everything on it is also in the <a href="/developer/api">API</a>.</p></noscript>

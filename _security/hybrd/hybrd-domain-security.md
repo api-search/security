@@ -52,7 +52,7 @@ tags:
 - AI Coaching
 - Training Plans
 - Wearables
-- Model Context Protocol
+- MCP
 - Health
 - Consumer
 ---

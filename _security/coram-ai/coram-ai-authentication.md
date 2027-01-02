@@ -63,6 +63,30 @@ api_specs:
   slug: coram-ai-permissions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-permissions-api-openapi.yml
+- filename: coram-ai-archives-api-openapi.yml
+  format: yaml
+  label: Coram Ai Archives API
+  slug: coram-ai-archives-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-archives-api-openapi.yml
+- filename: coram-ai-downloads-api-openapi.yml
+  format: yaml
+  label: Coram Ai Downloads API
+  slug: coram-ai-downloads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-downloads-api-openapi.yml
+- filename: coram-ai-face-profiles-api-openapi.yml
+  format: yaml
+  label: Coram Ai Face Profiles API
+  slug: coram-ai-face-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-face-profiles-api-openapi.yml
+- filename: coram-ai-webhooks-api-openapi.yml
+  format: yaml
+  label: Coram Ai Webhooks API
+  slug: coram-ai-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coram-ai/openapi/coram-ai-webhooks-api-openapi.yml
 auth_types:
 - apiKey
 description: ''
@@ -70,11 +94,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Coram Ai Authentication
+name: Coram AI Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Coram Ai secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: Coram Ai
+overview: Coram AI secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Coram AI
 provider_slug: coram-ai
 scheme_count: 1
 schemes:

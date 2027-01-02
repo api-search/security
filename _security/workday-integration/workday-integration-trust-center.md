@@ -360,12 +360,6 @@ api_specs:
   slug: workday-integration-prospects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-prospects-api-openapi.yml
-- filename: workday-integration-reference-data-api-openapi.yml
-  format: yaml
-  label: Workday Integration Reference Data API
-  slug: workday-integration-reference-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-reference-data-api-openapi.yml
 - filename: workday-integration-requests-api-openapi.yml
   format: yaml
   label: Workday Integration Requests API
@@ -480,12 +474,6 @@ api_specs:
   slug: workday-integration-validations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-validations-api-openapi.yml
-- filename: workday-integration-workers-api-openapi.yml
-  format: yaml
-  label: Workday Integration Workers API
-  slug: workday-integration-workers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-workers-api-openapi.yml
 - filename: workday-integration-workforce-planning-api-openapi.yml
   format: yaml
   label: Workday Integration Workforce Planning API
@@ -504,27 +492,35 @@ api_specs:
   slug: workday-integration-wql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-wql-api-openapi.yml
-certification_count: 4
-certifications:
-- SOC 2
-- ISO 27001
-- FedRAMP
-- GDPR
+- filename: workday-integration-reference-data-api-openapi.yml
+  format: yaml
+  label: Workday Integration Reference Data API
+  slug: workday-integration-reference-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-reference-data-api-openapi.yml
+- filename: workday-integration-workers-api-openapi.yml
+  format: yaml
+  label: Workday Integration Workers API
+  slug: workday-integration-workers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/workday-integration/openapi/workday-integration-workers-api-openapi.yml
+certification_count: 0
+certifications: []
 description: ''
 kind: trust-center
 layout: security
 name: Workday Integration Trust Center
 name_suffix: Trust Center
-overview: Workday Integration maintains a public trust center documenting SOC 2, ISO 27001, FedRAMP, and GDPR compliance.
+overview: Workday Integration maintains a public trust center covering its security and compliance posture.
 provider_name: Workday Integration
 provider_slug: workday-integration
 slug: workday-integration-trust-center
 source_filename: workday-integration-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://security.workday.com/\nurl: https://security.workday.com/\ncertifications:\n- SOC 2\n- ISO 27001\n- FedRAMP\n- GDPR\nevidence:\n- source: https://security.workday.com/\n  keywords:\n  - soc 2\n  - iso 27001\n  - fedramp\n  - gdpr\n"
+source_yaml: "generated: '2026-12-13'\nmethod: searched\nprobe: true\nsource: https://security.workday.com/\nurl: https://security.workday.com/\nevidence:\n- source: https://security.workday.com/\n  keywords:\n  - soc 2\n  - iso 27001\n  - fedramp\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/workday-integration/security/workday-integration-trust-center.yml
-summary_line: SOC 2, ISO 27001, FedRAMP, GDPR
+summary_line: trust center published
 tags:
 - Enterprise
 - ERP

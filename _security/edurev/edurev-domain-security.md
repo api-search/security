@@ -40,6 +40,6 @@ tags:
 - E-Learning
 - Exam Preparation
 - Online Courses
-- Mobile Apps
+- Mobile App
 - India
 ---

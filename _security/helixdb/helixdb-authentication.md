@@ -85,7 +85,7 @@ tags:
 - Company
 - Database
 - Graph Database
-- Vector Database
+- Vector Search
 - AI Memory
 - Business Intelligence
 - Open Source

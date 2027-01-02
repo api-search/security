@@ -112,7 +112,7 @@ summary_line: 3 schemes
 tags:
 - Company
 - AI Agents
-- Agent Commerce
+- Agentic Commerce
 - Arbitration
 - Reputation
 - Trust

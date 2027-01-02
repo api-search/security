@@ -1,61 +1,52 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: acrove.co.jp
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - google
+  - microsoft
+  - openai
+  - slack
 hosts:
-- cert_expires: Oct 22 03:09:58 2026 GMT
+- cert_expires: Jan 27 07:50:59 2027 GMT
   host: acrove.co.jp
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov 26 12:51:22 2026 GMT
-  host: commerce.acrove.co.jp
-  hsts: false
-  https: true
-  note: Magento / Adobe Commerce services site (formerly Digital-Free K.K.); serves the llms.txt captured in llms/.
-  server: nginx/1.24.0
-  tls_version: TLSv1.3
-- cert_expires: Dec  3 05:44:13 2026 GMT
-  host: mdm.acrove.co.jp
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  note: Login-gated first-party application "ACROVE MDM". No public API surface; every probed path 404s.
-  server: Google Frontend
-  tls_version: TLSv1.3
-- cert_expires: Oct 17 02:54:04 2026 GMT
-  host: kb.acrove.co.jp
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 63072000
-  hsts_preload: true
-  https: true
-  note: Login-gated first-party application "ACROVE KNOWLEDGE BASE". Every probed path 307s to its login.
-  server: Google Frontend
-  tls_version: TLSv1.3
-hosts_probed: 4
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: ACROVE Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for ACROVE, probed live across 4 host(s) and 1 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for ACROVE, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: ACROVE
 provider_slug: acrove
 slug: acrove-domain-security
 source_filename: acrove-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of the apis.yml Website host plus every other host ACROVE, Inc. operates\n  that was found in certificate transparency (commerce.acrove.co.jp, mdm.acrove.co.jp, kb.acrove.co.jp).\n  There are no API baseURL or OpenAPI servers[] hosts to probe — the company publishes no API.\nhosts:\n- host: acrove.co.jp\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 22 03:09:58 2026 GMT\n  hsts: false\n- host: commerce.acrove.co.jp\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 26 12:51:22 2026 GMT\n  hsts: false\n  server: nginx/1.24.0\n  note: Magento / Adobe Commerce services site (formerly Digital-Free K.K.); serves the llms.txt captured\n    in llms/.\n- host: mdm.acrove.co.jp\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  3 05:44:13 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  server: Google Frontend\n  note: Login-gated first-party\
-  \ application \"ACROVE MDM\". No public API surface; every probed path 404s.\n- host: kb.acrove.co.jp\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 17 02:54:04 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  server: Google Frontend\n  note: Login-gated first-party application \"ACROVE KNOWLEDGE BASE\". Every probed path 307s to its login.\ndomains:\n- domain: acrove.co.jp\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: acrove.co.jp\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 07:50:59 2027 GMT\n  hsts: false\ndomains:\n- domain: acrove.co.jp\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - google\n  - microsoft\n  - openai\n  - slack\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/acrove/security/acrove-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - E-Commerce

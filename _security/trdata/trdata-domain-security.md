@@ -1,17 +1,30 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: trdata.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Aug 18 06:33:50 2026 GMT
+- cert_expires: Feb 14 21:03:54 2027 GMT
   host: trdata.com
   hsts: true
   hsts_max_age: 604800
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 1
 kind: domain-security
@@ -26,7 +39,7 @@ slug: trdata-domain-security
 source_filename: trdata-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: trdata.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Aug 18 06:33:50 2026 GMT\n  hsts: true\n  hsts_max_age: 604800\ndomains:\n- domain: trdata.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: trdata.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 14 21:03:54 2027 GMT\n  hsts: true\n  hsts_max_age: 604800\ndomains:\n- domain: trdata.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/trdata/security/trdata-domain-security.yml
 summary_line: TLSv1.2 · HSTS
 tags:

@@ -1,29 +1,61 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: carvana.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - apple
+  - atlassian
+  - docusign
+  - dropbox
+  - facebook
+  - globalsign
+  - google
+  - microsoft
+  - openai
 hosts:
-- cert_expires: Dec  4 06:17:11 2026 GMT
+- cert_expires: Feb  1 06:29:54 2027 GMT
   host: www.carvana.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - cert_expires: Mar 28 23:59:59 2027 GMT
   host: api-developer.carvana.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
-- cert_expires: Nov 30 19:27:53 2026 GMT
+- cert_expires: Mar  7 02:55:45 2027 GMT
   host: api.collective.carvana.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -38,7 +70,8 @@ slug: carvana-domain-security
 source_filename: carvana-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.carvana.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  4 06:17:11 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api-developer.carvana.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 28 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.collective.carvana.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 30 19:27:53 2026 GMT\n  hsts: null\ndomains:\n- domain: carvana.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.carvana.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 06:29:54 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api-developer.carvana.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 28 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.collective.carvana.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 02:55:45 2027 GMT\n  hsts: null\ndomains:\n- domain: carvana.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - apple\n  - atlassian\n  - docusign\n  - dropbox\n  - facebook\n  - globalsign\n  - google\n  - microsoft\n  -\
+  \ openai\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/carvana/security/carvana-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

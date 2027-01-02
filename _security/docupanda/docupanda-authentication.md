@@ -69,6 +69,12 @@ api_specs:
   slug: docupanda-workflow-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/docupanda/openapi/docupanda-workflow-api-openapi.yml
+- filename: docupanda-health-api-openapi.yml
+  format: yaml
+  label: DocuPipe Health API
+  slug: docupanda-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/docupanda/openapi/docupanda-health-api-openapi.yml
 auth_types:
 - apiKey
 - http

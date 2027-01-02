@@ -35,11 +35,11 @@ source_yaml_url: https://artifacts.apis.io/exosat/security/exosat-domain-securit
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- Satellites
+- Satellite
 - Satellite Connectivity
 - Low Earth Orbit
-- Direct To Device
-- Internet of Things
+- Direct-to-Device
+- IoT
 - Broadband
 - Telecommunications
 - Space

@@ -51,5 +51,5 @@ tags:
 - Agriculture
 - Farmers
 - India
-- Direct To Consumer
+- Direct to Consumer
 ---

@@ -224,26 +224,42 @@ api_specs:
   url: https://artifacts.apis.io/alleva/openapi/alleva-treatment-plans-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: helloalleva.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: none
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - google
+  - microsoft
 hosts:
-- cert_expires: Sep 30 00:13:09 2026 GMT
+- cert_expires: Jan 26 10:55:05 2027 GMT
   host: helloalleva.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec  9 23:59:59 2026 GMT
+- cert_expires: Apr  6 23:59:59 2027 GMT
   host: api.helloalleva.com
-  hsts: true
-  hsts_max_age: 2592000
-  hsts_note: 'The automated probe recorded null because the host answers 401 to an unauthenticated HEAD on /. A manual HEAD of https://api.helloalleva.com/health (HTTP 200) returned "Strict-Transport-Security: max-age=2592000" — 30 days, well below the 1-year preload threshold and much shorter than the 63072000 the marketing host sets.'
+  hsts: null
   https: true
-  server: Microsoft-IIS/10.0 (ASP.NET)
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -251,14 +267,14 @@ layout: security
 method: probed
 name: Alleva Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Alleva, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Alleva, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Alleva
 provider_slug: alleva
 slug: alleva-domain-security
 source_filename: alleva-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: helloalleva.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 00:13:09 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.helloalleva.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  9 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n  hsts_note: >-\n    The automated probe recorded null because the host answers 401 to an unauthenticated HEAD on /. A\n    manual HEAD of https://api.helloalleva.com/health (HTTP 200) returned\n    \"Strict-Transport-Security: max-age=2592000\" — 30 days, well below the 1-year preload threshold and\n    much shorter than the 63072000 the marketing host sets.\n  server: Microsoft-IIS/10.0 (ASP.NET)\ndomains:\n- domain: helloalleva.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: helloalleva.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 10:55:05 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.helloalleva.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  6 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: helloalleva.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: none\n  txt_verifications:\n  - anthropic\n  - apple\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/alleva/security/alleva-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

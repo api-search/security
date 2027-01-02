@@ -120,7 +120,7 @@ summary_line: apiKey · 2 schemes
 tags:
 - Company
 - Food
-- CPG
+- Consumer Packaged Goods
 - Supply Chain
 - Ingredients
 - Nutrition

@@ -54,6 +54,6 @@ tags:
 - AI Agents
 - MCP
 - Content Moderation
-- User-Generated Content
+- User Generated Content
 trust_url: https://pressplover.com/trust
 ---

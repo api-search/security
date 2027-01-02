@@ -36,7 +36,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Recruiting
-- HR Tech
+- Human Resources
 - Artificial Intelligence
 - AI Agents
 - Frontline Workforce

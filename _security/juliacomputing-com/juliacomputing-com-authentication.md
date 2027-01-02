@@ -43,7 +43,7 @@ summary_line: 2 schemes
 tags:
 - Company
 - Julia
-- Programming Languages
+- Programming Language
 - Scientific Computing
 - Modeling and Simulation
 - Cloud Computing

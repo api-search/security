@@ -1,66 +1,52 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: acturis.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: none
-  dnssec: false
-  domain: acturis.ca
-  spf: true
-- caa: []
-  dmarc: false
-  dnssec: false
-  domain: acturisgroup.com
-  spf: true
-- caa: []
-  dmarc: false
-  dnssec: false
-  domain: brovada.com
-  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - atlassian
+  - docusign
+  - globalsign
+  - google
+  - miro
+  - twilio
 hosts:
-- cert_expires: Oct 18 19:59:13 2026 GMT
+- cert_expires: Feb 14 01:36:32 2027 GMT
   host: www.acturis.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  1 08:43:48 2026 GMT
-  host: acturis.ca
-  hsts: null
-  https: true
-  note: HEAD probe returned no Strict-Transport-Security header (request blocked by the host).
-  tls_version: TLSv1.3
-- cert_expires: Aug 28 17:41:54 2026 GMT
-  host: acturisgroup.com
-  hsts: null
-  https: true
-  note: HEAD probe returned no Strict-Transport-Security header (request blocked by the host).
-  tls_version: TLSv1.3
-- cert_expires: Aug 29 04:24:34 2026 GMT
-  host: brovada.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 4
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Acturis Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Acturis, probed live across 4 host(s) and 4 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Acturis, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Acturis
 provider_slug: acturis
 slug: acturis-domain-security
 source_filename: acturis-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + Acturis Group hosts\nnote: >-\n  The primary marketing host was probed by 0-working/probe-domain-security.py;\n  the three sibling Acturis Group hosts (Acturis Canada, Acturis Group, Brovada)\n  were probed with the same routines and added by hand because they hang off\n  ParentOrganization/related links rather than a Website/baseURL pointer. There\n  is no API host to probe — Acturis publishes no public API base URL. Absence of\n  a record (no CAA on any domain, no HSTS, DMARC p=none or absent) is recorded\n  as observed, not inferred.\nhosts:\n- host: www.acturis.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 18 19:59:13 2026 GMT\n  hsts: false\n- host: acturis.ca\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  1 08:43:48 2026 GMT\n  hsts: null\n  note: HEAD probe returned no Strict-Transport-Security header (request blocked by the host).\n- host: acturisgroup.com\n\
-  \  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 28 17:41:54 2026 GMT\n  hsts: null\n  note: HEAD probe returned no Strict-Transport-Security header (request blocked by the host).\n- host: brovada.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 29 04:24:34 2026 GMT\n  hsts: false\ndomains:\n- domain: acturis.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: acturis.ca\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: acturisgroup.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: brovada.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.acturis.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 01:36:32 2027 GMT\n  hsts: false\ndomains:\n- domain: acturis.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - atlassian\n  - docusign\n  - globalsign\n  - google\n  - miro\n  - twilio\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/acturis/security/acturis-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

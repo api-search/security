@@ -130,7 +130,7 @@ tags:
 - Geocoding
 - Geospatial
 - Boundaries
-- Time Zones
+- Timezone
 - Postal Codes
 - Reference Data
 - MCP

@@ -43,6 +43,6 @@ summary_line: 1 scheme
 tags:
 - Analytics
 - AI Agents
-- Web traffic
+- Web Traffic
 - Agent Monitoring
 ---

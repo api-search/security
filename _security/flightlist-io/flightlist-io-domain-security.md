@@ -57,5 +57,5 @@ tags:
 - Airfare
 - Cheap Flights
 - MCP
-- AI Assistants
+- AI Assistant
 ---

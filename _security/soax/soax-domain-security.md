@@ -30,28 +30,85 @@ api_specs:
   slug: soax-serp-data-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/soax/openapi/soax-serp-data-api-openapi.yml
+- filename: soax-account-api-openapi.yml
+  format: yaml
+  label: SOAX Account API
+  slug: soax-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-account-api-openapi.yml
+- filename: soax-analytics-api-openapi.yml
+  format: yaml
+  label: SOAX Analytics API
+  slug: soax-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-analytics-api-openapi.yml
+- filename: soax-api-keys-api-openapi.yml
+  format: yaml
+  label: SOAX API Keys API
+  slug: soax-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-api-keys-api-openapi.yml
+- filename: soax-firewall-api-openapi.yml
+  format: yaml
+  label: SOAX Firewall API
+  slug: soax-firewall-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-firewall-api-openapi.yml
+- filename: soax-locations-api-openapi.yml
+  format: yaml
+  label: SOAX Locations API
+  slug: soax-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-locations-api-openapi.yml
+- filename: soax-packages-api-openapi.yml
+  format: yaml
+  label: SOAX Packages API
+  slug: soax-packages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-packages-api-openapi.yml
+- filename: soax-stateful-sessions-api-openapi.yml
+  format: yaml
+  label: SOAX Stateful Sessions API
+  slug: soax-stateful-sessions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/soax/openapi/soax-stateful-sessions-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: soax.com
+  mta_sts: true
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: true
+  txt_verifications:
+  - google
+  - microsoft
+  - postman
 hosts:
 - cert_expires: Feb 18 00:31:49 2027 GMT
   host: soax.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Mar  1 21:47:32 2027 GMT
   host: partner.api.soax.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 2
 kind: domain-security
@@ -66,7 +123,7 @@ slug: soax-domain-security
 source_filename: soax-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: soax.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 00:31:49 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: partner.api.soax.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  1 21:47:32 2027 GMT\n  hsts: null\ndomains:\n- domain: soax.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: soax.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 00:31:49 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: partner.api.soax.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  1 21:47:32 2027 GMT\n  hsts: null\ndomains:\n- domain: soax.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - microsoft\n  - postman\n  mx: 5\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/soax/security/soax-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

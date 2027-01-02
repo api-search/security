@@ -1,39 +1,65 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: telenav.com
-  spf: true
+  mta_sts: false
+  mx: 1
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- host: telenav.com
-  https: false
-  notes: Apex host fails the TLS handshake; the site is served from www.telenav.com.
-- host: www.telenav.com
+- cert_expires: Jan 27 05:41:24 2027 GMT
+  host: www.telenav.com
   hsts: true
   hsts_max_age: 31536000
   https: true
-- host: docs.telenav.com
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb 20 23:59:59 2027 GMT
+  host: docs.telenav.com
   hsts: false
   https: true
-hosts_probed: 3
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Telenav Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Telenav, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS; 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Telenav, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=none).'
 provider_name: Telenav
 provider_slug: telenav
 slug: telenav-domain-security
 source_filename: telenav-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: telenav.com\n  https: false\n  notes: Apex host fails the TLS handshake; the site is served from www.telenav.com.\n- host: www.telenav.com\n  https: true\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.telenav.com\n  https: true\n  hsts: false\ndomains:\n- domain: telenav.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.telenav.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 05:41:24 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.telenav.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: telenav.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/telenav/security/telenav-domain-security.yml
-summary_line: HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Mapping
 - Navigation

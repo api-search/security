@@ -26,68 +26,76 @@ api_specs:
   url: https://artifacts.apis.io/ozow/openapi/ozow-transactions-api-openapi.yml
 description: ''
 domains:
-- dmarc: true
-  dmarc_pct: 100
+- bimi: false
+  caa: []
+  dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
   domain: ozow.com
-  security_txt: false
-  security_txt_note: https://ozow.com/.well-known/security.txt returned HTTP 404 at probe time.
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-  spf_record: v=spf1 redirect=_s7wa9pc2t.sdmarc.net
+  spf_all: none
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - facebook
+  - google
+  - microsoft
+  - openai
 hosts:
-- cert_expires: Sep 22 15:12:02 2026 GMT
-  cert_issuer: Let's Encrypt (YR2)
+- cert_expires: Feb 25 17:12:40 2027 GMT
   host: ozow.com
   hsts: true
   hsts_max_age: 31536000
-  http_status: 200
   https: true
-- cert_expires: Jan 30 23:59:59 2027 GMT
-  cert_issuer: Amazon (RSA 2048 M01)
-  host: api.ozow.com
-  hsts: null
-  http_note: Root returns 404; API endpoints require a path plus query/body and ApiKey header.
-  http_status: 404
-  https: true
-- cert_expires: Oct 11 01:03:21 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Mar 29 23:59:59 2027 GMT
   host: hub.ozow.com
   hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  http_status: 200
+  hsts_max_age: 63072000
   https: true
-- cert_expires: Sep  8 04:17:55 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
-  host: dash.ozow.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  http_status: 302
+  https_record:
+    alpn:
+    - h2
+    - h3
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Jun 18 01:42:13 2027 GMT
+  host: api.ozow.com
+  hsts: null
   https: true
-- cert_expires: Oct 16 23:59:59 2026 GMT
-  cert_issuer: Amazon (RSA 2048 M01)
-  host: pay.ozow.com
-  http_note: Redirects into the hosted secure bank-selection flow (pay.ozow.com/:uuid/Secure).
-  http_status: 302
-  https: true
-hosts_probed: 5
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Ozow Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Ozow, probed live across 5 host(s) and 1 registrable domain(s). 5 host(s) serve HTTPS; 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Ozow, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Ozow
 provider_slug: ozow
 slug: ozow-domain-security
 source_filename: ozow-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ozow.com\n  https: true\n  http_status: 200\n  cert_expires: Sep 22 15:12:02 2026 GMT\n  cert_issuer: Let's Encrypt (YR2)\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.ozow.com\n  https: true\n  http_status: 404\n  http_note: Root returns 404; API endpoints require a path plus query/body and ApiKey header.\n  cert_expires: Jan 30 23:59:59 2027 GMT\n  cert_issuer: Amazon (RSA 2048 M01)\n  hsts: null\n- host: hub.ozow.com\n  https: true\n  http_status: 200\n  cert_expires: Oct 11 01:03:21 2026 GMT\n  cert_issuer: Google Trust Services (WE1)\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n- host: dash.ozow.com\n  https: true\n  http_status: 302\n  cert_expires: Sep  8 04:17:55 2026 GMT\n  cert_issuer: Google Trust Services (WE1)\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n- host: pay.ozow.com\n  https:\
-  \ true\n  http_status: 302\n  http_note: Redirects into the hosted secure bank-selection flow (pay.ozow.com/:uuid/Secure).\n  cert_expires: Oct 16 23:59:59 2026 GMT\n  cert_issuer: Amazon (RSA 2048 M01)\ndomains:\n- domain: ozow.com\n  spf: true\n  spf_record: v=spf1 redirect=_s7wa9pc2t.sdmarc.net\n  dmarc: true\n  dmarc_policy: reject\n  dmarc_pct: 100\n  security_txt: false\n  security_txt_note: https://ozow.com/.well-known/security.txt returned HTTP 404 at probe time.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ozow.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 17:12:40 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: hub.ozow.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    - h3\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 29 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.ozow.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 18 01:42:13 2027 GMT\n  hsts: null\ndomains:\n- domain: ozow.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: none\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - facebook\n  - google\n  - microsoft\n  - openai\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi:\
+  \ false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ozow/security/ozow-domain-security.yml
-summary_line: HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Payments
 - Instant EFT

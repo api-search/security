@@ -1,13 +1,6 @@
 ---
 anonymous_access: false
 api_key_in: []
-api_specs:
-- filename: rime-ai-plants-api-openapi.yml
-  format: yaml
-  label: Rime Plants API
-  slug: rime-ai-plants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/rime-ai/openapi/rime-ai-plants-api-openapi.yml
 auth_types:
 - http
 description: ''

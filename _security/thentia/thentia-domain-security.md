@@ -54,10 +54,10 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - GovTech
-- Regulation
+- Regulations
 - Licensing
 - Compliance
 - Public Sector
-- SaaS
+- Software-as-a-Service
 - Low-Code
 ---

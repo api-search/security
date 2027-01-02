@@ -1,19 +1,30 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-11-28'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: web-tasarimci.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: none
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Dec 30 13:06:33 2026 GMT
+- cert_expires: Mar 15 12:10:35 2027 GMT
   host: web-tasarimci.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -28,7 +39,7 @@ slug: web-tasarimci-com-domain-security
 source_filename: web-tasarimci-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-28'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: web-tasarimci.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 13:06:33 2026 GMT\n  hsts: false\ndomains:\n- domain: web-tasarimci.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-11-28'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: web-tasarimci.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 15 12:10:35 2027 GMT\n  hsts: false\ndomains:\n- domain: web-tasarimci.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: none\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/web-tasarimci-com/security/web-tasarimci-com-domain-security.yml
 summary_line: TLSv1.3
 tags:

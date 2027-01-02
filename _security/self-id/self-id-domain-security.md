@@ -32,26 +32,59 @@ api_specs:
   url: https://artifacts.apis.io/self-id/openapi/self-id-streams-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: ceramic.network
+  mta_sts: false
+  mx: 6
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
   domain: 3boxlabs.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Sep 16 20:45:30 2026 GMT
+- cert_expires: Mar 13 02:00:45 2027 GMT
   host: developers.ceramic.network
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- host: gateway.ceramic.network
-  https: false
 - host: ceramic-clay.3boxlabs.com
   https: false
+  https_record:
+    present: false
+- host: gateway.ceramic.network
+  https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -65,7 +98,8 @@ slug: self-id-domain-security
 source_filename: self-id-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developers.ceramic.network\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 20:45:30 2026 GMT\n  hsts: false\n- host: gateway.ceramic.network\n  https: false\n- host: ceramic-clay.3boxlabs.com\n  https: false\ndomains:\n- domain: ceramic.network\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: 3boxlabs.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developers.ceramic.network\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 02:00:45 2027 GMT\n  hsts: false\n- host: ceramic-clay.3boxlabs.com\n  https_record:\n    present: false\n  https: false\n- host: gateway.ceramic.network\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: ceramic.network\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 6\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: 3boxlabs.com\n  dnssec: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt:\
+  \ false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/self-id/security/self-id-domain-security.yml
 summary_line: TLSv1.3
 tags:

@@ -1,24 +1,49 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: autofleet.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - google
+  - microsoft
+  - notion
+  - openai
 hosts:
-- cert_expires: Oct 14 23:44:35 2026 GMT
+- cert_expires: Feb 10 01:34:37 2027 GMT
   host: autofleet.io
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov  1 05:06:05 2026 GMT
+- cert_expires: Mar 10 04:11:00 2027 GMT
   host: api.autofleet.io
   hsts: true
   hsts_max_age: 0
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -33,8 +58,7 @@ slug: autofleet-domain-security
 source_filename: autofleet-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: autofleet.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 14 23:44:35 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.autofleet.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  1 05:06:05 2026 GMT\n  hsts: true\n  hsts_max_age: 0\ndomains:\n- domain: autofleet.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\nnotes:\n- >-\n  api.autofleet.io sends a Strict-Transport-Security header with max-age=0,\n  which explicitly DISABLES HSTS for the API host rather than enforcing it. The\n  header is present but inert. The marketing host autofleet.io sets a real\n  max-age=31536000. Recorded as observed.\n- >-\n  api.autofleet.io otherwise ships a strong default header set (helmet-style):\n  Content-Security-Policy default-src 'self', Cross-Origin-Embedder-Policy\n  require-corp, Cross-Origin-Opener-Policy\
-  \ same-origin,\n  Cross-Origin-Resource-Policy same-origin, Referrer-Policy no-referrer,\n  X-Content-Type-Options nosniff, X-Frame-Options SAMEORIGIN. Both hosts sit\n  behind Cloudflare.\n- >-\n  No CAA records and no DNSSEC on autofleet.io. SPF and DMARC are both present;\n  the DMARC policy is p=quarantine.\n- >-\n  No vulnerability-disclosure program and no trust center were found:\n  /.well-known/security.txt is 404 on every host, and trust.autofleet.io,\n  security.autofleet.io and status.autofleet.io do not resolve. probe-security-\n  programs.py reported vdp=none trust=none, so no VulnerabilityDisclosure,\n  Security or TrustCenter artifact or pointer is emitted.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: autofleet.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 01:34:37 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.autofleet.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 04:11:00 2027 GMT\n  hsts: true\n  hsts_max_age: 0\ndomains:\n- domain: autofleet.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - google\n  - microsoft\n  - notion\n  - openai\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/autofleet/security/autofleet-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

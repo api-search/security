@@ -53,7 +53,7 @@ source_yaml_url: https://artifacts.apis.io/heap/security/heap-trust-center.yml
 summary_line: SOC 2, ISO 27001, ISO 27017, ISO 27018
 tags:
 - Analytics
-- Autocapture
+- Auto Capture
 - Digital Analytics
 - Product Analytics
 - Session Replay

@@ -50,17 +50,18 @@ api_specs:
   slug: snapwonders-com-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/snapwonders-com/openapi/snapwonders-com-status-api-openapi.yml
-auth_types: []
+auth_types:
+- apiKey
 description: ''
 kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: snapwonders-com Authentication
+name: snapWONDERS Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: snapwonders-com declares 1 security scheme(s) across its OpenAPI definitions.
-provider_name: snapwonders-com
+overview: snapWONDERS secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: snapWONDERS
 provider_slug: snapwonders-com
 scheme_count: 1
 schemes:
@@ -74,7 +75,7 @@ source_heading: Authentication Profile
 source_url: ''
 source_yaml: "generated: '2026-10-30'\nmethod: derived\nsource: openapi/snapwonders-com-openapi.json\nschemes:\n  - type: apiKey\n    name: X-Api-Key\n    in: header\n    description: API key generated on your snapWONDERS account profile page. Required everywhere except GET /api/status, OPTIONS /api/tus and the no-auth MCP methods.\n"
 source_yaml_url: https://artifacts.apis.io/snapwonders-com/authentication/snapwonders-com-authentication.yml
-summary_line: 1 scheme
+summary_line: apiKey · header X-Api-Key · 1 scheme
 tags:
 - Forensics
 - Steganography

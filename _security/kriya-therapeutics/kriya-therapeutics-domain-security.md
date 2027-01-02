@@ -1,24 +1,36 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
-  dmarc_policy: null
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: kriyatherapeutics.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:us._netblocks.mimecast.com include:spf.protection.outlook.com include:email.freshservice.com ~all
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cdn: Cloudflare (cf-ray, cf-cache-status, cf-edge-cache=cache,platform=wordpress)
-  cert_expires: Oct 18 08:21:55 2026 GMT
+- cert_expires: Feb 13 15:01:49 2027 GMT
   host: kriyatherapeutics.com
-  hsts: false
-  hsts_include_subdomains: false
-  hsts_max_age: null
-  hsts_preload: false
+  hsts: true
+  hsts_max_age: 2592000
   https: true
-  origin: 'WP Engine (x-powered-by: WP Engine observed on REST responses)'
-  server: cloudflare
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -26,18 +38,16 @@ layout: security
 method: probed
 name: Kriya Therapeutics Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Kriya Therapeutics, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Kriya Therapeutics, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: Kriya Therapeutics
 provider_slug: kriya-therapeutics
 slug: kriya-therapeutics-domain-security
 source_filename: kriya-therapeutics-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of the kriyatherapeutics.com host and registrable domain\nnote: >-\n  Probed 2026-08-04 by the API Evangelist enrichment pipeline. Only Kriya Therapeutics' own host and\n  registrable domain are recorded. The apis.yml humanURL for the content API points at\n  developer.wordpress.org (the upstream WordPress REST handbook that documents the wp/v2 contract);\n  that host is not operated by Kriya Therapeutics and its posture is deliberately excluded so it is\n  not misattributed to this provider. The site is served through Cloudflare in front of WP Engine.\n  No HSTS header is sent at all, so there is no downgrade protection and the domain is not\n  preload-eligible. SPF is published (Mimecast + Microsoft 365 + Freshservice) but there is no DMARC\n  record at _dmarc.kriyatherapeutics.com, so no policy governs what receivers do with unauthenticated\n  mail claiming to be from this domain. No CAA records and\
-  \ no DNSSEC are published.\nhosts:\n- host: kriyatherapeutics.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 18 08:21:55 2026 GMT\n  hsts: false\n  hsts_max_age: null\n  hsts_include_subdomains: false\n  hsts_preload: false\n  server: cloudflare\n  origin: 'WP Engine (x-powered-by: WP Engine observed on REST responses)'\n  cdn: 'Cloudflare (cf-ray, cf-cache-status, cf-edge-cache=cache,platform=wordpress)'\ndomains:\n- domain: kriyatherapeutics.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: 'v=spf1 include:us._netblocks.mimecast.com include:spf.protection.outlook.com include:email.freshservice.com ~all'\n  dmarc: false\n  dmarc_policy: null\nobservations:\n- No Strict-Transport-Security header on the site root or on the REST responses.\n- No Content-Security-Policy header on the site root.\n- No X-Frame-Options, Referrer-Policy or Permissions-Policy header on the site root.\n- 'X-Content-Type-Options: nosniff IS set on the /wp-json/ REST responses.'\n- No DMARC\
-  \ record published for kriyatherapeutics.com, despite a valid SPF record being in place.\n- No /.well-known/security.txt (RFC 9116) published — see well-known/kriya-therapeutics-well-known.yml.\n- No api., developer., docs., status., trust., mcp. or portal. subdomain resolves for kriyatherapeutics.com (NXDOMAIN on all seven).\n- kriyatx.com resolves and 200-redirects to kriyatherapeutics.com; it serves the same WordPress deployment.\nexcluded_hosts:\n- host: developer.wordpress.org\n  reason: >-\n    Upstream WordPress REST handbook referenced as the API humanURL. Not operated by Kriya\n    Therapeutics; its TLS/DNS posture is not this provider's posture.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: kriyatherapeutics.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 15:01:49 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: kriyatherapeutics.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/kriya-therapeutics/security/kriya-therapeutics-domain-security.yml
-summary_line: TLSv1.3
+summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - Biotechnology

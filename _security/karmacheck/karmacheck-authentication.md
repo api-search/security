@@ -62,7 +62,7 @@ description: ''
 kind: authentication
 layout: security
 mechanism_count: 1
-method: derived
+method: searched
 name: KarmaCheck Authentication
 name_suffix: Authentication
 oauth_flows: []
@@ -71,16 +71,20 @@ provider_name: KarmaCheck
 provider_slug: karmacheck
 scheme_count: 1
 schemes:
-- name: JWT
+- bearerFormat: JWT
+  header: 'Authorization: Bearer AUTHENTICATION_TOKEN'
+  name: JWT
   scheme: bearer
   sources:
-  - openapi/karmacheck-api-openapi.yml
+  - openapi/karmacheck-authentication-api-openapi.yml
+  - https://developer.karmacheck.com/background-check-api/overview/api/authentication.md
   type: http
 slug: karmacheck-authentication
 source_filename: karmacheck-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-08-23'\nmethod: derived\nsource: openapi/karmacheck-api-openapi.yml\nsummary:\n  types:\n  - http\nschemes:\n- name: JWT\n  type: http\n  scheme: bearer\n  sources:\n  - openapi/karmacheck-api-openapi.yml\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nsource: https://developer.karmacheck.com/background-check-api/overview/api/authentication.md\ndocs: https://developer.karmacheck.com/background-check-api/overview/api/authentication\nsummary:\n  types:\n  - http\n  flow: API key + client access token exchanged for a JWT bearer token\nschemes:\n- name: JWT\n  type: http\n  scheme: bearer\n  bearerFormat: JWT\n  header: 'Authorization: Bearer AUTHENTICATION_TOKEN'\n  sources:\n  - openapi/karmacheck-authentication-api-openapi.yml\n  - https://developer.karmacheck.com/background-check-api/overview/api/authentication.md\ntoken_issuance:\n  endpoint: POST /auth/api\n  request_fields:\n  - apiKey\n  - clientAccessToken\n  response_field: token\n  docs: https://developer.karmacheck.com/api-reference/authentication/authenticate-api-client\n  provisioning: To create an authentication token, you need to first contact KarmaCheck to enable API\n    access\n  provisioning_docs: https://developer.karmacheck.com/background-check-api/overview/customer-integration\n\
+  token_lifetime: Authentication tokens do not expire. However, tokens can be invalidated in order to revoke\n  access to other API calls.\noauth2: false\nscopes: none documented\nnote: Read from the docs only; no authentication endpoint was called (probe-safety rule).\n"
 source_yaml_url: https://artifacts.apis.io/karmacheck/authentication/karmacheck-authentication.yml
 summary_line: http · 1 scheme
 tags:

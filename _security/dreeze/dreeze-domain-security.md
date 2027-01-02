@@ -38,7 +38,8 @@ tags:
 - Cloud Backup
 - Disaster Recovery
 - Cyber Recovery
-- Azure
+- Amazon Web Services
+- Microsoft Azure
 - Cloud Infrastructure
 - Data Protection
 ---

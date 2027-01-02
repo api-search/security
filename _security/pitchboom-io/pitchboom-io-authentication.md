@@ -41,6 +41,6 @@ tags:
 - Video Generation
 - Advertising
 - Marketing
-- Motion Design
+- Motion Graphics
 - MCP
 ---

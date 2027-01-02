@@ -1,16 +1,28 @@
 ---
 description: ''
 domains:
-- caa: []
-  caa_note: No CAA record is published. `dig +short CAA agilebio.com.cn` answers only with the apex CNAME (agilebio.gotoip11.com.), which probe-domain-security.py 0.x records as a CAA value; the authoritative answer section carries a CNAME RR and no CAA RR. Hand corrected 2026-09-14 — see the note in the enrichment report.
+- bimi: false
+  caa:
+  - agilebio.gotoip11.com.
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: agilebio.com.cn
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
 - host: agilebio.com.cn
   https: false
-  note: No TLS listener on port 443. The only site this company operates is served over plaintext HTTP; https://agilebio.com.cn/ does not connect at all (curl exit 7 / HTTP code 000). The apex is a CNAME to agilebio.gotoip11.com -> web.s1312.vhostgo.com (211.149.233.219), Chinese shared hosting.
+  https_record:
+    present: false
 hosts_probed: 1
 kind: domain-security
 layout: security
@@ -24,7 +36,7 @@ slug: aijieboya-domain-security
 source_filename: aijieboya-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: agilebio.com.cn\n  https: false\n  note: >-\n    No TLS listener on port 443. The only site this company operates is served over\n    plaintext HTTP; https://agilebio.com.cn/ does not connect at all (curl exit 7 /\n    HTTP code 000). The apex is a CNAME to agilebio.gotoip11.com -> web.s1312.vhostgo.com\n    (211.149.233.219), Chinese shared hosting.\ndomains:\n- domain: agilebio.com.cn\n  dnssec: false\n  caa: []\n  caa_note: >-\n    No CAA record is published. `dig +short CAA agilebio.com.cn` answers only with the\n    apex CNAME (agilebio.gotoip11.com.), which probe-domain-security.py 0.x records as a\n    CAA value; the authoritative answer section carries a CNAME RR and no CAA RR. Hand\n    corrected 2026-09-14 — see the note in the enrichment report.\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: agilebio.com.cn\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: agilebio.com.cn\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - agilebio.gotoip11.com.\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/aijieboya/security/aijieboya-domain-security.yml
 summary_line: no transport/DNS hardening detected
 tags:

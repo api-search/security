@@ -212,6 +212,12 @@ api_specs:
   slug: render-well-known-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/render/openapi/render-well-known-api-openapi.yml
+- filename: openapi.json
+  format: json
+  label: PageSnap PDF and Screenshot API
+  slug: pagesnap-pdf-and-screenshot-api
+  spec_type: OpenAPI
+  url: https://pagesnap-wo8r.onrender.com/openapi.json
 auth_types:
 - http
 description: ''

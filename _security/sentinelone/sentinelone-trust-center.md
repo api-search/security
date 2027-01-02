@@ -39,5 +39,11 @@ tags:
 - Incident Response
 - Cloud Security
 - Identity Security
+- Data Pipeline
+- Observability
+- Telemetry
+- SIEM
+- OCSF
+- Artificial Intelligence
 trust_url: https://trust.sentinelone.com/
 ---

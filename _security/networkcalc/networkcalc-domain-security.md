@@ -32,17 +32,32 @@ api_specs:
   url: https://artifacts.apis.io/networkcalc/openapi/networkcalc-subnet-calculator-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: networkcalc.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - ahrefs
+  - google
 hosts:
-- cert_expires: Aug  2 04:40:43 2026 GMT
+- cert_expires: Mar  5 11:46:42 2027 GMT
   host: networkcalc.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -57,7 +72,7 @@ slug: networkcalc-domain-security
 source_filename: networkcalc-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: networkcalc.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  2 04:40:43 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: networkcalc.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: networkcalc.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 11:46:42 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: networkcalc.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - ahrefs\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/networkcalc/security/networkcalc-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC
 tags:

@@ -36,7 +36,7 @@ tags:
 - Company
 - Artificial Intelligence
 - Chatbots
-- Roleplaying
+- Role Playing
 - Creator Economy
 - Monetization
 - Y Combinator

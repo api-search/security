@@ -56,55 +56,73 @@ api_specs:
   url: https://artifacts.apis.io/joblogic/openapi/joblogic-visits-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: joblogic.com
+  mta_sts: false
+  mx: 4
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - facebook
+  - google
+  - microsoft
+  - postman
 hosts:
-- cert_expires: Sep 16 08:00:14 2026 GMT
-  host: joblogic.com
+- cert_expires: Feb 13 05:02:26 2027 GMT
+  host: www.joblogic.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Dec 15 13:24:22 2026 GMT
-  host: api.joblogic.com
-  hsts: false
-  http_status: 403
-  https: true
-  note: Production API host resolves and serves TLS but returns 403 - access is firewall / IP-allowlisted per Joblogic's customer-provisioned access model.
-  tls_version: TLSv1.3
-- cert_expires: Oct 31 06:52:13 2026 GMT
-  host: uatapi.joblogic.com
-  hsts: false
-  http_status: 403
-  https: true
-  note: UAT sandbox API host; also IP-allowlisted.
-  tls_version: TLSv1.3
-- cert_expires: Sep 25 14:47:18 2026 GMT
+- cert_expires: Jan 25 01:42:06 2027 GMT
   host: apidocs.joblogic.com
   hsts: true
   hsts_max_age: 31536000
   https: true
-  note: Public API documentation (Postman-hosted).
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 4
+- cert_expires: Jan 16 04:25:00 2027 GMT
+  host: api.joblogic.com
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Joblogic Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Joblogic, probed live across 4 host(s) and 1 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Joblogic, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Joblogic
 provider_slug: joblogic
 slug: joblogic-domain-security
 source_filename: joblogic-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: joblogic.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 08:00:14 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.joblogic.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 15 13:24:22 2026 GMT\n  hsts: false\n  http_status: 403\n  note: Production API host resolves and serves TLS but returns 403 - access is firewall / IP-allowlisted per Joblogic's customer-provisioned access model.\n- host: uatapi.joblogic.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 31 06:52:13 2026 GMT\n  hsts: false\n  http_status: 403\n  note: UAT sandbox API host; also IP-allowlisted.\n- host: apidocs.joblogic.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 14:47:18 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  note: Public API documentation (Postman-hosted).\ndomains:\n- domain: joblogic.com\n\
-  \  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.joblogic.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 05:02:26 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: apidocs.joblogic.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 01:42:06 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.joblogic.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 16 04:25:00 2027 GMT\n  hsts: null\ndomains:\n- domain: joblogic.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - facebook\n  - google\n  - microsoft\n  - postman\n  mx: 4\n  null_mx: false\n  mta_sts: false\n  tls_rpt:\
+  \ false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/joblogic/security/joblogic-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

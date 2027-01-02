@@ -36,12 +36,6 @@ api_specs:
   slug: tui-group-availability-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-availability-api-openapi.yml
-- filename: tui-group-baggage-api-openapi.yml
-  format: yaml
-  label: TUI Group Baggage API
-  slug: tui-group-baggage-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-baggage-api-openapi.yml
 - filename: tui-group-bagtag-api-openapi.yml
   format: yaml
   label: TUI Group Bag Tag API
@@ -108,12 +102,6 @@ api_specs:
   slug: tui-group-booking-passengers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-booking-passengers-api-openapi.yml
-- filename: tui-group-booking-payments-api-openapi.yml
-  format: yaml
-  label: TUI Group Booking/payments API
-  slug: tui-group-booking-payments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-booking-payments-api-openapi.yml
 - filename: tui-group-booking-retrieve-api-openapi.yml
   format: yaml
   label: TUI Group Booking/retrieve API
@@ -144,12 +132,6 @@ api_specs:
   slug: tui-group-booking-ssrs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-booking-ssrs-api-openapi.yml
-- filename: tui-group-bookings-api-openapi.yml
-  format: yaml
-  label: TUI Group Bookings API
-  slug: tui-group-bookings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-bookings-api-openapi.yml
 - filename: tui-group-bundles-api-openapi.yml
   format: yaml
   label: TUI Group Bundles API
@@ -276,18 +258,6 @@ api_specs:
   slug: tui-group-g7-content-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-g7-content-api-openapi.yml
-- filename: tui-group-graph-api-openapi.yml
-  format: yaml
-  label: TUI Group Graph API
-  slug: tui-group-graph-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-graph-api-openapi.yml
-- filename: tui-group-health-api-openapi.yml
-  format: yaml
-  label: TUI Group Health API
-  slug: tui-group-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-health-api-openapi.yml
 - filename: tui-group-holidayofferscontroller-usl-api-api-openapi.yml
   format: yaml
   label: TUI Group HolidayOffersController USL API
@@ -318,12 +288,6 @@ api_specs:
   slug: tui-group-legs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-legs-api-openapi.yml
-- filename: tui-group-live-search-packages-beta-api-openapi.yml
-  format: yaml
-  label: TUI Group Live Search Packages (Beta) API
-  slug: tui-group-live-search-packages-beta-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-live-search-packages-beta-api-openapi.yml
 - filename: tui-group-logs-api-openapi.yml
   format: yaml
   label: TUI Group Logs API
@@ -534,12 +498,6 @@ api_specs:
   slug: tui-group-servicelist-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-servicelist-api-openapi.yml
-- filename: tui-group-settings-api-openapi.yml
-  format: yaml
-  label: TUI Group Settings API
-  slug: tui-group-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-settings-api-openapi.yml
 - filename: tui-group-soap-api-openapi.yml
   format: yaml
   label: TUI Group Soap API
@@ -564,12 +522,6 @@ api_specs:
   slug: tui-group-timestamp-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-timestamp-api-openapi.yml
-- filename: tui-group-token-api-openapi.yml
-  format: yaml
-  label: TUI Group Token API
-  slug: tui-group-token-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tui-group/openapi/tui-group-token-api-openapi.yml
 - filename: tui-group-travelmessage-api-openapi.yml
   format: yaml
   label: TUI Group Travel Message API
@@ -636,6 +588,24 @@ api_specs:
   slug: tui-group-air-shopping-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-air-shopping-api-openapi.yml
+- filename: tui-group-baggage-api-openapi.yml
+  format: yaml
+  label: TUI Group Baggage API
+  slug: tui-group-baggage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-baggage-api-openapi.yml
+- filename: tui-group-booking-payments-api-openapi.yml
+  format: yaml
+  label: TUI Group Booking/payments API
+  slug: tui-group-booking-payments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-booking-payments-api-openapi.yml
+- filename: tui-group-bookings-api-openapi.yml
+  format: yaml
+  label: TUI Group Bookings API
+  slug: tui-group-bookings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-bookings-api-openapi.yml
 - filename: tui-group-check-in-api-openapi.yml
   format: yaml
   label: TUI Group Check In API
@@ -654,12 +624,30 @@ api_specs:
   slug: tui-group-fare-rules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-fare-rules-api-openapi.yml
+- filename: tui-group-graph-api-openapi.yml
+  format: yaml
+  label: TUI Group Graph API
+  slug: tui-group-graph-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-graph-api-openapi.yml
 - filename: tui-group-graph-ql-api-openapi.yml
   format: yaml
   label: TUI Group Graph QL API
   slug: tui-group-graph-ql-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-graph-ql-api-openapi.yml
+- filename: tui-group-health-api-openapi.yml
+  format: yaml
+  label: TUI Group Health API
+  slug: tui-group-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-health-api-openapi.yml
+- filename: tui-group-live-search-packages-beta-api-openapi.yml
+  format: yaml
+  label: TUI Group Live Search Packages (Beta) API
+  slug: tui-group-live-search-packages-beta-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-live-search-packages-beta-api-openapi.yml
 - filename: tui-group-order-change-api-openapi.yml
   format: yaml
   label: TUI Group Order Change API
@@ -678,22 +666,40 @@ api_specs:
   slug: tui-group-seat-maps-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tui-group/openapi/tui-group-seat-maps-api-openapi.yml
+- filename: tui-group-settings-api-openapi.yml
+  format: yaml
+  label: TUI Group Settings API
+  slug: tui-group-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-settings-api-openapi.yml
+- filename: tui-group-token-api-openapi.yml
+  format: yaml
+  label: TUI Group Token API
+  slug: tui-group-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tui-group/openapi/tui-group-token-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-12'
+    published: false
   dnssec: false
   domain: tuigroup.com
   spf: true
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-12'
+    published: false
   dnssec: false
   domain: developer.tui
   spf: true
 hosts:
-- cert_expires: Sep 25 23:59:59 2026 GMT
+- cert_expires: Apr  3 23:59:59 2027 GMT
   host: www.tuigroup.com
   hsts: true
   hsts_max_age: 63072000
@@ -705,7 +711,7 @@ hosts:
   hsts_max_age: 31557600
   https: true
   tls_version: TLSv1.3
-- cert_expires: Dec  9 23:59:59 2026 GMT
+- cert_expires: Feb 17 02:08:51 2027 GMT
   host: prod.api.tui
   hsts: null
   https: true
@@ -723,7 +729,7 @@ slug: tui-group-domain-security
 source_filename: tui-group-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-28'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tuigroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.tui\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: prod.api.tui\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  9 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: tuigroup.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: developer.tui\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tuigroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  3 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.tui\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: prod.api.tui\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 02:08:51 2027 GMT\n  hsts: null\ndomains:\n- domain: tuigroup.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n- domain: developer.tui\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/tui-group/security/tui-group-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -38,32 +38,64 @@ api_specs:
   url: https://artifacts.apis.io/qwilt/openapi/qwilt-sites-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: qwilt.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: cqloud.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Sep  5 16:46:20 2026 GMT
+- cert_expires: Mar  7 16:52:28 2027 GMT
   host: www.qwilt.com
   hsts: false
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Nov 22 23:59:59 2026 GMT
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Feb 28 14:53:48 2027 GMT
+  host: docs.qwilt.com
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Apr  9 23:59:59 2027 GMT
   host: cert-manager.cqloud.com
   hsts: null
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Nov 22 23:59:59 2026 GMT
-  host: media-sites.cqloud.com
-  hsts: null
-  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
@@ -71,16 +103,17 @@ layout: security
 method: probed
 name: Qwilt Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Qwilt, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.2); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Qwilt, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Qwilt
 provider_slug: qwilt
 slug: qwilt-domain-security
 source_filename: qwilt-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.qwilt.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep  5 16:46:20 2026 GMT\n  hsts: false\n- host: cert-manager.cqloud.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 22 23:59:59 2026 GMT\n  hsts: null\n- host: media-sites.cqloud.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 22 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: qwilt.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: cqloud.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.qwilt.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 16:52:28 2027 GMT\n  hsts: false\n- host: docs.qwilt.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 14:53:48 2027 GMT\n  hsts: false\n- host: cert-manager.cqloud.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr  9 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: qwilt.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: cqloud.com\n\
+  \  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/qwilt/security/qwilt-domain-security.yml
-summary_line: TLSv1.2 · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Media

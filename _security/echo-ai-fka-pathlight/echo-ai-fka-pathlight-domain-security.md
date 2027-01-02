@@ -1,43 +1,47 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: echoai.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: none
-  dnssec: false
-  domain: pathlight.com
-  note: NS still delegated to AWS Route 53 and email records retained, but no web A record
-  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct 12 12:43:41 2026 GMT
+- cert_expires: Feb  8 17:40:08 2027 GMT
   host: www.echoai.com
   hsts: null
   https: true
-  note: TLS terminates, but every path returns HTTP 404 (Framer "Site Not Found")
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- host: www.pathlight.com
-  https: false
-  note: legacy brand host; DNS resolution fails (no A record)
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Echo AI (fka Pathlight) Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Echo AI (fka Pathlight), probed live across 2 host(s) and 2 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Echo AI (fka Pathlight), probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Echo AI (fka Pathlight)
 provider_slug: echo-ai-fka-pathlight
 slug: echo-ai-fka-pathlight-domain-security
 source_filename: echo-ai-fka-pathlight-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.echoai.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 12 12:43:41 2026 GMT\n  hsts: null\n  note: TLS terminates, but every path returns HTTP 404 (Framer \"Site Not Found\")\n- host: www.pathlight.com\n  https: false\n  note: legacy brand host; DNS resolution fails (no A record)\ndomains:\n- domain: echoai.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: pathlight.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  note: NS still delegated to AWS Route 53 and email records retained, but no web A record\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.echoai.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 17:40:08 2027 GMT\n  hsts: null\ndomains:\n- domain: echoai.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/echo-ai-fka-pathlight/security/echo-ai-fka-pathlight-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

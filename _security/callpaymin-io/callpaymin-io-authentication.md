@@ -121,7 +121,7 @@ summary_line: apiKey/http · 2 schemes
 tags:
 - Company
 - Expert Marketplace
-- Pay Per Minute
+- Pay-per-minute
 - Video Calls
 - Voice Calls
 - Paid Meetings

@@ -38,7 +38,7 @@ tags:
 - Artificial Intelligence
 - AI Agents
 - Industrial
-- Field Service
+- Field Service Management
 - Manufacturing
 - Energy
 - Y Combinator

@@ -32,81 +32,89 @@ api_specs:
   url: https://artifacts.apis.io/spekit/openapi/spekit-users-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
+  - 0 iodef "mailto:security@spekit.co"
+  - 0 issue "amazon.com"
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog; cansignhttpexchanges=yes"
   - 0 iodef "mailto:infra+security@spekit.co"
-  - 0 iodef "mailto:security@spekit.co"
-  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: spekit.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa:
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - zoom
+- bimi: false
+  caa:
+  - 0 iodef "mailto:security@spekit.co"
+  - 0 issue "amazon.com"
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog; cansignhttpexchanges=yes"
   - 0 iodef "mailto:infra+security@spekit.co"
-  - 0 iodef "mailto:security@spekit.co"
-  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: reject
-  dnssec: true
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
   domain: spekit.co
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - atlassian
+  - google
+  - microsoft
+  - zoom
 hosts:
-- cert_expires: Nov 12 05:43:51 2026 GMT
+- cert_expires: Feb 24 01:02:04 2027 GMT
   host: spekit.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  4 23:41:09 2026 GMT
+- cert_expires: Jan 31 01:00:56 2027 GMT
   host: api.spekit.co
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  4 23:41:09 2026 GMT
-  host: mcp.spekit.co
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 63072000
-  hsts_preload: true
-  https: true
-  note: MCP server host, added by hand — the mechanical probe only reads apis.yml baseURL/Website and OpenAPI servers[], and the MCP endpoint lives in mcp/spekit-mcp.yml. Probed 2026-08-14 via HTTPS HEAD + openssl s_client.
-  tls_version: TLSv1.3
-- cert_expires: Oct  4 23:41:09 2026 GMT
-  host: app.spekit.co
-  hsts: true
-  hsts_include_subdomains: false
-  hsts_max_age: 31536000
-  https: true
-  note: Web app host, probed 2026-08-14.
-  tls_version: TLSv1.3
-- cert_expires: Sep 15 23:44:59 2026 GMT
-  host: help.spekit.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  note: Zendesk-hosted help center — carries the API and MCP reference documentation. Probed 2026-08-14.
-  tls_version: TLSv1.3
-hosts_probed: 5
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Spekit Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Spekit, probed live across 5 host(s) and 2 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 5 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Spekit, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Spekit
 provider_slug: spekit
 slug: spekit-domain-security
 source_filename: spekit-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: spekit.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 12 05:43:51 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.spekit.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 23:41:09 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: mcp.spekit.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 23:41:09 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  note: >-\n    MCP server host, added by hand — the mechanical probe only reads apis.yml baseURL/Website\n    and OpenAPI servers[], and the MCP endpoint lives in mcp/spekit-mcp.yml. Probed\n    2026-08-14 via HTTPS HEAD + openssl s_client.\n- host: app.spekit.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 23:41:09 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains:\
-  \ false\n  note: Web app host, probed 2026-08-14.\n- host: help.spekit.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 23:44:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  note: Zendesk-hosted help center — carries the API and MCP reference documentation. Probed 2026-08-14.\ndomains:\n- domain: spekit.com\n  dnssec: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 iodef \"mailto:infra+security@spekit.co\"\n  - 0 iodef \"mailto:security@spekit.co\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: spekit.co\n  dnssec: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 iodef \"mailto:infra+security@spekit.co\"\n  - 0 iodef \"mailto:security@spekit.co\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: spekit.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 24 01:02:04 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.spekit.co\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 01:00:56 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: spekit.com\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 iodef \"mailto:security@spekit.co\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 iodef \"mailto:infra+security@spekit.co\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - zoom\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n- domain: spekit.co\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 iodef \"mailto:security@spekit.co\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 iodef \"mailto:infra+security@spekit.co\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  - zoom\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/spekit/security/spekit-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

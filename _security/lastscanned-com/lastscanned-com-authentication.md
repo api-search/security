@@ -2,42 +2,36 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: lastscanned-com-account-api-openapi.yml
-  format: yaml
-  label: lastscanned Account API
-  slug: lastscanned-com-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lastscanned-com/openapi/lastscanned-com-account-api-openapi.yml
-- filename: lastscanned-com-carriers-api-openapi.yml
-  format: yaml
-  label: lastscanned Carriers API
-  slug: lastscanned-com-carriers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lastscanned-com/openapi/lastscanned-com-carriers-api-openapi.yml
-- filename: lastscanned-com-track-api-openapi.yml
-  format: yaml
-  label: lastscanned Track API
-  slug: lastscanned-com-track-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lastscanned-com/openapi/lastscanned-com-track-api-openapi.yml
 - filename: lastscanned-com-tracking-api-openapi.yml
   format: yaml
   label: lastscanned Tracking API
   slug: lastscanned-com-tracking-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lastscanned-com/openapi/lastscanned-com-tracking-api-openapi.yml
-- filename: lastscanned-com-watches-api-openapi.yml
+- filename: lastscanned-com-rates-api-openapi.yml
   format: yaml
-  label: lastscanned Watches API
-  slug: lastscanned-com-watches-api
+  label: lastscanned Rates API
+  slug: lastscanned-com-rates-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/lastscanned-com/openapi/lastscanned-com-watches-api-openapi.yml
+  url: https://artifacts.apis.io/lastscanned-com/openapi/lastscanned-com-rates-api-openapi.yml
+- filename: lastscanned-com-address-verification-api-openapi.yml
+  format: yaml
+  label: lastscanned Address Verification API
+  slug: lastscanned-com-address-verification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastscanned-com/openapi/lastscanned-com-address-verification-api-openapi.yml
 - filename: lastscanned-com-webhooks-api-openapi.yml
   format: yaml
   label: lastscanned Webhooks API
   slug: lastscanned-com-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lastscanned-com/openapi/lastscanned-com-webhooks-api-openapi.yml
+- filename: lastscanned-com-account-api-openapi.yml
+  format: yaml
+  label: lastscanned Account API
+  slug: lastscanned-com-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lastscanned-com/openapi/lastscanned-com-account-api-openapi.yml
 auth_types: []
 description: Authentication for LastScanned API
 kind: authentication
@@ -77,4 +71,8 @@ tags:
 - Tracking
 - Logistics
 - MCP
+- Shipping
+- Package Tracking
+- Address Verification
+- Agentic Payments
 ---

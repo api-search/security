@@ -43,6 +43,6 @@ source_yaml_url: https://artifacts.apis.io/onepin-ai/authentication/onepin-ai-au
 summary_line: 1 scheme
 tags:
 - Text-to-Speech
-- AI-voice
+- AI Voice
 - Speech Production
 ---

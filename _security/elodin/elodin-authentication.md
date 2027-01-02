@@ -44,7 +44,7 @@ tags:
 - Aerospace
 - Simulation
 - Drones
-- Satellites
+- Satellite
 - Autonomous Systems
 - Flight Software
 - Robotics

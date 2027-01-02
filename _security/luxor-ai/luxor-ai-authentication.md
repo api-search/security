@@ -48,7 +48,7 @@ summary_line: 3 schemes
 tags:
 - Company
 - AI Agents
-- Sandboxes
+- Sandbox
 - Cloud Infrastructure
 - CI/CD
 - GitHub Actions

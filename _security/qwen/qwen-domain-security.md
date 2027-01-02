@@ -6,12 +6,6 @@ api_specs:
   slug: qwen-embeddings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/qwen/openapi/qwen-embeddings-api-openapi.yml
-- filename: qwen-models-api-openapi.yml
-  format: yaml
-  label: Qwen Models API
-  slug: qwen-models-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/qwen/openapi/qwen-models-api-openapi.yml
 - filename: qwen-compatible-mode-api-openapi.yml
   format: yaml
   label: Qwen Compatible Mode API
@@ -90,45 +84,76 @@ api_specs:
   slug: qwen-chat-completions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/qwen/openapi/qwen-chat-completions-api-openapi.yml
+- filename: qwen-models-api-openapi.yml
+  format: yaml
+  label: Qwen Models API
+  slug: qwen-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-models-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
   - 0 issue "globalsign.com"
   - 0 iodef "mailto:certificate-transparency@list.alibaba-inc.com"
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: qwen.ai
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa:
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+- bimi: false
+  caa:
   - 0 iodef "mailto:certificate-transparency@list.alibaba-inc.com"
   - 0 issue "globalsign.com"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: alibabacloud.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
 - cert_expires: Mar 31 02:36:11 2027 GMT
   host: qwen.ai
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Mar  1 02:31:25 2027 GMT
   host: www.alibabacloud.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Apr 30 07:56:41 2027 GMT
   host: dashscope-intl.aliyuncs.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -143,8 +168,8 @@ slug: qwen-domain-security
 source_filename: qwen-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: qwen.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 31 02:36:11 2027 GMT\n  hsts: null\n- host: www.alibabacloud.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 02:31:25 2027 GMT\n  hsts: false\n- host: dashscope-intl.aliyuncs.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 30 07:56:41 2027 GMT\n  hsts: null\ndomains:\n- domain: qwen.ai\n  dnssec: false\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 iodef \"mailto:certificate-transparency@list.alibaba-inc.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: alibabacloud.com\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:certificate-transparency@list.alibaba-inc.com\"\n  - 0 issue \"globalsign.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n\
-  \    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: qwen.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 31 02:36:11 2027 GMT\n  hsts: null\n- host: www.alibabacloud.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 02:31:25 2027 GMT\n  hsts: false\n- host: dashscope-intl.aliyuncs.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 30 07:56:41 2027 GMT\n  hsts: null\ndomains:\n- domain: qwen.ai\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 iodef \"mailto:certificate-transparency@list.alibaba-inc.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n- domain: alibabacloud.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 iodef \"mailto:certificate-transparency@list.alibaba-inc.com\"\n  - 0 issue \"globalsign.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/qwen/security/qwen-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

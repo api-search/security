@@ -54,35 +54,118 @@ api_specs:
   slug: booking-holdings-orders-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/booking-holdings/openapi/booking-holdings-orders-api-openapi.yml
+- filename: booking-holdings-connection-status-api-openapi.yml
+  format: yaml
+  label: Booking Holdings Connection status API
+  slug: booking-holdings-connection-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/booking-holdings/openapi/booking-holdings-connection-status-api-openapi.yml
+- filename: booking-holdings-connections-api-openapi.yml
+  format: yaml
+  label: Booking Holdings Connections API
+  slug: booking-holdings-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/booking-holdings/openapi/booking-holdings-connections-api-openapi.yml
+- filename: booking-holdings-disconnection-summaries-api-openapi.yml
+  format: yaml
+  label: Booking Holdings Disconnection summaries API
+  slug: booking-holdings-disconnection-summaries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/booking-holdings/openapi/booking-holdings-disconnection-summaries-api-openapi.yml
+- filename: booking-holdings-requests-api-openapi.yml
+  format: yaml
+  label: Booking Holdings Requests API
+  slug: booking-holdings-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/booking-holdings/openapi/booking-holdings-requests-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: bookingholdings.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - openai
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: booking.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - cisco
+  - docusign
+  - globalsign
+  - google
+  - microsoft
+  - miro
+  - openai
+  - slack
 hosts:
 - cert_expires: Mar 26 23:59:59 2027 GMT
   host: www.bookingholdings.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 20 01:12:14 2026 GMT
+- cert_expires: Jan 18 23:59:59 2027 GMT
   host: developers.booking.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 30 23:59:59 2026 GMT
+- cert_expires: Apr 22 23:59:59 2027 GMT
   host: demandapi.booking.com
   hsts: null
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -97,7 +180,8 @@ slug: booking-holdings-domain-security
 source_filename: booking-holdings-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bookingholdings.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 26 23:59:59 2027 GMT\n  hsts: false\n- host: developers.booking.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 01:12:14 2026 GMT\n  hsts: false\n- host: demandapi.booking.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 30 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: bookingholdings.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: booking.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bookingholdings.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 26 23:59:59 2027 GMT\n  hsts: false\n- host: developers.booking.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 23:59:59 2027 GMT\n  hsts: false\n- host: demandapi.booking.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 22 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: bookingholdings.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n\
+  \  - openai\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: booking.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - cisco\n  - docusign\n  - globalsign\n  - google\n  - microsoft\n  - miro\n  - openai\n  - slack\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/booking-holdings/security/booking-holdings-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

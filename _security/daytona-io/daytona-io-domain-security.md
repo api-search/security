@@ -168,45 +168,57 @@ api_specs:
   slug: daytona-io-filesystem-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/daytona-io/openapi/daytona-io-filesystem-api-openapi.yml
-- filename: daytona-io-daytona-toolbox-api-api-openapi.yml
-  format: yaml
-  label: Daytona Daytona Toolbox API
-  slug: daytona-io-daytona-toolbox-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/daytona-io/openapi/daytona-io-daytona-toolbox-api-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: true
+  caa:
+  - 0 issue "letsencrypt.org"
+  - 0 issuewild "amazontrust.com"
   - 0 issuewild "letsencrypt.org"
   - 0 iodef "mailto:security@daytona.io"
   - 0 issue "amazontrust.com"
-  - 0 issue "letsencrypt.org"
-  - 0 issuewild "amazontrust.com"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: daytona.io
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
 hosts:
 - cert_expires: Jun 16 01:29:19 2027 GMT
   host: www.daytona.io
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Feb 13 23:59:59 2027 GMT
+- cert_expires: Jul  2 15:15:14 2027 GMT
   host: app.daytona.io
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Feb 13 23:59:59 2027 GMT
+- cert_expires: Jul  2 15:15:14 2027 GMT
   host: proxy.app.daytona.io
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -221,7 +233,8 @@ slug: daytona-io-domain-security
 source_filename: daytona-io-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.daytona.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 16 01:29:19 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: app.daytona.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: proxy.app.daytona.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: daytona.io\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@daytona.io\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"amazontrust.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.daytona.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 16 01:29:19 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: app.daytona.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jul  2 15:15:14 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: proxy.app.daytona.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jul  2 15:15:14 2027 GMT\n  hsts: null\ndomains:\n- domain: daytona.io\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"amazontrust.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@daytona.io\"\n  - 0 issue \"amazontrust.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n\
+  \  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/daytona-io/security/daytona-io-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

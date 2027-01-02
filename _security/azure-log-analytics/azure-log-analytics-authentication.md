@@ -105,18 +105,6 @@ api_specs:
   slug: azure-log-analytics-saved-searches-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-log-analytics/openapi/azure-log-analytics-saved-searches-api-openapi.yml
-- filename: azure-log-analytics-ingestion-api-openapi.yml
-  format: yaml
-  label: Azure Log Analytics Ingestion API
-  slug: azure-log-analytics-ingestion-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-log-analytics/openapi/azure-log-analytics-ingestion-api-openapi.yml
-- filename: azure-log-analytics-query-api-openapi.yml
-  format: yaml
-  label: Azure Log Analytics Query API
-  slug: azure-log-analytics-query-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-log-analytics/openapi/azure-log-analytics-query-api-openapi.yml
 auth_types:
 - apiKey
 - http

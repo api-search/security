@@ -11,6 +11,7 @@
   Do not add an action whose operation is not in that spec.
 
     {% include tier-actions.html kind="provider" %}   provider page (uses page.slug, page.name)
+                                                     folded, inside .access-box (roadmap#1362)
     {% include tier-actions.html kind="tag" %}        tag page (uses page.slug, page.name and
                                                      site.data.tag_provider_bands for real peers)
 
@@ -51,12 +52,19 @@
   .ta-act code{display:block;margin:.25rem 0 0;padding:.35rem .55rem;background:#0f172a;color:#e2e8f0;border-radius:6px;font-size:.78rem;white-space:pre-wrap;word-break:break-all}
   .ta-act .ta-mcp{background:#f1f5f9;color:#0f172a}
   .ta-act .ta-mail{font-size:.8rem;color:#6b7280}
+  .access-box{margin:.85rem 0 1.25rem;border:1px solid #d1d5db;border-radius:8px;background:#fff;overflow:hidden}
+  .access-box>.get-key-strip{margin:0!important;border:0!important;border-radius:0!important}
+  .access-box>.tier-actions{margin:0;border:0;border-top:1px solid #e5e7eb;border-radius:0}
+  .tier-actions>summary{padding:.5rem .85rem;cursor:pointer;font-weight:600;color:#374151}
+  .tier-actions[open]>summary{border-bottom:1px solid #e5e7eb}
   .tier-actions>footer{padding:.6rem 1rem;border-top:1px solid #e5e7eb;background:#f8fafc;border-radius:0 0 10px 10px;font-size:.85rem}
 </style>
-<section class="tier-actions" id="actions" data-kind="{{ _kind }}">
-  <header>
-    <strong>What you can do with {% if _kind == 'tag' %}the providers tagged {{ _name }}{% else %}{{ _name }}{% endif %}</strong>
-    <p>Each action is one REST call or one MCP tool. Use the REST call with your key from
+{% if _kind == 'provider' %}<details class="tier-actions" id="actions" data-kind="provider">
+  <summary>What APIs.io can tell you about {{ _name }}</summary>
+{% else %}<section class="tier-actions" id="actions" data-kind="{{ _kind }}">
+{% endif %}  <header>
+    {% if _kind == 'tag' %}<strong>What you can do with the providers tagged {{ _name }}</strong>{% endif %}
+    <p>{% if _kind == 'provider' %}These call the APIs.io API, not {{ _name }}'s own. {% endif %}Each action is one REST call or one MCP tool. Use the REST call with your key from
       {{ _base }}, or the tool from the MCP server at <a href="{{ S.mcp }}">{{ S.mcp }}</a>.
       Prefer to talk it through? Email <a href="mailto:info@apis.io?subject={{ _subj | url_encode | replace: '+', '%20' }}" data-cta="tier-{{ _kind }}-email">info@apis.io</a>.</p>
   </header>
@@ -129,5 +137,5 @@
   </div>
 {%- endif %}
   <footer>Not sure which you need? <a href="mailto:info@apis.io?subject={{ _subj | url_encode | replace: '+', '%20' }}" data-cta="tier-{{ _kind }}-email-footer">Email info@apis.io</a> &mdash; a person reads it and replies.</footer>
-</section>
+{% if _kind == 'provider' %}</details>{% else %}</section>{% endif %}
 {%- endif -%}

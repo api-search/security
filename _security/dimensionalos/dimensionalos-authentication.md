@@ -108,7 +108,7 @@ tags:
 - Company
 - Robotics
 - Open Source
-- Operating Systems
+- Operating System
 - Artificial Intelligence
 - Agents
 - Python

@@ -56,7 +56,7 @@ tags:
 - Sales
 - Sales Pipeline
 - MCP
-- AI Assistants
-- Webhooks
+- AI Assistant
+- Webhook
 - Small Business
 ---

@@ -374,11 +374,11 @@ source_yaml_url: https://artifacts.apis.io/hyre-io/authentication/hyre-io-authen
 summary_line: http/oauth2 · 2 schemes
 tags:
 - Company
-- Recruitment
+- Recruiting
 - Applicant Tracking
 - Artificial Intelligence
 - AI Agents
-- Model Context Protocol
+- MCP
 - CRM
 - Netherlands
 ---

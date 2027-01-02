@@ -164,62 +164,84 @@ api_specs:
   url: https://artifacts.apis.io/1komma5/openapi/1komma5-users-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: false
   domain: 1komma5.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - google
+  - microsoft
+  - miro
+  - stripe
+- bimi: false
+  caa: []
   dmarc: true
-  dmarc_policy: quarantine
-  dnssec: true
-  domain: 1komma5grad.com
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: 1komma5.com.au
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - miro
 hosts:
-- cert_expires: Oct  2 18:13:57 2026 GMT
+- cert_expires: Feb  4 11:12:08 2027 GMT
   host: 1komma5.com
   hsts: true
   hsts_max_age: 31104000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 19 20:27:16 2026 GMT
-  host: api.offer.1komma5grad.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep 20 20:46:06 2026 GMT
+- cert_expires: Jan 20 22:46:21 2027 GMT
   host: help.1komma5.com.au
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- host: heartbeat.1komma5grad.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 15552000
+- cert_expires: Mar  5 05:55:48 2027 GMT
+  host: heartbeat.1komma5grad.com
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- host: auth.1komma5grad.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 5
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: 1KOMMA5° Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for 1KOMMA5°, probed live across 5 host(s) and 2 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for 1KOMMA5°, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: 1KOMMA5°
 provider_slug: 1komma5
 slug: 1komma5-domain-security
 source_filename: 1komma5-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: 1komma5.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 18:13:57 2026 GMT\n  hsts: true\n  hsts_max_age: 31104000\n- host: api.offer.1komma5grad.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 19 20:27:16 2026 GMT\n  hsts: false\n- host: help.1komma5.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 20:46:06 2026 GMT\n  hsts: false\n- host: heartbeat.1komma5grad.com\n  https: true\n  tls_version: TLSv1.3\n  hsts: true\n  hsts_max_age: 15552000\n  hsts_include_subdomains: true\n- host: auth.1komma5grad.com\n  https: true\n  tls_version: TLSv1.3\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\ndomains:\n- domain: 1komma5.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: 1komma5grad.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc:\
-  \ true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: 1komma5.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 11:12:08 2027 GMT\n  hsts: true\n  hsts_max_age: 31104000\n- host: help.1komma5.com.au\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 22:46:21 2027 GMT\n  hsts: false\n- host: heartbeat.1komma5grad.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 05:55:48 2027 GMT\n  hsts: null\ndomains:\n- domain: 1komma5.com\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - google\n  - microsoft\n  - miro\n  - stripe\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published:\
+  \ false\n- domain: 1komma5.com.au\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - miro\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/1komma5/security/1komma5-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

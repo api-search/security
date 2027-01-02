@@ -34,10 +34,10 @@ source_yaml_url: https://artifacts.apis.io/byfruit-io/authentication/byfruit-io-
 summary_line: 0 schemes
 tags:
 - Company
-- Model Context Protocol
+- MCP
 - AI Agents
 - Human Judgment
-- Human-in-the-Loop
-- Protocols
+- Human-in-the-loop
+- Protocol
 - Provenance
 ---

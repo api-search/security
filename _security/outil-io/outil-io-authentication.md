@@ -68,6 +68,6 @@ tags:
 - Marketing Automation
 - Payments
 - MCP
-- Webhooks
+- Webhook
 - French
 ---

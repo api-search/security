@@ -50,6 +50,12 @@ api_specs:
   slug: taskade-com-workspace-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/taskade-com/openapi/taskade-com-workspace-api-openapi.yml
+- filename: taskade-com-action-api-openapi.yml
+  format: yaml
+  label: Taskade Action API (v2, Beta)
+  slug: taskade-com-action-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/taskade-com/openapi/taskade-com-action-api-openapi.yml
 auth_types: []
 description: Taskade API supports authentication via personal access tokens (Bearer token) and OAuth 2.0 Authorization Code flow with PKCE.
 kind: authentication
@@ -65,8 +71,10 @@ provider_slug: taskade-com
 scheme_count: 1
 schemes:
 - authorize_url: https://www.taskade.com/oauth2/authorize
-  evidence: Taskade supports the Authorization Code grant with PKCE (S256).
+  evidence: Taskade supports the Authorization Code grant with PKCE (S256) , the recommended flow for both confidential and public clients.
+  header: Authorization
   how_to_obtain: Register an application at https://taskade.com/settings/api → OAuth2 Applications, then use the Authorization Code flow with PKCE to obtain an access token.
+  location: header
   name: OAuth 2.0 Authorization Code with PKCE
   scopes:
   - mcp
@@ -76,8 +84,8 @@ slug: taskade-com-authentication
 source_filename: taskade-com-authentication.yml
 source_heading: Authentication Profile
 source_url: https://www.taskade.com/docs/getting-started/authentication
-source_yaml: "generated: '2026-12-10'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://www.taskade.com/docs/getting-started/authentication\nsources:\n- https://www.taskade.com/docs/getting-started/authentication\n- https://www.taskade.com/.well-known/oauth-protected-resource/mcp\n- https://docs.taskade.com/developers/authentication\n- https://www.taskade.com/learn/genesis/genesis-auth\ndescription: Taskade API supports authentication via personal access tokens (Bearer token) and OAuth 2.0 Authorization Code flow with PKCE.\nschemes:\n- type: oauth2\n  name: OAuth 2.0 Authorization Code with PKCE\n  evidence: Taskade supports the Authorization Code grant with PKCE (S256).\n  token_url: https://www.taskade.com/oauth2/token\n  authorize_url: https://www.taskade.com/oauth2/authorize\n  scopes:\n  - mcp\n  how_to_obtain: Register an application at https://taskade.com/settings/api → OAuth2 Applications, then use the Authorization Code flow with\n    PKCE to obtain\
-  \ an access token.\ndocs: https://www.taskade.com/docs/getting-started/authentication\nnote: 1 extracted row(s) were dropped because their quote was not on the page.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://www.taskade.com/docs/getting-started/authentication\nsources:\n- https://www.taskade.com/docs/getting-started/authentication\n- https://www.taskade.com/.well-known/oauth-protected-resource/mcp\n- https://docs.taskade.com/developers/authentication\n- https://www.taskade.com/learn/genesis/genesis-auth\ndescription: Taskade API supports authentication via personal access tokens (Bearer token) and OAuth 2.0 Authorization Code flow with PKCE.\nschemes:\n- type: oauth2\n  name: OAuth 2.0 Authorization Code with PKCE\n  evidence: Taskade supports the Authorization Code grant with PKCE (S256) , the recommended flow for both confidential and public clients.\n  location: header\n  header: Authorization\n  token_url: https://www.taskade.com/oauth2/token\n  authorize_url: https://www.taskade.com/oauth2/authorize\n  scopes:\n  - mcp\n  how_to_obtain: Register an application at https://taskade.com/settings/api\
+  \ → OAuth2 Applications, then use the Authorization Code flow with\n    PKCE to obtain an access token.\ndocs: https://www.taskade.com/docs/getting-started/authentication\nnote: 1 extracted row(s) were dropped because their quote was not on the page.\n"
 source_yaml_url: https://artifacts.apis.io/taskade-com/authentication/taskade-com-authentication.yml
 summary_line: 1 scheme
 tags:

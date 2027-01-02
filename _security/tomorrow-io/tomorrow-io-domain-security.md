@@ -71,23 +71,25 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-12'
+    published: false
   dnssec: false
   domain: tomorrow.io
   spf: true
 hosts:
-- cert_expires: Sep 25 09:54:35 2026 GMT
+- cert_expires: Jan 21 17:28:14 2027 GMT
   host: www.tomorrow.io
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: null
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  3 18:45:12 2026 GMT
+- cert_expires: Jan 30 04:24:03 2027 GMT
   host: docs.tomorrow.io
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 30 02:56:32 2026 GMT
+- cert_expires: Jan 26 09:45:07 2027 GMT
   host: api.tomorrow.io
   hsts: null
   https: true
@@ -98,14 +100,14 @@ layout: security
 method: probed
 name: Tomorrow.io Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Tomorrow.io, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Tomorrow.io, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Tomorrow.io
 provider_slug: tomorrow-io
 slug: tomorrow-io-domain-security
 source_filename: tomorrow-io-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tomorrow.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 09:54:35 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.tomorrow.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 18:45:12 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.tomorrow.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 30 02:56:32 2026 GMT\n  hsts: null\ndomains:\n- domain: tomorrow.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tomorrow.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 17:28:14 2027 GMT\n  hsts: null\n- host: docs.tomorrow.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 04:24:03 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.tomorrow.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 09:45:07 2027 GMT\n  hsts: null\ndomains:\n- domain: tomorrow.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/tomorrow-io/security/tomorrow-io-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

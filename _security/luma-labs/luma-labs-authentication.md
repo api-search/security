@@ -20,30 +20,6 @@ api_specs:
   slug: luma-labs-ping-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/luma-labs/openapi/luma-labs-ping-api-openapi.yml
-- filename: luma-labs-concepts-api-openapi.yml
-  format: yaml
-  label: Luma AI Concepts API
-  slug: luma-labs-concepts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/luma-labs/openapi/luma-labs-concepts-api-openapi.yml
-- filename: luma-labs-image-api-openapi.yml
-  format: yaml
-  label: Luma AI Image API
-  slug: luma-labs-image-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/luma-labs/openapi/luma-labs-image-api-openapi.yml
-- filename: luma-labs-system-api-openapi.yml
-  format: yaml
-  label: Luma AI System API
-  slug: luma-labs-system-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/luma-labs/openapi/luma-labs-system-api-openapi.yml
-- filename: luma-labs-video-api-openapi.yml
-  format: yaml
-  label: Luma AI Video API
-  slug: luma-labs-video-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/luma-labs/openapi/luma-labs-video-api-openapi.yml
 auth_types:
 - http
 description: ''

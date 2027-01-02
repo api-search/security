@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: apache-airflow-experimental-api-openapi.yml
-  format: yaml
-  label: Apache Airflow Experimental API (Deprecated)
-  slug: apache-airflow-experimental-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-experimental-api-openapi.yml
 - filename: apache-airflow-dataset-api-openapi.yml
   format: yaml
   label: Apache Airflow Dataset API
@@ -128,7 +122,7 @@ api_specs:
   url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-asset-state-store-api-openapi.yml
 - filename: apache-airflow-experimental-api-openapi.yml
   format: yaml
-  label: Apache Airflow Experimental API
+  label: Apache Airflow Experimental API (Deprecated)
   slug: apache-airflow-experimental-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/apache-airflow/openapi/apache-airflow-experimental-api-openapi.yml

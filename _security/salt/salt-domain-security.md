@@ -50,7 +50,7 @@ tags:
 - Fintech
 - Payments
 - Cross-Border Payments
-- Remittance
+- Remittances
 - Compliance
 - India
 ---

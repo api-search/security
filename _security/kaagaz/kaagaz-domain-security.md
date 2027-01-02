@@ -37,7 +37,7 @@ tags:
 - Company
 - Document Scanning
 - PDF
-- Mobile Apps
+- Mobile App
 - SDK
 - India
 - Y Combinator

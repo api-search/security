@@ -43,7 +43,7 @@ source_yaml_url: https://artifacts.apis.io/jobslop-io/security/jobslop-io-domain
 summary_line: TLSv1.3
 tags:
 - Company
-- Jobs
+- Job
 - Job Listings
 - Ghost Jobs
 - Job Search

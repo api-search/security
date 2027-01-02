@@ -32,10 +32,10 @@ summary_line: 1 scheme
 tags:
 - Company
 - Fulfillment
-- Ecommerce
+- E-Commerce
 - Logistics
 - Warehousing
-- Inventory Management
+- Inventory
 - Order Management
 - Supply Chain
 ---

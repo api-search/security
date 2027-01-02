@@ -74,29 +74,40 @@ api_specs:
   url: https://artifacts.apis.io/aristamd/openapi/aristamd-workup-checklists-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: aristamd.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - google
 hosts:
-- cert_expires: Oct 20 01:23:31 2026 GMT
+- cert_expires: Mar  3 16:28:00 2027 GMT
   host: www.aristamd.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 19 11:05:20 2026 GMT
+- cert_expires: Jun 21 20:58:55 2027 GMT
   host: api.aristamd.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 63072000
-  hsts_preload: true
+  hsts: null
   https: true
-  note: 'Corrected by hand after the automated probe recorded null. The API host root answers 404 (JSON), which the probe skipped; a direct HEAD of both https://api.aristamd.com/ and https://api.aristamd.com/econsults returns "Strict-Transport-Security: max-age=63072000; includeSubDomains; preload". The marketing host www.aristamd.com sends no HSTS header at all.'
-  other_headers:
-    access_control_allow_origin: '*'
-    referrer_policy: strict-origin-when-cross-origin
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -104,17 +115,16 @@ layout: security
 method: probed
 name: AristaMD Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for AristaMD, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for AristaMD, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: AristaMD
 provider_slug: aristamd
 slug: aristamd-domain-security
 source_filename: aristamd-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.aristamd.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 20 01:23:31 2026 GMT\n  hsts: false\n- host: api.aristamd.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 19 11:05:20 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  note: >-\n    Corrected by hand after the automated probe recorded null. The API host root\n    answers 404 (JSON), which the probe skipped; a direct HEAD of both\n    https://api.aristamd.com/ and https://api.aristamd.com/econsults returns\n    \"Strict-Transport-Security: max-age=63072000; includeSubDomains; preload\".\n    The marketing host www.aristamd.com sends no HSTS header at all.\n  other_headers:\n    referrer_policy: strict-origin-when-cross-origin\n    access_control_allow_origin: '*'\ndomains:\n- domain: aristamd.com\n  dnssec: false\n\
-  \  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.aristamd.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 16:28:00 2027 GMT\n  hsts: false\n- host: api.aristamd.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 21 20:58:55 2027 GMT\n  hsts: null\ndomains:\n- domain: aristamd.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/aristamd/security/aristamd-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Healthcare

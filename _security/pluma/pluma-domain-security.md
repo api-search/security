@@ -1,14 +1,28 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: pluma.co
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: none
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
 - host: pluma.co
   https: false
+  https_record:
+    present: false
 hosts_probed: 1
 kind: domain-security
 layout: security
@@ -22,7 +36,7 @@ slug: pluma-domain-security
 source_filename: pluma-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: pluma.co\n  https: false\ndomains:\n- domain: pluma.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: pluma.co\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: pluma.co\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: none\n  txt_verifications:\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/pluma/security/pluma-domain-security.yml
 summary_line: no transport/DNS hardening detected
 tags:

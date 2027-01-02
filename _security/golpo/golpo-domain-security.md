@@ -35,11 +35,10 @@ source_yaml_url: https://artifacts.apis.io/golpo/security/golpo-domain-security.
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - Video Generation
 - Whiteboard Animation
 - Explainer Videos
-- Text to Video
 - Generative AI
 - Education
 ---

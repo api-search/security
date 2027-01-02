@@ -68,34 +68,63 @@ api_specs:
   url: https://artifacts.apis.io/startekenterprises-com/openapi/startekenterprises-com-subscribe-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-11-25'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: startekenterprises.com
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
 - cert_expires: Feb 11 17:05:22 2027 GMT
   host: startekenterprises.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: Mar  9 20:33:29 2027 GMT
+  host: agent-shield.startekenterprises.com
+  hsts: null
+  https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: StarTek Enterprise Solutions LLC Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for StarTek Enterprise Solutions LLC, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for StarTek Enterprise Solutions LLC, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: StarTek Enterprise Solutions LLC
 provider_slug: startekenterprises-com
 slug: startekenterprises-com-domain-security
 source_filename: startekenterprises-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: startekenterprises.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 17:05:22 2027 GMT\n  hsts: false\ndomains:\n- domain: startekenterprises.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: startekenterprises.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 17:05:22 2027 GMT\n  hsts: false\n- host: agent-shield.startekenterprises.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 20:33:29 2027 GMT\n  hsts: null\ndomains:\n- domain: startekenterprises.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/startekenterprises-com/security/startekenterprises-com-domain-security.yml
 summary_line: TLSv1.3
 tags:

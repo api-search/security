@@ -3,12 +3,6 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: neynar-action-api-openapi.yml
-  format: yaml
-  label: Neynar Action API
-  slug: neynar-action-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/neynar/openapi/neynar-action-api-openapi.yml
 - filename: neynar-agents-api-openapi.yml
   format: yaml
   label: Neynar Agents API
@@ -225,6 +219,12 @@ api_specs:
   slug: neynar-fids-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/neynar/openapi/neynar-fids-api-openapi.yml
+- filename: neynar-action-api-openapi.yml
+  format: yaml
+  label: Neynar Action API
+  slug: neynar-action-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/neynar/openapi/neynar-action-api-openapi.yml
 - filename: neynar-on-chain-api-openapi.yml
   format: yaml
   label: Neynar On Chain API

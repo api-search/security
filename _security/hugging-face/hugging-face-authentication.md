@@ -366,4 +366,10 @@ tags:
 - LLM
 - Hugging Face
 - Inference
+- Artificial Intelligence
+- Deep Learning
+- Machine Learning
+- Natural Language Processing
+- Open Source
+- Transformers
 ---

@@ -52,9 +52,9 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - AI Agents
-- Multi-Agent Coordination
+- Multi‑Agent Coordination
 - Agent Collaboration
 - Open Source
-- Protocols
+- Protocol
 - CLI
 ---

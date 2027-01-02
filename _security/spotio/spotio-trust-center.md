@@ -265,6 +265,6 @@ tags:
 - Geospatial
 - Webhook
 - MCP
-- Door to Door
+- Door-to-Door
 trust_url: https://spotio.com/features/security-compliance/
 ---

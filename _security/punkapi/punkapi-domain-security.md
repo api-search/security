@@ -11,7 +11,7 @@ domains:
 - caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-11'
     published: false
   dnssec: true
   domain: punkapi.com
@@ -34,7 +34,7 @@ slug: punkapi-domain-security
 source_filename: punkapi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: punkapi.com\n  https: false\n- host: api.punkapi.com\n  https: false\ndomains:\n- domain: punkapi.com\n  dnssec: true\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: punkapi.com\n  https: false\n- host: api.punkapi.com\n  https: false\ndomains:\n- domain: punkapi.com\n  dnssec: true\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/punkapi/security/punkapi-domain-security.yml
 summary_line: DNSSEC
 tags:

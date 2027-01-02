@@ -38,5 +38,5 @@ tags:
 - Memorials
 - Fundraising
 - Consumer
-- End of Life Planning
+- End-of-Life Planning
 ---

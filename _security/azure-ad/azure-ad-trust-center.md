@@ -1466,5 +1466,6 @@ tags:
 - OpenID Connect
 - SSO
 - Identity Federation
+- Identity and Access Management
 trust_url: https://www.microsoft.com/en-us/trust-center
 ---

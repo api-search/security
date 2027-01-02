@@ -135,7 +135,7 @@ summary_line: http · 1 scheme
 tags:
 - Company
 - Drones
-- ArduPilot
+- Ardu Pilot
 - Ground Control Station
 - Robotics
 - Flight Testing

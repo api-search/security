@@ -1,29 +1,59 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: sharethrough.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - atlassian
+  - cisco
+  - google
+  - microsoft
+  - twilio
 hosts:
-- cert_expires: Oct 14 05:18:50 2026 GMT
+- cert_expires: Feb  9 09:30:18 2027 GMT
   host: www.sharethrough.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov  8 23:39:10 2026 GMT
+- cert_expires: Mar  8 23:39:37 2027 GMT
   host: support.sharethrough.com
   hsts: true
   hsts_max_age: 259200
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 27 23:59:59 2026 GMT
+- cert_expires: Feb 27 23:59:59 2027 GMT
   host: publisher-api.sharethrough.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -38,7 +68,8 @@ slug: sharethrough-domain-security
 source_filename: sharethrough-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sharethrough.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 14 05:18:50 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: support.sharethrough.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  8 23:39:10 2026 GMT\n  hsts: true\n  hsts_max_age: 259200\n- host: publisher-api.sharethrough.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: sharethrough.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sharethrough.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 09:30:18 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: support.sharethrough.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 23:39:37 2027 GMT\n  hsts: true\n  hsts_max_age: 259200\n- host: publisher-api.sharethrough.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: sharethrough.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - atlassian\n  - cisco\n  - google\n  - microsoft\n  - twilio\n  mx: 1\n  null_mx:\
+  \ false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/sharethrough/security/sharethrough-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

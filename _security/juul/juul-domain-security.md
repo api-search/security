@@ -1,53 +1,52 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: juullabs.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa:
-  - 0 issue "amazontrust.com"
-  - 0 issue "awstrust.com"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "amazon.com"
-  - 0 issue "amazonaws.com"
-  - 0 issuewild "amazon.com"
-  - 0 issuewild "amazonaws.com"
-  - 0 issuewild "amazontrust.com"
-  - 0 issuewild "awstrust.com"
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: juul.com
-  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - apple
+  - atlassian
+  - docusign
+  - dropbox
+  - google
+  - microsoft
 hosts:
-- cert_expires: Nov 14 18:25:20 2026 GMT
+- cert_expires: Jan 21 18:25:18 2027 GMT
   host: www.juullabs.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Mar  7 23:59:59 2027 GMT
-  host: www.juul.com
-  hsts: false
-  https: true
-  note: 'Consumer commerce host. Behind CloudFront + AWS WAF; non-static paths answer HTTP 202 with x-amzn-waf-action: challenge.'
-  tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: JUUL Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for JUUL, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for JUUL, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: JUUL
 provider_slug: juul
 slug: juul-domain-security
 source_filename: juul-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.juullabs.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 14 18:25:20 2026 GMT\n  hsts: false\n- host: www.juul.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 23:59:59 2027 GMT\n  hsts: false\n  note: 'Consumer commerce host. Behind CloudFront + AWS WAF; non-static paths answer\n    HTTP 202 with x-amzn-waf-action: challenge.'\ndomains:\n- domain: juullabs.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: juul.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"amazonaws.com\"\n  - 0 issuewild \"amazontrust.com\"\n  - 0 issuewild \"awstrust.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.juullabs.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 18:25:18 2027 GMT\n  hsts: false\ndomains:\n- domain: juullabs.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - apple\n  - atlassian\n  - docusign\n  - dropbox\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/juul/security/juul-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

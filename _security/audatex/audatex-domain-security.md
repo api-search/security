@@ -296,51 +296,95 @@ api_specs:
   url: https://artifacts.apis.io/audatex/openapi/audatex-reference-data-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
-  domain: audatex.com
+  dnssec_validated: false
+  domain: audatex.co.uk
+  mta_sts: false
+  mx: 6
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+- bimi: false
+  caa:
+  - 0 issue "ssl.com"
+  - 0 issuewild "pki.goog cansignhttpexchanges=yes"
+  - 0 issuewild "ssl.com"
+  - 0 issue "pki.goog cansignhttpexchanges=yes"
+  - 0 issuewild "pki.goog"
+  - 0 issuewild "amazonca.com"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
-  domain: ax-aee.co.uk
-  spf: false
+  dnssec_validated: false
+  domain: solera.com
+  mta_sts: false
+  mx: 4
+  null_mx: false
+  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - amazon-ses
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct  9 23:59:59 2026 GMT
-  host: www.audatex.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Feb 25 23:59:59 2027 GMT
-  host: audaconnect-demo.ax-aee.co.uk
+- cert_expires: Feb 13 02:23:38 2027 GMT
+  host: audatex.co.uk
   hsts: false
   https: true
-  tls_version: TLSv1.2
-- cert_expires: Oct  9 23:59:59 2026 GMT
-  host: api-demo.audatex.com
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Jan  9 23:59:59 2027 GMT
+  host: na.api.solera.com
   hsts: null
   https: true
-  tls_version: TLSv1.2
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Feb 25 23:59:59 2027 GMT
+  host: audaconnect.ax-aee.co.uk
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Audatex Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Audatex, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Audatex, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Audatex
 provider_slug: audatex
 slug: audatex-domain-security
 source_filename: audatex-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.audatex.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct  9 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: audaconnect-demo.ax-aee.co.uk\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 25 23:59:59 2027 GMT\n  hsts: false\n- host: api-demo.audatex.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct  9 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: audatex.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: ax-aee.co.uk\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: audatex.co.uk\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 02:23:38 2027 GMT\n  hsts: false\n- host: na.api.solera.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  9 23:59:59 2027 GMT\n  hsts: null\n- host: audaconnect.ax-aee.co.uk\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: audatex.co.uk\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  mx: 6\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: solera.com\n\
+  \  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"pki.goog cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"pki.goog cansignhttpexchanges=yes\"\n  - 0 issuewild \"pki.goog\"\n  - 0 issuewild \"amazonca.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - amazon-ses\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  mx: 4\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/audatex/security/audatex-domain-security.yml
-summary_line: TLSv1.2 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Automotive
 - Claims Processing

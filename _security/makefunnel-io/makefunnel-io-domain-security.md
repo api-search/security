@@ -54,7 +54,7 @@ tags:
 - Marketing
 - CRM
 - A/B Testing
-- Webhooks
+- Webhook
 - MCP
 - Artificial Intelligence
 ---

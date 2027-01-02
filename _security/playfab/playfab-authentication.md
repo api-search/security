@@ -3,120 +3,108 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: playfab-client-openapi.yml
+- filename: playfab-client-swagger.yml
   format: yaml
   label: PlayFab Client API
   slug: playfab-client-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-client-openapi.yml
-- filename: playfab-server-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-client-swagger.yml
+- filename: playfab-server-swagger.yml
   format: yaml
   label: PlayFab Server API
   slug: playfab-server-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-server-openapi.yml
-- filename: playfab-admin-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-server-swagger.yml
+- filename: playfab-admin-swagger.yml
   format: yaml
   label: PlayFab Admin API
   slug: playfab-admin-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-admin-openapi.yml
-- filename: playfab-authentication-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-admin-swagger.yml
+- filename: playfab-authentication-swagger.yml
   format: yaml
   label: PlayFab Authentication API
   slug: playfab-entity-authentication-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-authentication-openapi.yml
-- filename: playfab-cloudscript-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-authentication-swagger.yml
+- filename: playfab-cloudscript-swagger.yml
   format: yaml
   label: PlayFab CloudScript API
   slug: playfab-cloudscript-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-cloudscript-openapi.yml
-- filename: playfab-multiplayer-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-cloudscript-swagger.yml
+- filename: playfab-multiplayer-swagger.yml
   format: yaml
   label: PlayFab Multiplayer API
   slug: playfab-multiplayer-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-multiplayer-openapi.yml
-- filename: playfab-economy-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-multiplayer-swagger.yml
+- filename: playfab-economy-swagger.yml
   format: yaml
   label: PlayFab Economy (Catalog / Inventory) API
   slug: playfab-economy-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-economy-openapi.yml
-- filename: playfab-data-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-economy-swagger.yml
+- filename: playfab-data-swagger.yml
   format: yaml
   label: PlayFab Data API
   slug: playfab-data-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-data-openapi.yml
-- filename: playfab-groups-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-data-swagger.yml
+- filename: playfab-groups-swagger.yml
   format: yaml
   label: PlayFab Groups API
   slug: playfab-groups-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-groups-openapi.yml
-- filename: playfab-profiles-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-groups-swagger.yml
+- filename: playfab-profiles-swagger.yml
   format: yaml
   label: PlayFab Profiles API
   slug: playfab-profiles-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-profiles-openapi.yml
-- filename: playfab-events-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-profiles-swagger.yml
+- filename: playfab-events-swagger.yml
   format: yaml
   label: PlayFab Events API
   slug: playfab-events-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-events-openapi.yml
-- filename: playfab-insights-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-events-swagger.yml
+- filename: playfab-insights-swagger.yml
   format: yaml
   label: PlayFab Insights API
   slug: playfab-insights-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-insights-openapi.yml
-- filename: playfab-localization-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-insights-swagger.yml
+- filename: playfab-localization-swagger.yml
   format: yaml
   label: PlayFab Localization API
   slug: playfab-localization-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-localization-openapi.yml
-- filename: playfab-addon-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-localization-swagger.yml
+- filename: playfab-addon-swagger.yml
   format: yaml
   label: PlayFab Addon API
   slug: playfab-addon-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-addon-openapi.yml
-- filename: playfab-experimentation-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-addon-swagger.yml
+- filename: playfab-experimentation-swagger.yml
   format: yaml
   label: PlayFab Experimentation API
   slug: playfab-experimentation-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-experimentation-openapi.yml
-- filename: playfab-leaderboards-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-experimentation-swagger.yml
+- filename: playfab-leaderboards-swagger.yml
   format: yaml
   label: PlayFab Leaderboards API
   slug: playfab-leaderboards-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-leaderboards-openapi.yml
-- filename: playfab-progression-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-leaderboards-swagger.yml
+- filename: playfab-progression-swagger.yml
   format: yaml
   label: PlayFab Progression API
   slug: playfab-progression-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-progression-openapi.yml
-- filename: playfab-account-api-openapi.yml
-  format: yaml
-  label: PlayFab Account API
-  slug: playfab-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-account-api-openapi.yml
-- filename: playfab-authentication-api-openapi.yml
-  format: yaml
-  label: PlayFab Authentication API
-  slug: playfab-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/playfab/openapi/playfab-authentication-api-openapi.yml
+  url: https://artifacts.apis.io/playfab/openapi/playfab-progression-swagger.yml
 auth_types:
 - apiKey
 description: ''

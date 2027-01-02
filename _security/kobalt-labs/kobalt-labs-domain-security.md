@@ -6,7 +6,7 @@ domains:
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-22'
+    checked: '2026-12-18'
     published: false
   dnssec: true
   dnssec_validated: true
@@ -21,7 +21,7 @@ domains:
   - anthropic
   - google
 hosts:
-- cert_expires: Feb 19 01:54:54 2027 GMT
+- cert_expires: Jan 21 00:23:36 2027 GMT
   host: www.kobaltlabs.com
   hsts: false
   https: true
@@ -47,16 +47,9 @@ slug: kobalt-labs-domain-security
 source_filename: kobalt-labs-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kobaltlabs.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 01:54:54 2027 GMT\n  hsts: false\ndomains:\n- domain: kobaltlabs.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-22'\n    published: false\n"
+source_yaml: "generated: '2026-12-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kobaltlabs.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 00:23:36 2027 GMT\n  hsts: false\ndomains:\n- domain: kobaltlabs.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-18'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/kobalt-labs/security/kobalt-labs-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Company
-- Compliance
-- Risk Management
-- Third-Party Risk Management
-- Fintech
-- Banking
-- Artificial Intelligence
-- Vendor Management
 ---

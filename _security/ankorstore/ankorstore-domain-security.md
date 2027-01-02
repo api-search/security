@@ -128,30 +128,66 @@ api_specs:
   url: https://artifacts.apis.io/ankorstore/openapi/ankorstore-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: ankorstore.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - facebook
+  - google
+  - microsoft
+  - miro
+  - notion
+  - stripe
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
-  domain: ankorlocal.com
+  dnssec_validated: true
+  domain: ankorstore-sandbox.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct  7 12:47:10 2026 GMT
+- cert_expires: Feb  4 10:54:39 2027 GMT
   host: www.ankorstore.com
   hsts: false
   https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Feb 22 07:40:37 2027 GMT
+  host: www.public.ankorstore-sandbox.com
+  hsts: false
+  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - host: www.ankorlocal.com
   https: false
-- cert_expires: Oct  7 10:35:00 2026 GMT
-  host: www.preprod.ankorstore.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -165,7 +201,8 @@ slug: ankorstore-domain-security
 source_filename: ankorstore-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ankorstore.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 12:47:10 2026 GMT\n  hsts: false\n- host: www.ankorlocal.com\n  https: false\n- host: www.preprod.ankorstore.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 10:35:00 2026 GMT\n  hsts: null\ndomains:\n- domain: ankorstore.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: ankorlocal.com\n  dnssec: true\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ankorstore.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 10:54:39 2027 GMT\n  hsts: false\n- host: www.public.ankorstore-sandbox.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 07:40:37 2027 GMT\n  hsts: false\n- host: www.ankorlocal.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: ankorstore.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - facebook\n  - google\n  - microsoft\n  - miro\n  - notion\n  - stripe\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: ankorstore-sandbox.com\n\
+  \  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ankorstore/security/ankorstore-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

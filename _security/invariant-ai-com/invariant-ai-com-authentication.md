@@ -1,110 +1,141 @@
 ---
 anonymous_access: false
-api_key_in: []
+api_key_in:
+- header
 api_specs:
-- filename: invariant-ai-com-catalog-api-openapi.yml
+- filename: invariant-ai-com-air-permits-api-openapi.yml
   format: yaml
-  label: Invariant AI Catalog API
-  slug: invariant-ai-com-catalog-api
+  label: Isotach AI Air Permits API
+  slug: invariant-ai-com-air-permits-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-catalog-api-openapi.yml
-- filename: invariant-ai-com-enrich-api-openapi.yml
+  url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-air-permits-api-openapi.yml
+- filename: invariant-ai-com-cre-api-openapi.yml
   format: yaml
-  label: Invariant AI Enrich API
-  slug: invariant-ai-com-enrich-api
+  label: Isotach AI Commercial Real Estate API
+  slug: invariant-ai-com-cre-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-enrich-api-openapi.yml
-- filename: invariant-ai-com-fetch-api-openapi.yml
+  url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-cre-api-openapi.yml
+- filename: invariant-ai-com-data-centers-api-openapi.yml
   format: yaml
-  label: Invariant AI Fetch API
-  slug: invariant-ai-com-fetch-api
+  label: Isotach AI Data Centers API
+  slug: invariant-ai-com-data-centers-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-fetch-api-openapi.yml
-- filename: invariant-ai-com-field-requests-api-openapi.yml
-  format: yaml
-  label: Invariant AI Field Requests API
-  slug: invariant-ai-com-field-requests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-field-requests-api-openapi.yml
+  url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-data-centers-api-openapi.yml
 - filename: invariant-ai-com-geocode-api-openapi.yml
   format: yaml
-  label: Invariant AI Geocode API
+  label: Isotach AI Geocode API
   slug: invariant-ai-com-geocode-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-geocode-api-openapi.yml
 - filename: invariant-ai-com-health-api-openapi.yml
   format: yaml
-  label: Invariant AI Health API
+  label: Isotach AI Health API
   slug: invariant-ai-com-health-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-health-api-openapi.yml
+- filename: invariant-ai-com-imagery-api-openapi.yml
+  format: yaml
+  label: Isotach AI Imagery API
+  slug: invariant-ai-com-imagery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-imagery-api-openapi.yml
 - filename: invariant-ai-com-keys-api-openapi.yml
   format: yaml
-  label: Invariant AI Keys API
+  label: Isotach AI Keys API
   slug: invariant-ai-com-keys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-keys-api-openapi.yml
+- filename: invariant-ai-com-lookup-api-openapi.yml
+  format: yaml
+  label: Isotach AI Lookup API
+  slug: invariant-ai-com-lookup-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-lookup-api-openapi.yml
 - filename: invariant-ai-com-marine-api-openapi.yml
   format: yaml
-  label: Invariant AI Marine API
+  label: Isotach AI Marine API
   slug: invariant-ai-com-marine-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-marine-api-openapi.yml
 - filename: invariant-ai-com-mcp-api-openapi.yml
   format: yaml
-  label: Invariant AI MCP API
+  label: Isotach AI MCP API
   slug: invariant-ai-com-mcp-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-mcp-api-openapi.yml
+- filename: invariant-ai-com-parcels-api-openapi.yml
+  format: yaml
+  label: Isotach AI Parcels API
+  slug: invariant-ai-com-parcels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-parcels-api-openapi.yml
 - filename: invariant-ai-com-permits-api-openapi.yml
   format: yaml
-  label: Invariant AI Permits API
+  label: Isotach AI Permits API
   slug: invariant-ai-com-permits-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-permits-api-openapi.yml
-- filename: invariant-ai-com-proximity-api-openapi.yml
+- filename: invariant-ai-com-reach-api-openapi.yml
   format: yaml
-  label: Invariant AI Proximity API
-  slug: invariant-ai-com-proximity-api
+  label: Isotach AI Reach API
+  slug: invariant-ai-com-reach-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-proximity-api-openapi.yml
-auth_types: []
-description: Send your API key on every request that reads data.
+  url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-reach-api-openapi.yml
+- filename: invariant-ai-com-requests-api-openapi.yml
+  format: yaml
+  label: Isotach AI Requests API
+  slug: invariant-ai-com-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/invariant-ai-com/openapi/invariant-ai-com-requests-api-openapi.yml
+auth_types:
+- apiKey
+description: ''
 kind: authentication
 layout: security
-mechanism_count: 2
-method: searched
-name: Invariant AI Authentication
+mechanism_count: 1
+method: derived
+name: Isotach AI Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Invariant AI declares 2 security scheme(s) across its OpenAPI definitions.
-provider_name: Invariant AI
+overview: Isotach AI secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Isotach AI
 provider_slug: invariant-ai-com
-scheme_count: 2
+scheme_count: 1
 schemes:
-- evidence: 'Use the `X-API-Key` header:'
-  header: X-API-Key
-  how_to_obtain: Confirm your email, receive a 6‑digit code, and create a key via the `/v1/keys` endpoint; the key is shown once and must be stored by the client.
-  location: header
-  name: X-API-Key
+- description: Your Isotach API key.
+  in: header
+  name: APIKeyHeader
+  parameter: X-API-Key
+  sources:
+  - openapi/invariant-ai-com-air-permits-api-openapi.yml
+  - openapi/invariant-ai-com-cre-api-openapi.yml
+  - openapi/invariant-ai-com-data-centers-api-openapi.yml
+  - openapi/invariant-ai-com-geocode-api-openapi.yml
+  - openapi/invariant-ai-com-health-api-openapi.yml
+  - openapi/invariant-ai-com-imagery-api-openapi.yml
+  - openapi/invariant-ai-com-keys-api-openapi.yml
+  - openapi/invariant-ai-com-lookup-api-openapi.yml
+  - openapi/invariant-ai-com-marine-api-openapi.yml
+  - openapi/invariant-ai-com-mcp-api-openapi.yml
+  - openapi/invariant-ai-com-parcels-api-openapi.yml
+  - openapi/invariant-ai-com-permits-api-openapi.yml
+  - openapi/invariant-ai-com-reach-api-openapi.yml
+  - openapi/invariant-ai-com-requests-api-openapi.yml
   type: apiKey
-- evidence: '`Authorization: Bearer <key>` works too.'
-  header: Authorization
-  how_to_obtain: Confirm your email, receive a 6‑digit code, and create a key via the `/v1/keys` endpoint; the key is shown once and can be sent as a Bearer token.
-  location: header
-  name: Authorization
-  type: http-bearer
 slug: invariant-ai-com-authentication
 source_filename: invariant-ai-com-authentication.yml
 source_heading: Authentication Profile
-source_url: https://docs.invariant-ai.com/authentication.md
-source_yaml: "generated: '2026-12-07'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://docs.invariant-ai.com/authentication.md\nsources:\n- https://docs.invariant-ai.com/authentication.md\n- https://docs.invariant-ai.com/get-api-key.md\n- https://docs.invariant-ai.com/api/keys.md\n- https://docs.invariant-ai.com/api/key-me.md\ndescription: Send your API key on every request that reads data.\nschemes:\n- type: apiKey\n  name: X-API-Key\n  evidence: 'Use the `X-API-Key` header:'\n  location: header\n  header: X-API-Key\n  how_to_obtain: Confirm your email, receive a 6‑digit code, and create a key via the `/v1/keys` endpoint; the key is shown once and must be stored\n    by the client.\n- type: http-bearer\n  name: Authorization\n  evidence: '`Authorization: Bearer <key>` works too.'\n  location: header\n  header: Authorization\n  how_to_obtain: Confirm your email, receive a 6‑digit code, and create a key via the `/v1/keys` endpoint; the key is shown once and\
-  \ can be sent\n    as a Bearer token.\ndocs: https://docs.invariant-ai.com/authentication.md\n"
+source_url: ''
+source_yaml: "generated: '2026-12-21'\nmethod: derived\nsource: openapi/invariant-ai-com-air-permits-api-openapi.yml, openapi/invariant-ai-com-cre-api-openapi.yml,\n  openapi/invariant-ai-com-data-centers-api-openapi.yml, openapi/invariant-ai-com-geocode-api-openapi.yml,\n  openapi/invariant-ai-com-health-api-openapi.yml, openapi/invariant-ai-com-imagery-api-openapi.yml,\n  openapi/invariant-ai-com-keys-api-openapi.yml, openapi/invariant-ai-com-lookup-api-openapi.yml,\n  openapi/invariant-ai-com-marine-api-openapi.yml, openapi/invariant-ai-com-mcp-api-openapi.yml,\n  openapi/invariant-ai-com-parcels-api-openapi.yml, openapi/invariant-ai-com-permits-api-openapi.yml\n  ...\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\nschemes:\n- name: APIKeyHeader\n  type: apiKey\n  in: header\n  parameter: X-API-Key\n  description: Your Isotach API key.\n  sources:\n  - openapi/invariant-ai-com-air-permits-api-openapi.yml\n  - openapi/invariant-ai-com-cre-api-openapi.yml\n  - openapi/invariant-ai-com-data-centers-api-openapi.yml\n\
+  \  - openapi/invariant-ai-com-geocode-api-openapi.yml\n  - openapi/invariant-ai-com-health-api-openapi.yml\n  - openapi/invariant-ai-com-imagery-api-openapi.yml\n  - openapi/invariant-ai-com-keys-api-openapi.yml\n  - openapi/invariant-ai-com-lookup-api-openapi.yml\n  - openapi/invariant-ai-com-marine-api-openapi.yml\n  - openapi/invariant-ai-com-mcp-api-openapi.yml\n  - openapi/invariant-ai-com-parcels-api-openapi.yml\n  - openapi/invariant-ai-com-permits-api-openapi.yml\n  - openapi/invariant-ai-com-reach-api-openapi.yml\n  - openapi/invariant-ai-com-requests-api-openapi.yml\n"
 source_yaml_url: https://artifacts.apis.io/invariant-ai-com/authentication/invariant-ai-com-authentication.yml
-summary_line: 2 schemes
+summary_line: apiKey · 1 scheme
 tags:
 - Company
 - Data
 - Geospatial
 - Infrastructure
+- Real Estate
+- Energy
+- MCP
 ---

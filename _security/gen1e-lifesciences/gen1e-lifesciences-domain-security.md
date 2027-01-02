@@ -38,6 +38,6 @@ tags:
 - Life Sciences
 - Drug Development
 - Clinical Trials
-- Rare Diseases
+- Rare Disease
 - Artificial Intelligence
 ---

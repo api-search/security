@@ -50,10 +50,10 @@ summary_line: 2 schemes
 tags:
 - Company
 - Cryptocurrency
-- Crypto Exchange
+- Cryptocurrency Exchange
 - Derivatives
 - Perpetual Futures
 - Trading
 - Market Data
-- WebSockets
+- WebSocket
 ---

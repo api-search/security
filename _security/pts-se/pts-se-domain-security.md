@@ -1,19 +1,34 @@
 ---
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
   - 0 iodef "mailto:postmaster@pts.se"
   - 0 issue "godaddy.com"
+  - 0 issue "digicert.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: pts.se
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: true
+  txt_verifications:
+  - microsoft
 hosts:
 - cert_expires: Mar 21 12:37:14 2027 GMT
   host: pts.se
-  hsts: false
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -28,7 +43,7 @@ slug: pts-se-domain-security
 source_filename: pts-se-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-15'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: pts.se\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 21 12:37:14 2027 GMT\n  hsts: false\ndomains:\n- domain: pts.se\n  dnssec: true\n  caa:\n  - 0 iodef \"mailto:postmaster@pts.se\"\n  - 0 issue \"godaddy.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: pts.se\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 21 12:37:14 2027 GMT\n  hsts: null\ndomains:\n- domain: pts.se\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 iodef \"mailto:postmaster@pts.se\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/pts-se/security/pts-se-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

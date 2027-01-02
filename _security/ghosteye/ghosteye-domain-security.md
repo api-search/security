@@ -42,7 +42,7 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
 - Cybersecurity
-- Social Engineering
+- Social-Engineering
 - Breach and Attack Simulation
 - Red Teaming
 - Security Awareness

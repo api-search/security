@@ -163,8 +163,7 @@ summary_line: http/oauth2 · 3 schemes
 tags:
 - Company
 - MCP
-- Model Context Protocol
-- Notifications
+- Notification
 - Apprise
 - Rust
 - CLI

@@ -53,7 +53,7 @@ source_yaml_url: https://artifacts.apis.io/zencastr/security/zencastr-domain-sec
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- Podcasting
+- Podcasts
 - Audio Recording
 - Video Recording
 - Podcast Hosting

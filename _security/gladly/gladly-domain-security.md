@@ -128,46 +128,88 @@ api_specs:
   url: https://artifacts.apis.io/gladly/openapi/gladly-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
-  domain: gladly.ai
-  spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: quarantine
-  dnssec: false
+  dnssec_validated: false
   domain: gladly.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - twilio
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: gladly.ai
+  mta_sts: false
+  mx: 1
+  null_mx: false
+  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - google
 hosts:
-- cert_expires: Aug 17 00:58:11 2026 GMT
+- cert_expires: Mar  9 01:39:54 2027 GMT
+  host: gladly.com
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Feb 18 12:05:00 2027 GMT
   host: www.gladly.ai
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 26 13:11:19 2026 GMT
+- cert_expires: Jan 24 22:48:49 2027 GMT
   host: developer.gladly.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- host: organization.gladly.com
-  https: false
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Gladly Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Gladly, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Gladly, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Gladly
 provider_slug: gladly
 slug: gladly-domain-security
 source_filename: gladly-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.gladly.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 17 00:58:11 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.gladly.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 13:11:19 2026 GMT\n  hsts: false\n- host: organization.gladly.com\n  https: false\ndomains:\n- domain: gladly.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: gladly.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: gladly.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 01:39:54 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.gladly.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 12:05:00 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.gladly.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 22:48:49 2027 GMT\n  hsts: false\ndomains:\n- domain: gladly.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - twilio\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n\
+  \  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: gladly.ai\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/gladly/security/gladly-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

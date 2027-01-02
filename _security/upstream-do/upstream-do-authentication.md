@@ -61,6 +61,6 @@ tags:
 - Artificial Intelligence
 - AI Agents
 - Productivity
-- Model Context Protocol
+- MCP
 - Y Combinator
 ---

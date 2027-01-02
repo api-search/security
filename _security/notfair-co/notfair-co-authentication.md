@@ -2,24 +2,24 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: notfair-co-health-api-openapi.yml
-  format: yaml
-  label: notfair-co Health API
-  slug: notfair-co-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-health-api-openapi.yml
-- filename: notfair-co-mcp-api-openapi.yml
-  format: yaml
-  label: notfair-co MCP API
-  slug: notfair-co-mcp-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-mcp-api-openapi.yml
 - filename: notfair-co-well-known-api-openapi.yml
   format: yaml
   label: notfair-co .well Known API
   slug: notfair-co-well-known-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-well-known-api-openapi.yml
+- filename: notfair-co-health-api-openapi.yml
+  format: yaml
+  label: NotFair Health API
+  slug: notfair-co-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-health-api-openapi.yml
+- filename: notfair-co-mcp-api-openapi.yml
+  format: yaml
+  label: NotFair MCP API
+  slug: notfair-co-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/notfair-co/openapi/notfair-co-mcp-api-openapi.yml
 auth_types:
 - oauth2
 description: ''
@@ -27,12 +27,12 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: notfair-co Authentication
+name: NotFair Authentication
 name_suffix: Authentication
 oauth_flows:
 - authorizationCode
-overview: notfair-co secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode flow(s).
-provider_name: notfair-co
+overview: NotFair secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode flow(s).
+provider_name: NotFair
 provider_slug: notfair-co
 scheme_count: 1
 schemes:

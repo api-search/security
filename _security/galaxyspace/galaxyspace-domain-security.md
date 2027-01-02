@@ -1,38 +1,42 @@
 ---
 description: ''
 domains:
-- caa: []
-  dmarc: true
-  dmarc_policy: quarantine
+- bimi: false
+  caa: []
+  dmarc: false
   dns_aid:
-    checked: '2026-12-02'
+    checked: '2026-12-22'
     published: false
-  dnssec: false
-  domain: nasdaqprivatemarket.com
-  spf: true
+  dnssec: true
+  dnssec_validated: false
+  domain: yinhehangtian.cn
+  mta_sts: false
+  mx: 0
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Feb 19 08:27:28 2027 GMT
-  host: www.nasdaqprivatemarket.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
+- host: yinhehangtian.cn
+  https: false
+  https_record:
+    present: false
 hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
-name: GalaxySpace Domain Security
+name: 银河航天 Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for GalaxySpace, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
-provider_name: GalaxySpace
+overview: 'Domain security posture for 银河航天, probed live across 1 host(s) and 1 registrable domain(s). Email/DNS controls: DNSSEC present, SPF absent, DMARC absent.'
+provider_name: 银河航天
 provider_slug: galaxyspace
 slug: galaxyspace-domain-security
 source_filename: galaxyspace-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.nasdaqprivatemarket.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 08:27:28 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: nasdaqprivatemarket.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-02'\n    published: false\n"
+source_yaml: "generated: '2026-12-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: yinhehangtian.cn\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: yinhehangtian.cn\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-22'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/galaxyspace/security/galaxyspace-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: DNSSEC
 tags:
 - Company
 ---

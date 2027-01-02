@@ -1,76 +1,50 @@
 ---
 description: ''
 domains:
-- caa: []
-  dmarc: false
-  dmarc_record: null
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: vipkid.com
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
-  spf_record: '"v=spf1 +include:_netblocks.m.feishu.cn -all"'
-- caa: []
-  dmarc: true
-  dmarc_record: '"v=DMARC1; p=quarantine; fo=1; ruf=mailto:dmarc@qiye.163.com; rua=mailto:dmarc_report@qiye.163.com"'
-  dnssec: false
-  domain: vipkid.com.cn
-  spf: true
-  spf_record: '"v=spf1 include:spf.qiye.163.com -all"'
-- caa: []
-  dmarc: true
-  dmarc_record: '"v=DMARC1; p=none; rua=dmarc-reports@vipteacher.com"'
-  dnssec: false
-  domain: vipteacher.com
-  spf: true
-  spf_record: '"v=spf1 include:mailgun.org ~all"'
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - google
 hosts:
-- cert_expires: Nov 26 05:53:40 2026 GMT
+- cert_expires: Feb 16 23:59:59 2027 GMT
   host: www.vipkid.com
-  hsts: false
+  hsts: true
+  hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Feb 16 23:59:59 2027 GMT
-  host: vipkid.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Feb 16 23:59:59 2027 GMT
-  host: m.vipkid.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Feb 16 23:59:59 2027 GMT
-  host: www.vipkid.com.cn
-  hsts: false
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Mar  4 23:59:59 2027 GMT
-  host: www.vipteacher.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Mar  4 23:59:59 2027 GMT
-  host: teach.vipteacher.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 6
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: VIPKid Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for VIPKid, probed live across 6 host(s) and 3 registrable domain(s). 6 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for VIPKid, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: VIPKid
 provider_slug: vipkid
 slug: vipkid-domain-security
 source_filename: vipkid-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of every VIPKid / VIPTeacher host in apis.yml and named by the site's\n  own markup\nprovider: VIPKid\nsummary: 'All six VIPKid / VIPTeacher hosts serve HTTPS with a valid certificate — the two Nuxt\n  marketing hosts negotiate TLS 1.3, the four behind the Akamai/Tengine edge negotiate TLS 1.2 — but\n  the wider domain posture is thin: not one host sets HSTS, none of the three registrable domains is\n  DNSSEC-signed, none publishes a CAA record, and vipkid.com has SPF but no DMARC record at all.\n  vipkid.com.cn (p=quarantine) and vipteacher.com (p=none) do publish DMARC. Absence of a record here\n  is an observed fact, not a failed lookup.'\nhosts:\n- host: www.vipkid.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 26 05:53:40 2026 GMT\n  hsts: false\n- host: vipkid.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 16 23:59:59 2027 GMT\n  hsts: false\n- host: m.vipkid.com\n\
-  \  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 16 23:59:59 2027 GMT\n  hsts: false\n- host: www.vipkid.com.cn\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 16 23:59:59 2027 GMT\n  hsts: false\n- host: www.vipteacher.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 23:59:59 2027 GMT\n  hsts: false\n- host: teach.vipteacher.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: vipkid.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: '\"v=spf1 +include:_netblocks.m.feishu.cn -all\"'\n  dmarc: false\n  dmarc_record: null\n- domain: vipkid.com.cn\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: '\"v=spf1 include:spf.qiye.163.com -all\"'\n  dmarc: true\n  dmarc_record: '\"v=DMARC1; p=quarantine; fo=1; ruf=mailto:dmarc@qiye.163.com; rua=mailto:dmarc_report@qiye.163.com\"'\n- domain: vipteacher.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: '\"v=spf1 include:mailgun.org\
-  \ ~all\"'\n  dmarc: true\n  dmarc_record: '\"v=DMARC1; p=none; rua=dmarc-reports@vipteacher.com\"'\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.vipkid.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: vipkid.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - apple\n  - google\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/vipkid/security/vipkid-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Education

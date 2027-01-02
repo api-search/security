@@ -78,12 +78,6 @@ api_specs:
   slug: salla-shipments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/salla/openapi/salla-shipments-api-openapi.yml
-- filename: salla-shipping-api-openapi.yml
-  format: yaml
-  label: Salla Shipping API
-  slug: salla-shipping-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/salla/openapi/salla-shipping-api-openapi.yml
 - filename: salla-store-api-openapi.yml
   format: yaml
   label: Salla Store API
@@ -102,47 +96,60 @@ api_specs:
   slug: salla-zones-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/salla/openapi/salla-zones-api-openapi.yml
+- filename: salla-shipping-api-openapi.yml
+  format: yaml
+  label: Salla Shipping API
+  slug: salla-shipping-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/salla/openapi/salla-shipping-api-openapi.yml
 description: ''
 domains:
 - caa:
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
+  - 0 issuewild "sectigo.com"
+  - 0 issuewild "ssl.com"
   - 0 issue "comodoca.com"
   - 0 issue "digicert.com; cansignhttpexchanges=yes"
-  - 0 issue "globalsign.com"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
-  - 0 issue "sectigo.com"
   dmarc: true
   dmarc_policy: reject
-  dnssec: true
-  domain: salla.com
-  spf: true
-- caa:
-  - 0 issue "globalsign.com"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
-  - 0 issue "sectigo.com"
-  - 0 issue "ssl.com"
-  - 0 issuewild "comodoca.com"
-  dmarc: true
-  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-12'
+    published: false
   dnssec: false
   domain: salla.dev
   spf: true
+- caa:
+  - 0 issuewild "globalsign.com"
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
+  - 0 issuewild "sectigo.com"
+  - 0 issuewild "ssl.com"
+  - 0 issue "comodoca.com"
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-12'
+    published: false
+  dnssec: true
+  domain: salla.com
+  spf: true
 hosts:
-- cert_expires: Sep 19 08:34:23 2026 GMT
-  host: salla.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep 12 04:29:42 2026 GMT
-  host: docs.salla.dev
+- cert_expires: Feb  9 20:35:36 2027 GMT
+  host: salla.dev
   hsts: true
   hsts_max_age: 15552000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 12 04:29:42 2026 GMT
-  host: api.salla.dev
+- cert_expires: Feb 10 00:22:05 2027 GMT
+  host: salla.com
   hsts: null
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Mar  8 08:02:54 2027 GMT
+  host: docs.salla.dev
+  hsts: true
+  hsts_max_age: 15552000
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -151,15 +158,15 @@ layout: security
 method: probed
 name: Salla Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Salla, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Salla, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Salla
 provider_slug: salla
 slug: salla-domain-security
 source_filename: salla-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: salla.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 19 08:34:23 2026 GMT\n  hsts: null\n- host: docs.salla.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 04:29:42 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.salla.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 04:29:42 2026 GMT\n  hsts: null\ndomains:\n- domain: salla.com\n  dnssec: true\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: salla.dev\n  dnssec: false\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\
-  \n  - 0 issue \"sectigo.com\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: salla.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 20:35:36 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: salla.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 00:22:05 2027 GMT\n  hsts: null\n- host: docs.salla.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 08:02:54 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\ndomains:\n- domain: salla.dev\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n- domain: salla.com\n  dnssec: true\n  caa:\n  - 0 issuewild \"globalsign.com\"\
+  \n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"comodoca.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/salla/security/salla-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

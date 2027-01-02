@@ -38,7 +38,7 @@ tags:
 - Education
 - EdTech
 - K-12 Schools
-- Social-Emotional Learning
+- Social Emotional Learning
 - Student Wellbeing
 - Mental Health
 ---

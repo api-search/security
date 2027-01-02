@@ -74,5 +74,4 @@ tags:
 - Artificial Intelligence
 - Itineraries
 - MCP
-- Model Context Protocol
 ---

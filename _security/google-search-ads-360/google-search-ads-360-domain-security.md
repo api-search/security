@@ -12,12 +12,6 @@ api_specs:
   slug: google-search-ads-360-conversion-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-conversion-api-openapi.yml
-- filename: google-search-ads-360-customers-api-openapi.yml
-  format: yaml
-  label: Google Search Ads 360 Reporting Customers API
-  slug: google-search-ads-360-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-customers-api-openapi.yml
 - filename: google-search-ads-360-geotargetconstants-api-openapi.yml
   format: yaml
   label: Google Search Ads 360 Reporting Geo Target Constants API
@@ -108,38 +102,86 @@ api_specs:
   slug: google-search-ads-360-v23-listplannableuserlists-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-v23-listplannableuserlists-api-openapi.yml
+- filename: google-search-ads-360-google-search-ads-360-reporting-api-api-openapi.yml
+  format: yaml
+  label: Google Search Ads 360 Reporting Google Search Ads 360 Reporting API
+  slug: google-search-ads-360-google-search-ads-360-reporting-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-google-search-ads-360-reporting-api-api-openapi.yml
+- filename: google-search-ads-360-customers-api-openapi.yml
+  format: yaml
+  label: Google Search Ads 360 Reporting Customers API
+  slug: google-search-ads-360-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-customers-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: true
+  caa:
   - 0 issue "pki.goog"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-24'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: google.com
+  mta_sts: true
+  mx: 1
+  null_mx: false
   spf: true
-- caa:
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - apple
+  - atlassian
+  - cisco
+  - docusign
+  - facebook
+  - google
+  - microsoft
+- bimi: false
+  caa:
   - 0 issue "pki.goog"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-24'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: googleapis.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
-- cert_expires: Dec 30 19:09:53 2026 GMT
-  host: www.google.com
+- cert_expires: Feb 22 08:34:08 2027 GMT
+  host: marketingplatform.google.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 30 19:07:41 2026 GMT
+- cert_expires: Feb 22 08:34:08 2027 GMT
   host: developers.google.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 30 19:09:10 2026 GMT
-  host: doubleclicksearch.googleapis.com
+- cert_expires: Feb 22 08:36:04 2027 GMT
+  host: searchads360.googleapis.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -154,11 +196,14 @@ slug: google-search-ads-360-domain-security
 source_filename: google-search-ads-360-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.google.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 19:09:53 2026 GMT\n  hsts: false\n- host: developers.google.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 19:07:41 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: doubleclicksearch.googleapis.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 30 19:09:10 2026 GMT\n  hsts: null\ndomains:\n- domain: google.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: googleapis.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-24'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: marketingplatform.google.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:34:08 2027 GMT\n  hsts: false\n- host: developers.google.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:34:08 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: searchads360.googleapis.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:36:04 2027 GMT\n  hsts: null\ndomains:\n- domain: google.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"pki.goog\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - atlassian\n  - cisco\n  - docusign\n  - facebook\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: true\n  dmarc: true\n  dmarc_policy:\
+  \ reject\n  dns_aid:\n    checked: '2026-12-24'\n    published: false\n- domain: googleapis.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"pki.goog\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - microsoft\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-24'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/google-search-ads-360/security/google-search-ads-360-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
+- Advertising
 - Campaign Management
+- Google Marketing Platform
 - Conversion
 - Keywords
 - Reporting

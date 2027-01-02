@@ -8,12 +8,6 @@ api_specs:
   slug: qwen-embeddings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/qwen/openapi/qwen-embeddings-api-openapi.yml
-- filename: qwen-models-api-openapi.yml
-  format: yaml
-  label: Qwen Models API
-  slug: qwen-models-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/qwen/openapi/qwen-models-api-openapi.yml
 - filename: qwen-compatible-mode-api-openapi.yml
   format: yaml
   label: Qwen Compatible Mode API
@@ -92,6 +86,12 @@ api_specs:
   slug: qwen-chat-completions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/qwen/openapi/qwen-chat-completions-api-openapi.yml
+- filename: qwen-models-api-openapi.yml
+  format: yaml
+  label: Qwen Models API
+  slug: qwen-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/qwen/openapi/qwen-models-api-openapi.yml
 auth_types:
 - http
 description: ''

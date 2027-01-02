@@ -111,7 +111,7 @@ slug: apier-no-trust-center
 source_filename: apier-no-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-06'\nmethod: searched\nprobe: true\nsource: https://www.apier.no/trust\nurl: https://www.apier.no/trust\ncertifications:\n- GDPR\ncertifications_not_held:\n- SOC 2\n- ISO 27001\ncertification_quotes:\n  SOC 2: 'ification Status: Planned | Apier holds no formal ISO 27001 or SOC 2 certification\n    today. The architecture is structurally aligned with th'\n  ISO 27001: 'ification Status: Planned | Apier holds no formal ISO 27001 or SOC 2 certification\n    today. The architecture is structurally aligned with th'\nevidence:\n- source: https://www.apier.no/trust\n  keywords:\n  - soc 2\n  - iso 27001\n  - gdpr\n"
+source_yaml: "generated: '2026-12-16'\nmethod: searched\nprobe: true\nsource: https://www.apier.no/trust\nurl: https://www.apier.no/trust\ncertifications:\n- GDPR\ncertifications_not_held:\n- SOC 2\n- ISO 27001\ncertification_quotes:\n  SOC 2: 'ification Status: Planned | Apier holds no formal ISO 27001 or SOC 2 certification\n    today. The architecture is structurally aligned with th'\n  ISO 27001: 'ification Status: Planned | Apier holds no formal ISO 27001 or SOC 2 certification\n    today. The architecture is structurally aligned with th'\nevidence:\n- source: https://www.apier.no/trust\n  keywords:\n  - soc 2\n  - iso 27001\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/apier-no/security/apier-no-trust-center.yml
 summary_line: GDPR
 tags:

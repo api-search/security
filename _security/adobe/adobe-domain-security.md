@@ -108,12 +108,6 @@ api_specs:
   slug: adobe-insert-pages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/adobe/openapi/adobe-insert-pages-api-openapi.yml
-- filename: adobe-jobs-api-openapi.yml
-  format: yaml
-  label: Adobe PDF Services Jobs API
-  slug: adobe-jobs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe/openapi/adobe-jobs-api-openapi.yml
 - filename: adobe-linearize-pdf-api-openapi.yml
   format: yaml
   label: Adobe PDF Services Linearize PDF API
@@ -624,102 +618,75 @@ api_specs:
   slug: adobe-aep-unified-tags-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/adobe/openapi/adobe-aep-unified-tags-openapi.yml
-- filename: adobe-creative-cloud-assets-api-openapi.yml
-  format: yaml
-  label: Adobe Creative Cloud Assets API
-  slug: adobe-creative-cloud-assets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe/openapi/adobe-creative-cloud-assets-api-openapi.yml
-- filename: adobe-creative-cloud-elements-api-openapi.yml
-  format: yaml
-  label: Adobe Creative Cloud Elements API
-  slug: adobe-creative-cloud-elements-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe/openapi/adobe-creative-cloud-elements-api-openapi.yml
-- filename: adobe-creative-cloud-extraction-api-openapi.yml
-  format: yaml
-  label: Adobe Creative Cloud Extraction API
-  slug: adobe-creative-cloud-extraction-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe/openapi/adobe-creative-cloud-extraction-api-openapi.yml
-- filename: adobe-creative-cloud-image-editing-api-openapi.yml
-  format: yaml
-  label: Adobe Creative Cloud Image Editing API
-  slug: adobe-creative-cloud-image-editing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe/openapi/adobe-creative-cloud-image-editing-api-openapi.yml
-- filename: adobe-creative-cloud-image-generation-api-openapi.yml
-  format: yaml
-  label: Adobe Creative Cloud Image Generation API
-  slug: adobe-creative-cloud-image-generation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe/openapi/adobe-creative-cloud-image-generation-api-openapi.yml
-- filename: adobe-creative-cloud-libraries-api-openapi.yml
-  format: yaml
-  label: Adobe Creative Cloud Libraries API
-  slug: adobe-creative-cloud-libraries-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe/openapi/adobe-creative-cloud-libraries-api-openapi.yml
-- filename: adobe-creative-cloud-licensing-api-openapi.yml
-  format: yaml
-  label: Adobe Creative Cloud Licensing API
-  slug: adobe-creative-cloud-licensing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe/openapi/adobe-creative-cloud-licensing-api-openapi.yml
-- filename: adobe-creative-cloud-member-api-openapi.yml
-  format: yaml
-  label: Adobe Creative Cloud Member API
-  slug: adobe-creative-cloud-member-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe/openapi/adobe-creative-cloud-member-api-openapi.yml
-- filename: adobe-creative-cloud-pdf-operations-api-openapi.yml
-  format: yaml
-  label: Adobe Creative Cloud PDF Operations API
-  slug: adobe-creative-cloud-pdf-operations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe/openapi/adobe-creative-cloud-pdf-operations-api-openapi.yml
-- filename: adobe-creative-cloud-search-api-openapi.yml
-  format: yaml
-  label: Adobe Creative Cloud Search API
-  slug: adobe-creative-cloud-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe/openapi/adobe-creative-cloud-search-api-openapi.yml
-- filename: adobe-creative-cloud-utilities-api-openapi.yml
-  format: yaml
-  label: Adobe Creative Cloud Utilities API
-  slug: adobe-creative-cloud-utilities-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/adobe/openapi/adobe-creative-cloud-utilities-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: adobe.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - cisco
+  - facebook
+  - github
+  - google
+  - miro
+  - openai
+  - postman
+  - stripe
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: adobe.io
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Jan  4 23:59:59 2027 GMT
+- cert_expires: May 23 23:59:59 2027 GMT
   host: www.adobe.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: May 28 23:59:59 2027 GMT
   host: developer.adobe.com
   hsts: true
   hsts_max_age: 31557600
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
-- cert_expires: Nov 28 23:59:59 2026 GMT
+- cert_expires: May 28 23:59:59 2027 GMT
   host: pdf-services.adobe.io
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -734,7 +701,8 @@ slug: adobe-domain-security
 source_filename: adobe-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.adobe.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  4 23:59:59 2027 GMT\n  hsts: null\n- host: developer.adobe.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 28 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: pdf-services.adobe.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 28 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: adobe.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: adobe.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.adobe.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 23 23:59:59 2027 GMT\n  hsts: null\n- host: developer.adobe.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 28 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: pdf-services.adobe.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 28 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: adobe.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - cisco\n  - facebook\n  - github\n  - google\n  - miro\n  - openai\n  - postman\n  - stripe\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy:\
+  \ reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: adobe.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/adobe/security/adobe-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

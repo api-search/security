@@ -40,4 +40,7 @@ tags:
 - Communications
 - Software-as-a-Service
 - Mobile
+- Online Fax
+- Fax Service
+- HIPAA Compliance
 ---

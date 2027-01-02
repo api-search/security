@@ -67,7 +67,7 @@ tags:
 - Machine Learning Training
 - Cloud Computing
 - Python
-- Checkpointing
+- Check Pointing
 - Y Combinator
 trust_url: https://fluid.sh/security
 ---

@@ -36,5 +36,5 @@ tags:
 - Machine Learning
 - Generative AI
 - Developer Tools
-- AI
+- Artificial Intelligence
 ---

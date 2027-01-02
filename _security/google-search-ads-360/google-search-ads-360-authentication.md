@@ -14,12 +14,6 @@ api_specs:
   slug: google-search-ads-360-conversion-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-conversion-api-openapi.yml
-- filename: google-search-ads-360-customers-api-openapi.yml
-  format: yaml
-  label: Google Search Ads 360 Reporting Customers API
-  slug: google-search-ads-360-customers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-customers-api-openapi.yml
 - filename: google-search-ads-360-geotargetconstants-api-openapi.yml
   format: yaml
   label: Google Search Ads 360 Reporting Geo Target Constants API
@@ -110,40 +104,63 @@ api_specs:
   slug: google-search-ads-360-v23-listplannableuserlists-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-v23-listplannableuserlists-api-openapi.yml
+- filename: google-search-ads-360-google-search-ads-360-reporting-api-api-openapi.yml
+  format: yaml
+  label: Google Search Ads 360 Reporting Google Search Ads 360 Reporting API
+  slug: google-search-ads-360-google-search-ads-360-reporting-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-google-search-ads-360-reporting-api-api-openapi.yml
+- filename: google-search-ads-360-customers-api-openapi.yml
+  format: yaml
+  label: Google Search Ads 360 Reporting Customers API
+  slug: google-search-ads-360-customers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-search-ads-360/openapi/google-search-ads-360-customers-api-openapi.yml
 auth_types:
 - oauth2
 description: ''
 kind: authentication
 layout: security
 mechanism_count: 1
-method: derived
+method: searched
 name: Google Search Ads 360 Reporting Authentication
 name_suffix: Authentication
 oauth_flows:
 - authorizationCode
-overview: Google Search Ads 360 Reporting secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode flow(s).
+- refresh_token
+overview: Google Search Ads 360 Reporting secures its APIs with oauth2 across 1 declared security scheme, as derived from its OpenAPI definitions. OAuth 2.0 is offered via the authorizationCode and refresh_token flow(s).
 provider_name: Google Search Ads 360 Reporting
 provider_slug: google-search-ads-360
 scheme_count: 1
 schemes:
-- flows:
+- description: 'All Search Ads 360 Reporting API calls must be authorized through OAuth2. A client ID, client secret and refresh token are exchanged for an access token, sent as "Authorization: Bearer ACCESS_TOKEN".'
+  flows:
   - authorizationUrl: https://accounts.google.com/o/oauth2/auth
     flow: authorizationCode
     scopes: 1
     tokenUrl: https://oauth2.googleapis.com/token
+  - flow: refresh_token
+    note: The docs show refreshing with grant_type=refresh_token against this endpoint; the v3 in the URL is unrelated to the API version.
+    tokenUrl: https://www.googleapis.com/oauth2/v3/token
   name: oauth2
+  scopes:
+  - https://www.googleapis.com/auth/doubleclicksearch
   sources:
-  - openapi/openapi.yml
+  - openapi/ (discovery-generated securitySchemes)
+  - https://developers.google.com/search-ads/reporting/api/reference/rest/auth
   type: oauth2
 slug: google-search-ads-360-authentication
 source_filename: google-search-ads-360-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/openapi.yml\nsummary:\n  types:\n  - oauth2\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.google.com/o/oauth2/auth\n    tokenUrl: https://oauth2.googleapis.com/token\n    scopes: 1\n  sources:\n  - openapi/openapi.yml\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nsource: https://developers.google.com/search-ads/reporting/api/reference/rest/auth\ndocs: https://developers.google.com/search-ads/reporting/api/reference/rest/auth\nsummary:\n  types:\n  - oauth2\n  oauth2_flows:\n  - authorizationCode\n  - refresh_token\nschemes:\n- name: oauth2\n  type: oauth2\n  description: 'All Search Ads 360 Reporting API calls must be authorized through OAuth2. A client ID, client secret and refresh token are exchanged for an access token, sent as \"Authorization: Bearer ACCESS_TOKEN\".'\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://accounts.google.com/o/oauth2/auth\n    tokenUrl: https://oauth2.googleapis.com/token\n    scopes: 1\n  - flow: refresh_token\n    tokenUrl: https://www.googleapis.com/oauth2/v3/token\n    note: The docs show refreshing with grant_type=refresh_token against this endpoint; the v3 in the URL is unrelated to the API version.\n  scopes:\n  - https://www.googleapis.com/auth/doubleclicksearch\n\
+  \  sources:\n  - openapi/ (discovery-generated securitySchemes)\n  - https://developers.google.com/search-ads/reporting/api/reference/rest/auth\nheaders:\n- name: Authorization\n  required: true\n  value: Bearer ACCESS_TOKEN\n- name: login-customer-id\n  required: false\n  description: Required when a manager account calls one of its client accounts; the manager's customer ID with hyphens removed.\nnotes:\n- Any Google Cloud app used to obtain credentials for the Search Ads 360 Reporting scope needs Google OAuth verification (quickstart guide warning).\n- The docs point to oauth2l and the OAuth 2.0 Playground for experimenting with credentials.\nrelated_docs:\n- https://developers.google.com/search-ads/reporting/concepts/oauth-playground\n- https://developers.google.com/search-ads/reporting/quickstart/quickstart-guide\n- https://developers.google.com/search-ads/reporting/sample-code/generate-user-credentials\n"
 source_yaml_url: https://artifacts.apis.io/google-search-ads-360/authentication/google-search-ads-360-authentication.yml
 summary_line: oauth2 · 1 scheme
 tags:
+- Advertising
 - Campaign Management
+- Google Marketing Platform
 - Conversion
 - Keywords
 - Reporting

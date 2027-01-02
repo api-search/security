@@ -1,35 +1,5 @@
 ---
 api_specs:
-- filename: alpaca-accounts-api-openapi.yml
-  format: yaml
-  label: Alpaca Accounts API
-  slug: alpaca-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alpaca/openapi/alpaca-accounts-api-openapi.yml
-- filename: alpaca-assets-api-openapi.yml
-  format: yaml
-  label: Alpaca Assets API
-  slug: alpaca-assets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alpaca/openapi/alpaca-assets-api-openapi.yml
-- filename: alpaca-calendar-api-openapi.yml
-  format: yaml
-  label: Alpaca Calendar API
-  slug: alpaca-calendar-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alpaca/openapi/alpaca-calendar-api-openapi.yml
-- filename: alpaca-clock-api-openapi.yml
-  format: yaml
-  label: Alpaca Clock API
-  slug: alpaca-clock-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alpaca/openapi/alpaca-clock-api-openapi.yml
-- filename: alpaca-corporate-actions-api-openapi.yml
-  format: yaml
-  label: Alpaca Corporate Actions API
-  slug: alpaca-corporate-actions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alpaca/openapi/alpaca-corporate-actions-api-openapi.yml
 - filename: alpaca-crypto-pricing-data-api-api-openapi.yml
   format: yaml
   label: Alpaca Crypto Pricing Data API
@@ -42,12 +12,6 @@ api_specs:
   slug: alpaca-documents-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alpaca/openapi/alpaca-documents-api-openapi.yml
-- filename: alpaca-events-api-openapi.yml
-  format: yaml
-  label: Alpaca Events API
-  slug: alpaca-events-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alpaca/openapi/alpaca-events-api-openapi.yml
 - filename: alpaca-funding-api-openapi.yml
   format: yaml
   label: Alpaca Funding API
@@ -144,12 +108,6 @@ api_specs:
   slug: alpaca-crypto-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alpaca/openapi/alpaca-crypto-api-openapi.yml
-- filename: alpaca-crypto-funding-api-openapi.yml
-  format: yaml
-  label: Alpaca Crypto Funding API
-  slug: alpaca-crypto-funding-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alpaca/openapi/alpaca-crypto-funding-api-openapi.yml
 - filename: alpaca-fixed-income-api-openapi.yml
   format: yaml
   label: Alpaca Fixed income API
@@ -198,12 +156,6 @@ api_specs:
   slug: alpaca-locates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alpaca/openapi/alpaca-locates-api-openapi.yml
-- filename: alpaca-logos-api-openapi.yml
-  format: yaml
-  label: Alpaca Logos API
-  slug: alpaca-logos-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alpaca/openapi/alpaca-logos-api-openapi.yml
 - filename: alpaca-oauth2-api-openapi.yml
   format: yaml
   label: Alpaca O Auth2 API
@@ -222,12 +174,6 @@ api_specs:
   slug: alpaca-orders-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alpaca/openapi/alpaca-orders-api-openapi.yml
-- filename: alpaca-portfolio-history-api-openapi.yml
-  format: yaml
-  label: Alpaca Portfolio History API
-  slug: alpaca-portfolio-history-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alpaca/openapi/alpaca-portfolio-history-api-openapi.yml
 - filename: alpaca-positions-api-openapi.yml
   format: yaml
   label: Alpaca Positions API
@@ -252,12 +198,6 @@ api_specs:
   slug: alpaca-stock-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alpaca/openapi/alpaca-stock-api-openapi.yml
-- filename: alpaca-tokenization-api-openapi.yml
-  format: yaml
-  label: Alpaca Tokenization API
-  slug: alpaca-tokenization-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/alpaca/openapi/alpaca-tokenization-api-openapi.yml
 - filename: alpaca-trading-api-openapi.yml
   format: yaml
   label: Alpaca Trading API
@@ -270,6 +210,150 @@ api_specs:
   slug: alpaca-watchlists-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alpaca/openapi/alpaca-watchlists-api-openapi.yml
+- filename: alpaca-broker-accounts-api-openapi.yml
+  format: yaml
+  label: Alpaca Accounts API
+  slug: alpaca-broker-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-broker-accounts-api-openapi.yml
+- filename: alpaca-broker-assets-api-openapi.yml
+  format: yaml
+  label: Alpaca Assets API
+  slug: alpaca-broker-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-broker-assets-api-openapi.yml
+- filename: alpaca-broker-calendar-api-openapi.yml
+  format: yaml
+  label: Alpaca Calendar API
+  slug: alpaca-broker-calendar-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-broker-calendar-api-openapi.yml
+- filename: alpaca-broker-clock-api-openapi.yml
+  format: yaml
+  label: Alpaca Clock API
+  slug: alpaca-broker-clock-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-broker-clock-api-openapi.yml
+- filename: alpaca-broker-corporate-actions-api-openapi.yml
+  format: yaml
+  label: Alpaca Corporate Actions API
+  slug: alpaca-broker-corporate-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-broker-corporate-actions-api-openapi.yml
+- filename: alpaca-broker-crypto-funding-api-openapi.yml
+  format: yaml
+  label: Alpaca Crypto Funding API
+  slug: alpaca-broker-crypto-funding-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-broker-crypto-funding-api-openapi.yml
+- filename: alpaca-broker-events-api-openapi.yml
+  format: yaml
+  label: Alpaca Events API
+  slug: alpaca-broker-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-broker-events-api-openapi.yml
+- filename: alpaca-broker-logos-api-openapi.yml
+  format: yaml
+  label: Alpaca Logos API
+  slug: alpaca-broker-logos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-broker-logos-api-openapi.yml
+- filename: alpaca-broker-portfolio-history-api-openapi.yml
+  format: yaml
+  label: Alpaca Portfolio History API
+  slug: alpaca-broker-portfolio-history-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-broker-portfolio-history-api-openapi.yml
+- filename: alpaca-broker-tokenization-api-openapi.yml
+  format: yaml
+  label: Alpaca Tokenization API
+  slug: alpaca-broker-tokenization-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-broker-tokenization-api-openapi.yml
+- filename: alpaca-event-contracts-api-openapi.yml
+  format: yaml
+  label: Alpaca Event contracts API
+  slug: alpaca-event-contracts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-event-contracts-api-openapi.yml
+- filename: alpaca-index-api-openapi.yml
+  format: yaml
+  label: Alpaca Index API
+  slug: alpaca-index-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-index-api-openapi.yml
+- filename: alpaca-market-data-corporate-actions-api-openapi.yml
+  format: yaml
+  label: Alpaca Corporate Actions API
+  slug: alpaca-market-data-corporate-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-market-data-corporate-actions-api-openapi.yml
+- filename: alpaca-market-data-logos-api-openapi.yml
+  format: yaml
+  label: Alpaca Logos API
+  slug: alpaca-market-data-logos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-market-data-logos-api-openapi.yml
+- filename: alpaca-stock-v3-api-openapi.yml
+  format: yaml
+  label: Alpaca Stock v3 API
+  slug: alpaca-stock-v3-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-stock-v3-api-openapi.yml
+- filename: alpaca-trading-accounts-api-openapi.yml
+  format: yaml
+  label: Alpaca Accounts API
+  slug: alpaca-trading-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-trading-accounts-api-openapi.yml
+- filename: alpaca-trading-assets-api-openapi.yml
+  format: yaml
+  label: Alpaca Assets API
+  slug: alpaca-trading-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-trading-assets-api-openapi.yml
+- filename: alpaca-trading-calendar-api-openapi.yml
+  format: yaml
+  label: Alpaca Calendar API
+  slug: alpaca-trading-calendar-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-trading-calendar-api-openapi.yml
+- filename: alpaca-trading-clock-api-openapi.yml
+  format: yaml
+  label: Alpaca Clock API
+  slug: alpaca-trading-clock-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-trading-clock-api-openapi.yml
+- filename: alpaca-trading-corporate-actions-api-openapi.yml
+  format: yaml
+  label: Alpaca Corporate Actions API
+  slug: alpaca-trading-corporate-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-trading-corporate-actions-api-openapi.yml
+- filename: alpaca-trading-crypto-funding-api-openapi.yml
+  format: yaml
+  label: Alpaca Crypto Funding API
+  slug: alpaca-trading-crypto-funding-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-trading-crypto-funding-api-openapi.yml
+- filename: alpaca-trading-events-api-openapi.yml
+  format: yaml
+  label: Alpaca Events API
+  slug: alpaca-trading-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-trading-events-api-openapi.yml
+- filename: alpaca-trading-portfolio-history-api-openapi.yml
+  format: yaml
+  label: Alpaca Portfolio History API
+  slug: alpaca-trading-portfolio-history-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-trading-portfolio-history-api-openapi.yml
+- filename: alpaca-trading-tokenization-api-openapi.yml
+  format: yaml
+  label: Alpaca Tokenization API
+  slug: alpaca-trading-tokenization-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alpaca/openapi/alpaca-trading-tokenization-api-openapi.yml
 certification_count: 3
 certifications:
 - SOC 2

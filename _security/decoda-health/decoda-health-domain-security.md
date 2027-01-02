@@ -36,8 +36,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Healthcare
-- EMR
-- Electronic Medical Records
+- Electronic Health Records
 - Practice Management
 - Medical Spas
 - Elective Care

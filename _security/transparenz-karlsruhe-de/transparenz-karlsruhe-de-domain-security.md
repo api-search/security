@@ -1,17 +1,31 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: karlsruhe.de
+  mta_sts: true
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Oct 11 08:54:21 2026 GMT
+- cert_expires: Apr 12 17:31:24 2027 GMT
   host: transparenz.karlsruhe.de
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 1
 kind: domain-security
@@ -26,7 +40,7 @@ slug: transparenz-karlsruhe-de-domain-security
 source_filename: transparenz-karlsruhe-de-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: transparenz.karlsruhe.de\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 11 08:54:21 2026 GMT\n  hsts: false\ndomains:\n- domain: karlsruhe.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: transparenz.karlsruhe.de\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr 12 17:31:24 2027 GMT\n  hsts: false\ndomains:\n- domain: karlsruhe.de\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/transparenz-karlsruhe-de/security/transparenz-karlsruhe-de-domain-security.yml
 summary_line: TLSv1.2 · DMARC
 tags:

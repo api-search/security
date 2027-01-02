@@ -47,11 +47,11 @@ source_yaml_url: https://artifacts.apis.io/spire-law/security/spire-law-domain-s
 summary_line: TLSv1.3 · HSTS
 tags:
 - Company
-- Law Firm
+- Law Firms
 - Legal Services
 - Litigation
 - Employment Law
 - Business Defense
-- Legal Technology
+- Legal Tech
 - Y Combinator
 ---

@@ -32,59 +32,66 @@ api_specs:
   url: https://artifacts.apis.io/trainerize/openapi/trainerize-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: trainerize.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-  spf_policy: -all
-  spf_record: v=spf1 include:spf.recurly.com include:spf.mandrillapp.com include:mail.zendesk.com include:_spf.google.com include:us._netblocks.mimecast.com include:spf.protection.outlook.com ip4:192.54.252.0/24 ip4:168.215.168.0/24 -all
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - atlassian
+  - google
+  - microsoft
+  - miro
 hosts:
-- cert_expires: Oct  6 21:06:58 2026 GMT
+- cert_expires: Feb  4 13:12:51 2027 GMT
   host: www.trainerize.com
   hsts: true
   hsts_max_age: 31536000
   https: true
-  note: Marketing / app site. Fronted by Cloudflare.
-  server: Cloudflare (fronting)
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Jan 15 23:59:59 2027 GMT
-  host: trainerize.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  note: Apex redirects (301) to www.
-  tls_version: TLSv1.3
-- cert_expires: Jan 15 23:59:59 2027 GMT
-  host: api.trainerize.com
-  hsts: false
-  https: true
-  note: Live API host. Root returns 403 Forbidden; the /v03 version prefix responds 200. No HSTS header observed on the API host. Requires provisioned credentials (Studio/Enterprise).
-  server: Microsoft-IIS/10.0 (ASP.NET Web API, behind Cloudflare + AWS ELB)
-  tls_version: TLSv1.3
-- cert_expires: Sep 23 23:39:36 2026 GMT
+- cert_expires: Jan 21 23:39:09 2027 GMT
   host: help.trainerize.com
   hsts: true
   hsts_max_age: 259200
   https: true
-  note: Zendesk-hosted help center (CNAME to trainerize.zendesk.com). Returns 403 to automated fetchers.
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 4
+- cert_expires: Feb  4 13:12:51 2027 GMT
+  host: api.trainerize.com
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: ABC Trainerize Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for ABC Trainerize, probed live across 4 host(s) and 1 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for ABC Trainerize, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: ABC Trainerize
 provider_slug: trainerize
 slug: trainerize-domain-security
 source_filename: trainerize-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.trainerize.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 21:06:58 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  server: Cloudflare (fronting)\n  note: Marketing / app site. Fronted by Cloudflare.\n- host: trainerize.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  note: Apex redirects (301) to www.\n- host: api.trainerize.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 23:59:59 2027 GMT\n  hsts: false\n  server: Microsoft-IIS/10.0 (ASP.NET Web API, behind Cloudflare + AWS ELB)\n  note: >-\n    Live API host. Root returns 403 Forbidden; the /v03 version prefix responds\n    200. No HSTS header observed on the API host. Requires provisioned\n    credentials (Studio/Enterprise).\n- host: help.trainerize.com\n  https: true\n  tls_version:\
-  \ TLSv1.3\n  cert_expires: Sep 23 23:39:36 2026 GMT\n  hsts: true\n  hsts_max_age: 259200\n  note: Zendesk-hosted help center (CNAME to trainerize.zendesk.com). Returns 403 to automated fetchers.\ndomains:\n- domain: trainerize.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_policy: '-all'\n  spf_record: 'v=spf1 include:spf.recurly.com include:spf.mandrillapp.com include:mail.zendesk.com include:_spf.google.com include:us._netblocks.mimecast.com include:spf.protection.outlook.com ip4:192.54.252.0/24 ip4:168.215.168.0/24 -all'\n  dmarc: true\n  dmarc_policy: none\nmaintainers:\n- FN: Kin Lane\n  email: kin@apievangelist.com\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.trainerize.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 13:12:51 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: help.trainerize.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 23:39:09 2027 GMT\n  hsts: true\n  hsts_max_age: 259200\n- host: api.trainerize.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 13:12:51 2027 GMT\n  hsts: null\ndomains:\n- domain: trainerize.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - atlassian\n  - google\n  - microsoft\n  - miro\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n"
 source_yaml_url: https://artifacts.apis.io/trainerize/security/trainerize-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -56,41 +56,79 @@ api_specs:
   url: https://artifacts.apis.io/unstructured/openapi/unstructured-workflows-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog"
-  - 0 issue "sectigo.com"
-  - 0 iodef "mailto:infosec@unstructured.io"
-  - 0 issue "amazon.com"
+- bimi: false
+  caa:
   - 0 issue "amazonaws.com"
+  - 0 issue "amazontrust.com"
+  - 0 issue "awstrust.com"
+  - 0 issue "digicert.com"
+  - 0 issue "entrust.net"
+  - 0 issue "globalsign.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: unstructured.io
+  mta_sts: true
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: true
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
+  - notion
+  - openai
+  - postman
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: unstructuredapp.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
-- cert_expires: Sep  8 09:16:54 2026 GMT
+- cert_expires: Mar  8 06:02:03 2027 GMT
   host: unstructured.io
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Aug  8 17:22:19 2026 GMT
+- cert_expires: Feb 10 21:06:26 2027 GMT
   host: docs.unstructured.io
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 17 10:53:54 2026 GMT
+- cert_expires: Mar 16 08:02:05 2027 GMT
   host: platform.unstructuredapp.io
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -105,7 +143,8 @@ slug: unstructured-domain-security
 source_filename: unstructured-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: unstructured.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  8 09:16:54 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.unstructured.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  8 17:22:19 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: platform.unstructuredapp.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 17 10:53:54 2026 GMT\n  hsts: null\ndomains:\n- domain: unstructured.io\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  - 0 iodef \"mailto:infosec@unstructured.io\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: unstructuredapp.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: unstructured.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 06:02:03 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.unstructured.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 21:06:26 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: platform.unstructuredapp.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 16 08:02:05 2027 GMT\n  hsts: null\ndomains:\n- domain: unstructured.io\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"entrust.net\"\n  - 0 issue \"globalsign.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n\
+  \  - apple\n  - atlassian\n  - google\n  - microsoft\n  - notion\n  - openai\n  - postman\n  mx: 5\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: unstructuredapp.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/unstructured/security/unstructured-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

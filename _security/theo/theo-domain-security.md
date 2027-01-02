@@ -49,6 +49,6 @@ tags:
 - PropTech
 - Residential Real Estate
 - Mobile
-- SaaS
+- Software-as-a-Service
 - MLS
 ---

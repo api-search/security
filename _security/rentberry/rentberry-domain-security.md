@@ -272,46 +272,71 @@ api_specs:
   url: https://artifacts.apis.io/rentberry/openapi/rentberry-oauth-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: rentberry.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - ahrefs
+  - anthropic
+  - atlassian
+  - facebook
+  - google
 hosts:
-- cert_expires: Oct 11 03:33:53 2026 GMT
+- cert_expires: Mar  3 02:59:19 2027 GMT
   host: rentberry.com
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: null
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 11 03:33:53 2026 GMT
+- cert_expires: Feb  6 05:48:05 2027 GMT
   host: api.rentberry.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  hsts_preload: true
+  hsts: null
   https: true
-  note: 'HSTS confirmed by a live GET on 2026-08-02 (the automated HEAD probe returned null). Observed header: strict-transport-security max-age=31536000; includeSubDomains; preload.'
-  server: cloudflare
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-  x_content_type_options: nosniff
 hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Rentberry Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Rentberry, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Rentberry, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Rentberry
 provider_slug: rentberry
 slug: rentberry-domain-security
 source_filename: rentberry-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: rentberry.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 11 03:33:53 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.rentberry.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 11 03:33:53 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  x_content_type_options: nosniff\n  server: cloudflare\n  note: >-\n    HSTS confirmed by a live GET on 2026-08-02 (the automated HEAD probe returned null).\n    Observed header: strict-transport-security max-age=31536000; includeSubDomains; preload.\ndomains:\n- domain: rentberry.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: rentberry.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 02:59:19 2027 GMT\n  hsts: null\n- host: api.rentberry.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 05:48:05 2027 GMT\n  hsts: null\ndomains:\n- domain: rentberry.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - ahrefs\n  - anthropic\n  - atlassian\n  - facebook\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/rentberry/security/rentberry-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Real Estate
 - PropTech

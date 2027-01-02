@@ -596,36 +596,63 @@ api_specs:
   url: https://artifacts.apis.io/continuous-delivery-foundation/openapi/continuous-delivery-foundation-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: cd.foundation
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: cdevents.dev
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct 26 19:04:59 2026 GMT
+- cert_expires: Feb 24 19:06:38 2027 GMT
   host: cd.foundation
   hsts: true
   hsts_max_age: 300
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec  2 04:16:01 2026 GMT
+- cert_expires: Jan 31 03:30:17 2027 GMT
   host: cdevents.dev
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 18 20:57:55 2026 GMT
-  host: www.jenkins.io
+- cert_expires: Feb 10 23:03:48 2027 GMT
+  host: ortelius.io
   hsts: true
-  hsts_max_age: 86400
+  hsts_max_age: 31536000
   https: true
-  tls_version: TLSv1.2
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -639,7 +666,8 @@ slug: continuous-delivery-foundation-domain-security
 source_filename: continuous-delivery-foundation-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-05'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cd.foundation\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 26 19:04:59 2026 GMT\n  hsts: true\n  hsts_max_age: 300\n- host: cdevents.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  2 04:16:01 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.jenkins.io\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 18 20:57:55 2026 GMT\n  hsts: true\n  hsts_max_age: 86400\ndomains:\n- domain: cd.foundation\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: cdevents.dev\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cd.foundation\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 24 19:06:38 2027 GMT\n  hsts: true\n  hsts_max_age: 300\n- host: cdevents.dev\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 03:30:17 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: ortelius.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 23:03:48 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: cd.foundation\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: cdevents.dev\n\
+  \  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/continuous-delivery-foundation/security/continuous-delivery-foundation-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

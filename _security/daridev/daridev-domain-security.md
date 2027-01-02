@@ -41,11 +41,11 @@ source_yaml_url: https://artifacts.apis.io/daridev/security/daridev-domain-secur
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - LLM Routing
 - Model Router
 - Coding Agents
 - AI Gateway
 - Developer Tools
-- OpenAI Compatible
+- OpenAI-Compatible
 ---

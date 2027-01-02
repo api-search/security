@@ -21,9 +21,10 @@
 <div class="get-key-strip" id="get-key" data-cta="{{ _cta }}"
      style="margin-top:.85rem;padding:.6rem .85rem;border:1px solid #d1d5db;border-radius:8px;background:#f8fafc;font-size:.92rem;line-height:1.45">
   {%- comment -%} The key returns CATALOG data about this provider (its APIs, OpenAPI, scores,
-       pricing), never the provider's own data -- the copy must not promise otherwise. {%- endcomment -%}
+       pricing), never the provider's own data -- the copy must not promise otherwise.
+       roadmap#1362: and it says so, because "Get an API key" on HubSpot's page read as a HubSpot key. {%- endcomment -%}
   <strong>Pull {% if include.subject %}{{ _subject }}'s{% else %}{{ page.name }}'s{% endif %} {{ _what }} into your own code or AI agent</strong>
-  with a free APIs.io key &mdash;
+  with a free APIs.io key (it does not call {% if include.subject %}{{ provider_name | default: 'the provider' }}{% else %}{{ page.name }}{% endif %} itself) &mdash;
   sign in with
   <a href="{{ S.api_base }}/auth/login?provider=github&amp;cta={{ _cta }}" data-cta-provider="github">GitHub</a>,
   <a href="{{ S.api_base }}/auth/login?provider=google&amp;cta={{ _cta }}" data-cta-provider="google">Google</a> or

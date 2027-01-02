@@ -404,7 +404,8 @@ api_specs:
   url: https://artifacts.apis.io/8x8/openapi/8x8-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
   - 0 issue "amazon.com"
   - 0 issue "digicert.com"
   - 0 issue "letsencrypt.org"
@@ -413,26 +414,49 @@ domains:
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-06'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: 8x8.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - apple
+  - atlassian
+  - docusign
+  - facebook
+  - google
+  - microsoft
+  - stripe
+  - twilio
+  - zendesk
 hosts:
 - cert_expires: Jan 21 08:05:01 2027 GMT
   host: www.8x8.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Jan 25 12:10:49 2027 GMT
   host: developer.8x8.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Mar  2 23:59:59 2027 GMT
   host: pulsar-ws-use1.8x8.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -447,7 +471,8 @@ slug: 8x8-domain-security
 source_filename: 8x8-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.8x8.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 08:05:01 2027 GMT\n  hsts: null\n- host: developer.8x8.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 12:10:49 2027 GMT\n  hsts: false\n- host: pulsar-ws-use1.8x8.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: 8x8.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:dns-management@8x8.com\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-06'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.8x8.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 08:05:01 2027 GMT\n  hsts: null\n- host: developer.8x8.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 12:10:49 2027 GMT\n  hsts: false\n- host: pulsar-ws-use1.8x8.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: 8x8.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:dns-management@8x8.com\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - apple\n  - atlassian\n  - docusign\n  - facebook\n  - google\n  - microsoft\n  - stripe\n\
+  \  - twilio\n  - zendesk\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/8x8/security/8x8-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

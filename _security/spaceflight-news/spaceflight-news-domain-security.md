@@ -30,7 +30,7 @@ domains:
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-12'
     published: false
   dnssec: false
   domain: spaceflightnewsapi.net
@@ -39,7 +39,7 @@ domains:
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-12'
     published: false
   dnssec: false
   domain: thespacedevs.com
@@ -75,7 +75,7 @@ slug: spaceflight-news-domain-security
 source_filename: spaceflight-news-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: spaceflightnewsapi.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 01:06:29 2027 GMT\n  hsts: false\n- host: thespacedevs.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 06:19:39 2027 GMT\n  hsts: true\n  hsts_max_age: 300\n- host: ll.thespacedevs.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 06:19:39 2027 GMT\n  hsts: true\n  hsts_max_age: 300\ndomains:\n- domain: spaceflightnewsapi.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n- domain: thespacedevs.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: spaceflightnewsapi.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 01:06:29 2027 GMT\n  hsts: false\n- host: thespacedevs.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 06:19:39 2027 GMT\n  hsts: true\n  hsts_max_age: 300\n- host: ll.thespacedevs.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 06:19:39 2027 GMT\n  hsts: true\n  hsts_max_age: 300\ndomains:\n- domain: spaceflightnewsapi.net\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n- domain: thespacedevs.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/spaceflight-news/security/spaceflight-news-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

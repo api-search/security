@@ -34,7 +34,7 @@ source_yaml_url: https://artifacts.apis.io/deskimo/security/deskimo-domain-secur
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- Coworking
+- Co-Working
 - Flexible Workspace
 - Meeting Rooms
 - Workspace Booking

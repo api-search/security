@@ -120,36 +120,97 @@ api_specs:
   slug: dixa-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dixa/openapi/dixa-webhooks-api-openapi.yml
+- filename: dixa-ai-agents-api-openapi.yml
+  format: yaml
+  label: Dixa AI Agents API
+  slug: dixa-ai-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dixa/openapi/dixa-ai-agents-api-openapi.yml
+- filename: dixa-commerce-events-api-openapi.yml
+  format: yaml
+  label: Dixa Commerce Events API
+  slug: dixa-commerce-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dixa/openapi/dixa-commerce-events-api-openapi.yml
+- filename: dixa-intelligence-api-openapi.yml
+  format: yaml
+  label: Dixa Intelligence API
+  slug: dixa-intelligence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dixa/openapi/dixa-intelligence-api-openapi.yml
+- filename: dixa-whatsapp-templates-api-openapi.yml
+  format: yaml
+  label: Dixa WhatsApp Templates API
+  slug: dixa-whatsapp-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dixa/openapi/dixa-whatsapp-templates-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: dixa.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - google
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: dixa.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Aug 23 10:42:48 2026 GMT
+- cert_expires: Feb 16 14:05:40 2027 GMT
   host: www.dixa.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Aug 13 00:09:23 2026 GMT
+- cert_expires: Mar  3 23:59:59 2027 GMT
   host: docs.dixa.io
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 14 23:59:59 2026 GMT
+- cert_expires: May 16 23:59:59 2027 GMT
   host: dev.dixa.io
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -164,7 +225,8 @@ slug: dixa-domain-security
 source_filename: dixa-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.dixa.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 23 10:42:48 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.dixa.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 13 00:09:23 2026 GMT\n  hsts: false\n- host: dev.dixa.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 14 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: dixa.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: dixa.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.dixa.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 14:05:40 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.dixa.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 23:59:59 2027 GMT\n  hsts: false\n- host: dev.dixa.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 16 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: dixa.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - apple\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n- domain: dixa.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/dixa/security/dixa-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

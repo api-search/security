@@ -2,12 +2,6 @@
 anonymous_access: true
 api_key_in: []
 api_specs:
-- filename: creatio-odata-api-openapi.yml
-  format: yaml
-  label: Creatio OData API
-  slug: creatio-odata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/creatio/openapi/creatio-odata-api-openapi.yml
 - filename: creatio-clear-bundles-api-openapi.yml
   format: yaml
   label: Creatio Clear Bundles API
@@ -22,7 +16,7 @@ api_specs:
   url: https://artifacts.apis.io/creatio/openapi/creatio-minify-content-api-openapi.yml
 - filename: creatio-odata-api-openapi.yml
   format: yaml
-  label: Creatio Odata API
+  label: Creatio OData API
   slug: creatio-odata-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/creatio/openapi/creatio-odata-api-openapi.yml

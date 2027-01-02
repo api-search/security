@@ -67,7 +67,8 @@ tags:
 - Company
 - Security
 - Cloud Security
-- IAM
+- Amazon Web Services
+- Identity and Access Management
 - Vulnerability Management
 - MCP
 ---

@@ -37,7 +37,7 @@ tags:
 - Open Data
 - Dart
 - kospi
-- kosdaq
+- KOSDAQ
 - konex
 - Filings
 - Stocks

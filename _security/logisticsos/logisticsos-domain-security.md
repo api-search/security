@@ -1,29 +1,4 @@
 ---
-api_specs:
-- filename: logisticsos-clustering-apis-api-openapi.yml
-  format: yaml
-  label: LogisticsOS Clustering APIs API
-  slug: logisticsos-clustering-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/logisticsos/openapi/logisticsos-clustering-apis-api-openapi.yml
-- filename: logisticsos-optimization-apis-api-openapi.yml
-  format: yaml
-  label: LogisticsOS Optimization APIs API
-  slug: logisticsos-optimization-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/logisticsos/openapi/logisticsos-optimization-apis-api-openapi.yml
-- filename: logisticsos-route-optimization-api-openapi.yml
-  format: yaml
-  label: LogisticsOS route optimization API
-  slug: logisticsos-route-optimization-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/logisticsos/openapi/logisticsos-route-optimization-api-openapi.yml
-- filename: logisticsos-routing-apis-api-openapi.yml
-  format: yaml
-  label: LogisticsOS Routing APIs API
-  slug: logisticsos-routing-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/logisticsos/openapi/logisticsos-routing-apis-api-openapi.yml
 description: ''
 domains:
 - bimi: false
@@ -31,7 +6,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-23'
+    checked: '2026-12-21'
     published: false
   dnssec: true
   dnssec_validated: true
@@ -71,15 +46,9 @@ slug: logisticsos-domain-security
 source_filename: logisticsos-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: logisticsos.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    - h3\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 17 11:23:07 2027 GMT\n  hsts: false\ndomains:\n- domain: logisticsos.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-23'\n    published: false\n"
+source_yaml: "generated: '2026-12-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: logisticsos.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    - h3\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 17 11:23:07 2027 GMT\n  hsts: false\ndomains:\n- domain: logisticsos.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-21'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/logisticsos/security/logisticsos-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Company
-- Route Optimization
-- Logistics
-- Last-Mile Delivery
-- Fleet Management
-- Delivery Planning
-- Vehicle Routing
 ---

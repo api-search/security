@@ -2,42 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: visa-government-insights-hub.yml
-  format: yaml
-  label: Visa Government Insights Hub
-  slug: visa-government-insights-hub
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/visa/openapi/visa-government-insights-hub.yml
-- filename: visa-payment-account-reference-inquiry.yml
-  format: yaml
-  label: Visa Payment Account Reference Inquiry
-  slug: visa-payment-account-reference-inquiry
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/visa/openapi/visa-payment-account-reference-inquiry.yml
-- filename: visa-pilot-program-enablement.yml
-  format: yaml
-  label: Visa Pilot Program Enablement
-  slug: visa-pilot-program-enablement
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/visa/openapi/visa-pilot-program-enablement.yml
-- filename: visa-underwriting-intelligence-solutions.yml
-  format: yaml
-  label: Visa Underwriting Intelligence Solutions
-  slug: visa-underwriting-intelligence-solutions
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/visa/openapi/visa-underwriting-intelligence-solutions.yml
-- filename: vca-data-exchange.yml
-  format: yaml
-  label: VCA Data Exchange
-  slug: vca-data-exchange
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/visa/openapi/vca-data-exchange.yml
-- filename: visa-practical-money-skills-financial-education-platform.yml
-  format: yaml
-  label: Visa Practical Money Skills Financial Education Platform
-  slug: visa-practical-money-skills-financial-education-platform
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/visa/openapi/visa-practical-money-skills-financial-education-platform.yml
 - filename: visa-account-management-service-api-openapi.yml
   format: yaml
   label: Visa Account Management service API

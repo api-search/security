@@ -152,34 +152,72 @@ api_specs:
   url: https://artifacts.apis.io/gong/openapi/gong-tasks-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "letsencrypt.org"
+- bimi: false
+  caa:
   - 0 issue "pki.goog"
   - 0 issue "amazon.com"
   - 0 issue "digicert.com"
   - 0 issue "godaddy.com"
+  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: gong.io
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - atlassian
+  - cisco
+  - docusign
+  - google
+  - hubspot
+  - openai
 hosts:
-- cert_expires: Nov  9 14:58:21 2026 GMT
+- cert_expires: Mar  7 16:47:28 2027 GMT
   host: www.gong.io
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 20 01:44:06 2026 GMT
+- cert_expires: Feb 14 15:58:33 2027 GMT
   host: app.gong.io
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 19 15:19:55 2026 GMT
+- cert_expires: Feb 13 17:54:54 2027 GMT
   host: api.gong.io
   hsts: null
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -194,7 +232,8 @@ slug: gong-domain-security
 source_filename: gong-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.gong.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  9 14:58:21 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: app.gong.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 01:44:06 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.gong.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 19 15:19:55 2026 GMT\n  hsts: null\ndomains:\n- domain: gong.io\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"godaddy.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.gong.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 16:47:28 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: app.gong.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 15:58:33 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.gong.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 17:54:54 2027 GMT\n  hsts: null\ndomains:\n- domain: gong.io\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\
+  \n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - atlassian\n  - cisco\n  - docusign\n  - google\n  - hubspot\n  - openai\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/gong/security/gong-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

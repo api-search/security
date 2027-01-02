@@ -26,6 +26,84 @@ api_specs:
   slug: truist-financial-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/truist-financial/openapi/truist-financial-transactions-api-openapi.yml
+- filename: bbandt-corp-commercial-account-balance-api-openapi.yml
+  format: yaml
+  label: Truist Commercial Account Balance API
+  slug: truist-commercial-account-balance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/truist-financial/openapi/bbandt-corp-commercial-account-balance-api-openapi.yml
+- filename: bbandt-corp-credit-transfers-account-list-api-openapi.yml
+  format: yaml
+  label: Truist Credit Transfers Account List API
+  slug: truist-credit-transfers-account-list-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/truist-financial/openapi/bbandt-corp-credit-transfers-account-list-api-openapi.yml
+- filename: bbandt-corp-credit-transfers-acknowledge-api-openapi.yml
+  format: yaml
+  label: Truist Credit Transfers Acknowledge API
+  slug: truist-credit-transfers-acknowledge-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/truist-financial/openapi/bbandt-corp-credit-transfers-acknowledge-api-openapi.yml
+- filename: bbandt-corp-credit-transfers-api-openapi.yml
+  format: yaml
+  label: Truist Credit Transfers API
+  slug: truist-credit-transfers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/truist-financial/openapi/bbandt-corp-credit-transfers-api-openapi.yml
+- filename: bbandt-corp-credit-transfers-approval-reject-api-openapi.yml
+  format: yaml
+  label: Truist Credit Transfers Approval/Reject API
+  slug: truist-credit-transfers-approval-reject-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/truist-financial/openapi/bbandt-corp-credit-transfers-approval-reject-api-openapi.yml
+- filename: bbandt-corp-event-notification-subscriptions-api-openapi.yml
+  format: yaml
+  label: Truist Event Notification Subscriptions API
+  slug: truist-event-notification-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/truist-financial/openapi/bbandt-corp-event-notification-subscriptions-api-openapi.yml
+- filename: bbandt-corp-event-notifications-api-openapi.yml
+  format: yaml
+  label: Truist Event Notifications API
+  slug: truist-event-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/truist-financial/openapi/bbandt-corp-event-notifications-api-openapi.yml
+- filename: bbandt-corp-location-information-api-openapi.yml
+  format: yaml
+  label: Truist Location Information API
+  slug: truist-location-information-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/truist-financial/openapi/bbandt-corp-location-information-api-openapi.yml
+- filename: bbandt-corp-money-movement-api-openapi.yml
+  format: yaml
+  label: Truist Money Movement API
+  slug: truist-money-movement-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/truist-financial/openapi/bbandt-corp-money-movement-api-openapi.yml
+- filename: bbandt-corp-oauth-2-0-api-openapi.yml
+  format: yaml
+  label: Truist OAuth 2.0 API
+  slug: truist-oauth-2-0-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/truist-financial/openapi/bbandt-corp-oauth-2-0-api-openapi.yml
+- filename: bbandt-corp-personal-information-api-openapi.yml
+  format: yaml
+  label: Truist Personal Information API
+  slug: truist-personal-information-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/truist-financial/openapi/bbandt-corp-personal-information-api-openapi.yml
+- filename: bbandt-corp-recipients-api-openapi.yml
+  format: yaml
+  label: Truist Recipients API
+  slug: truist-recipients-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/truist-financial/openapi/bbandt-corp-recipients-api-openapi.yml
+- filename: bbandt-corp-user-consent-api-openapi.yml
+  format: yaml
+  label: Truist User Consent API
+  slug: truist-user-consent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/truist-financial/openapi/bbandt-corp-user-consent-api-openapi.yml
 auth_types:
 - oauth2
 description: ''
@@ -79,4 +157,6 @@ tags:
 - Account
 - Transaction
 - Fortune 500
+- Truist
+- BB&T
 ---

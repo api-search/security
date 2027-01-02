@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: diligent-boards-openapi-generated.yml
+  format: yaml
+  label: Diligent API
+  slug: diligent-boards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/diligent-boards/openapi/_ae-authored/diligent-boards-openapi-generated.yml
 certification_count: 6
 certifications:
 - SOC 2

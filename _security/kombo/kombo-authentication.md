@@ -50,12 +50,6 @@ api_specs:
   slug: kombo-ai-apply-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/kombo/openapi/kombo-ai-apply-api-openapi.yml
-- filename: kombo-kombo-api-api-openapi.yml
-  format: yaml
-  label: Kombo Kombo API
-  slug: kombo-kombo-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/kombo/openapi/kombo-kombo-api-api-openapi.yml
 auth_types:
 - http
 description: ''

@@ -111,7 +111,7 @@ tags:
 - Workplace Management
 - Facilities
 - Security
-- Webhooks
-- Integrations
+- Webhook
+- Integration
 trust_url: https://trust.envoy.com/
 ---

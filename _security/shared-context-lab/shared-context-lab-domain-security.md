@@ -47,8 +47,8 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Artificial Intelligence
-- Consumer Apps
-- Mobile Apps
+- Consumer App
+- Mobile App
 - Personal AI
 - Predictions
 - Startups

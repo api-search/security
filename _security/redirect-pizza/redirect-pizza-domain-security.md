@@ -8,27 +8,38 @@ api_specs:
   url: https://artifacts.apis.io/redirect-pizza/openapi/_ae-authored/redirect-pizza-openapi-generated.yml
 description: ''
 domains:
-- caa:
-  - 0 issuewild "sectigo.com"
+- bimi: false
+  caa:
   - 0 issue "sectigo.com"
-  - 0 issue "amazontrust.com"
+  - 0 issuewild "amazontrust.com"
+  - 0 issuewild "sectigo.com"
   - 0 issuewild "letsencrypt.org"
+  - 0 issue "amazontrust.com"
   - 0 issue "letsencrypt.org"
-  - 0 iodef "mailto:caa@enflow.nl"
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-11-22'
+    checked: '2026-12-17'
     published: false
   dnssec: true
+  dnssec_validated: true
   domain: redirect.pizza
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: none
+  tls_rpt: true
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Jan  8 15:16:57 2027 GMT
+- cert_expires: Mar  9 16:16:55 2027 GMT
   host: redirect.pizza
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -43,7 +54,7 @@ slug: redirect-pizza-domain-security
 source_filename: redirect-pizza-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: redirect.pizza\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  8 15:16:57 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: redirect.pizza\n  dnssec: true\n  caa:\n  - 0 issuewild \"sectigo.com\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:caa@enflow.nl\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-11-22'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: redirect.pizza\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 16:16:55 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: redirect.pizza\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issuewild \"amazontrust.com\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: none\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/redirect-pizza/security/redirect-pizza-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

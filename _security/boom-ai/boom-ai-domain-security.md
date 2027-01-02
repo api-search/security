@@ -92,30 +92,55 @@ api_specs:
   url: https://artifacts.apis.io/boom-ai/openapi/boom-ai-message-logs-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: useboom.ai
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - google
 hosts:
-- cert_expires: Sep  6 17:45:51 2026 GMT
-  host: docs.useboom.ai
-  hsts: true
-  hsts_max_age: 63072000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 22 19:39:45 2026 GMT
+- cert_expires: Feb 25 11:16:11 2027 GMT
   host: www.useboom.ai
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 22 18:59:10 2026 GMT
+- cert_expires: Mar 17 08:29:41 2027 GMT
+  host: docs.useboom.ai
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Jan 25 07:15:04 2027 GMT
   host: dev.useboom.ai
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -130,7 +155,8 @@ slug: boom-ai-domain-security
 source_filename: boom-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: docs.useboom.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 17:45:51 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.useboom.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 22 19:39:45 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: dev.useboom.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 22 18:59:10 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: useboom.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.useboom.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 11:16:11 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.useboom.ai\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 17 08:29:41 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: dev.useboom.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 07:15:04 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: useboom.ai\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc:\
+  \ true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/boom-ai/security/boom-ai-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -135,6 +135,12 @@ api_specs:
   slug: bitbucket-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bitbucket/openapi/bitbucket-workspaces-api-openapi.yml
+- filename: bitbucket-merge-queues-api-openapi.yml
+  format: yaml
+  label: Bitbucket Merge queues API
+  slug: bitbucket-merge-queues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitbucket/openapi/bitbucket-merge-queues-api-openapi.yml
 - filename: bitbucket-pull-requests-api-openapi.yml
   format: yaml
   label: Bitbucket Pull Requests API
@@ -149,7 +155,7 @@ description: ''
 kind: authentication
 layout: security
 mechanism_count: 3
-method: derived
+method: searched
 name: Bitbucket Authentication
 name_suffix: Authentication
 oauth_flows:
@@ -186,8 +192,9 @@ slug: bitbucket-authentication
 source_filename: bitbucket-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/bitbucket-cloud-rest-api-openapi.json\nsummary:\n  types:\n  - apiKey\n  - http\n  - oauth2\n  api_key_in:\n  - header\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: basic\n  type: http\n  scheme: basic\n  description: Basic HTTP Authentication as per [RFC-2617](https://tools.ietf.org/html/rfc2617)\n    (Digest not supported). Note that Basic Auth is available only with username and app password\n    as credentials.\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://bitbucket.org/site/oauth2/authorize\n    tokenUrl: https://bitbucket.org/site/oauth2/access_token\n    scopes: 26\n  description: OAuth 2 as per [RFC-6749](https://tools.ietf.org/html/rfc6749).\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- name: api_key\n  type: apiKey\n  in: header\n  parameter: Authorization\n\
-  \  description: API Keys can be used as Basic HTTP Authentication credentials and provide a substitute\n    for the account's actual username and password. API Keys are only available to team accounts\n    and there is only 1 key per account. API Keys do not support scopes and have therefore access\n    to all contents of the account.\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nsource: https://developer.atlassian.com/cloud/bitbucket/rest/intro/\nsummary:\n  types:\n  - apiKey\n  - http\n  - oauth2\n  api_key_in:\n  - header\n  oauth2_flows:\n  - authorizationCode\nschemes:\n- name: basic\n  type: http\n  scheme: basic\n  description: Basic HTTP Authentication as per [RFC-2617](https://tools.ietf.org/html/rfc2617) (Digest not supported).\n    Note that Basic Auth is available only with username and app password as credentials.\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- name: oauth2\n  type: oauth2\n  flows:\n  - flow: authorizationCode\n    authorizationUrl: https://bitbucket.org/site/oauth2/authorize\n    tokenUrl: https://bitbucket.org/site/oauth2/access_token\n    scopes: 26\n  description: OAuth 2 as per [RFC-6749](https://tools.ietf.org/html/rfc6749).\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\n- name: api_key\n  type: apiKey\n  in: header\n  parameter: Authorization\n\
+  \  description: API Keys can be used as Basic HTTP Authentication credentials and provide a substitute for the account's\n    actual username and password. API Keys are only available to team accounts and there is only 1 key per account.\n    API Keys do not support scopes and have therefore access to all contents of the account.\n  sources:\n  - openapi/bitbucket-cloud-rest-api-openapi.json\ndocs: https://developer.atlassian.com/cloud/bitbucket/rest/intro/#authentication-methods\ndocumented_methods:\n- name: Repository/Project/Workspace access tokens\n  note: Passwords (or tokens) that provide access to a single repository, project or workspace; sent as Bearer.\n- name: API tokens\n  note: Personal access tokens; long term replacement for app passwords.\n- name: App passwords\n  deprecated: true\n  note: App passwords are deprecated. Use API tokens.\n- name: OAuth 2.0\n  grants:\n  - authorization_code (RFC-6749 4.1)\n  - client_credentials (RFC-6749 4.4)\n  - urn:bitbucket:oauth2:jwt\
+  \ (Connect add-ons)\n  unsupported:\n  - Implicit Grant (4.2)\n  - Resource Owner Password Credentials Grant (4.3)\n  token_lifetime: Our access tokens expire in one hour.\n  refresh: A refresh token which is not used to generate an access token will expire after 3 months.\n  git_clone: https://x-token-auth:{access_token}@bitbucket.org/user/repo.git\n"
 source_yaml_url: https://artifacts.apis.io/bitbucket/authentication/bitbucket-authentication.yml
 summary_line: apiKey/http/oauth2 · 3 schemes
 tags:

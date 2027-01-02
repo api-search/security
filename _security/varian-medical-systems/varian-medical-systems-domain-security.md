@@ -68,36 +68,66 @@ api_specs:
   url: https://artifacts.apis.io/varian-medical-systems/openapi/varian-medical-systems-medication-request-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - ;; connection timed out; no servers could be reached
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: dynamicfhir.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: false
-- caa: []
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: varian.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - atlassian
+  - microsoft
 hosts:
-- cert_expires: Oct 15 13:02:07 2026 GMT
+- cert_expires: Mar 31 20:32:30 2027 GMT
   host: varian.dynamicfhir.com
   hsts: true
   hsts_max_age: 2592000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
-- cert_expires: Aug 30 15:11:32 2026 GMT
+- cert_expires: Feb 26 15:06:32 2027 GMT
   host: www.varian.com
   hsts: true
   hsts_max_age: 31557600
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Aug 30 15:11:32 2026 GMT
+- cert_expires: Feb 26 15:06:32 2027 GMT
   host: cancercare.siemens-healthineers.com
   hsts: true
   hsts_max_age: 31557600
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -112,7 +142,8 @@ slug: varian-medical-systems-domain-security
 source_filename: varian-medical-systems-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: varian.dynamicfhir.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 15 13:02:07 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: www.varian.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 30 15:11:32 2026 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: cancercare.siemens-healthineers.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 30 15:11:32 2026 GMT\n  hsts: true\n  hsts_max_age: 31557600\ndomains:\n- domain: dynamicfhir.com\n  dnssec: false\n  caa:\n  - ;; connection timed out; no servers could be reached\n  spf: false\n  dmarc: false\n- domain: varian.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: varian.dynamicfhir.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 31 20:32:30 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: www.varian.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 15:06:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: cancercare.siemens-healthineers.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 15:06:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\ndomains:\n- domain: dynamicfhir.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain:\
+  \ varian.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - atlassian\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/varian-medical-systems/security/varian-medical-systems-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:

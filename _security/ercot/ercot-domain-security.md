@@ -224,29 +224,50 @@ api_specs:
   url: https://artifacts.apis.io/ercot/openapi/ercot-versioning-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: ercot.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - amazon-ses
+  - apple
+  - google
 hosts:
-- cert_expires: Oct  3 02:56:13 2026 GMT
+- cert_expires: Jan 31 06:08:04 2027 GMT
   host: www.ercot.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 27 19:38:20 2026 GMT
+- cert_expires: Jan 31 06:08:04 2027 GMT
+  host: apiexplorer.ercot.com
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Jan 26 02:42:48 2027 GMT
   host: developer.ercot.com
   hsts: true
   hsts_max_age: 31556952
   https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct  3 02:56:13 2026 GMT
-  host: api.ercot.com
-  hsts: null
-  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -254,14 +275,15 @@ layout: security
 method: probed
 name: ERCOT Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for ERCOT, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for ERCOT, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: ERCOT
 provider_slug: ercot
 slug: ercot-domain-security
 source_filename: ercot-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ercot.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 02:56:13 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.ercot.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 19:38:20 2026 GMT\n  hsts: true\n  hsts_max_age: 31556952\n- host: api.ercot.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 02:56:13 2026 GMT\n  hsts: null\ndomains:\n- domain: ercot.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ercot.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 06:08:04 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: apiexplorer.ercot.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 06:08:04 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.ercot.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 02:42:48 2027 GMT\n  hsts: true\n  hsts_max_age: 31556952\ndomains:\n- domain: ercot.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - amazon-ses\n  - apple\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ercot/security/ercot-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

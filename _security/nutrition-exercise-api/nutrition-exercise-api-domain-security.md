@@ -1,32 +1,45 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: dietagram.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- host: dietagram.com
-  hsts: null
+- cert_expires: Jan 27 00:15:44 2027 GMT
+  host: dietagram.com
+  hsts: false
   https: true
-  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for ''dietagram.c'
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Nutrition & Exercise API Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Nutrition & Exercise API, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS; 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+overview: 'Domain security posture for Nutrition & Exercise API, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
 provider_name: Nutrition & Exercise API
 provider_slug: nutrition-exercise-api
 slug: nutrition-exercise-api-domain-security
 source_filename: nutrition-exercise-api-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dietagram.com\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch,\n    certificate is not valid for ''dietagram.c'\n  hsts: null\ndomains:\n- domain: dietagram.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dietagram.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 00:15:44 2027 GMT\n  hsts: false\ndomains:\n- domain: dietagram.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/nutrition-exercise-api/security/nutrition-exercise-api-domain-security.yml
-summary_line: no transport/DNS hardening detected
+summary_line: TLSv1.3
 tags:
 - Exercise
 - Food

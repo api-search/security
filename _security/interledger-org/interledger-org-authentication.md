@@ -77,7 +77,7 @@ tags:
 - Interledger
 - Open Payments
 - Open Source
-- Nonprofit
+- Non-Profit
 - Interoperability
 - Web Monetization
 ---

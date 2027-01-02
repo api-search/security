@@ -3,6 +3,30 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
+- filename: dopost-co-social-accounts-api-openapi.yml
+  format: yaml
+  label: dopost Social Accounts API
+  slug: dopost-co-social-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dopost-co/openapi/dopost-co-social-accounts-api-openapi.yml
+- filename: dopost-co-analytics-api-openapi.yml
+  format: yaml
+  label: dopost Analytics API
+  slug: dopost-co-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dopost-co/openapi/dopost-co-analytics-api-openapi.yml
+- filename: dopost-co-automations-api-openapi.yml
+  format: yaml
+  label: dopost Automations API
+  slug: dopost-co-automations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dopost-co/openapi/dopost-co-automations-api-openapi.yml
+- filename: dopost-co-bio-page-api-openapi.yml
+  format: yaml
+  label: dopost Bio page API
+  slug: dopost-co-bio-page-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dopost-co/openapi/dopost-co-bio-page-api-openapi.yml
 - filename: dopost-co-media-api-openapi.yml
   format: yaml
   label: dopost Media API
@@ -15,12 +39,24 @@ api_specs:
   slug: dopost-co-posts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/dopost-co/openapi/dopost-co-posts-api-openapi.yml
-- filename: dopost-co-social-accounts-api-openapi.yml
+- filename: dopost-co-public-downloads-api-openapi.yml
   format: yaml
-  label: dopost Social Accounts API
-  slug: dopost-co-social-accounts-api
+  label: dopost Public downloads API
+  slug: dopost-co-public-downloads-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/dopost-co/openapi/dopost-co-social-accounts-api-openapi.yml
+  url: https://artifacts.apis.io/dopost-co/openapi/dopost-co-public-downloads-api-openapi.yml
+- filename: dopost-co-recurring-posts-api-openapi.yml
+  format: yaml
+  label: dopost Recurring posts API
+  slug: dopost-co-recurring-posts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dopost-co/openapi/dopost-co-recurring-posts-api-openapi.yml
+- filename: dopost-co-workspaces-api-openapi.yml
+  format: yaml
+  label: dopost Workspaces API
+  slug: dopost-co-workspaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dopost-co/openapi/dopost-co-workspaces-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

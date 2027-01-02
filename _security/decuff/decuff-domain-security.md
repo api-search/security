@@ -46,9 +46,9 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Artificial Intelligence
-- Large Language Models
+- LLM
 - Security
 - Penetration Testing
 - Offensive Security
-- OpenAI Compatible
+- OpenAI-Compatible
 ---

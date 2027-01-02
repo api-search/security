@@ -33,6 +33,12 @@ api_specs:
   slug: songstats-tracks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/songstats/openapi/songstats-tracks-api-openapi.yml
+- filename: songstats-stations-api-openapi.yml
+  format: yaml
+  label: Songstats Stations API
+  slug: songstats-stations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/songstats/openapi/songstats-stations-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

@@ -392,30 +392,73 @@ api_specs:
   url: https://artifacts.apis.io/lone-wolf/openapi/lone-wolf-c-cs-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: lwolf.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
+  - miro
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: zipformplus.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Sep 27 06:25:57 2026 GMT
+- cert_expires: Jan 30 03:19:58 2027 GMT
   host: www.lwolf.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 13 06:14:18 2026 GMT
+- cert_expires: Mar  9 16:39:21 2027 GMT
   host: apidocs.lwolf.com
   hsts: true
   hsts_max_age: 0
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 25 22:38:08 2026 GMT
-  host: gateway.lwolf.com
-  hsts: true
-  hsts_max_age: 63072000
+- cert_expires: Jan 25 23:59:59 2027 GMT
+  host: ws.zipformplus.com
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -423,14 +466,15 @@ layout: security
 method: probed
 name: Lone Wolf Technologies Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Lone Wolf Technologies, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Lone Wolf Technologies, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Lone Wolf Technologies
 provider_slug: lone-wolf
 slug: lone-wolf-domain-security
 source_filename: lone-wolf-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lwolf.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 06:25:57 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: apidocs.lwolf.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 13 06:14:18 2026 GMT\n  hsts: true\n  hsts_max_age: 0\n- host: gateway.lwolf.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 22:38:08 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: lwolf.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lwolf.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 03:19:58 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: apidocs.lwolf.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 16:39:21 2027 GMT\n  hsts: true\n  hsts_max_age: 0\n- host: ws.zipformplus.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: lwolf.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  - miro\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n\
+  \  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: zipformplus.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/lone-wolf/security/lone-wolf-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

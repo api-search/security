@@ -38,7 +38,7 @@ tags:
 - Accounts Receivable
 - Credit Applications
 - Payments
-- Collections
+- Collection
 - Cash Application
 - Construction
 - Fintech

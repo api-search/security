@@ -1,48 +1,65 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
-  dmarc_policy: null
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: taker.io
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:transmail.net include:spf.protection.outlook.com include:zcsend.net ~all
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - facebook
+  - google
+  - microsoft
 hosts:
-- host: production.go.taker.io
-  hsts: false
-  https: true
-  server: nginx
-- host: sandbox.go.taker.io
-  hsts: false
-  https: true
-  server: nginx
-- host: api.help.taker.io
-  hsts: false
-  https: true
-  server: nginx/1.18.0 (Ubuntu)
-- cert_not_after: '2026-09-18'
+- cert_expires: Feb 18 23:59:59 2027 GMT
   host: taker.io
   hsts: false
   https: true
-  server: nginx
-hosts_probed: 4
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: May 23 00:17:22 2027 GMT
+  host: api.help.taker.io
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.2
+- cert_expires: Feb 18 23:59:59 2027 GMT
+  host: production.go.taker.io
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Taker Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Taker, probed live across 4 host(s) and 1 registrable domain(s). 4 host(s) serve HTTPS; 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Taker, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: Taker
 provider_slug: taker
 slug: taker-domain-security
 source_filename: taker-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: live probe (curl HEAD + dig)\nhosts:\n  - {host: production.go.taker.io, https: true, server: nginx, hsts: false}\n  - {host: sandbox.go.taker.io, https: true, server: nginx, hsts: false}\n  - {host: api.help.taker.io, https: true, server: \"nginx/1.18.0 (Ubuntu)\", hsts: false}\n  - {host: taker.io, https: true, server: nginx, hsts: false, cert_not_after: \"2026-09-18\"}\ndomains:\n  - domain: taker.io\n    dnssec: false\n    caa: []\n    spf: true\n    spf_record: \"v=spf1 include:transmail.net include:spf.protection.outlook.com include:zcsend.net ~all\"\n    dmarc: false\n    dmarc_policy: null\nnotes: >-\n  All probed hosts serve HTTPS but none set an HSTS response header. The\n  taker.io registrable domain publishes an SPF record (Zoho TransMail,\n  Microsoft 365/Outlook, Zoho ZeptoMail) with a soft-fail (~all) policy but\n  has no DMARC record, no CAA records, and no DNSSEC. Absence of these records\n  is recorded as observed\
-  \ data.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: taker.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 23:59:59 2027 GMT\n  hsts: false\n- host: api.help.taker.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 23 00:17:22 2027 GMT\n  hsts: false\n- host: production.go.taker.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: taker.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - facebook\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/taker/security/taker-domain-security.yml
-summary_line: no transport/DNS hardening detected
+summary_line: TLSv1.3
 tags:
 - Company
 - Restaurant Technology

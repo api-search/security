@@ -21,7 +21,7 @@ tags:
 - Company
 - Ai Apps
 - Product Management
-- Product Planning
+- Product-Planning
 - Prototyping
 - Roadmapping
 - Customer Feedback

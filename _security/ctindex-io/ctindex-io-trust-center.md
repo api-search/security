@@ -1,0 +1,169 @@
+---
+api_specs:
+- filename: ctindex-io-alerts-api-openapi.yml
+  format: yaml
+  label: CertIndex Alerts API
+  slug: ctindex-io-alerts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-alerts-api-openapi.yml
+- filename: ctindex-io-audit-api-openapi.yml
+  format: yaml
+  label: CertIndex Audit API
+  slug: ctindex-io-audit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-audit-api-openapi.yml
+- filename: ctindex-io-auth-api-openapi.yml
+  format: yaml
+  label: CertIndex Auth API
+  slug: ctindex-io-auth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-auth-api-openapi.yml
+- filename: ctindex-io-billing-api-openapi.yml
+  format: yaml
+  label: CertIndex Billing API
+  slug: ctindex-io-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-billing-api-openapi.yml
+- filename: ctindex-io-cases-api-openapi.yml
+  format: yaml
+  label: CertIndex Cases API
+  slug: ctindex-io-cases-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-cases-api-openapi.yml
+- filename: ctindex-io-certificates-api-openapi.yml
+  format: yaml
+  label: CertIndex Certificates API
+  slug: ctindex-io-certificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-certificates-api-openapi.yml
+- filename: ctindex-io-demo-api-openapi.yml
+  format: yaml
+  label: CertIndex Demo API
+  slug: ctindex-io-demo-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-demo-api-openapi.yml
+- filename: ctindex-io-domains-api-openapi.yml
+  format: yaml
+  label: CertIndex Domains API
+  slug: ctindex-io-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-domains-api-openapi.yml
+- filename: ctindex-io-exports-api-openapi.yml
+  format: yaml
+  label: CertIndex Exports API
+  slug: ctindex-io-exports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-exports-api-openapi.yml
+- filename: ctindex-io-firehose-api-openapi.yml
+  format: yaml
+  label: CertIndex Firehose API
+  slug: ctindex-io-firehose-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-firehose-api-openapi.yml
+- filename: ctindex-io-health-api-openapi.yml
+  format: yaml
+  label: CertIndex Health API
+  slug: ctindex-io-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-health-api-openapi.yml
+- filename: ctindex-io-high-assurance-api-openapi.yml
+  format: yaml
+  label: CertIndex High Assurance API
+  slug: ctindex-io-high-assurance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-high-assurance-api-openapi.yml
+- filename: ctindex-io-keys-api-openapi.yml
+  format: yaml
+  label: CertIndex Keys API
+  slug: ctindex-io-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-keys-api-openapi.yml
+- filename: ctindex-io-license-api-openapi.yml
+  format: yaml
+  label: CertIndex License API
+  slug: ctindex-io-license-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-license-api-openapi.yml
+- filename: ctindex-io-mcp-api-openapi.yml
+  format: yaml
+  label: CertIndex MCP API
+  slug: ctindex-io-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-mcp-api-openapi.yml
+- filename: ctindex-io-mcp-oauth-api-openapi.yml
+  format: yaml
+  label: CertIndex MCP OAUTH API
+  slug: ctindex-io-mcp-oauth-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-mcp-oauth-api-openapi.yml
+- filename: ctindex-io-me-api-openapi.yml
+  format: yaml
+  label: CertIndex Me API
+  slug: ctindex-io-me-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-me-api-openapi.yml
+- filename: ctindex-io-provisioned-domains-api-openapi.yml
+  format: yaml
+  label: CertIndex Provisioned Domains API
+  slug: ctindex-io-provisioned-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-provisioned-domains-api-openapi.yml
+- filename: ctindex-io-status-api-openapi.yml
+  format: yaml
+  label: CertIndex Status API
+  slug: ctindex-io-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-status-api-openapi.yml
+- filename: ctindex-io-stream-api-openapi.yml
+  format: yaml
+  label: CertIndex Stream API
+  slug: ctindex-io-stream-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-stream-api-openapi.yml
+- filename: ctindex-io-subdomains-api-openapi.yml
+  format: yaml
+  label: CertIndex Subdomains API
+  slug: ctindex-io-subdomains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-subdomains-api-openapi.yml
+- filename: ctindex-io-sweeps-api-openapi.yml
+  format: yaml
+  label: CertIndex Sweeps API
+  slug: ctindex-io-sweeps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-sweeps-api-openapi.yml
+- filename: ctindex-io-usage-api-openapi.yml
+  format: yaml
+  label: CertIndex Usage API
+  slug: ctindex-io-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ctindex-io/openapi/ctindex-io-usage-api-openapi.yml
+certification_count: 1
+certifications:
+- GDPR
+description: ''
+kind: trust-center
+layout: security
+name: CertIndex Trust Center
+name_suffix: Trust Center
+overview: CertIndex maintains a public trust center documenting GDPR compliance.
+provider_name: CertIndex
+provider_slug: ctindex-io
+slug: ctindex-io-trust-center
+source_filename: ctindex-io-trust-center.yml
+source_heading: Trust Center
+source_url: ''
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nprobe: true\nsource: https://www.ctindex.io/security\nurl: https://www.ctindex.io/security\ncertifications:\n- GDPR\ncertifications_not_held:\n- SOC 2\ncertification_quotes:\n  SOC 2: nce posture | CertIndex does not currently hold a SOC 2 attestation. For vendor-review\n    packets we provide the security white\nevidence:\n- source: https://www.ctindex.io/security\n  keywords:\n  - soc 2\n  - gdpr\n"
+source_yaml_url: https://artifacts.apis.io/ctindex-io/security/ctindex-io-trust-center.yml
+summary_line: GDPR
+tags:
+- Company
+- Certificate Transparency
+- TLS
+- Security
+- Attack Surface Management
+- MCP
+- Subdomain Discovery
+- PKI
+trust_url: https://www.ctindex.io/security
+---

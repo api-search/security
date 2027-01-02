@@ -1,43 +1,47 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
-  dmarc_note: 'A syntactically valid DMARC policy (v=DMARC1; p=quarantine; pct=100; ruf=mailto:itsupport@fnality.org) is published as a TXT record on the APEX (fnality.com) instead of at _dmarc.fnality.com. RFC 7489 requires the record at the _dmarc subdomain, so `dig +short TXT _dmarc.fnality.com` returns nothing and receiving mail servers will not apply the policy. Recorded as dmarc: false because the policy is not discoverable where DMARC is looked up.'
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: fnality.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Aug 18 09:03:03 2026 GMT
+- cert_expires: Feb 12 10:19:16 2027 GMT
   host: fnality.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- host: docs.fnality.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  note: Archbee-hosted documentation space (CNAME proxy.archbee.com). The space is credential-gated — the root returns HTTP 200 carrying a "Get a magic link to access space with your account" login shell rather than documentation.
-  server: cloudflare
-  tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Fnality International Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Fnality International, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Fnality International, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: Fnality International
 provider_slug: fnality-international
 slug: fnality-international-domain-security
 source_filename: fnality-international-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml hosts + the docs host (docs.fnality.com)\nhosts:\n- host: fnality.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 18 09:03:03 2026 GMT\n  hsts: false\n- host: docs.fnality.com\n  https: true\n  tls_version: TLSv1.3\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  server: cloudflare\n  note: >-\n    Archbee-hosted documentation space (CNAME proxy.archbee.com). The space is\n    credential-gated — the root returns HTTP 200 carrying a \"Get a magic link to\n    access space with your account\" login shell rather than documentation.\ndomains:\n- domain: fnality.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dmarc_note: >-\n    A syntactically valid DMARC policy (v=DMARC1; p=quarantine; pct=100;\n    ruf=mailto:itsupport@fnality.org) is published as a TXT record on the APEX\n    (fnality.com) instead of at _dmarc.fnality.com. RFC 7489\
-  \ requires the record\n    at the _dmarc subdomain, so `dig +short TXT _dmarc.fnality.com` returns\n    nothing and receiving mail servers will not apply the policy. Recorded as\n    dmarc: false because the policy is not discoverable where DMARC is looked up.\nx-observations:\n- host: fnality.com\n  finding: no HSTS on the primary website host\n- host: fnality.com\n  finding: >-\n    TLS certificate expiry observed as 2026-08-18, two days after this probe —\n    short-lived certificate rotation, not a defect, but noted as observed.\n- domain: fnality.com\n  finding: no CAA records published\n- domain: fnality.com\n  finding: DNSSEC not enabled\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: fnality.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 12 10:19:16 2027 GMT\n  hsts: false\ndomains:\n- domain: fnality.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/fnality-international/security/fnality-international-domain-security.yml
-summary_line: TLSv1.3 · HSTS
+summary_line: TLSv1.3
 tags:
 - Company
 - Payments

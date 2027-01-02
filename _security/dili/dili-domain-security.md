@@ -39,5 +39,5 @@ tags:
 - Certified Payroll
 - Construction
 - Apprenticeship
-- Regulatory Technology
+- RegTech
 ---

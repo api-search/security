@@ -38,6 +38,30 @@ api_specs:
   slug: coterie-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/coterie/openapi/coterie-webhooks-api-openapi.yml
+- filename: coterie-authentication-api-openapi.yml
+  format: yaml
+  label: Coterie Insurance Authentication API
+  slug: coterie-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coterie/openapi/coterie-authentication-api-openapi.yml
+- filename: coterie-health-monitoring-api-openapi.yml
+  format: yaml
+  label: Coterie Insurance Health Monitoring API
+  slug: coterie-health-monitoring-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coterie/openapi/coterie-health-monitoring-api-openapi.yml
+- filename: coterie-policy-api-openapi.yml
+  format: yaml
+  label: Coterie Insurance Policy API
+  slug: coterie-policy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coterie/openapi/coterie-policy-api-openapi.yml
+- filename: coterie-quote-api-openapi.yml
+  format: yaml
+  label: Coterie Insurance Quote API
+  slug: coterie-quote-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/coterie/openapi/coterie-quote-api-openapi.yml
 auth_types:
 - http
 - oauth2
@@ -77,6 +101,7 @@ source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/coterie-
 source_yaml_url: https://artifacts.apis.io/coterie/authentication/coterie-authentication.yml
 summary_line: http/oauth2 · 2 schemes
 tags:
+- Fintech
 - Insurance
 - Commercial Insurance
 - Small Business

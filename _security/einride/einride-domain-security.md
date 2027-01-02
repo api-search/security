@@ -21,12 +21,12 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "letsencrypt.org"
   - 0 issue "digicert.com"
+  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-13'
     published: false
   dnssec: false
   domain: einride.tech
@@ -62,7 +62,7 @@ slug: einride-domain-security
 source_filename: einride-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.einride.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 01:37:05 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: extend.saga.einride.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 11:53:08 2027 GMT\n  hsts: true\n  hsts_max_age: 31556926\n- host: api.saga.einride.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 03:22:09 2027 GMT\n  hsts: null\ndomains:\n- domain: einride.tech\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
+source_yaml: "generated: '2026-12-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.einride.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 01:37:05 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: extend.saga.einride.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 11:53:08 2027 GMT\n  hsts: true\n  hsts_max_age: 31556926\n- host: api.saga.einride.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 03:22:09 2027 GMT\n  hsts: null\ndomains:\n- domain: einride.tech\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-13'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/einride/security/einride-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

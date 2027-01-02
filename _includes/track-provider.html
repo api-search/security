@@ -1,0 +1,12 @@
+{%- comment -%}
+  "Track this provider" (roadmap#1361): a weekly email when something about it changes. Free with an
+  account. Tracking is per PROVIDER, so the button names the provider on API pages too.
+
+  Params: slug, name, class (default "btn btn-outline-primary btn-sm")
+  Put it in a wrapping flex row: the note it adds takes a line of its own below the buttons.
+  Behaviour is in /assets/js/apisio-track.js. The page must also carry the note styles from
+  add-to-stack.html, which sits beside this on both layouts.
+{%- endcomment -%}
+{%- assign _tcls = include.class | default: "btn btn-outline-primary btn-sm" -%}
+<span style="display:contents"><button type="button" class="{{ _tcls }}" data-track="{{ include.slug | escape }}" data-track-name="{{ include.name | escape }}" title="One email a week, only when something changes">Track {{ include.name | escape }}</button></span>
+<script src="/assets/js/apisio-track.js" defer></script>

@@ -698,45 +698,80 @@ api_specs:
   url: https://artifacts.apis.io/canonical/openapi/canonical-open-access-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issuewild "digicert.com"
-  - 0 issuewild "letsencrypt.org"
+- bimi: false
+  caa:
   - 0 iodef "mailto:is-admin@canonical.com"
-  - 0 issue "letsencrypt.org"
   - 0 issue "digicert.com"
   - 0 issue "letsencrypt.org; accounturi=https://acme-v01.api.letsencrypt.org/acme/reg/32541290"
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "digicert.com"
+  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: canonical.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa:
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - miro
+  - stripe
+- bimi: false
+  caa:
+  - 0 issuewild "letsencrypt.org"
   - 0 issue "letsencrypt.org; accounturi=https://acme-v01.api.letsencrypt.org/acme/reg/32541290"
   - 0 issue "digicert.com"
-  - 0 issue "amazon.com"
-  - 0 issuewild "letsencrypt.org"
-  - 0 issue "letsencrypt.org"
   - 0 issuewild "amazon.com"
+  - 0 issue "letsencrypt.org"
+  - 0 iodef "mailto:is-admin@canonical.com"
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: snapcraft.io
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Dec 15 04:14:37 2026 GMT
+- cert_expires: Mar  1 03:49:31 2027 GMT
   host: canonical.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Apr 10 23:59:59 2027 GMT
   host: api.snapcraft.io
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Apr 10 23:59:59 2027 GMT
   host: api.charmhub.io
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -751,8 +786,8 @@ slug: canonical-domain-security
 source_filename: canonical-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: canonical.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 15 04:14:37 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.snapcraft.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 10 23:59:59 2027 GMT\n  hsts: false\n- host: api.charmhub.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 10 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: canonical.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 iodef \"mailto:is-admin@canonical.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org; accounturi=https://acme-v01.api.letsencrypt.org/acme/reg/32541290\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: snapcraft.io\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org; accounturi=https://acme-v01.api.letsencrypt.org/acme/reg/32541290\"\
-  \n  - 0 issue \"digicert.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"amazon.com\"\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: canonical.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 03:49:31 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.snapcraft.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 10 23:59:59 2027 GMT\n  hsts: false\n- host: api.charmhub.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 10 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: canonical.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 iodef \"mailto:is-admin@canonical.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org; accounturi=https://acme-v01.api.letsencrypt.org/acme/reg/32541290\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n\
+  \  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - google\n  - miro\n  - stripe\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: snapcraft.io\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"letsencrypt.org; accounturi=https://acme-v01.api.letsencrypt.org/acme/reg/32541290\"\n  - 0 issue \"digicert.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:is-admin@canonical.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/canonical/security/canonical-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

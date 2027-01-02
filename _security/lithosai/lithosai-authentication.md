@@ -56,7 +56,7 @@ tags:
 - AI Agents
 - Inference
 - LLM
-- OpenAI Compatible
-- Sandboxes
+- OpenAI-Compatible
+- Sandbox
 - Infrastructure
 ---

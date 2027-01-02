@@ -90,7 +90,7 @@ tags:
 - Invoicing
 - MCP
 - Financial Data
-- Integrations
-- SaaS
+- Integration
+- Software-as-a-Service
 trust_url: https://accountingkit.dev/security/
 ---

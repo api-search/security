@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: dewu-poizon-openapi-generated.yml
+  format: yaml
+  label: Dewu (POIZON) API
+  slug: dewu-poizon-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dewu-poizon/openapi/_ae-authored/dewu-poizon-openapi-generated.yml
 auth_types:
 - apiKey
 - signature

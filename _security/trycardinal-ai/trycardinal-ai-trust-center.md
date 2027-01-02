@@ -13,7 +13,7 @@ slug: trycardinal-ai-trust-center
 source_filename: trycardinal-ai-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://trust.trycardinal.com/\nurl: https://trust.trycardinal.com/\nevidence:\n- source: https://trust.trycardinal.com/\n  keywords:\n  - soc 2\n  - trust center\n"
+source_yaml: "generated: '2026-12-13'\nmethod: searched\nprobe: true\nsource: https://trust.trycardinal.com/\nurl: https://trust.trycardinal.com/\nevidence:\n- source: https://trust.trycardinal.com/\n  keywords:\n  - soc 2\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/trycardinal-ai/security/trycardinal-ai-trust-center.yml
 summary_line: trust center published
 tags:

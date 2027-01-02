@@ -448,7 +448,7 @@ api_specs:
   url: https://artifacts.apis.io/concord-com/openapi/concord-com-tags-api-openapi.yml
 - filename: concord-com-webhooks-api-openapi.yml
   format: yaml
-  label: Concord Webhooks API
+  label: Concord Webhooks (Outbound Events)
   slug: concord-com-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/concord-com/openapi/concord-com-webhooks-api-openapi.yml

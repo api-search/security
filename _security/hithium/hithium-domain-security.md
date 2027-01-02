@@ -1,51 +1,49 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: hithium.com
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: false
-  dmarc_policy: null
-  dnssec: false
-  domain: hero-ee.com
-  spf: false
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - google
 hosts:
-- cert_expires: Oct  2 23:59:59 2026 GMT
+- cert_expires: Mar 25 23:59:59 2027 GMT
   host: www.hithium.com
-  hsts: null
+  hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
-- cert_expires: Oct  2 23:59:59 2026 GMT
-  host: en.hithium.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Jan 10 10:02:23 2027 GMT
-  host: www.hero-ee.com
-  hsts: max-age=31536000; includeSubDomains; preload
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 3
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Hithium Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Hithium, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Hithium, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.2); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Hithium
 provider_slug: hithium
 slug: hithium-domain-security
 source_filename: hithium-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of every HiTHIUM-controlled host (no API hosts exist)\nhosts:\n- host: www.hithium.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct  2 23:59:59 2026 GMT\n  hsts: null\n- host: en.hithium.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct  2 23:59:59 2026 GMT\n  hsts: null\n- host: www.hero-ee.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 10 10:02:23 2027 GMT\n  hsts: max-age=31536000; includeSubDomains; preload\ndomains:\n- domain: hithium.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: hero-ee.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dmarc_policy: null\nnote: www.hithium.com and en.hithium.com serve TLS 1.2 with no HSTS header; the HeroEE brand site www.hero-ee.com\n  serves TLS 1.3 with a full HSTS preload directive. Neither registrable domain is DNSSEC-signed and neither\n  publishes\
-  \ a CAA record. hithium.com publishes SPF and a DMARC record at p=quarantine; hero-ee.com publishes\n  neither, so its domain can be spoofed in email. No API hosts exist to probe.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.hithium.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 25 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: hithium.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - apple\n  - google\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/hithium/security/hithium-domain-security.yml
-summary_line: TLSv1.2 · HSTS · DMARC
+summary_line: TLSv1.2 · DMARC
 tags:
 - Company
 - Energy Storage

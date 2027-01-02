@@ -37,7 +37,7 @@ tags:
 - Healthcare
 - Laboratory Information System
 - Clinic Management
-- Electronic Medical Records
+- Electronic Health Records
 - Medical Billing
-- SaaS
+- Software-as-a-Service
 ---

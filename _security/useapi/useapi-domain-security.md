@@ -92,22 +92,48 @@ api_specs:
   url: https://artifacts.apis.io/useapi/postman/useapi-muse-v1.json
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: useapi.net
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Sep 14 23:23:48 2026 GMT
+- cert_expires: Feb  9 00:58:01 2027 GMT
   host: useapi.net
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep  9 07:44:56 2026 GMT
+- cert_expires: Mar  6 00:05:10 2027 GMT
   host: api.useapi.net
   hsts: null
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -122,7 +148,7 @@ slug: useapi-domain-security
 source_filename: useapi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: useapi.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 23:23:48 2026 GMT\n  hsts: false\n- host: api.useapi.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  9 07:44:56 2026 GMT\n  hsts: null\ndomains:\n- domain: useapi.net\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: useapi.net\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 00:58:01 2027 GMT\n  hsts: false\n- host: api.useapi.net\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 00:05:10 2027 GMT\n  hsts: null\ndomains:\n- domain: useapi.net\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/useapi/security/useapi-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

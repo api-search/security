@@ -51,8 +51,8 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - AI Research
-- Model Context Protocol
-- MCP Servers
+- MCP
+- MCP Server
 - Open Source
 - JavaScript
 - ECMAScript

@@ -88,7 +88,7 @@ summary_line: apiKey/http · 2 schemes
 tags:
 - Company
 - Application Security
-- AI
+- Artificial Intelligence
 - Code Scanning
 - Vulnerability Management
 - DevSecOps

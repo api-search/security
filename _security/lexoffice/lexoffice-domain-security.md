@@ -86,60 +86,84 @@ api_specs:
   url: https://artifacts.apis.io/lexoffice/openapi/lexoffice-vouchers-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: lexware.de
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
-  spf_policy: -all
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - facebook
+  - google
+  - microsoft
+  - miro
+  - webex
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: lexware.io
+  mta_sts: false
+  mx: 0
+  null_mx: false
+  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Nov 10 23:59:59 2026 GMT
-  host: api.lexware.io
-  hsts: false
-  http_status: 200
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 30 23:59:59 2026 GMT
-  host: developers.lexware.io
-  hsts: false
-  http_status: 200
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Dec 12 23:59:59 2026 GMT
+- cert_expires: Apr 24 23:59:59 2027 GMT
   host: www.lexware.de
   hsts: false
-  http_status: 200
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov  2 23:59:59 2026 GMT
-  host: app.lexware.de
-  hsts: true
-  hsts_max_age: 63072000
-  http_status: 301
+- cert_expires: Mar 17 23:59:59 2027 GMT
+  host: developers.lexware.io
+  hsts: false
   https: true
-hosts_probed: 4
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Mar 28 23:59:59 2027 GMT
+  host: api.lexware.io
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: lexoffice Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for lexoffice, probed live across 4 host(s) and 2 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for lexoffice, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: lexoffice
 provider_slug: lexoffice
 slug: lexoffice-domain-security
 source_filename: lexoffice-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: api.lexware.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 10 23:59:59 2026 GMT\n  hsts: false\n  http_status: 200\n- host: developers.lexware.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 30 23:59:59 2026 GMT\n  hsts: false\n  http_status: 200\n- host: www.lexware.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 12 23:59:59 2026 GMT\n  hsts: false\n  http_status: 200\n- host: app.lexware.de\n  https: true\n  cert_expires: Nov  2 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  http_status: 301\ndomains:\n- domain: lexware.de\n  dnssec: true\n  caa: []\n  spf: true\n  spf_policy: '-all'\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: lexware.io\n  dnssec: false\n  caa: []\n  dmarc: true\n  dmarc_policy: reject\nnotes: >-\n  The current API gateway (api.lexware.io) and developer portal\n  (developers.lexware.io)\
-  \ serve valid TLSv1.3 certificates but did not return an\n  HSTS header on the probed root responses; the customer web app (app.lexware.de)\n  does send HSTS (max-age 63072000, includeSubDomains). The primary corporate\n  domain lexware.de is DNSSEC-signed with an SPF hard-fail (-all) and a DMARC\n  quarantine policy; the lexware.io API domain publishes a strict DMARC reject\n  policy. No CAA records were observed on either apex domain at probe time. The\n  legacy lexoffice.io API host was retired at the end of 2025 and was not probed.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lexware.de\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 24 23:59:59 2027 GMT\n  hsts: false\n- host: developers.lexware.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 17 23:59:59 2027 GMT\n  hsts: false\n- host: api.lexware.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 28 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: lexware.de\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - facebook\n  - google\n  - microsoft\n  - miro\n  - webex\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: lexware.io\n\
+  \  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/lexoffice/security/lexoffice-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
+summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Accounting
 - Invoicing

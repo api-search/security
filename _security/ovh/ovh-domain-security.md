@@ -584,40 +584,70 @@ api_specs:
   url: https://artifacts.apis.io/ovh/openapi/ovh-zimbra-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-11-24'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: ovhcloud.com
+  mta_sts: false
+  mx: 4
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - cisco
+  - docusign
+  - facebook
+  - google
+  - microsoft
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-11-24'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: ovh.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - facebook
+  - google
 hosts:
-- cert_expires: Dec 30 09:02:59 2026 GMT
+- cert_expires: Feb 28 09:17:55 2027 GMT
   host: www.ovhcloud.com
   hsts: false
   https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.2
+- cert_expires: Feb 15 09:17:35 2027 GMT
+  host: developers.eu.ovhcloud.com
+  hsts: false
+  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 - cert_expires: Jan 25 09:19:00 2027 GMT
   host: eu.api.ovh.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
-- cert_expires: Jan 18 05:11:26 2027 GMT
-  host: mcp.eu.ovhcloud.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -631,7 +661,8 @@ slug: ovh-domain-security
 source_filename: ovh-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-24'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ovhcloud.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 30 09:02:59 2026 GMT\n  hsts: false\n- host: eu.api.ovh.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 25 09:19:00 2027 GMT\n  hsts: false\n- host: mcp.eu.ovhcloud.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 05:11:26 2027 GMT\n  hsts: false\ndomains:\n- domain: ovhcloud.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-11-24'\n    published: false\n- domain: ovh.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-11-24'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.ovhcloud.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 28 09:17:55 2027 GMT\n  hsts: false\n- host: developers.eu.ovhcloud.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 15 09:17:35 2027 GMT\n  hsts: false\n- host: eu.api.ovh.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 25 09:19:00 2027 GMT\n  hsts: false\ndomains:\n- domain: ovhcloud.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - apple\n  - cisco\n  - docusign\n  - facebook\n  - google\n  - microsoft\n  mx: 4\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published:\
+  \ false\n- domain: ovh.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - facebook\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ovh/security/ovh-domain-security.yml
 summary_line: TLSv1.2 · DMARC
 tags:

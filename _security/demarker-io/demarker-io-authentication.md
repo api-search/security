@@ -66,7 +66,7 @@ source_yaml_url: https://artifacts.apis.io/demarker-io/authentication/demarker-i
 summary_line: http · 1 scheme
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - Image Processing
 - Watermark Removal
 - Metadata

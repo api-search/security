@@ -43,9 +43,9 @@ tags:
 - Knowledge Base
 - Help Center
 - White Label
-- Customer Support
+- Customer Service
 - Documentation
-- SaaS
+- Software-as-a-Service
 - MCP
-- AI
+- Artificial Intelligence
 ---

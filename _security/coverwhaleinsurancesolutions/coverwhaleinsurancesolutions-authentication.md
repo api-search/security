@@ -51,7 +51,7 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/coverwhaleinsurancesolutions/openapi/coverwhaleinsurancesolutions-webhooks-api-openapi.yml
 auth_types: []
-description: Cover Whale uses a custom API key scheme named AccessToken.
+description: Authentication schemes for Cover Whale API
 kind: authentication
 layout: security
 mechanism_count: 1
@@ -64,7 +64,7 @@ provider_name: Cover Whale
 provider_slug: coverwhaleinsurancesolutions
 scheme_count: 1
 schemes:
-- evidence: 'The header name is `AccessToken` (no space, no "Bearer" prefix). This differs from the standard `Authorization: Bearer <token>` pattern.'
+- evidence: 'Include the `AccessToken` header in every API request:'
   header: AccessToken
   how_to_obtain: Send a POST request to https://api.coverwhale.dev/v1/authentication with a JSON body containing "username" and "password" to receive an AccessToken and RefreshToken.
   location: header
@@ -74,7 +74,7 @@ slug: coverwhaleinsurancesolutions-authentication
 source_filename: coverwhaleinsurancesolutions-authentication.yml
 source_heading: Authentication Profile
 source_url: https://docs.coverwhale.com/authentication.md
-source_yaml: "generated: '2026-11-04'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://docs.coverwhale.com/authentication.md\nsources:\n- https://docs.coverwhale.com/authentication.md\n- https://docs.coverwhale.com/api-reference/authentication/check-api-health.md\n- https://docs.coverwhale.com/api-reference/authentication/get-authentication-token.md\n- https://docs.coverwhale.com/api-reference/authentication/get-a-password-reset-token.md\ndescription: Cover Whale uses a custom API key scheme named AccessToken.\nschemes:\n- type: apiKey\n  name: AccessToken\n  evidence: 'The header name is `AccessToken` (no space, no \"Bearer\" prefix). This differs from the standard `Authorization: Bearer <token>` pattern.'\n  location: header\n  header: AccessToken\n  how_to_obtain: Send a POST request to https://api.coverwhale.dev/v1/authentication with a JSON body containing \"username\" and \"password\" to\n    receive an AccessToken and RefreshToken.\ndocs: https://docs.coverwhale.com/authentication.md\n"
+source_yaml: "generated: '2026-12-18'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://docs.coverwhale.com/authentication.md\nsources:\n- https://docs.coverwhale.com/authentication.md\n- https://docs.coverwhale.com/api-reference/authentication/check-api-health.md\n- https://docs.coverwhale.com/api-reference/authentication/get-authentication-token.md\n- https://docs.coverwhale.com/api-reference/authentication/get-a-password-reset-token.md\ndescription: Authentication schemes for Cover Whale API\nschemes:\n- type: apiKey\n  name: AccessToken\n  evidence: 'Include the `AccessToken` header in every API request:'\n  location: header\n  header: AccessToken\n  how_to_obtain: Send a POST request to https://api.coverwhale.dev/v1/authentication with a JSON body containing \"username\" and \"password\" to\n    receive an AccessToken and RefreshToken.\ndocs: https://docs.coverwhale.com/authentication.md\n"
 source_yaml_url: https://artifacts.apis.io/coverwhaleinsurancesolutions/authentication/coverwhaleinsurancesolutions-authentication.yml
 summary_line: 1 scheme
 tags:

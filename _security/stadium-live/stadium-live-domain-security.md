@@ -53,6 +53,6 @@ tags:
 - Gaming
 - Predictions
 - Fantasy Sports
-- Mobile Apps
+- Mobile App
 - Consumer
 ---

@@ -183,6 +183,12 @@ api_specs:
   slug: alasco-utility-meters-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/alasco/openapi/alasco-utility-meters-api-openapi.yml
+- filename: alasco-invoice-payment-api-openapi.yml
+  format: yaml
+  label: Alasco Invoice Payment API
+  slug: alasco-invoice-payment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/alasco/openapi/alasco-invoice-payment-api-openapi.yml
 - filename: alasco-change-order-api-openapi.yml
   format: yaml
   label: Alasco Change Order API

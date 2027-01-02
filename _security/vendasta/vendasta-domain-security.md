@@ -524,33 +524,62 @@ api_specs:
   url: https://artifacts.apis.io/vendasta/openapi/vendasta-social-posts-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: vendasta.com
-  spf: true
-- caa: []
-  dmarc: false
-  dnssec: false
-  domain: apigateway.co
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: apigateway.co
+  mta_sts: false
+  mx: 0
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - zoom
 hosts:
-- cert_expires: Oct 22 10:00:57 2026 GMT
+- cert_expires: Jan 28 21:59:30 2027 GMT
   host: www.vendasta.com
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Feb 14 13:19:34 2027 GMT
+  host: developers.vendasta.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  6 01:24:26 2026 GMT
-  host: developers.vendasta.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 23 16:34:42 2026 GMT
+- cert_expires: Feb 13 20:33:56 2027 GMT
   host: prod.apigateway.co
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -558,14 +587,15 @@ layout: security
 method: probed
 name: Vendasta Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Vendasta, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Vendasta, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=quarantine).'
 provider_name: Vendasta
 provider_slug: vendasta
 slug: vendasta-domain-security
 source_filename: vendasta-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.vendasta.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 22 10:00:57 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.vendasta.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 01:24:26 2026 GMT\n  hsts: false\n- host: prod.apigateway.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 16:34:42 2026 GMT\n  hsts: null\ndomains:\n- domain: vendasta.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: apigateway.co\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.vendasta.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 21:59:30 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.vendasta.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 13:19:34 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: prod.apigateway.co\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 20:33:56 2027 GMT\n  hsts: null\ndomains:\n- domain: vendasta.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: apigateway.co\n  dnssec:\
+  \ false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  - zoom\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/vendasta/security/vendasta-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

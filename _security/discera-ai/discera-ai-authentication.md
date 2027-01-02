@@ -53,6 +53,6 @@ tags:
 - AI Agents
 - Sales Enablement
 - Battlecards
-- Model Context Protocol
+- MCP
 - B2B SaaS
 ---

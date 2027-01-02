@@ -40,5 +40,5 @@ tags:
 - HRA
 - Employee Benefits
 - Insurance
-- AI
+- Artificial Intelligence
 ---

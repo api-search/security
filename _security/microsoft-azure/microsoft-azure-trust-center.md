@@ -6,30 +6,12 @@ api_specs:
   slug: microsoft-azure-applicationdefinitions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-applicationdefinitions-api-openapi.yml
-- filename: microsoft-azure-applications-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Applications API
-  slug: microsoft-azure-applications-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-applications-api-openapi.yml
-- filename: microsoft-azure-deployments-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Deployments API
-  slug: microsoft-azure-deployments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-deployments-api-openapi.yml
 - filename: microsoft-azure-deploymentscripts-api-openapi.yml
   format: yaml
   label: Microsoft Azure DeploymentScripts API
   slug: microsoft-azure-deploymentscripts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-deploymentscripts-api-openapi.yml
-- filename: microsoft-azure-features-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Features API
-  slug: microsoft-azure-features-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-features-api-openapi.yml
 - filename: microsoft-azure-getchange-api-openapi.yml
   format: yaml
   label: Microsoft Azure GetChange API
@@ -66,18 +48,6 @@ api_specs:
   slug: microsoft-azure-resourcemanagementprivatelink-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-resourcemanagementprivatelink-api-openapi.yml
-- filename: microsoft-azure-resources-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Resources API
-  slug: microsoft-azure-resources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-resources-api-openapi.yml
-- filename: microsoft-azure-tags-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Tags API
-  slug: microsoft-azure-tags-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tags-api-openapi.yml
 - filename: microsoft-azure-databoundaries-api-openapi.yml
   format: yaml
   label: Microsoft Azure Data Boundaries API
@@ -90,12 +60,6 @@ api_specs:
   slug: microsoft-azure-datapolicymanifests-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-datapolicymanifests-api-openapi.yml
-- filename: microsoft-azure-decompileoperationgroup-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Decompile Operation Group API
-  slug: microsoft-azure-decompileoperationgroup-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-decompileoperationgroup-api-openapi.yml
 - filename: microsoft-azure-denyassignments-api-openapi.yml
   format: yaml
   label: Microsoft Azure Deny Assignments API
@@ -198,78 +162,12 @@ api_specs:
   slug: microsoft-azure-tenants-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tenants-api-openapi.yml
-- filename: microsoft-azure-deployment-operations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Deployment Operations API
-  slug: microsoft-azure-deployment-operations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-deployment-operations-api-openapi.yml
-- filename: microsoft-azure-operations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Operations API
-  slug: microsoft-azure-operations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-operations-api-openapi.yml
-- filename: microsoft-azure-providers-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Providers API
-  slug: microsoft-azure-providers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-providers-api-openapi.yml
 - filename: microsoft-azure-resource-groups-api-openapi.yml
   format: yaml
   label: Microsoft Azure Resource Groups API
   slug: microsoft-azure-resource-groups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-resource-groups-api-openapi.yml
-- filename: microsoft-azure-resource-links-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Resource Links API
-  slug: microsoft-azure-resource-links-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-resource-links-api-openapi.yml
-- filename: microsoft-azure-role-assignments-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Role Assignments API
-  slug: microsoft-azure-role-assignments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-role-assignments-api-openapi.yml
-- filename: microsoft-azure-subscriptions-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Subscriptions API
-  slug: microsoft-azure-subscriptions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-subscriptions-api-openapi.yml
-- filename: microsoft-azure-template-spec-versions-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Template Spec Versions API
-  slug: microsoft-azure-template-spec-versions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-template-spec-versions-api-openapi.yml
-- filename: microsoft-azure-template-specs-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Template Specs API
-  slug: microsoft-azure-template-specs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-template-specs-api-openapi.yml
-- filename: microsoft-azure-access-control-records-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Access Control Records API
-  slug: microsoft-azure-access-control-records-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-access-control-records-api-openapi.yml
-- filename: microsoft-azure-access-policies-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Access Policies API
-  slug: microsoft-azure-access-policies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-access-policies-api-openapi.yml
-- filename: microsoft-azure-access-token-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Access Token API
-  slug: microsoft-azure-access-token-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-access-token-api-openapi.yml
 - filename: microsoft-azure-accessconnector-api-openapi.yml
   format: yaml
   label: Microsoft Azure Access Connector API
@@ -312,12 +210,6 @@ api_specs:
   slug: microsoft-azure-accessreviewscheduledefinitionstop-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-accessreviewscheduledefinitionstop-api-openapi.yml
-- filename: microsoft-azure-account-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Account API
-  slug: microsoft-azure-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-account-api-openapi.yml
 - filename: microsoft-azure-account-operations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Account Operations API
@@ -330,12 +222,6 @@ api_specs:
   slug: microsoft-azure-accountquotas-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-accountquotas-api-openapi.yml
-- filename: microsoft-azure-accounts-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Accounts API
-  slug: microsoft-azure-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-accounts-api-openapi.yml
 - filename: microsoft-azure-acrmanifest-api-openapi.yml
   format: yaml
   label: Microsoft Azure Acr Manifest API
@@ -372,12 +258,6 @@ api_specs:
   slug: microsoft-azure-activesessionhostconfiguration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-activesessionhostconfiguration-api-openapi.yml
-- filename: microsoft-azure-add-ons-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Add Ons API
-  slug: microsoft-azure-add-ons-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-add-ons-api-openapi.yml
 - filename: microsoft-azure-addondetails-api-openapi.yml
   format: yaml
   label: Microsoft Azure Addon Details API
@@ -408,12 +288,6 @@ api_specs:
   slug: microsoft-azure-admin-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-admin-api-openapi.yml
-- filename: microsoft-azure-admin-keys-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Admin Keys API
-  slug: microsoft-azure-admin-keys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-admin-keys-api-openapi.yml
 - filename: microsoft-azure-adminrulecollections-api-openapi.yml
   format: yaml
   label: Microsoft Azure Admin Rule Collections API
@@ -450,12 +324,6 @@ api_specs:
   slug: microsoft-azure-aggregatedcost-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-aggregatedcost-api-openapi.yml
-- filename: microsoft-azure-agreements-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Agreements API
-  slug: microsoft-azure-agreements-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-agreements-api-openapi.yml
 - filename: microsoft-azure-aksassessmentoperations-api-openapi.yml
   format: yaml
   label: Microsoft Azure AKS Assessment Operations API
@@ -486,12 +354,6 @@ api_specs:
   slug: microsoft-azure-akssummaryoperations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-akssummaryoperations-api-openapi.yml
-- filename: microsoft-azure-alerts-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Alerts API
-  slug: microsoft-azure-alerts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-alerts-api-openapi.yml
 - filename: microsoft-azure-aliases-api-openapi.yml
   format: yaml
   label: Microsoft Azure Aliases API
@@ -516,12 +378,6 @@ api_specs:
   slug: microsoft-azure-amlfilesystems-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-amlfilesystems-api-openapi.yml
-- filename: microsoft-azure-analyze-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Analyze API
-  slug: microsoft-azure-analyze-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-analyze-api-openapi.yml
 - filename: microsoft-azure-analyze-conversations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Analyze Conversations API
@@ -534,30 +390,12 @@ api_specs:
   slug: microsoft-azure-analyze-text-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-analyze-text-api-openapi.yml
-- filename: microsoft-azure-anomaly-detection-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Anomaly Detection API
-  slug: microsoft-azure-anomaly-detection-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-anomaly-detection-api-openapi.yml
 - filename: microsoft-azure-anomalyalerting-api-openapi.yml
   format: yaml
   label: Microsoft Azure Anomaly Alerting API
   slug: microsoft-azure-anomalyalerting-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-anomalyalerting-api-openapi.yml
-- filename: microsoft-azure-api-key-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure API Key API
-  slug: microsoft-azure-api-key-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-api-key-api-openapi.yml
-- filename: microsoft-azure-api-tokens-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure API Tokens API
-  slug: microsoft-azure-api-tokens-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-api-tokens-api-openapi.yml
 - filename: microsoft-azure-apioperation-api-openapi.yml
   format: yaml
   label: Microsoft Azure API Operation API
@@ -654,30 +492,6 @@ api_specs:
   slug: microsoft-azure-appliances-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-appliances-api-openapi.yml
-- filename: microsoft-azure-application-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Application API
-  slug: microsoft-azure-application-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-application-api-openapi.yml
-- filename: microsoft-azure-application-gateways-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Application Gateways API
-  slug: microsoft-azure-application-gateways-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-application-gateways-api-openapi.yml
-- filename: microsoft-azure-application-resources-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Application Resources API
-  slug: microsoft-azure-application-resources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-application-resources-api-openapi.yml
-- filename: microsoft-azure-applicationdata-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Application Data API
-  slug: microsoft-azure-applicationdata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-applicationdata-api-openapi.yml
 - filename: microsoft-azure-applicationgroup-api-openapi.yml
   format: yaml
   label: Microsoft Azure Application Group API
@@ -732,12 +546,6 @@ api_specs:
   slug: microsoft-azure-appplatform-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-appplatform-api-openapi.yml
-- filename: microsoft-azure-apps-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Apps API
-  slug: microsoft-azure-apps-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-apps-api-openapi.yml
 - filename: microsoft-azure-appservicecertificateorders-api-openapi.yml
   format: yaml
   label: Microsoft Azure App Service Certificate Orders API
@@ -768,12 +576,6 @@ api_specs:
   slug: microsoft-azure-artifact-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-artifact-api-openapi.yml
-- filename: microsoft-azure-artifacts-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Artifacts API
-  slug: microsoft-azure-artifacts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-artifacts-api-openapi.yml
 - filename: microsoft-azure-artifactsources-api-openapi.yml
   format: yaml
   label: Microsoft Azure Artifact Sources API
@@ -870,24 +672,12 @@ api_specs:
   slug: microsoft-azure-assetendpointprofiles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-assetendpointprofiles-api-openapi.yml
-- filename: microsoft-azure-assets-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Assets API
-  slug: microsoft-azure-assets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-assets-api-openapi.yml
 - filename: microsoft-azure-assistant-api-openapi.yml
   format: yaml
   label: Microsoft Azure Assistant API
   slug: microsoft-azure-assistant-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-assistant-api-openapi.yml
-- filename: microsoft-azure-assistants-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Assistants API
-  slug: microsoft-azure-assistants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-assistants-api-openapi.yml
 - filename: microsoft-azure-associations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Associations API
@@ -900,24 +690,12 @@ api_specs:
   slug: microsoft-azure-associationsinterface-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-associationsinterface-api-openapi.yml
-- filename: microsoft-azure-async-operations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Async Operations API
-  slug: microsoft-azure-async-operations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-async-operations-api-openapi.yml
 - filename: microsoft-azure-atlas-api-openapi.yml
   format: yaml
   label: Microsoft Azure Atlas API
   slug: microsoft-azure-atlas-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-atlas-api-openapi.yml
-- filename: microsoft-azure-attachments-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Attachments API
-  slug: microsoft-azure-attachments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-attachments-api-openapi.yml
 - filename: microsoft-azure-attestation-api-openapi.yml
   format: yaml
   label: Microsoft Azure Attestation API
@@ -948,18 +726,6 @@ api_specs:
   slug: microsoft-azure-audit-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-audit-api-openapi.yml
-- filename: microsoft-azure-authoring-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Authoring API
-  slug: microsoft-azure-authoring-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-authoring-api-openapi.yml
-- filename: microsoft-azure-authorization-policies-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Authorization Policies API
-  slug: microsoft-azure-authorization-policies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-authorization-policies-api-openapi.yml
 - filename: microsoft-azure-authorizations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Authorizations API
@@ -1092,18 +858,6 @@ api_specs:
   slug: microsoft-azure-b2ctenants-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-b2ctenants-api-openapi.yml
-- filename: microsoft-azure-backup-jobs-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Backup Jobs API
-  slug: microsoft-azure-backup-jobs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-backup-jobs-api-openapi.yml
-- filename: microsoft-azure-backup-policies-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Backup Policies API
-  slug: microsoft-azure-backup-policies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-backup-policies-api-openapi.yml
 - filename: microsoft-azure-backup-policy-api-openapi.yml
   format: yaml
   label: Microsoft Azure Backup Policy API
@@ -1194,12 +948,6 @@ api_specs:
   slug: microsoft-azure-backupresourcevaultconfigs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-backupresourcevaultconfigs-api-openapi.yml
-- filename: microsoft-azure-backups-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Backups API
-  slug: microsoft-azure-backups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-backups-api-openapi.yml
 - filename: microsoft-azure-backupschedulegroups-api-openapi.yml
   format: yaml
   label: Microsoft Azure Backup Schedule Groups API
@@ -1272,12 +1020,6 @@ api_specs:
   slug: microsoft-azure-batchaccount-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-batchaccount-api-openapi.yml
-- filename: microsoft-azure-batchnumbers-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Batch Numbers API
-  slug: microsoft-azure-batchnumbers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-batchnumbers-api-openapi.yml
 - filename: microsoft-azure-batchsynthesis-api-openapi.yml
   format: yaml
   label: Microsoft Azure Batch Synthesis API
@@ -1290,12 +1032,6 @@ api_specs:
   slug: microsoft-azure-benefits-operations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-benefits-operations-api-openapi.yml
-- filename: microsoft-azure-best-practices-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Best Practices API
-  slug: microsoft-azure-best-practices-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-best-practices-api-openapi.yml
 - filename: microsoft-azure-bestpracticesversions-api-openapi.yml
   format: yaml
   label: Microsoft Azure Best Practices Versions API
@@ -1314,12 +1050,6 @@ api_specs:
   slug: microsoft-azure-bicepclient-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-bicepclient-api-openapi.yml
-- filename: microsoft-azure-billing-periods-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Billing Periods API
-  slug: microsoft-azure-billing-periods-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-billing-periods-api-openapi.yml
 - filename: microsoft-azure-blobs-api-openapi.yml
   format: yaml
   label: Microsoft Azure Blobs API
@@ -1374,12 +1104,6 @@ api_specs:
   slug: microsoft-azure-boundaries-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-boundaries-api-openapi.yml
-- filename: microsoft-azure-breaksentence-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Breaksentence API
-  slug: microsoft-azure-breaksentence-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-breaksentence-api-openapi.yml
 - filename: microsoft-azure-broker-api-openapi.yml
   format: yaml
   label: Microsoft Azure Broker API
@@ -1410,12 +1134,6 @@ api_specs:
   slug: microsoft-azure-budgets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-budgets-api-openapi.yml
-- filename: microsoft-azure-business-processes-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Business Processes API
-  slug: microsoft-azure-business-processes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-business-processes-api-openapi.yml
 - filename: microsoft-azure-businesscaseavssummaryoperations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Business Case Avs Summary Operations API
@@ -1488,24 +1206,12 @@ api_specs:
   slug: microsoft-azure-catalog-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-catalog-api-openapi.yml
-- filename: microsoft-azure-catalogs-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Catalogs API
-  slug: microsoft-azure-catalogs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-catalogs-api-openapi.yml
 - filename: microsoft-azure-certificate-api-openapi.yml
   format: yaml
   label: Microsoft Azure Certificate API
   slug: microsoft-azure-certificate-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-certificate-api-openapi.yml
-- filename: microsoft-azure-certificate-profiles-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Certificate Profiles API
-  slug: microsoft-azure-certificate-profiles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-certificate-profiles-api-openapi.yml
 - filename: microsoft-azure-certificateobjectglobalrulestack-api-openapi.yml
   format: yaml
   label: Microsoft Azure Certificate Object Global Rulestack API
@@ -1536,12 +1242,6 @@ api_specs:
   slug: microsoft-azure-certificateregistrationprovider-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-certificateregistrationprovider-api-openapi.yml
-- filename: microsoft-azure-certificates-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Certificates API
-  slug: microsoft-azure-certificates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-certificates-api-openapi.yml
 - filename: microsoft-azure-certificates-thumbprintalgorithm-thumbprintalgorithm-thumbprint-thumbprint-api-openapi.yml
   format: yaml
   label: Microsoft Azure Certificates(thumbprint Algorithm={thumbprint Algorithm},thumbprint={thumbprint}) API
@@ -1572,12 +1272,6 @@ api_specs:
   slug: microsoft-azure-channel-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-channel-api-openapi.yml
-- filename: microsoft-azure-channels-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Channels API
-  slug: microsoft-azure-channels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-channels-api-openapi.yml
 - filename: microsoft-azure-chaos-api-openapi.yml
   format: yaml
   label: Microsoft Azure Chaos API
@@ -1626,12 +1320,6 @@ api_specs:
   slug: microsoft-azure-checkfrontdoornameavailabilitywithsubscription-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-checkfrontdoornameavailabilitywithsubscription-api-openapi.yml
-- filename: microsoft-azure-checknameavailability-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Check Name Availability API
-  slug: microsoft-azure-checknameavailability-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-checknameavailability-api-openapi.yml
 - filename: microsoft-azure-checknameavailabilitywithsubscription-api-openapi.yml
   format: yaml
   label: Microsoft Azure Check Name Availability With Subscription API
@@ -1686,30 +1374,12 @@ api_specs:
   slug: microsoft-azure-classicmobileservices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-classicmobileservices-api-openapi.yml
-- filename: microsoft-azure-classification-rules-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Classification Rules API
-  slug: microsoft-azure-classification-rules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-classification-rules-api-openapi.yml
 - filename: microsoft-azure-client-groups-api-openapi.yml
   format: yaml
   label: Microsoft Azure Client Groups API
   slug: microsoft-azure-client-groups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-client-groups-api-openapi.yml
-- filename: microsoft-azure-cloud-connections-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Cloud Connections API
-  slug: microsoft-azure-cloud-connections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-cloud-connections-api-openapi.yml
-- filename: microsoft-azure-cloud-connectors-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Cloud Connectors API
-  slug: microsoft-azure-cloud-connectors-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-cloud-connectors-api-openapi.yml
 - filename: microsoft-azure-cloudappliances-api-openapi.yml
   format: yaml
   label: Microsoft Azure Cloud Appliances API
@@ -1782,12 +1452,6 @@ api_specs:
   slug: microsoft-azure-clusteroperations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-clusteroperations-api-openapi.yml
-- filename: microsoft-azure-clusters-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Clusters API
-  slug: microsoft-azure-clusters-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-clusters-api-openapi.yml
 - filename: microsoft-azure-clusterservices-api-openapi.yml
   format: yaml
   label: Microsoft Azure Cluster Services API
@@ -1800,24 +1464,12 @@ api_specs:
   slug: microsoft-azure-code-package-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-code-package-api-openapi.yml
-- filename: microsoft-azure-codesigningaccounts-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Codesigningaccounts API
-  slug: microsoft-azure-codesigningaccounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-codesigningaccounts-api-openapi.yml
 - filename: microsoft-azure-cognitiveservicesaccounts-api-openapi.yml
   format: yaml
   label: Microsoft Azure Cognitive Services Accounts API
   slug: microsoft-azure-cognitiveservicesaccounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-cognitiveservicesaccounts-api-openapi.yml
-- filename: microsoft-azure-collection-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Collection API
-  slug: microsoft-azure-collection-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-collection-api-openapi.yml
 - filename: microsoft-azure-collectorpolicies-api-openapi.yml
   format: yaml
   label: Microsoft Azure Collector Policies API
@@ -1830,12 +1482,6 @@ api_specs:
   slug: microsoft-azure-commerce-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-commerce-api-openapi.yml
-- filename: microsoft-azure-commitment-plans-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Commitment Plans API
-  slug: microsoft-azure-commitment-plans-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-commitment-plans-api-openapi.yml
 - filename: microsoft-azure-commitmentassociations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Commitment Associations API
@@ -1902,18 +1548,6 @@ api_specs:
   slug: microsoft-azure-computepolicies-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-computepolicies-api-openapi.yml
-- filename: microsoft-azure-configuration-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Configuration API
-  slug: microsoft-azure-configuration-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-configuration-api-openapi.yml
-- filename: microsoft-azure-configuration-profiles-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Configuration Profiles API
-  slug: microsoft-azure-configuration-profiles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-configuration-profiles-api-openapi.yml
 - filename: microsoft-azure-configurationassignments-api-openapi.yml
   format: yaml
   label: Microsoft Azure Configuration Assignments API
@@ -1950,12 +1584,6 @@ api_specs:
   slug: microsoft-azure-configurationprofilesversions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-configurationprofilesversions-api-openapi.yml
-- filename: microsoft-azure-configurations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Configurations API
-  slug: microsoft-azure-configurations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-configurations-api-openapi.yml
 - filename: microsoft-azure-configurations20220901preview-api-openapi.yml
   format: yaml
   label: Microsoft Azure Configurations20220901 Preview API
@@ -1974,12 +1602,6 @@ api_specs:
   slug: microsoft-azure-configurationsv1dot1preview1-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-configurationsv1dot1preview1-api-openapi.yml
-- filename: microsoft-azure-connectedresources-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Connected Resources API
-  slug: microsoft-azure-connectedresources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-connectedresources-api-openapi.yml
 - filename: microsoft-azure-connection-gateways-api-openapi.yml
   format: yaml
   label: Microsoft Azure Connection Gateways API
@@ -2022,12 +1644,6 @@ api_specs:
   slug: microsoft-azure-connectors-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-connectors-api-openapi.yml
-- filename: microsoft-azure-consent-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Consent API
-  slug: microsoft-azure-consent-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-consent-api-openapi.yml
 - filename: microsoft-azure-consumerinvitation-api-openapi.yml
   format: yaml
   label: Microsoft Azure Consumer Invitation API
@@ -2052,18 +1668,6 @@ api_specs:
   slug: microsoft-azure-contacts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-contacts-api-openapi.yml
-- filename: microsoft-azure-container-apps-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Container Apps API
-  slug: microsoft-azure-container-apps-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-container-apps-api-openapi.yml
-- filename: microsoft-azure-container-logs-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Container Logs API
-  slug: microsoft-azure-container-logs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-container-logs-api-openapi.yml
 - filename: microsoft-azure-containerappsrevisions-api-openapi.yml
   format: yaml
   label: Microsoft Azure Container Apps Revisions API
@@ -2088,12 +1692,6 @@ api_specs:
   slug: microsoft-azure-containerregistrysetupstatus-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-containerregistrysetupstatus-api-openapi.yml
-- filename: microsoft-azure-containers-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Containers API
-  slug: microsoft-azure-containers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-containers-api-openapi.yml
 - filename: microsoft-azure-containerservicequotas-api-openapi.yml
   format: yaml
   label: Microsoft Azure Container Service Quotas API
@@ -2142,24 +1740,6 @@ api_specs:
   slug: microsoft-azure-creators-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-creators-api-openapi.yml
-- filename: microsoft-azure-credential-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Credential API
-  slug: microsoft-azure-credential-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-credential-api-openapi.yml
-- filename: microsoft-azure-cropproducts-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Crop Products API
-  slug: microsoft-azure-cropproducts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-cropproducts-api-openapi.yml
-- filename: microsoft-azure-crops-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Crops API
-  slug: microsoft-azure-crops-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-crops-api-openapi.yml
 - filename: microsoft-azure-custom-api-openapi.yml
   format: yaml
   label: Microsoft Azure Custom API
@@ -2172,66 +1752,18 @@ api_specs:
   slug: microsoft-azure-custom-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-apis-api-openapi.yml
-- filename: microsoft-azure-custom-domains-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Custom Domains API
-  slug: microsoft-azure-custom-domains-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-domains-api-openapi.yml
 - filename: microsoft-azure-custom-speech-accuracy-tests-api-openapi.yml
   format: yaml
   label: 'Microsoft Azure Custom Speech Accuracy Tests: API'
   slug: microsoft-azure-custom-speech-accuracy-tests-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-accuracy-tests-api-openapi.yml
-- filename: microsoft-azure-custom-speech-datasets-for-model-adaptation-api-openapi.yml
-  format: yaml
-  label: 'Microsoft Azure Custom Speech Datasets for Model Adaptation: API'
-  slug: microsoft-azure-custom-speech-datasets-for-model-adaptation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-datasets-for-model-adaptation-api-openapi.yml
-- filename: microsoft-azure-custom-speech-endpoints-api-openapi.yml
-  format: yaml
-  label: 'Microsoft Azure Custom Speech Endpoints: API'
-  slug: microsoft-azure-custom-speech-endpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-endpoints-api-openapi.yml
-- filename: microsoft-azure-custom-speech-model-evaluations-api-openapi.yml
-  format: yaml
-  label: 'Microsoft Azure Custom Speech Model Evaluations: API'
-  slug: microsoft-azure-custom-speech-model-evaluations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-model-evaluations-api-openapi.yml
-- filename: microsoft-azure-custom-speech-models-api-openapi.yml
-  format: yaml
-  label: 'Microsoft Azure Custom Speech Models: API'
-  slug: microsoft-azure-custom-speech-models-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-models-api-openapi.yml
 - filename: microsoft-azure-custom-speech-operations-api-openapi.yml
   format: yaml
   label: 'Microsoft Azure Custom Speech Operations: API'
   slug: microsoft-azure-custom-speech-operations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-operations-api-openapi.yml
-- filename: microsoft-azure-custom-speech-projects-api-openapi.yml
-  format: yaml
-  label: 'Microsoft Azure Custom Speech Projects: API'
-  slug: microsoft-azure-custom-speech-projects-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-projects-api-openapi.yml
-- filename: microsoft-azure-custom-speech-transcriptions-api-openapi.yml
-  format: yaml
-  label: 'Microsoft Azure Custom Speech Transcriptions: API'
-  slug: microsoft-azure-custom-speech-transcriptions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-transcriptions-api-openapi.yml
-- filename: microsoft-azure-custom-speech-web-hooks-api-openapi.yml
-  format: yaml
-  label: 'Microsoft Azure Custom Speech Web Hooks: API'
-  slug: microsoft-azure-custom-speech-web-hooks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-web-hooks-api-openapi.yml
 - filename: microsoft-azure-customimages-api-openapi.yml
   format: yaml
   label: Microsoft Azure Custom Images API
@@ -2268,12 +1800,6 @@ api_specs:
   slug: microsoft-azure-dashboards-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-dashboards-api-openapi.yml
-- filename: microsoft-azure-data-collection-endpoints-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Data Collection Endpoints API
-  slug: microsoft-azure-data-collection-endpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-collection-endpoints-api-openapi.yml
 - filename: microsoft-azure-data-collection-rules-api-openapi.yml
   format: yaml
   label: Microsoft Azure Data Collection Rules API
@@ -2286,54 +1812,6 @@ api_specs:
   slug: microsoft-azure-data-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-connections-api-openapi.yml
-- filename: microsoft-azure-data-connectors-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Data Connectors API
-  slug: microsoft-azure-data-connectors-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-connectors-api-openapi.yml
-- filename: microsoft-azure-data-export-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Data Export API
-  slug: microsoft-azure-data-export-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-export-api-openapi.yml
-- filename: microsoft-azure-data-feed-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Data Feed API
-  slug: microsoft-azure-data-feed-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-feed-api-openapi.yml
-- filename: microsoft-azure-data-pools-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Data Pools API
-  slug: microsoft-azure-data-pools-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-pools-api-openapi.yml
-- filename: microsoft-azure-data-products-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Data Products API
-  slug: microsoft-azure-data-products-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-products-api-openapi.yml
-- filename: microsoft-azure-data-services-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Data Services API
-  slug: microsoft-azure-data-services-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-services-api-openapi.yml
-- filename: microsoft-azure-data-sources-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Data Sources API
-  slug: microsoft-azure-data-sources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-sources-api-openapi.yml
-- filename: microsoft-azure-data-types-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Data Types API
-  slug: microsoft-azure-data-types-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-types-api-openapi.yml
 - filename: microsoft-azure-databasebackup-api-openapi.yml
   format: yaml
   label: Microsoft Azure Database Backup API
@@ -2358,12 +1836,6 @@ api_specs:
   slug: microsoft-azure-databasereplicationlinks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-databasereplicationlinks-api-openapi.yml
-- filename: microsoft-azure-databases-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Databases API
-  slug: microsoft-azure-databases-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-databases-api-openapi.yml
 - filename: microsoft-azure-databasescontroller-api-openapi.yml
   format: yaml
   label: Microsoft Azure Databases Controller API
@@ -2460,12 +1932,6 @@ api_specs:
   slug: microsoft-azure-datasetrecords-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-datasetrecords-api-openapi.yml
-- filename: microsoft-azure-datasets-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Datasets API
-  slug: microsoft-azure-datasets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-datasets-api-openapi.yml
 - filename: microsoft-azure-datasourcepreferences-api-openapi.yml
   format: yaml
   label: Microsoft Azure Datasource Preferences API
@@ -2484,12 +1950,6 @@ api_specs:
   slug: microsoft-azure-datastoredefault-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-datastoredefault-api-openapi.yml
-- filename: microsoft-azure-datastores-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Datastores API
-  slug: microsoft-azure-datastores-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-datastores-api-openapi.yml
 - filename: microsoft-azure-datastoretypes-api-openapi.yml
   format: yaml
   label: Microsoft Azure Data Store Types API
@@ -2532,12 +1992,6 @@ api_specs:
   slug: microsoft-azure-defaultrollouts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-defaultrollouts-api-openapi.yml
-- filename: microsoft-azure-delete-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Delete API
-  slug: microsoft-azure-delete-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-delete-api-openapi.yml
 - filename: microsoft-azure-deleteaccessreviewhistorydefinition-api-openapi.yml
   format: yaml
   label: Microsoft Azure Delete Access Review History Definition API
@@ -2592,24 +2046,12 @@ api_specs:
   slug: microsoft-azure-deployedresource-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-deployedresource-api-openapi.yml
-- filename: microsoft-azure-deployment-info-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Deployment Info API
-  slug: microsoft-azure-deployment-info-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-deployment-info-api-openapi.yml
 - filename: microsoft-azure-deployment-management-api-openapi.yml
   format: yaml
   label: Microsoft Azure Deployment Management API
   slug: microsoft-azure-deployment-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-deployment-management-api-openapi.yml
-- filename: microsoft-azure-deployment-settings-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Deployment Settings API
-  slug: microsoft-azure-deployment-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-deployment-settings-api-openapi.yml
 - filename: microsoft-azure-deploymentmanifests-api-openapi.yml
   format: yaml
   label: Microsoft Azure Deployment Manifests API
@@ -2634,30 +2076,12 @@ api_specs:
   slug: microsoft-azure-desktop-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-desktop-api-openapi.yml
-- filename: microsoft-azure-detect-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Detect API
-  slug: microsoft-azure-detect-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-detect-api-openapi.yml
-- filename: microsoft-azure-dev-ops-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Dev Ops API
-  slug: microsoft-azure-dev-ops-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-dev-ops-api-openapi.yml
 - filename: microsoft-azure-device-and-deployment-management-api-openapi.yml
   format: yaml
   label: Microsoft Azure Device and Deployment Management API
   slug: microsoft-azure-device-and-deployment-management-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-device-and-deployment-management-api-openapi.yml
-- filename: microsoft-azure-device-groups-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Device Groups API
-  slug: microsoft-azure-device-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-device-groups-api-openapi.yml
 - filename: microsoft-azure-device-location-api-openapi.yml
   format: yaml
   label: Microsoft Azure Device Location API
@@ -2670,12 +2094,6 @@ api_specs:
   slug: microsoft-azure-device-network-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-device-network-api-openapi.yml
-- filename: microsoft-azure-device-templates-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Device Templates API
-  slug: microsoft-azure-device-templates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-device-templates-api-openapi.yml
 - filename: microsoft-azure-devicecapacitycheck-api-openapi.yml
   format: yaml
   label: Microsoft Azure Device Capacity Check API
@@ -2688,24 +2106,12 @@ api_specs:
   slug: microsoft-azure-devicecapacityinfo-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-devicecapacityinfo-api-openapi.yml
-- filename: microsoft-azure-devicedatamodels-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Device Data Models API
-  slug: microsoft-azure-devicedatamodels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-devicedatamodels-api-openapi.yml
 - filename: microsoft-azure-deviceregistrationstate-api-openapi.yml
   format: yaml
   label: Microsoft Azure Device Registration State API
   slug: microsoft-azure-deviceregistrationstate-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-deviceregistrationstate-api-openapi.yml
-- filename: microsoft-azure-devices-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Devices API
-  slug: microsoft-azure-devices-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-devices-api-openapi.yml
 - filename: microsoft-azure-deviceservices-api-openapi.yml
   format: yaml
   label: Microsoft Azure Device Services API
@@ -2724,24 +2130,12 @@ api_specs:
   slug: microsoft-azure-devopspolicy-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-devopspolicy-api-openapi.yml
-- filename: microsoft-azure-diagnostic-settings-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Diagnostic Settings API
-  slug: microsoft-azure-diagnostic-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-diagnostic-settings-api-openapi.yml
 - filename: microsoft-azure-diagnosticoperations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Diagnostic Operations API
   slug: microsoft-azure-diagnosticoperations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-diagnosticoperations-api-openapi.yml
-- filename: microsoft-azure-diagnostics-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Diagnostics API
-  slug: microsoft-azure-diagnostics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-diagnostics-api-openapi.yml
 - filename: microsoft-azure-diagnostics-diskinspection-api-openapi.yml
   format: yaml
   label: Microsoft Azure Diagnostics Disk Inspection API
@@ -2808,12 +2202,6 @@ api_specs:
   slug: microsoft-azure-discoversolutions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-discoversolutions-api-openapi.yml
-- filename: microsoft-azure-discovery-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Discovery API
-  slug: microsoft-azure-discovery-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-discovery-api-openapi.yml
 - filename: microsoft-azure-discovery-groups-api-openapi.yml
   format: yaml
   label: Microsoft Azure Discovery Groups API
@@ -2844,12 +2232,6 @@ api_specs:
   slug: microsoft-azure-diskpoolzones-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-diskpoolzones-api-openapi.yml
-- filename: microsoft-azure-disks-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Disks API
-  slug: microsoft-azure-disks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-disks-api-openapi.yml
 - filename: microsoft-azure-dnsforwardingrulesets-api-openapi.yml
   format: yaml
   label: Microsoft Azure Dns Forwarding Rulesets API
@@ -2868,42 +2250,6 @@ api_specs:
   slug: microsoft-azure-dnssecconfigs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-dnssecconfigs-api-openapi.yml
-- filename: microsoft-azure-document-classifiers-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Document Classifiers API
-  slug: microsoft-azure-document-classifiers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-document-classifiers-api-openapi.yml
-- filename: microsoft-azure-document-classifiers-build-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Document Classifiers:build API
-  slug: microsoft-azure-document-classifiers-build-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-document-classifiers-build-api-openapi.yml
-- filename: microsoft-azure-document-models-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Document Models API
-  slug: microsoft-azure-document-models-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-document-models-api-openapi.yml
-- filename: microsoft-azure-document-models-authorize-copy-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Document Models:authorize Copy API
-  slug: microsoft-azure-document-models-authorize-copy-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-document-models-authorize-copy-api-openapi.yml
-- filename: microsoft-azure-document-models-build-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Document Models:build API
-  slug: microsoft-azure-document-models-build-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-document-models-build-api-openapi.yml
-- filename: microsoft-azure-document-models-compose-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Document Models:compose API
-  slug: microsoft-azure-document-models-compose-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-document-models-compose-api-openapi.yml
 - filename: microsoft-azure-document-translate-api-openapi.yml
   format: yaml
   label: Microsoft Azure Document:translate API
@@ -2922,30 +2268,12 @@ api_specs:
   slug: microsoft-azure-documents-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-documents-api-openapi.yml
-- filename: microsoft-azure-domain-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Domain API
-  slug: microsoft-azure-domain-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-domain-api-openapi.yml
 - filename: microsoft-azure-domainregistrationprovider-api-openapi.yml
   format: yaml
   label: Microsoft Azure Domain Registration Provider API
   slug: microsoft-azure-domainregistrationprovider-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-domainregistrationprovider-api-openapi.yml
-- filename: microsoft-azure-domains-api-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Domains API
-  slug: microsoft-azure-domains-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-domains-api-api-openapi.yml
-- filename: microsoft-azure-domains-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Domains API
-  slug: microsoft-azure-domains-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-domains-api-openapi.yml
 - filename: microsoft-azure-domaintopics-api-openapi.yml
   format: yaml
   label: Microsoft Azure Domain Topics API
@@ -2982,12 +2310,6 @@ api_specs:
   slug: microsoft-azure-dra-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-dra-api-openapi.yml
-- filename: microsoft-azure-edge-nodes-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Edge Nodes API
-  slug: microsoft-azure-edge-nodes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-edge-nodes-api-openapi.yml
 - filename: microsoft-azure-edge-site-api-openapi.yml
   format: yaml
   label: Microsoft Azure Edge Site API
@@ -3036,12 +2358,6 @@ api_specs:
   slug: microsoft-azure-elevation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-elevation-api-openapi.yml
-- filename: microsoft-azure-email-configuration-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Email Configuration API
-  slug: microsoft-azure-email-configuration-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-email-configuration-api-openapi.yml
 - filename: microsoft-azure-emailgetsendresult-api-openapi.yml
   format: yaml
   label: Microsoft Azure Email Get Send Result API
@@ -3054,12 +2370,6 @@ api_specs:
   slug: microsoft-azure-emailgetsendstatus-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-emailgetsendstatus-api-openapi.yml
-- filename: microsoft-azure-emailsend-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Email Send API
-  slug: microsoft-azure-emailsend-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-emailsend-api-openapi.yml
 - filename: microsoft-azure-embeddings-api-openapi.yml
   format: yaml
   label: Microsoft Azure Embeddings API
@@ -3072,30 +2382,12 @@ api_specs:
   slug: microsoft-azure-emergingissues-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-emergingissues-api-openapi.yml
-- filename: microsoft-azure-endpoint-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Endpoint API
-  slug: microsoft-azure-endpoint-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-endpoint-api-openapi.yml
-- filename: microsoft-azure-endpoint-settings-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Endpoint Settings API
-  slug: microsoft-azure-endpoint-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-endpoint-settings-api-openapi.yml
 - filename: microsoft-azure-endpointkeys-api-openapi.yml
   format: yaml
   label: Microsoft Azure Endpoint Keys API
   slug: microsoft-azure-endpointkeys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-endpointkeys-api-openapi.yml
-- filename: microsoft-azure-endpoints-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Endpoints API
-  slug: microsoft-azure-endpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-endpoints-api-openapi.yml
 - filename: microsoft-azure-enrollmentaccounts-api-openapi.yml
   format: yaml
   label: Microsoft Azure Enrollment Accounts API
@@ -3120,24 +2412,6 @@ api_specs:
   slug: microsoft-azure-enterpriseknowledgegraph-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-enterpriseknowledgegraph-api-openapi.yml
-- filename: microsoft-azure-entities-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Entities API
-  slug: microsoft-azure-entities-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-entities-api-openapi.yml
-- filename: microsoft-azure-entity-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Entity API
-  slug: microsoft-azure-entity-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-entity-api-openapi.yml
-- filename: microsoft-azure-entity-search-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Entity Search API
-  slug: microsoft-azure-entity-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-entity-search-api-openapi.yml
 - filename: microsoft-azure-entries-api-openapi.yml
   format: yaml
   label: Microsoft Azure Entries API
@@ -3150,30 +2424,12 @@ api_specs:
   slug: microsoft-azure-environment-definitions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-environment-definitions-api-openapi.yml
-- filename: microsoft-azure-environment-operations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Environment Operations API
-  slug: microsoft-azure-environment-operations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-environment-operations-api-openapi.yml
-- filename: microsoft-azure-environment-settings-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Environment Settings API
-  slug: microsoft-azure-environment-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-environment-settings-api-openapi.yml
 - filename: microsoft-azure-environment-types-api-openapi.yml
   format: yaml
   label: Microsoft Azure Environment Types API
   slug: microsoft-azure-environment-types-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-environment-types-api-openapi.yml
-- filename: microsoft-azure-environments-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Environments API
-  slug: microsoft-azure-environments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-environments-api-openapi.yml
 - filename: microsoft-azure-errorsummaries-api-openapi.yml
   format: yaml
   label: Microsoft Azure Error Summaries API
@@ -3216,30 +2472,12 @@ api_specs:
   slug: microsoft-azure-evaluationsv1dot1preview1-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-evaluationsv1dot1preview1-api-openapi.yml
-- filename: microsoft-azure-event-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Event API
-  slug: microsoft-azure-event-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-event-api-openapi.yml
 - filename: microsoft-azure-event-hubs-clusters-configuration-api-openapi.yml
   format: yaml
   label: Microsoft Azure Event Hubs Clusters Configuration API
   slug: microsoft-azure-event-hubs-clusters-configuration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-event-hubs-clusters-configuration-api-openapi.yml
-- filename: microsoft-azure-event-sources-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Event Sources API
-  slug: microsoft-azure-event-sources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-event-sources-api-openapi.yml
-- filename: microsoft-azure-event-subscriptions-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Event Subscriptions API
-  slug: microsoft-azure-event-subscriptions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-event-subscriptions-api-openapi.yml
 - filename: microsoft-azure-eventchannels-api-openapi.yml
   format: yaml
   label: Microsoft Azure Event Channels API
@@ -3264,18 +2502,6 @@ api_specs:
   slug: microsoft-azure-eventroutes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-eventroutes-api-openapi.yml
-- filename: microsoft-azure-events-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Events API
-  slug: microsoft-azure-events-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-events-api-openapi.yml
-- filename: microsoft-azure-events-controller-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Events Controller API
-  slug: microsoft-azure-events-controller-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-events-controller-api-openapi.yml
 - filename: microsoft-azure-eventsstore-api-openapi.yml
   format: yaml
   label: Microsoft Azure Events Store API
@@ -3288,12 +2514,6 @@ api_specs:
   slug: microsoft-azure-execution-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-execution-api-openapi.yml
-- filename: microsoft-azure-experiments-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Experiments API
-  slug: microsoft-azure-experiments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-experiments-api-openapi.yml
 - filename: microsoft-azure-exportjobsoperationresults-api-openapi.yml
   format: yaml
   label: Microsoft Azure Export Jobs Operation Results API
@@ -3306,12 +2526,6 @@ api_specs:
   slug: microsoft-azure-exposurecontrol-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-exposurecontrol-api-openapi.yml
-- filename: microsoft-azure-expressroute-circuits-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure ExpressRoute Circuits API
-  slug: microsoft-azure-expressroute-circuits-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-expressroute-circuits-api-openapi.yml
 - filename: microsoft-azure-expressroutecircuitauthorizations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Express Route Circuit Authorizations API
@@ -3384,12 +2598,6 @@ api_specs:
   slug: microsoft-azure-extension-operation-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-extension-operation-status-api-openapi.yml
-- filename: microsoft-azure-extensions-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Extensions API
-  slug: microsoft-azure-extensions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-extensions-api-openapi.yml
 - filename: microsoft-azure-fabric-api-openapi.yml
   format: yaml
   label: Microsoft Azure Fabric API
@@ -3420,18 +2628,6 @@ api_specs:
   slug: microsoft-azure-farmequipments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-farmequipments-api-openapi.yml
-- filename: microsoft-azure-farmoperations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Farm Operations API
-  slug: microsoft-azure-farmoperations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-farmoperations-api-openapi.yml
-- filename: microsoft-azure-farms-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Farms API
-  slug: microsoft-azure-farms-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-farms-api-openapi.yml
 - filename: microsoft-azure-faults-api-openapi.yml
   format: yaml
   label: Microsoft Azure Faults API
@@ -3456,24 +2652,12 @@ api_specs:
   slug: microsoft-azure-featuresupport-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-featuresupport-api-openapi.yml
-- filename: microsoft-azure-feedback-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Feedback API
-  slug: microsoft-azure-feedback-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-feedback-api-openapi.yml
 - filename: microsoft-azure-fetchsecondaryrecoverypoints-api-openapi.yml
   format: yaml
   label: Microsoft Azure Fetch Secondary Recovery Points API
   slug: microsoft-azure-fetchsecondaryrecoverypoints-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-fetchsecondaryrecoverypoints-api-openapi.yml
-- filename: microsoft-azure-fields-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Fields API
-  slug: microsoft-azure-fields-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-fields-api-openapi.yml
 - filename: microsoft-azure-file-and-directory-operations-api-openapi.yml
   format: yaml
   label: Microsoft Azure File and Directory Operations API
@@ -3492,30 +2676,6 @@ api_specs:
   slug: microsoft-azure-file-locks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-file-locks-api-openapi.yml
-- filename: microsoft-azure-file-servers-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure File Servers API
-  slug: microsoft-azure-file-servers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-file-servers-api-openapi.yml
-- filename: microsoft-azure-file-shares-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure File Shares API
-  slug: microsoft-azure-file-shares-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-file-shares-api-openapi.yml
-- filename: microsoft-azure-file-uploads-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure File Uploads API
-  slug: microsoft-azure-file-uploads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-file-uploads-api-openapi.yml
-- filename: microsoft-azure-files-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Files API
-  slug: microsoft-azure-files-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-files-api-openapi.yml
 - filename: microsoft-azure-filesystem-api-openapi.yml
   format: yaml
   label: Microsoft Azure Filesystem API
@@ -3564,24 +2724,12 @@ api_specs:
   slug: microsoft-azure-findsimilars-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-findsimilars-api-openapi.yml
-- filename: microsoft-azure-fine-tunes-api-openapi.yml
-  format: yaml
-  label: 'Microsoft Azure Fine Tunes: API'
-  slug: microsoft-azure-fine-tunes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-fine-tunes-api-openapi.yml
 - filename: microsoft-azure-fine-tuning-api-openapi.yml
   format: yaml
   label: Microsoft Azure Fine Tuning API
   slug: microsoft-azure-fine-tuning-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-fine-tuning-api-openapi.yml
-- filename: microsoft-azure-firewall-rules-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Firewall Rules API
-  slug: microsoft-azure-firewall-rules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-firewall-rules-api-openapi.yml
 - filename: microsoft-azure-firewalls-api-openapi.yml
   format: yaml
   label: Microsoft Azure Firewalls API
@@ -3660,12 +2808,6 @@ api_specs:
   slug: microsoft-azure-formulas-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-formulas-api-openapi.yml
-- filename: microsoft-azure-forwarding-rules-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Forwarding Rules API
-  slug: microsoft-azure-forwarding-rules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-forwarding-rules-api-openapi.yml
 - filename: microsoft-azure-fqdnlistglobalrulestack-api-openapi.yml
   format: yaml
   label: Microsoft Azure Fqdn List Global Rulestack API
@@ -3708,12 +2850,6 @@ api_specs:
   slug: microsoft-azure-galleryapplicationversions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-galleryapplicationversions-api-openapi.yml
-- filename: microsoft-azure-galleryimages-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Gallery Images API
-  slug: microsoft-azure-galleryimages-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-galleryimages-api-openapi.yml
 - filename: microsoft-azure-galleryimageversions-api-openapi.yml
   format: yaml
   label: Microsoft Azure Gallery Image Versions API
@@ -3738,12 +2874,6 @@ api_specs:
   slug: microsoft-azure-general-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-general-api-openapi.yml
-- filename: microsoft-azure-generate-thumbnail-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Generate Thumbnail API
-  slug: microsoft-azure-generate-thumbnail-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-generate-thumbnail-api-openapi.yml
 - filename: microsoft-azure-geocode-api-openapi.yml
   format: yaml
   label: Microsoft Azure Geocode API
@@ -3756,12 +2886,6 @@ api_specs:
   slug: microsoft-azure-geolocation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-geolocation-api-openapi.yml
-- filename: microsoft-azure-get-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Get API
-  slug: microsoft-azure-get-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-get-api-openapi.yml
 - filename: microsoft-azure-get-metadata-information-api-openapi.yml
   format: yaml
   label: Microsoft Azure Get Metadata Information API
@@ -3870,12 +2994,6 @@ api_specs:
   slug: microsoft-azure-getoperationresult-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-getoperationresult-api-openapi.yml
-- filename: microsoft-azure-getprivatednszonesuffix-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Get Private Dns Zone Suffix API
-  slug: microsoft-azure-getprivatednszonesuffix-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-getprivatednszonesuffix-api-openapi.yml
 - filename: microsoft-azure-getsnapshot-api-openapi.yml
   format: yaml
   label: Microsoft Azure Get Snapshot API
@@ -3888,12 +3006,6 @@ api_specs:
   slug: microsoft-azure-githuboauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-githuboauth-api-openapi.yml
-- filename: microsoft-azure-global-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Global API
-  slug: microsoft-azure-global-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-global-api-openapi.yml
 - filename: microsoft-azure-global-communications-site-api-openapi.yml
   format: yaml
   label: Microsoft Azure Global Communications Site API
@@ -3942,12 +3054,6 @@ api_specs:
   slug: microsoft-azure-globalusers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-globalusers-api-openapi.yml
-- filename: microsoft-azure-glossary-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Glossary API
-  slug: microsoft-azure-glossary-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-glossary-api-openapi.yml
 - filename: microsoft-azure-gov-api-openapi.yml
   format: yaml
   label: Microsoft Azure Gov API
@@ -3966,36 +3072,12 @@ api_specs:
   slug: microsoft-azure-grants-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-grants-api-openapi.yml
-- filename: microsoft-azure-graph-query-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Graph Query API
-  slug: microsoft-azure-graph-query-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-graph-query-api-openapi.yml
-- filename: microsoft-azure-groundstation-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Groundstation API
-  slug: microsoft-azure-groundstation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-groundstation-api-openapi.yml
-- filename: microsoft-azure-group-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Group API
-  slug: microsoft-azure-group-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-group-api-openapi.yml
 - filename: microsoft-azure-group-id-list-for-ldap-user-api-openapi.yml
   format: yaml
   label: Microsoft Azure Group ID List for LDAP User API
   slug: microsoft-azure-group-id-list-for-ldap-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-group-id-list-for-ldap-user-api-openapi.yml
-- filename: microsoft-azure-group-user-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Group User API
-  slug: microsoft-azure-group-user-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-group-user-api-openapi.yml
 - filename: microsoft-azure-groupowners-api-openapi.yml
   format: yaml
   label: Microsoft Azure Group Owners API
@@ -4014,12 +3096,6 @@ api_specs:
   slug: microsoft-azure-groupsowners-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-groupsowners-api-openapi.yml
-- filename: microsoft-azure-guestagents-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Guest Agents API
-  slug: microsoft-azure-guestagents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-guestagents-api-openapi.yml
 - filename: microsoft-azure-guestconfigurationassignmenthcrpreports-api-openapi.yml
   format: yaml
   label: Microsoft Azure Guest Configuration Assignment HCRP Reports API
@@ -4086,12 +3162,6 @@ api_specs:
   slug: microsoft-azure-hardwarecomponentgroups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-hardwarecomponentgroups-api-openapi.yml
-- filename: microsoft-azure-harvestdata-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Harvest Data API
-  slug: microsoft-azure-harvestdata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-harvestdata-api-openapi.yml
 - filename: microsoft-azure-hcireports-api-openapi.yml
   format: yaml
   label: Microsoft Azure HCI Reports API
@@ -4110,12 +3180,6 @@ api_specs:
   slug: microsoft-azure-hcxenterprisesites-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-hcxenterprisesites-api-openapi.yml
-- filename: microsoft-azure-heat-maps-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Heat Maps API
-  slug: microsoft-azure-heat-maps-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-heat-maps-api-openapi.yml
 - filename: microsoft-azure-hook-api-openapi.yml
   format: yaml
   label: Microsoft Azure Hook API
@@ -4134,18 +3198,6 @@ api_specs:
   slug: microsoft-azure-hostpool-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-hostpool-api-openapi.yml
-- filename: microsoft-azure-hosts-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Hosts API
-  slug: microsoft-azure-hosts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-hosts-api-openapi.yml
-- filename: microsoft-azure-hubs-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Hubs API
-  slug: microsoft-azure-hubs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-hubs-api-openapi.yml
 - filename: microsoft-azure-hybrid-use-benefit-api-openapi.yml
   format: yaml
   label: Microsoft Azure Hybrid Use Benefit API
@@ -4164,12 +3216,6 @@ api_specs:
   slug: microsoft-azure-hybrid-use-benefits-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-hybrid-use-benefits-api-openapi.yml
-- filename: microsoft-azure-hybrididentitymetadata-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Hybrid Identity Metadata API
-  slug: microsoft-azure-hybrididentitymetadata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-hybrididentitymetadata-api-openapi.yml
 - filename: microsoft-azure-hyperdriveexperiment-api-openapi.yml
   format: yaml
   label: Microsoft Azure Hyper Drive Experiment API
@@ -4278,24 +3324,6 @@ api_specs:
   slug: microsoft-azure-image-analyze-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-image-analyze-api-openapi.yml
-- filename: microsoft-azure-image-api-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Image API
-  slug: microsoft-azure-image-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-image-api-api-openapi.yml
-- filename: microsoft-azure-image-processing-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Image Processing API
-  slug: microsoft-azure-image-processing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-image-processing-api-openapi.yml
-- filename: microsoft-azure-image-search-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Image Search API
-  slug: microsoft-azure-image-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-image-search-api-openapi.yml
 - filename: microsoft-azure-imagedetailsearch-api-openapi.yml
   format: yaml
   label: Microsoft Azure Image Detail Search API
@@ -4308,30 +3336,12 @@ api_specs:
   slug: microsoft-azure-imagemoderation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-imagemoderation-api-openapi.yml
-- filename: microsoft-azure-imagepredictionapi-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Image Prediction API
-  slug: microsoft-azure-imagepredictionapi-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-imagepredictionapi-api-openapi.yml
-- filename: microsoft-azure-imageregionproposalapi-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Image Region Proposal API
-  slug: microsoft-azure-imageregionproposalapi-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-imageregionproposalapi-api-openapi.yml
 - filename: microsoft-azure-imageretrieval-api-openapi.yml
   format: yaml
   label: Microsoft Azure Image Retrieval API
   slug: microsoft-azure-imageretrieval-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-imageretrieval-api-openapi.yml
-- filename: microsoft-azure-images-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Images API
-  slug: microsoft-azure-images-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-images-api-openapi.yml
 - filename: microsoft-azure-imagestore-api-openapi.yml
   format: yaml
   label: Microsoft Azure Image Store API
@@ -4350,18 +3360,6 @@ api_specs:
   slug: microsoft-azure-imagevisualsearch-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-imagevisualsearch-api-openapi.yml
-- filename: microsoft-azure-import-export-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Import Export API
-  slug: microsoft-azure-import-export-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-import-export-api-openapi.yml
-- filename: microsoft-azure-import-jobs-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Import Jobs API
-  slug: microsoft-azure-import-jobs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-import-jobs-api-openapi.yml
 - filename: microsoft-azure-importcollectorsoperations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Import Collectors Operations API
@@ -4398,12 +3396,6 @@ api_specs:
   slug: microsoft-azure-indexers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-indexers-api-openapi.yml
-- filename: microsoft-azure-indexes-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Indexes API
-  slug: microsoft-azure-indexes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-indexes-api-openapi.yml
 - filename: microsoft-azure-individualenrollment-api-openapi.yml
   format: yaml
   label: Microsoft Azure Individual Enrollment API
@@ -4422,54 +3414,24 @@ api_specs:
   slug: microsoft-azure-infrastructure-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-infrastructure-api-openapi.yml
-- filename: microsoft-azure-infrastructure-resources-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Infrastructure Resources API
-  slug: microsoft-azure-infrastructure-resources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-infrastructure-resources-api-openapi.yml
 - filename: microsoft-azure-ingestion-api-openapi.yml
   format: yaml
   label: Microsoft Azure Ingestion API
   slug: microsoft-azure-ingestion-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-ingestion-api-openapi.yml
-- filename: microsoft-azure-ingestion-status-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure ingestion > status API
-  slug: microsoft-azure-ingestion-status-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-ingestion-status-api-openapi.yml
 - filename: microsoft-azure-ingestionjob-api-openapi.yml
   format: yaml
   label: Microsoft Azure Ingestion Job API
   slug: microsoft-azure-ingestionjob-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-ingestionjob-api-openapi.yml
-- filename: microsoft-azure-insightattachments-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Insight Attachments API
-  slug: microsoft-azure-insightattachments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-insightattachments-api-openapi.yml
-- filename: microsoft-azure-insights-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Insights API
-  slug: microsoft-azure-insights-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-insights-api-openapi.yml
 - filename: microsoft-azure-instance-api-openapi.yml
   format: yaml
   label: Microsoft Azure Instance API
   slug: microsoft-azure-instance-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-instance-api-openapi.yml
-- filename: microsoft-azure-instances-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Instances API
-  slug: microsoft-azure-instances-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-instances-api-openapi.yml
 - filename: microsoft-azure-integrationaccountagreements-api-openapi.yml
   format: yaml
   label: Microsoft Azure Integration Account Agreements API
@@ -4536,12 +3498,6 @@ api_specs:
   slug: microsoft-azure-interactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-interactions-api-openapi.yml
-- filename: microsoft-azure-inventory-items-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Inventory Items API
-  slug: microsoft-azure-inventory-items-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-inventory-items-api-openapi.yml
 - filename: microsoft-azure-invitation-api-openapi.yml
   format: yaml
   label: Microsoft Azure Invitation API
@@ -4590,24 +3546,6 @@ api_specs:
   slug: microsoft-azure-items-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-items-api-openapi.yml
-- filename: microsoft-azure-job-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Job API
-  slug: microsoft-azure-job-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-job-api-openapi.yml
-- filename: microsoft-azure-job-definitions-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Job Definitions API
-  slug: microsoft-azure-job-definitions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-job-definitions-api-openapi.yml
-- filename: microsoft-azure-job-details-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Job Details API
-  slug: microsoft-azure-job-details-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-job-details-api-openapi.yml
 - filename: microsoft-azure-jobcancellations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Job Cancellations API
@@ -4632,18 +3570,6 @@ api_specs:
   slug: microsoft-azure-jobruns-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-jobruns-api-openapi.yml
-- filename: microsoft-azure-jobs-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Jobs API
-  slug: microsoft-azure-jobs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-jobs-api-openapi.yml
-- filename: microsoft-azure-jobschedules-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Jobschedules API
-  slug: microsoft-azure-jobschedules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-jobschedules-api-openapi.yml
 - filename: microsoft-azure-joinrequest-api-openapi.yml
   format: yaml
   label: Microsoft Azure Join Request API
@@ -4674,30 +3600,12 @@ api_specs:
   slug: microsoft-azure-keyphrases-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-keyphrases-api-openapi.yml
-- filename: microsoft-azure-keys-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Keys API
-  slug: microsoft-azure-keys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-keys-api-openapi.yml
-- filename: microsoft-azure-keyvalues-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Key Values API
-  slug: microsoft-azure-keyvalues-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-keyvalues-api-openapi.yml
 - filename: microsoft-azure-keyvault-api-openapi.yml
   format: yaml
   label: Microsoft Azure Key Vault API
   slug: microsoft-azure-keyvault-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-keyvault-api-openapi.yml
-- filename: microsoft-azure-knowledge-bases-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Knowledge Bases API
-  slug: microsoft-azure-knowledge-bases-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-knowledge-bases-api-openapi.yml
 - filename: microsoft-azure-kpi-api-openapi.yml
   format: yaml
   label: Microsoft Azure Kpi API
@@ -4722,24 +3630,6 @@ api_specs:
   slug: microsoft-azure-labaccounts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-labaccounts-api-openapi.yml
-- filename: microsoft-azure-labels-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Labels API
-  slug: microsoft-azure-labels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-labels-api-openapi.yml
-- filename: microsoft-azure-labs-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Labs API
-  slug: microsoft-azure-labs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-labs-api-openapi.yml
-- filename: microsoft-azure-languages-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Languages API
-  slug: microsoft-azure-languages-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-languages-api-openapi.yml
 - filename: microsoft-azure-largefacelists-api-openapi.yml
   format: yaml
   label: Microsoft Azure Largefacelists API
@@ -4770,18 +3660,6 @@ api_specs:
   slug: microsoft-azure-legacypeerings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-legacypeerings-api-openapi.yml
-- filename: microsoft-azure-lineage-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Lineage API
-  slug: microsoft-azure-lineage-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-lineage-api-openapi.yml
-- filename: microsoft-azure-linkedresources-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Linked Resources API
-  slug: microsoft-azure-linkedresources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-linkedresources-api-openapi.yml
 - filename: microsoft-azure-linkers-api-openapi.yml
   format: yaml
   label: Microsoft Azure Linkers API
@@ -4836,18 +3714,6 @@ api_specs:
   slug: microsoft-azure-listsnapshots-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-listsnapshots-api-openapi.yml
-- filename: microsoft-azure-load-balancers-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Load Balancers API
-  slug: microsoft-azure-load-balancers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-load-balancers-api-openapi.yml
-- filename: microsoft-azure-load-tests-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Load Tests API
-  slug: microsoft-azure-load-tests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-load-tests-api-openapi.yml
 - filename: microsoft-azure-localnetworkgateways-api-openapi.yml
   format: yaml
   label: Microsoft Azure Local Network Gateways API
@@ -4872,12 +3738,6 @@ api_specs:
   slug: microsoft-azure-localsearch-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-localsearch-api-openapi.yml
-- filename: microsoft-azure-location-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Location API
-  slug: microsoft-azure-location-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-location-api-openapi.yml
 - filename: microsoft-azure-locationbasedcapabilities-api-openapi.yml
   format: yaml
   label: Microsoft Azure Location Based Capabilities API
@@ -4908,12 +3768,6 @@ api_specs:
   slug: microsoft-azure-locationbasedrecommendedactionsessionsresult-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-locationbasedrecommendedactionsessionsresult-api-openapi.yml
-- filename: microsoft-azure-locations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Locations API
-  slug: microsoft-azure-locations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-locations-api-openapi.yml
 - filename: microsoft-azure-locationusage-api-openapi.yml
   format: yaml
   label: Microsoft Azure Location Usage API
@@ -4944,42 +3798,18 @@ api_specs:
   slug: microsoft-azure-long-running-operations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-long-running-operations-api-openapi.yml
-- filename: microsoft-azure-machine-groups-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Machine Groups API
-  slug: microsoft-azure-machine-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-machine-groups-api-openapi.yml
-- filename: microsoft-azure-machineextensions-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Machine Extensions API
-  slug: microsoft-azure-machineextensions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-machineextensions-api-openapi.yml
 - filename: microsoft-azure-machineextensions-upgrade-api-openapi.yml
   format: yaml
   label: Microsoft Azure MachineExtensions Upgrade API
   slug: microsoft-azure-machineextensions-upgrade-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-machineextensions-upgrade-api-openapi.yml
-- filename: microsoft-azure-machinelearningcomputeoperations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Machine Learning Compute Operations API
-  slug: microsoft-azure-machinelearningcomputeoperations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-machinelearningcomputeoperations-api-openapi.yml
 - filename: microsoft-azure-machines-api-openapi.yml
   format: yaml
   label: Microsoft Azure Machines API
   slug: microsoft-azure-machines-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-machines-api-openapi.yml
-- filename: microsoft-azure-machinescontroller-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Machines Controller API
-  slug: microsoft-azure-machinescontroller-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-machinescontroller-api-openapi.yml
 - filename: microsoft-azure-machinesoperations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Machines Operations API
@@ -5076,36 +3906,12 @@ api_specs:
   slug: microsoft-azure-managementgroups-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-managementgroups-api-openapi.yml
-- filename: microsoft-azure-managementzones-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Management Zones API
-  slug: microsoft-azure-managementzones-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-managementzones-api-openapi.yml
-- filename: microsoft-azure-managers-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Managers API
-  slug: microsoft-azure-managers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-managers-api-openapi.yml
-- filename: microsoft-azure-manifest-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Manifest API
-  slug: microsoft-azure-manifest-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-manifest-api-openapi.yml
 - filename: microsoft-azure-map-api-openapi.yml
   format: yaml
   label: Microsoft Azure Map API
   slug: microsoft-azure-map-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-map-api-openapi.yml
-- filename: microsoft-azure-map-data-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Map Data API
-  slug: microsoft-azure-map-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-map-data-api-openapi.yml
 - filename: microsoft-azure-maps-api-openapi.yml
   format: yaml
   label: Microsoft Azure Maps API
@@ -5232,36 +4038,12 @@ api_specs:
   slug: microsoft-azure-metadata-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-metadata-api-openapi.yml
-- filename: microsoft-azure-metadata-policy-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Metadata Policy API
-  slug: microsoft-azure-metadata-policy-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-metadata-policy-api-openapi.yml
-- filename: microsoft-azure-metadata-roles-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Metadata Roles API
-  slug: microsoft-azure-metadata-roles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-metadata-roles-api-openapi.yml
 - filename: microsoft-azure-metric-api-openapi.yml
   format: yaml
   label: Microsoft Azure Metric API
   slug: microsoft-azure-metric-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-metric-api-openapi.yml
-- filename: microsoft-azure-metric-definitions-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Metric Definitions API
-  slug: microsoft-azure-metric-definitions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-metric-definitions-api-openapi.yml
-- filename: microsoft-azure-metrics-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Metrics API
-  slug: microsoft-azure-metrics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-metrics-api-openapi.yml
 - filename: microsoft-azure-microsoft-azure-azure-blob-storage-api-api-openapi.yml
   format: yaml
   label: Microsoft Azure Microsoft Azure Azure Blob Storage API
@@ -5310,30 +4092,12 @@ api_specs:
   slug: microsoft-azure-migrationservices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-migrationservices-api-openapi.yml
-- filename: microsoft-azure-model-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Model API
-  slug: microsoft-azure-model-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-model-api-openapi.yml
-- filename: microsoft-azure-model-management-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Model Management API
-  slug: microsoft-azure-model-management-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-model-management-api-openapi.yml
 - filename: microsoft-azure-modelinference-api-openapi.yml
   format: yaml
   label: Microsoft Azure Model Inference API
   slug: microsoft-azure-modelinference-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-modelinference-api-openapi.yml
-- filename: microsoft-azure-models-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Models API
-  slug: microsoft-azure-models-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-models-api-openapi.yml
 - filename: microsoft-azure-modelv1dot1preview3-api-openapi.yml
   format: yaml
   label: Microsoft Azure Model V1Dot1 Preview3 API
@@ -5358,12 +4122,6 @@ api_specs:
   slug: microsoft-azure-mongoclusters-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-mongoclusters-api-openapi.yml
-- filename: microsoft-azure-monitored-resources-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Monitored Resources API
-  slug: microsoft-azure-monitored-resources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-monitored-resources-api-openapi.yml
 - filename: microsoft-azure-monitoredsubscriptions-api-openapi.yml
   format: yaml
   label: Microsoft Azure Monitored Subscriptions API
@@ -5382,18 +4140,6 @@ api_specs:
   slug: microsoft-azure-monitoringconfig-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-monitoringconfig-api-openapi.yml
-- filename: microsoft-azure-monitors-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Monitors API
-  slug: microsoft-azure-monitors-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-monitors-api-openapi.yml
-- filename: microsoft-azure-monitorsresource-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Monitors Resource API
-  slug: microsoft-azure-monitorsresource-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-monitorsresource-api-openapi.yml
 - filename: microsoft-azure-monitorupgradableversions-api-openapi.yml
   format: yaml
   label: Microsoft Azure Monitor Upgradable Versions API
@@ -5466,24 +4212,12 @@ api_specs:
   slug: microsoft-azure-multivariate-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-multivariate-api-openapi.yml
-- filename: microsoft-azure-nameavailability-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Name Availability API
-  slug: microsoft-azure-nameavailability-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-nameavailability-api-openapi.yml
 - filename: microsoft-azure-namedvalue-api-openapi.yml
   format: yaml
   label: Microsoft Azure Named Value API
   slug: microsoft-azure-namedvalue-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-namedvalue-api-openapi.yml
-- filename: microsoft-azure-namespaces-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Namespaces API
-  slug: microsoft-azure-namespaces-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-namespaces-api-openapi.yml
 - filename: microsoft-azure-netapp-accounts-api-openapi.yml
   format: yaml
   label: Microsoft Azure NetApp Accounts API
@@ -5502,12 +4236,6 @@ api_specs:
   slug: microsoft-azure-network-connections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-network-connections-api-openapi.yml
-- filename: microsoft-azure-network-interfaces-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Network Interfaces API
-  slug: microsoft-azure-network-interfaces-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-network-interfaces-api-openapi.yml
 - filename: microsoft-azure-network-settings-api-openapi.yml
   format: yaml
   label: Microsoft Azure Network Settings API
@@ -5598,18 +4326,6 @@ api_specs:
   slug: microsoft-azure-networksecurityperimeters-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-networksecurityperimeters-api-openapi.yml
-- filename: microsoft-azure-news-category-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure News Category API
-  slug: microsoft-azure-news-category-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-news-category-api-openapi.yml
-- filename: microsoft-azure-news-search-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure News Search API
-  slug: microsoft-azure-news-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-news-search-api-openapi.yml
 - filename: microsoft-azure-newstrendingtopics-api-openapi.yml
   format: yaml
   label: Microsoft Azure News Trending Topics API
@@ -5640,12 +4356,6 @@ api_specs:
   slug: microsoft-azure-node-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-node-api-openapi.yml
-- filename: microsoft-azure-node-type-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Node Type API
-  slug: microsoft-azure-node-type-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-node-type-api-openapi.yml
 - filename: microsoft-azure-nodecounts-api-openapi.yml
   format: yaml
   label: Microsoft Azure Nodecounts API
@@ -5658,18 +4368,6 @@ api_specs:
   slug: microsoft-azure-nodes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-nodes-api-openapi.yml
-- filename: microsoft-azure-notification-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Notification API
-  slug: microsoft-azure-notification-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-notification-api-openapi.yml
-- filename: microsoft-azure-notification-channels-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Notification Channels API
-  slug: microsoft-azure-notification-channels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-notification-channels-api-openapi.yml
 - filename: microsoft-azure-notificationhubs-api-openapi.yml
   format: yaml
   label: Microsoft Azure Notification Hubs API
@@ -5754,12 +4452,6 @@ api_specs:
   slug: microsoft-azure-nssfdeployments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-nssfdeployments-api-openapi.yml
-- filename: microsoft-azure-number-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Number API
-  slug: microsoft-azure-number-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-number-api-openapi.yml
 - filename: microsoft-azure-number-verification-api-openapi.yml
   format: yaml
   label: Microsoft Azure Number Verification API
@@ -5772,30 +4464,6 @@ api_specs:
   slug: microsoft-azure-numberroutingvalidation-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-numberroutingvalidation-api-openapi.yml
-- filename: microsoft-azure-numbers-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Numbers API
-  slug: microsoft-azure-numbers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-numbers-api-openapi.yml
-- filename: microsoft-azure-nutrientanalyses-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Nutrient Analyses API
-  slug: microsoft-azure-nutrientanalyses-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-nutrientanalyses-api-openapi.yml
-- filename: microsoft-azure-oauth-providers-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure OAuth Providers API
-  slug: microsoft-azure-oauth-providers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-oauth-providers-api-openapi.yml
-- filename: microsoft-azure-oauth-tokens-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure OAuth Tokens API
-  slug: microsoft-azure-oauth-tokens-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-oauth-tokens-api-openapi.yml
 - filename: microsoft-azure-oauth2permissiongrant-create-api-openapi.yml
   format: yaml
   label: Microsoft Azure O Auth2 Permission Grant Create API
@@ -5838,12 +4506,6 @@ api_specs:
   slug: microsoft-azure-oepresourcepartition-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-oepresourcepartition-api-openapi.yml
-- filename: microsoft-azure-oncophenotype-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Onco Phenotype API
-  slug: microsoft-azure-oncophenotype-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-oncophenotype-api-openapi.yml
 - filename: microsoft-azure-openaiintegration-api-openapi.yml
   format: yaml
   label: Microsoft Azure Open AI Integration API
@@ -5862,30 +4524,12 @@ api_specs:
   slug: microsoft-azure-openshiftclusters-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-openshiftclusters-api-openapi.yml
-- filename: microsoft-azure-operation-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Operation API
-  slug: microsoft-azure-operation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-operation-api-openapi.yml
 - filename: microsoft-azure-operation-status-api-openapi.yml
   format: yaml
   label: Microsoft Azure Operation Status API
   slug: microsoft-azure-operation-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-operation-status-api-openapi.yml
-- filename: microsoft-azure-operationalizationclusters-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Operationalization Clusters API
-  slug: microsoft-azure-operationalizationclusters-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-operationalizationclusters-api-openapi.yml
-- filename: microsoft-azure-operationresults-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Operation Results API
-  slug: microsoft-azure-operationresults-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-operationresults-api-openapi.yml
 - filename: microsoft-azure-operations-in-a-cluster-api-openapi.yml
   format: yaml
   label: Microsoft Azure Operations in a Cluster API
@@ -5898,12 +4542,6 @@ api_specs:
   slug: microsoft-azure-operationsdiscovery-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-operationsdiscovery-api-openapi.yml
-- filename: microsoft-azure-operationsstatus-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Operations Status API
-  slug: microsoft-azure-operationsstatus-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-operationsstatus-api-openapi.yml
 - filename: microsoft-azure-operator-api-openapi.yml
   format: yaml
   label: Microsoft Azure Operator API
@@ -5928,12 +4566,6 @@ api_specs:
   slug: microsoft-azure-order-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-order-api-openapi.yml
-- filename: microsoft-azure-order-items-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Order Items API
-  slug: microsoft-azure-order-items-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-order-items-api-openapi.yml
 - filename: microsoft-azure-orders-api-openapi.yml
   format: yaml
   label: Microsoft Azure Orders API
@@ -5946,12 +4578,6 @@ api_specs:
   slug: microsoft-azure-organization-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-organization-api-openapi.yml
-- filename: microsoft-azure-organizations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Organizations API
-  slug: microsoft-azure-organizations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-organizations-api-openapi.yml
 - filename: microsoft-azure-origingroups-api-openapi.yml
   format: yaml
   label: Microsoft Azure Origin Groups API
@@ -5976,12 +4602,6 @@ api_specs:
   slug: microsoft-azure-outboundendpoints-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-outboundendpoints-api-openapi.yml
-- filename: microsoft-azure-outboundnetworkdependenciesendpoints-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Outbound Network Dependencies Endpoints API
-  slug: microsoft-azure-outboundnetworkdependenciesendpoints-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-outboundnetworkdependenciesendpoints-api-openapi.yml
 - filename: microsoft-azure-p2svpngateways-api-openapi.yml
   format: yaml
   label: Microsoft Azure P2S Vpn Gateways API
@@ -6000,18 +4620,6 @@ api_specs:
   slug: microsoft-azure-parameters-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-parameters-api-openapi.yml
-- filename: microsoft-azure-participants-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Participants API
-  slug: microsoft-azure-participants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-participants-api-openapi.yml
-- filename: microsoft-azure-parties-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Parties API
-  slug: microsoft-azure-parties-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-parties-api-openapi.yml
 - filename: microsoft-azure-partition-api-openapi.yml
   format: yaml
   label: Microsoft Azure Partition API
@@ -6024,12 +4632,6 @@ api_specs:
   slug: microsoft-azure-partner-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-partner-api-openapi.yml
-- filename: microsoft-azure-partner-configurations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Partner Configurations API
-  slug: microsoft-azure-partner-configurations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-partner-configurations-api-openapi.yml
 - filename: microsoft-azure-partnerdestinations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Partner Destinations API
@@ -6090,12 +4692,6 @@ api_specs:
   slug: microsoft-azure-patienttimeline-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-patienttimeline-api-openapi.yml
-- filename: microsoft-azure-payment-methods-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Payment Methods API
-  slug: microsoft-azure-payment-methods-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-payment-methods-api-openapi.yml
 - filename: microsoft-azure-peerasns-api-openapi.yml
   format: yaml
   label: Microsoft Azure Peer Asns API
@@ -6138,12 +4734,6 @@ api_specs:
   slug: microsoft-azure-peeringservices-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-peeringservices-api-openapi.yml
-- filename: microsoft-azure-person-groups-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Person Groups API
-  slug: microsoft-azure-person-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-person-groups-api-openapi.yml
 - filename: microsoft-azure-personalvoice-api-openapi.yml
   format: yaml
   label: Microsoft Azure Personal Voice API
@@ -6162,12 +4752,6 @@ api_specs:
   slug: microsoft-azure-pipeline-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-pipeline-api-openapi.yml
-- filename: microsoft-azure-pipelines-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Pipelines API
-  slug: microsoft-azure-pipelines-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-pipelines-api-openapi.yml
 - filename: microsoft-azure-pipelinetemplatedefinitions-api-openapi.yml
   format: yaml
   label: Microsoft Azure Pipeline Template Definitions API
@@ -6180,42 +4764,18 @@ api_specs:
   slug: microsoft-azure-plan-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-plan-api-openapi.yml
-- filename: microsoft-azure-plantingdata-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Planting Data API
-  slug: microsoft-azure-plantingdata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-plantingdata-api-openapi.yml
-- filename: microsoft-azure-planttissueanalyses-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Plant Tissue Analyses API
-  slug: microsoft-azure-planttissueanalyses-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-planttissueanalyses-api-openapi.yml
 - filename: microsoft-azure-policies-api-openapi.yml
   format: yaml
   label: Microsoft Azure Policies API
   slug: microsoft-azure-policies-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-policies-api-openapi.yml
-- filename: microsoft-azure-policy-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Policy API
-  slug: microsoft-azure-policy-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-policy-api-openapi.yml
 - filename: microsoft-azure-policy-management-certificates-api-openapi.yml
   format: yaml
   label: Microsoft Azure Policy Management Certificates API
   slug: microsoft-azure-policy-management-certificates-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-policy-management-certificates-api-openapi.yml
-- filename: microsoft-azure-policy-sets-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Policy Sets API
-  slug: microsoft-azure-policy-sets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-policy-sets-api-openapi.yml
 - filename: microsoft-azure-policyelements-api-openapi.yml
   format: yaml
   label: Microsoft Azure Policy Elements API
@@ -6252,12 +4812,6 @@ api_specs:
   slug: microsoft-azure-pool-change-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-pool-change-api-openapi.yml
-- filename: microsoft-azure-pools-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Pools API
-  slug: microsoft-azure-pools-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-pools-api-openapi.yml
 - filename: microsoft-azure-poolusagemetrics-api-openapi.yml
   format: yaml
   label: Microsoft Azure Poolusagemetrics API
@@ -6336,12 +4890,6 @@ api_specs:
   slug: microsoft-azure-predictions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-predictions-api-openapi.yml
-- filename: microsoft-azure-predictionsapi-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Predictions API
-  slug: microsoft-azure-predictionsapi-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-predictionsapi-api-openapi.yml
 - filename: microsoft-azure-prefixlistglobalrulestack-api-openapi.yml
   format: yaml
   label: Microsoft Azure Prefix List Global Rulestack API
@@ -6360,48 +4908,12 @@ api_specs:
   slug: microsoft-azure-prerules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-prerules-api-openapi.yml
-- filename: microsoft-azure-prescriptionmaps-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Prescription Maps API
-  slug: microsoft-azure-prescriptionmaps-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-prescriptionmaps-api-openapi.yml
-- filename: microsoft-azure-prescriptions-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Prescriptions API
-  slug: microsoft-azure-prescriptions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-prescriptions-api-openapi.yml
 - filename: microsoft-azure-pricesheet-api-openapi.yml
   format: yaml
   label: Microsoft Azure Price Sheet API
   slug: microsoft-azure-pricesheet-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-pricesheet-api-openapi.yml
-- filename: microsoft-azure-private-endpoint-connection-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Private Endpoint Connection API
-  slug: microsoft-azure-private-endpoint-connection-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-private-endpoint-connection-api-openapi.yml
-- filename: microsoft-azure-private-endpoint-connections-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Private Endpoint Connections API
-  slug: microsoft-azure-private-endpoint-connections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-private-endpoint-connections-api-openapi.yml
-- filename: microsoft-azure-private-link-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Private Link API
-  slug: microsoft-azure-private-link-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-private-link-api-openapi.yml
-- filename: microsoft-azure-privateclouds-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Private Clouds API
-  slug: microsoft-azure-privateclouds-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-privateclouds-api-openapi.yml
 - filename: microsoft-azure-privateendpoint-api-openapi.yml
   format: yaml
   label: Microsoft Azure Private Endpoint API
@@ -6414,12 +4926,6 @@ api_specs:
   slug: microsoft-azure-privateendpointconnection-resource-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-privateendpointconnection-resource-api-openapi.yml
-- filename: microsoft-azure-privateendpointconnectioncontroller-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Private Endpoint Connection Controller API
-  slug: microsoft-azure-privateendpointconnectioncontroller-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-privateendpointconnectioncontroller-api-openapi.yml
 - filename: microsoft-azure-privateendpointconnectionoperations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Private Endpoint Connection Operations API
@@ -6438,12 +4944,6 @@ api_specs:
   slug: microsoft-azure-privateendpointconnectionproxycontroller-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-privateendpointconnectionproxycontroller-api-openapi.yml
-- filename: microsoft-azure-privatelinkresource-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Private Link Resource API
-  slug: microsoft-azure-privatelinkresource-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-privatelinkresource-api-openapi.yml
 - filename: microsoft-azure-privatelinkresourcecontroller-api-openapi.yml
   format: yaml
   label: Microsoft Azure Private Link Resource Controller API
@@ -6456,12 +4956,6 @@ api_specs:
   slug: microsoft-azure-privatelinkresourceoperations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-privatelinkresourceoperations-api-openapi.yml
-- filename: microsoft-azure-privatelinkresources-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Private Link Resources API
-  slug: microsoft-azure-privatelinkresources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-privatelinkresources-api-openapi.yml
 - filename: microsoft-azure-privatelinkresourcescontroller-api-openapi.yml
   format: yaml
   label: Microsoft Azure Private Link Resources Controller API
@@ -6504,12 +4998,6 @@ api_specs:
   slug: microsoft-azure-processes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-processes-api-openapi.yml
-- filename: microsoft-azure-product-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Product API
-  slug: microsoft-azure-product-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-product-api-openapi.yml
 - filename: microsoft-azure-productapilink-api-openapi.yml
   format: yaml
   label: Microsoft Azure Product API Link API
@@ -6534,12 +5022,6 @@ api_specs:
   slug: microsoft-azure-productpolicy-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-productpolicy-api-openapi.yml
-- filename: microsoft-azure-products-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Products API
-  slug: microsoft-azure-products-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-products-api-openapi.yml
 - filename: microsoft-azure-productsandconfigurations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Products And Configurations API
@@ -6570,30 +5052,12 @@ api_specs:
   slug: microsoft-azure-profile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-profile-api-openapi.yml
-- filename: microsoft-azure-profiles-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Profiles API
-  slug: microsoft-azure-profiles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-profiles-api-openapi.yml
-- filename: microsoft-azure-project-api-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Project API
-  slug: microsoft-azure-project-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-project-api-api-openapi.yml
 - filename: microsoft-azure-project-api-openapi.yml
   format: yaml
   label: Microsoft Azure Project API
   slug: microsoft-azure-project-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-project-api-openapi.yml
-- filename: microsoft-azure-projects-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Projects API
-  slug: microsoft-azure-projects-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-projects-api-openapi.yml
 - filename: microsoft-azure-property-management-api-openapi.yml
   format: yaml
   label: Microsoft Azure Property Management API
@@ -6630,12 +5094,6 @@ api_specs:
   slug: microsoft-azure-protecteditems-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-protecteditems-api-openapi.yml
-- filename: microsoft-azure-protection-policies-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Protection Policies API
-  slug: microsoft-azure-protection-policies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-protection-policies-api-openapi.yml
 - filename: microsoft-azure-protectioncontaineroperationresults-api-openapi.yml
   format: yaml
   label: Microsoft Azure Protection Container Operation Results API
@@ -6672,42 +5130,18 @@ api_specs:
   slug: microsoft-azure-protectionpolicyoperationstatuses-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-protectionpolicyoperationstatuses-api-openapi.yml
-- filename: microsoft-azure-provider-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Provider API
-  slug: microsoft-azure-provider-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-provider-api-openapi.yml
-- filename: microsoft-azure-provideroperations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Provider Operations API
-  slug: microsoft-azure-provideroperations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-provideroperations-api-openapi.yml
 - filename: microsoft-azure-providerregistration-api-openapi.yml
   format: yaml
   label: Microsoft Azure Provider Registration API
   slug: microsoft-azure-providerregistration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-providerregistration-api-openapi.yml
-- filename: microsoft-azure-proxy-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Proxy API
-  slug: microsoft-azure-proxy-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-proxy-api-openapi.yml
 - filename: microsoft-azure-proxyoperations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Proxy Operations API
   slug: microsoft-azure-proxyoperations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-proxyoperations-api-openapi.yml
-- filename: microsoft-azure-public-keys-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Public Keys API
-  slug: microsoft-azure-public-keys-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-public-keys-api-openapi.yml
 - filename: microsoft-azure-public-offers-listing-api-openapi.yml
   format: yaml
   label: Microsoft Azure Public Offers Listing API
@@ -6762,12 +5196,6 @@ api_specs:
   slug: microsoft-azure-publishers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-publishers-api-openapi.yml
-- filename: microsoft-azure-put-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure PUT API
-  slug: microsoft-azure-put-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-put-api-openapi.yml
 - filename: microsoft-azure-putaccessreviewdefaultsettings-api-openapi.yml
   format: yaml
   label: Microsoft Azure Put Access Review Default Settings API
@@ -6792,12 +5220,6 @@ api_specs:
   slug: microsoft-azure-putaccessreviewscheduledefinition-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-putaccessreviewscheduledefinition-api-openapi.yml
-- filename: microsoft-azure-query-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Query API
-  slug: microsoft-azure-query-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-query-api-openapi.yml
 - filename: microsoft-azure-query-knowledgebases-api-openapi.yml
   format: yaml
   label: Microsoft Azure Query Knowledgebases API
@@ -6834,18 +5256,6 @@ api_specs:
   slug: microsoft-azure-quickpulseservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-quickpulseservice-api-openapi.yml
-- filename: microsoft-azure-quotainformation-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Quota Information API
-  slug: microsoft-azure-quotainformation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-quotainformation-api-openapi.yml
-- filename: microsoft-azure-quotarequests-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Quota Requests API
-  slug: microsoft-azure-quotarequests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-quotarequests-api-openapi.yml
 - filename: microsoft-azure-quotas-api-openapi.yml
   format: yaml
   label: Microsoft Azure Quotas API
@@ -6864,12 +5274,6 @@ api_specs:
   slug: microsoft-azure-rank-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-rank-api-openapi.yml
-- filename: microsoft-azure-rate-card-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Rate Card API
-  slug: microsoft-azure-rate-card-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-rate-card-api-openapi.yml
 - filename: microsoft-azure-rating-and-reviews-public-api-api-openapi.yml
   format: yaml
   label: Microsoft Azure Rating and Reviews Public API
@@ -6894,12 +5298,6 @@ api_specs:
   slug: microsoft-azure-recognizetext-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-recognizetext-api-openapi.yml
-- filename: microsoft-azure-recommendations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Recommendations API
-  slug: microsoft-azure-recommendations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-recommendations-api-openapi.yml
 - filename: microsoft-azure-recommendedactions-api-openapi.yml
   format: yaml
   label: Microsoft Azure Recommended Actions API
@@ -6918,24 +5316,6 @@ api_specs:
   slug: microsoft-azure-recording-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-recording-api-openapi.yml
-- filename: microsoft-azure-recordsets-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Record Sets API
-  slug: microsoft-azure-recordsets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-recordsets-api-openapi.yml
-- filename: microsoft-azure-recovery-points-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Recovery Points API
-  slug: microsoft-azure-recovery-points-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-recovery-points-api-openapi.yml
-- filename: microsoft-azure-recoverypoint-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Recovery Point API
-  slug: microsoft-azure-recoverypoint-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-recoverypoint-api-openapi.yml
 - filename: microsoft-azure-recoverypointsrecommendedformove-api-openapi.yml
   format: yaml
   label: Microsoft Azure Recovery Points Recommended For Move API
@@ -6960,12 +5340,6 @@ api_specs:
   slug: microsoft-azure-redisenterprise-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-redisenterprise-api-openapi.yml
-- filename: microsoft-azure-reference-data-sets-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Reference Data Sets API
-  slug: microsoft-azure-reference-data-sets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-reference-data-sets-api-openapi.yml
 - filename: microsoft-azure-refreshsetpasswordlink-api-openapi.yml
   format: yaml
   label: Microsoft Azure Refresh Set Password Link API
@@ -7002,12 +5376,6 @@ api_specs:
   slug: microsoft-azure-registrations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-registrations-api-openapi.yml
-- filename: microsoft-azure-relationship-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Relationship API
-  slug: microsoft-azure-relationship-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-relationship-api-openapi.yml
 - filename: microsoft-azure-relationshiplinks-api-openapi.yml
   format: yaml
   label: Microsoft Azure Relationship Links API
@@ -7038,18 +5406,6 @@ api_specs:
   slug: microsoft-azure-replica-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-replica-api-openapi.yml
-- filename: microsoft-azure-replicas-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Replicas API
-  slug: microsoft-azure-replicas-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-replicas-api-openapi.yml
-- filename: microsoft-azure-replication-policies-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Replication Policies API
-  slug: microsoft-azure-replication-policies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-replication-policies-api-openapi.yml
 - filename: microsoft-azure-replicationalertsettings-api-openapi.yml
   format: yaml
   label: Microsoft Azure Replication Alert Settings API
@@ -7188,12 +5544,6 @@ api_specs:
   slug: microsoft-azure-replicationvcenters-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-replicationvcenters-api-openapi.yml
-- filename: microsoft-azure-reports-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Reports API
-  slug: microsoft-azure-reports-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-reports-api-openapi.yml
 - filename: microsoft-azure-repository-api-openapi.yml
   format: yaml
   label: Microsoft Azure Repository API
@@ -7230,24 +5580,6 @@ api_specs:
   slug: microsoft-azure-reset-cifs-password-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-reset-cifs-password-api-openapi.yml
-- filename: microsoft-azure-resource-actions-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Resource Actions API
-  slug: microsoft-azure-resource-actions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-resource-actions-api-openapi.yml
-- filename: microsoft-azure-resource-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Resource API
-  slug: microsoft-azure-resource-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-resource-api-openapi.yml
-- filename: microsoft-azure-resource-pools-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Resource Pools API
-  slug: microsoft-azure-resource-pools-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-resource-pools-api-openapi.yml
 - filename: microsoft-azure-resourcechanges-api-openapi.yml
   format: yaml
   label: Microsoft Azure Resource Changes API
@@ -7362,12 +5694,6 @@ api_specs:
   slug: microsoft-azure-roleinstances-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-roleinstances-api-openapi.yml
-- filename: microsoft-azure-roles-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Roles API
-  slug: microsoft-azure-roles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-roles-api-openapi.yml
 - filename: microsoft-azure-rooms-api-openapi.yml
   format: yaml
   label: Microsoft Azure Rooms API
@@ -7404,12 +5730,6 @@ api_specs:
   slug: microsoft-azure-route-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-route-api-openapi.yml
-- filename: microsoft-azure-route-tables-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Route Tables API
-  slug: microsoft-azure-route-tables-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-route-tables-api-openapi.yml
 - filename: microsoft-azure-routes-api-openapi.yml
   format: yaml
   label: Microsoft Azure Routes API
@@ -7428,12 +5748,6 @@ api_specs:
   slug: microsoft-azure-routing-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-routing-api-openapi.yml
-- filename: microsoft-azure-routing-rules-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Routing Rules API
-  slug: microsoft-azure-routing-rules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-routing-rules-api-openapi.yml
 - filename: microsoft-azure-routingconfigurations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Routing Configurations API
@@ -7452,12 +5766,6 @@ api_specs:
   slug: microsoft-azure-rulecollections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-rulecollections-api-openapi.yml
-- filename: microsoft-azure-rules-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Rules API
-  slug: microsoft-azure-rules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-rules-api-openapi.yml
 - filename: microsoft-azure-run-api-openapi.yml
   format: yaml
   label: Microsoft Azure Run API
@@ -7494,12 +5802,6 @@ api_specs:
   slug: microsoft-azure-saasresources-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-saasresources-api-openapi.yml
-- filename: microsoft-azure-saved-filters-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Saved Filters API
-  slug: microsoft-azure-saved-filters-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-saved-filters-api-openapi.yml
 - filename: microsoft-azure-savings-plan-api-openapi.yml
   format: yaml
   label: Microsoft Azure Savings Plan API
@@ -7548,48 +5850,6 @@ api_specs:
   slug: microsoft-azure-scan-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scan-api-openapi.yml
-- filename: microsoft-azure-scan-result-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Scan Result API
-  slug: microsoft-azure-scan-result-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scan-result-api-openapi.yml
-- filename: microsoft-azure-scan-rulesets-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Scan Rulesets API
-  slug: microsoft-azure-scan-rulesets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scan-rulesets-api-openapi.yml
-- filename: microsoft-azure-scenes-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Scenes API
-  slug: microsoft-azure-scenes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scenes-api-openapi.yml
-- filename: microsoft-azure-scheduled-events-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Scheduled Events API
-  slug: microsoft-azure-scheduled-events-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scheduled-events-api-openapi.yml
-- filename: microsoft-azure-scheduled-jobs-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Scheduled Jobs API
-  slug: microsoft-azure-scheduled-jobs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scheduled-jobs-api-openapi.yml
-- filename: microsoft-azure-scheduled-query-rules-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Scheduled Query Rules API
-  slug: microsoft-azure-scheduled-query-rules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scheduled-query-rules-api-openapi.yml
-- filename: microsoft-azure-schedules-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Schedules API
-  slug: microsoft-azure-schedules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-schedules-api-openapi.yml
 - filename: microsoft-azure-schema-api-openapi.yml
   format: yaml
   label: Microsoft Azure Schema API
@@ -7626,48 +5886,12 @@ api_specs:
   slug: microsoft-azure-scopeconnections-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scopeconnections-api-openapi.yml
-- filename: microsoft-azure-search-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Search API
-  slug: microsoft-azure-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-search-api-openapi.yml
-- filename: microsoft-azure-seasonalfields-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Seasonal Fields API
-  slug: microsoft-azure-seasonalfields-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-seasonalfields-api-openapi.yml
-- filename: microsoft-azure-seasons-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Seasons API
-  slug: microsoft-azure-seasons-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-seasons-api-openapi.yml
-- filename: microsoft-azure-secrets-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Secrets API
-  slug: microsoft-azure-secrets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-secrets-api-openapi.yml
-- filename: microsoft-azure-security-alert-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Security alert API
-  slug: microsoft-azure-security-alert-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-security-alert-api-openapi.yml
 - filename: microsoft-azure-security-contacts-api-openapi.yml
   format: yaml
   label: Microsoft Azure Security Contacts API
   slug: microsoft-azure-security-contacts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-security-contacts-api-openapi.yml
-- filename: microsoft-azure-security-rules-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Security Rules API
-  slug: microsoft-azure-security-rules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-security-rules-api-openapi.yml
 - filename: microsoft-azure-securityadminconfigurations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Security Admin Configurations API
@@ -7710,36 +5934,6 @@ api_specs:
   slug: microsoft-azure-sensitivitysettings-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sensitivitysettings-api-openapi.yml
-- filename: microsoft-azure-sensordatamodels-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Sensor Data Models API
-  slug: microsoft-azure-sensordatamodels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sensordatamodels-api-openapi.yml
-- filename: microsoft-azure-sensorevents-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Sensor Events API
-  slug: microsoft-azure-sensorevents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sensorevents-api-openapi.yml
-- filename: microsoft-azure-sensormappings-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Sensor Mappings API
-  slug: microsoft-azure-sensormappings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sensormappings-api-openapi.yml
-- filename: microsoft-azure-sensorpartnerintegrations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Sensor Partner Integrations API
-  slug: microsoft-azure-sensorpartnerintegrations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sensorpartnerintegrations-api-openapi.yml
-- filename: microsoft-azure-sensors-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Sensors API
-  slug: microsoft-azure-sensors-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sensors-api-openapi.yml
 - filename: microsoft-azure-sentiment-api-openapi.yml
   format: yaml
   label: Microsoft Azure Sentiment API
@@ -7764,12 +5958,6 @@ api_specs:
   slug: microsoft-azure-serialports-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-serialports-api-openapi.yml
-- filename: microsoft-azure-server-groups-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Server Groups API
-  slug: microsoft-azure-server-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-server-groups-api-openapi.yml
 - filename: microsoft-azure-serveradministrators-api-openapi.yml
   format: yaml
   label: Microsoft Azure Server Administrators API
@@ -7842,12 +6030,6 @@ api_specs:
   slug: microsoft-azure-serverrunasaccountscontroller-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-serverrunasaccountscontroller-api-openapi.yml
-- filename: microsoft-azure-servers-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Servers API
-  slug: microsoft-azure-servers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-servers-api-openapi.yml
 - filename: microsoft-azure-serverscontroller-api-openapi.yml
   format: yaml
   label: Microsoft Azure Servers Controller API
@@ -7872,24 +6054,12 @@ api_specs:
   slug: microsoft-azure-serversoftwareinventoriescontroller-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-serversoftwareinventoriescontroller-api-openapi.yml
-- filename: microsoft-azure-service-health-api-openapi.yml
-  format: yaml
-  label: 'Microsoft Azure Service Health: API'
-  slug: microsoft-azure-service-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-service-health-api-openapi.yml
 - filename: microsoft-azure-service-package-api-openapi.yml
   format: yaml
   label: Microsoft Azure Service Package API
   slug: microsoft-azure-service-package-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-service-package-api-openapi.yml
-- filename: microsoft-azure-service-principals-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Service Principals API
-  slug: microsoft-azure-service-principals-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-service-principals-api-openapi.yml
 - filename: microsoft-azure-servicefabrics-api-openapi.yml
   format: yaml
   label: Microsoft Azure Service Fabrics API
@@ -8040,12 +6210,6 @@ api_specs:
   slug: microsoft-azure-sharedgalleryimageversions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sharedgalleryimageversions-api-openapi.yml
-- filename: microsoft-azure-sharedprivatelinkresources-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Shared Private Link Resources API
-  slug: microsoft-azure-sharedprivatelinkresources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sharedprivatelinkresources-api-openapi.yml
 - filename: microsoft-azure-shareresource-api-openapi.yml
   format: yaml
   label: Microsoft Azure Share Resource API
@@ -8088,18 +6252,6 @@ api_specs:
   slug: microsoft-azure-simplifiedsolutions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-simplifiedsolutions-api-openapi.yml
-- filename: microsoft-azure-single-sign-on-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Single Sign On API
-  slug: microsoft-azure-single-sign-on-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-single-sign-on-api-openapi.yml
-- filename: microsoft-azure-sip-configuration-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure SIP Configuration API
-  slug: microsoft-azure-sip-configuration-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sip-configuration-api-openapi.yml
 - filename: microsoft-azure-sites-api-openapi.yml
   format: yaml
   label: Microsoft Azure Sites API
@@ -8118,18 +6270,6 @@ api_specs:
   slug: microsoft-azure-skillsets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-skillsets-api-openapi.yml
-- filename: microsoft-azure-sku-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Sku API
-  slug: microsoft-azure-sku-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sku-api-openapi.yml
-- filename: microsoft-azure-skus-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Skus API
-  slug: microsoft-azure-skus-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-skus-api-openapi.yml
 - filename: microsoft-azure-smfdeployments-api-openapi.yml
   format: yaml
   label: Microsoft Azure Smf Deployments API
@@ -8154,12 +6294,6 @@ api_specs:
   slug: microsoft-azure-snapshot-policy-list-volumes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-snapshot-policy-list-volumes-api-openapi.yml
-- filename: microsoft-azure-snapshots-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Snapshots API
-  slug: microsoft-azure-snapshots-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-snapshots-api-openapi.yml
 - filename: microsoft-azure-softdeletedcontainers-api-openapi.yml
   format: yaml
   label: Microsoft Azure Soft Deleted Containers API
@@ -8190,18 +6324,6 @@ api_specs:
   slug: microsoft-azure-solution-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-solution-api-openapi.yml
-- filename: microsoft-azure-solutioninference-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Solution Inference API
-  slug: microsoft-azure-solutioninference-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-solutioninference-api-openapi.yml
-- filename: microsoft-azure-solutions-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Solutions API
-  slug: microsoft-azure-solutions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-solutions-api-openapi.yml
 - filename: microsoft-azure-solutionscontroller-api-openapi.yml
   format: yaml
   label: Microsoft Azure Solutions Controller API
@@ -8250,12 +6372,6 @@ api_specs:
   slug: microsoft-azure-spatial-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-spatial-api-openapi.yml
-- filename: microsoft-azure-spell-check-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Spell Check API
-  slug: microsoft-azure-spell-check-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-spell-check-api-openapi.yml
 - filename: microsoft-azure-split-clone-volume-api-openapi.yml
   format: yaml
   label: Microsoft Azure Split Clone Volume API
@@ -8424,12 +6540,6 @@ api_specs:
   slug: microsoft-azure-startmenuitem-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-startmenuitem-api-openapi.yml
-- filename: microsoft-azure-static-sites-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Static Sites API
-  slug: microsoft-azure-static-sites-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-static-sites-api-openapi.yml
 - filename: microsoft-azure-staticmembers-api-openapi.yml
   format: yaml
   label: Microsoft Azure Static Members API
@@ -8442,24 +6552,6 @@ api_specs:
   slug: microsoft-azure-storage-actions-operations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-storage-actions-operations-api-openapi.yml
-- filename: microsoft-azure-storage-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Storage API
-  slug: microsoft-azure-storage-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-storage-api-openapi.yml
-- filename: microsoft-azure-storageaccountcredentials-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Storage Account Credentials API
-  slug: microsoft-azure-storageaccountcredentials-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-storageaccountcredentials-api-openapi.yml
-- filename: microsoft-azure-storageaccounts-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Storage Accounts API
-  slug: microsoft-azure-storageaccounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-storageaccounts-api-openapi.yml
 - filename: microsoft-azure-storageclass-api-openapi.yml
   format: yaml
   label: Microsoft Azure Storage Class API
@@ -8538,18 +6630,6 @@ api_specs:
   slug: microsoft-azure-students-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-students-api-openapi.yml
-- filename: microsoft-azure-styles-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Styles API
-  slug: microsoft-azure-styles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-styles-api-openapi.yml
-- filename: microsoft-azure-sub-account-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Sub Account API
-  slug: microsoft-azure-sub-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sub-account-api-openapi.yml
 - filename: microsoft-azure-subnets-api-openapi.yml
   format: yaml
   label: Microsoft Azure Subnets API
@@ -8592,18 +6672,6 @@ api_specs:
   slug: microsoft-azure-suggesttagsandregionsapi-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-suggesttagsandregionsapi-api-openapi.yml
-- filename: microsoft-azure-summaries-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Summaries API
-  slug: microsoft-azure-summaries-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-summaries-api-openapi.yml
-- filename: microsoft-azure-support-tickets-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Support Tickets API
-  slug: microsoft-azure-support-tickets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-support-tickets-api-openapi.yml
 - filename: microsoft-azure-supportedimages-api-openapi.yml
   format: yaml
   label: Microsoft Azure Supportedimages API
@@ -8682,12 +6750,6 @@ api_specs:
   slug: microsoft-azure-tag-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tag-api-openapi.yml
-- filename: microsoft-azure-tag-rules-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Tag Rules API
-  slug: microsoft-azure-tag-rules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tag-rules-api-openapi.yml
 - filename: microsoft-azure-tagapilink-api-openapi.yml
   format: yaml
   label: Microsoft Azure Tag API Link API
@@ -8706,30 +6768,12 @@ api_specs:
   slug: microsoft-azure-tagproductlink-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tagproductlink-api-openapi.yml
-- filename: microsoft-azure-tags-api-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Tags API
-  slug: microsoft-azure-tags-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tags-api-api-openapi.yml
 - filename: microsoft-azure-targetcomputesizes-api-openapi.yml
   format: yaml
   label: Microsoft Azure Target Compute Sizes API
   slug: microsoft-azure-targetcomputesizes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-targetcomputesizes-api-openapi.yml
-- filename: microsoft-azure-targets-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Targets API
-  slug: microsoft-azure-targets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-targets-api-openapi.yml
-- filename: microsoft-azure-tasks-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Tasks API
-  slug: microsoft-azure-tasks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tasks-api-openapi.yml
 - filename: microsoft-azure-tcbbaseline-api-openapi.yml
   format: yaml
   label: Microsoft Azure Tcb Baseline API
@@ -8790,12 +6834,6 @@ api_specs:
   slug: microsoft-azure-tenantlevelgetaccessreviewinstancecontactedreviewers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tenantlevelgetaccessreviewinstancecontactedreviewers-api-openapi.yml
-- filename: microsoft-azure-test-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Test API
-  slug: microsoft-azure-test-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-test-api-openapi.yml
 - filename: microsoft-azure-test-base-account-api-openapi.yml
   format: yaml
   label: Microsoft Azure Test Base Account API
@@ -8832,12 +6870,6 @@ api_specs:
   slug: microsoft-azure-test-result-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-test-result-api-openapi.yml
-- filename: microsoft-azure-test-run-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Test Run API
-  slug: microsoft-azure-test-run-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-test-run-api-openapi.yml
 - filename: microsoft-azure-testlines-api-openapi.yml
   format: yaml
   label: Microsoft Azure Test Lines API
@@ -8880,12 +6912,6 @@ api_specs:
   slug: microsoft-azure-text-detectprotectedmaterial-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-text-detectprotectedmaterial-api-openapi.yml
-- filename: microsoft-azure-text-independent-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Text Independent API
-  slug: microsoft-azure-text-independent-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-text-independent-api-openapi.yml
 - filename: microsoft-azure-text-shieldprompt-api-openapi.yml
   format: yaml
   label: Microsoft Azure Text:shield Prompt API
@@ -8904,12 +6930,6 @@ api_specs:
   slug: microsoft-azure-textoperations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-textoperations-api-openapi.yml
-- filename: microsoft-azure-threads-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Threads API
-  slug: microsoft-azure-threads-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-threads-api-openapi.yml
 - filename: microsoft-azure-throughputpools-api-openapi.yml
   format: yaml
   label: Microsoft Azure Throughput Pools API
@@ -8922,30 +6942,12 @@ api_specs:
   slug: microsoft-azure-tilesets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tilesets-api-openapi.yml
-- filename: microsoft-azure-tillagedata-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Tillage Data API
-  slug: microsoft-azure-tillagedata-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tillagedata-api-openapi.yml
-- filename: microsoft-azure-time-series-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Time Series API
-  slug: microsoft-azure-time-series-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-time-series-api-openapi.yml
 - filename: microsoft-azure-timezone-api-openapi.yml
   format: yaml
   label: Microsoft Azure Timezone API
   slug: microsoft-azure-timezone-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-timezone-api-openapi.yml
-- filename: microsoft-azure-token-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Token API
-  slug: microsoft-azure-token-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-token-api-openapi.yml
 - filename: microsoft-azure-tomcatwebapplicationscontroller-api-openapi.yml
   format: yaml
   label: Microsoft Azure Tomcat Web Applications Controller API
@@ -8958,12 +6960,6 @@ api_specs:
   slug: microsoft-azure-tomcatwebserverscontroller-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tomcatwebserverscontroller-api-openapi.yml
-- filename: microsoft-azure-topics-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Topics API
-  slug: microsoft-azure-topics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-topics-api-openapi.yml
 - filename: microsoft-azure-topictypes-api-openapi.yml
   format: yaml
   label: Microsoft Azure Topic Types API
@@ -8994,12 +6990,6 @@ api_specs:
   slug: microsoft-azure-traffic-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-traffic-api-openapi.yml
-- filename: microsoft-azure-traffic-filter-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Traffic Filter API
-  slug: microsoft-azure-traffic-filter-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-traffic-filter-api-openapi.yml
 - filename: microsoft-azure-trafficcontrollerinterface-api-openapi.yml
   format: yaml
   label: Microsoft Azure Traffic Controller Interface API
@@ -9024,36 +7014,12 @@ api_specs:
   slug: microsoft-azure-transformations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-transformations-api-openapi.yml
-- filename: microsoft-azure-translate-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Translate API
-  slug: microsoft-azure-translate-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-translate-api-openapi.yml
-- filename: microsoft-azure-transliterate-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Transliterate API
-  slug: microsoft-azure-transliterate-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-transliterate-api-openapi.yml
-- filename: microsoft-azure-trialmatcher-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Trial Matcher API
-  slug: microsoft-azure-trialmatcher-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-trialmatcher-api-openapi.yml
 - filename: microsoft-azure-trigger-api-openapi.yml
   format: yaml
   label: Microsoft Azure Trigger API
   slug: microsoft-azure-trigger-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-trigger-api-openapi.yml
-- filename: microsoft-azure-triggers-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Triggers API
-  slug: microsoft-azure-triggers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-triggers-api-openapi.yml
 - filename: microsoft-azure-troubleshooter-api-openapi.yml
   format: yaml
   label: Microsoft Azure Troubleshooter API
@@ -9066,12 +7032,6 @@ api_specs:
   slug: microsoft-azure-trustedidproviders-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-trustedidproviders-api-openapi.yml
-- filename: microsoft-azure-turn-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Turn API
-  slug: microsoft-azure-turn-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-turn-api-openapi.yml
 - filename: microsoft-azure-twins-api-openapi.yml
   format: yaml
   label: Microsoft Azure Twins API
@@ -9084,12 +7044,6 @@ api_specs:
   slug: microsoft-azure-type-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-type-api-openapi.yml
-- filename: microsoft-azure-types-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Types API
-  slug: microsoft-azure-types-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-types-api-openapi.yml
 - filename: microsoft-azure-typingnotifications-api-openapi.yml
   format: yaml
   label: Microsoft Azure Typing Notifications API
@@ -9108,24 +7062,12 @@ api_specs:
   slug: microsoft-azure-updateruns-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-updateruns-api-openapi.yml
-- filename: microsoft-azure-updates-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Updates API
-  slug: microsoft-azure-updates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-updates-api-openapi.yml
 - filename: microsoft-azure-upfdeployments-api-openapi.yml
   format: yaml
   label: Microsoft Azure Upf Deployments API
   slug: microsoft-azure-upfdeployments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-upfdeployments-api-openapi.yml
-- filename: microsoft-azure-usage-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Usage API
-  slug: microsoft-azure-usage-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-usage-api-openapi.yml
 - filename: microsoft-azure-usageaggregates-api-openapi.yml
   format: yaml
   label: Microsoft Azure Usage Aggregates API
@@ -9162,18 +7104,6 @@ api_specs:
   slug: microsoft-azure-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-user-api-openapi.yml
-- filename: microsoft-azure-user-requests-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure User Requests API
-  slug: microsoft-azure-user-requests-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-user-requests-api-openapi.yml
-- filename: microsoft-azure-user-session-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure User Session API
-  slug: microsoft-azure-user-session-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-user-session-api-openapi.yml
 - filename: microsoft-azure-userorganization-api-openapi.yml
   format: yaml
   label: Microsoft Azure User Organization API
@@ -9198,12 +7128,6 @@ api_specs:
   slug: microsoft-azure-userrules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-userrules-api-openapi.yml
-- filename: microsoft-azure-users-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Users API
-  slug: microsoft-azure-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-users-api-openapi.yml
 - filename: microsoft-azure-usersolutions-api-openapi.yml
   format: yaml
   label: Microsoft Azure User Solutions API
@@ -9336,12 +7260,6 @@ api_specs:
   slug: microsoft-azure-version-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-version-api-openapi.yml
-- filename: microsoft-azure-video-search-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Video Search API
-  slug: microsoft-azure-video-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-video-search-api-openapi.yml
 - filename: microsoft-azure-videodetailsearch-api-openapi.yml
   format: yaml
   label: Microsoft Azure Video Detail Search API
@@ -9360,24 +7278,6 @@ api_specs:
   slug: microsoft-azure-views-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-views-api-openapi.yml
-- filename: microsoft-azure-virtual-machine-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure virtual machine API
-  slug: microsoft-azure-virtual-machine-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtual-machine-api-openapi.yml
-- filename: microsoft-azure-virtual-machines-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Virtual Machines API
-  slug: microsoft-azure-virtual-machines-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtual-machines-api-openapi.yml
-- filename: microsoft-azure-virtual-networks-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Virtual Networks API
-  slug: microsoft-azure-virtual-networks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtual-networks-api-openapi.yml
 - filename: microsoft-azure-virtualdesktopusercontroller-api-openapi.yml
   format: yaml
   label: Microsoft Azure Virtual Desktop User Controller API
@@ -9420,36 +7320,12 @@ api_specs:
   slug: microsoft-azure-virtualmachineschedules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtualmachineschedules-api-openapi.yml
-- filename: microsoft-azure-virtualmachinetemplates-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Virtual Machine Templates API
-  slug: microsoft-azure-virtualmachinetemplates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtualmachinetemplates-api-openapi.yml
-- filename: microsoft-azure-virtualnetworkgatewayconnections-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Virtual Network Gateway Connections API
-  slug: microsoft-azure-virtualnetworkgatewayconnections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtualnetworkgatewayconnections-api-openapi.yml
 - filename: microsoft-azure-virtualnetworkgateways-api-openapi.yml
   format: yaml
   label: Microsoft Azure Virtual Network Gateways API
   slug: microsoft-azure-virtualnetworkgateways-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtualnetworkgateways-api-openapi.yml
-- filename: microsoft-azure-virtualnetworklinks-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Virtual Network Links API
-  slug: microsoft-azure-virtualnetworklinks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtualnetworklinks-api-openapi.yml
-- filename: microsoft-azure-virtualnetworkrules-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Virtual Network Rules API
-  slug: microsoft-azure-virtualnetworkrules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtualnetworkrules-api-openapi.yml
 - filename: microsoft-azure-virtualnetworksubnetusage-api-openapi.yml
   format: yaml
   label: Microsoft Azure Virtual Network Subnet Usage API
@@ -9570,12 +7446,6 @@ api_specs:
   slug: microsoft-azure-volumequotarules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-volumequotarules-api-openapi.yml
-- filename: microsoft-azure-volumes-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Volumes API
-  slug: microsoft-azure-volumes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-volumes-api-openapi.yml
 - filename: microsoft-azure-volumes-onprem-migration-api-openapi.yml
   format: yaml
   label: Microsoft Azure Volumes OnPrem Migration API
@@ -9654,36 +7524,6 @@ api_specs:
   slug: microsoft-azure-wayfinding-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-wayfinding-api-openapi.yml
-- filename: microsoft-azure-weather-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Weather API
-  slug: microsoft-azure-weather-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-weather-api-openapi.yml
-- filename: microsoft-azure-weather-data-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Weather Data API
-  slug: microsoft-azure-weather-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-weather-data-api-openapi.yml
-- filename: microsoft-azure-web-apps-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Web Apps API
-  slug: microsoft-azure-web-apps-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-web-apps-api-openapi.yml
-- filename: microsoft-azure-web-pub-sub-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Web Pub Sub API
-  slug: microsoft-azure-web-pub-sub-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-web-pub-sub-api-openapi.yml
-- filename: microsoft-azure-web-services-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Web Services API
-  slug: microsoft-azure-web-services-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-web-services-api-openapi.yml
 - filename: microsoft-azure-webappassessmentoptionsoperations-api-openapi.yml
   format: yaml
   label: Microsoft Azure Web App Assessment Options Operations API
@@ -9726,12 +7566,6 @@ api_specs:
   slug: microsoft-azure-webapplicationfirewallmanagedrulesets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-webapplicationfirewallmanagedrulesets-api-openapi.yml
-- filename: microsoft-azure-webapplicationfirewallpolicies-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Web Application Firewall Policies API
-  slug: microsoft-azure-webapplicationfirewallpolicies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-webapplicationfirewallpolicies-api-openapi.yml
 - filename: microsoft-azure-webapplicationscontroller-api-openapi.yml
   format: yaml
   label: Microsoft Azure Web Applications Controller API
@@ -9768,12 +7602,6 @@ api_specs:
   slug: microsoft-azure-webhook-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-webhook-api-openapi.yml
-- filename: microsoft-azure-webserverscontroller-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Web Servers Controller API
-  slug: microsoft-azure-webserverscontroller-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-webserverscontroller-api-openapi.yml
 - filename: microsoft-azure-websitescontroller-api-openapi.yml
   format: yaml
   label: Microsoft Azure Web Sites Controller API
@@ -9792,30 +7620,2250 @@ api_specs:
   slug: microsoft-azure-wfs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-wfs-api-openapi.yml
-- filename: microsoft-azure-widget-types-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure widget types API
-  slug: microsoft-azure-widget-types-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-widget-types-api-openapi.yml
 - filename: microsoft-azure-widgets-api-openapi.yml
   format: yaml
   label: Microsoft Azure Widgets API
   slug: microsoft-azure-widgets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-widgets-api-openapi.yml
-- filename: microsoft-azure-workflow-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Workflow API
-  slug: microsoft-azure-workflow-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workflow-api-openapi.yml
 - filename: microsoft-azure-workflow-resource-api-openapi.yml
   format: yaml
   label: Microsoft Azure Workflow Resource API
   slug: microsoft-azure-workflow-resource-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workflow-resource-api-openapi.yml
+- filename: microsoft-azure-workflowrunoperations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Workflow Run Operations API
+  slug: microsoft-azure-workflowrunoperations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workflowrunoperations-api-openapi.yml
+- filename: microsoft-azure-workloaddeployment-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Workload Deployment API
+  slug: microsoft-azure-workloaddeployment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workloaddeployment-api-openapi.yml
+- filename: microsoft-azure-workloadgroups-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Workload Groups API
+  slug: microsoft-azure-workloadgroups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workloadgroups-api-openapi.yml
+- filename: microsoft-azure-workloadinstance-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Workload Instance API
+  slug: microsoft-azure-workloadinstance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workloadinstance-api-openapi.yml
+- filename: microsoft-azure-workloadnetworks-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Workload Networks API
+  slug: microsoft-azure-workloadnetworks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workloadnetworks-api-openapi.yml
+- filename: microsoft-azure-workspacecollections-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Workspace Collections API
+  slug: microsoft-azure-workspacecollections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workspacecollections-api-openapi.yml
+- filename: microsoft-azure-workspacepolicy-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Workspace Policy API
+  slug: microsoft-azure-workspacepolicy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workspacepolicy-api-openapi.yml
+- filename: microsoft-azure-workspaceprivateendpointconnections-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Workspace Private Endpoint Connections API
+  slug: microsoft-azure-workspaceprivateendpointconnections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workspaceprivateendpointconnections-api-openapi.yml
+- filename: microsoft-azure-workspaceprivatelinkresources-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Workspace Private Link Resources API
+  slug: microsoft-azure-workspaceprivatelinkresources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workspaceprivatelinkresources-api-openapi.yml
+- filename: microsoft-azure-access-control-records-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Access Control Records API
+  slug: microsoft-azure-access-control-records-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-access-control-records-api-openapi.yml
+- filename: microsoft-azure-access-policies-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Access Policies API
+  slug: microsoft-azure-access-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-access-policies-api-openapi.yml
+- filename: microsoft-azure-access-token-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Access Token API
+  slug: microsoft-azure-access-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-access-token-api-openapi.yml
+- filename: microsoft-azure-account-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Account API
+  slug: microsoft-azure-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-account-api-openapi.yml
+- filename: microsoft-azure-accounts-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Accounts API
+  slug: microsoft-azure-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-accounts-api-openapi.yml
+- filename: microsoft-azure-add-ons-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Add Ons API
+  slug: microsoft-azure-add-ons-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-add-ons-api-openapi.yml
+- filename: microsoft-azure-admin-keys-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Admin Keys API
+  slug: microsoft-azure-admin-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-admin-keys-api-openapi.yml
+- filename: microsoft-azure-agreements-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Agreements API
+  slug: microsoft-azure-agreements-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-agreements-api-openapi.yml
+- filename: microsoft-azure-alerts-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Alerts API
+  slug: microsoft-azure-alerts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-alerts-api-openapi.yml
+- filename: microsoft-azure-analyze-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Analyze API
+  slug: microsoft-azure-analyze-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-analyze-api-openapi.yml
+- filename: microsoft-azure-anomaly-detection-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Anomaly Detection API
+  slug: microsoft-azure-anomaly-detection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-anomaly-detection-api-openapi.yml
+- filename: microsoft-azure-api-key-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure API Key API
+  slug: microsoft-azure-api-key-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-api-key-api-openapi.yml
+- filename: microsoft-azure-api-tokens-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure API Tokens API
+  slug: microsoft-azure-api-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-api-tokens-api-openapi.yml
+- filename: microsoft-azure-application-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Application API
+  slug: microsoft-azure-application-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-application-api-openapi.yml
+- filename: microsoft-azure-application-gateways-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Application Gateways API
+  slug: microsoft-azure-application-gateways-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-application-gateways-api-openapi.yml
+- filename: microsoft-azure-application-resources-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Application Resources API
+  slug: microsoft-azure-application-resources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-application-resources-api-openapi.yml
+- filename: microsoft-azure-applicationdata-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Application Data API
+  slug: microsoft-azure-applicationdata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-applicationdata-api-openapi.yml
+- filename: microsoft-azure-applications-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Applications API
+  slug: microsoft-azure-applications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-applications-api-openapi.yml
+- filename: microsoft-azure-apps-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Apps API
+  slug: microsoft-azure-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-apps-api-openapi.yml
+- filename: microsoft-azure-artifacts-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Artifacts API
+  slug: microsoft-azure-artifacts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-artifacts-api-openapi.yml
+- filename: microsoft-azure-assets-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Assets API
+  slug: microsoft-azure-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-assets-api-openapi.yml
+- filename: microsoft-azure-assistants-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Assistants API
+  slug: microsoft-azure-assistants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-assistants-api-openapi.yml
+- filename: microsoft-azure-async-operations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Async Operations API
+  slug: microsoft-azure-async-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-async-operations-api-openapi.yml
+- filename: microsoft-azure-attachments-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Attachments API
+  slug: microsoft-azure-attachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-attachments-api-openapi.yml
+- filename: microsoft-azure-authoring-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Authoring API
+  slug: microsoft-azure-authoring-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-authoring-api-openapi.yml
+- filename: microsoft-azure-authorization-policies-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Authorization Policies API
+  slug: microsoft-azure-authorization-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-authorization-policies-api-openapi.yml
+- filename: microsoft-azure-backup-jobs-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Backup Jobs API
+  slug: microsoft-azure-backup-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-backup-jobs-api-openapi.yml
+- filename: microsoft-azure-backup-policies-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Backup Policies API
+  slug: microsoft-azure-backup-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-backup-policies-api-openapi.yml
+- filename: microsoft-azure-backups-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Backups API
+  slug: microsoft-azure-backups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-backups-api-openapi.yml
+- filename: microsoft-azure-batchnumbers-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Batch Numbers API
+  slug: microsoft-azure-batchnumbers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-batchnumbers-api-openapi.yml
+- filename: microsoft-azure-best-practices-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Best Practices API
+  slug: microsoft-azure-best-practices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-best-practices-api-openapi.yml
+- filename: microsoft-azure-billing-periods-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Billing Periods API
+  slug: microsoft-azure-billing-periods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-billing-periods-api-openapi.yml
+- filename: microsoft-azure-breaksentence-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Breaksentence API
+  slug: microsoft-azure-breaksentence-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-breaksentence-api-openapi.yml
+- filename: microsoft-azure-business-processes-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Business Processes API
+  slug: microsoft-azure-business-processes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-business-processes-api-openapi.yml
+- filename: microsoft-azure-catalogs-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Catalogs API
+  slug: microsoft-azure-catalogs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-catalogs-api-openapi.yml
+- filename: microsoft-azure-certificate-profiles-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Certificate Profiles API
+  slug: microsoft-azure-certificate-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-certificate-profiles-api-openapi.yml
+- filename: microsoft-azure-certificates-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Certificates API
+  slug: microsoft-azure-certificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-certificates-api-openapi.yml
+- filename: microsoft-azure-channels-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Channels API
+  slug: microsoft-azure-channels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-channels-api-openapi.yml
+- filename: microsoft-azure-checknameavailability-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Check Name Availability API
+  slug: microsoft-azure-checknameavailability-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-checknameavailability-api-openapi.yml
+- filename: microsoft-azure-classification-rules-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Classification Rules API
+  slug: microsoft-azure-classification-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-classification-rules-api-openapi.yml
+- filename: microsoft-azure-cloud-connections-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Cloud Connections API
+  slug: microsoft-azure-cloud-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-cloud-connections-api-openapi.yml
+- filename: microsoft-azure-cloud-connectors-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Cloud Connectors API
+  slug: microsoft-azure-cloud-connectors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-cloud-connectors-api-openapi.yml
+- filename: microsoft-azure-clusters-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Clusters API
+  slug: microsoft-azure-clusters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-clusters-api-openapi.yml
+- filename: microsoft-azure-codesigningaccounts-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Codesigningaccounts API
+  slug: microsoft-azure-codesigningaccounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-codesigningaccounts-api-openapi.yml
+- filename: microsoft-azure-collection-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Collection API
+  slug: microsoft-azure-collection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-collection-api-openapi.yml
+- filename: microsoft-azure-commitment-plans-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Commitment Plans API
+  slug: microsoft-azure-commitment-plans-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-commitment-plans-api-openapi.yml
+- filename: microsoft-azure-configuration-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Configuration API
+  slug: microsoft-azure-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-configuration-api-openapi.yml
+- filename: microsoft-azure-configuration-profiles-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Configuration Profiles API
+  slug: microsoft-azure-configuration-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-configuration-profiles-api-openapi.yml
+- filename: microsoft-azure-configurations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Configurations API
+  slug: microsoft-azure-configurations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-configurations-api-openapi.yml
+- filename: microsoft-azure-connectedresources-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Connected Resources API
+  slug: microsoft-azure-connectedresources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-connectedresources-api-openapi.yml
+- filename: microsoft-azure-consent-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Consent API
+  slug: microsoft-azure-consent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-consent-api-openapi.yml
+- filename: microsoft-azure-container-apps-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Container Apps API
+  slug: microsoft-azure-container-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-container-apps-api-openapi.yml
+- filename: microsoft-azure-container-logs-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Container Logs API
+  slug: microsoft-azure-container-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-container-logs-api-openapi.yml
+- filename: microsoft-azure-containers-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Containers API
+  slug: microsoft-azure-containers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-containers-api-openapi.yml
+- filename: microsoft-azure-credential-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Credential API
+  slug: microsoft-azure-credential-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-credential-api-openapi.yml
+- filename: microsoft-azure-cropproducts-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Crop Products API
+  slug: microsoft-azure-cropproducts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-cropproducts-api-openapi.yml
+- filename: microsoft-azure-crops-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Crops API
+  slug: microsoft-azure-crops-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-crops-api-openapi.yml
+- filename: microsoft-azure-custom-domains-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Custom Domains API
+  slug: microsoft-azure-custom-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-domains-api-openapi.yml
+- filename: microsoft-azure-custom-speech-datasets-for-model-adaptation-api-openapi.yml
+  format: yaml
+  label: 'Microsoft Azure Custom Speech Datasets for Model Adaptation: API'
+  slug: microsoft-azure-custom-speech-datasets-for-model-adaptation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-datasets-for-model-adaptation-api-openapi.yml
+- filename: microsoft-azure-custom-speech-endpoints-api-openapi.yml
+  format: yaml
+  label: 'Microsoft Azure Custom Speech Endpoints: API'
+  slug: microsoft-azure-custom-speech-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-endpoints-api-openapi.yml
+- filename: microsoft-azure-custom-speech-model-evaluations-api-openapi.yml
+  format: yaml
+  label: 'Microsoft Azure Custom Speech Model Evaluations: API'
+  slug: microsoft-azure-custom-speech-model-evaluations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-model-evaluations-api-openapi.yml
+- filename: microsoft-azure-custom-speech-models-api-openapi.yml
+  format: yaml
+  label: 'Microsoft Azure Custom Speech Models: API'
+  slug: microsoft-azure-custom-speech-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-models-api-openapi.yml
+- filename: microsoft-azure-custom-speech-projects-api-openapi.yml
+  format: yaml
+  label: 'Microsoft Azure Custom Speech Projects: API'
+  slug: microsoft-azure-custom-speech-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-projects-api-openapi.yml
+- filename: microsoft-azure-custom-speech-transcriptions-api-openapi.yml
+  format: yaml
+  label: 'Microsoft Azure Custom Speech Transcriptions: API'
+  slug: microsoft-azure-custom-speech-transcriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-transcriptions-api-openapi.yml
+- filename: microsoft-azure-custom-speech-web-hooks-api-openapi.yml
+  format: yaml
+  label: 'Microsoft Azure Custom Speech Web Hooks: API'
+  slug: microsoft-azure-custom-speech-web-hooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-custom-speech-web-hooks-api-openapi.yml
+- filename: microsoft-azure-data-collection-endpoints-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Data Collection Endpoints API
+  slug: microsoft-azure-data-collection-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-collection-endpoints-api-openapi.yml
+- filename: microsoft-azure-data-connectors-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Data Connectors API
+  slug: microsoft-azure-data-connectors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-connectors-api-openapi.yml
+- filename: microsoft-azure-data-export-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Data Export API
+  slug: microsoft-azure-data-export-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-export-api-openapi.yml
+- filename: microsoft-azure-data-feed-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Data Feed API
+  slug: microsoft-azure-data-feed-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-feed-api-openapi.yml
+- filename: microsoft-azure-data-pools-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Data Pools API
+  slug: microsoft-azure-data-pools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-pools-api-openapi.yml
+- filename: microsoft-azure-data-products-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Data Products API
+  slug: microsoft-azure-data-products-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-products-api-openapi.yml
+- filename: microsoft-azure-data-services-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Data Services API
+  slug: microsoft-azure-data-services-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-services-api-openapi.yml
+- filename: microsoft-azure-data-sources-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Data Sources API
+  slug: microsoft-azure-data-sources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-sources-api-openapi.yml
+- filename: microsoft-azure-data-types-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Data Types API
+  slug: microsoft-azure-data-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-data-types-api-openapi.yml
+- filename: microsoft-azure-databases-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Databases API
+  slug: microsoft-azure-databases-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-databases-api-openapi.yml
+- filename: microsoft-azure-datasets-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Datasets API
+  slug: microsoft-azure-datasets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-datasets-api-openapi.yml
+- filename: microsoft-azure-datastores-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Datastores API
+  slug: microsoft-azure-datastores-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-datastores-api-openapi.yml
+- filename: microsoft-azure-delete-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Delete API
+  slug: microsoft-azure-delete-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-delete-api-openapi.yml
+- filename: microsoft-azure-deployment-info-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Deployment Info API
+  slug: microsoft-azure-deployment-info-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-deployment-info-api-openapi.yml
+- filename: microsoft-azure-deployment-operations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Deployment Operations API
+  slug: microsoft-azure-deployment-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-deployment-operations-api-openapi.yml
+- filename: microsoft-azure-deployment-settings-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Deployment Settings API
+  slug: microsoft-azure-deployment-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-deployment-settings-api-openapi.yml
+- filename: microsoft-azure-deployments-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Deployments API
+  slug: microsoft-azure-deployments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-deployments-api-openapi.yml
+- filename: microsoft-azure-detect-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Detect API
+  slug: microsoft-azure-detect-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-detect-api-openapi.yml
+- filename: microsoft-azure-dev-ops-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Dev Ops API
+  slug: microsoft-azure-dev-ops-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-dev-ops-api-openapi.yml
+- filename: microsoft-azure-device-groups-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Device Groups API
+  slug: microsoft-azure-device-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-device-groups-api-openapi.yml
+- filename: microsoft-azure-device-templates-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Device Templates API
+  slug: microsoft-azure-device-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-device-templates-api-openapi.yml
+- filename: microsoft-azure-devicedatamodels-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Device Data Models API
+  slug: microsoft-azure-devicedatamodels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-devicedatamodels-api-openapi.yml
+- filename: microsoft-azure-devices-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Devices API
+  slug: microsoft-azure-devices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-devices-api-openapi.yml
+- filename: microsoft-azure-diagnostic-settings-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Diagnostic Settings API
+  slug: microsoft-azure-diagnostic-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-diagnostic-settings-api-openapi.yml
+- filename: microsoft-azure-diagnostics-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Diagnostics API
+  slug: microsoft-azure-diagnostics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-diagnostics-api-openapi.yml
+- filename: microsoft-azure-discovery-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Discovery API
+  slug: microsoft-azure-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-discovery-api-openapi.yml
+- filename: microsoft-azure-disks-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Disks API
+  slug: microsoft-azure-disks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-disks-api-openapi.yml
+- filename: microsoft-azure-document-classifiers-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Document Classifiers API
+  slug: microsoft-azure-document-classifiers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-document-classifiers-api-openapi.yml
+- filename: microsoft-azure-document-classifiers-build-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Document Classifiers:build API
+  slug: microsoft-azure-document-classifiers-build-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-document-classifiers-build-api-openapi.yml
+- filename: microsoft-azure-document-models-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Document Models API
+  slug: microsoft-azure-document-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-document-models-api-openapi.yml
+- filename: microsoft-azure-document-models-authorize-copy-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Document Models:authorize Copy API
+  slug: microsoft-azure-document-models-authorize-copy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-document-models-authorize-copy-api-openapi.yml
+- filename: microsoft-azure-document-models-build-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Document Models:build API
+  slug: microsoft-azure-document-models-build-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-document-models-build-api-openapi.yml
+- filename: microsoft-azure-document-models-compose-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Document Models:compose API
+  slug: microsoft-azure-document-models-compose-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-document-models-compose-api-openapi.yml
+- filename: microsoft-azure-domain-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Domain API
+  slug: microsoft-azure-domain-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-domain-api-openapi.yml
+- filename: microsoft-azure-domains-api-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Domains API
+  slug: microsoft-azure-domains-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-domains-api-api-openapi.yml
+- filename: microsoft-azure-domains-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Domains API
+  slug: microsoft-azure-domains-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-domains-api-openapi.yml
+- filename: microsoft-azure-edge-nodes-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Edge Nodes API
+  slug: microsoft-azure-edge-nodes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-edge-nodes-api-openapi.yml
+- filename: microsoft-azure-email-configuration-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Email Configuration API
+  slug: microsoft-azure-email-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-email-configuration-api-openapi.yml
+- filename: microsoft-azure-emailsend-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Email Send API
+  slug: microsoft-azure-emailsend-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-emailsend-api-openapi.yml
+- filename: microsoft-azure-endpoint-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Endpoint API
+  slug: microsoft-azure-endpoint-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-endpoint-api-openapi.yml
+- filename: microsoft-azure-endpoint-settings-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Endpoint Settings API
+  slug: microsoft-azure-endpoint-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-endpoint-settings-api-openapi.yml
+- filename: microsoft-azure-endpoints-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Endpoints API
+  slug: microsoft-azure-endpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-endpoints-api-openapi.yml
+- filename: microsoft-azure-entities-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Entities API
+  slug: microsoft-azure-entities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-entities-api-openapi.yml
+- filename: microsoft-azure-entity-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Entity API
+  slug: microsoft-azure-entity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-entity-api-openapi.yml
+- filename: microsoft-azure-entity-search-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Entity Search API
+  slug: microsoft-azure-entity-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-entity-search-api-openapi.yml
+- filename: microsoft-azure-environment-operations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Environment Operations API
+  slug: microsoft-azure-environment-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-environment-operations-api-openapi.yml
+- filename: microsoft-azure-environment-settings-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Environment Settings API
+  slug: microsoft-azure-environment-settings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-environment-settings-api-openapi.yml
+- filename: microsoft-azure-environments-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Environments API
+  slug: microsoft-azure-environments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-environments-api-openapi.yml
+- filename: microsoft-azure-event-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Event API
+  slug: microsoft-azure-event-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-event-api-openapi.yml
+- filename: microsoft-azure-event-sources-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Event Sources API
+  slug: microsoft-azure-event-sources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-event-sources-api-openapi.yml
+- filename: microsoft-azure-event-subscriptions-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Event Subscriptions API
+  slug: microsoft-azure-event-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-event-subscriptions-api-openapi.yml
+- filename: microsoft-azure-events-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Events API
+  slug: microsoft-azure-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-events-api-openapi.yml
+- filename: microsoft-azure-events-controller-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Events Controller API
+  slug: microsoft-azure-events-controller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-events-controller-api-openapi.yml
+- filename: microsoft-azure-experiments-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Experiments API
+  slug: microsoft-azure-experiments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-experiments-api-openapi.yml
+- filename: microsoft-azure-expressroute-circuits-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure ExpressRoute Circuits API
+  slug: microsoft-azure-expressroute-circuits-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-expressroute-circuits-api-openapi.yml
+- filename: microsoft-azure-extensions-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Extensions API
+  slug: microsoft-azure-extensions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-extensions-api-openapi.yml
+- filename: microsoft-azure-farmoperations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Farm Operations API
+  slug: microsoft-azure-farmoperations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-farmoperations-api-openapi.yml
+- filename: microsoft-azure-farms-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Farms API
+  slug: microsoft-azure-farms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-farms-api-openapi.yml
+- filename: microsoft-azure-features-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Features API
+  slug: microsoft-azure-features-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-features-api-openapi.yml
+- filename: microsoft-azure-feedback-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Feedback API
+  slug: microsoft-azure-feedback-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-feedback-api-openapi.yml
+- filename: microsoft-azure-fields-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Fields API
+  slug: microsoft-azure-fields-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-fields-api-openapi.yml
+- filename: microsoft-azure-file-servers-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure File Servers API
+  slug: microsoft-azure-file-servers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-file-servers-api-openapi.yml
+- filename: microsoft-azure-file-shares-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure File Shares API
+  slug: microsoft-azure-file-shares-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-file-shares-api-openapi.yml
+- filename: microsoft-azure-file-uploads-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure File Uploads API
+  slug: microsoft-azure-file-uploads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-file-uploads-api-openapi.yml
+- filename: microsoft-azure-files-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Files API
+  slug: microsoft-azure-files-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-files-api-openapi.yml
+- filename: microsoft-azure-fine-tunes-api-openapi.yml
+  format: yaml
+  label: 'Microsoft Azure Fine Tunes: API'
+  slug: microsoft-azure-fine-tunes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-fine-tunes-api-openapi.yml
+- filename: microsoft-azure-firewall-rules-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Firewall Rules API
+  slug: microsoft-azure-firewall-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-firewall-rules-api-openapi.yml
+- filename: microsoft-azure-forwarding-rules-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Forwarding Rules API
+  slug: microsoft-azure-forwarding-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-forwarding-rules-api-openapi.yml
+- filename: microsoft-azure-galleryimages-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Gallery Images API
+  slug: microsoft-azure-galleryimages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-galleryimages-api-openapi.yml
+- filename: microsoft-azure-generate-thumbnail-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Generate Thumbnail API
+  slug: microsoft-azure-generate-thumbnail-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-generate-thumbnail-api-openapi.yml
+- filename: microsoft-azure-get-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Get API
+  slug: microsoft-azure-get-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-get-api-openapi.yml
+- filename: microsoft-azure-getprivatednszonesuffix-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Get Private Dns Zone Suffix API
+  slug: microsoft-azure-getprivatednszonesuffix-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-getprivatednszonesuffix-api-openapi.yml
+- filename: microsoft-azure-global-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Global API
+  slug: microsoft-azure-global-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-global-api-openapi.yml
+- filename: microsoft-azure-glossary-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Glossary API
+  slug: microsoft-azure-glossary-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-glossary-api-openapi.yml
+- filename: microsoft-azure-graph-query-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Graph Query API
+  slug: microsoft-azure-graph-query-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-graph-query-api-openapi.yml
+- filename: microsoft-azure-groundstation-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Groundstation API
+  slug: microsoft-azure-groundstation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-groundstation-api-openapi.yml
+- filename: microsoft-azure-group-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Group API
+  slug: microsoft-azure-group-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-group-api-openapi.yml
+- filename: microsoft-azure-group-user-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Group User API
+  slug: microsoft-azure-group-user-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-group-user-api-openapi.yml
+- filename: microsoft-azure-guestagents-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Guest Agents API
+  slug: microsoft-azure-guestagents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-guestagents-api-openapi.yml
+- filename: microsoft-azure-harvestdata-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Harvest Data API
+  slug: microsoft-azure-harvestdata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-harvestdata-api-openapi.yml
+- filename: microsoft-azure-heat-maps-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Heat Maps API
+  slug: microsoft-azure-heat-maps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-heat-maps-api-openapi.yml
+- filename: microsoft-azure-hosts-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Hosts API
+  slug: microsoft-azure-hosts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-hosts-api-openapi.yml
+- filename: microsoft-azure-hubs-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Hubs API
+  slug: microsoft-azure-hubs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-hubs-api-openapi.yml
+- filename: microsoft-azure-hybrididentitymetadata-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Hybrid Identity Metadata API
+  slug: microsoft-azure-hybrididentitymetadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-hybrididentitymetadata-api-openapi.yml
+- filename: microsoft-azure-image-api-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Image API
+  slug: microsoft-azure-image-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-image-api-api-openapi.yml
+- filename: microsoft-azure-image-processing-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Image Processing API
+  slug: microsoft-azure-image-processing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-image-processing-api-openapi.yml
+- filename: microsoft-azure-image-search-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Image Search API
+  slug: microsoft-azure-image-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-image-search-api-openapi.yml
+- filename: microsoft-azure-imagepredictionapi-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Image Prediction API
+  slug: microsoft-azure-imagepredictionapi-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-imagepredictionapi-api-openapi.yml
+- filename: microsoft-azure-imageregionproposalapi-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Image Region Proposal API
+  slug: microsoft-azure-imageregionproposalapi-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-imageregionproposalapi-api-openapi.yml
+- filename: microsoft-azure-images-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Images API
+  slug: microsoft-azure-images-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-images-api-openapi.yml
+- filename: microsoft-azure-import-export-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Import Export API
+  slug: microsoft-azure-import-export-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-import-export-api-openapi.yml
+- filename: microsoft-azure-import-jobs-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Import Jobs API
+  slug: microsoft-azure-import-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-import-jobs-api-openapi.yml
+- filename: microsoft-azure-indexes-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Indexes API
+  slug: microsoft-azure-indexes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-indexes-api-openapi.yml
+- filename: microsoft-azure-infrastructure-resources-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Infrastructure Resources API
+  slug: microsoft-azure-infrastructure-resources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-infrastructure-resources-api-openapi.yml
+- filename: microsoft-azure-ingestion-status-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure ingestion > status API
+  slug: microsoft-azure-ingestion-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-ingestion-status-api-openapi.yml
+- filename: microsoft-azure-insightattachments-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Insight Attachments API
+  slug: microsoft-azure-insightattachments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-insightattachments-api-openapi.yml
+- filename: microsoft-azure-insights-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Insights API
+  slug: microsoft-azure-insights-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-insights-api-openapi.yml
+- filename: microsoft-azure-instances-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Instances API
+  slug: microsoft-azure-instances-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-instances-api-openapi.yml
+- filename: microsoft-azure-inventory-items-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Inventory Items API
+  slug: microsoft-azure-inventory-items-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-inventory-items-api-openapi.yml
+- filename: microsoft-azure-job-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Job API
+  slug: microsoft-azure-job-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-job-api-openapi.yml
+- filename: microsoft-azure-job-definitions-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Job Definitions API
+  slug: microsoft-azure-job-definitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-job-definitions-api-openapi.yml
+- filename: microsoft-azure-job-details-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Job Details API
+  slug: microsoft-azure-job-details-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-job-details-api-openapi.yml
+- filename: microsoft-azure-jobs-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Jobs API
+  slug: microsoft-azure-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-jobs-api-openapi.yml
+- filename: microsoft-azure-jobschedules-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Jobschedules API
+  slug: microsoft-azure-jobschedules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-jobschedules-api-openapi.yml
+- filename: microsoft-azure-keys-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Keys API
+  slug: microsoft-azure-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-keys-api-openapi.yml
+- filename: microsoft-azure-keyvalues-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Key Values API
+  slug: microsoft-azure-keyvalues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-keyvalues-api-openapi.yml
+- filename: microsoft-azure-knowledge-bases-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Knowledge Bases API
+  slug: microsoft-azure-knowledge-bases-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-knowledge-bases-api-openapi.yml
+- filename: microsoft-azure-labels-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Labels API
+  slug: microsoft-azure-labels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-labels-api-openapi.yml
+- filename: microsoft-azure-labs-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Labs API
+  slug: microsoft-azure-labs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-labs-api-openapi.yml
+- filename: microsoft-azure-languages-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Languages API
+  slug: microsoft-azure-languages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-languages-api-openapi.yml
+- filename: microsoft-azure-lineage-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Lineage API
+  slug: microsoft-azure-lineage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-lineage-api-openapi.yml
+- filename: microsoft-azure-linkedresources-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Linked Resources API
+  slug: microsoft-azure-linkedresources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-linkedresources-api-openapi.yml
+- filename: microsoft-azure-load-balancers-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Load Balancers API
+  slug: microsoft-azure-load-balancers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-load-balancers-api-openapi.yml
+- filename: microsoft-azure-load-tests-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Load Tests API
+  slug: microsoft-azure-load-tests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-load-tests-api-openapi.yml
+- filename: microsoft-azure-location-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Location API
+  slug: microsoft-azure-location-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-location-api-openapi.yml
+- filename: microsoft-azure-locations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Locations API
+  slug: microsoft-azure-locations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-locations-api-openapi.yml
+- filename: microsoft-azure-machine-groups-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Machine Groups API
+  slug: microsoft-azure-machine-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-machine-groups-api-openapi.yml
+- filename: microsoft-azure-machineextensions-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Machine Extensions API
+  slug: microsoft-azure-machineextensions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-machineextensions-api-openapi.yml
+- filename: microsoft-azure-machinelearningcomputeoperations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Machine Learning Compute Operations API
+  slug: microsoft-azure-machinelearningcomputeoperations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-machinelearningcomputeoperations-api-openapi.yml
+- filename: microsoft-azure-machinescontroller-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Machines Controller API
+  slug: microsoft-azure-machinescontroller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-machinescontroller-api-openapi.yml
+- filename: microsoft-azure-managementzones-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Management Zones API
+  slug: microsoft-azure-managementzones-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-managementzones-api-openapi.yml
+- filename: microsoft-azure-managers-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Managers API
+  slug: microsoft-azure-managers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-managers-api-openapi.yml
+- filename: microsoft-azure-manifest-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Manifest API
+  slug: microsoft-azure-manifest-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-manifest-api-openapi.yml
+- filename: microsoft-azure-map-data-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Map Data API
+  slug: microsoft-azure-map-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-map-data-api-openapi.yml
+- filename: microsoft-azure-metadata-policy-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Metadata Policy API
+  slug: microsoft-azure-metadata-policy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-metadata-policy-api-openapi.yml
+- filename: microsoft-azure-metadata-roles-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Metadata Roles API
+  slug: microsoft-azure-metadata-roles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-metadata-roles-api-openapi.yml
+- filename: microsoft-azure-metric-definitions-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Metric Definitions API
+  slug: microsoft-azure-metric-definitions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-metric-definitions-api-openapi.yml
+- filename: microsoft-azure-metrics-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Metrics API
+  slug: microsoft-azure-metrics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-metrics-api-openapi.yml
+- filename: microsoft-azure-model-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Model API
+  slug: microsoft-azure-model-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-model-api-openapi.yml
+- filename: microsoft-azure-model-management-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Model Management API
+  slug: microsoft-azure-model-management-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-model-management-api-openapi.yml
+- filename: microsoft-azure-models-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Models API
+  slug: microsoft-azure-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-models-api-openapi.yml
+- filename: microsoft-azure-monitored-resources-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Monitored Resources API
+  slug: microsoft-azure-monitored-resources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-monitored-resources-api-openapi.yml
+- filename: microsoft-azure-monitors-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Monitors API
+  slug: microsoft-azure-monitors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-monitors-api-openapi.yml
+- filename: microsoft-azure-monitorsresource-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Monitors Resource API
+  slug: microsoft-azure-monitorsresource-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-monitorsresource-api-openapi.yml
+- filename: microsoft-azure-nameavailability-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Name Availability API
+  slug: microsoft-azure-nameavailability-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-nameavailability-api-openapi.yml
+- filename: microsoft-azure-namespaces-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Namespaces API
+  slug: microsoft-azure-namespaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-namespaces-api-openapi.yml
+- filename: microsoft-azure-network-interfaces-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Network Interfaces API
+  slug: microsoft-azure-network-interfaces-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-network-interfaces-api-openapi.yml
+- filename: microsoft-azure-news-category-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure News Category API
+  slug: microsoft-azure-news-category-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-news-category-api-openapi.yml
+- filename: microsoft-azure-news-search-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure News Search API
+  slug: microsoft-azure-news-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-news-search-api-openapi.yml
+- filename: microsoft-azure-node-type-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Node Type API
+  slug: microsoft-azure-node-type-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-node-type-api-openapi.yml
+- filename: microsoft-azure-notification-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Notification API
+  slug: microsoft-azure-notification-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-notification-api-openapi.yml
+- filename: microsoft-azure-notification-channels-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Notification Channels API
+  slug: microsoft-azure-notification-channels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-notification-channels-api-openapi.yml
+- filename: microsoft-azure-number-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Number API
+  slug: microsoft-azure-number-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-number-api-openapi.yml
+- filename: microsoft-azure-numbers-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Numbers API
+  slug: microsoft-azure-numbers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-numbers-api-openapi.yml
+- filename: microsoft-azure-nutrientanalyses-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Nutrient Analyses API
+  slug: microsoft-azure-nutrientanalyses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-nutrientanalyses-api-openapi.yml
+- filename: microsoft-azure-oauth-providers-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure OAuth Providers API
+  slug: microsoft-azure-oauth-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-oauth-providers-api-openapi.yml
+- filename: microsoft-azure-oauth-tokens-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure OAuth Tokens API
+  slug: microsoft-azure-oauth-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-oauth-tokens-api-openapi.yml
+- filename: microsoft-azure-oncophenotype-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Onco Phenotype API
+  slug: microsoft-azure-oncophenotype-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-oncophenotype-api-openapi.yml
+- filename: microsoft-azure-operation-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Operation API
+  slug: microsoft-azure-operation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-operation-api-openapi.yml
+- filename: microsoft-azure-operationalizationclusters-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Operationalization Clusters API
+  slug: microsoft-azure-operationalizationclusters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-operationalizationclusters-api-openapi.yml
+- filename: microsoft-azure-operationresults-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Operation Results API
+  slug: microsoft-azure-operationresults-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-operationresults-api-openapi.yml
+- filename: microsoft-azure-operations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Operations API
+  slug: microsoft-azure-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-operations-api-openapi.yml
+- filename: microsoft-azure-operationsstatus-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Operations Status API
+  slug: microsoft-azure-operationsstatus-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-operationsstatus-api-openapi.yml
+- filename: microsoft-azure-order-items-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Order Items API
+  slug: microsoft-azure-order-items-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-order-items-api-openapi.yml
+- filename: microsoft-azure-organizations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Organizations API
+  slug: microsoft-azure-organizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-organizations-api-openapi.yml
+- filename: microsoft-azure-outboundnetworkdependenciesendpoints-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Outbound Network Dependencies Endpoints API
+  slug: microsoft-azure-outboundnetworkdependenciesendpoints-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-outboundnetworkdependenciesendpoints-api-openapi.yml
+- filename: microsoft-azure-participants-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Participants API
+  slug: microsoft-azure-participants-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-participants-api-openapi.yml
+- filename: microsoft-azure-parties-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Parties API
+  slug: microsoft-azure-parties-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-parties-api-openapi.yml
+- filename: microsoft-azure-partner-configurations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Partner Configurations API
+  slug: microsoft-azure-partner-configurations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-partner-configurations-api-openapi.yml
+- filename: microsoft-azure-payment-methods-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Payment Methods API
+  slug: microsoft-azure-payment-methods-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-payment-methods-api-openapi.yml
+- filename: microsoft-azure-person-groups-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Person Groups API
+  slug: microsoft-azure-person-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-person-groups-api-openapi.yml
+- filename: microsoft-azure-pipelines-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Pipelines API
+  slug: microsoft-azure-pipelines-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-pipelines-api-openapi.yml
+- filename: microsoft-azure-plantingdata-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Planting Data API
+  slug: microsoft-azure-plantingdata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-plantingdata-api-openapi.yml
+- filename: microsoft-azure-planttissueanalyses-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Plant Tissue Analyses API
+  slug: microsoft-azure-planttissueanalyses-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-planttissueanalyses-api-openapi.yml
+- filename: microsoft-azure-policy-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Policy API
+  slug: microsoft-azure-policy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-policy-api-openapi.yml
+- filename: microsoft-azure-policy-sets-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Policy Sets API
+  slug: microsoft-azure-policy-sets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-policy-sets-api-openapi.yml
+- filename: microsoft-azure-pools-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Pools API
+  slug: microsoft-azure-pools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-pools-api-openapi.yml
+- filename: microsoft-azure-predictionsapi-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Predictions API
+  slug: microsoft-azure-predictionsapi-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-predictionsapi-api-openapi.yml
+- filename: microsoft-azure-prescriptionmaps-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Prescription Maps API
+  slug: microsoft-azure-prescriptionmaps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-prescriptionmaps-api-openapi.yml
+- filename: microsoft-azure-prescriptions-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Prescriptions API
+  slug: microsoft-azure-prescriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-prescriptions-api-openapi.yml
+- filename: microsoft-azure-private-endpoint-connection-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Private Endpoint Connection API
+  slug: microsoft-azure-private-endpoint-connection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-private-endpoint-connection-api-openapi.yml
+- filename: microsoft-azure-private-endpoint-connections-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Private Endpoint Connections API
+  slug: microsoft-azure-private-endpoint-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-private-endpoint-connections-api-openapi.yml
+- filename: microsoft-azure-private-link-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Private Link API
+  slug: microsoft-azure-private-link-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-private-link-api-openapi.yml
+- filename: microsoft-azure-privateclouds-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Private Clouds API
+  slug: microsoft-azure-privateclouds-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-privateclouds-api-openapi.yml
+- filename: microsoft-azure-privateendpointconnectioncontroller-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Private Endpoint Connection Controller API
+  slug: microsoft-azure-privateendpointconnectioncontroller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-privateendpointconnectioncontroller-api-openapi.yml
+- filename: microsoft-azure-privatelinkresource-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Private Link Resource API
+  slug: microsoft-azure-privatelinkresource-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-privatelinkresource-api-openapi.yml
+- filename: microsoft-azure-privatelinkresources-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Private Link Resources API
+  slug: microsoft-azure-privatelinkresources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-privatelinkresources-api-openapi.yml
+- filename: microsoft-azure-product-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Product API
+  slug: microsoft-azure-product-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-product-api-openapi.yml
+- filename: microsoft-azure-products-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Products API
+  slug: microsoft-azure-products-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-products-api-openapi.yml
+- filename: microsoft-azure-profiles-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Profiles API
+  slug: microsoft-azure-profiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-profiles-api-openapi.yml
+- filename: microsoft-azure-project-api-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Project API
+  slug: microsoft-azure-project-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-project-api-api-openapi.yml
+- filename: microsoft-azure-projects-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Projects API
+  slug: microsoft-azure-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-projects-api-openapi.yml
+- filename: microsoft-azure-protection-policies-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Protection Policies API
+  slug: microsoft-azure-protection-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-protection-policies-api-openapi.yml
+- filename: microsoft-azure-provider-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Provider API
+  slug: microsoft-azure-provider-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-provider-api-openapi.yml
+- filename: microsoft-azure-provideroperations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Provider Operations API
+  slug: microsoft-azure-provideroperations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-provideroperations-api-openapi.yml
+- filename: microsoft-azure-providers-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Providers API
+  slug: microsoft-azure-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-providers-api-openapi.yml
+- filename: microsoft-azure-proxy-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Proxy API
+  slug: microsoft-azure-proxy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-proxy-api-openapi.yml
+- filename: microsoft-azure-public-keys-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Public Keys API
+  slug: microsoft-azure-public-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-public-keys-api-openapi.yml
+- filename: microsoft-azure-put-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure PUT API
+  slug: microsoft-azure-put-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-put-api-openapi.yml
+- filename: microsoft-azure-query-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Query API
+  slug: microsoft-azure-query-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-query-api-openapi.yml
+- filename: microsoft-azure-quotainformation-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Quota Information API
+  slug: microsoft-azure-quotainformation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-quotainformation-api-openapi.yml
+- filename: microsoft-azure-quotarequests-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Quota Requests API
+  slug: microsoft-azure-quotarequests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-quotarequests-api-openapi.yml
+- filename: microsoft-azure-rate-card-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Rate Card API
+  slug: microsoft-azure-rate-card-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-rate-card-api-openapi.yml
+- filename: microsoft-azure-recommendations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Recommendations API
+  slug: microsoft-azure-recommendations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-recommendations-api-openapi.yml
+- filename: microsoft-azure-recordsets-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Record Sets API
+  slug: microsoft-azure-recordsets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-recordsets-api-openapi.yml
+- filename: microsoft-azure-recovery-points-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Recovery Points API
+  slug: microsoft-azure-recovery-points-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-recovery-points-api-openapi.yml
+- filename: microsoft-azure-recoverypoint-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Recovery Point API
+  slug: microsoft-azure-recoverypoint-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-recoverypoint-api-openapi.yml
+- filename: microsoft-azure-reference-data-sets-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Reference Data Sets API
+  slug: microsoft-azure-reference-data-sets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-reference-data-sets-api-openapi.yml
+- filename: microsoft-azure-relationship-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Relationship API
+  slug: microsoft-azure-relationship-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-relationship-api-openapi.yml
+- filename: microsoft-azure-replicas-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Replicas API
+  slug: microsoft-azure-replicas-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-replicas-api-openapi.yml
+- filename: microsoft-azure-replication-policies-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Replication Policies API
+  slug: microsoft-azure-replication-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-replication-policies-api-openapi.yml
+- filename: microsoft-azure-reports-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Reports API
+  slug: microsoft-azure-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-reports-api-openapi.yml
+- filename: microsoft-azure-resource-actions-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Resource Actions API
+  slug: microsoft-azure-resource-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-resource-actions-api-openapi.yml
+- filename: microsoft-azure-resource-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Resource API
+  slug: microsoft-azure-resource-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-resource-api-openapi.yml
+- filename: microsoft-azure-resource-links-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Resource Links API
+  slug: microsoft-azure-resource-links-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-resource-links-api-openapi.yml
+- filename: microsoft-azure-resource-pools-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Resource Pools API
+  slug: microsoft-azure-resource-pools-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-resource-pools-api-openapi.yml
+- filename: microsoft-azure-resources-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Resources API
+  slug: microsoft-azure-resources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-resources-api-openapi.yml
+- filename: microsoft-azure-role-assignments-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Role Assignments API
+  slug: microsoft-azure-role-assignments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-role-assignments-api-openapi.yml
+- filename: microsoft-azure-roles-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Roles API
+  slug: microsoft-azure-roles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-roles-api-openapi.yml
+- filename: microsoft-azure-route-tables-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Route Tables API
+  slug: microsoft-azure-route-tables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-route-tables-api-openapi.yml
+- filename: microsoft-azure-routing-rules-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Routing Rules API
+  slug: microsoft-azure-routing-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-routing-rules-api-openapi.yml
+- filename: microsoft-azure-rules-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Rules API
+  slug: microsoft-azure-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-rules-api-openapi.yml
+- filename: microsoft-azure-saved-filters-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Saved Filters API
+  slug: microsoft-azure-saved-filters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-saved-filters-api-openapi.yml
+- filename: microsoft-azure-scan-result-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Scan Result API
+  slug: microsoft-azure-scan-result-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scan-result-api-openapi.yml
+- filename: microsoft-azure-scan-rulesets-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Scan Rulesets API
+  slug: microsoft-azure-scan-rulesets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scan-rulesets-api-openapi.yml
+- filename: microsoft-azure-scenes-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Scenes API
+  slug: microsoft-azure-scenes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scenes-api-openapi.yml
+- filename: microsoft-azure-scheduled-events-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Scheduled Events API
+  slug: microsoft-azure-scheduled-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scheduled-events-api-openapi.yml
+- filename: microsoft-azure-scheduled-jobs-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Scheduled Jobs API
+  slug: microsoft-azure-scheduled-jobs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scheduled-jobs-api-openapi.yml
+- filename: microsoft-azure-scheduled-query-rules-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Scheduled Query Rules API
+  slug: microsoft-azure-scheduled-query-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-scheduled-query-rules-api-openapi.yml
+- filename: microsoft-azure-schedules-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Schedules API
+  slug: microsoft-azure-schedules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-schedules-api-openapi.yml
+- filename: microsoft-azure-search-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Search API
+  slug: microsoft-azure-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-search-api-openapi.yml
+- filename: microsoft-azure-seasonalfields-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Seasonal Fields API
+  slug: microsoft-azure-seasonalfields-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-seasonalfields-api-openapi.yml
+- filename: microsoft-azure-seasons-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Seasons API
+  slug: microsoft-azure-seasons-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-seasons-api-openapi.yml
+- filename: microsoft-azure-secrets-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Secrets API
+  slug: microsoft-azure-secrets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-secrets-api-openapi.yml
+- filename: microsoft-azure-security-alert-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Security alert API
+  slug: microsoft-azure-security-alert-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-security-alert-api-openapi.yml
+- filename: microsoft-azure-security-rules-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Security Rules API
+  slug: microsoft-azure-security-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-security-rules-api-openapi.yml
+- filename: microsoft-azure-sensordatamodels-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Sensor Data Models API
+  slug: microsoft-azure-sensordatamodels-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sensordatamodels-api-openapi.yml
+- filename: microsoft-azure-sensorevents-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Sensor Events API
+  slug: microsoft-azure-sensorevents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sensorevents-api-openapi.yml
+- filename: microsoft-azure-sensormappings-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Sensor Mappings API
+  slug: microsoft-azure-sensormappings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sensormappings-api-openapi.yml
+- filename: microsoft-azure-sensorpartnerintegrations-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Sensor Partner Integrations API
+  slug: microsoft-azure-sensorpartnerintegrations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sensorpartnerintegrations-api-openapi.yml
+- filename: microsoft-azure-sensors-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Sensors API
+  slug: microsoft-azure-sensors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sensors-api-openapi.yml
+- filename: microsoft-azure-server-groups-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Server Groups API
+  slug: microsoft-azure-server-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-server-groups-api-openapi.yml
+- filename: microsoft-azure-servers-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Servers API
+  slug: microsoft-azure-servers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-servers-api-openapi.yml
+- filename: microsoft-azure-service-health-api-openapi.yml
+  format: yaml
+  label: 'Microsoft Azure Service Health: API'
+  slug: microsoft-azure-service-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-service-health-api-openapi.yml
+- filename: microsoft-azure-service-principals-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Service Principals API
+  slug: microsoft-azure-service-principals-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-service-principals-api-openapi.yml
+- filename: microsoft-azure-sharedprivatelinkresources-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Shared Private Link Resources API
+  slug: microsoft-azure-sharedprivatelinkresources-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sharedprivatelinkresources-api-openapi.yml
+- filename: microsoft-azure-single-sign-on-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Single Sign On API
+  slug: microsoft-azure-single-sign-on-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-single-sign-on-api-openapi.yml
+- filename: microsoft-azure-sip-configuration-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure SIP Configuration API
+  slug: microsoft-azure-sip-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sip-configuration-api-openapi.yml
+- filename: microsoft-azure-sku-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Sku API
+  slug: microsoft-azure-sku-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sku-api-openapi.yml
+- filename: microsoft-azure-skus-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Skus API
+  slug: microsoft-azure-skus-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-skus-api-openapi.yml
+- filename: microsoft-azure-snapshots-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Snapshots API
+  slug: microsoft-azure-snapshots-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-snapshots-api-openapi.yml
+- filename: microsoft-azure-solutioninference-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Solution Inference API
+  slug: microsoft-azure-solutioninference-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-solutioninference-api-openapi.yml
+- filename: microsoft-azure-solutions-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Solutions API
+  slug: microsoft-azure-solutions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-solutions-api-openapi.yml
+- filename: microsoft-azure-spell-check-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Spell Check API
+  slug: microsoft-azure-spell-check-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-spell-check-api-openapi.yml
+- filename: microsoft-azure-static-sites-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Static Sites API
+  slug: microsoft-azure-static-sites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-static-sites-api-openapi.yml
+- filename: microsoft-azure-storage-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Storage API
+  slug: microsoft-azure-storage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-storage-api-openapi.yml
+- filename: microsoft-azure-storageaccountcredentials-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Storage Account Credentials API
+  slug: microsoft-azure-storageaccountcredentials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-storageaccountcredentials-api-openapi.yml
+- filename: microsoft-azure-storageaccounts-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Storage Accounts API
+  slug: microsoft-azure-storageaccounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-storageaccounts-api-openapi.yml
+- filename: microsoft-azure-styles-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Styles API
+  slug: microsoft-azure-styles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-styles-api-openapi.yml
+- filename: microsoft-azure-sub-account-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Sub Account API
+  slug: microsoft-azure-sub-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-sub-account-api-openapi.yml
+- filename: microsoft-azure-subscriptions-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Subscriptions API
+  slug: microsoft-azure-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-subscriptions-api-openapi.yml
+- filename: microsoft-azure-summaries-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Summaries API
+  slug: microsoft-azure-summaries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-summaries-api-openapi.yml
+- filename: microsoft-azure-support-tickets-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Support Tickets API
+  slug: microsoft-azure-support-tickets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-support-tickets-api-openapi.yml
+- filename: microsoft-azure-tag-rules-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Tag Rules API
+  slug: microsoft-azure-tag-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tag-rules-api-openapi.yml
+- filename: microsoft-azure-tags-api-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Tags API
+  slug: microsoft-azure-tags-api-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tags-api-api-openapi.yml
+- filename: microsoft-azure-tags-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Tags API
+  slug: microsoft-azure-tags-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tags-api-openapi.yml
+- filename: microsoft-azure-targets-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Targets API
+  slug: microsoft-azure-targets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-targets-api-openapi.yml
+- filename: microsoft-azure-tasks-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Tasks API
+  slug: microsoft-azure-tasks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tasks-api-openapi.yml
+- filename: microsoft-azure-template-spec-versions-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Template Spec Versions API
+  slug: microsoft-azure-template-spec-versions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-template-spec-versions-api-openapi.yml
+- filename: microsoft-azure-template-specs-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Template Specs API
+  slug: microsoft-azure-template-specs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-template-specs-api-openapi.yml
+- filename: microsoft-azure-test-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Test API
+  slug: microsoft-azure-test-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-test-api-openapi.yml
+- filename: microsoft-azure-test-run-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Test Run API
+  slug: microsoft-azure-test-run-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-test-run-api-openapi.yml
+- filename: microsoft-azure-text-independent-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Text Independent API
+  slug: microsoft-azure-text-independent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-text-independent-api-openapi.yml
+- filename: microsoft-azure-threads-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Threads API
+  slug: microsoft-azure-threads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-threads-api-openapi.yml
+- filename: microsoft-azure-tillagedata-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Tillage Data API
+  slug: microsoft-azure-tillagedata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-tillagedata-api-openapi.yml
+- filename: microsoft-azure-time-series-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Time Series API
+  slug: microsoft-azure-time-series-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-time-series-api-openapi.yml
+- filename: microsoft-azure-token-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Token API
+  slug: microsoft-azure-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-token-api-openapi.yml
+- filename: microsoft-azure-topics-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Topics API
+  slug: microsoft-azure-topics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-topics-api-openapi.yml
+- filename: microsoft-azure-traffic-filter-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Traffic Filter API
+  slug: microsoft-azure-traffic-filter-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-traffic-filter-api-openapi.yml
+- filename: microsoft-azure-translate-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Translate API
+  slug: microsoft-azure-translate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-translate-api-openapi.yml
+- filename: microsoft-azure-transliterate-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Transliterate API
+  slug: microsoft-azure-transliterate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-transliterate-api-openapi.yml
+- filename: microsoft-azure-trialmatcher-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Trial Matcher API
+  slug: microsoft-azure-trialmatcher-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-trialmatcher-api-openapi.yml
+- filename: microsoft-azure-triggers-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Triggers API
+  slug: microsoft-azure-triggers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-triggers-api-openapi.yml
+- filename: microsoft-azure-turn-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Turn API
+  slug: microsoft-azure-turn-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-turn-api-openapi.yml
+- filename: microsoft-azure-types-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Types API
+  slug: microsoft-azure-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-types-api-openapi.yml
+- filename: microsoft-azure-updates-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Updates API
+  slug: microsoft-azure-updates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-updates-api-openapi.yml
+- filename: microsoft-azure-usage-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Usage API
+  slug: microsoft-azure-usage-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-usage-api-openapi.yml
+- filename: microsoft-azure-user-requests-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure User Requests API
+  slug: microsoft-azure-user-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-user-requests-api-openapi.yml
+- filename: microsoft-azure-user-session-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure User Session API
+  slug: microsoft-azure-user-session-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-user-session-api-openapi.yml
+- filename: microsoft-azure-users-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Users API
+  slug: microsoft-azure-users-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-users-api-openapi.yml
+- filename: microsoft-azure-video-search-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Video Search API
+  slug: microsoft-azure-video-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-video-search-api-openapi.yml
+- filename: microsoft-azure-virtual-machine-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure virtual machine API
+  slug: microsoft-azure-virtual-machine-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtual-machine-api-openapi.yml
+- filename: microsoft-azure-virtual-machines-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Virtual Machines API
+  slug: microsoft-azure-virtual-machines-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtual-machines-api-openapi.yml
+- filename: microsoft-azure-virtual-networks-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Virtual Networks API
+  slug: microsoft-azure-virtual-networks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtual-networks-api-openapi.yml
+- filename: microsoft-azure-virtualmachinetemplates-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Virtual Machine Templates API
+  slug: microsoft-azure-virtualmachinetemplates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtualmachinetemplates-api-openapi.yml
+- filename: microsoft-azure-virtualnetworkgatewayconnections-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Virtual Network Gateway Connections API
+  slug: microsoft-azure-virtualnetworkgatewayconnections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtualnetworkgatewayconnections-api-openapi.yml
+- filename: microsoft-azure-virtualnetworklinks-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Virtual Network Links API
+  slug: microsoft-azure-virtualnetworklinks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtualnetworklinks-api-openapi.yml
+- filename: microsoft-azure-virtualnetworkrules-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Virtual Network Rules API
+  slug: microsoft-azure-virtualnetworkrules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-virtualnetworkrules-api-openapi.yml
+- filename: microsoft-azure-volumes-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Volumes API
+  slug: microsoft-azure-volumes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-volumes-api-openapi.yml
+- filename: microsoft-azure-weather-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Weather API
+  slug: microsoft-azure-weather-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-weather-api-openapi.yml
+- filename: microsoft-azure-weather-data-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Weather Data API
+  slug: microsoft-azure-weather-data-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-weather-data-api-openapi.yml
+- filename: microsoft-azure-web-apps-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Web Apps API
+  slug: microsoft-azure-web-apps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-web-apps-api-openapi.yml
+- filename: microsoft-azure-web-pub-sub-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Web Pub Sub API
+  slug: microsoft-azure-web-pub-sub-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-web-pub-sub-api-openapi.yml
+- filename: microsoft-azure-web-services-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Web Services API
+  slug: microsoft-azure-web-services-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-web-services-api-openapi.yml
+- filename: microsoft-azure-webapplicationfirewallpolicies-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Web Application Firewall Policies API
+  slug: microsoft-azure-webapplicationfirewallpolicies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-webapplicationfirewallpolicies-api-openapi.yml
+- filename: microsoft-azure-webserverscontroller-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Web Servers Controller API
+  slug: microsoft-azure-webserverscontroller-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-webserverscontroller-api-openapi.yml
+- filename: microsoft-azure-widget-types-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure widget types API
+  slug: microsoft-azure-widget-types-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-widget-types-api-openapi.yml
+- filename: microsoft-azure-workflow-api-openapi.yml
+  format: yaml
+  label: Microsoft Azure Workflow API
+  slug: microsoft-azure-workflow-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workflow-api-openapi.yml
 - filename: microsoft-azure-workflow-runs-api-openapi.yml
   format: yaml
   label: Microsoft Azure Workflow Runs API
@@ -9846,12 +9894,6 @@ api_specs:
   slug: microsoft-azure-workflowrunactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workflowrunactions-api-openapi.yml
-- filename: microsoft-azure-workflowrunoperations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Workflow Run Operations API
-  slug: microsoft-azure-workflowrunoperations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workflowrunoperations-api-openapi.yml
 - filename: microsoft-azure-workflows-api-openapi.yml
   format: yaml
   label: Microsoft Azure Workflows API
@@ -9864,60 +9906,12 @@ api_specs:
   slug: microsoft-azure-workflowtriggerhistories-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workflowtriggerhistories-api-openapi.yml
-- filename: microsoft-azure-workloaddeployment-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Workload Deployment API
-  slug: microsoft-azure-workloaddeployment-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workloaddeployment-api-openapi.yml
-- filename: microsoft-azure-workloadgroups-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Workload Groups API
-  slug: microsoft-azure-workloadgroups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workloadgroups-api-openapi.yml
-- filename: microsoft-azure-workloadinstance-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Workload Instance API
-  slug: microsoft-azure-workloadinstance-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workloadinstance-api-openapi.yml
-- filename: microsoft-azure-workloadnetworks-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Workload Networks API
-  slug: microsoft-azure-workloadnetworks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workloadnetworks-api-openapi.yml
 - filename: microsoft-azure-workspace-api-openapi.yml
   format: yaml
   label: Microsoft Azure Workspace API
   slug: microsoft-azure-workspace-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workspace-api-openapi.yml
-- filename: microsoft-azure-workspacecollections-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Workspace Collections API
-  slug: microsoft-azure-workspacecollections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workspacecollections-api-openapi.yml
-- filename: microsoft-azure-workspacepolicy-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Workspace Policy API
-  slug: microsoft-azure-workspacepolicy-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workspacepolicy-api-openapi.yml
-- filename: microsoft-azure-workspaceprivateendpointconnections-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Workspace Private Endpoint Connections API
-  slug: microsoft-azure-workspaceprivateendpointconnections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workspaceprivateendpointconnections-api-openapi.yml
-- filename: microsoft-azure-workspaceprivatelinkresources-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Workspace Private Link Resources API
-  slug: microsoft-azure-workspaceprivatelinkresources-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure/openapi/microsoft-azure-workspaceprivatelinkresources-api-openapi.yml
 - filename: microsoft-azure-workspaces-api-openapi.yml
   format: yaml
   label: Microsoft Azure Workspaces API

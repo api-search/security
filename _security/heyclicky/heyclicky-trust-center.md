@@ -13,7 +13,7 @@ slug: heyclicky-trust-center
 source_filename: heyclicky-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://www.heyclicky.com/trust\nurl: https://www.heyclicky.com/trust\ncertifications_not_held:\n- SOC 2\n- ISO 27001\ncertification_quotes:\n  SOC 2: d you can stop it any time. | certifications | no soc 2 or iso 27001 yet. | product\n    | features pricing for mac for windows | resources | p\n  ISO 27001: d you can stop it any time. | certifications | no soc 2 or iso 27001 yet. | product\n    | features pricing for mac for windows | resources | p\nevidence:\n- source: https://www.heyclicky.com/trust\n  keywords:\n  - soc 2\n  - iso 27001\n"
+source_yaml: "generated: '2026-12-13'\nmethod: searched\nprobe: true\nsource: https://www.heyclicky.com/trust\nurl: https://www.heyclicky.com/trust\ncertifications_not_held:\n- SOC 2\n- ISO 27001\ncertification_quotes:\n  SOC 2: d you can stop it any time. | certifications | no soc 2 or iso 27001 yet. | product\n    | features pricing for mac for windows | resources | p\n  ISO 27001: d you can stop it any time. | certifications | no soc 2 or iso 27001 yet. | product\n    | features pricing for mac for windows | resources | p\nevidence:\n- source: https://www.heyclicky.com/trust\n  keywords:\n  - soc 2\n  - iso 27001\n"
 source_yaml_url: https://artifacts.apis.io/heyclicky/security/heyclicky-trust-center.yml
 summary_line: trust center published
 tags:

@@ -1,17 +1,4 @@
 ---
-api_specs:
-- filename: lemonslice-cwm-2-api-openapi.yml
-  format: yaml
-  label: LemonSlice Cwm 2 API
-  slug: lemonslice-cwm-2-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lemonslice/openapi/lemonslice-cwm-2-api-openapi.yml
-- filename: lemonslice-liveai-api-openapi.yml
-  format: yaml
-  label: LemonSlice Liveai API
-  slug: lemonslice-liveai-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lemonslice/openapi/lemonslice-liveai-api-openapi.yml
 description: ''
 domains:
 - bimi: false
@@ -19,7 +6,7 @@ domains:
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-22'
+    checked: '2026-12-20'
     published: false
   dnssec: false
   dnssec_validated: false
@@ -54,15 +41,9 @@ slug: lemonslice-domain-security
 source_filename: lemonslice-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lemonslice.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 10:47:55 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: lemonslice.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-22'\n    published: false\n"
+source_yaml: "generated: '2026-12-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lemonslice.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 10:47:55 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: lemonslice.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-20'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/lemonslice/security/lemonslice-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- Artificial Intelligence
-- Avatars
-- Video Generation
-- Conversational AI
-- Voice Agents
-- Real-Time
 ---

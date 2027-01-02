@@ -26,30 +26,53 @@ api_specs:
   url: https://artifacts.apis.io/speechmatics/openapi/speechmatics-usage-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: speechmatics.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: none
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
 hosts:
-- cert_expires: Sep 15 16:59:13 2026 GMT
+- cert_expires: Jan 17 00:52:49 2027 GMT
   host: www.speechmatics.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 20 02:18:41 2026 GMT
+- cert_expires: Jan 21 09:36:27 2027 GMT
   host: portal.speechmatics.com
   hsts: true
-  hsts_max_age: 63072000
+  hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Aug 24 22:12:07 2026 GMT
+- cert_expires: Feb 27 04:15:28 2027 GMT
   host: docs.speechmatics.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -64,7 +87,8 @@ slug: speechmatics-domain-security
 source_filename: speechmatics-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.speechmatics.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 16:59:13 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: portal.speechmatics.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 02:18:41 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.speechmatics.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 24 22:12:07 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: speechmatics.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.speechmatics.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 00:52:49 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: portal.speechmatics.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 09:36:27 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.speechmatics.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 04:15:28 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: speechmatics.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: none\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc:\
+  \ true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/speechmatics/security/speechmatics-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -63,12 +63,12 @@ api_specs:
   slug: azure-cosmos-db-subscriptions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-subscriptions-api-openapi.yml
-- filename: azure-cosmos-db-private-endpoint-connections-api-openapi.yml
+- filename: azure-cosmos-db-azure-tables-api-openapi.yml
   format: yaml
-  label: Azure Cosmos DB Private Endpoint Connections API
-  slug: azure-cosmos-db-private-endpoint-connections-api
+  label: Azure Cosmos DB Azure Tables API
+  slug: azure-cosmos-db-azure-tables-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-private-endpoint-connections-api-openapi.yml
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-azure-tables-api-openapi.yml
 - filename: azure-cosmos-db-collections-api-openapi.yml
   format: yaml
   label: Azure Cosmos DB Collections API
@@ -105,6 +105,18 @@ api_specs:
   slug: azure-cosmos-db-stored-procedures-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-stored-procedures-api-openapi.yml
+- filename: azure-cosmos-db-tables-api-openapi.yml
+  format: yaml
+  label: Azure Cosmos DB Tables API
+  slug: azure-cosmos-db-tables-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-tables-api-openapi.yml
+- filename: azure-cosmos-db-tables-table-api-openapi.yml
+  format: yaml
+  label: Azure Cosmos DB Tables('{table}') API
+  slug: azure-cosmos-db-tables-table-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-tables-table-api-openapi.yml
 - filename: azure-cosmos-db-triggers-api-openapi.yml
   format: yaml
   label: Azure Cosmos DB Triggers API
@@ -123,6 +135,12 @@ api_specs:
   slug: azure-cosmos-db-users-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-users-api-openapi.yml
+- filename: azure-cosmos-db-private-endpoint-connections-api-openapi.yml
+  format: yaml
+  label: Azure Cosmos DB Private Endpoint Connections API
+  slug: azure-cosmos-db-private-endpoint-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-cosmos-db/openapi/azure-cosmos-db-private-endpoint-connections-api-openapi.yml
 auth_types:
 - apiKey
 - oauth2

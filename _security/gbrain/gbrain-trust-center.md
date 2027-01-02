@@ -22,7 +22,7 @@ tags:
 - Artificial Intelligence
 - Knowledge Management
 - Memory
-- Model Context Protocol
+- MCP
 - Collaboration
 - Command Line
 trust_url: https://gbrain.io/trust/security

@@ -37,7 +37,7 @@ tags:
 - Food Waste
 - Surplus Redistribution
 - Donations
-- Nonprofits
+- Non-Profit
 - Logistics
 - Sustainability
 - Reporting

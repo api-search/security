@@ -206,44 +206,86 @@ api_specs:
   url: https://artifacts.apis.io/santander-uk/openapi/santander-uk-transactions-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: santander.co.uk
+  mta_sts: false
+  mx: 4
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - atlassian
+  - docusign
+  - facebook
+  - google
+  - microsoft
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: true
+  domain: openbanking.org.uk
+  mta_sts: true
+  mx: 1
+  null_mx: false
+  spf: true
+  spf_all: none
+  tls_rpt: true
+  txt_verifications:
+  - atlassian
+  - google
+  - miro
 hosts:
-- cert_expires: Oct 22 23:59:59 2026 GMT
+- cert_expires: Apr 18 23:59:59 2027 GMT
   host: www.santander.co.uk
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 10 22:05:49 2026 GMT
+- cert_expires: Mar 15 00:31:26 2027 GMT
   host: api-portal.omni.slz.santander.co.uk
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 19 03:35:27 2026 GMT
-  host: developer.santander.co.uk
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
+- host: developer.openbanking.org.uk
+  https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Santander UK Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Santander UK, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Santander UK, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Santander UK
 provider_slug: santander-uk
 slug: santander-uk-domain-security
 source_filename: santander-uk-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.santander.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 22 23:59:59 2026 GMT\n  hsts: false\n- host: api-portal.omni.slz.santander.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 10 22:05:49 2026 GMT\n  hsts: null\n- host: developer.santander.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 19 03:35:27 2026 GMT\n  hsts: null\ndomains:\n- domain: santander.co.uk\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.santander.co.uk\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 18 23:59:59 2027 GMT\n  hsts: false\n- host: api-portal.omni.slz.santander.co.uk\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 15 00:31:26 2027 GMT\n  hsts: null\n- host: developer.openbanking.org.uk\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: santander.co.uk\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - atlassian\n  - docusign\n  - facebook\n  - google\n  - microsoft\n  mx: 4\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: openbanking.org.uk\n\
+  \  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: none\n  txt_verifications:\n  - atlassian\n  - google\n  - miro\n  mx: 1\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/santander-uk/security/santander-uk-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Financial Services
 - Banking

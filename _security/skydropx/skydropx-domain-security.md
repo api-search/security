@@ -129,22 +129,22 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issuewild "ssl.com"
-  - 0 issuewild "starfieldtech.com"
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
-  - 0 issue "godaddy.com"
   - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
+  - 0 issue "ssl.com"
+  - 0 issue "starfieldtech.com"
+  - 0 issuewild "amazon.com"
+  - 0 issuewild "amazontrust.com"
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-12'
     published: false
   dnssec: false
   domain: skydropx.com
   spf: true
 hosts:
-- cert_expires: Jan 11 12:16:30 2027 GMT
+- cert_expires: Feb  9 13:11:33 2027 GMT
   host: www.skydropx.com
   hsts: null
   https: true
@@ -155,10 +155,10 @@ hosts:
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Feb 15 21:36:49 2027 GMT
-  host: sb-pro.skydropx.com
+- cert_expires: Jan 19 01:21:13 2027 GMT
+  host: api-pro.skydropx.com
   hsts: true
-  hsts_max_age: 31536000
+  hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -174,7 +174,7 @@ slug: skydropx-domain-security
 source_filename: skydropx-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.skydropx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 11 12:16:30 2027 GMT\n  hsts: null\n- host: pro.skydropx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 19:50:51 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: sb-pro.skydropx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 21:36:49 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: skydropx.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"ssl.com\"\n  - 0 issuewild \"starfieldtech.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.skydropx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 13:11:33 2027 GMT\n  hsts: null\n- host: pro.skydropx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 19:50:51 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api-pro.skydropx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 01:21:13 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: skydropx.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issue \"starfieldtech.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"amazontrust.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/skydropx/security/skydropx-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

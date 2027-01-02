@@ -38,59 +38,70 @@ api_specs:
   url: https://artifacts.apis.io/wompi/openapi/wompi-transactions-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: wompi.co
-  notes: SPF via Agari (agari-dns.net). DMARC policy p=reject with aggregate/forensic reporting to bancolombia@rua.agari.com and dmarc@bancolombia.com.co, confirming Grupo Bancolombia operation. No CAA records observed.
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - facebook
+  - google
+  - microsoft
+  - notion
 hosts:
-- cert_expires: Dec 24 23:59:59 2026 GMT
+- cert_expires: May 27 08:55:40 2027 GMT
   host: wompi.co
   hsts: true
-  hsts_include_subdomains: true
   hsts_max_age: 31536000
-  http_status: 200
   https: true
-- cert_expires: Feb 13 23:59:59 2027 GMT
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Jul  2 17:06:39 2027 GMT
   host: docs.wompi.co
   hsts: true
-  hsts_include_subdomains: true
   hsts_max_age: 31536000
-  http_status: 200
   https: true
-- cert_expires: Jan 26 23:59:59 2027 GMT
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Jun 29 16:10:58 2027 GMT
   host: production.wompi.co
-  hsts: true
-  hsts_max_age: 31536000
-  http_status: 403
+  hsts: null
   https: true
-  note: API host; bare requests without a valid bearer key return 403 (expected).
-- cert_expires: Jan 26 23:59:59 2027 GMT
-  host: sandbox.wompi.co
-  hsts: true
-  hsts_max_age: 31536000
-  http_status: 403
-  https: true
-  note: Sandbox API host; bare requests without a valid test key return 403 (expected).
-hosts_probed: 4
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Wompi Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Wompi, probed live across 4 host(s) and 1 registrable domain(s). 4 host(s) serve HTTPS; 4 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Wompi, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Wompi
 provider_slug: wompi
 slug: wompi-domain-security
 source_filename: wompi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: wompi.co\n  https: true\n  http_status: 200\n  cert_expires: Dec 24 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n- host: docs.wompi.co\n  https: true\n  http_status: 200\n  cert_expires: Feb 13 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n- host: production.wompi.co\n  https: true\n  http_status: 403\n  cert_expires: Jan 26 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  note: API host; bare requests without a valid bearer key return 403 (expected).\n- host: sandbox.wompi.co\n  https: true\n  http_status: 403\n  cert_expires: Jan 26 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  note: Sandbox API host; bare requests without a valid test key return 403 (expected).\ndomains:\n- domain: wompi.co\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc:\
-  \ true\n  dmarc_policy: reject\n  notes: >-\n    SPF via Agari (agari-dns.net). DMARC policy p=reject with aggregate/forensic\n    reporting to bancolombia@rua.agari.com and dmarc@bancolombia.com.co,\n    confirming Grupo Bancolombia operation. No CAA records observed.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: wompi.co\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 27 08:55:40 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.wompi.co\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jul  2 17:06:39 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: production.wompi.co\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 29 16:10:58 2027 GMT\n  hsts: null\ndomains:\n- domain: wompi.co\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - facebook\n  - google\n  - microsoft\n  - notion\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked:\
+  \ '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/wompi/security/wompi-domain-security.yml
-summary_line: HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Payments
 - Fintech

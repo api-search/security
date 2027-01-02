@@ -69,12 +69,6 @@ api_specs:
   slug: symphony-logout-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/symphony/openapi/symphony-logout-api-openapi.yml
-- filename: symphony-message-api-openapi.yml
-  format: yaml
-  label: Symphony Message API
-  slug: symphony-message-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/symphony/openapi/symphony-message-api-openapi.yml
 - filename: symphony-onboarding-api-openapi.yml
   format: yaml
   label: Symphony Onboarding API
@@ -231,6 +225,12 @@ api_specs:
   slug: symphony-data-feeds-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/symphony/openapi/symphony-data-feeds-api-openapi.yml
+- filename: symphony-message-api-openapi.yml
+  format: yaml
+  label: Symphony Message API
+  slug: symphony-message-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/symphony/openapi/symphony-message-api-openapi.yml
 auth_types:
 - apiKey
 - http

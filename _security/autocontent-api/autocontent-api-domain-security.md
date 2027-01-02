@@ -182,24 +182,53 @@ api_specs:
   url: https://artifacts.apis.io/autocontent-api/openapi/autocontent-api-x-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: autocontentapi.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - openai
 hosts:
-- cert_expires: Nov  4 03:17:28 2026 GMT
+- cert_expires: Jan 31 19:30:54 2027 GMT
   host: autocontentapi.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov 22 06:58:16 2026 GMT
+- cert_expires: Feb 17 23:36:28 2027 GMT
   host: api.autocontentapi.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -214,7 +243,7 @@ slug: autocontent-api-domain-security
 source_filename: autocontent-api-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: autocontentapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  4 03:17:28 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.autocontentapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 22 06:58:16 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: autocontentapi.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: autocontentapi.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 19:30:54 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.autocontentapi.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 23:36:28 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: autocontentapi.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - openai\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/autocontent-api/security/autocontent-api-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

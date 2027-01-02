@@ -248,44 +248,66 @@ api_specs:
   url: https://artifacts.apis.io/supaglue/openapi/supaglue-schema-mappings-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
-  dnssec: false
-  domain: supaglue.com
-  spf: true
-- caa: []
-  dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
   domain: supaglue.io
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: supaglue.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
+  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct 12 00:28:44 2026 GMT
-  host: www.supaglue.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 12 00:28:44 2026 GMT
+- host: supaglue.io
+  https: false
+  https_record:
+    present: false
+- host: api.supaglue.io
+  https: false
+  https_record:
+    present: false
+- cert_expires: Feb  7 09:32:36 2027 GMT
   host: docs.supaglue.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- host: api.supaglue.io
-  https: false
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Supaglue Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Supaglue, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Supaglue, probed live across 3 host(s) and 2 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
 provider_name: Supaglue
 provider_slug: supaglue
 slug: supaglue-domain-security
 source_filename: supaglue-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.supaglue.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 12 00:28:44 2026 GMT\n  hsts: null\n- host: docs.supaglue.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 12 00:28:44 2026 GMT\n  hsts: null\n- host: api.supaglue.io\n  https: false\ndomains:\n- domain: supaglue.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: supaglue.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\nnote: 'Read these results with the ownership caveat: supaglue.com and its subdomains no longer belong\n  to Supaglue — they resolve to a HugeDomains parking page offering the domain for sale, so the TLS certificate,\n  the absent HSTS and the SPF record measured here are the parking host''s posture, not the provider''s.\n  supaglue.io 301s off-domain to an unrelated third-party site. api.supaglue.io, the host every OpenAPI\n\
-  \  servers[] block names, does not resolve at all (https: false below is NXDOMAIN, not a misconfiguration).\n  Probed 2026-08-13.'\nownership:\n  supaglue.com: parked at HugeDomains (domain listed for sale)\n  supaglue.io: 301 redirect to an unrelated third-party site\n  api.supaglue.io: NXDOMAIN\n  app.supaglue.io: NXDOMAIN\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: supaglue.io\n  https_record:\n    present: false\n  https: false\n- host: api.supaglue.io\n  https_record:\n    present: false\n  https: false\n- host: docs.supaglue.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 09:32:36 2027 GMT\n  hsts: null\ndomains:\n- domain: supaglue.io\n  dnssec: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: supaglue.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/supaglue/security/supaglue-domain-security.yml
 summary_line: TLSv1.3
 tags:

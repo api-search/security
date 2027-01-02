@@ -38,7 +38,7 @@ tags:
 - Artificial Intelligence
 - Knowledge Management
 - Memory
-- Model Context Protocol
+- MCP
 - Collaboration
 - Command Line
 ---

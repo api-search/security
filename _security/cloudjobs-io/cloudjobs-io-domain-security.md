@@ -58,11 +58,11 @@ source_yaml_url: https://artifacts.apis.io/cloudjobs-io/security/cloudjobs-io-do
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- Jobs
+- Job
 - Careers
 - Cloud Computing
 - DevOps
-- Certifications
+- Certification
 - Salary Data
 - Open Data
 - MCP

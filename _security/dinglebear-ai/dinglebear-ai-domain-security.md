@@ -140,8 +140,7 @@ summary_line: DNSSEC · DMARC
 tags:
 - Company
 - MCP
-- Model Context Protocol
-- Notifications
+- Notification
 - Apprise
 - Rust
 - CLI

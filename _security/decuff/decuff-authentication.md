@@ -49,9 +49,9 @@ summary_line: apiKey/http · 2 schemes
 tags:
 - Company
 - Artificial Intelligence
-- Large Language Models
+- LLM
 - Security
 - Penetration Testing
 - Offensive Security
-- OpenAI Compatible
+- OpenAI-Compatible
 ---

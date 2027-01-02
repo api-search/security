@@ -1,16 +1,39 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: genalyte.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - amazon-ses
+  - atlassian
+  - google
 hosts:
-- cert_expires: Oct  5 21:16:59 2026 GMT
+- cert_expires: Feb  1 00:28:57 2027 GMT
   host: www.genalyte.com
-  hsts: null
+  hsts: true
+  hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -18,17 +41,16 @@ layout: security
 method: probed
 name: Genalyte Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Genalyte, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Genalyte, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: Genalyte
 provider_slug: genalyte
 slug: genalyte-domain-security
 source_filename: genalyte-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.genalyte.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  5 21:16:59 2026 GMT\n  hsts: null\ndomains:\n- domain: genalyte.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\nx-observations:\n  fetched: '2026-08-04'\n  method: probed\n  note: >-\n    Recorded from live DNS lookups against both the local resolver and 8.8.8.8 on 2026-08-04.\n    Absence of a record is valid observed data, not an inference.\n  unresolved_cnames:\n  - host: api.genalyte.com\n    cname: api.prod.genalyte.com\n    a_records: none\n    http: unreachable\n    note: CNAME target has no A/AAAA record; the API hostname does not resolve to a live host.\n  - host: cloudlab.genalyte.com\n    cname: cloudlab.prod.genalyte.com\n    a_records: none\n    http: unreachable\n    note: CNAME target has no A/AAAA record.\n  - host: lab.genalyte.com\n    cname: d2475hl7gtlu89.cloudfront.net\n\
-  \    a_records: none\n    http: unreachable\n    note: >-\n      CNAME points at an Amazon CloudFront distribution that returns no address records,\n      which is consistent with a deleted or disabled distribution.\n  email_posture:\n    spf: present\n    spf_qualifier: '~all (softfail) on the primary record; a second TXT record ends -all'\n    spf_note: >-\n      Two SPF-shaped TXT records are published on genalyte.com, which is a configuration\n      defect under RFC 7208 section 3.2 (a domain must publish exactly one SPF record).\n    dmarc: absent\n    dmarc_note: No _dmarc.genalyte.com TXT record was returned.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.genalyte.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 00:28:57 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: genalyte.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - amazon-ses\n  - atlassian\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/genalyte/security/genalyte-domain-security.yml
-summary_line: TLSv1.3
+summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - Health

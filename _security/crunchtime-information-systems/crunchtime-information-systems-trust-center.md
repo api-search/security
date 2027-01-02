@@ -1,11 +1,5 @@
 ---
 api_specs:
-- filename: crunchtime-information-systems-application-user-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Application User Service API
-  slug: crunchtime-information-systems-application-user-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-application-user-service-api-openapi.yml
 - filename: crunchtime-information-systems-authentication-service-api-openapi.yml
   format: yaml
   label: Crunchtime Information Systems Authentication Service API
@@ -36,36 +30,18 @@ api_specs:
   slug: crunchtime-information-systems-commissary-order-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-commissary-order-service-api-openapi.yml
-- filename: crunchtime-information-systems-company-product-enhanced-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Company Product Enhanced Service API
-  slug: crunchtime-information-systems-company-product-enhanced-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-company-product-enhanced-service-api-openapi.yml
 - filename: crunchtime-information-systems-confirm-receipt-standard-service-api-openapi.yml
   format: yaml
   label: Crunchtime Information Systems Confirm Receipt Standard Service API
   slug: crunchtime-information-systems-confirm-receipt-standard-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-confirm-receipt-standard-service-api-openapi.yml
-- filename: crunchtime-information-systems-currency-ratio-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Currency Ratio Service API
-  slug: crunchtime-information-systems-currency-ratio-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-currency-ratio-service-api-openapi.yml
 - filename: crunchtime-information-systems-customer-order-enhanced-service-api-openapi.yml
   format: yaml
   label: Crunchtime Information Systems Customer Order Enhanced Service API
   slug: crunchtime-information-systems-customer-order-enhanced-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-customer-order-enhanced-service-api-openapi.yml
-- filename: crunchtime-information-systems-customer-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Customer Service API
-  slug: crunchtime-information-systems-customer-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-customer-service-api-openapi.yml
 - filename: crunchtime-information-systems-daily-prep-service-api-openapi.yml
   format: yaml
   label: Crunchtime Information Systems Daily Prep Service API
@@ -84,6 +60,108 @@ api_specs:
   slug: crunchtime-information-systems-employee-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-employee-service-api-openapi.yml
+- filename: crunchtime-information-systems-nutrition-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Nutrition Service API
+  slug: crunchtime-information-systems-nutrition-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-nutrition-service-api-openapi.yml
+- filename: crunchtime-information-systems-package-type-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Package Type Service API
+  slug: crunchtime-information-systems-package-type-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-package-type-service-api-openapi.yml
+- filename: crunchtime-information-systems-pbi-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Pbi Service API
+  slug: crunchtime-information-systems-pbi-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-pbi-service-api-openapi.yml
+- filename: crunchtime-information-systems-purchase-order-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Purchase Order Service API
+  slug: crunchtime-information-systems-purchase-order-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-purchase-order-service-api-openapi.yml
+- filename: crunchtime-information-systems-recipe-location-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Recipe Location Service API
+  slug: crunchtime-information-systems-recipe-location-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-recipe-location-service-api-openapi.yml
+- filename: crunchtime-information-systems-sales-forecast-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Sales Forecast Service API
+  slug: crunchtime-information-systems-sales-forecast-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-sales-forecast-service-api-openapi.yml
+- filename: crunchtime-information-systems-sales-mix-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Sales Mix Service API
+  slug: crunchtime-information-systems-sales-mix-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-sales-mix-service-api-openapi.yml
+- filename: crunchtime-information-systems-storage-location-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Storage Location Service API
+  slug: crunchtime-information-systems-storage-location-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-storage-location-service-api-openapi.yml
+- filename: crunchtime-information-systems-supplemental-wage-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Supplemental Wage Service API
+  slug: crunchtime-information-systems-supplemental-wage-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-supplemental-wage-service-api-openapi.yml
+- filename: crunchtime-information-systems-time-clock-enhanced-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Time Clock Enhanced Service API
+  slug: crunchtime-information-systems-time-clock-enhanced-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-time-clock-enhanced-service-api-openapi.yml
+- filename: crunchtime-information-systems-uda-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Uda Service API
+  slug: crunchtime-information-systems-uda-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-uda-service-api-openapi.yml
+- filename: crunchtime-information-systems-vendor-payment-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Vendor Payment Service API
+  slug: crunchtime-information-systems-vendor-payment-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-vendor-payment-service-api-openapi.yml
+- filename: crunchtime-information-systems-vendor-product-pricing-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Vendor Product Pricing Service API
+  slug: crunchtime-information-systems-vendor-product-pricing-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-vendor-product-pricing-service-api-openapi.yml
+- filename: crunchtime-information-systems-application-user-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Application User Service API
+  slug: crunchtime-information-systems-application-user-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-application-user-service-api-openapi.yml
+- filename: crunchtime-information-systems-company-product-enhanced-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Company Product Enhanced Service API
+  slug: crunchtime-information-systems-company-product-enhanced-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-company-product-enhanced-service-api-openapi.yml
+- filename: crunchtime-information-systems-currency-ratio-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Currency Ratio Service API
+  slug: crunchtime-information-systems-currency-ratio-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-currency-ratio-service-api-openapi.yml
+- filename: crunchtime-information-systems-customer-service-api-openapi.yml
+  format: yaml
+  label: Crunchtime Information Systems Customer Service API
+  slug: crunchtime-information-systems-customer-service-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-customer-service-api-openapi.yml
 - filename: crunchtime-information-systems-general-ledger-service-api-openapi.yml
   format: yaml
   label: Crunchtime Information Systems General Ledger Service API
@@ -114,108 +192,30 @@ api_specs:
   slug: crunchtime-information-systems-location-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-location-service-api-openapi.yml
-- filename: crunchtime-information-systems-nutrition-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Nutrition Service API
-  slug: crunchtime-information-systems-nutrition-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-nutrition-service-api-openapi.yml
-- filename: crunchtime-information-systems-package-type-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Package Type Service API
-  slug: crunchtime-information-systems-package-type-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-package-type-service-api-openapi.yml
-- filename: crunchtime-information-systems-pbi-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Pbi Service API
-  slug: crunchtime-information-systems-pbi-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-pbi-service-api-openapi.yml
 - filename: crunchtime-information-systems-projected-consumption-service-api-openapi.yml
   format: yaml
   label: Crunchtime Information Systems Projected Consumption Service API
   slug: crunchtime-information-systems-projected-consumption-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-projected-consumption-service-api-openapi.yml
-- filename: crunchtime-information-systems-purchase-order-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Purchase Order Service API
-  slug: crunchtime-information-systems-purchase-order-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-purchase-order-service-api-openapi.yml
 - filename: crunchtime-information-systems-recipe-enhanced-service-api-openapi.yml
   format: yaml
   label: Crunchtime Information Systems Recipe Enhanced Service API
   slug: crunchtime-information-systems-recipe-enhanced-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-recipe-enhanced-service-api-openapi.yml
-- filename: crunchtime-information-systems-recipe-location-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Recipe Location Service API
-  slug: crunchtime-information-systems-recipe-location-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-recipe-location-service-api-openapi.yml
-- filename: crunchtime-information-systems-sales-forecast-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Sales Forecast Service API
-  slug: crunchtime-information-systems-sales-forecast-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-sales-forecast-service-api-openapi.yml
-- filename: crunchtime-information-systems-sales-mix-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Sales Mix Service API
-  slug: crunchtime-information-systems-sales-mix-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-sales-mix-service-api-openapi.yml
 - filename: crunchtime-information-systems-scheduled-export-service-api-openapi.yml
   format: yaml
   label: Crunchtime Information Systems Scheduled Export Service API
   slug: crunchtime-information-systems-scheduled-export-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-scheduled-export-service-api-openapi.yml
-- filename: crunchtime-information-systems-storage-location-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Storage Location Service API
-  slug: crunchtime-information-systems-storage-location-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-storage-location-service-api-openapi.yml
-- filename: crunchtime-information-systems-supplemental-wage-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Supplemental Wage Service API
-  slug: crunchtime-information-systems-supplemental-wage-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-supplemental-wage-service-api-openapi.yml
-- filename: crunchtime-information-systems-time-clock-enhanced-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Time Clock Enhanced Service API
-  slug: crunchtime-information-systems-time-clock-enhanced-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-time-clock-enhanced-service-api-openapi.yml
-- filename: crunchtime-information-systems-uda-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Uda Service API
-  slug: crunchtime-information-systems-uda-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-uda-service-api-openapi.yml
 - filename: crunchtime-information-systems-vendor-location-service-api-openapi.yml
   format: yaml
   label: Crunchtime Information Systems Vendor Location Service API
   slug: crunchtime-information-systems-vendor-location-service-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-vendor-location-service-api-openapi.yml
-- filename: crunchtime-information-systems-vendor-payment-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Vendor Payment Service API
-  slug: crunchtime-information-systems-vendor-payment-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-vendor-payment-service-api-openapi.yml
-- filename: crunchtime-information-systems-vendor-product-pricing-service-api-openapi.yml
-  format: yaml
-  label: Crunchtime Information Systems Vendor Product Pricing Service API
-  slug: crunchtime-information-systems-vendor-product-pricing-service-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/crunchtime-information-systems/openapi/crunchtime-information-systems-vendor-product-pricing-service-api-openapi.yml
 - filename: crunchtime-information-systems-vendor-service-api-openapi.yml
   format: yaml
   label: Crunchtime Information Systems Vendor Service API

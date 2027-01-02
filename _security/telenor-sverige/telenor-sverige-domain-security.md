@@ -222,307 +222,52 @@ api_specs:
   slug: telenor-sverige-vpn-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-vpn-api-openapi.yml
-- filename: telenor-sverige-account-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Account API
-  slug: telenor-sverige-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-account-api-openapi.yml
-- filename: telenor-sverige-admin-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Admin API
-  slug: telenor-sverige-admin-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-admin-api-openapi.yml
-- filename: telenor-sverige-agent-context-files-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Agent Context Files API
-  slug: telenor-sverige-agent-context-files-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-agent-context-files-api-openapi.yml
-- filename: telenor-sverige-agent-graph-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Agent Graph API
-  slug: telenor-sverige-agent-graph-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-agent-graph-api-openapi.yml
-- filename: telenor-sverige-agent-setup-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Agent Setup API
-  slug: telenor-sverige-agent-setup-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-agent-setup-api-openapi.yml
-- filename: telenor-sverige-agent-skills-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Agent Skills API
-  slug: telenor-sverige-agent-skills-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-agent-skills-api-openapi.yml
-- filename: telenor-sverige-agent-task-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Agent Task API
-  slug: telenor-sverige-agent-task-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-agent-task-api-openapi.yml
-- filename: telenor-sverige-agent-views-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Agent Views API
-  slug: telenor-sverige-agent-views-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-agent-views-api-openapi.yml
-- filename: telenor-sverige-apis-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige APIs API
-  slug: telenor-sverige-apis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-apis-api-openapi.yml
-- filename: telenor-sverige-audit-logs-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Audit Logs API
-  slug: telenor-sverige-audit-logs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-audit-logs-api-openapi.yml
-- filename: telenor-sverige-batch-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Batch API
-  slug: telenor-sverige-batch-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-batch-api-openapi.yml
-- filename: telenor-sverige-billable-users-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Billable Users API
-  slug: telenor-sverige-billable-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-billable-users-api-openapi.yml
-- filename: telenor-sverige-bulk-api-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Bulk API
-  slug: telenor-sverige-bulk-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-bulk-api-api-openapi.yml
-- filename: telenor-sverige-companies-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Companies API
-  slug: telenor-sverige-companies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-companies-api-openapi.yml
-- filename: telenor-sverige-complete-agent-graph-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Complete Agent Graph API
-  slug: telenor-sverige-complete-agent-graph-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-complete-agent-graph-api-openapi.yml
-- filename: telenor-sverige-crud-applications-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige CRUD Applications API
-  slug: telenor-sverige-crud-applications-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-crud-applications-api-openapi.yml
-- filename: telenor-sverige-crud-articles-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige CRUD Articles API
-  slug: telenor-sverige-crud-articles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-crud-articles-api-openapi.yml
-- filename: telenor-sverige-crud-journals-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige CRUD Journals API
-  slug: telenor-sverige-crud-journals-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-crud-journals-api-openapi.yml
-- filename: telenor-sverige-custom-tool-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Custom Tool API
-  slug: telenor-sverige-custom-tool-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-custom-tool-api-openapi.yml
-- filename: telenor-sverige-domains-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Domains API
-  slug: telenor-sverige-domains-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-domains-api-openapi.yml
-- filename: telenor-sverige-explore-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Explore API
-  slug: telenor-sverige-explore-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-explore-api-openapi.yml
-- filename: telenor-sverige-failed-attacks-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Failed Attacks API
-  slug: telenor-sverige-failed-attacks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-failed-attacks-api-openapi.yml
-- filename: telenor-sverige-files-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Files API
-  slug: telenor-sverige-files-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-files-api-openapi.yml
-- filename: telenor-sverige-images-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Images API
-  slug: telenor-sverige-images-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-images-api-openapi.yml
-- filename: telenor-sverige-incidents-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Incidents API
-  slug: telenor-sverige-incidents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-incidents-api-openapi.yml
-- filename: telenor-sverige-licenses-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Licenses API
-  slug: telenor-sverige-licenses-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-licenses-api-openapi.yml
-- filename: telenor-sverige-models-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Models API
-  slug: telenor-sverige-models-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-models-api-openapi.yml
-- filename: telenor-sverige-notifications-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Notifications API
-  slug: telenor-sverige-notifications-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-notifications-api-openapi.yml
-- filename: telenor-sverige-orders-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Orders API
-  slug: telenor-sverige-orders-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-orders-api-openapi.yml
-- filename: telenor-sverige-patientsessions-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Patient Sessions API
-  slug: telenor-sverige-patientsessions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-patientsessions-api-openapi.yml
-- filename: telenor-sverige-platform-api-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Platform.Api API
-  slug: telenor-sverige-platform-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-platform-api-api-openapi.yml
-- filename: telenor-sverige-posture-reports-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Posture Reports API
-  slug: telenor-sverige-posture-reports-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-posture-reports-api-openapi.yml
-- filename: telenor-sverige-projects-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Projects API
-  slug: telenor-sverige-projects-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-projects-api-openapi.yml
-- filename: telenor-sverige-reports-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Reports API
-  slug: telenor-sverige-reports-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-reports-api-openapi.yml
-- filename: telenor-sverige-roles-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Roles API
-  slug: telenor-sverige-roles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-roles-api-openapi.yml
-- filename: telenor-sverige-schedule-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Schedule API
-  slug: telenor-sverige-schedule-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-schedule-api-openapi.yml
-- filename: telenor-sverige-search-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Search API
-  slug: telenor-sverige-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-search-api-openapi.yml
-- filename: telenor-sverige-sessions-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Sessions API
-  slug: telenor-sverige-sessions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-sessions-api-openapi.yml
-- filename: telenor-sverige-skills-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Skills API
-  slug: telenor-sverige-skills-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-skills-api-openapi.yml
-- filename: telenor-sverige-tenants-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Tenants API
-  slug: telenor-sverige-tenants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-tenants-api-openapi.yml
-- filename: telenor-sverige-tool-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Tool API
-  slug: telenor-sverige-tool-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-tool-api-openapi.yml
-- filename: telenor-sverige-usage-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Usage API
-  slug: telenor-sverige-usage-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-usage-api-openapi.yml
-- filename: telenor-sverige-usage-xlsx-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Usage Xlsx API
-  slug: telenor-sverige-usage-xlsx-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-usage-xlsx-api-openapi.yml
-- filename: telenor-sverige-user-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige User API
-  slug: telenor-sverige-user-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-user-api-openapi.yml
-- filename: telenor-sverige-users-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Users API
-  slug: telenor-sverige-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-users-api-openapi.yml
-- filename: telenor-sverige-webhooks-api-openapi.yml
-  format: yaml
-  label: Telenor Sverige Webhooks API
-  slug: telenor-sverige-webhooks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/telenor-sverige/openapi/telenor-sverige-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: telenor.se
-  spf: true
+  mta_sts: false
+  mx: 1
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
 - cert_expires: Jan 21 13:56:22 2027 GMT
   host: telenor.se
   hsts: true
   hsts_max_age: 16070400
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 11 10:01:24 2026 GMT
+- cert_expires: Jun 10 10:01:12 2027 GMT
   host: developer.telenor.se
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Dec 12 08:01:24 2026 GMT
+- cert_expires: Jun  6 10:01:49 2027 GMT
   host: apis.telenor.se
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -530,14 +275,15 @@ layout: security
 method: probed
 name: Telenor Sverige Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Telenor Sverige, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Telenor Sverige, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=quarantine).'
 provider_name: Telenor Sverige
 provider_slug: telenor-sverige
 slug: telenor-sverige-domain-security
 source_filename: telenor-sverige-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-28'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: telenor.se\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 13:56:22 2027 GMT\n  hsts: true\n  hsts_max_age: 16070400\n- host: developer.telenor.se\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 11 10:01:24 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: apis.telenor.se\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 12 08:01:24 2026 GMT\n  hsts: null\ndomains:\n- domain: telenor.se\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: telenor.se\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 21 13:56:22 2027 GMT\n  hsts: true\n  hsts_max_age: 16070400\n- host: developer.telenor.se\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 10 10:01:12 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: apis.telenor.se\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  6 10:01:49 2027 GMT\n  hsts: null\ndomains:\n- domain: telenor.se\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n"
 source_yaml_url: https://artifacts.apis.io/telenor-sverige/security/telenor-sverige-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

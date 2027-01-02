@@ -14,10 +14,15 @@ slug: brainkey-trust-center
 source_filename: brainkey-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: searched\nprobe: true\nsource: https://www.brainkey.ai/trust\nurl: https://www.brainkey.ai/trust\ncertifications:\n- HIPAA\nevidence:\n- source: https://www.brainkey.ai/trust\n  keywords:\n  - hipaa\n  - trust center\n"
+source_yaml: "generated: '2026-12-16'\nmethod: searched\nprobe: true\nsource: https://www.brainkey.ai/trust\nurl: https://www.brainkey.ai/trust\ncertifications:\n- HIPAA\nevidence:\n- source: https://www.brainkey.ai/trust\n  keywords:\n  - hipaa\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/brainkey/security/brainkey-trust-center.yml
 summary_line: HIPAA
 tags:
 - Company
+- Artificial Intelligence
+- Neuroimaging
+- Health
+- Research
+- Dashboards
 trust_url: https://www.brainkey.ai/trust
 ---

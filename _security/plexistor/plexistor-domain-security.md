@@ -1,19 +1,34 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
-  dmarc_policy: null
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: plexistor.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_not_after: '2026-09-25'
+- cert_expires: Jan 22 00:32:58 2027 GMT
   host: plexistor.com
   hsts: false
-  hsts_max_age: null
   https: true
-  server: cloudflare
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -28,7 +43,7 @@ slug: plexistor-domain-security
 source_filename: plexistor-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: dig + TLS/HTTP HEAD on plexistor.com (legacy marketing host)\nhosts:\n  - host: plexistor.com\n    https: true\n    tls_version: TLSv1.3\n    hsts: false\n    hsts_max_age: null\n    cert_not_after: '2026-09-25'\n    server: cloudflare\ndomains:\n  - domain: plexistor.com\n    dnssec: false\n    caa: []\n    spf: false\n    dmarc: false\n    dmarc_policy: null\nnotes: >-\n  plexistor.com resolves to a Cloudflare-fronted legacy marketing site for the\n  defunct Software-Defined Memory (SDM) product. No API, developer, or mail\n  security posture is published; absence of HSTS/DNSSEC/CAA/SPF/DMARC is\n  recorded as valid probed data.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: plexistor.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 00:32:58 2027 GMT\n  hsts: false\ndomains:\n- domain: plexistor.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/plexistor/security/plexistor-domain-security.yml
 summary_line: TLSv1.3
 tags:

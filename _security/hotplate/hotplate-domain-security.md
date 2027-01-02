@@ -42,7 +42,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Food
-- Restaurants
+- Restaurant
 - Online Ordering
 - E-Commerce
 - Chefs

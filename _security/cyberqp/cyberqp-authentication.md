@@ -88,7 +88,7 @@ tags:
 - Company
 - Cybersecurity
 - Privileged Access Management
-- Identity And Access Management
+- Identity and Access Management
 - Managed Service Providers
 - Just-In-Time Access
 - Password Management

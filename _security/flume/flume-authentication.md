@@ -30,7 +30,7 @@ source_yaml_url: https://artifacts.apis.io/flume/authentication/flume-authentica
 summary_line: 1 scheme
 tags:
 - Company
-- AI Inference
+- Inference
 - GPU Cloud
 - Bare Metal
 - Edge Computing

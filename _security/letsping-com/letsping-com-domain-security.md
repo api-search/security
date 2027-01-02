@@ -5,7 +5,7 @@ domains:
   caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-12-23'
+    checked: '2026-12-20'
     published: false
   dnssec: false
   dnssec_validated: false
@@ -38,16 +38,9 @@ slug: letsping-com-domain-security
 source_filename: letsping-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.letsping.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 04:18:48 2027 GMT\n  hsts: null\ndomains:\n- domain: letsping.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ?all\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-23'\n    published: false\n"
+source_yaml: "generated: '2026-12-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.letsping.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 17 04:18:48 2027 GMT\n  hsts: null\ndomains:\n- domain: letsping.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ?all\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-20'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/letsping-com/security/letsping-com-domain-security.yml
 summary_line: TLSv1.3
 tags:
 - Company
-- Fintech
-- Neobank
-- Payments
-- Crypto
-- Freelancers
-- Contractors
-- Invoicing
 ---

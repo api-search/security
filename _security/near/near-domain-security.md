@@ -362,34 +362,53 @@ api_specs:
   url: https://artifacts.apis.io/near/openapi/near-validators-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa:
+  - jlwn0zy1.up.railway.app.
   dmarc: true
   dmarc_policy: reject
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: false
   domain: near.org
+  mta_sts: false
+  mx: 4
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: none
-  dnssec: false
-  domain: fastnear.com
-  spf: false
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Aug 21 10:07:37 2026 GMT
+- cert_expires: Mar 13 19:27:02 2027 GMT
+  host: near.org
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Feb 25 21:24:14 2027 GMT
   host: docs.near.org
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  4 16:07:12 2026 GMT
+- cert_expires: Jan 30 21:07:40 2027 GMT
   host: rpc.mainnet.near.org
   hsts: null
   https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep  8 01:03:50 2026 GMT
-  host: docs.fastnear.com
-  hsts: false
-  https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -397,16 +416,17 @@ layout: security
 method: probed
 name: NEAR Protocol Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for NEAR Protocol, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for NEAR Protocol, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: NEAR Protocol
 provider_slug: near
 slug: near-domain-security
 source_filename: near-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: docs.near.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 21 10:07:37 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: rpc.mainnet.near.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  4 16:07:12 2026 GMT\n  hsts: null\n- host: docs.fastnear.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  8 01:03:50 2026 GMT\n  hsts: false\ndomains:\n- domain: near.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: fastnear.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: near.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 19:27:02 2027 GMT\n  hsts: false\n- host: docs.near.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 21:24:14 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: rpc.mainnet.near.org\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 21:07:40 2027 GMT\n  hsts: null\ndomains:\n- domain: near.org\n  dnssec: true\n  dnssec_validated: false\n  caa:\n  - jlwn0zy1.up.railway.app.\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 4\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n\
+  \    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/near/security/near-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Blockchain
 - Web3

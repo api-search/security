@@ -52,9 +52,9 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - AI Agents
-- Model Context Protocol
+- MCP
 - Developer Tools
 - Open Source
 - Agent Memory
-- Local First
+- Local-First
 ---

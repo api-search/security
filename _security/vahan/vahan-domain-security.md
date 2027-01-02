@@ -46,7 +46,7 @@ source_yaml_url: https://artifacts.apis.io/vahan/security/vahan-domain-security.
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:
 - Company
-- Recruitment
+- Recruiting
 - Hiring
 - Voice AI
 - Artificial Intelligence

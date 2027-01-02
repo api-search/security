@@ -98,7 +98,6 @@ source_yaml_url: https://artifacts.apis.io/crouton/authentication/crouton-authen
 summary_line: apiKey/http · 2 schemes
 tags:
 - Company
-- Operations
 - Org Data
 - People Operations
 - Resource Allocation

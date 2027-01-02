@@ -103,7 +103,7 @@ summary_line: SOC 2, ISO 27001, PCI DSS, HIPAA, GDPR
 tags:
 - Company
 - Expert Marketplace
-- Pay Per Minute
+- Pay-per-minute
 - Video Calls
 - Voice Calls
 - Paid Meetings

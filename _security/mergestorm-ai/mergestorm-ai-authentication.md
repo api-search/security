@@ -140,6 +140,6 @@ tags:
 - Continuous Integration
 - Merge Queue
 - GitHub
-- Model Context Protocol
+- MCP
 - Developer Tools
 ---

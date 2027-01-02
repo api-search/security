@@ -34,10 +34,10 @@ source_yaml_url: https://artifacts.apis.io/gethomebase-com/security/gethomebase-
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- Proptech
+- PropTech
 - Real Estate
 - Home Financing
-- Rent To Own
+- Rent-to-Own
 - Fintech
 - Vietnam
 ---

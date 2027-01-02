@@ -3,12 +3,6 @@ anonymous_access: false
 api_key_in:
 - path
 api_specs:
-- filename: conduit-aevo-mainnet-prod-0-api-openapi.yml
-  format: yaml
-  label: Conduit Aevo Mainnet Prod 0 API
-  slug: conduit-aevo-mainnet-prod-0-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/conduit/openapi/conduit-aevo-mainnet-prod-0-api-openapi.yml
 - filename: conduit-aevo-testnet-k1zx5a2ajj-api-openapi.yml
   format: yaml
   label: Conduit Aevo Testnet K1zx5a2ajj API

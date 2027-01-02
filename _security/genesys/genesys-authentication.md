@@ -525,6 +525,24 @@ api_specs:
   slug: genesys-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/genesys/openapi/genesys-oauth-api-openapi.yml
+- filename: genesys-anomaly-detection-api-openapi.yml
+  format: yaml
+  label: Genesys Anomaly Detection API
+  slug: genesys-anomaly-detection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/genesys/openapi/genesys-anomaly-detection-api-openapi.yml
+- filename: genesys-dependencies-api-openapi.yml
+  format: yaml
+  label: Genesys Dependencies API
+  slug: genesys-dependencies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/genesys/openapi/genesys-dependencies-api-openapi.yml
+- filename: genesys-virtual-agents-api-openapi.yml
+  format: yaml
+  label: Genesys Virtual Agents API
+  slug: genesys-virtual-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/genesys/openapi/genesys-virtual-agents-api-openapi.yml
 auth_types:
 - apiKey
 - oauth2

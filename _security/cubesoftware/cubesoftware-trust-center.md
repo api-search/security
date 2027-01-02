@@ -230,25 +230,25 @@ api_specs:
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-workflow-api-openapi.yml
 - filename: cubesoftware-chat-messages-api-openapi.yml
   format: yaml
-  label: Cube Chat Messages API
+  label: Cube Planning, Inc. Chat Messages API
   slug: cubesoftware-chat-messages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-chat-messages-api-openapi.yml
 - filename: cubesoftware-chat-sessions-api-openapi.yml
   format: yaml
-  label: Cube Chat Sessions API
+  label: Cube Planning, Inc. Chat Sessions API
   slug: cubesoftware-chat-sessions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-chat-sessions-api-openapi.yml
 - filename: cubesoftware-content-type-api-openapi.yml
   format: yaml
-  label: Cube Content Type API
+  label: Cube Planning, Inc. Content Type API
   slug: cubesoftware-content-type-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-content-type-api-openapi.yml
 - filename: cubesoftware-permission-sets-api-openapi.yml
   format: yaml
-  label: Cube Permission Sets API
+  label: Cube Planning, Inc. Permission Sets API
   slug: cubesoftware-permission-sets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-permission-sets-api-openapi.yml
@@ -257,16 +257,16 @@ certifications: []
 description: ''
 kind: trust-center
 layout: security
-name: Cube Trust Center
+name: Cube Planning, Inc. Trust Center
 name_suffix: Trust Center
-overview: Cube maintains a public trust center covering its security and compliance posture.
-provider_name: Cube
+overview: Cube Planning, Inc. maintains a public trust center covering its security and compliance posture.
+provider_name: Cube Planning, Inc.
 provider_slug: cubesoftware
 slug: cubesoftware-trust-center
 source_filename: cubesoftware-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: searched\nprobe: true\nsource: https://security.cubesoftware.com/\nurl: https://security.cubesoftware.com/\nevidence:\n- source: https://security.cubesoftware.com/\n  keywords:\n  - soc 2\n  - trust center\n"
+source_yaml: "generated: '2026-12-13'\nmethod: searched\nprobe: true\nsource: https://security.cubesoftware.com/\nurl: https://security.cubesoftware.com/\nevidence:\n- source: https://security.cubesoftware.com/\n  keywords:\n  - soc 2\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/cubesoftware/security/cubesoftware-trust-center.yml
 summary_line: trust center published
 tags:

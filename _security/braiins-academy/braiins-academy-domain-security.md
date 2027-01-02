@@ -110,30 +110,63 @@ api_specs:
   url: https://artifacts.apis.io/braiins-academy/openapi/braiins-academy-version-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: braiins.com
+  mta_sts: false
+  mx: 7
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Oct 15 06:18:31 2026 GMT
+- cert_expires: Feb 10 12:18:41 2027 GMT
   host: braiins.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov 13 11:33:42 2026 GMT
+- cert_expires: Mar 13 09:53:42 2027 GMT
   host: academy.braiins.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov 20 13:44:10 2026 GMT
-  host: hashpower.braiins.com
+- cert_expires: Jan 18 22:46:37 2027 GMT
+  host: pool.braiins.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -148,7 +181,8 @@ slug: braiins-academy-domain-security
 source_filename: braiins-academy-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: braiins.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 15 06:18:31 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: academy.braiins.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 13 11:33:42 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: hashpower.braiins.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 20 13:44:10 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: braiins.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: braiins.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 12:18:41 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: academy.braiins.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 09:53:42 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: pool.braiins.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 22:46:37 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: braiins.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n\
+  \  - google\n  mx: 7\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/braiins-academy/security/braiins-academy-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

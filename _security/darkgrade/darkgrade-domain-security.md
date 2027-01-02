@@ -38,7 +38,7 @@ source_yaml_url: https://artifacts.apis.io/darkgrade/security/darkgrade-domain-s
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- Cameras
+- Camera
 - Camera Control
 - Photography
 - PTP

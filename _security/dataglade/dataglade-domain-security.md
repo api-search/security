@@ -60,7 +60,7 @@ tags:
 - Company
 - Financial Data
 - Market Data
-- Equities
+- Stocks
 - Fundamentals
 - Earnings
 - Artificial Intelligence

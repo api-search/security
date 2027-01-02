@@ -1,22 +1,37 @@
 ---
 description: ''
 domains:
-- caa:
-  - 0 issue "digicert.com"
+- bimi: true
+  caa:
   - 0 iodef "mailto:noc@imgw.pl"
   - 0 issue "harica.gr"
-  - 0 issuewild "digicert.com"
   - 0 issuewild "harica.gr"
+  - 0 issue "digicert.com"
+  - 0 issuewild "digicert.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: imgw.pl
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
+  - openai
 hosts:
-- cert_expires: Dec  3 23:59:59 2026 GMT
+- cert_expires: Jun 16 23:59:59 2027 GMT
   host: danepubliczne.imgw.pl
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -31,7 +46,7 @@ slug: imgw-pl-domain-security
 source_filename: imgw-pl-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: danepubliczne.imgw.pl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  3 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: imgw.pl\n  dnssec: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 iodef \"mailto:noc@imgw.pl\"\n  - 0 issue \"harica.gr\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"harica.gr\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: danepubliczne.imgw.pl\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 16 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: imgw.pl\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 iodef \"mailto:noc@imgw.pl\"\n  - 0 issue \"harica.gr\"\n  - 0 issuewild \"harica.gr\"\n  - 0 issue \"digicert.com\"\n  - 0 issuewild \"digicert.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - microsoft\n  - openai\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/imgw-pl/security/imgw-pl-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

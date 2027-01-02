@@ -47,7 +47,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - MCP
-- GoHighLevel
+- Go High Level
 - CRM
 - AI Agents
 - Marketing Automation

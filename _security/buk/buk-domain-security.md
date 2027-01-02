@@ -380,74 +380,91 @@ api_specs:
   url: https://artifacts.apis.io/buk/openapi/buk-workflows-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: buk.cl
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - google
+  - microsoft
+  - openai
+  - twilio
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: swaggerhub.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: false
-  dnssec: false
-  domain: ctrlit.cl
-  note: The Buk Asistencia API runs on a separate, unhardened domain with no SPF, no DMARC, no CAA and no DNSSEC.
-  spf: false
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Sep 20 05:00:01 2026 GMT
+- cert_expires: Feb 14 07:07:47 2027 GMT
   host: www.buk.cl
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 22 23:59:59 2026 GMT
+- cert_expires: Mar  9 23:59:59 2027 GMT
   host: demo.buk.cl
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov 14 23:59:59 2026 GMT
-  host: app.swaggerhub.com
+- cert_expires: Apr  1 23:59:59 2027 GMT
+  host: virtserver.swaggerhub.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec  1 23:59:59 2026 GMT
-  host: app.ctrlit.cl
-  hsts: false
-  https: true
-  note: Buk Asistencia production API host declared in the ApiAsistencia OpenAPI servers[]
-  tls_version: TLSv1.3
-- cert_expires: Dec  1 23:59:59 2026 GMT
-  host: app2.ctrlit.cl
-  hsts: false
-  https: true
-  note: Second Buk Asistencia production host declared in the same contract
-  tls_version: TLSv1.3
-- host: zktc.prod.asis.buk.cl
-  hsts: false
-  https: true
-  note: Biometric clocking ingestion host declared in the AttendanceBiometrics OpenAPI servers[]
-hosts_probed: 6
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Buk Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Buk, probed live across 6 host(s) and 3 registrable domain(s). 6 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Buk, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Buk
 provider_slug: buk
 slug: buk-domain-security
 source_filename: buk-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts (extended by hand to cover the two Buk\n  Asistencia API hosts, which are not on a buk.cl domain)\nhosts:\n- host: www.buk.cl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 05:00:01 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: demo.buk.cl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 22 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: app.swaggerhub.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 14 23:59:59 2026 GMT\n  hsts: null\n- host: app.ctrlit.cl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  1 23:59:59 2026 GMT\n  hsts: false\n  note: Buk Asistencia production API host declared in the ApiAsistencia OpenAPI servers[]\n- host: app2.ctrlit.cl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  1 23:59:59 2026 GMT\n  hsts: false\n  note: Second Buk Asistencia production host\
-  \ declared in the same contract\n- host: zktc.prod.asis.buk.cl\n  https: true\n  hsts: false\n  note: Biometric clocking ingestion host declared in the AttendanceBiometrics OpenAPI servers[]\ndomains:\n- domain: buk.cl\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: swaggerhub.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: ctrlit.cl\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  note: The Buk Asistencia API runs on a separate, unhardened domain with no SPF, no DMARC, no CAA\n    and no DNSSEC.\nfindings:\n- buk.cl serves HSTS with a one-year max-age on www and a two-year max-age on tenant hosts; TLS 1.3\n  throughout.\n- buk.cl publishes SPF and a DMARC record at p=quarantine (not reject).\n- No CAA record on buk.cl or ctrlit.cl; DNSSEC is not enabled on either.\n- The Buk Asistencia API hosts (app.ctrlit.cl, app2.ctrlit.cl) send no HSTS header and sit on ctrlit.cl,\n  a domain\
-  \ with no SPF, DMARC, CAA or DNSSEC.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.buk.cl\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 07:07:47 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: demo.buk.cl\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: virtserver.swaggerhub.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  1 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: buk.cl\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - google\n  - microsoft\n  - openai\n  - twilio\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n\
+  \  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: swaggerhub.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/buk/security/buk-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

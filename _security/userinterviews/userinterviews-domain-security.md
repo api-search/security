@@ -180,7 +180,6 @@ tags:
 - Company
 - User Research
 - Participant Recruiting
-- UX Research
 - Research Panels
 - Surveys
 - MCP

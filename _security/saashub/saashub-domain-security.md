@@ -18,7 +18,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-12'
     published: false
   dnssec: false
   domain: saashub.com
@@ -42,7 +42,7 @@ slug: saashub-domain-security
 source_filename: saashub-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.saashub.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 08:53:58 2027 GMT\n  hsts: null\ndomains:\n- domain: saashub.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.saashub.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 08:53:58 2027 GMT\n  hsts: null\ndomains:\n- domain: saashub.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/saashub/security/saashub-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

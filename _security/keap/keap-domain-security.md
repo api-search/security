@@ -350,34 +350,85 @@ api_specs:
   url: https://artifacts.apis.io/keap/openapi/keap-ecommerce-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: keap.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - slack
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: infusionsoft.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - atlassian
+  - cisco
+  - google
+  - microsoft
+  - slack
 hosts:
-- cert_expires: Sep 15 13:11:32 2026 GMT
+- cert_expires: Mar  4 17:07:03 2027 GMT
   host: keap.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov  5 18:14:54 2026 GMT
+- cert_expires: Mar  4 04:33:29 2027 GMT
   host: developer.infusionsoft.com
-  hsts: false
+  hsts: true
+  hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct  5 22:11:50 2026 GMT
+- cert_expires: Jan 31 01:59:30 2027 GMT
   host: api.infusionsoft.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -385,14 +436,15 @@ layout: security
 method: probed
 name: Keap Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Keap, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Keap, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Keap
 provider_slug: keap
 slug: keap-domain-security
 source_filename: keap-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: keap.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 13:11:32 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.infusionsoft.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  5 18:14:54 2026 GMT\n  hsts: false\n- host: api.infusionsoft.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  5 22:11:50 2026 GMT\n  hsts: null\ndomains:\n- domain: keap.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: infusionsoft.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: keap.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 17:07:03 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.infusionsoft.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 04:33:29 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.infusionsoft.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 01:59:30 2027 GMT\n  hsts: null\ndomains:\n- domain: keap.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - slack\n\
+  \  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: infusionsoft.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - apple\n  - atlassian\n  - cisco\n  - google\n  - microsoft\n  - slack\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/keap/security/keap-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

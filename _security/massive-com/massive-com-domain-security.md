@@ -42,12 +42,42 @@ api_specs:
   slug: polygonio-futures-api
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/massive-com/asyncapi/polygon-io-asyncapi.yml
+- filename: massive-com-markets-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Markets API
+  slug: massive-com-markets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-markets-api-openapi.yml
+- filename: massive-com-news-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) News API
+  slug: massive-com-news-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-news-api-openapi.yml
+- filename: massive-com-summaries-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Summaries API
+  slug: massive-com-summaries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-summaries-api-openapi.yml
+- filename: massive-com-tickers-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Tickers API
+  slug: massive-com-tickers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-tickers-api-openapi.yml
 - filename: massive-com-benzinga-api-openapi.yml
   format: yaml
   label: Massive (formerly Polygon.io) Benzinga API
   slug: massive-com-benzinga-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/massive-com/openapi/massive-com-benzinga-api-openapi.yml
+- filename: massive-com-corporate-actions-api-openapi.yml
+  format: yaml
+  label: Massive (formerly Polygon.io) Corporate Actions API
+  slug: massive-com-corporate-actions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/massive-com/openapi/massive-com-corporate-actions-api-openapi.yml
 - filename: massive-com-crypto-aggregates-api-openapi.yml
   format: yaml
   label: Massive (formerly Polygon.io) Crypto:aggregates API
@@ -168,18 +198,6 @@ api_specs:
   slug: massive-com-indices-snapshot-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/massive-com/openapi/massive-com-indices-snapshot-api-openapi.yml
-- filename: massive-com-markets-api-openapi.yml
-  format: yaml
-  label: Massive (formerly Polygon.io) Markets API
-  slug: massive-com-markets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/massive-com/openapi/massive-com-markets-api-openapi.yml
-- filename: massive-com-news-api-openapi.yml
-  format: yaml
-  label: Massive (formerly Polygon.io) News API
-  slug: massive-com-news-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/massive-com/openapi/massive-com-news-api-openapi.yml
 - filename: massive-com-options-aggregates-api-openapi.yml
   format: yaml
   label: Massive (formerly Polygon.io) Options:aggregates API
@@ -372,18 +390,6 @@ api_specs:
   slug: massive-com-stocks-trades-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/massive-com/openapi/massive-com-stocks-trades-api-openapi.yml
-- filename: massive-com-summaries-api-openapi.yml
-  format: yaml
-  label: Massive (formerly Polygon.io) Summaries API
-  slug: massive-com-summaries-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/massive-com/openapi/massive-com-summaries-api-openapi.yml
-- filename: massive-com-tickers-api-openapi.yml
-  format: yaml
-  label: Massive (formerly Polygon.io) Tickers API
-  slug: massive-com-tickers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/massive-com/openapi/massive-com-tickers-api-openapi.yml
 - filename: massive-com-tmx-api-openapi.yml
   format: yaml
   label: Massive (formerly Polygon.io) Tmx API
@@ -414,61 +420,79 @@ api_specs:
   slug: massive-com-us-stocks-reference-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/massive-com/openapi/massive-com-us-stocks-reference-api-openapi.yml
-- filename: massive-com-default-api-openapi.yml
-  format: yaml
-  label: Massive (formerly Polygon.io) Default API
-  slug: massive-com-default-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/massive-com/openapi/massive-com-default-api-openapi.yml
-- filename: massive-com-corporate-actions-api-openapi.yml
-  format: yaml
-  label: Massive (formerly Polygon.io) Corporate Actions API
-  slug: massive-com-corporate-actions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/massive-com/openapi/massive-com-corporate-actions-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "letsencrypt.org"
-  - 0 iodef "mailto:security@massive.com"
+- bimi: false
+  caa:
   - 0 issue "amazon.com"
+  - 0 issue "digicert.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog"
+  - 0 iodef "mailto:security@massive.com"
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: massive.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa:
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - google
+  - stripe
+- bimi: false
+  caa:
   - 0 issue "amazon.com"
   - 0 issue "letsencrypt.org"
   - 0 iodef "mailto:security@massive.com"
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: polygon.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - google
+  - stripe
 hosts:
 - cert_expires: Feb 28 19:10:10 2027 GMT
   host: massive.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Jan 23 12:26:08 2027 GMT
   host: polygon.io
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb 21 08:01:00 2027 GMT
   host: socket.polygon.io
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -483,8 +507,8 @@ slug: massive-com-domain-security
 source_filename: massive-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: massive.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 19:10:10 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: polygon.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 12:26:08 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: socket.polygon.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 08:01:00 2027 GMT\n  hsts: null\ndomains:\n- domain: massive.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@massive.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: polygon.io\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@massive.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy:\
-  \ quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: massive.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 19:10:10 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: polygon.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 12:26:08 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: socket.polygon.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 08:01:00 2027 GMT\n  hsts: null\ndomains:\n- domain: massive.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 iodef \"mailto:security@massive.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - google\n  - stripe\n  mx: 1\n  null_mx: false\n\
+  \  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: polygon.io\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@massive.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - google\n  - stripe\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/massive-com/security/massive-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

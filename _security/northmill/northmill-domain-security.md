@@ -182,41 +182,91 @@ api_specs:
   url: https://artifacts.apis.io/northmill/openapi/northmill-service-orders-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 iodef "mailto:domain.admin@northmill.com"
-  - 0 issue "amazon.com"
-  - 0 issue "certainly.com"
+- bimi: true
+  caa:
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog"
   - 0 issue "sectigo.com"
+  - 0 iodef "mailto:domain.admin@northmill.com"
+  - 0 issue "amazon.com"
+  - 0 issue "certainly.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: northmill.com
+  mta_sts: true
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - apple
+  - facebook
+  - google
+  - microsoft
+  - miro
+- bimi: false
+  caa:
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "sectigo.com"
+  - 0 iodef "mailto:security@token.io"
+  - 0 issue "amazon.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "sectigo.com"
   dmarc: true
-  dmarc_policy: reject
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
-  domain: moreflo.com
+  dnssec_validated: false
+  domain: token.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
+  - postman
 hosts:
-- cert_expires: Nov  9 23:59:59 2026 GMT
+- cert_expires: Apr 30 23:59:59 2027 GMT
   host: www.northmill.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h2
+    - h3
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Jan  6 23:59:59 2027 GMT
-  host: api.moreflo.com
-  hsts: true
-  hsts_max_age: 63072000
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Dec 31 23:59:59 2026 GMT
+- cert_expires: Jun  3 02:33:42 2027 GMT
   host: developer.token.io
   hsts: false
   https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Apr 19 23:59:59 2027 GMT
+  host: api.token.io
+  hsts: null
+  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -224,14 +274,15 @@ layout: security
 method: probed
 name: Northmill Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Northmill, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Northmill, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Northmill
 provider_slug: northmill
 slug: northmill-domain-security
 source_filename: northmill-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.northmill.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  9 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.moreflo.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.token.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 31 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: northmill.com\n  dnssec: true\n  caa:\n  - 0 iodef \"mailto:domain.admin@northmill.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"certainly.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: moreflo.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.northmill.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    - h3\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 30 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.token.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  3 02:33:42 2027 GMT\n  hsts: false\n- host: api.token.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 19 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: northmill.com\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  - 0 iodef \"mailto:domain.admin@northmill.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"certainly.com\"\n  spf: true\n  spf_all:\
+  \ ~all\n  txt_verifications:\n  - apple\n  - facebook\n  - google\n  - microsoft\n  - miro\n  mx: 5\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: token.io\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"sectigo.com\"\n  - 0 iodef \"mailto:security@token.io\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  - postman\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/northmill/security/northmill-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

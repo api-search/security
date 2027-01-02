@@ -103,7 +103,7 @@ source_yaml_url: https://artifacts.apis.io/afriexapp-com/authentication/afriexap
 summary_line: 1 scheme
 tags:
 - Payments
-- Cross‑border Transfers
+- Cross-border Transfers
 - FX Management
 - Local Bank Accounts
 - Programmable Payouts

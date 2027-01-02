@@ -32,5 +32,5 @@ tags:
 - Website Performance
 - speed monitoring
 - performance alerts
-- site audits
+- Site Audits
 ---

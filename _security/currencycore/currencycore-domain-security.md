@@ -1,5 +1,11 @@
 ---
 api_specs:
+- filename: currencycore-currencycore-api-openapi.yml
+  format: yaml
+  label: CurrencyCore API
+  slug: currencycore-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/currencycore/openapi/currencycore-currencycore-api-openapi.yml
 - filename: currencycore-ai-api-openapi.yml
   format: yaml
   label: CurrencyCore AI API
@@ -18,12 +24,6 @@ api_specs:
   slug: currencycore-conversion-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/currencycore/openapi/currencycore-conversion-api-openapi.yml
-- filename: currencycore-currencycore-api-openapi.yml
-  format: yaml
-  label: CurrencyCore Currency Core API
-  slug: currencycore-currencycore-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/currencycore/openapi/currencycore-currencycore-api-openapi.yml
 - filename: currencycore-history-api-openapi.yml
   format: yaml
   label: CurrencyCore History API
@@ -54,7 +54,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-07'
+    checked: '2026-12-19'
     published: false
   dnssec: false
   domain: currency-core.com
@@ -84,7 +84,7 @@ slug: currencycore-domain-security
 source_filename: currencycore-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: currency-core.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 22:24:27 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.currency-core.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 13:08:05 2027 GMT\n  hsts: false\ndomains:\n- domain: currency-core.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
+source_yaml: "generated: '2026-12-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: currency-core.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 22:24:27 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.currency-core.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 26 13:08:05 2027 GMT\n  hsts: false\ndomains:\n- domain: currency-core.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-19'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/currencycore/security/currencycore-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

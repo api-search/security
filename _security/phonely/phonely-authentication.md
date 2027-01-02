@@ -3,18 +3,102 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: phonely-agents-api-openapi.yml
-  format: yaml
-  label: Phonely Agents API
-  slug: phonely-agents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/phonely/openapi/phonely-agents-api-openapi.yml
 - filename: phonely-webhooks-asyncapi.yml
   format: yaml
   label: Phonely Webhooks API
   slug: phonely-webhooks-api
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/phonely/asyncapi/phonely-webhooks-asyncapi.yml
+- filename: phonely-agent-block-list-api-openapi.yml
+  format: yaml
+  label: Phonely Agent Block List API
+  slug: phonely-agent-block-list-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-agent-block-list-api-openapi.yml
+- filename: phonely-agent-documents-api-openapi.yml
+  format: yaml
+  label: Phonely Agent Documents API
+  slug: phonely-agent-documents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-agent-documents-api-openapi.yml
+- filename: phonely-agent-generations-api-openapi.yml
+  format: yaml
+  label: Phonely Agent Generations API
+  slug: phonely-agent-generations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-agent-generations-api-openapi.yml
+- filename: phonely-agent-websites-api-openapi.yml
+  format: yaml
+  label: Phonely Agent Websites API
+  slug: phonely-agent-websites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-agent-websites-api-openapi.yml
+- filename: phonely-calls-api-openapi.yml
+  format: yaml
+  label: Phonely Calls API
+  slug: phonely-calls-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-calls-api-openapi.yml
+- filename: phonely-duplicate-agent-api-openapi.yml
+  format: yaml
+  label: Phonely Duplicate Agent API
+  slug: phonely-duplicate-agent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-duplicate-agent-api-openapi.yml
+- filename: phonely-get-agent-api-openapi.yml
+  format: yaml
+  label: Phonely Get Agent API
+  slug: phonely-get-agent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-get-agent-api-openapi.yml
+- filename: phonely-get-agents-api-openapi.yml
+  format: yaml
+  label: Phonely Get Agents API
+  slug: phonely-get-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-get-agents-api-openapi.yml
+- filename: phonely-get-call-api-openapi.yml
+  format: yaml
+  label: Phonely Get Call API
+  slug: phonely-get-call-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-get-call-api-openapi.yml
+- filename: phonely-get-orgs-api-openapi.yml
+  format: yaml
+  label: Phonely Get Orgs API
+  slug: phonely-get-orgs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-get-orgs-api-openapi.yml
+- filename: phonely-import-number-api-openapi.yml
+  format: yaml
+  label: Phonely Import Number API
+  slug: phonely-import-number-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-import-number-api-openapi.yml
+- filename: phonely-list-voices-api-openapi.yml
+  format: yaml
+  label: Phonely List Voices API
+  slug: phonely-list-voices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-list-voices-api-openapi.yml
+- filename: phonely-report-call-error-api-openapi.yml
+  format: yaml
+  label: Phonely Report Call Error API
+  slug: phonely-report-call-error-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-report-call-error-api-openapi.yml
+- filename: phonely-update-agent-api-openapi.yml
+  format: yaml
+  label: Phonely Update Agent API
+  slug: phonely-update-agent-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-update-agent-api-openapi.yml
+- filename: phonely-agents-api-openapi.yml
+  format: yaml
+  label: Phonely Agents API
+  slug: phonely-agents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/phonely/openapi/phonely-agents-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

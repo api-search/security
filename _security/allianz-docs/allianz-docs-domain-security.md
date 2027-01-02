@@ -26,35 +26,79 @@ api_specs:
   url: https://artifacts.apis.io/allianz-docs/openapi/allianz-docs-price-estimates-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: allianz.com
+  mta_sts: true
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - cisco
+  - google
+  - webex
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
-  dnssec: true
-  domain: allianz.com.au
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: allianz-assistance.ca
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - cisco
+  - google
+  - microsoft
+  - webex
 hosts:
-- cert_expires: Aug 12 16:58:20 2026 GMT
+- cert_expires: Feb  6 09:37:49 2027 GMT
   host: www.allianz.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep 26 11:56:09 2026 GMT
-  host: www.allianz.com.au
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep 22 04:08:07 2026 GMT
-  host: api.allianz.com.au
   hsts: null
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Mar 15 02:10:41 2027 GMT
+  host: developer.allianz-assistance.ca
+  hsts: true
+  hsts_max_age: 15768000
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Mar 15 01:20:21 2027 GMT
+  host: api.allianz-assistance.ca
+  hsts: null
+  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -62,16 +106,17 @@ layout: security
 method: probed
 name: Allianz Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Allianz, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Allianz, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Allianz
 provider_slug: allianz-docs
 slug: allianz-docs-domain-security
 source_filename: allianz-docs-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.allianz.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 12 16:58:20 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.allianz.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 11:56:09 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.allianz.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 22 04:08:07 2026 GMT\n  hsts: null\ndomains:\n- domain: allianz.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: allianz.com.au\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.allianz.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 09:37:49 2027 GMT\n  hsts: null\n- host: developer.allianz-assistance.ca\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 15 02:10:41 2027 GMT\n  hsts: true\n  hsts_max_age: 15768000\n- host: api.allianz-assistance.ca\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 15 01:20:21 2027 GMT\n  hsts: null\ndomains:\n- domain: allianz.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - cisco\n  - google\n  - webex\n  mx: 2\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: true\n\
+  \  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: allianz-assistance.ca\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - cisco\n  - google\n  - microsoft\n  - webex\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/allianz-docs/security/allianz-docs-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Financial Services
 - Insurance

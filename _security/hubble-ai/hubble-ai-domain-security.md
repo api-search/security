@@ -38,7 +38,7 @@ tags:
 - Healthcare
 - Medical Records
 - Health Data
-- EHR
+- Electronic Health Records
 - Patient Access
 - HIPAA
 - AI Agents

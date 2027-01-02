@@ -374,27 +374,46 @@ api_specs:
   url: https://artifacts.apis.io/university-of-washington/openapi/university-of-washington-pre-auth-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: washington.edu
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ?all
+  tls_rpt: false
+  txt_verifications:
+  - docusign
+  - google
 hosts:
-- cert_expires: Jan 13 23:59:59 2027 GMT
+- cert_expires: Mar  4 22:59:03 2027 GMT
   host: www.washington.edu
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 29 23:59:59 2026 GMT
+- cert_expires: Jun  1 10:15:34 2027 GMT
   host: webservices.washington.edu
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Feb  4 23:59:59 2027 GMT
-  host: ws.admin.washington.edu
-  hsts: false
+- cert_expires: Feb 14 20:45:53 2027 GMT
+  host: idp.u.washington.edu
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -409,7 +428,7 @@ slug: university-of-washington-domain-security
 source_filename: university-of-washington-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.washington.edu\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 23:59:59 2027 GMT\n  hsts: false\n- host: webservices.washington.edu\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 29 23:59:59 2026 GMT\n  hsts: false\n- host: ws.admin.washington.edu\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: washington.edu\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.washington.edu\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 22:59:03 2027 GMT\n  hsts: false\n- host: webservices.washington.edu\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  1 10:15:34 2027 GMT\n  hsts: false\n- host: idp.u.washington.edu\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 20:45:53 2027 GMT\n  hsts: null\ndomains:\n- domain: washington.edu\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ?all\n  txt_verifications:\n  - docusign\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/university-of-washington/security/university-of-washington-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

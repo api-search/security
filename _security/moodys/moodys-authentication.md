@@ -2,12 +2,12 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: moodys-series-api-openapi.yml
+- filename: moodys-reference-api-openapi.yml
   format: yaml
   label: Moody's Data Buffet API
   slug: data-buffet-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/moodys/openapi/moodys-series-api-openapi.yml
+  url: https://artifacts.apis.io/moodys/openapi/moodys-reference-api-openapi.yml
 - filename: moodys-audit-api-openapi.yml
   format: yaml
   label: Moody's Audit API
@@ -20,12 +20,6 @@ api_specs:
   slug: moodys-dataseries-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/moodys/openapi/moodys-dataseries-api-openapi.yml
-- filename: moodys-forecast-api-openapi.yml
-  format: yaml
-  label: Moody's Forecast API
-  slug: moodys-forecast-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/moodys/openapi/moodys-forecast-api-openapi.yml
 - filename: moodys-interpolation-api-openapi.yml
   format: yaml
   label: Moody's Interpolation API
@@ -86,18 +80,54 @@ api_specs:
   slug: moodys-vintage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/moodys/openapi/moodys-vintage-api-openapi.yml
+- filename: moodys-baskets-api-openapi.yml
+  format: yaml
+  label: Moody's Baskets API
+  slug: moodys-baskets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/moodys/openapi/moodys-baskets-api-openapi.yml
 - filename: moodys-file-types-api-openapi.yml
   format: yaml
   label: Moody's File Types API
   slug: moodys-file-types-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/moodys/openapi/moodys-file-types-api-openapi.yml
+- filename: moodys-forecast-api-openapi.yml
+  format: yaml
+  label: Moody's Forecast API
+  slug: moodys-forecast-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/moodys/openapi/moodys-forecast-api-openapi.yml
+- filename: moodys-health-api-openapi.yml
+  format: yaml
+  label: Moody's Health API
+  slug: moodys-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/moodys/openapi/moodys-health-api-openapi.yml
 - filename: moodys-health-check-api-openapi.yml
   format: yaml
   label: Moody's Health Check API
   slug: moodys-health-check-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/moodys/openapi/moodys-health-check-api-openapi.yml
+- filename: moodys-orders-api-openapi.yml
+  format: yaml
+  label: Moody's Orders API
+  slug: moodys-orders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/moodys/openapi/moodys-orders-api-openapi.yml
+- filename: moodys-search-api-openapi.yml
+  format: yaml
+  label: Moody's Search API
+  slug: moodys-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/moodys/openapi/moodys-search-api-openapi.yml
+- filename: moodys-series-api-openapi.yml
+  format: yaml
+  label: Moody's Series API
+  slug: moodys-series-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/moodys/openapi/moodys-series-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

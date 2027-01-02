@@ -37,7 +37,6 @@ tags:
 - Airlines
 - Aviation
 - Artificial Intelligence
-- Operations
 - Disruption Management
 - Crew Scheduling
 ---

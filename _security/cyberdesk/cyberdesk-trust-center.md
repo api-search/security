@@ -124,7 +124,7 @@ tags:
 - Computer Use Agents
 - Desktop Automation
 - Artificial Intelligence
-- Robotic Process Automation
+- RPA
 - Windows
 - Workflow Automation
 trust_url: https://www.cyberdesk.io/security

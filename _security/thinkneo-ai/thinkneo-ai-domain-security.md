@@ -1,20 +1,30 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-11-26'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: thinkneo.ai
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - stripe
 hosts:
 - cert_expires: Jan 11 09:24:45 2027 GMT
   host: thinkneo.ai
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -29,7 +39,7 @@ slug: thinkneo-ai-domain-security
 source_filename: thinkneo-ai-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: thinkneo.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 11 09:24:45 2027 GMT\n  hsts: false\ndomains:\n- domain: thinkneo.ai\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-11-26'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: thinkneo.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 11 09:24:45 2027 GMT\n  hsts: false\ndomains:\n- domain: thinkneo.ai\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - stripe\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/thinkneo-ai/security/thinkneo-ai-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

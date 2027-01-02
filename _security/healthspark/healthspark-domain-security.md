@@ -37,7 +37,7 @@ tags:
 - Company
 - Healthcare
 - Physical Therapy
-- EHR
+- Electronic Health Records
 - Medical Billing
 - Credentialing
 - Practice Management

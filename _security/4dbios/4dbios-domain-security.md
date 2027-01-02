@@ -1,55 +1,48 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: 4d-bios.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:spf.163.com -all
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
-- host: www.4d-bios.com
+- cert_expires: Jan 13 08:31:34 2027 GMT
+  host: www.4d-bios.com
   hsts: true
-  hsts_header: max-age=31536000
-  hsts_include_subdomains: false
   hsts_max_age: 31536000
-  hsts_preload: false
-  http_status: 200
   https: true
-  server: nginx
-- host: 4d-bios.com
-  http_status: 200
-  https: true
-  server: nginx
-- host: openapi.4d-bios.com
-  http_status: 200
-  https: true
-  note: 4D Open Platform / 4D CUBE MS console (Ant Design Vue single-page app, login-gated)
-- host: iot.4d-bios.com
-  http_status: 200
-  https: true
-  note: IoT console (single-page app, login-gated)
-- host: api.4d-bios.com
-  http_status: null
-  https: false
-  note: DNS A record exists (120.55.48.120) but TCP connections to 80 and 443 time out from the probe point; no HTTP response was ever observed.
-hosts_probed: 5
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: 4D Bios Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for 4D Bios, probed live across 5 host(s) and 1 registrable domain(s). 4 host(s) serve HTTPS; 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for 4D Bios, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: 4D Bios
 provider_slug: 4dbios
 slug: 4dbios-domain-security
 source_filename: 4dbios-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-05'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of the 4d-bios.com registrable domain and its console hosts\nnote: >-\n  The origin (Aliyun, Hangzhou) is intermittently unreachable from a US probe point — roughly one\n  request in three times out at the TCP layer. Every value below was re-probed until a real response\n  came back; an initial automated pass recorded https:false for www.4d-bios.com purely from those\n  timeouts and has been corrected here.\nhosts:\n- host: www.4d-bios.com\n  https: true\n  http_status: 200\n  server: nginx\n  hsts: true\n  hsts_header: max-age=31536000\n  hsts_max_age: 31536000\n  hsts_include_subdomains: false\n  hsts_preload: false\n- host: 4d-bios.com\n  https: true\n  http_status: 200\n  server: nginx\n- host: openapi.4d-bios.com\n  https: true\n  http_status: 200\n  note: 4D Open Platform / 4D CUBE MS console (Ant Design Vue single-page app, login-gated)\n- host: iot.4d-bios.com\n  https: true\n  http_status: 200\n\
-  \  note: IoT console (single-page app, login-gated)\n- host: api.4d-bios.com\n  https: false\n  http_status: null\n  note: >-\n    DNS A record exists (120.55.48.120) but TCP connections to 80 and 443 time out from the probe\n    point; no HTTP response was ever observed.\ndomains:\n- domain: 4d-bios.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: v=spf1 include:spf.163.com -all\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.4d-bios.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 08:31:34 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: 4d-bios.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/4dbios/security/4dbios-domain-security.yml
-summary_line: HSTS
+summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - Agriculture

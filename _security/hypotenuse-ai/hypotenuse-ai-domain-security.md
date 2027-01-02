@@ -39,7 +39,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Artificial Intelligence
-- Ecommerce
+- E-Commerce
 - Product Information Management
 - Product Content
 - Content Generation

@@ -132,7 +132,7 @@ slug: xai-trust-center
 source_filename: xai-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-16'\nmethod: searched\nprobe: true\nsource: https://spacexsi.com/security\nurl: https://spacexsi.com/security\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- GDPR\nevidence:\n- source: https://spacexsi.com/security\n  keywords:\n  - soc 2\n  - iso 27001\n  - hipaa\n  - gdpr\n"
+source_yaml: "generated: '2026-12-13'\nmethod: searched\nprobe: true\nsource: https://spacexsi.com/security\nurl: https://spacexsi.com/security\ncertifications:\n- SOC 2\n- ISO 27001\n- HIPAA\n- GDPR\nevidence:\n- source: https://spacexsi.com/security\n  keywords:\n  - soc 2\n  - iso 27001\n  - hipaa\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/xai/security/xai-trust-center.yml
 summary_line: SOC 2, ISO 27001, HIPAA, GDPR
 tags:

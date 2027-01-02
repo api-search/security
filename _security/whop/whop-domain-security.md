@@ -68,35 +68,69 @@ api_specs:
   url: https://artifacts.apis.io/whop/openapi/whop-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: true
+  caa:
+  - 0 issue "digicert.com; cansignhttpexchanges=yes"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
+  - 0 issue "ssl.com"
+  - 0 issuewild "amazon.com"
   - 0 issuewild "comodoca.com"
-  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
-  - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "ssl.com"
-  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: whop.com
-  spf: true
+  mta_sts: false
+  mx: 5
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Jan  6 12:47:25 2027 GMT
+- cert_expires: Feb 25 07:36:23 2027 GMT
   host: whop.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov 22 15:04:17 2026 GMT
+- cert_expires: Feb 21 22:07:44 2027 GMT
   host: docs.whop.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov 24 20:20:19 2026 GMT
+- cert_expires: Feb 25 07:36:23 2027 GMT
   host: api.whop.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -104,14 +138,15 @@ layout: security
 method: probed
 name: Whop Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Whop, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Whop, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=quarantine).'
 provider_name: Whop
 provider_slug: whop
 slug: whop-domain-security
 source_filename: whop-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: whop.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  6 12:47:25 2027 GMT\n  hsts: false\n- host: docs.whop.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 22 15:04:17 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.whop.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 24 20:20:19 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: whop.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: whop.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 07:36:23 2027 GMT\n  hsts: false\n- host: docs.whop.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 22:07:44 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.whop.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 07:36:23 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: whop.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\
+  \n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"comodoca.com\"\n  spf: false\n  txt_verifications: []\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/whop/security/whop-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

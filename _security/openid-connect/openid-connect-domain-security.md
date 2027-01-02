@@ -1,4 +1,41 @@
 ---
+api_specs:
+- filename: openid-connect-authentication-api-openapi.yml
+  format: yaml
+  label: OpenID Connect Authentication API
+  slug: openid-connect-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openid-connect/openapi/openid-connect-authentication-api-openapi.yml
+- filename: openid-connect-discovery-api-openapi.yml
+  format: yaml
+  label: OpenID Connect Discovery API
+  slug: openid-connect-discovery-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openid-connect/openapi/openid-connect-discovery-api-openapi.yml
+- filename: openid-connect-jwks-api-openapi.yml
+  format: yaml
+  label: OpenID Connect JWKS API
+  slug: openid-connect-jwks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openid-connect/openapi/openid-connect-jwks-api-openapi.yml
+- filename: openid-connect-session-api-openapi.yml
+  format: yaml
+  label: OpenID Connect Session API
+  slug: openid-connect-session-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openid-connect/openapi/openid-connect-session-api-openapi.yml
+- filename: openid-connect-token-api-openapi.yml
+  format: yaml
+  label: OpenID Connect Token API
+  slug: openid-connect-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openid-connect/openapi/openid-connect-token-api-openapi.yml
+- filename: openid-connect-user-info-api-openapi.yml
+  format: yaml
+  label: OpenID Connect User Info API
+  slug: openid-connect-user-info-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openid-connect/openapi/openid-connect-user-info-api-openapi.yml
 description: ''
 domains:
 - caa: []

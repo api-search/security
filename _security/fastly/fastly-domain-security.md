@@ -482,35 +482,58 @@ api_specs:
   url: https://artifacts.apis.io/fastly/openapi/fastly-time-series-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "certainly.com"
+- bimi: false
+  caa:
   - 0 issue "letsencrypt.org"
-  - 0 issue "amazonaws.com"
-  - 0 issue "globalsign.com"
   - 0 issue "digicert.com"
+  - 0 issue "certainly.com"
+  - 0 issue "globalsign.com"
   - 0 iodef "mailto:security@fastly.com"
+  - 0 issue "amazonaws.com"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: fastly.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - docusign
+  - dropbox
+  - facebook
+  - google
+  - microsoft
+  - miro
+  - stripe
 hosts:
 - cert_expires: Jan  2 14:58:34 2027 GMT
   host: www.fastly.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Jan  1 07:57:57 2027 GMT
   host: api.fastly.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - host: storage.fastly.com
   https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -524,7 +547,8 @@ slug: fastly-domain-security
 source_filename: fastly-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.fastly.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  2 14:58:34 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.fastly.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  1 07:57:57 2027 GMT\n  hsts: null\n- host: storage.fastly.com\n  https: false\ndomains:\n- domain: fastly.com\n  dnssec: false\n  caa:\n  - 0 issue \"certainly.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"digicert.com\"\n  - 0 iodef \"mailto:security@fastly.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.fastly.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  2 14:58:34 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.fastly.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  1 07:57:57 2027 GMT\n  hsts: null\n- host: storage.fastly.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: fastly.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"certainly.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 iodef \"mailto:security@fastly.com\"\n  - 0 issue \"amazonaws.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - docusign\n  - dropbox\n  - facebook\n  - google\n  - microsoft\n  - miro\n  - stripe\n\
+  \  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/fastly/security/fastly-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

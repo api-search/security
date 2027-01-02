@@ -38,9 +38,9 @@ tags:
 - Payments
 - Failed Payment Recovery
 - Dunning
-- Subscriptions
+- Subscription
 - Churn
-- SaaS
-- eCommerce
+- Software-as-a-Service
+- E-Commerce
 - Stripe
 ---

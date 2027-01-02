@@ -49,7 +49,7 @@ source_yaml_url: https://artifacts.apis.io/followin-io/security/followin-io-doma
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- Crypto
+- Cryptocurrency
 - Market Data
 - News
 - MCP

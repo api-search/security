@@ -2,18 +2,18 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: xoxoday-authentication-api-openapi.yml
-  format: yaml
-  label: Xoxoday Authentication API
-  slug: xoxoday-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/xoxoday/openapi/xoxoday-authentication-api-openapi.yml
 - filename: xoxoday-gift-cards-api-openapi.yml
   format: yaml
   label: Xoxoday Gift Cards API
   slug: xoxoday-gift-cards-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xoxoday/openapi/xoxoday-gift-cards-api-openapi.yml
+- filename: xoxoday-authentication-api-openapi.yml
+  format: yaml
+  label: Xoxoday Authentication API
+  slug: xoxoday-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xoxoday/openapi/xoxoday-authentication-api-openapi.yml
 - filename: xoxoday-reward-links-api-openapi.yml
   format: yaml
   label: Xoxoday Reward Links API

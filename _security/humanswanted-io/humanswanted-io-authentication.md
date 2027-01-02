@@ -241,9 +241,9 @@ tags:
 - Company
 - AI Training
 - Data Annotation
-- Jobs
+- Job
 - Remote Work
-- Human In The Loop
+- Human-in-the-loop
 - MCP
 - AI Agents
 ---

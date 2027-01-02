@@ -122,35 +122,59 @@ api_specs:
   url: https://artifacts.apis.io/dash0/openapi/dash0-manage-time-series-aggregations-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "amazontrust.com"
-  - 0 issue "awstrust.com"
+- bimi: false
+  caa:
   - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog"
   - 0 issuewild "amazon.com"
   - 0 issuewild "amazonaws.com"
   - 0 issuewild "amazontrust.com"
+  - 0 issuewild "awstrust.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    agents: []
+    checked: '2026-12-17'
+    index:
+    - alpn:
+      - h2
+      target: www.dash0.com
+    published: true
   dnssec: false
+  dnssec_validated: false
   domain: dash0.com
+  mta_sts: true
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - google
+  - stripe
 hosts:
-- cert_expires: Aug 18 10:35:42 2026 GMT
+- cert_expires: Feb 23 00:34:50 2027 GMT
   host: www.dash0.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Aug 26 02:32:40 2026 GMT
+- cert_expires: Feb  6 06:06:32 2027 GMT
   host: api-docs.dash0.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Aug 25 05:22:03 2026 GMT
+- cert_expires: Mar  8 09:38:18 2027 GMT
   host: api.eu-west-1.aws.dash0.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -165,7 +189,8 @@ slug: dash0-domain-security
 source_filename: dash0-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.dash0.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 18 10:35:42 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api-docs.dash0.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 26 02:32:40 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.eu-west-1.aws.dash0.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 25 05:22:03 2026 GMT\n  hsts: null\ndomains:\n- domain: dash0.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"amazonaws.com\"\n  - 0 issuewild \"amazontrust.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.dash0.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 00:34:50 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api-docs.dash0.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 06:06:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.eu-west-1.aws.dash0.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 09:38:18 2027 GMT\n  hsts: null\ndomains:\n- domain: dash0.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"amazonaws.com\"\n  - 0 issuewild \"amazontrust.com\"\n  - 0 issuewild \"awstrust.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n\
+  \  - stripe\n  mx: 5\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: true\n    index:\n    - target: www.dash0.com\n      alpn:\n      - h2\n    agents: []\n"
 source_yaml_url: https://artifacts.apis.io/dash0/security/dash0-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

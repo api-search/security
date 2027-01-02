@@ -2,12 +2,36 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
+- filename: azure-networking-services-subnets-api-openapi.yml
+  format: yaml
+  label: Azure Networking Services Subnets API
+  slug: azure-networking-services-subnets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-networking-services/openapi/azure-networking-services-subnets-api-openapi.yml
+- filename: azure-networking-services-subscriptions-api-openapi.yml
+  format: yaml
+  label: Azure Networking Services Subscriptions API
+  slug: azure-networking-services-subscriptions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-networking-services/openapi/azure-networking-services-subscriptions-api-openapi.yml
+- filename: azure-networking-services-virtualnetworkpeerings-api-openapi.yml
+  format: yaml
+  label: Azure Networking Services VirtualNetworkPeerings API
+  slug: azure-networking-services-virtualnetworkpeerings-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-networking-services/openapi/azure-networking-services-virtualnetworkpeerings-api-openapi.yml
 - filename: azure-networking-services-operations-api-openapi.yml
   format: yaml
   label: Azure Networking Operations API
   slug: microsoft-azure-networking-operations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-networking-services/openapi/azure-networking-services-operations-api-openapi.yml
+- filename: azure-networking-services-subnets-api-openapi.yml
+  format: yaml
+  label: Azure Networking Subnets API
+  slug: microsoft-azure-networking-subnets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/azure-networking-services/openapi/azure-networking-services-subnets-api-openapi.yml
 - filename: azure-networking-services-addressprefixsets-api-openapi.yml
   format: yaml
   label: Azure Networking Services Address Prefix Sets API
@@ -812,30 +836,12 @@ api_specs:
   slug: azure-networking-services-security-rules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-networking-services/openapi/azure-networking-services-security-rules-api-openapi.yml
-- filename: azure-networking-services-subnets-api-openapi.yml
-  format: yaml
-  label: Azure Networking Services Subnets API
-  slug: azure-networking-services-subnets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-networking-services/openapi/azure-networking-services-subnets-api-openapi.yml
-- filename: azure-networking-services-subscriptions-api-openapi.yml
-  format: yaml
-  label: Azure Networking Services Subscriptions API
-  slug: azure-networking-services-subscriptions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-networking-services/openapi/azure-networking-services-subscriptions-api-openapi.yml
 - filename: azure-networking-services-virtual-networks-api-openapi.yml
   format: yaml
   label: Azure Networking Services Virtual Networks API
   slug: azure-networking-services-virtual-networks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/azure-networking-services/openapi/azure-networking-services-virtual-networks-api-openapi.yml
-- filename: azure-networking-services-virtualnetworkpeerings-api-openapi.yml
-  format: yaml
-  label: Azure Networking Services Virtual Network Peerings API
-  slug: azure-networking-services-virtualnetworkpeerings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/azure-networking-services/openapi/azure-networking-services-virtualnetworkpeerings-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

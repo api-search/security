@@ -36,7 +36,6 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Third-Party Risk Management
-- Vendor Risk Management
 - Vendor Management
 - Compliance
 - GRC

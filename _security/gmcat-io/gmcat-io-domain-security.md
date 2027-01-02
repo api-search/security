@@ -56,6 +56,6 @@ tags:
 - Merchandise
 - Pixel Art
 - Digital Culture
-- AI Assistants
+- AI Assistant
 - MCP
 ---

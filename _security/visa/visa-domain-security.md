@@ -1,41 +1,5 @@
 ---
 api_specs:
-- filename: visa-government-insights-hub.yml
-  format: yaml
-  label: Visa Government Insights Hub
-  slug: visa-government-insights-hub
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/visa/openapi/visa-government-insights-hub.yml
-- filename: visa-payment-account-reference-inquiry.yml
-  format: yaml
-  label: Visa Payment Account Reference Inquiry
-  slug: visa-payment-account-reference-inquiry
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/visa/openapi/visa-payment-account-reference-inquiry.yml
-- filename: visa-pilot-program-enablement.yml
-  format: yaml
-  label: Visa Pilot Program Enablement
-  slug: visa-pilot-program-enablement
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/visa/openapi/visa-pilot-program-enablement.yml
-- filename: visa-underwriting-intelligence-solutions.yml
-  format: yaml
-  label: Visa Underwriting Intelligence Solutions
-  slug: visa-underwriting-intelligence-solutions
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/visa/openapi/visa-underwriting-intelligence-solutions.yml
-- filename: vca-data-exchange.yml
-  format: yaml
-  label: VCA Data Exchange
-  slug: vca-data-exchange
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/visa/openapi/vca-data-exchange.yml
-- filename: visa-practical-money-skills-financial-education-platform.yml
-  format: yaml
-  label: Visa Practical Money Skills Financial Education Platform
-  slug: visa-practical-money-skills-financial-education-platform
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/visa/openapi/visa-practical-money-skills-financial-education-platform.yml
 - filename: visa-account-management-service-api-openapi.yml
   format: yaml
   label: Visa Account Management service API
@@ -326,29 +290,55 @@ api_specs:
   url: https://artifacts.apis.io/visa/openapi/visa-workflows-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: true
+  caa:
   - 0 iodef "mailto:hostmaster@visa.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: visa.com
+  mta_sts: false
+  mx: 4
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - facebook
+  - google
+  - microsoft
+  - miro
 hosts:
-- cert_expires: Oct 19 02:59:37 2026 GMT
+- cert_expires: Apr  6 01:25:57 2027 GMT
   host: developer.visa.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 29 23:59:59 2026 GMT
+- cert_expires: Feb 25 23:59:59 2027 GMT
   host: sandbox.api.visa.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
-- cert_expires: Oct 28 23:59:59 2026 GMT
+- cert_expires: Feb 24 23:59:59 2027 GMT
   host: api.visa.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
@@ -363,7 +353,8 @@ slug: visa-domain-security
 source_filename: visa-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.visa.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 19 02:59:37 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: sandbox.api.visa.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 29 23:59:59 2026 GMT\n  hsts: null\n- host: api.visa.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 28 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: visa.com\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:hostmaster@visa.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.visa.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  6 01:25:57 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: sandbox.api.visa.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 25 23:59:59 2027 GMT\n  hsts: null\n- host: api.visa.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 24 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: visa.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 iodef \"mailto:hostmaster@visa.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - facebook\n  - google\n  - microsoft\n  - miro\n  mx: 4\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc:\
+  \ true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/visa/security/visa-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

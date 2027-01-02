@@ -111,10 +111,10 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/prometheus-io/openapi/prometheus-io-targets-api-openapi.yml
 auth_types: []
-description: Prometheus supports basic authentication and TLS.
+description: Authentication methods supported by Prometheus and Alertmanager as documented.
 kind: authentication
 layout: security
-mechanism_count: 1
+mechanism_count: 2
 method: searched
 name: Prometheus Authentication
 name_suffix: Authentication
@@ -126,19 +126,21 @@ scheme_count: 2
 schemes:
 - evidence: Prometheus supports basic authentication and TLS.
   header: Authorization
+  how_to_obtain: Usernames and hashed passwords are defined in the configuration under `basic_auth_users`.
   location: header
-  name: basic
+  name: basic_auth
   type: http-basic
-- evidence: Alertmanager supports basic authentication and TLS.
-  header: Authorization
-  location: header
-  name: basic
-  type: http-basic
+- evidence: Prometheus supports basic authentication and TLS.
+  how_to_obtain: TLS certificates are configured via `tls_server_config` and `client_auth_type` settings.
+  location: tls
+  name: client_certificate
+  type: mtls
 slug: prometheus-io-authentication
 source_filename: prometheus-io-authentication.yml
 source_heading: Authentication Profile
 source_url: https://prometheus.io/docs/prometheus/latest/configuration/https/
-source_yaml: "generated: '2026-12-10'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://prometheus.io/docs/prometheus/latest/configuration/https/\nsources:\n- https://prometheus.io/docs/prometheus/latest/configuration/https/\n- https://prometheus.io/docs/alerting/latest/https/\n- https://docs.docker.com/security/authentication/oidc-connections/create-manage/\n- https://docs.docker.com/security/authentication/2fa/manage/\ndescription: Prometheus supports basic authentication and TLS.\nschemes:\n- type: http-basic\n  name: basic\n  evidence: Prometheus supports basic authentication and TLS.\n  location: header\n  header: Authorization\n- type: http-basic\n  name: basic\n  evidence: Alertmanager supports basic authentication and TLS.\n  location: header\n  header: Authorization\ndocs: https://prometheus.io/docs/prometheus/latest/configuration/https/\n"
+source_yaml: "generated: '2026-12-11'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://prometheus.io/docs/prometheus/latest/configuration/https/\nsources:\n- https://prometheus.io/docs/prometheus/latest/configuration/https/\n- https://prometheus.io/docs/alerting/latest/https/\n- https://docs.docker.com/security/authentication/oidc-connections/create-manage/\n- https://docs.docker.com/security/authentication/2fa/manage/\ndescription: Authentication methods supported by Prometheus and Alertmanager as documented.\nschemes:\n- type: http-basic\n  name: basic_auth\n  evidence: Prometheus supports basic authentication and TLS.\n  location: header\n  header: Authorization\n  how_to_obtain: Usernames and hashed passwords are defined in the configuration under `basic_auth_users`.\n- type: mtls\n  name: client_certificate\n  evidence: Prometheus supports basic authentication and TLS.\n  location: tls\n  how_to_obtain: TLS certificates are configured via `tls_server_config`\
+  \ and `client_auth_type` settings.\ndocs: https://prometheus.io/docs/prometheus/latest/configuration/https/\n"
 source_yaml_url: https://artifacts.apis.io/prometheus-io/authentication/prometheus-io-authentication.yml
 summary_line: 2 schemes
 tags:

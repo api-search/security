@@ -44,27 +44,64 @@ api_specs:
   url: https://artifacts.apis.io/apitube/openapi/apitube-utilities-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: apitube.io
+  mta_sts: false
+  mx: 4
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - postman
 hosts:
-- cert_expires: Nov  8 09:01:08 2026 GMT
+- cert_expires: Mar  6 11:47:58 2027 GMT
   host: apitube.io
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov  8 09:01:08 2026 GMT
+- cert_expires: Mar  6 11:47:58 2027 GMT
   host: docs.apitube.io
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Nov  8 09:01:08 2026 GMT
+- cert_expires: Mar  6 11:47:58 2027 GMT
   host: api.apitube.io
   hsts: null
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -79,7 +116,8 @@ slug: apitube-domain-security
 source_filename: apitube-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-03'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: apitube.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  8 09:01:08 2026 GMT\n  hsts: false\n- host: docs.apitube.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  8 09:01:08 2026 GMT\n  hsts: false\n- host: api.apitube.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  8 09:01:08 2026 GMT\n  hsts: null\ndomains:\n- domain: apitube.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: apitube.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 11:47:58 2027 GMT\n  hsts: false\n- host: docs.apitube.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 11:47:58 2027 GMT\n  hsts: false\n- host: api.apitube.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  6 11:47:58 2027 GMT\n  hsts: null\ndomains:\n- domain: apitube.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - postman\n  mx: 4\n  null_mx:\
+  \ false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/apitube/security/apitube-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

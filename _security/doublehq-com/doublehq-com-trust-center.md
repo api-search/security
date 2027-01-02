@@ -152,6 +152,6 @@ tags:
 - Month-End Close
 - Practice Management
 - Fintech
-- Model Context Protocol
+- MCP
 trust_url: https://doublehq.com/security-statement/
 ---

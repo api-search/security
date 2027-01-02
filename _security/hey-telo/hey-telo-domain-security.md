@@ -40,7 +40,7 @@ tags:
 - Artificial Intelligence
 - Voice AI
 - Telephony
-- Trades
-- Field Service
+- Trade
+- Field Service Management
 - Germany
 ---

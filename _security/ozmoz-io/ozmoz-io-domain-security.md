@@ -50,11 +50,11 @@ source_yaml_url: https://artifacts.apis.io/ozmoz-io/security/ozmoz-io-domain-sec
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- Backend as a Service
+- Backend-as-a-Service
 - AI Agents
 - MCP
 - Authentication
-- Databases
+- Database
 - Deployment
 - Business Intelligence
 ---

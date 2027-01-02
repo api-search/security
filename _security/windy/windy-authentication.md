@@ -22,11 +22,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Windy Authentication
+name: Windy.com Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Windy secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: Windy
+overview: Windy.com secures its APIs with apiKey across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Windy.com
 provider_slug: windy
 scheme_count: 1
 schemes:

@@ -152,30 +152,75 @@ api_specs:
   url: https://artifacts.apis.io/recorded-future/openapi/recorded-future-threat-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: recordedfuture.com
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - miro
+  - notion
+  - openai
 hosts:
-- cert_expires: Dec  1 06:44:36 2026 GMT
+- cert_expires: Jan 29 15:30:14 2027 GMT
   host: www.recordedfuture.com
   hsts: true
   hsts_max_age: 31557600
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - cert_expires: Mar 20 23:59:59 2027 GMT
   host: app.recordedfuture.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Dec 24 23:40:07 2026 GMT
-  host: support.recordedfuture.com
+- cert_expires: Feb 10 11:18:37 2027 GMT
+  host: docs.recordedfuture.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -190,7 +235,8 @@ slug: recorded-future-domain-security
 source_filename: recorded-future-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.recordedfuture.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  1 06:44:36 2026 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: app.recordedfuture.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 20 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: support.recordedfuture.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 24 23:40:07 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: recordedfuture.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.recordedfuture.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 29 15:30:14 2027 GMT\n  hsts: true\n  hsts_max_age: 31557600\n- host: app.recordedfuture.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 20 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.recordedfuture.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 11:18:37 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: recordedfuture.com\n  dnssec: true\n  dnssec_validated:\
+  \ true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - miro\n  - notion\n  - openai\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/recorded-future/security/recorded-future-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

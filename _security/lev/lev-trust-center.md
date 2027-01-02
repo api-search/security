@@ -96,6 +96,12 @@ api_specs:
   slug: lev-term-sheets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/lev/openapi/lev-term-sheets-api-openapi.yml
+- filename: lev-index-api-openapi.yml
+  format: yaml
+  label: Lev Index entities API
+  slug: lev-index-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/lev/openapi/lev-index-api-openapi.yml
 certification_count: 1
 certifications:
 - SOC 2 Type II

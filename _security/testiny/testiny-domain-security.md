@@ -32,49 +32,69 @@ api_specs:
   url: https://artifacts.apis.io/testiny/openapi/testiny-test-runs-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
-  dmarc_pct: 80
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: testiny.io
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-  spf_policy: ~all
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
+  - stripe
 hosts:
-- cert_expires: Sep 15 12:24:54 2026 GMT
+- cert_expires: Feb  9 11:11:59 2027 GMT
   host: www.testiny.io
   hsts: true
-  hsts_include_subdomains: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 26 09:29:54 2026 GMT
+- cert_expires: Jan 22 12:03:00 2027 GMT
   host: app.testiny.io
   hsts: true
-  hsts_include_subdomains: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- host: testiny.io
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  http_status: 308
-  https: true
-hosts_probed: 3
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Testiny Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Testiny, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Testiny, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Testiny
 provider_slug: testiny
 slug: testiny-domain-security
 source_filename: testiny-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.testiny.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 12:24:54 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n- host: app.testiny.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 26 09:29:54 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n- host: testiny.io\n  https: true\n  http_status: 308\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\ndomains:\n- domain: testiny.io\n  dnssec: false\n  caa: []\n  spf: true\n  spf_policy: ~all\n  dmarc: true\n  dmarc_policy: quarantine\n  dmarc_pct: 80\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.testiny.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 11:11:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: app.testiny.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 12:03:00 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: testiny.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - microsoft\n  - stripe\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/testiny/security/testiny-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

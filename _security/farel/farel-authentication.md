@@ -66,7 +66,7 @@ tags:
 - Passenger Service System
 - Reservations
 - Travel
-- Check-In
+- Check-in
 - Distribution
 - Payments
 ---

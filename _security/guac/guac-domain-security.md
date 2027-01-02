@@ -43,5 +43,5 @@ tags:
 - Retail
 - Supply Chain
 - Food Waste
-- Inventory Management
+- Inventory
 ---

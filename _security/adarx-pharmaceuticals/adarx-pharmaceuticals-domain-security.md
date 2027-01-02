@@ -1,44 +1,62 @@
 ---
 description: ''
 domains:
-- caa: []
-  caa_detail: No CAA record. Any public CA may issue for this domain.
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
-  dmarc_record: v=DMARC1; p=quarantine; pct=100; rua=mailto:dmarc-reports@adarx.com; fo=1
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
-  dnssec_detail: Two DS records present, algorithm 13 (ECDSAP256SHA256).
+  dnssec_validated: true
   domain: adarx.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-  spf_record: v=spf1 ip4:12.236.144.50 ip4:176.53.157.130 include:spf.protection.outlook.com include:sent-via.netsuite.com -all
-- caa: []
-  caa_detail: No CAA record.
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - google
+  - microsoft
+- bimi: false
+  caa: []
   dmarc: true
-  dmarc_detail: Delegated via CNAME to Proofpoint Email Defense.
   dmarc_policy: reject
-  dmarc_record: v=DMARC1; p=reject; fo=1; rua=mailto:dmarc_rua@emaildefense.proofpoint.com; ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com;
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
-  dnssec_detail: One DS record present, algorithm 13 (ECDSAP256SHA256).
+  dnssec_validated: true
   domain: stophae.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: true
-  spf_detail: A hard-fail null SPF — the domain declares it sends no mail at all. Good hygiene for a site-only domain.
-  spf_record: v=spf1 -all
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
 - cert_expires: Jan 15 22:56:16 2027 GMT
   host: www.adarx.com
   hsts: false
   https: true
-  security_headers:
-    note: nosniff is present on REST responses. No Strict-Transport-Security, no Content-Security-Policy and no X-Frame-Options were returned on the document root.
-    x_content_type_options: nosniff
-  server: Apache
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 11 23:30:44 2026 GMT
+- cert_expires: Mar  8 00:45:26 2027 GMT
   host: stophae.com
   hsts: false
   https: true
-  note: Fronted by Cloudflare. www.stophae.com does not resolve — the apex is the only valid host.
-  server: cloudflare
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -53,9 +71,8 @@ slug: adarx-pharmaceuticals-domain-security
 source_filename: adarx-pharmaceuticals-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-06'\nmethod: probed\nsource: >-\n  Live DNS (dig) and TLS/HTTP HEAD probes of the hosts ADARx Pharmaceuticals actually controls, run\n  on 2026-08-06. The upstream documentation host developer.wordpress.org, which appears as a\n  humanURL on the content API because it defines the wp/v2 contract, is deliberately excluded — it\n  is not an ADARx property and its posture says nothing about this provider.\nhosts:\n- host: www.adarx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 22:56:16 2027 GMT\n  hsts: false\n  server: Apache\n  security_headers:\n    x_content_type_options: nosniff\n    note: >-\n      nosniff is present on REST responses. No Strict-Transport-Security, no Content-Security-Policy\n      and no X-Frame-Options were returned on the document root.\n- host: stophae.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 11 23:30:44 2026 GMT\n  hsts: false\n  server: cloudflare\n  note: >-\n    Fronted by Cloudflare.\
-  \ www.stophae.com does not resolve — the apex is the only valid host.\ndomains:\n- domain: adarx.com\n  dnssec: true\n  dnssec_detail: Two DS records present, algorithm 13 (ECDSAP256SHA256).\n  caa: []\n  caa_detail: No CAA record. Any public CA may issue for this domain.\n  spf: true\n  spf_record: 'v=spf1 ip4:12.236.144.50 ip4:176.53.157.130 include:spf.protection.outlook.com include:sent-via.netsuite.com -all'\n  dmarc: true\n  dmarc_policy: quarantine\n  dmarc_record: 'v=DMARC1; p=quarantine; pct=100; rua=mailto:dmarc-reports@adarx.com; fo=1'\n- domain: stophae.com\n  dnssec: true\n  dnssec_detail: One DS record present, algorithm 13 (ECDSAP256SHA256).\n  caa: []\n  caa_detail: No CAA record.\n  spf: true\n  spf_record: 'v=spf1 -all'\n  spf_detail: >-\n    A hard-fail null SPF — the domain declares it sends no mail at all. Good hygiene for a\n    site-only domain.\n  dmarc: true\n  dmarc_policy: reject\n  dmarc_record: 'v=DMARC1; p=reject; fo=1; rua=mailto:dmarc_rua@emaildefense.proofpoint.com;\
-  \ ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com;'\n  dmarc_detail: Delegated via CNAME to Proofpoint Email Defense.\nsummary:\n  strong:\n  - DNSSEC signed on both domains.\n  - SPF and DMARC published on both; stophae.com is at p=reject with a null SPF.\n  - TLS 1.3 on both hosts, certificates valid.\n  gaps:\n  - No CAA record on either domain — any public CA may issue.\n  - No HSTS on either host.\n  - adarx.com DMARC is p=quarantine rather than p=reject.\n  - No security.txt on either host (see well-known/adarx-pharmaceuticals-well-known.yml).\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.adarx.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 22:56:16 2027 GMT\n  hsts: false\n- host: stophae.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 00:45:26 2027 GMT\n  hsts: false\ndomains:\n- domain: adarx.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - apple\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: stophae.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 0\n  null_mx:\
+  \ false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/adarx-pharmaceuticals/security/adarx-pharmaceuticals-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

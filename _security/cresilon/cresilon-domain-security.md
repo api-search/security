@@ -1,23 +1,34 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: cresilon.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - google
+  - microsoft
 hosts:
-- api_host: true
-  api_note: cresilon.com is also the API host — the WordPress REST surface is served from the same origin at /wp-json/. No api./developer./docs./status./trust. subdomain exists (all failed to resolve), so there is no second host to probe.
-  cert_expires: Nov  2 09:01:27 2026 GMT
+- cert_expires: Mar 11 15:35:59 2027 GMT
   host: cresilon.com
   hsts: true
-  hsts_include_subdomains: false
-  hsts_max_age: 31536000
-  hsts_preload: false
+  hsts_max_age: 63072000
   https: true
-  note: 'HSTS was re-probed by hand on 2026-08-04 and IS present — `strict-transport-security: max-age=31536000` is returned on both https://cresilon.com/ and the wp-json API routes. The automated pass recorded null; the observed header value above supersedes it.'
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -32,7 +43,7 @@ slug: cresilon-domain-security
 source_filename: cresilon-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cresilon.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  2 09:01:27 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: false\n  hsts_preload: false\n  note: >-\n    HSTS was re-probed by hand on 2026-08-04 and IS present — `strict-transport-security:\n    max-age=31536000` is returned on both https://cresilon.com/ and the wp-json API routes. The\n    automated pass recorded null; the observed header value above supersedes it.\n  api_host: true\n  api_note: >-\n    cresilon.com is also the API host — the WordPress REST surface is served from the same origin\n    at /wp-json/. No api./developer./docs./status./trust. subdomain exists (all failed to\n    resolve), so there is no second host to probe.\ndomains:\n- domain: cresilon.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cresilon.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 11 15:35:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: cresilon.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - apple\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cresilon/security/cresilon-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

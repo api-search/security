@@ -171,7 +171,7 @@ slug: trusteed-xyz-trust-center
 source_filename: trusteed-xyz-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-06'\nmethod: searched\nprobe: true\nsource: https://trusteed.xyz/en/trust\nurl: https://trusteed.xyz/en/trust\ncertifications:\n- GDPR\nevidence:\n- source: https://trusteed.xyz/en/trust\n  keywords:\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-29'\nmethod: searched\nprobe: true\nsource: https://trusteed.xyz/en/trust\nurl: https://trusteed.xyz/en/trust\ncertifications:\n- GDPR\nevidence:\n- source: https://trusteed.xyz/en/trust\n  keywords:\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/trusteed-xyz/security/trusteed-xyz-trust-center.yml
 summary_line: GDPR
 tags:

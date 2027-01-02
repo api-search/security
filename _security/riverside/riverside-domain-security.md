@@ -29,22 +29,25 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-11'
+    published: false
   dnssec: false
   domain: riverside.fm
   spf: true
 hosts:
-- cert_expires: Sep 25 12:34:05 2026 GMT
+- cert_expires: Mar  2 19:42:33 2027 GMT
   host: riverside.fm
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 23 07:05:06 2026 GMT
+- cert_expires: Jan 19 12:31:24 2027 GMT
   host: docs.riverside.fm
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 23 07:05:06 2026 GMT
+- cert_expires: Jan 19 12:31:24 2027 GMT
   host: platform.riverside.fm
   hsts: null
   https: true
@@ -62,7 +65,7 @@ slug: riverside-domain-security
 source_filename: riverside-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: riverside.fm\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 12:34:05 2026 GMT\n  hsts: false\n- host: docs.riverside.fm\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 23 07:05:06 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: platform.riverside.fm\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 23 07:05:06 2026 GMT\n  hsts: null\ndomains:\n- domain: riverside.fm\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: riverside.fm\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 19:42:33 2027 GMT\n  hsts: false\n- host: docs.riverside.fm\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 12:31:24 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: platform.riverside.fm\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 19 12:31:24 2027 GMT\n  hsts: null\ndomains:\n- domain: riverside.fm\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/riverside/security/riverside-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

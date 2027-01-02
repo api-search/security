@@ -177,6 +177,102 @@ api_specs:
   slug: unified-to-verification-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/unified-to/openapi/unified-to-verification-api-openapi.yml
+- filename: unified-to-affiliate-api-openapi.yml
+  format: yaml
+  label: Unified.to Affiliate API
+  slug: unified-to-affiliate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-affiliate-api-openapi.yml
+- filename: unified-to-analytics-api-openapi.yml
+  format: yaml
+  label: Unified.to Analytics API
+  slug: unified-to-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-analytics-api-openapi.yml
+- filename: unified-to-cdp-api-openapi.yml
+  format: yaml
+  label: Unified.to Cdp API
+  slug: unified-to-cdp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-cdp-api-openapi.yml
+- filename: unified-to-clubs-api-openapi.yml
+  format: yaml
+  label: Unified.to Clubs API
+  slug: unified-to-clubs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-clubs-api-openapi.yml
+- filename: unified-to-compute-api-openapi.yml
+  format: yaml
+  label: Unified.to Compute API
+  slug: unified-to-compute-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-compute-api-openapi.yml
+- filename: unified-to-datastore-api-openapi.yml
+  format: yaml
+  label: Unified.to Datastore API
+  slug: unified-to-datastore-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-datastore-api-openapi.yml
+- filename: unified-to-dms-api-openapi.yml
+  format: yaml
+  label: Unified.to Dms API
+  slug: unified-to-dms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-dms-api-openapi.yml
+- filename: unified-to-fhir-api-openapi.yml
+  format: yaml
+  label: Unified.to Fhir API
+  slug: unified-to-fhir-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-fhir-api-openapi.yml
+- filename: unified-to-healthcare-api-openapi.yml
+  format: yaml
+  label: Unified.to Healthcare API
+  slug: unified-to-healthcare-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-healthcare-api-openapi.yml
+- filename: unified-to-legal-api-openapi.yml
+  format: yaml
+  label: Unified.to Legal API
+  slug: unified-to-legal-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-legal-api-openapi.yml
+- filename: unified-to-performance-api-openapi.yml
+  format: yaml
+  label: Unified.to Performance API
+  slug: unified-to-performance-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-performance-api-openapi.yml
+- filename: unified-to-plm-api-openapi.yml
+  format: yaml
+  label: Unified.to Plm API
+  slug: unified-to-plm-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-plm-api-openapi.yml
+- filename: unified-to-printing-api-openapi.yml
+  format: yaml
+  label: Unified.to Printing API
+  slug: unified-to-printing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-printing-api-openapi.yml
+- filename: unified-to-property-api-openapi.yml
+  format: yaml
+  label: Unified.to Property API
+  slug: unified-to-property-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-property-api-openapi.yml
+- filename: unified-to-qms-api-openapi.yml
+  format: yaml
+  label: Unified.to Qms API
+  slug: unified-to-qms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-qms-api-openapi.yml
+- filename: unified-to-social-api-openapi.yml
+  format: yaml
+  label: Unified.to Social API
+  slug: unified-to-social-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/unified-to/openapi/unified-to-social-api-openapi.yml
 auth_types:
 - apiKey
 description: ''
@@ -219,4 +315,10 @@ summary_line: apiKey · 1 scheme
 tags:
 - Integration
 - Unified API
+- CRM
+- Human Resources
+- Messaging
+- Calendar
+- Accounting
+- B2B SaaS
 ---

@@ -44,36 +44,55 @@ api_specs:
   url: https://artifacts.apis.io/maicoin/openapi/maicoin-wallet-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: true
+  caa:
+  - 0 issue "digicert.com"
   - 0 issue "globalsign.com"
   - 0 issue "letsencrypt.org"
   - 0 iodef "mailto:security@maicoin.com"
   - 0 issue "amazon.com"
-  - 0 issue "digicert.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: maicoin.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - atlassian
+  - google
+  - notion
+  - twilio
 hosts:
-- cert_expires: Sep  7 23:59:59 2026 GMT
+- cert_expires: Mar 13 23:59:59 2027 GMT
   host: max.maicoin.com
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Nov  8 04:04:28 2026 GMT
-  host: campaign.maicoin.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep  7 23:59:59 2026 GMT
-  host: max-api.maicoin.com
-  hsts: partial
-  hsts_include_subdomains: true
-  hsts_max_age: 63072000
-  hsts_note: 'PATH-DEPENDENT, corrected after the automated probe. The probe reads the host ROOT, which returns 200 with NO strict-transport-security header, so it recorded hsts:false. A follow-up probe on 2026-08-25 of the actual API paths (GET /api/v3/timestamp and /api/v3/markets) DID return `strict-transport-security: max-age=63072000; includeSubDomains`. HSTS is therefore enforced on the API surface but absent on the bare host, which is a real (minor) gap: a first contact with https://max-api.maicoin.com/ is not pinned.'
+- cert_expires: Feb 28 11:08:13 2027 GMT
+  host: max-stream.maicoin.com
+  hsts: null
   https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Feb  2 06:40:05 2027 GMT
+  host: status-max.maicoin.com
+  hsts: null
+  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -81,15 +100,15 @@ layout: security
 method: probed
 name: MaiCoin Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for MaiCoin, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for MaiCoin, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: MaiCoin
 provider_slug: maicoin
 slug: maicoin-domain-security
 source_filename: maicoin-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: max.maicoin.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  7 23:59:59 2026 GMT\n  hsts: null\n- host: campaign.maicoin.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  8 04:04:28 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: max-api.maicoin.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  7 23:59:59 2026 GMT\n  hsts: partial\n  hsts_max_age: 63072000\n  hsts_include_subdomains: true\n  hsts_note: >-\n    PATH-DEPENDENT, corrected after the automated probe. The probe reads the host ROOT, which\n    returns 200 with NO strict-transport-security header, so it recorded hsts:false. A follow-up\n    probe on 2026-08-25 of the actual API paths (GET /api/v3/timestamp and /api/v3/markets) DID\n    return `strict-transport-security: max-age=63072000; includeSubDomains`. HSTS is therefore\n    enforced on the\
-  \ API surface but absent on the bare host, which is a real (minor) gap: a first\n    contact with https://max-api.maicoin.com/ is not pinned.\ndomains:\n- domain: maicoin.com\n  dnssec: true\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@maicoin.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: max.maicoin.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: max-stream.maicoin.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 28 11:08:13 2027 GMT\n  hsts: null\n- host: status-max.maicoin.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 06:40:05 2027 GMT\n  hsts: null\ndomains:\n- domain: maicoin.com\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 iodef \"mailto:security@maicoin.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - apple\n  - atlassian\n  - google\n  - notion\n  - twilio\n\
+  \  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/maicoin/security/maicoin-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

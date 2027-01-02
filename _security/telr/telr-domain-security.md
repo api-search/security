@@ -26,47 +26,82 @@ api_specs:
   url: https://artifacts.apis.io/telr/openapi/telr-remote-api-openapi.yml
 description: ''
 domains:
-- domain: telr.com
-  note: No /.well-known/security.txt published at telr.com as of the probe date.
-  security_txt: false
-  security_txt_status: 404
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: true
+  domain: telr.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
+  spf: true
+  spf_all: -all
+  tls_rpt: true
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - google
 hosts:
-- cert_expires: Sep  4 07:01:06 2026 GMT
-  cert_not_before: Jun  6 06:01:18 2026 GMT
+- cert_expires: Mar  1 07:33:22 2027 GMT
   host: telr.com
-  http_status: 200
+  hsts: false
   https: true
-  tls_issuer: Google Trust Services (WE1)
-- cert_expires: Sep 22 04:27:27 2026 GMT
-  cert_not_before: Jun 24 03:27:34 2026 GMT
-  host: secure.telr.com
-  http_status: 405
-  https: true
-  note: Payment gateway host; 405 on GET / (POST-only JSON endpoints under /gateway and /api/v1). GET /gateway/order.json returned 200.
-  tls_issuer: Google Trust Services (WE1)
-- cert_expires: Oct 14 20:41:14 2026 GMT
-  cert_not_before: Jul 16 20:41:15 2026 GMT
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb  9 21:09:48 2027 GMT
   host: docs.telr.com
-  http_status: 302
+  hsts: true
+  hsts_max_age: 31536000
   https: true
-  tls_issuer: Let's Encrypt (YE2)
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Mar  1 07:33:22 2027 GMT
+  host: secure.telr.com
+  hsts: null
+  https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Telr Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Telr, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS; 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+overview: 'Domain security posture for Telr, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Telr
 provider_slug: telr
 slug: telr-domain-security
 source_filename: telr-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + docs hosts (2026-07-17)\nhosts:\n- host: telr.com\n  https: true\n  tls_issuer: Google Trust Services (WE1)\n  cert_not_before: Jun  6 06:01:18 2026 GMT\n  cert_expires: Sep  4 07:01:06 2026 GMT\n  http_status: 200\n- host: secure.telr.com\n  https: true\n  tls_issuer: Google Trust Services (WE1)\n  cert_not_before: Jun 24 03:27:34 2026 GMT\n  cert_expires: Sep 22 04:27:27 2026 GMT\n  http_status: 405\n  note: Payment gateway host; 405 on GET / (POST-only JSON endpoints under /gateway and /api/v1). GET /gateway/order.json returned 200.\n- host: docs.telr.com\n  https: true\n  tls_issuer: Let's Encrypt (YE2)\n  cert_not_before: Jul 16 20:41:15 2026 GMT\n  cert_expires: Oct 14 20:41:14 2026 GMT\n  http_status: 302\ndomains:\n- domain: telr.com\n  security_txt: false\n  security_txt_status: 404\n  note: No /.well-known/security.txt published at telr.com as of the probe date.\ncompliance:\n\
-  - PCI DSS v4.0 Level 1\n- NESA certified (first PCI-DSS Level 1 & NESA-certified company in MENA)\n- Central Bank of the UAE Retail Payment Services (RPS) license\n- 3-D Secure (payer authentication) supported on hosted and remote flows\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: telr.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 07:33:22 2027 GMT\n  hsts: false\n- host: docs.telr.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 21:09:48 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: secure.telr.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 07:33:22 2027 GMT\n  hsts: null\ndomains:\n- domain: telr.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - google\n\
+  \  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/telr/security/telr-domain-security.yml
-summary_line: no transport/DNS hardening detected
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Payments
 - Payment Gateway

@@ -360,6 +360,24 @@ api_specs:
   slug: prefect-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/prefect/openapi/prefect-workspaces-api-openapi.yml
+- filename: prefect-admin-api-openapi.yml
+  format: yaml
+  label: Prefect Admin API
+  slug: prefect-admin-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prefect/openapi/prefect-admin-api-openapi.yml
+- filename: prefect-csrf-token-api-openapi.yml
+  format: yaml
+  label: Prefect Csrf Token API
+  slug: prefect-csrf-token-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prefect/openapi/prefect-csrf-token-api-openapi.yml
+- filename: prefect-flow-run-notification-policies-api-openapi.yml
+  format: yaml
+  label: Prefect Flow Run Notification Policies API
+  slug: prefect-flow-run-notification-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prefect/openapi/prefect-flow-run-notification-policies-api-openapi.yml
 - filename: prefect-saved-searches-api-openapi.yml
   format: yaml
   label: Prefect Saved Searches API
@@ -383,7 +401,7 @@ slug: prefect-trust-center
 source_filename: prefect-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://www.prefect.io/security\nurl: https://www.prefect.io/security\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://www.prefect.io/security\n  keywords:\n  - soc 2\n  - hipaa\n  - gdpr\n"
+source_yaml: "generated: '2026-12-11'\nmethod: searched\nprobe: true\nsource: https://www.prefect.io/security\nurl: https://www.prefect.io/security\ncertifications:\n- SOC 2\n- HIPAA\n- GDPR\nevidence:\n- source: https://www.prefect.io/security\n  keywords:\n  - soc 2\n  - hipaa\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/prefect/security/prefect-trust-center.yml
 summary_line: SOC 2, HIPAA, GDPR
 tags:

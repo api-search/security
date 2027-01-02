@@ -54,7 +54,7 @@ summary_line: 3 schemes
 tags:
 - Company
 - Returns Management
-- Exchanges
+- Exchange
 - Shopify
 - E-Commerce
 - Shipping Labels

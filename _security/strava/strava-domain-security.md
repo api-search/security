@@ -54,7 +54,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-12'
     published: false
   dnssec: false
   domain: strava.com
@@ -83,7 +83,7 @@ slug: strava-domain-security
 source_filename: strava-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.strava.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 19 20:56:39 2027 GMT\n  hsts: false\n- host: developers.strava.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 19 20:56:39 2027 GMT\n  hsts: false\ndomains:\n- domain: strava.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.strava.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 19 20:56:39 2027 GMT\n  hsts: false\n- host: developers.strava.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 19 20:56:39 2027 GMT\n  hsts: false\ndomains:\n- domain: strava.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/strava/security/strava-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -1,67 +1,57 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: false
   domain: lseg.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dmarc_rua: rua@lseg.com
-  dnssec: true
-  domain: acadia.inc
-  spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dmarc_rua: rua@lseg.com
-  dnssec: false
-  domain: acadiasoft.com
-  note: apex has no A record; only portal.acadiasoft.com still resolves
-  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - docusign
+  - google
+  - openai
+  - postman
 hosts:
 - cert_expires: Apr  6 23:59:59 2027 GMT
   host: www.lseg.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 23 00:18:58 2026 GMT
-  cert_issuer: Google Trust Services WE1
-  host: acadia.inc
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  note: serves HTTP 301 to https://www.lseg.com/en/post-trade/solutions/acadia for every path probed, including all /.well-known/* paths
-  tls_version: TLSv1.3
-- cert_expires: Apr  6 23:59:59 2027 GMT
-  cert_issuer: Sectigo Public Server Authentication CA OV R36
-  host: portal.acadiasoft.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  note: Atlassian Confluence customer documentation portal; 302s every anonymous request to an OAuth2 authorization endpoint (realm=docportal)
-  tls_version: TLSv1.2
-hosts_probed: 3
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Acadia Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Acadia, probed live across 3 host(s) and 3 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Acadia, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Acadia
 provider_slug: acadiasoft
 slug: acadiasoft-domain-security
 source_filename: acadiasoft-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of the apis.yml Website host plus Acadia's own registrable\n  domains (acadia.inc, acadiasoft.com) and the live customer portal host\nnote: 'Acadia''s own domain acadia.inc still resolves and terminates TLS but serves only\n  a blanket 301 to www.lseg.com; acadiasoft.com no longer resolves at the apex. The\n  DMARC aggregate/forensic mailboxes on BOTH Acadia domains are @lseg.com, which is\n  independent confirmation that LSEG now operates the mail and DNS estate.'\nhosts:\n- host: www.lseg.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: acadia.inc\n  https: true\n  tls_version: TLSv1.3\n  cert_issuer: Google Trust Services WE1\n  cert_expires: Oct 23 00:18:58 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  note: serves HTTP 301 to https://www.lseg.com/en/post-trade/solutions/acadia\
-  \ for every\n    path probed, including all /.well-known/* paths\n- host: portal.acadiasoft.com\n  https: true\n  tls_version: TLSv1.2\n  cert_issuer: Sectigo Public Server Authentication CA OV R36\n  cert_expires: Apr  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  note: Atlassian Confluence customer documentation portal; 302s every anonymous request\n    to an OAuth2 authorization endpoint (realm=docportal)\ndomains:\n- domain: lseg.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: acadia.inc\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dmarc_rua: rua@lseg.com\n- domain: acadiasoft.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dmarc_rua: rua@lseg.com\n  note: apex has no A record; only portal.acadiasoft.com still resolves\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.lseg.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: lseg.com\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - docusign\n  - google\n  - openai\n  - postman\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/acadiasoft/security/acadiasoft-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

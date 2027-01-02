@@ -458,43 +458,75 @@ api_specs:
   url: https://artifacts.apis.io/appfire/openapi/appfire-webhook-configuration-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
   - 0 issue "amazon.com"
   - 0 issue "godaddy.com"
-  - 0 issue "pki.goog"
   - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: appfire.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa:
-  - 0 issue "amazon.com"
-  - 0 issue "digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c"
-  - 0 issuewild "amazon.com"
-  - 0 issuewild "digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c"
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - openai
+  - stripe
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
-  dnssec: false
-  domain: atlassian.net
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: true
+  domain: bigpicture.one
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Sep 14 11:14:05 2026 GMT
+- cert_expires: Jan 17 03:02:59 2027 GMT
   host: appfire.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Feb  6 23:59:59 2027 GMT
-  host: appfire.atlassian.net
-  hsts: true
-  hsts_max_age: 63072000
+- cert_expires: Mar 15 07:04:37 2027 GMT
+  host: developer.bigpicture.one
+  hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 26 00:42:08 2026 GMT
-  host: timehubjra.7pace.com
-  hsts: true
-  hsts_max_age: 31536000
+- cert_expires: Jun  4 00:46:22 2027 GMT
+  host: api.bigpicture.one
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -502,17 +534,17 @@ layout: security
 method: probed
 name: Appfire Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Appfire, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Appfire, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Appfire
 provider_slug: appfire
 slug: appfire-domain-security
 source_filename: appfire-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: appfire.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 14 11:14:05 2026 GMT\n  hsts: null\n- host: appfire.atlassian.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: timehubjra.7pace.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 26 00:42:08 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: appfire.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: atlassian.net\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild\
-  \ \"digicert.com; account=c2eb0f50ca113d7543d58a10f523d0469ff922f115e5e4e9056f3d5f87d3356c\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: appfire.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 03:02:59 2027 GMT\n  hsts: null\n- host: developer.bigpicture.one\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 15 07:04:37 2027 GMT\n  hsts: false\n- host: api.bigpicture.one\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  4 00:46:22 2027 GMT\n  hsts: null\ndomains:\n- domain: appfire.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - openai\n  - stripe\n  mx: 2\n  null_mx: false\n\
+  \  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: bigpicture.one\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/appfire/security/appfire-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Atlassian
 - Jira

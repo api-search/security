@@ -1,17 +1,34 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: graphql.org
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Sep  8 20:56:08 2026 GMT
+- cert_expires: Mar  5 01:21:25 2027 GMT
   host: graphql.org
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -26,7 +43,7 @@ slug: swapi-graphql-domain-security
 source_filename: swapi-graphql-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: graphql.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  8 20:56:08 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: graphql.org\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: graphql.org\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 01:21:25 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: graphql.org\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/swapi-graphql/security/swapi-graphql-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:

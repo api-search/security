@@ -54,30 +54,12 @@ api_specs:
   slug: tm-forum-customer-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-customer-api-openapi.yml
-- filename: tm-forum-events-subscription-api-openapi.yml
-  format: yaml
-  label: TM Forum events subscription API
-  slug: tm-forum-events-subscription-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-events-subscription-api-openapi.yml
 - filename: tm-forum-individual-api-openapi.yml
   format: yaml
   label: TM Forum Individual API
   slug: tm-forum-individual-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-individual-api-openapi.yml
-- filename: tm-forum-notification-listener-api-openapi.yml
-  format: yaml
-  label: TM Forum notification listener API
-  slug: tm-forum-notification-listener-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-notification-listener-api-openapi.yml
-- filename: tm-forum-notification-listeners-client-side-api-openapi.yml
-  format: yaml
-  label: TM Forum notification listeners (client side) API
-  slug: tm-forum-notification-listeners-client-side-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-notification-listeners-client-side-api-openapi.yml
 - filename: tm-forum-organization-api-openapi.yml
   format: yaml
   label: TM Forum Organization API
@@ -168,6 +150,12 @@ api_specs:
   slug: tm-forum-billing-account-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-billing-account-api-openapi.yml
+- filename: tm-forum-events-subscription-api-openapi.yml
+  format: yaml
+  label: TM Forum events subscription API
+  slug: tm-forum-events-subscription-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-events-subscription-api-openapi.yml
 - filename: tm-forum-export-job-api-openapi.yml
   format: yaml
   label: TM Forum Export Job API
@@ -186,6 +174,18 @@ api_specs:
   slug: tm-forum-import-job-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-import-job-api-openapi.yml
+- filename: tm-forum-notification-listener-api-openapi.yml
+  format: yaml
+  label: TM Forum notification listener API
+  slug: tm-forum-notification-listener-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-notification-listener-api-openapi.yml
+- filename: tm-forum-notification-listeners-client-side-api-openapi.yml
+  format: yaml
+  label: TM Forum notification listeners (client side) API
+  slug: tm-forum-notification-listeners-client-side-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/tm-forum/openapi/tm-forum-notification-listeners-client-side-api-openapi.yml
 - filename: tm-forum-product-catalog-api-openapi.yml
   format: yaml
   label: TM Forum Product Catalog API
@@ -232,12 +232,15 @@ description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-12'
+    published: false
   dnssec: false
   domain: tmforum.org
   spf: true
 hosts:
-- cert_expires: Sep 19 02:42:39 2026 GMT
+- cert_expires: Jan 15 15:22:33 2027 GMT
   host: www.tmforum.org
   hsts: null
   https: true
@@ -248,14 +251,14 @@ layout: security
 method: probed
 name: TM Forum Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for TM Forum, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for TM Forum, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: TM Forum
 provider_slug: tm-forum
 slug: tm-forum-domain-security
 source_filename: tm-forum-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tmforum.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 19 02:42:39 2026 GMT\n  hsts: null\ndomains:\n- domain: tmforum.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tmforum.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 15:22:33 2027 GMT\n  hsts: null\ndomains:\n- domain: tmforum.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/tm-forum/security/tm-forum-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

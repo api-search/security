@@ -420,11 +420,11 @@ source_yaml_url: https://artifacts.apis.io/flowresume-io/authentication/flowresu
 summary_line: apiKey/http · 3 schemes
 tags:
 - Company
-- Resumes
+- Resume
 - Careers
 - Job Search
 - Artificial Intelligence
-- Model Context Protocol
+- MCP
 - Cover Letters
 - Productivity
 ---

@@ -26,6 +26,6 @@ tags:
 - Browser
 - Privacy
 - Web Browser
-- Webkit
+- Web Kit
 trust_url: ''
 ---

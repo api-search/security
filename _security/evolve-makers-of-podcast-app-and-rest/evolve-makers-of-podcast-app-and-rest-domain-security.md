@@ -37,7 +37,7 @@ tags:
 - Company
 - Sleep
 - Digital Health
-- Mobile Apps
+- Mobile App
 - Consumer
 - Podcasts
 - Y Combinator

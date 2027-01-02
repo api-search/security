@@ -110,24 +110,48 @@ api_specs:
   url: https://artifacts.apis.io/appomni/openapi/appomni-valuelist-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: appomni.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - cisco
+  - docusign
+  - google
+  - hubspot
+  - miro
+  - openai
+  - postman
 hosts:
-- cert_expires: Nov 12 21:32:17 2026 GMT
+- cert_expires: Mar 12 19:54:35 2027 GMT
   host: appomni.com
   hsts: true
   hsts_max_age: 31622400
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov 14 05:22:02 2026 GMT
+- cert_expires: Mar 14 09:54:41 2027 GMT
   host: api.appomni.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -142,7 +166,7 @@ slug: appomni-domain-security
 source_filename: appomni-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: appomni.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 12 21:32:17 2026 GMT\n  hsts: true\n  hsts_max_age: 31622400\n- host: api.appomni.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 14 05:22:02 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: appomni.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: appomni.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 19:54:35 2027 GMT\n  hsts: true\n  hsts_max_age: 31622400\n- host: api.appomni.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 09:54:41 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: appomni.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - cisco\n  - docusign\n  - google\n  - hubspot\n  - miro\n  - openai\n  - postman\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/appomni/security/appomni-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -40,5 +40,5 @@ tags:
 - Chemical Engineering
 - Industrial Optimization
 - Artificial Intelligence
-- Agentic AI
+- AI Agents
 ---

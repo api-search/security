@@ -60,28 +60,33 @@ api_specs:
   slug: vast-ai-volumes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/vast-ai/openapi/vast-ai-volumes-api-openapi.yml
-certification_count: 5
+- filename: vast-ai-notifications-api-openapi.yml
+  format: yaml
+  label: Vast.ai Notifications API
+  slug: vast-ai-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/vast-ai/openapi/vast-ai-notifications-api-openapi.yml
+certification_count: 4
 certifications:
 - SOC 2
 - ISO 27001
 - PCI DSS
 - HIPAA
-- GDPR
 description: ''
 kind: trust-center
 layout: security
 name: Vast.ai Trust Center
 name_suffix: Trust Center
-overview: Vast.ai maintains a public trust center documenting SOC 2, ISO 27001, PCI DSS, HIPAA, and GDPR compliance.
+overview: Vast.ai maintains a public trust center documenting SOC 2, ISO 27001, PCI DSS, and HIPAA compliance.
 provider_name: Vast.ai
 provider_slug: vast-ai
 slug: vast-ai-trust-center
 source_filename: vast-ai-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://vast.ai/compliance\nurl: https://vast.ai/compliance\ncertifications:\n- SOC 2\n- ISO 27001\n- PCI DSS\n- HIPAA\n- GDPR\nevidence:\n- source: https://vast.ai/compliance\n  keywords:\n  - soc 2\n  - iso 27001\n  - pci dss\n  - hipaa\n  - compliance certification\n  - gdpr\n"
+source_yaml: "generated: '2026-12-12'\nmethod: searched\nprobe: true\nsource: https://vast.ai/compliance\nurl: https://vast.ai/compliance\ncertifications:\n- SOC 2\n- ISO 27001\n- PCI DSS\n- HIPAA\nevidence:\n- source: https://vast.ai/compliance\n  keywords:\n  - soc 2\n  - iso 27001\n  - pci dss\n  - hipaa\n"
 source_yaml_url: https://artifacts.apis.io/vast-ai/security/vast-ai-trust-center.yml
-summary_line: SOC 2, ISO 27001, PCI DSS, HIPAA, GDPR
+summary_line: SOC 2, ISO 27001, PCI DSS, HIPAA
 tags:
 - Artificial Intelligence
 - Cloud

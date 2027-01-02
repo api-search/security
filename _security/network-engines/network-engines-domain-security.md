@@ -1,47 +1,52 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: unicomengineering.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-  spf_record: v=spf1 mx include:spf.protection.outlook.com include:securityiqmail.net include:mktomail.com include:spf.emailsignatures365.com include:_spf-amer.onbmc.com ~all
-- caa: []
-  dmarc: true
-  dmarc_policy: none
-  dnssec: false
-  domain: networkengines.com
-  spf: true
-  spf_record: v=spf1 include:spf.protection.outlook.com -all
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
-- host: www.unicomengineering.com
+- cert_expires: Mar 10 03:44:23 2027 GMT
+  host: www.unicomengineering.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- host: networkengines.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  redirects_to: https://www.unicomengineering.com/
-  tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Network Engines Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Network Engines, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Network Engines, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Network Engines
 provider_slug: network-engines
 slug: network-engines-domain-security
 source_filename: network-engines-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: dig + openssl s_client + curl HEAD (live probe)\nnote: >-\n  Network Engines Inc. was acquired by UNICOM Global and rebranded UNICOM\n  Engineering; networkengines.com now redirects to www.unicomengineering.com.\n  These are the corporate marketing hosts — the company publishes no public API,\n  so this domain-security probe covers only the corporate web/mail domains.\nhosts:\n- host: www.unicomengineering.com\n  https: true\n  tls_version: TLSv1.3\n  hsts: true\n  hsts_max_age: 31536000\n- host: networkengines.com\n  https: true\n  redirects_to: https://www.unicomengineering.com/\n  tls_version: TLSv1.3\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: unicomengineering.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: \"v=spf1 mx include:spf.protection.outlook.com include:securityiqmail.net include:mktomail.com include:spf.emailsignatures365.com include:_spf-amer.onbmc.com ~all\"\n  dmarc: true\n  dmarc_policy:\
-  \ none\n- domain: networkengines.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: \"v=spf1 include:spf.protection.outlook.com -all\"\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.unicomengineering.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 03:44:23 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: unicomengineering.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/network-engines/security/network-engines-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

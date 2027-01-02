@@ -102,13 +102,25 @@ api_specs:
   slug: politecnico-di-torino-directory-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/politecnico-di-torino/openapi/politecnico-di-torino-directory-api-openapi.yml
+- filename: politecnico-di-torino-emergencies-api-openapi.yml
+  format: yaml
+  label: Politecnico di Torino Emergencies API
+  slug: politecnico-di-torino-emergencies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/politecnico-di-torino/openapi/politecnico-di-torino-emergencies-api-openapi.yml
+- filename: politecnico-di-torino-event-admissions-api-openapi.yml
+  format: yaml
+  label: Politecnico di Torino Event Admissions API
+  slug: politecnico-di-torino-event-admissions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/politecnico-di-torino/openapi/politecnico-di-torino-event-admissions-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-11'
     published: false
   dnssec: false
   domain: polito.it
@@ -144,7 +156,7 @@ slug: politecnico-di-torino-domain-security
 source_filename: politecnico-di-torino-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.polito.it\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 24 15:27:19 2027 GMT\n  hsts: false\n- host: idp.polito.it\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 25 01:57:14 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: iris.polito.it\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 21 15:16:06 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: polito.it\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.polito.it\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 24 15:27:19 2027 GMT\n  hsts: false\n- host: idp.polito.it\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 25 01:57:14 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: iris.polito.it\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 21 15:16:06 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: polito.it\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/politecnico-di-torino/security/politecnico-di-torino-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

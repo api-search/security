@@ -1,16 +1,28 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: vicinitastx.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Aug  3 13:16:50 2026 GMT
+- cert_expires: Jan  5 14:17:38 2027 GMT
   host: vicinitastx.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -25,7 +37,7 @@ slug: vicinitas-therapeutics-domain-security
 source_filename: vicinitas-therapeutics-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: vicinitastx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  3 13:16:50 2026 GMT\n  hsts: null\ndomains:\n- domain: vicinitastx.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: vicinitastx.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  5 14:17:38 2027 GMT\n  hsts: null\ndomains:\n- domain: vicinitastx.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/vicinitas-therapeutics/security/vicinitas-therapeutics-domain-security.yml
 summary_line: TLSv1.3
 tags:

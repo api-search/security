@@ -58,7 +58,7 @@ source_yaml_url: https://artifacts.apis.io/dreamthreads/authentication/dreamthre
 summary_line: http/none · 2 schemes
 tags:
 - dream analysis
-- Dream interpretation
+- Dream Interpretation
 - Natural Language Processing
 - structured parsing
 - AI Agents

@@ -46,6 +46,6 @@ tags:
 - Developer Productivity
 - DORA Metrics
 - AI Impact Analytics
-- Model Context Protocol
+- MCP
 - Software Delivery Analytics
 ---

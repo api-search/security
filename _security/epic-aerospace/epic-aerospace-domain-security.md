@@ -36,7 +36,7 @@ tags:
 - Company
 - Aerospace
 - Space
-- Satellites
+- Satellite
 - Orbit Transfer Vehicles
 - In-Space Transportation
 ---

@@ -37,7 +37,7 @@ tags:
 - Food Safety
 - Risk Management
 - Public Health
-- Restaurants
+- Restaurant
 - Analytics
 - Compliance
 ---

@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: liberty-global-applications-api-openapi.yml
-  format: yaml
-  label: Liberty Global Applications API
-  slug: liberty-global-applications-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/liberty-global/openapi/liberty-global-applications-api-openapi.yml
 - filename: liberty-global-maintainer-api-openapi.yml
   format: yaml
   label: Liberty Global Maintainer API
@@ -20,6 +14,12 @@ api_specs:
   slug: liberty-global-stb-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/liberty-global/openapi/liberty-global-stb-api-openapi.yml
+- filename: liberty-global-applications-api-openapi.yml
+  format: yaml
+  label: Liberty Global Applications API
+  slug: liberty-global-applications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/liberty-global/openapi/liberty-global-applications-api-openapi.yml
 auth_types:
 - http
 description: ''

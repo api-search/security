@@ -54,6 +54,78 @@ api_specs:
   slug: todoist-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/todoist/openapi/todoist-workspaces-api-openapi.yml
+- filename: todoist-activity-api-openapi.yml
+  format: yaml
+  label: Todoist Activity API
+  slug: todoist-activity-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/todoist/openapi/todoist-activity-api-openapi.yml
+- filename: todoist-authorization-api-openapi.yml
+  format: yaml
+  label: Todoist Authorization API
+  slug: todoist-authorization-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/todoist/openapi/todoist-authorization-api-openapi.yml
+- filename: todoist-backups-api-openapi.yml
+  format: yaml
+  label: Todoist Backups API
+  slug: todoist-backups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/todoist/openapi/todoist-backups-api-openapi.yml
+- filename: todoist-billing-api-openapi.yml
+  format: yaml
+  label: Todoist Billing API
+  slug: todoist-billing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/todoist/openapi/todoist-billing-api-openapi.yml
+- filename: todoist-emails-api-openapi.yml
+  format: yaml
+  label: Todoist Emails API
+  slug: todoist-emails-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/todoist/openapi/todoist-emails-api-openapi.yml
+- filename: todoist-filters-api-openapi.yml
+  format: yaml
+  label: Todoist Filters API
+  slug: todoist-filters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/todoist/openapi/todoist-filters-api-openapi.yml
+- filename: todoist-folders-api-openapi.yml
+  format: yaml
+  label: Todoist Folders API
+  slug: todoist-folders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/todoist/openapi/todoist-folders-api-openapi.yml
+- filename: todoist-ids-api-openapi.yml
+  format: yaml
+  label: Todoist IDs API
+  slug: todoist-ids-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/todoist/openapi/todoist-ids-api-openapi.yml
+- filename: todoist-location-reminders-api-openapi.yml
+  format: yaml
+  label: Todoist Location reminders API
+  slug: todoist-location-reminders-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/todoist/openapi/todoist-location-reminders-api-openapi.yml
+- filename: todoist-templates-api-openapi.yml
+  format: yaml
+  label: Todoist Templates API
+  slug: todoist-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/todoist/openapi/todoist-templates-api-openapi.yml
+- filename: todoist-uploads-api-openapi.yml
+  format: yaml
+  label: Todoist Uploads API
+  slug: todoist-uploads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/todoist/openapi/todoist-uploads-api-openapi.yml
+- filename: todoist-workspace-api-openapi.yml
+  format: yaml
+  label: Todoist Workspace API
+  slug: todoist-workspace-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/todoist/openapi/todoist-workspace-api-openapi.yml
 certification_count: 1
 certifications:
 - GDPR

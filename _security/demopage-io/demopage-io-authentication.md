@@ -131,6 +131,6 @@ tags:
 - Product Demos
 - Sales
 - Lead Generation
-- SaaS
+- Software-as-a-Service
 - MCP
 ---

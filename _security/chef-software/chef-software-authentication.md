@@ -3,12 +3,6 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
-- filename: chef-software-applicationsservice-api-openapi.yml
-  format: yaml
-  label: Chef Software ApplicationsService API
-  slug: chef-software-applicationsservice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-applicationsservice-api-openapi.yml
 - filename: chef-software-authorization-api-openapi.yml
   format: yaml
   label: Chef Software Authorization API
@@ -27,18 +21,6 @@ api_specs:
   slug: chef-software-chefingester-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-chefingester-api-openapi.yml
-- filename: chef-software-comp-assets-api-openapi.yml
-  format: yaml
-  label: Chef Software Comp_Assets API
-  slug: chef-software-comp-assets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-comp-assets-api-openapi.yml
-- filename: chef-software-configmgmt-api-openapi.yml
-  format: yaml
-  label: Chef Software ConfigMgmt API
-  slug: chef-software-configmgmt-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-configmgmt-api-openapi.yml
 - filename: chef-software-datafeedservice-api-openapi.yml
   format: yaml
   label: Chef Software DatafeedService API
@@ -51,12 +33,6 @@ api_specs:
   slug: chef-software-datalifecycle-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-datalifecycle-api-openapi.yml
-- filename: chef-software-eventfeedservice-api-openapi.yml
-  format: yaml
-  label: Chef Software EventFeedService API
-  slug: chef-software-eventfeedservice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-eventfeedservice-api-openapi.yml
 - filename: chef-software-infraproxy-api-openapi.yml
   format: yaml
   label: Chef Software InfraProxy API
@@ -81,48 +57,18 @@ api_specs:
   slug: chef-software-nodesservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-nodesservice-api-openapi.yml
-- filename: chef-software-policies-api-openapi.yml
-  format: yaml
-  label: Chef Software Policies API
-  slug: chef-software-policies-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-policies-api-openapi.yml
 - filename: chef-software-profilesservice-api-openapi.yml
   format: yaml
   label: Chef Software ProfilesService API
   slug: chef-software-profilesservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-profilesservice-api-openapi.yml
-- filename: chef-software-projects-api-openapi.yml
-  format: yaml
-  label: Chef Software Projects API
-  slug: chef-software-projects-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-projects-api-openapi.yml
-- filename: chef-software-reportingservice-api-openapi.yml
-  format: yaml
-  label: Chef Software ReportingService API
-  slug: chef-software-reportingservice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-reportingservice-api-openapi.yml
 - filename: chef-software-reportmanagerservice-api-openapi.yml
   format: yaml
   label: Chef Software ReportManagerService API
   slug: chef-software-reportmanagerservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-reportmanagerservice-api-openapi.yml
-- filename: chef-software-retention-api-openapi.yml
-  format: yaml
-  label: Chef Software Retention API
-  slug: chef-software-retention-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-retention-api-openapi.yml
-- filename: chef-software-roles-api-openapi.yml
-  format: yaml
-  label: Chef Software Roles API
-  slug: chef-software-roles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-roles-api-openapi.yml
 - filename: chef-software-rules-api-openapi.yml
   format: yaml
   label: Chef Software Rules API
@@ -135,12 +81,6 @@ api_specs:
   slug: chef-software-secretsservice-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-secretsservice-api-openapi.yml
-- filename: chef-software-service-groups-api-openapi.yml
-  format: yaml
-  label: Chef Software Service Groups API
-  slug: chef-software-service-groups-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/chef-software/openapi/chef-software-service-groups-api-openapi.yml
 - filename: chef-software-statsservice-api-openapi.yml
   format: yaml
   label: Chef Software StatsService API
@@ -267,6 +207,30 @@ api_specs:
   slug: chef-software-user-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-user-api-openapi.yml
+- filename: chef-software-applicationsservice-api-openapi.yml
+  format: yaml
+  label: Chef Software Applications Service API
+  slug: chef-software-applicationsservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-applicationsservice-api-openapi.yml
+- filename: chef-software-comp-assets-api-openapi.yml
+  format: yaml
+  label: Chef Software Comp Assets API
+  slug: chef-software-comp-assets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-comp-assets-api-openapi.yml
+- filename: chef-software-configmgmt-api-openapi.yml
+  format: yaml
+  label: Chef Software Config Mgmt API
+  slug: chef-software-configmgmt-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-configmgmt-api-openapi.yml
+- filename: chef-software-eventfeedservice-api-openapi.yml
+  format: yaml
+  label: Chef Software Event Feed Service API
+  slug: chef-software-eventfeedservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-eventfeedservice-api-openapi.yml
 - filename: chef-software-hidden-api-openapi.yml
   format: yaml
   label: Chef Software Hidden API
@@ -279,6 +243,42 @@ api_specs:
   slug: chef-software-job-scheduler-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/chef-software/openapi/chef-software-job-scheduler-api-openapi.yml
+- filename: chef-software-policies-api-openapi.yml
+  format: yaml
+  label: Chef Software Policies API
+  slug: chef-software-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-policies-api-openapi.yml
+- filename: chef-software-projects-api-openapi.yml
+  format: yaml
+  label: Chef Software Projects API
+  slug: chef-software-projects-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-projects-api-openapi.yml
+- filename: chef-software-reportingservice-api-openapi.yml
+  format: yaml
+  label: Chef Software Reporting Service API
+  slug: chef-software-reportingservice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-reportingservice-api-openapi.yml
+- filename: chef-software-retention-api-openapi.yml
+  format: yaml
+  label: Chef Software Retention API
+  slug: chef-software-retention-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-retention-api-openapi.yml
+- filename: chef-software-roles-api-openapi.yml
+  format: yaml
+  label: Chef Software Roles API
+  slug: chef-software-roles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-roles-api-openapi.yml
+- filename: chef-software-service-groups-api-openapi.yml
+  format: yaml
+  label: Chef Software Service Groups API
+  slug: chef-software-service-groups-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chef-software/openapi/chef-software-service-groups-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

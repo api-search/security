@@ -40,5 +40,5 @@ tags:
 - Voice Commerce
 - AI Shopping Assistant
 - Conversational Commerce
-- Point of Sale
+- Point-of-Sale
 ---

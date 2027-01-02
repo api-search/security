@@ -1,53 +1,59 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: geckorobotics.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: false
-  dnssec: true
-  domain: cantilever.app
-  spf: false
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - dropbox
+  - google
+  - microsoft
+  - miro
+  - notion
+  - openai
+  - slack
 hosts:
-- cert_expires: Oct 25 15:48:38 2026 GMT
+- cert_expires: Mar 12 23:33:14 2027 GMT
   host: www.geckorobotics.com
-  hsts: false
+  hsts: true
+  hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  2 02:06:12 2026 GMT
-  host: cantilever.app
-  hsts: false
-  https: true
-  note: Cantilever customer application host; probed manually, not an apis.yml baseURL.
-  tls_version: TLSv1.3
-- cert_expires: Oct  2 18:41:04 2026 GMT
-  host: status.cantilever.app
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 26 20:30:10 2026 GMT
-  host: trust.geckorobotics.com
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 4
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Gecko Robotics Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Gecko Robotics, probed live across 4 host(s) and 2 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Gecko Robotics, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Gecko Robotics
 provider_slug: gecko-robotics
 slug: gecko-robotics-domain-security
 source_filename: gecko-robotics-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-31'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.geckorobotics.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 25 15:48:38 2026 GMT\n  hsts: false\n- host: cantilever.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 02:06:12 2026 GMT\n  hsts: false\n  note: Cantilever customer application host; probed manually, not an apis.yml baseURL.\n- host: status.cantilever.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 18:41:04 2026 GMT\n- host: trust.geckorobotics.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 26 20:30:10 2026 GMT\ndomains:\n- domain: geckorobotics.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: cantilever.app\n  dnssec: true\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.geckorobotics.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 23:33:14 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: geckorobotics.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - dropbox\n  - google\n  - microsoft\n  - miro\n  - notion\n  - openai\n  - slack\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/gecko-robotics/security/gecko-robotics-domain-security.yml
-summary_line: TLSv1.3 · DNSSEC · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
 - Robotics

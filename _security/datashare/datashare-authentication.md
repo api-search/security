@@ -34,7 +34,7 @@ tags:
 - Embedded Analytics
 - Dashboards
 - Data Engineering
-- Databases
+- Database
 - Business Intelligence
-- Data Exports
+- Data Export
 ---

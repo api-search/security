@@ -38,7 +38,7 @@ tags:
 - Payroll
 - Certified Payroll
 - Prevailing Wage
-- HR
+- Human Resources
 - Time Tracking
 - Job Costing
 - Scheduling

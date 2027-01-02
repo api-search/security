@@ -68,14 +68,14 @@ api_specs:
   slug: pokeapi-pokemon-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pokeapi/openapi/pokeapi-pokemon-api-openapi.yml
-- filename: pokeapi-pok-mon-api-openapi.yml
+- filename: pokeapi-location-api-openapi.yml
   format: yaml
-  label: PokéAPI Pokémon API
-  slug: pokeapi-pok-mon-api
+  label: PokéAPI Location API
+  slug: pokeapi-location-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/pokeapi/openapi/pokeapi-pok-mon-api-openapi.yml
+  url: https://artifacts.apis.io/pokeapi/openapi/pokeapi-location-api-openapi.yml
 auth_types: []
-description: OpenCollective authentication
+description: OpenCollective authentication methods
 kind: authentication
 layout: security
 mechanism_count: 1
@@ -92,7 +92,7 @@ schemes:
   evidence: OpenCollective implements the standard OAuth 2.0 Authorization Code Grant Flow.
   flows:
   - authorization_code
-  how_to_obtain: Create an OAuth app in the Open Collective dashboard to get a client ID and client secret, then use the Authorization Code Grant flow to obtain an access token.
+  how_to_obtain: Create an OAuth app in the Open Collective dashboard to receive a client ID and client secret.
   name: OpenCollective OAuth
   scopes:
   - email
@@ -112,8 +112,8 @@ slug: pokeapi-authentication
 source_filename: pokeapi-authentication.yml
 source_heading: Authentication Profile
 source_url: https://documentation.opencollective.com/advanced/security-for-accounts/two-factor-authentication.md
-source_yaml: "generated: '2026-12-10'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://documentation.opencollective.com/advanced/security-for-accounts/two-factor-authentication.md\nsources:\n- https://documentation.opencollective.com/advanced/security-for-accounts/two-factor-authentication.md\n- https://documentation.opencollective.com/development/oauth.md\n- https://documentation.opencollective.com/development/oauth\n- https://docs.docker.com/security/authentication/oidc-connections/create-manage/\ndescription: OpenCollective authentication\nschemes:\n- type: oauth2\n  name: OpenCollective OAuth\n  evidence: OpenCollective implements the standard OAuth 2.0 Authorization Code Grant Flow.\n  flows:\n  - authorization_code\n  authorize_url: https://opencollective.com/oauth/authorize\n  scopes:\n  - email\n  - incognito\n  - account\n  - expenses\n  - orders\n  - transactions\n  - virtualCards\n  - updates\n  - conversations\n  - webhooks\n  - host\n  - exportRequests\n\
-  \  how_to_obtain: Create an OAuth app in the Open Collective dashboard to get a client ID and client secret, then use the Authorization Code Grant\n    flow to obtain an access token.\nnote: No other authentication schemes (apiKey, http‑basic, etc.) are described on the provided pages.\ndocs: https://documentation.opencollective.com/advanced/security-for-accounts/two-factor-authentication.md\n"
+source_yaml: "generated: '2026-12-11'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://documentation.opencollective.com/advanced/security-for-accounts/two-factor-authentication.md\nsources:\n- https://documentation.opencollective.com/advanced/security-for-accounts/two-factor-authentication.md\n- https://documentation.opencollective.com/development/oauth.md\n- https://documentation.opencollective.com/development/oauth\n- https://docs.docker.com/security/authentication/oidc-connections/create-manage/\ndescription: OpenCollective authentication methods\nschemes:\n- type: oauth2\n  name: OpenCollective OAuth\n  evidence: OpenCollective implements the standard OAuth 2.0 Authorization Code Grant Flow.\n  flows:\n  - authorization_code\n  authorize_url: https://opencollective.com/oauth/authorize\n  scopes:\n  - email\n  - incognito\n  - account\n  - expenses\n  - orders\n  - transactions\n  - virtualCards\n  - updates\n  - conversations\n  - webhooks\n  - host\n\
+  \  - exportRequests\n  how_to_obtain: Create an OAuth app in the Open Collective dashboard to receive a client ID and client secret.\ndocs: https://documentation.opencollective.com/advanced/security-for-accounts/two-factor-authentication.md\n"
 source_yaml_url: https://artifacts.apis.io/pokeapi/authentication/pokeapi-authentication.yml
 summary_line: 1 scheme
 tags:
@@ -125,4 +125,7 @@ tags:
 - Gaming
 - Educational
 - Community
+- Pokemon
+- Hasura
+- Developer Tools
 ---

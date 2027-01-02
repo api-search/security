@@ -1,65 +1,85 @@
 ---
 description: ''
 domains:
-- caa:
-  - 0 issue "certainly.com"
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
-  - 0 issue "ssl.com"
-  dmarc: true
-  dmarc_policy: quarantine
-  dnssec: false
-  domain: nerc.com
-  spf: true
-- caa:
-  - 0 issuewild "letsencrypt.org"
+- bimi: false
+  caa:
   - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
   - 0 issuewild "ssl.com"
+  - 0 issue "certainly.com"
   - 0 issue "comodoca.com"
   - 0 issue "digicert.com; cansignhttpexchanges=yes"
   - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
-  domain: nerc.net
+  dnssec_validated: false
+  domain: nerc.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa:
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa:
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog; cansignhttpexchanges=yes"
   - 0 issue "ssl.com"
   - 0 issuewild "comodoca.com"
   - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
   - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "ssl.com"
-  dmarc: true
-  dmarc_policy: quarantine
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
-  domain: eisac.com
-  note: E-ISAC domain, added by hand on 2026-07-27 (the automated probe walks the apis.yml + OpenAPI hosts and had captured the www.eisac.com host but not the registrable domain). SPF includes _spf.salesforce.com, cust-spf.exacttarget.com, mmsend.com and spf.protection.outlook.com with -all; DMARC p=quarantine pct=100 with rua/ruf reporting.
+  dnssec_validated: false
+  domain: nerc.net
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Sep 25 22:28:40 2026 GMT
+- cert_expires: Jan 22 00:21:53 2027 GMT
   host: www.nerc.com
   hsts: true
   hsts_max_age: 15552000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 16 03:37:32 2026 GMT
+- cert_expires: Feb 10 05:57:06 2027 GMT
   host: eroportal.nerc.net
   hsts: true
   hsts_max_age: 3153600
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - cert_expires: Mar 14 23:59:59 2027 GMT
   host: www.eisac.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -67,16 +87,15 @@ layout: security
 method: probed
 name: NERC Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for NERC, probed live across 3 host(s) and 3 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for NERC, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: NERC
 provider_slug: nerc
 slug: nerc-domain-security
 source_filename: nerc-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.nerc.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 22:28:40 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: eroportal.nerc.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 03:37:32 2026 GMT\n  hsts: true\n  hsts_max_age: 3153600\n- host: www.eisac.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: nerc.com\n  dnssec: false\n  caa:\n  - 0 issue \"certainly.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: nerc.net\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog;\
-  \ cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: eisac.com\n  dnssec: false\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  note: >-\n    E-ISAC domain, added by hand on 2026-07-27 (the automated probe walks the\n    apis.yml + OpenAPI hosts and had captured the www.eisac.com host but not the\n    registrable domain). SPF includes _spf.salesforce.com, cust-spf.exacttarget.com,\n\
-  \    mmsend.com and spf.protection.outlook.com with -all; DMARC p=quarantine\n    pct=100 with rua/ruf reporting.\nfindings:\n  dnssec: Not enabled on nerc.com, nerc.net or eisac.com.\n  hsts: Enabled on all three probed hosts; www.eisac.com carries the longest max-age\n    (63072000, two years).\n  caa: All three domains publish CAA issue records, constraining certificate issuance.\n  email: SPF and DMARC published on all three domains; nerc.com and eisac.com enforce\n    p=quarantine, nerc.net is p=none (monitor only).\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.nerc.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 22 00:21:53 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: eroportal.nerc.net\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 05:57:06 2027 GMT\n  hsts: true\n  hsts_max_age: 3153600\n- host: www.eisac.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: nerc.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"certainly.com\"\
+  \n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: nerc.net\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/nerc/security/nerc-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -1,45 +1,53 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
-  dmarc_note: DMARC record published but policy is p=none — monitoring only, no enforcement against spoofed mail.
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: aavantgarde.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct  8 22:33:42 2026 GMT
-  content_security_policy: true
-  csp_note: CSP is present but permissive — default-src *, script-src 'self' 'unsafe-inline' 'unsafe-eval' *.
-  edge: cloudflare
+- cert_expires: Feb  4 01:10:37 2027 GMT
   host: www.aavantgarde.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  hsts_preload: true
+  hsts: null
   https: true
-  referrer_policy: same-origin
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-  x_content_type_options: nosniff
-  x_frame_options: SAMEORIGIN
 hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: AAVantgarde Bio Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for AAVantgarde Bio, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for AAVantgarde Bio, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: AAVantgarde Bio
 provider_slug: aavantgardebio
 slug: aavantgardebio-domain-security
 source_filename: aavantgardebio-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-05'\nmethod: probed\nsource: >-\n  Live DNS/TLS/HTTP probes of the hosts this record knows on 2026-09-05. AAVantgarde\n  publishes no API, so the only hosts in scope are the corporate site and its\n  registrable domain; api./developer./docs./status./trust. subdomains all NXDOMAIN.\nnote: >-\n  The origin sits behind Cloudflare and answered our probe IP with HTTP 403 \"Sorry, you\n  have been blocked\" on most HTML paths, so header values below were read from the\n  response headers Cloudflare still returned (HSTS is set on the 403 as well as on the\n  200 homepage). /.well-known/* paths were served normally.\nhosts:\n- host: www.aavantgarde.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  8 22:33:42 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  x_content_type_options: nosniff\n  x_frame_options: SAMEORIGIN\n  referrer_policy: same-origin\n  content_security_policy: true\n  csp_note:\
-  \ >-\n    CSP is present but permissive — default-src *, script-src 'self' 'unsafe-inline'\n    'unsafe-eval' *.\n  edge: cloudflare\ndomains:\n- domain: aavantgarde.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dmarc_note: >-\n    DMARC record published but policy is p=none — monitoring only, no enforcement\n    against spoofed mail.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.aavantgarde.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 01:10:37 2027 GMT\n  hsts: null\ndomains:\n- domain: aavantgarde.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/aavantgardebio/security/aavantgardebio-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Biotechnology

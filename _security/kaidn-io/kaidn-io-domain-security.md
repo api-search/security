@@ -95,7 +95,6 @@ source_yaml_url: https://artifacts.apis.io/kaidn-io/security/kaidn-io-domain-sec
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
-- Fraud Detection
 - Fraud Prevention
 - Risk Scoring
 - Device Fingerprinting

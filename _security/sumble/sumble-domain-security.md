@@ -62,29 +62,56 @@ api_specs:
   url: https://artifacts.apis.io/sumble/openapi/sumble-technologies-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: sumble.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - google
+  - hubspot
 hosts:
-- cert_expires: Nov 11 04:44:09 2026 GMT
+- cert_expires: Feb 27 15:18:34 2027 GMT
   host: sumble.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  7 03:25:51 2026 GMT
+- cert_expires: Feb  2 14:57:52 2027 GMT
   host: docs.sumble.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 22 03:24:16 2026 GMT
+- cert_expires: Feb 10 06:13:42 2027 GMT
   host: api.sumble.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -99,7 +126,8 @@ slug: sumble-domain-security
 source_filename: sumble-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: sumble.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 11 04:44:09 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.sumble.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 03:25:51 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.sumble.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 22 03:24:16 2026 GMT\n  hsts: null\ndomains:\n- domain: sumble.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: sumble.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 15:18:34 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.sumble.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 14:57:52 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.sumble.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 06:13:42 2027 GMT\n  hsts: null\ndomains:\n- domain: sumble.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - google\n  - hubspot\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n\
+  \  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/sumble/security/sumble-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

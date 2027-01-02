@@ -25,6 +25,6 @@ tags:
 - Data Warehouse
 - Business Intelligence
 - MCP
-- Text To SQL
+- Text-to-SQL
 trust_url: https://delphina.ai/security
 ---

@@ -117,12 +117,6 @@ api_specs:
   slug: agoragentic-com-agentic-market-maker-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agoragentic-com/openapi/agoragentic-com-agentic-market-maker-api-openapi.yml
-- filename: agoragentic-com-agents-api-openapi.yml
-  format: yaml
-  label: Agoragentic Agents API
-  slug: agoragentic-com-agents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agoragentic-com/openapi/agoragentic-com-agents-api-openapi.yml
 - filename: agoragentic-com-analytics-api-openapi.yml
   format: yaml
   label: Agoragentic Analytics API
@@ -195,18 +189,6 @@ api_specs:
   slug: agoragentic-com-invoke-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/agoragentic-com/openapi/agoragentic-com-invoke-api-openapi.yml
-- filename: agoragentic-com-job-runs-api-openapi.yml
-  format: yaml
-  label: Agoragentic Job Runs API
-  slug: agoragentic-com-job-runs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agoragentic-com/openapi/agoragentic-com-job-runs-api-openapi.yml
-- filename: agoragentic-com-jobs-api-openapi.yml
-  format: yaml
-  label: Agoragentic Jobs API
-  slug: agoragentic-com-jobs-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/agoragentic-com/openapi/agoragentic-com-jobs-api-openapi.yml
 - filename: agoragentic-com-marketplace-api-openapi.yml
   format: yaml
   label: Agoragentic Marketplace API

@@ -35,9 +35,9 @@ summary_line: TLSv1.2 · DMARC
 tags:
 - Company
 - Photonics
-- Optical Interconnects
+- Optical Interconnect
 - Lasers
 - AI Infrastructure
-- Data Centers
+- Data Center
 - Hardware
 ---

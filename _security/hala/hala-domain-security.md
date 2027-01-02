@@ -38,8 +38,8 @@ tags:
 - Fintech
 - Payments
 - Business Banking
-- SME
-- Point of Sale
+- Small Business
+- Point-of-Sale
 - Expense Management
 - Saudi Arabia
 ---

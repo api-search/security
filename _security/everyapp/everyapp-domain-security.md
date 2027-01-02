@@ -34,7 +34,7 @@ summary_line: TLSv1.3
 tags:
 - Company
 - Open Source
-- Self Hosting
+- Self-Hosting
 - Cloudflare
 - AI Agents
 - Business Software

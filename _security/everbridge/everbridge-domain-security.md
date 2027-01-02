@@ -554,77 +554,97 @@ api_specs:
   url: https://artifacts.apis.io/everbridge/openapi/everbridge-ita-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: everbridge.com
+  mta_sts: true
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - atlassian
+  - google
+  - microsoft
+  - openai
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: everbridge.net
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: quarantine
-  dnssec: false
-  domain: snapcomms.com
-  note: Probed by hand 2026-08-27. No DS record, so DNSSEC is not enabled on snapcomms.com — unlike everbridge.com and everbridge.net, which both have it. Neither everbridge.com, everbridge.net nor snapcomms.com publishes a CAA record.
-  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Nov 18 16:57:15 2026 GMT
+- cert_expires: Feb 14 16:31:43 2027 GMT
   host: www.everbridge.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 19 07:53:55 2026 GMT
+- cert_expires: Feb 20 23:59:59 2027 GMT
+  host: ipaas-ingestion.everbridge.net
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Feb 14 18:10:31 2027 GMT
   host: developers.everbridge.net
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Dec 31 23:59:59 2026 GMT
-  host: api.everbridge.net
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 23 23:09:56 2026 GMT
-  host: api.snapcomms.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  hsts_preload: true
-  https: true
-  note: SnapComms is an Everbridge company; api.snapcomms.com is the baseURL of the SnapComms API documented on the Everbridge developer hub. Probed by hand 2026-08-27 because probe-domain-security.py resolves hosts from apis.yml and the primary OpenAPI servers only.
-  tls_version: TLSv1.3
-- cert_expires: Jan 13 23:59:59 2027 GMT
-  host: manager.everbridge.net
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  note: Everbridge Manager Portal. Returns 302 to authentication.everbridge.net/cas/login for an unauthenticated request; this is where API service accounts are created.
-  tls_version: TLSv1.3
-hosts_probed: 5
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Everbridge Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Everbridge, probed live across 5 host(s) and 3 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 5 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Everbridge, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Everbridge
 provider_slug: everbridge
 slug: everbridge-domain-security
 source_filename: everbridge-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.everbridge.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 18 16:57:15 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developers.everbridge.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 19 07:53:55 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.everbridge.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 31 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.snapcomms.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 23:09:56 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  note: >-\n    SnapComms is an Everbridge company; api.snapcomms.com is the baseURL of the SnapComms API\n    documented on the Everbridge developer hub. Probed by hand 2026-08-27 because\n    probe-domain-security.py resolves\
-  \ hosts from apis.yml and the primary OpenAPI servers only.\n- host: manager.everbridge.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  note: >-\n    Everbridge Manager Portal. Returns 302 to authentication.everbridge.net/cas/login for an\n    unauthenticated request; this is where API service accounts are created.\ndomains:\n- domain: everbridge.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: everbridge.net\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: snapcomms.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  note: >-\n    Probed by hand 2026-08-27. No DS record, so DNSSEC is not enabled on snapcomms.com — unlike\n    everbridge.com and everbridge.net, which both have it. Neither everbridge.com,\n    everbridge.net nor snapcomms.com publishes\
-  \ a CAA record.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.everbridge.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 16:31:43 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: ipaas-ingestion.everbridge.net\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.everbridge.net\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 18:10:31 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: everbridge.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n \
+  \ - atlassian\n  - google\n  - microsoft\n  - openai\n  mx: 1\n  null_mx: false\n  mta_sts: true\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: everbridge.net\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/everbridge/security/everbridge-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

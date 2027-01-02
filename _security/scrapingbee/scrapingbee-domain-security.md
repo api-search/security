@@ -15,16 +15,16 @@ api_specs:
 description: ''
 domains:
 - caa:
+  - 0 issuewild "letsencrypt.org"
   - 0 issuewild "pki.goog"
   - 0 issue "amazon.com"
   - 0 issue "amazonaws.com"
   - 0 issue "amazontrust.com"
   - 0 issue "awstrust.com"
-  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-12'
     published: false
   dnssec: false
   domain: scrapingbee.com
@@ -55,7 +55,7 @@ slug: scrapingbee-domain-security
 source_filename: scrapingbee-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.scrapingbee.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 06:11:13 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: app.scrapingbee.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 06:15:57 2027 GMT\n  hsts: true\n  hsts_max_age: 31556926\ndomains:\n- domain: scrapingbee.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.scrapingbee.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 06:11:13 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: app.scrapingbee.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 15 06:15:57 2027 GMT\n  hsts: true\n  hsts_max_age: 31556926\ndomains:\n- domain: scrapingbee.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/scrapingbee/security/scrapingbee-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

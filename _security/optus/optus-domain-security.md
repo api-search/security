@@ -62,35 +62,61 @@ api_specs:
   url: https://artifacts.apis.io/optus/openapi/optus-healthz-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
+  - 0 iodef "mailto:infosec@optus.com.au"
   - 0 issue "globalsign.com"
-  - 0 issuewild "amazonaws.com"
-  - 0 issue "entrust.net"
-  - 0 issue "amazonaws.com"
-  - 0 issue "digicert.com"
+  - 128 issuewild "securetrust.com"
+  - 0 issue "sectigo.com"
+  - 0 issuewild "globalsign.com"
   - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: optus.com.au
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - apple
+  - atlassian
+  - cisco
+  - docusign
+  - dropbox
+  - facebook
+  - globalsign
+  - google
+  - postman
 hosts:
-- cert_expires: Feb 11 23:59:59 2027 GMT
+- cert_expires: Jun 30 23:59:59 2027 GMT
   host: www.optus.com.au
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb 27 23:59:59 2027 GMT
   host: sms.optus.com.au
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb 27 23:59:59 2027 GMT
   host: api.sms.optus.com.au
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -98,14 +124,15 @@ layout: security
 method: probed
 name: Optus Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Optus, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Optus, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Optus
 provider_slug: optus
 slug: optus-domain-security
 source_filename: optus-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.optus.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: sms.optus.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.sms.optus.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: optus.com.au\n  dnssec: false\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 issuewild \"amazonaws.com\"\n  - 0 issue \"entrust.net\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.optus.com.au\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 30 23:59:59 2027 GMT\n  hsts: null\n- host: sms.optus.com.au\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.sms.optus.com.au\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 27 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: optus.com.au\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 iodef \"mailto:infosec@optus.com.au\"\n  - 0 issue \"globalsign.com\"\n  - 128 issuewild \"securetrust.com\"\n  - 0 issue \"sectigo.com\"\n  - 0 issuewild \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - apple\n\
+  \  - atlassian\n  - cisco\n  - docusign\n  - dropbox\n  - facebook\n  - globalsign\n  - google\n  - postman\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/optus/security/optus-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

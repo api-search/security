@@ -592,7 +592,7 @@ tags:
 - Advertising
 - Ad Serving
 - Digital Marketing
-- Ad Tech
+- AdTech
 - Google Marketing Platform
 - Campaign Management
 ---

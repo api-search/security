@@ -1,19 +1,34 @@
 ---
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
   - 0 issue "letsencrypt.org"
   - 0 issue "amazonaws.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: machinations.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - openai
 hosts:
-- cert_expires: Sep 24 01:05:17 2026 GMT
+- cert_expires: Feb 23 11:07:30 2027 GMT
   host: machinations.io
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 1
 kind: domain-security
@@ -28,7 +43,7 @@ slug: machinations-domain-security
 source_filename: machinations-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: machinations.io\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 24 01:05:17 2026 GMT\n  hsts: false\ndomains:\n- domain: machinations.io\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazonaws.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: machinations.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb 23 11:07:30 2027 GMT\n  hsts: false\ndomains:\n- domain: machinations.io\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazonaws.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - openai\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/machinations/security/machinations-domain-security.yml
 summary_line: TLSv1.2 · DMARC
 tags:

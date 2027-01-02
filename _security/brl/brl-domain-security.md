@@ -68,35 +68,68 @@ api_specs:
   url: https://artifacts.apis.io/brl/openapi/brl-crown-api-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: brl.xyz
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: false
-- caa: []
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: crown-brlv.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - google
+  - hubspot
+  - microsoft
+  - notion
 hosts:
-- cert_expires: Sep  7 11:15:07 2026 GMT
+- cert_expires: Jan 20 07:42:42 2027 GMT
   host: brl.xyz
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep  3 01:52:24 2026 GMT
+- cert_expires: Mar  5 23:29:05 2027 GMT
   host: docs.crown-brlv.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 13 23:59:59 2026 GMT
+- cert_expires: Mar 15 23:59:59 2027 GMT
   host: app.crown-brlv.com
   hsts: null
   https: true
-  tls_version: TLSv1.2
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -110,7 +143,8 @@ slug: brl-domain-security
 source_filename: brl-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: brl.xyz\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  7 11:15:07 2026 GMT\n  hsts: false\n- host: docs.crown-brlv.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  3 01:52:24 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: app.crown-brlv.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 13 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: brl.xyz\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: none\n- domain: crown-brlv.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: brl.xyz\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 07:42:42 2027 GMT\n  hsts: false\n- host: docs.crown-brlv.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 23:29:05 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: app.crown-brlv.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 15 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: brl.xyz\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: crown-brlv.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n\
+  \  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - google\n  - hubspot\n  - microsoft\n  - notion\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/brl/security/brl-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

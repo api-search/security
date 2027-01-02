@@ -92,12 +92,6 @@ api_specs:
   slug: audius-tips-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/audius/openapi/audius-tips-api-openapi.yml
-- filename: audius-tracks-api-openapi.yml
-  format: yaml
-  label: Audius Tracks API
-  slug: audius-tracks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/audius/openapi/audius-tracks-api-openapi.yml
 - filename: audius-transactions-api-openapi.yml
   format: yaml
   label: Audius Transactions API

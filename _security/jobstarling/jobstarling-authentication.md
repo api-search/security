@@ -72,7 +72,7 @@ source_yaml_url: https://artifacts.apis.io/jobstarling/authentication/jobstarlin
 summary_line: 2 schemes
 tags:
 - Company
-- Jobs
+- Job
 - Job Board
 - Hiring
 - Pay Transparency

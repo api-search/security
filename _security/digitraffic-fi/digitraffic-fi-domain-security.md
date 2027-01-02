@@ -182,31 +182,57 @@ api_specs:
   url: https://artifacts.apis.io/digitraffic-fi/openapi/digitraffic-fi-winter-navigation-v2-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: digitraffic.fi
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Jan 13 06:27:22 2027 GMT
+- cert_expires: Mar 14 16:31:48 2027 GMT
   host: www.digitraffic.fi
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: Jun 28 14:35:45 2027 GMT
+  host: rata.digitraffic.fi
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Mar  9 23:59:59 2027 GMT
+  host: meri.digitraffic.fi
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Digitraffic (Fintraffic) Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Digitraffic (Fintraffic), probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+overview: 'Domain security posture for Digitraffic (Fintraffic), probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
 provider_name: Digitraffic (Fintraffic)
 provider_slug: digitraffic-fi
 slug: digitraffic-fi-domain-security
 source_filename: digitraffic-fi-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.digitraffic.fi\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 13 06:27:22 2027 GMT\n  hsts: false\ndomains:\n- domain: digitraffic.fi\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.digitraffic.fi\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 16:31:48 2027 GMT\n  hsts: false\n- host: rata.digitraffic.fi\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 28 14:35:45 2027 GMT\n  hsts: false\n- host: meri.digitraffic.fi\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: digitraffic.fi\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/digitraffic-fi/security/digitraffic-fi-domain-security.yml
 summary_line: TLSv1.3
 tags:

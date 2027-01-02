@@ -14,11 +14,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: searched
-name: Chop it Authentication
+name: Chop it AI Ltd Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Chop it declares 2 security scheme(s) across its OpenAPI definitions.
-provider_name: Chop it
+overview: Chop it AI Ltd declares 2 security scheme(s) across its OpenAPI definitions.
+provider_name: Chop it AI Ltd
 provider_slug: chopit-app
 scheme_count: 2
 schemes:

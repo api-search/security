@@ -47,7 +47,7 @@ summary_line: sdk-credentials · 5 schemes
 tags:
 - Company
 - Gaming
-- Real-Money Gaming
+- Real Money Gaming
 - Tournaments
 - Mobile Games
 - SDK

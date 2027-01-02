@@ -2,6 +2,24 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
+- filename: google-cloud-certificate-manager-certificatemaps-api-openapi.yml
+  format: yaml
+  label: Google Cloud Certificate Manager Certificate Maps API
+  slug: google-cloud-certificate-manager-certificatemaps-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-certificate-manager/openapi/google-cloud-certificate-manager-certificatemaps-api-openapi.yml
+- filename: google-cloud-certificate-manager-certificates-api-openapi.yml
+  format: yaml
+  label: Google Cloud Certificate Manager Certificates API
+  slug: google-cloud-certificate-manager-certificates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-certificate-manager/openapi/google-cloud-certificate-manager-certificates-api-openapi.yml
+- filename: google-cloud-certificate-manager-dnsauthorizations-api-openapi.yml
+  format: yaml
+  label: Google Cloud Certificate Manager Dns Authorizations API
+  slug: google-cloud-certificate-manager-dnsauthorizations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-certificate-manager/openapi/google-cloud-certificate-manager-dnsauthorizations-api-openapi.yml
 - filename: google-cloud-certificate-manager-projects-api-openapi.yml
   format: yaml
   label: Google Cloud Certificate Manager Projects API

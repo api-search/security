@@ -35,6 +35,6 @@ tags:
 - Artificial Intelligence
 - Embeddings
 - Developer Tools
-- Go To Market
+- Go-To-Market
 - Y Combinator
 ---

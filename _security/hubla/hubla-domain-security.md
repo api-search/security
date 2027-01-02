@@ -138,7 +138,7 @@ tags:
 - Checkout
 - Creator Economy
 - Membership
-- Subscriptions
-- Webhooks
+- Subscription
+- Webhook
 - Brazil
 ---

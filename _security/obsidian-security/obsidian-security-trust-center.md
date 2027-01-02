@@ -20,6 +20,9 @@ source_yaml_url: https://artifacts.apis.io/obsidian-security/security/obsidian-s
 summary_line: SOC 2, ISO 27001
 tags:
 - SaaS Security
+- AI Security
+- Cloud Security
 - Threat Detection
+- Compliance
 trust_url: https://trust.obsidiansecurity.com/
 ---

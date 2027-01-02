@@ -6,12 +6,6 @@ api_specs:
   slug: lseg-websocket-api
   spec_type: AsyncAPI
   url: https://artifacts.apis.io/refinitiv-eikon/asyncapi/refinitiv-eikon-asyncapi.yml
-- filename: refinitiv-eikon-authentication-api-openapi.yml
-  format: yaml
-  label: Refinitiv Eikon Authentication API
-  slug: refinitiv-eikon-authentication-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/refinitiv-eikon/openapi/refinitiv-eikon-authentication-api-openapi.yml
 - filename: refinitiv-eikon-esg-api-openapi.yml
   format: yaml
   label: Refinitiv Eikon ESG API
@@ -72,12 +66,6 @@ api_specs:
   slug: refinitiv-eikon-schedules-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/refinitiv-eikon/openapi/refinitiv-eikon-schedules-api-openapi.yml
-- filename: refinitiv-eikon-search-api-openapi.yml
-  format: yaml
-  label: Refinitiv Eikon Search API
-  slug: refinitiv-eikon-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/refinitiv-eikon/openapi/refinitiv-eikon-search-api-openapi.yml
 - filename: refinitiv-eikon-streaming-pricing-api-openapi.yml
   format: yaml
   label: Refinitiv Eikon Streaming Pricing API
@@ -90,38 +78,100 @@ api_specs:
   slug: refinitiv-eikon-symbology-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/refinitiv-eikon/openapi/refinitiv-eikon-symbology-api-openapi.yml
+- filename: refinitiv-eikon-authentication-api-openapi.yml
+  format: yaml
+  label: Refinitiv Eikon Authentication API
+  slug: refinitiv-eikon-authentication-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/refinitiv-eikon/openapi/refinitiv-eikon-authentication-api-openapi.yml
+- filename: refinitiv-eikon-search-api-openapi.yml
+  format: yaml
+  label: Refinitiv Eikon Search API
+  slug: refinitiv-eikon-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/refinitiv-eikon/openapi/refinitiv-eikon-search-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: false
   domain: lseg.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - docusign
+  - google
+  - openai
+  - postman
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: refinitiv.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - amazon-ses
+  - google
+  - microsoft
+  - postman
+  - salesforce
+  - webex
 hosts:
-- cert_expires: Dec 20 23:59:59 2026 GMT
+- cert_expires: Jun 27 23:59:59 2027 GMT
   host: developers.lseg.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - cert_expires: Apr  6 23:59:59 2027 GMT
   host: www.lseg.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Dec 11 23:59:59 2026 GMT
+- cert_expires: Jun 20 23:59:59 2027 GMT
   host: api.refinitiv.com
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -129,14 +179,15 @@ layout: security
 method: probed
 name: Refinitiv Eikon Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Refinitiv Eikon, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Refinitiv Eikon, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Refinitiv Eikon
 provider_slug: refinitiv-eikon
 slug: refinitiv-eikon-domain-security
 source_filename: refinitiv-eikon-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developers.lseg.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 20 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.lseg.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.refinitiv.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 11 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: lseg.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: refinitiv.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developers.lseg.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 27 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.lseg.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.refinitiv.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 20 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: lseg.com\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - docusign\n  - google\n  - openai\n  - postman\n \
+  \ mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: refinitiv.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - amazon-ses\n  - google\n  - microsoft\n  - postman\n  - salesforce\n  - webex\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/refinitiv-eikon/security/refinitiv-eikon-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

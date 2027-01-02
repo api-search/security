@@ -46,7 +46,7 @@ summary_line: 1 scheme
 tags:
 - Company
 - MCP
-- GoHighLevel
+- Go High Level
 - CRM
 - AI Agents
 - Marketing Automation

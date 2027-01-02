@@ -50,9 +50,9 @@ summary_line: 5 schemes
 tags:
 - Company
 - AI Agents
-- Multi-Agent Coordination
+- Multi‑Agent Coordination
 - Agent Collaboration
 - Open Source
-- Protocols
+- Protocol
 - CLI
 ---

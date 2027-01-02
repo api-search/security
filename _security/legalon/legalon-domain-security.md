@@ -1,34 +1,77 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: false
   domain: legalontech.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - google
+  - microsoft
+  - notion
+  - openai
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: legalontech.jp
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - docusign
+  - google
+  - microsoft
+  - notion
+  - openai
+  - stripe
 hosts:
-- cert_expires: Oct  1 03:11:15 2026 GMT
+- cert_expires: Mar 10 11:07:22 2027 GMT
   host: www.legalontech.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 29 10:47:16 2026 GMT
+- cert_expires: Jan 25 13:26:24 2027 GMT
   host: legalontech.jp
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 12 06:01:53 2026 GMT
+- cert_expires: Mar  2 21:13:15 2027 GMT
   host: api.legalontech.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -43,7 +86,8 @@ slug: legalon-domain-security
 source_filename: legalon-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.legalontech.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  1 03:11:15 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: legalontech.jp\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 10:47:16 2026 GMT\n  hsts: false\n- host: api.legalontech.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 06:01:53 2026 GMT\n  hsts: null\ndomains:\n- domain: legalontech.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: legalontech.jp\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.legalontech.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 11:07:22 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: legalontech.jp\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 13:26:24 2027 GMT\n  hsts: false\n- host: api.legalontech.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 21:13:15 2027 GMT\n  hsts: null\ndomains:\n- domain: legalontech.com\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - google\n  - microsoft\n  - notion\n  - openai\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked:\
+  \ '2026-12-17'\n    published: false\n- domain: legalontech.jp\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - docusign\n  - google\n  - microsoft\n  - notion\n  - openai\n  - stripe\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/legalon/security/legalon-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

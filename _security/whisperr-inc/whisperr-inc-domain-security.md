@@ -44,32 +44,62 @@ api_specs:
   url: https://artifacts.apis.io/whisperr-inc/openapi/whisperr-inc-users-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: whisperr.net
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: false
-  verification:
-    caa: No CAA records (three consecutive empty responses from 1.1.1.1).
-    dmarc: No TXT record at _dmarc.whisperr.net.
-    impact: Material for this provider specifically — Whisperr sends retention email on its customers' behalf via a provisioned delivery server, so the absence of SPF and DMARC on its own domain is worth the provider's attention.
-    note: The automated probe first returned a resolver timeout string in the caa field; that was a transient DNS failure, not a record. Re-queried directly against 1.1.1.1 on 2026-08-13 and confirmed by hand.
-    spf: No v=spf1 record. The only TXT records on the apex are ownership verifications (MS=, google-site-verification=).
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct 11 19:24:56 2026 GMT
+- cert_expires: Feb  6 22:15:55 2027 GMT
   host: whisperr.net
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct  1 09:06:27 2026 GMT
+- cert_expires: Jan 27 09:46:16 2027 GMT
   host: docs.whisperr.net
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 11 17:09:55 2026 GMT
+- cert_expires: Feb  7 03:01:56 2027 GMT
   host: api.whisperr.net
   hsts: null
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -84,8 +114,8 @@ slug: whisperr-inc-domain-security
 source_filename: whisperr-inc-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: whisperr.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 11 19:24:56 2026 GMT\n  hsts: false\n- host: docs.whisperr.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  1 09:06:27 2026 GMT\n  hsts: false\n- host: api.whisperr.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 11 17:09:55 2026 GMT\n  hsts: null\ndomains:\n- domain: whisperr.net\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  verification:\n    note: >-\n      The automated probe first returned a resolver timeout string in the caa\n      field; that was a transient DNS failure, not a record. Re-queried directly\n      against 1.1.1.1 on 2026-08-13 and confirmed by hand.\n    caa: No CAA records (three consecutive empty responses from 1.1.1.1).\n    spf: >-\n      No v=spf1 record. The only TXT records on the apex are ownership\n      verifications\
-  \ (MS=, google-site-verification=).\n    dmarc: No TXT record at _dmarc.whisperr.net.\n    impact: >-\n      Material for this provider specifically — Whisperr sends retention email on\n      its customers' behalf via a provisioned delivery server, so the absence of\n      SPF and DMARC on its own domain is worth the provider's attention.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: whisperr.net\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 22:15:55 2027 GMT\n  hsts: false\n- host: docs.whisperr.net\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 09:46:16 2027 GMT\n  hsts: false\n- host: api.whisperr.net\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 03:01:56 2027 GMT\n  hsts: null\ndomains:\n- domain: whisperr.net\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n\
+  \  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/whisperr-inc/security/whisperr-inc-domain-security.yml
 summary_line: TLSv1.3
 tags:

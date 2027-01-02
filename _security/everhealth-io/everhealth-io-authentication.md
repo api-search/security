@@ -25,8 +25,8 @@ summary_line: 0 schemes
 tags:
 - Company
 - Healthcare
-- Healthcare Technology
-- EHR
+- Health Tech
+- Electronic Health Records
 - Medical Billing
 - Revenue Cycle Management
 - Patient Communication

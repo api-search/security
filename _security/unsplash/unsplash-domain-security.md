@@ -47,16 +47,19 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-13'
+    published: false
   dnssec: false
   domain: unsplash.com
   spf: true
 hosts:
-- cert_expires: Jan  9 18:00:13 2027 GMT
+- cert_expires: Jun 12 17:06:16 2027 GMT
   host: unsplash.com
   hsts: null
   https: true
   tls_version: TLSv1.2
-- cert_expires: Jan 13 02:00:30 2027 GMT
+- cert_expires: Jun 16 01:08:25 2027 GMT
   host: api.unsplash.com
   hsts: true
   hsts_max_age: 31449600
@@ -75,7 +78,7 @@ slug: unsplash-domain-security
 source_filename: unsplash-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: unsplash.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan  9 18:00:13 2027 GMT\n  hsts: null\n- host: api.unsplash.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 13 02:00:30 2027 GMT\n  hsts: true\n  hsts_max_age: 31449600\ndomains:\n- domain: unsplash.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: unsplash.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jun 12 17:06:16 2027 GMT\n  hsts: null\n- host: api.unsplash.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jun 16 01:08:25 2027 GMT\n  hsts: true\n  hsts_max_age: 31449600\ndomains:\n- domain: unsplash.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-13'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/unsplash/security/unsplash-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:

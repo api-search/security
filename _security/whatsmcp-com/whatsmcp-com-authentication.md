@@ -78,6 +78,6 @@ tags:
 - SIP Trunking
 - Business-API
 - Messaging Integration
-- Phone systems
+- Phone Systems
 - Developer Tools
 ---

@@ -1,86 +1,105 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: gunzillagames.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: gunbygunz.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: false
-  dmarc_policy: null
-  dnssec: false
-  domain: gunzscan.io
-  spf: false
-- caa: []
-  dmarc: false
-  dmarc_policy: null
-  dnssec: false
-  domain: gunztoken.io
-  spf: true
-- caa: []
-  dmarc: false
-  dmarc_policy: null
-  dnssec: false
-  domain: gunzchain.io
-  spf: false
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct 24 13:59:55 2026 GMT
+- cert_expires: Feb 19 14:57:41 2027 GMT
   host: gunzillagames.com
-  hsts: null
+  hsts: true
+  hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 16 00:37:22 2026 GMT
+- cert_expires: Feb 10 14:41:22 2027 GMT
   host: gunbygunz.com
-  hsts: null
+  hsts: true
+  hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 27 04:29:41 2026 GMT
+- cert_expires: Jan 23 12:32:40 2027 GMT
   host: rpc.gunzchain.io
   hsts: null
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 12 02:47:27 2026 GMT
-  host: gunzscan.io
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 10 21:41:05 2026 GMT
-  host: api.gunztoken.io
-  hsts: null
-  https: true
-  note: HTTP 403 - Cloudflare bot challenge on all paths except /.well-known/*
-  tls_version: TLSv1.3
-- cert_expires: Oct 28 05:00:06 2026 GMT
-  host: marketplace.gunztoken.io
-  hsts: null
-  https: true
-  note: HTTP 403 - Cloudflare bot challenge
-  tls_version: TLSv1.3
-hosts_probed: 6
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Gunzilla Games Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Gunzilla Games, probed live across 6 host(s) and 5 registrable domain(s). 6 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Gunzilla Games, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Gunzilla Games
 provider_slug: gunzilla-games
 slug: gunzilla-games-domain-security
 source_filename: gunzilla-games-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml hosts + GUNZ chain/explorer/marketplace hosts\nhosts:\n- host: gunzillagames.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 24 13:59:55 2026 GMT\n  hsts: null\n- host: gunbygunz.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 00:37:22 2026 GMT\n  hsts: null\n- host: rpc.gunzchain.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 04:29:41 2026 GMT\n  hsts: null\n- host: gunzscan.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 12 02:47:27 2026 GMT\n  hsts: null\n- host: api.gunztoken.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 10 21:41:05 2026 GMT\n  hsts: null\n  note: HTTP 403 - Cloudflare bot challenge on all paths except /.well-known/*\n- host: marketplace.gunztoken.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 28 05:00:06 2026 GMT\n  hsts: null\n  note: HTTP 403 - Cloudflare bot challenge\n\
-  domains:\n- domain: gunzillagames.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: gunbygunz.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: gunzscan.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dmarc_policy: null\n- domain: gunztoken.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dmarc_policy: null\n- domain: gunzchain.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dmarc_policy: null\nnotes: No host advertises HSTS. No domain publishes CAA or DNSSEC. gunzillagames.com publishes SPF + DMARC\n  (p=quarantine); gunbygunz.com publishes SPF + DMARC (p=none); gunztoken.io publishes SPF (Microsoft\n  365) with no DMARC record; gunzscan.io and gunzchain.io publish neither SPF nor DMARC.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: gunzillagames.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 14:57:41 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: gunbygunz.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 14:41:22 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: rpc.gunzchain.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 12:32:40 2027 GMT\n  hsts: null\ndomains:\n- domain: gunzillagames.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n\
+  \  - anthropic\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: gunbygunz.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/gunzilla-games/security/gunzilla-games-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Gaming

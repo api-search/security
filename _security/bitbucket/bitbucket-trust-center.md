@@ -132,6 +132,12 @@ api_specs:
   slug: bitbucket-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bitbucket/openapi/bitbucket-workspaces-api-openapi.yml
+- filename: bitbucket-merge-queues-api-openapi.yml
+  format: yaml
+  label: Bitbucket Merge queues API
+  slug: bitbucket-merge-queues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitbucket/openapi/bitbucket-merge-queues-api-openapi.yml
 - filename: bitbucket-pull-requests-api-openapi.yml
   format: yaml
   label: Bitbucket Pull Requests API

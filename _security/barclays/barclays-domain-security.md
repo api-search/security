@@ -362,37 +362,99 @@ api_specs:
   url: https://artifacts.apis.io/barclays/openapi/barclays-user-sso-context-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "entrust.net"
-  - 0 issue "digicert.com"
+- bimi: false
+  caa:
   - 0 iodef "mailto:GISIIPCertificatePlatformsAdmin@barclayscorp.com"
   - 0 issuewild ";"
+  - 0 issue "entrust.net"
+  - 0 issue "quovadisglobal.com"
+  - 0 issue "digicert.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
-  domain: barclays.com
+  dnssec_validated: false
+  domain: barclays.co.uk
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - facebook
+  - microsoft
+- bimi: false
+  caa:
+  - 0 issue "digicert.com"
+  - 0 issuewild ";"
+  - 0 issue "entrust.net"
+  - 0 iodef "mailto:GISIIPCertificatePlatformsAdmin@barclayscorp.com"
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: barclays.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
+  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - apple
+  - atlassian
+  - cisco
+  - docusign
+  - facebook
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct 13 23:59:59 2026 GMT
+- cert_expires: Apr 29 23:59:59 2027 GMT
+  host: www.barclays.co.uk
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Apr  2 23:59:59 2027 GMT
   host: developer.barclays.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: Jun  9 23:59:59 2027 GMT
+  host: telesto.api.barclays
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Barclays Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Barclays, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Barclays, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Barclays
 provider_slug: barclays
 slug: barclays-domain-security
 source_filename: barclays-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.barclays.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 13 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: barclays.com\n  dnssec: false\n  caa:\n  - 0 issue \"entrust.net\"\n  - 0 issue \"digicert.com\"\n  - 0 iodef \"mailto:GISIIPCertificatePlatformsAdmin@barclayscorp.com\"\n  - 0 issuewild \";\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.barclays.co.uk\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 29 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer.barclays.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  2 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: telesto.api.barclays\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  9 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: barclays.co.uk\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 iodef \"mailto:GISIIPCertificatePlatformsAdmin@barclayscorp.com\"\n  - 0 issuewild \";\"\n  - 0 issue \"entrust.net\"\n  - 0 issue \"quovadisglobal.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n\
+  \  - facebook\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: barclays.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issuewild \";\"\n  - 0 issue \"entrust.net\"\n  - 0 iodef \"mailto:GISIIPCertificatePlatformsAdmin@barclayscorp.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - apple\n  - atlassian\n  - cisco\n  - docusign\n  - facebook\n  - google\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/barclays/security/barclays-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -127,7 +127,7 @@ tags:
 - Business Intelligence
 - Dashboards
 - Analytics
-- AI
+- Artificial Intelligence
 - App Builder
 - Workflows
 - MCP

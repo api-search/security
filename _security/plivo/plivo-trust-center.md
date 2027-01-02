@@ -37,7 +37,7 @@ slug: plivo-trust-center
 source_filename: plivo-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: searched\nprobe: true\nsource: https://www.plivo.com/security/\nurl: https://www.plivo.com/security/\ncertifications:\n- SOC 2\n- PCI DSS\n- HIPAA\n- GDPR\n- CSA STAR\nevidence:\n- source: https://www.plivo.com/security/\n  keywords:\n  - soc 2\n  - iso 27001\n  - pci dss\n  - hipaa\n  - gdpr\n  - csa star\n"
+source_yaml: "generated: '2026-12-11'\nmethod: searched\nprobe: true\nsource: https://www.plivo.com/security/\nurl: https://www.plivo.com/security/\ncertifications:\n- SOC 2\n- PCI DSS\n- HIPAA\n- GDPR\n- CSA STAR\nevidence:\n- source: https://www.plivo.com/security/\n  keywords:\n  - soc 2\n  - iso 27001\n  - pci dss\n  - hipaa\n  - gdpr\n  - csa star\n"
 source_yaml_url: https://artifacts.apis.io/plivo/security/plivo-trust-center.yml
 summary_line: SOC 2, PCI DSS, HIPAA, GDPR, CSA STAR
 tags:

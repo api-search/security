@@ -51,7 +51,7 @@ source_yaml_url: https://artifacts.apis.io/haddock/authentication/haddock-authen
 summary_line: http · 1 scheme
 tags:
 - Company
-- Restaurants
+- Restaurant
 - Hospitality
 - Artificial Intelligence
 - Restaurant Management

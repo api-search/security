@@ -278,27 +278,60 @@ api_specs:
   url: https://artifacts.apis.io/open-food-facts/openapi/open-food-facts-users-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: openfoodfacts.org
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+- bimi: false
+  caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  domain: openfoodfacts.net
+  mta_sts: false
+  mx: 2
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Nov 19 04:36:26 2026 GMT
+- cert_expires: Jan 18 06:20:03 2027 GMT
   host: world.openfoodfacts.org
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 24 06:52:09 2026 GMT
-  host: prices.openfoodfacts.org
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Nov 17 06:54:24 2026 GMT
-  host: search.openfoodfacts.org
+- cert_expires: Feb 14 16:12:32 2027 GMT
+  host: api.folksonomy.openfoodfacts.org
   hsts: null
   https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Feb 24 08:39:30 2027 GMT
+  host: world.openfoodfacts.net
+  hsts: null
+  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -306,14 +339,15 @@ layout: security
 method: probed
 name: Open Food Facts Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Open Food Facts, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Open Food Facts, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Open Food Facts
 provider_slug: open-food-facts
 slug: open-food-facts-domain-security
 source_filename: open-food-facts-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: world.openfoodfacts.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 19 04:36:26 2026 GMT\n  hsts: false\n- host: prices.openfoodfacts.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 24 06:52:09 2026 GMT\n  hsts: false\n- host: search.openfoodfacts.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 17 06:54:24 2026 GMT\n  hsts: null\ndomains:\n- domain: openfoodfacts.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: world.openfoodfacts.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 06:20:03 2027 GMT\n  hsts: false\n- host: api.folksonomy.openfoodfacts.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 16:12:32 2027 GMT\n  hsts: null\n- host: world.openfoodfacts.net\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 24 08:39:30 2027 GMT\n  hsts: null\ndomains:\n- domain: openfoodfacts.org\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: openfoodfacts.net\n  dnssec:\
+  \ false\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/open-food-facts/security/open-food-facts-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

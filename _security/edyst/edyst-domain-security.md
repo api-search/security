@@ -32,7 +32,7 @@ tags:
 - Company
 - Education
 - EdTech
-- Online Learning
+- E-Learning
 - Coding Bootcamp
 - Employability
 - Discontinued

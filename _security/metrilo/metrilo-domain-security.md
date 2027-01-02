@@ -26,76 +26,84 @@ api_specs:
   url: https://artifacts.apis.io/metrilo/openapi/metrilo-product-api-openapi.yml
 description: ''
 domains:
-- caa: []
-  dmarc: false
-  dmarc_policy: null
-  dnssec: false
-  domain: mtrl.me
-  misconfiguration: A TXT record EXISTS at _dmarc.mtrl.me but its value is an SPF policy ("v=spf1 include:mailgun.org ~all"), not a DMARC policy. Because it does not begin with "v=DMARC1", it provides no DMARC protection at all — the domain is unprotected while appearing to have a record. This is a copy-paste misconfiguration, not an absence.
-  role: api
-  spf: true
-  spf_record: v=spf1 include:mailgun.org ~all
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
-  dmarc_record: v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: metrilo.com
-  note: DMARC is present but set to p=none (monitor only — no quarantine or reject). Aggregate reports are routed to rua@dmarc.brevo.com, independent DNS-level confirmation that Metrilo mail is administered by Brevo, the 2021 acquirer.
-  role: website / mail
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-  spf_record: v=spf1 a mx include:spf.mail.intercom.io include:mailgun.org include:_spf.google.com ~all
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - facebook
+  - google
+- bimi: false
+  caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: mtrl.me
+  mta_sts: false
+  mx: 2
+  null_mx: false
+  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Nov  7 00:58:21 2026 GMT
-  cert_valid: true
-  host: trk.mtrl.me
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 15724800
-  https: true
-  note: HSTS is served on the API host but max-age is 15724800s (182 days) — under the 31536000s (1 year) required for HSTS preload eligibility. An unauthenticated POST to /v2/customer returns 401 (endpoint live); GET returns 405. Fronted by Cloudflare.
-  role: api ingestion
-  tls_version: TLSv1.3
-- cert_valid: true
+- cert_expires: Feb 14 04:29:25 2027 GMT
   host: www.metrilo.com
   hsts: false
   https: true
-  note: No HSTS on the marketing site. Also answers HTTP 200 with the same marketing HTML to arbitrary paths including every /.well-known/* probe — see well-known/metrilo-well-known.yml.
-  role: website
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_valid: true
-  host: app.metrilo.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 15724800
+- cert_expires: Mar  5 04:19:38 2027 GMT
+  host: trk.mtrl.me
+  hsts: null
   https: true
-  role: application / login
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_valid: true
-  host: docs.metrilo.com
-  hsts: false
-  https: true
-  role: documentation (Intercom-hosted help center)
-  third_party: Intercom
-  tls_version: TLSv1.3
-hosts_probed: 4
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Metrilo Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Metrilo, probed live across 4 host(s) and 2 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Metrilo, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Metrilo
 provider_slug: metrilo
 slug: metrilo-domain-security
 source_filename: metrilo-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nnote: >-\n  Baseline written by 0-working/probe-domain-security.py (which resolves the\n  apis.yml baseURL host), then extended by hand with the same kind of live\n  probe against the website, app and docs hosts and both registrable domains.\n  Every value below was observed on 2026-08-13.\nhosts:\n- host: trk.mtrl.me\n  role: api ingestion\n  https: true\n  tls_version: TLSv1.3\n  cert_valid: true\n  cert_expires: Nov  7 00:58:21 2026 GMT\n  hsts: true\n  hsts_max_age: 15724800\n  hsts_include_subdomains: true\n  note: >-\n    HSTS is served on the API host but max-age is 15724800s (182 days) — under\n    the 31536000s (1 year) required for HSTS preload eligibility.\n    An unauthenticated POST to /v2/customer returns 401 (endpoint live);\n    GET returns 405. Fronted by Cloudflare.\n- host: www.metrilo.com\n  role: website\n  https: true\n  tls_version: TLSv1.3\n  cert_valid:\
-  \ true\n  hsts: false\n  note: >-\n    No HSTS on the marketing site. Also answers HTTP 200 with the same\n    marketing HTML to arbitrary paths including every /.well-known/* probe —\n    see well-known/metrilo-well-known.yml.\n- host: app.metrilo.com\n  role: application / login\n  https: true\n  tls_version: TLSv1.3\n  cert_valid: true\n  hsts: true\n  hsts_max_age: 15724800\n  hsts_include_subdomains: true\n- host: docs.metrilo.com\n  role: documentation (Intercom-hosted help center)\n  https: true\n  tls_version: TLSv1.3\n  cert_valid: true\n  hsts: false\n  third_party: Intercom\ndomains:\n- domain: mtrl.me\n  role: api\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: 'v=spf1 include:mailgun.org ~all'\n  dmarc: false\n  dmarc_policy: null\n  misconfiguration: >-\n    A TXT record EXISTS at _dmarc.mtrl.me but its value is an SPF policy\n    (\"v=spf1 include:mailgun.org ~all\"), not a DMARC policy. Because it does not\n    begin with \"v=DMARC1\", it provides no DMARC protection\
-  \ at all — the domain\n    is unprotected while appearing to have a record. This is a copy-paste\n    misconfiguration, not an absence.\n- domain: metrilo.com\n  role: website / mail\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: 'v=spf1 a mx include:spf.mail.intercom.io include:mailgun.org include:_spf.google.com ~all'\n  dmarc: true\n  dmarc_policy: none\n  dmarc_record: 'v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com'\n  note: >-\n    DMARC is present but set to p=none (monitor only — no quarantine or\n    reject). Aggregate reports are routed to rua@dmarc.brevo.com, independent\n    DNS-level confirmation that Metrilo mail is administered by Brevo, the\n    2021 acquirer.\nsummary:\n  hosts_probed: 4\n  https_everywhere: true\n  hsts_hosts: 2\n  hsts_preload_eligible: 0\n  dnssec_domains: 0\n  caa_domains: 0\n  dmarc_enforcing_domains: 0\nchecked: '2026-08-13'\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.metrilo.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 04:29:25 2027 GMT\n  hsts: false\n- host: trk.mtrl.me\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 04:19:38 2027 GMT\n  hsts: null\ndomains:\n- domain: metrilo.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - facebook\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: mtrl.me\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf:\
+  \ true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/metrilo/security/metrilo-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - E-Commerce

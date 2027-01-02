@@ -1,19 +1,39 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: rhapsody.health
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-  spf_note: The automated probe returned spf:false on 2026-08-14; verified by hand the same day with `dig +short TXT rhapsody.health`, which does return "v=spf1 mx ip4:54.240.69.246/32 ip4:54.240.69.247/32 ...". The domain publishes 32 TXT records and the probe's lookup truncated, so the false was a probe artifact, not a missing record. Corrected to true.
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
+  - openai
+  - slack
 hosts:
-- cert_expires: Nov  8 10:54:11 2026 GMT
+- cert_expires: Mar  8 09:59:45 2027 GMT
   host: rhapsody.health
   hsts: true
   hsts_max_age: 31622400
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -28,7 +48,7 @@ slug: rhapsody-domain-security
 source_filename: rhapsody-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: rhapsody.health\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  8 10:54:11 2026 GMT\n  hsts: true\n  hsts_max_age: 31622400\ndomains:\n- domain: rhapsody.health\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  spf_note: >-\n    The automated probe returned spf:false on 2026-08-14; verified by hand the\n    same day with `dig +short TXT rhapsody.health`, which does return\n    \"v=spf1 mx ip4:54.240.69.246/32 ip4:54.240.69.247/32 ...\". The domain\n    publishes 32 TXT records and the probe's lookup truncated, so the false was a\n    probe artifact, not a missing record. Corrected to true.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: rhapsody.health\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  8 09:59:45 2027 GMT\n  hsts: true\n  hsts_max_age: 31622400\ndomains:\n- domain: rhapsody.health\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  - openai\n  - slack\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/rhapsody/security/rhapsody-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

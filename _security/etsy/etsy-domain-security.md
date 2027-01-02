@@ -170,31 +170,56 @@ api_specs:
   url: https://artifacts.apis.io/etsy/openapi/etsy-useraddress-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: etsy.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - facebook
+  - google
+  - microsoft
+  - miro
+  - openai
+  - stripe
 hosts:
 - cert_expires: May  8 14:14:06 2027 GMT
   host: www.etsy.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Jan 25 08:38:53 2027 GMT
   host: developers.etsy.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: May  8 14:14:06 2027 GMT
   host: openapi.etsy.com
   hsts: true
   hsts_max_age: 631138520
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
@@ -209,7 +234,8 @@ slug: etsy-domain-security
 source_filename: etsy-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.etsy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May  8 14:14:06 2027 GMT\n  hsts: null\n- host: developers.etsy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 08:38:53 2027 GMT\n  hsts: false\n- host: openapi.etsy.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May  8 14:14:06 2027 GMT\n  hsts: true\n  hsts_max_age: 631138520\ndomains:\n- domain: etsy.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.etsy.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May  8 14:14:06 2027 GMT\n  hsts: null\n- host: developers.etsy.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 08:38:53 2027 GMT\n  hsts: false\n- host: openapi.etsy.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May  8 14:14:06 2027 GMT\n  hsts: true\n  hsts_max_age: 631138520\ndomains:\n- domain: etsy.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - facebook\n  - google\n  - microsoft\n  - miro\n  - openai\n  - stripe\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy:\
+  \ reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/etsy/security/etsy-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

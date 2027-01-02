@@ -77,7 +77,7 @@ source_yaml_url: https://artifacts.apis.io/curvenote/authentication/curvenote-au
 summary_line: apiKey · 1 scheme
 tags:
 - Company
-- Scientific Publishing
+- Scholarly Publishing
 - Research
 - Content Management
 - Open Science

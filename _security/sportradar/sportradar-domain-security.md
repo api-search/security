@@ -66,7 +66,7 @@ domains:
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-12'
     published: false
   dnssec: false
   domain: sportradar.com
@@ -102,7 +102,7 @@ slug: sportradar-domain-security
 source_filename: sportradar-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.sportradar.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 06:07:24 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: sportradar.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 02:31:56 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.sportradar.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 25 08:39:24 2027 GMT\n  hsts: null\ndomains:\n- domain: sportradar.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer.sportradar.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 18 06:07:24 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: sportradar.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 02:31:56 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.sportradar.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 25 08:39:24 2027 GMT\n  hsts: null\ndomains:\n- domain: sportradar.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/sportradar/security/sportradar-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

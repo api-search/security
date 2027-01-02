@@ -230,38 +230,38 @@ api_specs:
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-workflow-api-openapi.yml
 - filename: cubesoftware-chat-messages-api-openapi.yml
   format: yaml
-  label: Cube Chat Messages API
+  label: Cube Planning, Inc. Chat Messages API
   slug: cubesoftware-chat-messages-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-chat-messages-api-openapi.yml
 - filename: cubesoftware-chat-sessions-api-openapi.yml
   format: yaml
-  label: Cube Chat Sessions API
+  label: Cube Planning, Inc. Chat Sessions API
   slug: cubesoftware-chat-sessions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-chat-sessions-api-openapi.yml
 - filename: cubesoftware-content-type-api-openapi.yml
   format: yaml
-  label: Cube Content Type API
+  label: Cube Planning, Inc. Content Type API
   slug: cubesoftware-content-type-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-content-type-api-openapi.yml
 - filename: cubesoftware-permission-sets-api-openapi.yml
   format: yaml
-  label: Cube Permission Sets API
+  label: Cube Planning, Inc. Permission Sets API
   slug: cubesoftware-permission-sets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/cubesoftware/openapi/cubesoftware-permission-sets-api-openapi.yml
 description: ''
 domains:
 - caa:
-  - 0 issue "amazon.com"
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog"
+  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-13'
     published: false
   dnssec: false
   domain: cubesoftware.com
@@ -282,16 +282,16 @@ hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
-name: Cube Domain Security
+name: Cube Planning, Inc. Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Cube, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
-provider_name: Cube
+overview: 'Domain security posture for Cube Planning, Inc., probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+provider_name: Cube Planning, Inc.
 provider_slug: cubesoftware
 slug: cubesoftware-domain-security
 source_filename: cubesoftware-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cubesoftware.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 26 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.cubesoftware.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May  5 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: cubesoftware.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
+source_yaml: "generated: '2026-12-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: cubesoftware.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 26 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.cubesoftware.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May  5 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: cubesoftware.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-13'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cubesoftware/security/cubesoftware-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

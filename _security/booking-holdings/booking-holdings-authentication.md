@@ -56,6 +56,30 @@ api_specs:
   slug: booking-holdings-orders-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/booking-holdings/openapi/booking-holdings-orders-api-openapi.yml
+- filename: booking-holdings-connection-status-api-openapi.yml
+  format: yaml
+  label: Booking Holdings Connection status API
+  slug: booking-holdings-connection-status-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/booking-holdings/openapi/booking-holdings-connection-status-api-openapi.yml
+- filename: booking-holdings-connections-api-openapi.yml
+  format: yaml
+  label: Booking Holdings Connections API
+  slug: booking-holdings-connections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/booking-holdings/openapi/booking-holdings-connections-api-openapi.yml
+- filename: booking-holdings-disconnection-summaries-api-openapi.yml
+  format: yaml
+  label: Booking Holdings Disconnection summaries API
+  slug: booking-holdings-disconnection-summaries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/booking-holdings/openapi/booking-holdings-disconnection-summaries-api-openapi.yml
+- filename: booking-holdings-requests-api-openapi.yml
+  format: yaml
+  label: Booking Holdings Requests API
+  slug: booking-holdings-requests-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/booking-holdings/openapi/booking-holdings-requests-api-openapi.yml
 auth_types:
 - http
 description: ''

@@ -278,7 +278,7 @@ summary_line: 1 scheme
 tags:
 - AI Recruiting
 - Data Enrichment
-- Outreach sequences
+- Outreach Sequences
 - Skill plays
 - CRM Integration
 - Business Development

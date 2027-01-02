@@ -1,17 +1,42 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    agents: []
+    checked: '2026-12-17'
+    index:
+    - alpn:
+      - h2
+      - http/1.1
+      target: www.outstand.so
+    published: true
   dnssec: true
+  dnssec_validated: false
   domain: outstand.so
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Jan 17 16:08:00 2027 GMT
-  host: outstand.so
+- cert_expires: Mar  3 02:53:30 2027 GMT
+  host: www.outstand.so
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -26,7 +51,7 @@ slug: outstand-so-domain-security
 source_filename: outstand-so-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-30'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: outstand.so\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 16:08:00 2027 GMT\n  hsts: false\ndomains:\n- domain: outstand.so\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.outstand.so\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 02:53:30 2027 GMT\n  hsts: false\ndomains:\n- domain: outstand.so\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: true\n    index:\n    - target: www.outstand.so\n      alpn:\n      - h2\n      - http/1.1\n    agents: []\n"
 source_yaml_url: https://artifacts.apis.io/outstand-so/security/outstand-so-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

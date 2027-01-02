@@ -230,34 +230,59 @@ api_specs:
   url: https://artifacts.apis.io/tradeshift/openapi/tradeshift-tools-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "letsencrypt.org"
-  - 0 issue "amazon.com"
+- bimi: false
+  caa:
   - 0 issue "digicert.com"
   - 0 issue "globalsign.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: tradeshift.com
+  mta_sts: false
+  mx: 7
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - globalsign
+  - google
+  - postman
+  - stripe
 hosts:
-- cert_expires: Oct 26 22:30:36 2026 GMT
+- cert_expires: Feb 24 00:20:01 2027 GMT
   host: tradeshift.com
   hsts: true
   hsts_max_age: 31536001
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 29 04:43:14 2026 GMT
+- cert_expires: Jun 11 14:46:46 2027 GMT
   host: developers.tradeshift.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 26 05:37:34 2026 GMT
+- cert_expires: Feb 23 03:43:56 2027 GMT
   host: api.tradeshift.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -272,7 +297,8 @@ slug: tradeshift-domain-security
 source_filename: tradeshift-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: tradeshift.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 26 22:30:36 2026 GMT\n  hsts: true\n  hsts_max_age: 31536001\n- host: developers.tradeshift.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 04:43:14 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.tradeshift.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 26 05:37:34 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: tradeshift.com\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"globalsign.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: tradeshift.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 24 00:20:01 2027 GMT\n  hsts: true\n  hsts_max_age: 31536001\n- host: developers.tradeshift.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 11 14:46:46 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.tradeshift.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 03:43:56 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: tradeshift.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n\
+  \  - globalsign\n  - google\n  - postman\n  - stripe\n  mx: 7\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/tradeshift/security/tradeshift-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

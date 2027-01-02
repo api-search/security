@@ -36,10 +36,10 @@ summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Company
 - Fulfillment
-- Ecommerce
+- E-Commerce
 - Logistics
 - Warehousing
-- Inventory Management
+- Inventory
 - Order Management
 - Supply Chain
 ---

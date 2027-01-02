@@ -176,12 +176,6 @@ api_specs:
   slug: microsoft-azure-express-route-expressroute-circuits-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-express-route/openapi/microsoft-azure-express-route-expressroute-circuits-api-openapi.yml
-- filename: microsoft-azure-express-route-operations-api-openapi.yml
-  format: yaml
-  label: Azure ExpressRoute Operations API
-  slug: microsoft-azure-express-route-operations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-express-route/openapi/microsoft-azure-express-route-operations-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

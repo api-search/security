@@ -135,6 +135,36 @@ api_specs:
   slug: shodan-utility-methods-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/shodan/openapi/shodan-utility-methods-api-openapi.yml
+- filename: shodan-if-you-have-the-name-of-a-specific-software-product-and-want-to-check-if-there-are-any-common-platform-enumeration-cpe-entries-that-have-vulnerabilities-cve-attached-and-are-related-to-your-product-then-this-endpoint-is-just-for-you-api-openapi.yml
+  format: yaml
+  label: Shodan If you have the name of a specific software product and want to check if there are any Common Platform Enumeration (CPE) entries that have vulnerabilities (CVE) attached and are related to your product, then this endpoint is just for you. API
+  slug: shodan-if-you-have-the-name-of-a-specific-software-product-and-want-to-check-if-there-are-any-common-platform-enumeration-cpe-entries-that-have-vulnerabilities-cve-attached-and-are-related-to-your-product-then-this-endpoint-is-just-for-you-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-if-you-have-the-name-of-a-specific-software-product-and-want-to-check-if-there-are-any-common-platform-enumeration-cpe-entries-that-have-vulnerabilities-cve-attached-and-are-related-to-your-product-then-this-endpoint-is-just-for-you-api-openapi.yml
+- filename: shodan-this-endpoint-delivers-detailed-information-on-a-particular-cve-when-you-provide-its-unique-cve-id-api-openapi.yml
+  format: yaml
+  label: Shodan This endpoint delivers detailed information on a particular CVE when you provide its unique CVE ID. API
+  slug: shodan-this-endpoint-delivers-detailed-information-on-a-particular-cve-when-you-provide-its-unique-cve-id-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-this-endpoint-delivers-detailed-information-on-a-particular-cve-when-you-provide-its-unique-cve-id-api-openapi.yml
+- filename: shodan-this-endpoint-delivers-detailed-information-on-a-particular-euvd-when-you-provide-its-unique-euvd-id-api-openapi.yml
+  format: yaml
+  label: Shodan This endpoint delivers detailed information on a particular EUVD when you provide its unique EUVD ID. API
+  slug: shodan-this-endpoint-delivers-detailed-information-on-a-particular-euvd-when-you-provide-its-unique-euvd-id-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-this-endpoint-delivers-detailed-information-on-a-particular-euvd-when-you-provide-its-unique-euvd-id-api-openapi.yml
+- filename: shodan-this-endpoint-delivers-detailed-information-on-a-particular-ghsa-when-you-provide-its-unique-ghsa-id-api-openapi.yml
+  format: yaml
+  label: Shodan This endpoint delivers detailed information on a particular GHSA when you provide its unique GHSA ID. API
+  slug: shodan-this-endpoint-delivers-detailed-information-on-a-particular-ghsa-when-you-provide-its-unique-ghsa-id-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-this-endpoint-delivers-detailed-information-on-a-particular-ghsa-when-you-provide-its-unique-ghsa-id-api-openapi.yml
+- filename: shodan-this-endpoint-is-tailored-for-searches-based-on-product-name-or-specific-cpe23-allowing-you-to-retrieve-relevant-cve-information-api-openapi.yml
+  format: yaml
+  label: Shodan This endpoint is tailored for searches based on product name or specific CPE23, allowing you to retrieve relevant CVE information. API
+  slug: shodan-this-endpoint-is-tailored-for-searches-based-on-product-name-or-specific-cpe23-allowing-you-to-retrieve-relevant-cve-information-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/shodan/openapi/shodan-this-endpoint-is-tailored-for-searches-based-on-product-name-or-specific-cpe23-allowing-you-to-retrieve-relevant-cve-information-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

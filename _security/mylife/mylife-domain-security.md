@@ -1,20 +1,32 @@
 ---
 description: ''
 domains:
-- caa:
-  - 0 issue "comodoca.com"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "sectigo.com"
-  - 0 issue "trust-provider.com"
+- bimi: false
+  caa:
   - 0 issue "usertrust.com"
   - 0 issue "amazon.com"
+  - 0 issue "amazonaws.com"
+  - 0 issue "amazontrust.com"
+  - 0 issue "awstrust.com"
+  - 0 issue "comodoca.com"
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: stopbreathethink.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
 - host: stopbreathethink.com
   https: false
+  https_record:
+    present: false
 hosts_probed: 1
 kind: domain-security
 layout: security
@@ -28,7 +40,7 @@ slug: mylife-domain-security
 source_filename: mylife-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: stopbreathethink.com\n  https: false\ndomains:\n- domain: stopbreathethink.com\n  dnssec: false\n  caa:\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"trust-provider.com\"\n  - 0 issue \"usertrust.com\"\n  - 0 issue \"amazon.com\"\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: stopbreathethink.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: stopbreathethink.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"usertrust.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"comodoca.com\"\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/mylife/security/mylife-domain-security.yml
 summary_line: no transport/DNS hardening detected
 tags:

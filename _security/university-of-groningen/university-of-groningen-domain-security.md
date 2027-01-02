@@ -40,36 +40,29 @@ description: ''
 domains:
 - caa: []
   dmarc: true
-  dmarc_policy: none
+  dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-12'
+    published: false
   dnssec: false
   domain: rug.nl
   spf: true
-- caa:
-  - 0 issuewild "harica.gr"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "harica.gr"
-  - 0 iodef "mailto:knawnet@knaw.nl"
-  dmarc: true
-  dmarc_policy: quarantine
-  dnssec: true
-  domain: dataverse.nl
-  spf: true
 hosts:
-- cert_expires: Dec  1 08:48:18 2026 GMT
+- cert_expires: Jun 12 14:08:12 2027 GMT
   host: www.rug.nl
   hsts: true
   hsts_max_age: 31536000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Aug 27 00:12:47 2026 GMT
-  host: pure.rug.nl
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Nov 26 12:19:21 2026 GMT
-  host: dataverse.nl
+- cert_expires: Jun 12 10:24:40 2027 GMT
+  host: signon.rug.nl
   hsts: true
   hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
+- cert_expires: Feb 20 05:03:21 2027 GMT
+  host: pure.rug.nl
+  hsts: null
   https: true
   tls_version: TLSv1.3
 hosts_probed: 3
@@ -78,16 +71,16 @@ layout: security
 method: probed
 name: University of Groningen Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for University of Groningen, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for University of Groningen, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: University of Groningen
 provider_slug: university-of-groningen
 slug: university-of-groningen-domain-security
 source_filename: university-of-groningen-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.rug.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  1 08:48:18 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: pure.rug.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 27 00:12:47 2026 GMT\n  hsts: null\n- host: dataverse.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 26 12:19:21 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: rug.nl\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: dataverse.nl\n  dnssec: true\n  caa:\n  - 0 issuewild \"harica.gr\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"harica.gr\"\n  - 0 iodef \"mailto:knawnet@knaw.nl\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.rug.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 12 14:08:12 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: signon.rug.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 12 10:24:40 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: pure.rug.nl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 05:03:21 2027 GMT\n  hsts: null\ndomains:\n- domain: rug.nl\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/university-of-groningen/security/university-of-groningen-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Education
 - Higher Education

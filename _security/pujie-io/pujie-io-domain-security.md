@@ -53,8 +53,8 @@ tags:
 - Wear OS
 - Watch Faces
 - Android
-- Smartwatches
+- Smart Watches
 - Design Tools
-- AI Assistants
+- AI Assistant
 - MCP
 ---

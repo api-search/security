@@ -4,55 +4,55 @@ api_key_in: []
 api_specs:
 - filename: distyra-authentication-api-openapi.yml
   format: yaml
-  label: Brightfield Software Authentication API
+  label: Distyra Authentication API
   slug: distyra-authentication-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-authentication-api-openapi.yml
 - filename: distyra-billing-api-openapi.yml
   format: yaml
-  label: Brightfield Software Billing API
+  label: Distyra Billing API
   slug: distyra-billing-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-billing-api-openapi.yml
 - filename: distyra-catalog-api-openapi.yml
   format: yaml
-  label: Brightfield Software Catalog API
+  label: Distyra Catalog API
   slug: distyra-catalog-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-catalog-api-openapi.yml
 - filename: distyra-connect-api-openapi.yml
   format: yaml
-  label: Brightfield Software Connect API
+  label: Distyra Connect API
   slug: distyra-connect-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-connect-api-openapi.yml
 - filename: distyra-enrichment-api-openapi.yml
   format: yaml
-  label: Brightfield Software Enrichment API
+  label: Distyra Enrichment API
   slug: distyra-enrichment-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-enrichment-api-openapi.yml
 - filename: distyra-feedback-api-openapi.yml
   format: yaml
-  label: Brightfield Software Feedback API
+  label: Distyra Feedback API
   slug: distyra-feedback-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-feedback-api-openapi.yml
 - filename: distyra-system-api-openapi.yml
   format: yaml
-  label: Brightfield Software System API
+  label: Distyra System API
   slug: distyra-system-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-system-api-openapi.yml
 - filename: distyra-underwriting-api-openapi.yml
   format: yaml
-  label: Brightfield Software Underwriting API
+  label: Distyra Underwriting API
   slug: distyra-underwriting-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-underwriting-api-openapi.yml
 - filename: distyra-webhooks-api-openapi.yml
   format: yaml
-  label: Brightfield Software Webhooks API
+  label: Distyra Webhooks API
   slug: distyra-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/distyra/openapi/distyra-webhooks-api-openapi.yml
@@ -63,11 +63,11 @@ kind: authentication
 layout: security
 mechanism_count: 1
 method: derived
-name: Brightfield Software Authentication
+name: Distyra Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Brightfield Software secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
-provider_name: Brightfield Software
+overview: Distyra secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.
+provider_name: Distyra
 provider_slug: distyra
 scheme_count: 1
 schemes:
@@ -89,4 +89,7 @@ tags:
 - Banking
 - Fintech
 - European
+- Open Banking
+- PSD2
+- Transaction Enrichment
 ---

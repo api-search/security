@@ -37,7 +37,7 @@ tags:
 - Artificial Intelligence
 - Transcription
 - Court Reporting
-- Legal Technology
+- Legal Tech
 - Speech Recognition
 - Y Combinator
 ---

@@ -36,7 +36,7 @@ tags:
 - Company
 - Skincare
 - Consumer Health
-- Mobile Apps
+- Mobile App
 - Beauty Tech
 - Real-World Evidence
 - Health Tracking

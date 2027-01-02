@@ -38,54 +38,98 @@ api_specs:
   url: https://artifacts.apis.io/wunderkind/openapi/wunderkind-wunderhook-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: false
   domain: wunderkind.co
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - facebook
+  - google
+  - microsoft
+  - slack
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: wknd.ai
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Sep 16 18:11:16 2026 GMT
+- cert_expires: Mar 12 19:15:55 2027 GMT
   host: www.wunderkind.co
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 19 17:30:28 2026 GMT
+- cert_expires: Feb 15 01:39:22 2027 GMT
   host: developer.wunderkind.co
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 17 08:01:03 2026 GMT
-  host: api.wunderkind.co
+- cert_expires: Feb  7 07:02:54 2027 GMT
+  host: api.wknd.ai
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- host: api.wknd.ai
-  hsts: false
-  https: true
-  note: Serves HTTP/2 over TLS (404 on /); no Strict-Transport-Security header observed.
-  tls_version: null
-hosts_probed: 4
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Wunderkind Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Wunderkind, probed live across 4 host(s) and 2 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Wunderkind, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Wunderkind
 provider_slug: wunderkind
 slug: wunderkind-domain-security
 source_filename: wunderkind-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.wunderkind.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 18:11:16 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.wunderkind.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 19 17:30:28 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.wunderkind.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 17 08:01:03 2026 GMT\n  hsts: null\n- host: api.wknd.ai\n  https: true\n  tls_version: null\n  hsts: false\n  note: Serves HTTP/2 over TLS (404 on /); no Strict-Transport-Security header observed.\ndomains:\n- domain: wunderkind.co\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: wknd.ai\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.wunderkind.co\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 19:15:55 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.wunderkind.co\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 01:39:22 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.wknd.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 07:02:54 2027 GMT\n  hsts: null\ndomains:\n- domain: wunderkind.co\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n\
+  \  - docusign\n  - facebook\n  - google\n  - microsoft\n  - slack\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: wknd.ai\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/wunderkind/security/wunderkind-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

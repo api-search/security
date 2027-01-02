@@ -33,7 +33,7 @@ tags:
 - Artificial Intelligence
 - Developer Productivity
 - Engineering Management
-- Changelogs
+- Changelog
 - Reporting
 - Y Combinator
 ---

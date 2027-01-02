@@ -55,6 +55,6 @@ tags:
 - Marine
 - Marketplace
 - Brokerage
-- Data Feeds
+- Data Feed
 - MCP
 ---

@@ -188,30 +188,6 @@ api_specs:
   slug: commsharbor-x402-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-x402-api-openapi.yml
-- filename: commsharbor-aws-api-openapi.yml
-  format: yaml
-  label: CommsHarbor Aws API
-  slug: commsharbor-aws-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-aws-api-openapi.yml
-- filename: commsharbor-invitations-api-openapi.yml
-  format: yaml
-  label: CommsHarbor Invitations API
-  slug: commsharbor-invitations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-invitations-api-openapi.yml
-- filename: commsharbor-messages-api-openapi.yml
-  format: yaml
-  label: CommsHarbor Messages API
-  slug: commsharbor-messages-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-messages-api-openapi.yml
-- filename: commsharbor-preferences-api-openapi.yml
-  format: yaml
-  label: CommsHarbor Preferences API
-  slug: commsharbor-preferences-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/commsharbor/openapi/commsharbor-preferences-api-openapi.yml
 auth_types:
 - http
 description: ''

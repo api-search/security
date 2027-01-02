@@ -1,69 +1,55 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: arine.io
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - slack
 hosts:
-- cert_expires: Oct  7 01:22:20 2026 GMT
+- cert_expires: Feb  2 11:37:59 2027 GMT
   host: www.arine.io
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 12 23:59:59 2026 GMT
-  host: api.arine.io
-  hsts: false
-  https: true
-  note: AWS API Gateway; every probed path returns HTTP 403 ForbiddenException to anonymous callers
-  tls_version: TLSv1.3
-- cert_expires: Oct 12 23:59:59 2026 GMT
-  host: app.arine.io
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  hsts_preload: true
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Sep 20 02:36:30 2026 GMT
-  host: docs.arine.io
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  hsts_preload: true
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct  6 01:52:56 2026 GMT
-  host: blog.arine.io
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct  7 14:34:31 2026 GMT
-  host: go.arine.io
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 6
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Arine Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Arine, probed live across 6 host(s) and 1 registrable domain(s). 6 host(s) serve HTTPS (up to TLSv1.3); 5 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Arine, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Arine
 provider_slug: arine
 slug: arine-domain-security
 source_filename: arine-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.arine.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 01:22:20 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.arine.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 12 23:59:59 2026 GMT\n  hsts: false\n  note: AWS API Gateway; every probed path returns HTTP 403 ForbiddenException to\n    anonymous callers\n- host: app.arine.io\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 12 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  hsts_preload: true\n- host: docs.arine.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 20 02:36:30 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  hsts_preload: true\n- host: blog.arine.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 01:52:56 2026 GMT\n  hsts: true\n\
-  \  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n- host: go.arine.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 14:34:31 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: arine.io\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\nfindings:\n- No CAA records published for arine.io — any CA may issue for the domain.\n- DMARC policy is p=quarantine rather than p=reject.\n- No /.well-known/security.txt (RFC 9116) on any Arine host.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.arine.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  2 11:37:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: arine.io\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - slack\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/arine/security/arine-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

@@ -26,40 +26,59 @@ api_specs:
   url: https://artifacts.apis.io/vidmob/openapi/vidmob-workspaces-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "godaddy.com"
-  - 0 issue "letsencrypt.org"
+- bimi: false
+  caa:
   - 0 issue "pki.goog"
   - 0 iodef "mailto:admin@vidmob.com"
   - 0 issue "amazon.com"
+  - 0 issue "godaddy.com"
+  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: vidmob.com
+  mta_sts: false
+  mx: 4
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: quarantine
-  dnssec: false
-  domain: readme.io
-  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - openai
+  - postman
 hosts:
-- cert_expires: Oct  9 04:59:17 2026 GMT
+- cert_expires: Feb  4 06:28:18 2027 GMT
   host: vidmob.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  9 13:12:37 2026 GMT
-  host: vidmob-api-docs.readme.io
-  hsts: true
-  hsts_max_age: 31536000
+- cert_expires: Apr 23 22:51:44 2027 GMT
+  host: help.vidmob.com
+  hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov  7 22:44:20 2026 GMT
-  host: public-api.vidmob.com
+- cert_expires: Apr 23 22:51:44 2027 GMT
+  host: mcp.vidmob.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -67,14 +86,15 @@ layout: security
 method: probed
 name: VidMob Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for VidMob, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for VidMob, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: VidMob
 provider_slug: vidmob
 slug: vidmob-domain-security
 source_filename: vidmob-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-05'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: vidmob.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 04:59:17 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: vidmob-api-docs.readme.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  9 13:12:37 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: public-api.vidmob.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  7 22:44:20 2026 GMT\n  hsts: null\ndomains:\n- domain: vidmob.com\n  dnssec: false\n  caa:\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  - 0 iodef \"mailto:admin@vidmob.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: readme.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: vidmob.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 06:28:18 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: help.vidmob.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 23 22:51:44 2027 GMT\n  hsts: false\n- host: mcp.vidmob.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 23 22:51:44 2027 GMT\n  hsts: null\ndomains:\n- domain: vidmob.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 iodef \"mailto:admin@vidmob.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n\
+  \  - openai\n  - postman\n  mx: 4\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/vidmob/security/vidmob-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

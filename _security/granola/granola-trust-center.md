@@ -60,12 +60,6 @@ api_specs:
   slug: granola-webhook-endpoints-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/granola/openapi/granola-webhook-endpoints-api-openapi.yml
-- filename: granola-trigger-inbox-api-api-openapi.yml
-  format: yaml
-  label: Granola Trigger Inbox API
-  slug: granola-trigger-inbox-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/granola/openapi/granola-trigger-inbox-api-api-openapi.yml
 certification_count: 3
 certifications:
 - SOC 2

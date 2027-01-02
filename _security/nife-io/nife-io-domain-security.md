@@ -62,7 +62,7 @@ tags:
 - Edge Computing
 - Kubernetes
 - Multi-Cloud
-- Model Context Protocol
+- MCP
 - DevOps
 - Cloud Cost Management
 ---

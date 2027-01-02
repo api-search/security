@@ -44,7 +44,7 @@ source_yaml_url: https://artifacts.apis.io/xplor-pay/authentication/xplor-pay-au
 summary_line: 2 schemes
 tags:
 - Embedded Payments
-- PayFac as a Service
+- PayFac-as-a-Service
 - Merchant Solutions
 - Vertical SaaS
 ---

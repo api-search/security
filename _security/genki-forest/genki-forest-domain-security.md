@@ -8,42 +8,50 @@ api_specs:
   url: https://artifacts.apis.io/genki-forest/openapi/genki-forest-open-platform-swagger.json
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: yuanqisenlin.com
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct 26 23:59:59 2026 GMT
-  host: www.yuanqisenlin.com
-  hsts: true
-  hsts_max_age: 631138519
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Oct 26 23:59:59 2026 GMT
+- host: www.yuanqisenlin.com
+  https: false
+  https_record:
+    present: false
+- cert_expires: Apr 29 23:59:59 2027 GMT
   host: open.yuanqisenlin.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 15724800
+  hsts: null
   https: true
-  note: 'HSTS is served on this host but the automated probe recorded null because GET / returns 405 Method Not Allowed (the gateway root accepts POST only). Header observed verbatim on that 405 response: Strict-Transport-Security: max-age=15724800; includeSubDomains.'
-  tls_version: TLSv1.2
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Genki Forest Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Genki Forest, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.2); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Genki Forest, probed live across 2 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: Genki Forest
 provider_slug: genki-forest
 slug: genki-forest-domain-security
 source_filename: genki-forest-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.yuanqisenlin.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 26 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 631138519\n- host: open.yuanqisenlin.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Oct 26 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 15724800\n  hsts_include_subdomains: true\n  note: >-\n    HSTS is served on this host but the automated probe recorded null because GET / returns\n    405 Method Not Allowed (the gateway root accepts POST only). Header observed verbatim on\n    that 405 response: Strict-Transport-Security: max-age=15724800; includeSubDomains.\ndomains:\n- domain: yuanqisenlin.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.yuanqisenlin.com\n  https_record:\n    present: false\n  https: false\n- host: open.yuanqisenlin.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 29 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: yuanqisenlin.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/genki-forest/security/genki-forest-domain-security.yml
-summary_line: TLSv1.2 · HSTS
+summary_line: TLSv1.3
 tags:
 - Company
 - Beverages

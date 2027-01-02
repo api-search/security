@@ -85,4 +85,8 @@ tags:
 - JAX
 - SDK
 - Data Center
+- Analog
+- Signal Processing
+- Data Converters
+- ASIC
 ---

@@ -99,7 +99,7 @@ tags:
 - Blender
 - 3D Rendering
 - GPU Compute
-- Sandboxes
+- Sandbox
 - MCP
 - AI Agents
 - Synthetic Data

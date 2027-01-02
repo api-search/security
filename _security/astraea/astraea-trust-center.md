@@ -15,7 +15,7 @@ slug: astraea-trust-center
 source_filename: astraea-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-07'\nmethod: searched\nprobe: true\nsource: https://www.tryastraea.com/security\nurl: https://www.tryastraea.com/security\ncertifications:\n- SOC 2\n- HIPAA\nevidence:\n- source: https://www.tryastraea.com/security\n  keywords:\n  - soc 2\n  - hipaa\n  - trust center\n"
+source_yaml: "generated: '2026-12-14'\nmethod: searched\nprobe: true\nsource: https://www.tryastraea.com/security\nurl: https://www.tryastraea.com/security\ncertifications:\n- SOC 2\n- HIPAA\nevidence:\n- source: https://www.tryastraea.com/security\n  keywords:\n  - soc 2\n  - hipaa\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/astraea/security/astraea-trust-center.yml
 summary_line: SOC 2, HIPAA
 tags:

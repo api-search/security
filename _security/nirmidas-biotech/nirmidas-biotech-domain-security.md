@@ -1,24 +1,30 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: nirmidas.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
 - host: www.nirmidas.com
   hsts: null
-  http_to_https_redirect: 301
   https: true
-  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1082)'
-  tls_certificate:
-    days_expired_at_probe: 67
-    expired: true
-    issuer: C=CN, O=WoTrus CA Limited, CN=WoTrus DV Server CA
-    not_after: '2026-06-20'
-    not_before: '2025-05-20'
-    subject: CN=www.nirmidas.com
+  https_record:
+    present: false
+  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1130)'
 hosts_probed: 1
 kind: domain-security
 layout: security
@@ -32,8 +38,7 @@ slug: nirmidas-biotech-domain-security
 source_filename: nirmidas-biotech-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.nirmidas.com\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has\n    expired (_ssl.c:1082)'\n  hsts: null\n  tls_certificate:\n    subject: CN=www.nirmidas.com\n    issuer: 'C=CN, O=WoTrus CA Limited, CN=WoTrus DV Server CA'\n    not_before: '2025-05-20'\n    not_after: '2026-06-20'\n    expired: true\n    days_expired_at_probe: 67\n  http_to_https_redirect: 301\ndomains:\n- domain: nirmidas.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\nnotes: >-\n  MATERIAL FINDING — the public website of Nirmidas Biotech cannot be reached by a standards-compliant\n  HTTPS client. The leaf certificate served on www.nirmidas.com and nirmidas.com expired on 2026-06-20\n  and was still being served on 2026-08-26, so every browser and every automated client presents or\n  raises a certificate error\
-  \ before any content is delivered. Every probe recorded in this repository\n  therefore had to disable certificate verification. Compounding it, the issuing CA is WoTrus CA Limited\n  (the successor of WoSign), whose roots are distrusted by the major browser trust stores — so even a\n  freshly reissued certificate from the same chain would not validate. The hosting is Alibaba/Wanwang\n  (www.nirmidas.com resolves via wh-au3su8zmnldkkubdddb.my3w.com to 198.11.174.219). No HSTS header is\n  served, DNSSEC is not enabled, no CAA records are published, and there is no DMARC record; an SPF\n  record is present.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.nirmidas.com\n  https_record:\n    present: false\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has\n    expired (_ssl.c:1130)'\n  hsts: null\ndomains:\n- domain: nirmidas.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/nirmidas-biotech/security/nirmidas-biotech-domain-security.yml
 summary_line: no transport/DNS hardening detected
 tags:

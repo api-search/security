@@ -1,54 +1,54 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: hijojo-partners.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: quarantine
-  dnssec: false
-  domain: hijojo.com
-  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - openai
 hosts:
-- cert_expires: Oct 16 23:59:59 2026 GMT
+- cert_expires: Mar 18 23:59:59 2027 GMT
   host: www.hijojo-partners.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h2
+    - h3
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Dec 29 14:59:00 2026 GMT
-  host: www.hijojo.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  include_subdomains: false
-  tls_version: TLSv1.3
-- cert_expires: Dec 29 14:59:00 2026 GMT
-  host: members.hijojo.com
-  hsts: true
-  hsts_max_age: 31556952
-  https: true
-  include_subdomains: true
-  tls_version: TLSv1.3
-hosts_probed: 3
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: HiJoJo Partners Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for HiJoJo Partners, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for HiJoJo Partners, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: HiJoJo Partners
 provider_slug: hijojo-partners
 slug: hijojo-partners-domain-security
 source_filename: hijojo-partners-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.hijojo-partners.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 16 23:59:59 2026 GMT\n  hsts: false\n- host: www.hijojo.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 29 14:59:00 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  include_subdomains: false\n- host: members.hijojo.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 29 14:59:00 2026 GMT\n  hsts: true\n  hsts_max_age: 31556952\n  include_subdomains: true\ndomains:\n- domain: hijojo-partners.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: hijojo.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\nnote: 'Extended beyond the apis.yml Website host: the retail platform (www.hijojo.com)\n  and the authenticated member application (members.hijojo.com) were probed directly\n  on 2026-08-22. Both\
-  \ serve HSTS; the corporate Webflow site does not. hijojo-partners.com\n  publishes SPF but no DMARC record; hijojo.com publishes DMARC p=quarantine. Neither\n  domain is DNSSEC-signed and neither publishes a CAA record.'\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.hijojo-partners.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    - h3\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 18 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: hijojo-partners.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - openai\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/hijojo-partners/security/hijojo-partners-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3
 tags:
 - Company
 - Financial Services

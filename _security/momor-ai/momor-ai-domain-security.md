@@ -51,6 +51,6 @@ tags:
 - LLM Router
 - AI Workflows
 - Workflow Automation
-- Large Language Models
-- OpenAI Compatible
+- LLM
+- OpenAI-Compatible
 ---

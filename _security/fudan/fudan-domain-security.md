@@ -20,57 +20,58 @@ api_specs:
   url: https://artifacts.apis.io/fudan/openapi/fudan-identity-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
   domain: fudan.edu.cn
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
 - cert_expires: Apr 10 23:59:59 2027 GMT
   host: www.fudan.edu.cn
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Apr 10 23:59:59 2027 GMT
-  host: dvn.fudan.edu.cn
-  hsts: false
-  https: true
-  note: Now serves only a meta-refresh redirect to https://rdr.fudan.edu.cn/datahome/ (probed 2026-08-30).
-  tls_version: TLSv1.3
-- cert_expires: Apr 10 23:59:59 2027 GMT
-  host: id.fudan.edu.cn
-  hsts: false
-  https: true
-  note: OpenID Connect provider. Discovery document and JWKS served without authentication.
-  tls_version: TLSv1.2+
 - cert_expires: Apr 10 23:59:59 2027 GMT
   host: idpfudan.fudan.edu.cn
   hsts: false
   https: true
-  note: Shibboleth SAML 2.0 identity provider registered in CARSI/eduGAIN. SOAP attribute query on port 8443.
+  https_record:
+    present: false
   tls_version: TLSv1.2
 - cert_expires: Apr 10 23:59:59 2027 GMT
   host: rdr.fudan.edu.cn
   hsts: false
   https: true
-  note: Research data platform. Replaced dvn.fudan.edu.cn.
-  tls_version: TLSv1.2+
-hosts_probed: 5
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Fudan University Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Fudan University, probed live across 5 host(s) and 1 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Fudan University, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Fudan University
 provider_slug: fudan
 slug: fudan-domain-security
 source_filename: fudan-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "x-method: derived\ngenerated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.fudan.edu.cn\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 10 23:59:59 2027 GMT\n  hsts: null\n- host: dvn.fudan.edu.cn\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 10 23:59:59 2027 GMT\n  hsts: false\n  note: Now serves only a meta-refresh redirect to https://rdr.fudan.edu.cn/datahome/ (probed 2026-08-30).\n- host: id.fudan.edu.cn\n  https: true\n  tls_version: TLSv1.2+\n  cert_expires: Apr 10 23:59:59 2027 GMT\n  hsts: false\n  note: OpenID Connect provider. Discovery document and JWKS served without authentication.\n- host: idpfudan.fudan.edu.cn\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr 10 23:59:59 2027 GMT\n  hsts: false\n  note: Shibboleth SAML 2.0 identity provider registered in CARSI/eduGAIN. SOAP attribute query on port\n    8443.\n- host: rdr.fudan.edu.cn\n  https: true\n  tls_version:\
-  \ TLSv1.2+\n  cert_expires: Apr 10 23:59:59 2027 GMT\n  hsts: false\n  note: Research data platform. Replaced dvn.fudan.edu.cn.\ndomains:\n- domain: fudan.edu.cn\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\nmodified: '2026-08-30'\nnote: Hosts added 2026-08-30 by the university pipeline after the identity and research-data surfaces\n  were probed. dvn.fudan.edu.cn is retained because it still resolves, but it now only meta-refreshes\n  to rdr.fudan.edu.cn.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.fudan.edu.cn\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 10 23:59:59 2027 GMT\n  hsts: null\n- host: idpfudan.fudan.edu.cn\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr 10 23:59:59 2027 GMT\n  hsts: false\n- host: rdr.fudan.edu.cn\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 10 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: fudan.edu.cn\n  dnssec: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/fudan/security/fudan-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

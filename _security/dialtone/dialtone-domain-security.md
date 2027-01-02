@@ -39,6 +39,6 @@ tags:
 - Artificial Intelligence
 - Enterprise
 - Workflow Automation
-- Integrations
+- Integration
 - Y Combinator
 ---

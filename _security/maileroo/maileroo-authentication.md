@@ -15,6 +15,12 @@ api_specs:
   slug: maileroo-scheduled-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/maileroo/openapi/maileroo-scheduled-api-openapi.yml
+- filename: maileroo-openapi-generated.yml
+  format: yaml
+  label: Maileroo API
+  slug: maileroo-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/maileroo/openapi/_ae-authored/maileroo-openapi-generated.yml
 auth_types:
 - apiKey
 - http
@@ -51,7 +57,10 @@ source_yaml_url: https://artifacts.apis.io/maileroo/authentication/maileroo-auth
 summary_line: apiKey/http · 2 schemes
 tags:
 - Email
+- Email API
 - Email Delivery
+- Email Testing
+- Inbound Email
 - Marketing Email
 - SMTP
 - Transactional Email

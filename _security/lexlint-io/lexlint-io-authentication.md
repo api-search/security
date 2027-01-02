@@ -1,13 +1,6 @@
 ---
 anonymous_access: false
 api_key_in: []
-api_specs:
-- filename: mcp-openapi.yaml
-  format: yaml
-  label: LexLint API
-  slug: lexlint-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/lexlint-io/openapi/mcp-openapi.yaml
 auth_types: []
 description: LexLint authentication
 kind: authentication

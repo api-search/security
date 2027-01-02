@@ -62,60 +62,50 @@ api_specs:
   url: https://artifacts.apis.io/nuvemshop/openapi/nuvemshop-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: tiendanube.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:_spf.tiendanube_com._d.easydmarc.pro ~all
-- caa: []
-  dmarc: true
-  dmarc_policy: quarantine
-  dnssec: false
-  domain: nuvemshop.com.br
-  spf: true
-  spf_record: v=spf1 include:_spf.nuvemshop_com_br._d.easydmarc.pro include:registrarmail.net ~all
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - openai
 hosts:
-- cert_expires: Oct 10 08:15:08 2026 GMT
-  host: api.tiendanube.com
-  hsts: false
-  hsts_max_age: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Aug 22 07:31:38 2026 GMT
-  host: tiendanube.com
-  hsts: false
-  hsts_max_age: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Aug 22 06:31:23 2026 GMT
+- cert_expires: Feb 15 10:35:37 2027 GMT
   host: www.tiendanube.com
   hsts: false
-  hsts_max_age: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Aug 24 17:55:29 2026 GMT
-  host: nuvemshop.com.br
-  hsts: false
-  hsts_max_age: null
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 4
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Nuvemshop / Tiendanube Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Nuvemshop / Tiendanube, probed live across 4 host(s) and 2 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Nuvemshop / Tiendanube, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Nuvemshop / Tiendanube
 provider_slug: nuvemshop
 slug: nuvemshop-domain-security
 source_filename: nuvemshop-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: api.tiendanube.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 10 08:15:08 2026 GMT\n  hsts: false\n  hsts_max_age: null\n- host: tiendanube.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 22 07:31:38 2026 GMT\n  hsts: false\n  hsts_max_age: null\n- host: www.tiendanube.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 22 06:31:23 2026 GMT\n  hsts: false\n  hsts_max_age: null\n- host: nuvemshop.com.br\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 24 17:55:29 2026 GMT\n  hsts: false\n  hsts_max_age: null\ndomains:\n- domain: tiendanube.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: 'v=spf1 include:_spf.tiendanube_com._d.easydmarc.pro ~all'\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: nuvemshop.com.br\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: 'v=spf1 include:_spf.nuvemshop_com_br._d.easydmarc.pro\
-  \ include:registrarmail.net ~all'\n  dmarc: true\n  dmarc_policy: quarantine\nnotes: >-\n  All probed hosts serve HTTPS over TLS 1.3. No HTTP Strict-Transport-Security\n  (HSTS) response header was observed on the apex, www, or API hosts at probe\n  time. Neither apex domain publishes CAA records or has DNSSEC (DS) enabled.\n  Both domains publish SPF (soft-fail ~all) and DMARC at policy=quarantine\n  (pct=100), managed via EasyDMARC.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.tiendanube.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 10:35:37 2027 GMT\n  hsts: false\ndomains:\n- domain: tiendanube.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - google\n  - openai\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/nuvemshop/security/nuvemshop-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -39,12 +39,6 @@ api_specs:
   slug: uspto-gov-decisions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/uspto-gov/openapi/uspto-gov-decisions-api-openapi.yml
-- filename: uspto-gov-documents-api-openapi.yml
-  format: yaml
-  label: USPTO Documents API
-  slug: uspto-gov-documents-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/uspto-gov/openapi/uspto-gov-documents-api-openapi.yml
 - filename: uspto-gov-enriched-citations-api-openapi.yml
   format: yaml
   label: USPTO Enriched Citations API
@@ -87,6 +81,12 @@ api_specs:
   slug: uspto-gov-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/uspto-gov/openapi/uspto-gov-status-api-openapi.yml
+- filename: uspto-gov-documents-api-openapi.yml
+  format: yaml
+  label: USPTO Documents API
+  slug: uspto-gov-documents-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/uspto-gov/openapi/uspto-gov-documents-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

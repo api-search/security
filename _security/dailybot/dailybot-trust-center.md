@@ -157,11 +157,11 @@ tags:
 - Company
 - Team Collaboration
 - Async Standups
-- Check-ins
+- Check-in
 - AI Agents
 - Productivity
 - Slack
 - Microsoft Teams
-- Webhooks
+- Webhook
 trust_url: https://www.dailybot.com/security/
 ---

@@ -51,31 +51,13 @@ api_specs:
   slug: blotato-video-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/blotato/openapi/blotato-video-api-openapi.yml
-- filename: blotato-media-api-openapi.yml
-  format: yaml
-  label: Blotato Media API
-  slug: blotato-media-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/blotato/openapi/blotato-media-api-openapi.yml
-- filename: blotato-posts-api-openapi.yml
-  format: yaml
-  label: Blotato Posts API
-  slug: blotato-posts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/blotato/openapi/blotato-posts-api-openapi.yml
-- filename: blotato-visuals-api-openapi.yml
-  format: yaml
-  label: Blotato Visuals API
-  slug: blotato-visuals-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/blotato/openapi/blotato-visuals-api-openapi.yml
 auth_types:
 - apiKey
 description: ''
 kind: authentication
 layout: security
 mechanism_count: 1
-method: derived
+method: searched
 name: Blotato Authentication
 name_suffix: Authentication
 oauth_flows: []
@@ -84,20 +66,26 @@ provider_name: Blotato
 provider_slug: blotato
 scheme_count: 1
 schemes:
-- description: API key generated in Blotato Settings > API. Sent in the blotato-api-key header on every request. Keys may include trailing '=' padding that must be preserved.
-  in: header
-  name: blotatoApiKey
+- in: header
+  name: apiKey
   parameter: blotato-api-key
   sources:
-  - openapi/blotato-openapi.yml
+  - openapi/blotato-accounts-api-openapi.yml
+  - openapi/blotato-analytics-api-openapi.yml
+  - openapi/blotato-automations-api-openapi.yml
+  - openapi/blotato-billing-api-openapi.yml
+  - openapi/blotato-comments-api-openapi.yml
+  - openapi/blotato-messaging-api-openapi.yml
+  - openapi/blotato-publishing-api-openapi.yml
+  - openapi/blotato-video-api-openapi.yml
   type: apiKey
 slug: blotato-authentication
 source_filename: blotato-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/blotato-openapi.yml\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\nschemes:\n- name: blotatoApiKey\n  type: apiKey\n  in: header\n  parameter: blotato-api-key\n  description: API key generated in Blotato Settings > API. Sent in the blotato-api-key header\n    on every request. Keys may include trailing '=' padding that must be preserved.\n  sources:\n  - openapi/blotato-openapi.yml\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nsource: https://help.blotato.com/api-and-mcp-concepts/authentication.md\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\nschemes:\n- name: apiKey\n  type: apiKey\n  in: header\n  parameter: blotato-api-key\n  sources:\n  - openapi/blotato-accounts-api-openapi.yml\n  - openapi/blotato-analytics-api-openapi.yml\n  - openapi/blotato-automations-api-openapi.yml\n  - openapi/blotato-billing-api-openapi.yml\n  - openapi/blotato-comments-api-openapi.yml\n  - openapi/blotato-messaging-api-openapi.yml\n  - openapi/blotato-publishing-api-openapi.yml\n  - openapi/blotato-video-api-openapi.yml\ndocs: https://help.blotato.com/api-and-mcp-concepts/authentication.md\nnotes: Keys are generated at Settings > API and need a paid plan. The MCP server also accepts OAuth and the same\n  key as a Bearer token.\n"
 source_yaml_url: https://artifacts.apis.io/blotato/authentication/blotato-authentication.yml
-summary_line: apiKey · 1 scheme
+summary_line: apiKey · header apiKey · 1 scheme
 tags:
 - Social Media
 - Publishing

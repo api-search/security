@@ -76,5 +76,10 @@ tags:
 - SCIM Provisioning
 - Webhook
 - A2A
+- Gifting
+- B2B
+- Sales Enablement
+- Artificial Intelligence
+- Personalization
 trust_url: ''
 ---

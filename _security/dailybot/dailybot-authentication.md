@@ -184,10 +184,10 @@ tags:
 - Company
 - Team Collaboration
 - Async Standups
-- Check-ins
+- Check-in
 - AI Agents
 - Productivity
 - Slack
 - Microsoft Teams
-- Webhooks
+- Webhook
 ---

@@ -74,28 +74,48 @@ api_specs:
   url: https://artifacts.apis.io/loconav/openapi/loconav-video-telematics-vt-videos-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: loconav.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
+  - postman
 hosts:
-- cert_expires: Dec 30 23:59:59 2026 GMT
+- cert_expires: May 17 23:59:59 2027 GMT
   host: loconav.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
-- cert_expires: Sep 24 18:19:11 2026 GMT
+- cert_expires: Jan 24 09:58:41 2027 GMT
   host: developers.loconav.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov 27 23:59:59 2026 GMT
+- cert_expires: Apr 14 23:59:59 2027 GMT
   host: api.a.loconav.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
@@ -110,7 +130,7 @@ slug: loconav-domain-security
 source_filename: loconav-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: loconav.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Dec 30 23:59:59 2026 GMT\n  hsts: false\n- host: developers.loconav.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 24 18:19:11 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.a.loconav.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 27 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: loconav.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: loconav.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 17 23:59:59 2027 GMT\n  hsts: false\n- host: developers.loconav.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 09:58:41 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.a.loconav.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr 14 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: loconav.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - microsoft\n  - postman\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/loconav/security/loconav-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:

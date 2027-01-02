@@ -260,6 +260,12 @@ api_specs:
   slug: openrouter-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/openrouter/openapi/openrouter-workspaces-api-openapi.yml
+- filename: openrouter-provider-routing-api-openapi.yml
+  format: yaml
+  label: OpenRouter Provider Routing API
+  slug: openrouter-provider-routing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/openrouter/openapi/openrouter-provider-routing-api-openapi.yml
 - filename: openrouter-chat-completions-api-openapi.yml
   format: yaml
   label: OpenRouter Chat Completions API

@@ -4,12 +4,6 @@ api_key_in:
 - header
 - query
 api_specs:
-- filename: wazirx-websocket-api-openapi.yml
-  format: yaml
-  label: WazirX WebSocket API
-  slug: wazirx-websocket-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wazirx/openapi/wazirx-websocket-api-openapi.yml
 - filename: wazirx-account-api-openapi.yml
   format: yaml
   label: WazirX Account API

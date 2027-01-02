@@ -45,6 +45,30 @@ api_specs:
   slug: ticketmaster-venues-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/ticketmaster/openapi/ticketmaster-venues-api-openapi.yml
+- filename: live-nation-entertainment-attractions-api-openapi.yml
+  format: yaml
+  label: Ticketmaster Discovery Attractions API
+  slug: live-nation-entertainment-attractions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ticketmaster/openapi/live-nation-entertainment-attractions-api-openapi.yml
+- filename: live-nation-entertainment-classifications-api-openapi.yml
+  format: yaml
+  label: Ticketmaster Discovery Classifications API
+  slug: live-nation-entertainment-classifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ticketmaster/openapi/live-nation-entertainment-classifications-api-openapi.yml
+- filename: live-nation-entertainment-events-api-openapi.yml
+  format: yaml
+  label: Ticketmaster Discovery Events API
+  slug: live-nation-entertainment-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ticketmaster/openapi/live-nation-entertainment-events-api-openapi.yml
+- filename: live-nation-entertainment-venues-api-openapi.yml
+  format: yaml
+  label: Ticketmaster Discovery Venues API
+  slug: live-nation-entertainment-venues-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/ticketmaster/openapi/live-nation-entertainment-venues-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

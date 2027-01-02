@@ -290,8 +290,14 @@ api_specs:
   slug: bitpont-com-workflows-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/bitpont-com/openapi/bitpont-com-workflows-api-openapi.yml
+- filename: bitpont-com-compatibility-reads-api-openapi.yml
+  format: yaml
+  label: Bitpont Compatibility reads API
+  slug: bitpont-com-compatibility-reads-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/bitpont-com/openapi/bitpont-com-compatibility-reads-api-openapi.yml
 auth_types: []
-description: Server-side bearer authentication
+description: Authentication schemes for Bitpont API
 kind: authentication
 layout: security
 mechanism_count: 1
@@ -306,23 +312,15 @@ scheme_count: 1
 schemes:
 - evidence: 'For a separately agreed allowance send Authorization: Bearer <key> over HTTPS.'
   header: Authorization
-  how_to_obtain: Optional high-volume partner credentials are provisioned by Bitpont; request via email to support@bitpont.com.
+  how_to_obtain: 'Send Authorization: Bearer <key> over HTTPS.'
   location: header
   name: Bearer
-  scopes:
-  - workspace:publish
-  - discovery:read
-  - positions:read
-  - quotes:read
-  - transactions:prepare
-  - transactions:submit
-  - workflows:prepare
   type: http-bearer
 slug: bitpont-com-authentication
 source_filename: bitpont-com-authentication.yml
 source_heading: Authentication Profile
 source_url: https://www.bitpont.com/developers/authentication/
-source_yaml: "generated: '2026-11-24'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://www.bitpont.com/developers/authentication/\nsources:\n- https://www.bitpont.com/developers/authentication/\n- https://www.bitpont.com/assets/docs/developers/authentication.md\n- https://www.bitpont.com/help/ai-agents/check-trade-readiness-and-receipts/index.md\n- https://www.bitpont.com/help/ai-agents/wallet-signing-and-order-recovery/index.md\ndescription: Server-side bearer authentication\nschemes:\n- type: http-bearer\n  name: Bearer\n  evidence: 'For a separately agreed allowance send Authorization: Bearer <key> over HTTPS.'\n  location: header\n  header: Authorization\n  scopes:\n  - workspace:publish\n  - discovery:read\n  - positions:read\n  - quotes:read\n  - transactions:prepare\n  - transactions:submit\n  - workflows:prepare\n  how_to_obtain: Optional high-volume partner credentials are provisioned by Bitpont; request via email to support@bitpont.com.\ndocs: https://www.bitpont.com/developers/authentication/\n"
+source_yaml: "generated: '2026-12-21'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://www.bitpont.com/developers/authentication/\nsources:\n- https://www.bitpont.com/developers/authentication/\n- https://www.bitpont.com/assets/docs/developers/authentication.md\n- https://www.bitpont.com/sitemap-index-family-swap.xml\n- https://www.bitpont.com/help/ai-agents/browse-directional-swap-markets/index.md\ndescription: Authentication schemes for Bitpont API\nschemes:\n- type: http-bearer\n  name: Bearer\n  evidence: 'For a separately agreed allowance send Authorization: Bearer <key> over HTTPS.'\n  location: header\n  header: Authorization\n  how_to_obtain: 'Send Authorization: Bearer <key> over HTTPS.'\ndocs: https://www.bitpont.com/developers/authentication/\n"
 source_yaml_url: https://artifacts.apis.io/bitpont-com/authentication/bitpont-com-authentication.yml
 summary_line: 1 scheme
 tags:

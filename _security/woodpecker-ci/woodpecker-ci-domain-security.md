@@ -134,21 +134,35 @@ api_specs:
   url: https://artifacts.apis.io/woodpecker-ci/openapi/woodpecker-ci-users-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: woodpecker-ci.org
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Sep 29 18:06:52 2026 GMT
+- cert_expires: Jan 28 10:04:51 2027 GMT
   host: woodpecker-ci.org
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 14 06:12:17 2026 GMT
+- cert_expires: Feb 10 19:52:48 2027 GMT
   host: ci.woodpecker-ci.org
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -163,7 +177,7 @@ slug: woodpecker-ci-domain-security
 source_filename: woodpecker-ci-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-27'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: woodpecker-ci.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 18:06:52 2026 GMT\n  hsts: false\n- host: ci.woodpecker-ci.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 14 06:12:17 2026 GMT\n  hsts: false\ndomains:\n- domain: woodpecker-ci.org\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: woodpecker-ci.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 10:04:51 2027 GMT\n  hsts: false\n- host: ci.woodpecker-ci.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 19:52:48 2027 GMT\n  hsts: false\ndomains:\n- domain: woodpecker-ci.org\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/woodpecker-ci/security/woodpecker-ci-domain-security.yml
 summary_line: TLSv1.3
 tags:

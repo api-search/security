@@ -98,6 +98,12 @@ api_specs:
   slug: yapily-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/yapily/openapi/yapily-webhooks-api-openapi.yml
+- filename: yapily-hosted-vrp-pages-api-openapi.yml
+  format: yaml
+  label: Yapily Hosted VRP Pages API
+  slug: yapily-hosted-vrp-pages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/yapily/openapi/yapily-hosted-vrp-pages-api-openapi.yml
 auth_types:
 - http
 description: ''

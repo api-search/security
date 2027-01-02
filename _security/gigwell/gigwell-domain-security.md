@@ -44,6 +44,6 @@ tags:
 - Live Entertainment
 - Music Industry
 - Talent Agencies
-- Events
+- Event
 - Ticketing
 ---

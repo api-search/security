@@ -122,45 +122,86 @@ api_specs:
   url: https://artifacts.apis.io/agntcy/openapi/agntcy-auth-service-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-11-25'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: agntcy.org
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa:
-  - 128 issuewild "identrust.com"
-  - 0 issue "ssl.com"
-  - 0 issue "globalsign.com"
-  - 128 iodef "mailto:infosec@cisco.com"
-  - 128 issuewild "digicert.com"
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
+- bimi: true
+  caa:
   - 128 issuewild "ssl.com"
+  - 0 issue "amazon.com"
+  - 128 iodef "mailto:infosec@cisco.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "ssl.com"
+  - 0 issue "digicert.com"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-11-25'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: cisco.com
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: none
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - amazon-ses
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - facebook
+  - google
+  - microsoft
+  - miro
+  - notion
+  - postman
+  - stripe
+  - twilio
 hosts:
-- cert_expires: Jan  6 10:10:53 2027 GMT
+- cert_expires: Mar  7 22:05:50 2027 GMT
   host: agntcy.org
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: May 22 19:06:59 2027 GMT
+- cert_expires: Jun 12 06:46:01 2027 GMT
   host: outshift.cisco.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Jan  7 22:00:48 2027 GMT
+- cert_expires: Mar  9 03:54:48 2027 GMT
   host: dir.agntcy.org
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -175,8 +216,8 @@ slug: agntcy-domain-security
 source_filename: agntcy-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: agntcy.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  6 10:10:53 2027 GMT\n  hsts: false\n- host: outshift.cisco.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 22 19:06:59 2027 GMT\n  hsts: false\n- host: dir.agntcy.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  7 22:00:48 2027 GMT\n  hsts: false\ndomains:\n- domain: agntcy.org\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-11-25'\n    published: false\n- domain: cisco.com\n  dnssec: false\n  caa:\n  - 128 issuewild \"identrust.com\"\n  - 0 issue \"ssl.com\"\n  - 0 issue \"globalsign.com\"\n  - 128 iodef \"mailto:infosec@cisco.com\"\n  - 128 issuewild \"digicert.com\"\n  - 128 issuewild \"ssl.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-11-25'\n\
-  \    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: agntcy.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 22:05:50 2027 GMT\n  hsts: false\n- host: outshift.cisco.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 12 06:46:01 2027 GMT\n  hsts: false\n- host: dir.agntcy.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  9 03:54:48 2027 GMT\n  hsts: false\ndomains:\n- domain: agntcy.org\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: cisco.com\n\
+  \  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 128 issuewild \"ssl.com\"\n  - 0 issue \"amazon.com\"\n  - 128 iodef \"mailto:infosec@cisco.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"ssl.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  spf_all: none\n  txt_verifications:\n  - adobe\n  - amazon-ses\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - facebook\n  - google\n  - microsoft\n  - miro\n  - notion\n  - postman\n  - stripe\n  - twilio\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/agntcy/security/agntcy-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -32,52 +32,67 @@ api_specs:
   url: https://artifacts.apis.io/codametrix/openapi/codametrix-summary-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: codametrix.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - amazon-ses
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
+  - zendesk
 hosts:
-- cert_expires: Sep 10 15:01:35 2026 GMT
+- cert_expires: Mar  7 00:18:10 2027 GMT
   host: www.codametrix.com
   hsts: true
-  hsts_include_subdomains: false
   hsts_max_age: 31536000
   https: true
-  platform: Webflow behind Cloudflare
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- api_host: true
-  cert_expires: Sep 17 05:22:09 2026 GMT
+- cert_expires: Mar 13 06:22:31 2027 GMT
   host: status.codametrix.com
   hsts: true
-  hsts_include_subdomains: false
   hsts_max_age: 259200
   https: true
-  platform: Atlassian Statuspage behind CloudFront (AtlassianEdge)
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- host: trust.codametrix.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  platform: Vanta Trust Center
-hosts_probed: 3
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: CodaMetrix Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for CodaMetrix, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for CodaMetrix, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: CodaMetrix
 provider_slug: codametrix
 slug: codametrix-domain-security
 source_filename: codametrix-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI servers hosts\nnote: >-\n  HSTS values were read directly from the strict-transport-security response header on each host\n  (curl -D -). The mechanical probe returned null for HSTS on this run; the header is present on all three\n  hosts and the observed values are recorded here.\nhosts:\n- host: www.codametrix.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 10 15:01:35 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: false\n  platform: Webflow behind Cloudflare\n- host: status.codametrix.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 17 05:22:09 2026 GMT\n  hsts: true\n  hsts_max_age: 259200\n  hsts_include_subdomains: false\n  platform: Atlassian Statuspage behind CloudFront (AtlassianEdge)\n  api_host: true\n- host: trust.codametrix.com\n  https: true\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains:\
-  \ true\n  platform: Vanta Trust Center\ndomains:\n- domain: codametrix.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\napi_response_security_headers:\n  host: status.codametrix.com\n  x_content_type_options: nosniff\n  x_xss_protection: 1; mode=block\n  x_download_options: noopen\n  x_permitted_cross_domain_policies: none\n  referrer_policy: strict-origin-when-cross-origin\n  access_control_allow_origin: '*'\n  note: The wide-open CORS policy is intentional for a public status API and is not a finding.\ngaps:\n- No DNSSEC on codametrix.com.\n- No CAA records, so any public CA may issue for the domain.\nx-evidence:\n  fetched: '2026-08-04'\n  urls:\n  - {url: 'https://www.codametrix.com/', http_status: 200, header: 'strict-transport-security: max-age=31536000'}\n  - {url: 'https://status.codametrix.com/', http_status: 200, header: 'strict-transport-security: max-age=259200'}\n  - {url: 'https://trust.codametrix.com/', http_status: 200, header: 'strict-transport-security:\
-  \ max-age=31536000; includeSubDomains'}\n  - {url: 'https://status.codametrix.com/api/v2/summary.json', http_status: 200, note: API response security headers read here}\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.codametrix.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 00:18:10 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: status.codametrix.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 06:22:31 2027 GMT\n  hsts: true\n  hsts_max_age: 259200\ndomains:\n- domain: codametrix.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - amazon-ses\n  - anthropic\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  - zendesk\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/codametrix/security/codametrix-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -188,38 +188,66 @@ api_specs:
   url: https://artifacts.apis.io/ccp-games/openapi/ccp-games-wars-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issuewild "amazontrust.com"
+- bimi: false
+  caa:
   - 0 issuewild "awstrust.com"
   - 0 issuewild "digicert.com"
   - 0 issuewild "entrust.net"
   - 0 issuewild "godaddy.com"
   - 0 issue "amazon.com"
+  - 0 issue "amazonaws.com"
   dmarc: true
   dmarc_policy: quarantine
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: false
   domain: eveonline.com
+  mta_sts: false
+  mx: 4
+  null_mx: false
   spf: true
-- caa:
-  - 0 issuewild "letsencrypt.org"
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - facebook
+  - google
+- bimi: false
+  caa:
   - 0 issuewild "amazon.com"
   - 0 issuewild "amazonaws.com"
   - 0 issuewild "amazontrust.com"
   - 0 issuewild "awstrust.com"
+  - 0 issuewild "letsencrypt.org"
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: evetech.net
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Jan  8 23:59:59 2027 GMT
+- cert_expires: May 27 05:02:55 2027 GMT
   host: developers.eveonline.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Jan 26 23:59:59 2027 GMT
+- cert_expires: Jun 29 00:06:16 2027 GMT
   host: esi.evetech.net
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -227,16 +255,17 @@ layout: security
 method: probed
 name: CCP Games Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for CCP Games, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for CCP Games, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: CCP Games
 provider_slug: ccp-games
 slug: ccp-games-domain-security
 source_filename: ccp-games-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developers.eveonline.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  8 23:59:59 2027 GMT\n  hsts: false\n- host: esi.evetech.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: eveonline.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"amazontrust.com\"\n  - 0 issuewild \"awstrust.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"entrust.net\"\n  - 0 issuewild \"godaddy.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: evetech.net\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"amazonaws.com\"\n  - 0 issuewild \"amazontrust.com\"\n  - 0 issuewild \"awstrust.com\"\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developers.eveonline.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 27 05:02:55 2027 GMT\n  hsts: false\n- host: esi.evetech.net\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 29 00:06:16 2027 GMT\n  hsts: false\ndomains:\n- domain: eveonline.com\n  dnssec: true\n  dnssec_validated: false\n  caa:\n  - 0 issuewild \"awstrust.com\"\n  - 0 issuewild \"digicert.com\"\n  - 0 issuewild \"entrust.net\"\n  - 0 issuewild \"godaddy.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - facebook\n  - google\n  mx: 4\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: evetech.net\n\
+  \  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"amazonaws.com\"\n  - 0 issuewild \"amazontrust.com\"\n  - 0 issuewild \"awstrust.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: false\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ccp-games/security/ccp-games-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:
 - Company
 - Gaming

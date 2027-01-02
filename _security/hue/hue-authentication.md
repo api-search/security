@@ -61,7 +61,7 @@ tags:
 - Company
 - AI Agents
 - Simulation
-- Evaluations
+- Evaluation
 - Testing
 - Observability
 - MCP

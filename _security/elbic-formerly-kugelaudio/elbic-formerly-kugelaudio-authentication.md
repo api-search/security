@@ -95,7 +95,7 @@ summary_line: 5 schemes
 tags:
 - Company
 - Voice AI
-- Text to Speech
+- Text-to-Speech
 - Speech Recognition
 - Speech to Speech
 - Audio

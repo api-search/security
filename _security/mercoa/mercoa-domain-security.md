@@ -84,6 +84,186 @@ api_specs:
   slug: mercoa-entity-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mercoa/openapi/mercoa-entity-api-openapi.yml
+- filename: mercoa-entity-group-api-openapi.yml
+  format: yaml
+  label: Mercoa Entity Group API
+  slug: mercoa-entity-group-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-entity-group-api-openapi.yml
+- filename: mercoa-payment-gateway-process-api-openapi.yml
+  format: yaml
+  label: Mercoa payment-gateway > process API
+  slug: mercoa-payment-gateway-process-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-payment-gateway-process-api-openapi.yml
+- filename: mercoa-payment-gateway-validate-api-openapi.yml
+  format: yaml
+  label: Mercoa payment-gateway > validate API
+  slug: mercoa-payment-gateway-validate-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-payment-gateway-validate-api-openapi.yml
+- filename: mercoa-transaction-api-openapi.yml
+  format: yaml
+  label: Mercoa Transaction API
+  slug: mercoa-transaction-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-transaction-api-openapi.yml
+- filename: mercoa-invoice-api-openapi.yml
+  format: yaml
+  label: Mercoa Invoice API
+  slug: mercoa-invoice-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-invoice-api-openapi.yml
+- filename: mercoa-invoice-template-api-openapi.yml
+  format: yaml
+  label: Mercoa Invoice Template API
+  slug: mercoa-invoice-template-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-invoice-template-api-openapi.yml
+- filename: mercoa-approval-api-openapi.yml
+  format: yaml
+  label: Mercoa Approval API
+  slug: mercoa-approval-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-approval-api-openapi.yml
+- filename: mercoa-approval-policy-api-openapi.yml
+  format: yaml
+  label: Mercoa Approval Policy API
+  slug: mercoa-approval-policy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-approval-policy-api-openapi.yml
+- filename: mercoa-bank-account-api-openapi.yml
+  format: yaml
+  label: Mercoa Bank Account API
+  slug: mercoa-bank-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-bank-account-api-openapi.yml
+- filename: mercoa-bnpl-api-openapi.yml
+  format: yaml
+  label: Mercoa Bnpl API
+  slug: mercoa-bnpl-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-bnpl-api-openapi.yml
+- filename: mercoa-bulk-api-openapi.yml
+  format: yaml
+  label: Mercoa Bulk API
+  slug: mercoa-bulk-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-bulk-api-openapi.yml
+- filename: mercoa-collection-api-openapi.yml
+  format: yaml
+  label: Mercoa Collection API
+  slug: mercoa-collection-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-collection-api-openapi.yml
+- filename: mercoa-comment-api-openapi.yml
+  format: yaml
+  label: Mercoa Comment API
+  slug: mercoa-comment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-comment-api-openapi.yml
+- filename: mercoa-counterparty-api-openapi.yml
+  format: yaml
+  label: Mercoa Counterparty API
+  slug: mercoa-counterparty-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-counterparty-api-openapi.yml
+- filename: mercoa-customization-api-openapi.yml
+  format: yaml
+  label: Mercoa Customization API
+  slug: mercoa-customization-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-customization-api-openapi.yml
+- filename: mercoa-document-api-openapi.yml
+  format: yaml
+  label: Mercoa Document API
+  slug: mercoa-document-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-document-api-openapi.yml
+- filename: mercoa-email-log-api-openapi.yml
+  format: yaml
+  label: Mercoa Email Log API
+  slug: mercoa-email-log-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-email-log-api-openapi.yml
+- filename: mercoa-email-template-api-openapi.yml
+  format: yaml
+  label: Mercoa Email Template API
+  slug: mercoa-email-template-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-email-template-api-openapi.yml
+- filename: mercoa-external-accounting-system-api-openapi.yml
+  format: yaml
+  label: Mercoa External Accounting System API
+  slug: mercoa-external-accounting-system-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-external-accounting-system-api-openapi.yml
+- filename: mercoa-line-item-api-openapi.yml
+  format: yaml
+  label: Mercoa Line Item API
+  slug: mercoa-line-item-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-line-item-api-openapi.yml
+- filename: mercoa-metadata-api-openapi.yml
+  format: yaml
+  label: Mercoa Metadata API
+  slug: mercoa-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-metadata-api-openapi.yml
+- filename: mercoa-notification-configuration-api-openapi.yml
+  format: yaml
+  label: Mercoa Notification Configuration API
+  slug: mercoa-notification-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-notification-configuration-api-openapi.yml
+- filename: mercoa-notification-policy-api-openapi.yml
+  format: yaml
+  label: Mercoa Notification Policy API
+  slug: mercoa-notification-policy-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-notification-policy-api-openapi.yml
+- filename: mercoa-notifications-api-openapi.yml
+  format: yaml
+  label: Mercoa Notifications API
+  slug: mercoa-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-notifications-api-openapi.yml
+- filename: mercoa-payment-links-api-openapi.yml
+  format: yaml
+  label: Mercoa Payment Links API
+  slug: mercoa-payment-links-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-payment-links-api-openapi.yml
+- filename: mercoa-payment-method-api-openapi.yml
+  format: yaml
+  label: Mercoa Payment Method API
+  slug: mercoa-payment-method-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-payment-method-api-openapi.yml
+- filename: mercoa-representative-api-openapi.yml
+  format: yaml
+  label: Mercoa Representative API
+  slug: mercoa-representative-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-representative-api-openapi.yml
+- filename: mercoa-user-api-openapi.yml
+  format: yaml
+  label: Mercoa User API
+  slug: mercoa-user-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-user-api-openapi.yml
+- filename: mercoa-vendor-credit-api-openapi.yml
+  format: yaml
+  label: Mercoa Vendor Credit API
+  slug: mercoa-vendor-credit-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-vendor-credit-api-openapi.yml
+- filename: mercoa-wallet-api-openapi.yml
+  format: yaml
+  label: Mercoa Wallet API
+  slug: mercoa-wallet-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-wallet-api-openapi.yml
 - filename: mercoa-entity-approval-policy-api-openapi.yml
   format: yaml
   label: Mercoa entity > approval-policy API
@@ -150,12 +330,6 @@ api_specs:
   slug: mercoa-entity-external-accounting-system-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mercoa/openapi/mercoa-entity-external-accounting-system-api-openapi.yml
-- filename: mercoa-entity-group-api-openapi.yml
-  format: yaml
-  label: Mercoa Entity Group API
-  slug: mercoa-entity-group-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mercoa/openapi/mercoa-entity-group-api-openapi.yml
 - filename: mercoa-entity-group-counterparty-api-openapi.yml
   format: yaml
   label: Mercoa entity-group > counterparty API
@@ -234,6 +408,12 @@ api_specs:
   slug: mercoa-entity-user-notifications-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mercoa/openapi/mercoa-entity-user-notifications-api-openapi.yml
+- filename: mercoa-invoice-approval-api-openapi.yml
+  format: yaml
+  label: Mercoa invoice > approval API
+  slug: mercoa-invoice-approval-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mercoa/openapi/mercoa-invoice-approval-api-openapi.yml
 - filename: mercoa-invoice-bnpl-api-openapi.yml
   format: yaml
   label: Mercoa invoice > bnpl API
@@ -300,66 +480,53 @@ api_specs:
   slug: mercoa-organization-notification-configuration-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mercoa/openapi/mercoa-organization-notification-configuration-api-openapi.yml
-- filename: mercoa-payment-gateway-process-api-openapi.yml
-  format: yaml
-  label: Mercoa payment-gateway > process API
-  slug: mercoa-payment-gateway-process-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mercoa/openapi/mercoa-payment-gateway-process-api-openapi.yml
-- filename: mercoa-payment-gateway-validate-api-openapi.yml
-  format: yaml
-  label: Mercoa payment-gateway > validate API
-  slug: mercoa-payment-gateway-validate-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mercoa/openapi/mercoa-payment-gateway-validate-api-openapi.yml
-- filename: mercoa-transaction-api-openapi.yml
-  format: yaml
-  label: Mercoa Transaction API
-  slug: mercoa-transaction-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mercoa/openapi/mercoa-transaction-api-openapi.yml
-- filename: mercoa-invoice-api-openapi.yml
-  format: yaml
-  label: Mercoa Invoice API
-  slug: mercoa-invoice-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mercoa/openapi/mercoa-invoice-api-openapi.yml
-- filename: mercoa-invoice-approval-api-openapi.yml
-  format: yaml
-  label: Mercoa invoice > approval API
-  slug: mercoa-invoice-approval-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mercoa/openapi/mercoa-invoice-approval-api-openapi.yml
-- filename: mercoa-invoice-template-api-openapi.yml
-  format: yaml
-  label: Mercoa Invoice Template API
-  slug: mercoa-invoice-template-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/mercoa/openapi/mercoa-invoice-template-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: mercoa.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct  7 00:42:23 2026 GMT
+- cert_expires: Jan 28 16:22:40 2027 GMT
   host: mercoa.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Aug 18 05:29:52 2026 GMT
+- cert_expires: Feb 14 16:08:25 2027 GMT
   host: docs.mercoa.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct  7 00:42:23 2026 GMT
+- cert_expires: Jan 28 16:22:40 2027 GMT
   host: api.mercoa.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -374,7 +541,8 @@ slug: mercoa-domain-security
 source_filename: mercoa-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: mercoa.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 00:42:23 2026 GMT\n  hsts: false\n- host: docs.mercoa.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 18 05:29:52 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.mercoa.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 00:42:23 2026 GMT\n  hsts: null\ndomains:\n- domain: mercoa.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: mercoa.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 16:22:40 2027 GMT\n  hsts: false\n- host: docs.mercoa.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 16:08:25 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.mercoa.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 16:22:40 2027 GMT\n  hsts: null\ndomains:\n- domain: mercoa.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published:\
+  \ false\n"
 source_yaml_url: https://artifacts.apis.io/mercoa/security/mercoa-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

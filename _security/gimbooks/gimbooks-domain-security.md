@@ -46,7 +46,7 @@ tags:
 - Billing
 - Accounting
 - E-Invoicing
-- Inventory Management
+- Inventory
 - India
 - MSME
 - Y Combinator

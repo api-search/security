@@ -1,50 +1,69 @@
 ---
 description: ''
 domains:
-- a_record: false
-  aaaa_record: false
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: archive.org
+  mta_sts: false
+  mx: 1
+  null_mx: false
+  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - atlassian
+  - google
+  - microsoft
+- bimi: false
   caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: tugboatyards.com
-  mx:
-  - mx.hover.com.cust.hostedemail.com
-  nameservers:
-  - ns1.hover.com
-  - ns2.hover.com
-  registered: true
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: false
-  txt: []
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- error: DNS does not resolve (no A/AAAA record; curl "Could not resolve host")
-  host: tugboatyards.com
+- cert_expires: Feb  9 22:02:42 2027 GMT
+  host: web.archive.org
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- host: api.tugboatyards.com
   https: false
-  reachable: false
-- error: DNS does not resolve (curl "Could not resolve host")
-  host: www.tugboatyards.com
-  https: false
-  reachable: false
-- error: parent zone has no A/AAAA records; historical API host (archived 302 capture 2015-05-24 redirecting to tugboatyards.com/developer/api)
-  host: api.tugboatyards.com
-  https: false
-  reachable: false
-hosts_probed: 3
+  https_record:
+    present: false
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Tugboat Yards Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Tugboat Yards, probed live across 3 host(s) and 1 registrable domain(s). Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+overview: 'Domain security posture for Tugboat Yards, probed live across 2 host(s) and 2 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Tugboat Yards
 provider_slug: tugboat-yards
 slug: tugboat-yards-domain-security
 source_filename: tugboat-yards-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nnote: Tugboat Yards is defunct. The tugboatyards.com domain is still registered\n  (Hover nameservers and MX remain) but publishes no A/AAAA records, so neither\n  the website nor the former api.tugboatyards.com host is reachable. Absence of\n  records below is observed data, probed 2026-07-21 with dig and curl.\nhosts:\n- host: tugboatyards.com\n  https: false\n  reachable: false\n  error: DNS does not resolve (no A/AAAA record; curl \"Could not resolve host\")\n- host: www.tugboatyards.com\n  https: false\n  reachable: false\n  error: DNS does not resolve (curl \"Could not resolve host\")\n- host: api.tugboatyards.com\n  https: false\n  reachable: false\n  error: parent zone has no A/AAAA records; historical API host (archived 302\n    capture 2015-05-24 redirecting to tugboatyards.com/developer/api)\ndomains:\n- domain: tugboatyards.com\n  registered: true\n  nameservers: [ns1.hover.com, ns2.hover.com]\n  a_record: false\n  aaaa_record:\
-  \ false\n  mx: [mx.hover.com.cust.hostedemail.com]\n  dnssec: false\n  caa: []\n  spf: false\n  txt: []\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: web.archive.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 22:02:42 2027 GMT\n  hsts: false\n- host: api.tugboatyards.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: archive.org\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - atlassian\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: tugboatyards.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/tugboat-yards/security/tugboat-yards-domain-security.yml
-summary_line: no transport/DNS hardening detected
+summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Media

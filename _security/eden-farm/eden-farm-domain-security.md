@@ -69,11 +69,11 @@ summary_line: DMARC
 tags:
 - Company
 - Agriculture
-- Agritech
+- AgTech
 - Supply Chain
 - Food
 - Grocery
 - B2B
-- Restaurants
+- Restaurant
 - Indonesia
 ---

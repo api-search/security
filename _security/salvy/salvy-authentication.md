@@ -69,6 +69,6 @@ tags:
 - eSIM
 - Virtual Numbers
 - SMS
-- Webhooks
+- Webhook
 - Brazil
 ---

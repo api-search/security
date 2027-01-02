@@ -37,6 +37,6 @@ tags:
 - Robotics
 - Industrial Automation
 - Manufacturing
-- Robots As A Service
+- Robots-as-a-Service
 - Y Combinator
 ---

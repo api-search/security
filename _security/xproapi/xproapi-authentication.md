@@ -38,18 +38,6 @@ api_specs:
   slug: xproapi-mentions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xproapi/openapi/xproapi-mentions-api-openapi.yml
-- filename: xproapi-default-api-openapi.yml
-  format: yaml
-  label: Xproapi.com Default API
-  slug: xproapi-default-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/xproapi/openapi/xproapi-default-api-openapi.yml
-- filename: xproapi-follow-followings-api-openapi.yml
-  format: yaml
-  label: Xproapi.com Follow, Followings API
-  slug: xproapi-follow-followings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/xproapi/openapi/xproapi-follow-followings-api-openapi.yml
 auth_types: []
 description: API uses a simple API key sent in the X-API-Key request header.
 kind: authentication

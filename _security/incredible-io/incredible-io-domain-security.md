@@ -1,17 +1,29 @@
 ---
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
   - 0 iodef "mailto:security@yahooinc.com"
   - 0 issue ";"
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: incredible.io
+  mta_sts: false
+  mx: 7
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
 - host: incredible.io
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for ''incredible.'
 hosts_probed: 1
 kind: domain-security
@@ -26,7 +38,7 @@ slug: incredible-io-domain-security
 source_filename: incredible-io-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: incredible.io\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch,\n    certificate is not valid for ''incredible.'\n  hsts: null\ndomains:\n- domain: incredible.io\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:security@yahooinc.com\"\n  - 0 issue \";\"\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: incredible.io\n  https_record:\n    present: false\n  https: true\n  tls_cert_error: '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch,\n    certificate is not valid for ''incredible.'\n  hsts: null\ndomains:\n- domain: incredible.io\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 iodef \"mailto:security@yahooinc.com\"\n  - 0 issue \";\"\n  spf: false\n  txt_verifications: []\n  mx: 7\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/incredible-io/security/incredible-io-domain-security.yml
 summary_line: no transport/DNS hardening detected
 tags:

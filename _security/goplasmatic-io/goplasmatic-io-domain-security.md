@@ -138,9 +138,9 @@ tags:
 - Company
 - Services Runtime
 - Workflows
-- Webhooks
+- Webhook
 - Rust
 - Open Source
 - AI Assisted Development
-- Low Code
+- Low-Code
 ---

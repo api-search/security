@@ -1,69 +1,50 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: exo.inc
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: false
-  dmarc_policy: null
-  dnssec: false
-  domain: exoworks.inc
-  spf: false
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - atlassian
+  - google
+  - postman
 hosts:
-- cert_expires: Sep 25 20:46:56 2026 GMT
+- cert_expires: Jan 28 01:28:07 2027 GMT
   host: www.exo.inc
-  hsts: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep 25 23:43:17 2026 GMT
-  host: support.exo.inc
   hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 259200
+  hsts_max_age: 63072000
   https: true
-  note: Zendesk-hosted help center
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  2 22:48:32 2026 GMT
-  host: store.exo.inc
-  hsts: true
-  hsts_max_age: 7889238
-  https: true
-  note: Shopify-hosted store
-  tls_version: TLSv1.3
-- cert_expires: Oct 13 23:59:59 2026 GMT
-  host: cloud.exoworks.inc
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  hsts_preload: true
-  https: true
-  note: Exo Works web application (single-page app shell)
-  tls_version: TLSv1.3
-- cert_expires: Oct 16 23:59:59 2026 GMT
-  host: api.prod.exoworks.inc
-  hsts: null
-  https: true
-  note: Exo Works production API host (AWS API Gateway behind CloudFront). Anonymous GET / returns HTTP 403 {"message":"Forbidden"} with x-amzn-errortype ForbiddenException. Private product backend - no public documentation, no public specification.
-  tls_version: TLSv1.3
-hosts_probed: 5
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Exo Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Exo, probed live across 5 host(s) and 2 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Exo, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Exo
 provider_slug: exo
 slug: exo-domain-security
 source_filename: exo-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml hosts + observed Exo product hosts\nhosts:\n- host: www.exo.inc\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 20:46:56 2026 GMT\n  hsts: null\n- host: support.exo.inc\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 23:43:17 2026 GMT\n  hsts: true\n  hsts_max_age: 259200\n  hsts_include_subdomains: true\n  note: Zendesk-hosted help center\n- host: store.exo.inc\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 22:48:32 2026 GMT\n  hsts: true\n  hsts_max_age: 7889238\n  note: Shopify-hosted store\n- host: cloud.exoworks.inc\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 13 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  note: Exo Works web application (single-page app shell)\n- host: api.prod.exoworks.inc\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 16\
-  \ 23:59:59 2026 GMT\n  hsts: null\n  note: 'Exo Works production API host (AWS API Gateway behind CloudFront). Anonymous\n    GET / returns HTTP 403 {\"message\":\"Forbidden\"} with x-amzn-errortype ForbiddenException.\n    Private product backend - no public documentation, no public specification.'\ndomains:\n- domain: exo.inc\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: exoworks.inc\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dmarc_policy: null\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.exo.inc\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 01:28:07 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: exo.inc\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - atlassian\n  - google\n  - postman\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/exo/security/exo-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -1,38 +1,46 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: aibank.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- domain: citicaibank.cn
-  note: Alternate portal domain (www.citicaibank.cn) discovered from links on the aibank.com homepage; not separately DNS-profiled this round.
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: null
+- cert_expires: Mar 21 23:59:59 2027 GMT
   host: www.aibank.com
-  hsts: null
+  hsts: false
   https: true
-  https_observed: '2026-08-06'
-  note: HTTPS 200 confirmed by direct fetch; TLS version, certificate expiry and HSTS were not captured before the origin began timing out this source IP. Re-probe next round.
-  tls_version: null
+  https_record:
+    present: false
+  tls_version: TLSv1.2
 hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: AI Bank Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for AI Bank, probed live across 1 host(s) and 2 registrable domain(s). 1 host(s) serve HTTPS; 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for AI Bank, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.2); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: AI Bank
 provider_slug: ai-bank
 slug: ai-bank-domain-security
 source_filename: ai-bank-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml hosts\n\n# NOTE ON THE HTTP RESULT. www.aibank.com served HTTPS 200 to this run earlier in the\n# same pass (the homepage HTML was retrieved over TLS and parsed). Partway through\n# contract discovery the origin began refusing our source IP — every subsequent request\n# to www.aibank.com, www.citicaibank.cn and their sub-paths returned curl exit 28\n# (connection timed out) rather than a status code. The automated re-probe therefore\n# recorded `https: false`, which is an artifact of that block, not a property of the\n# host. It is corrected below to what was actually observed, with the unobserved TLS\n# fields left null rather than guessed.\nhosts:\n- host: www.aibank.com\n  https: true\n  https_observed: '2026-08-06'\n  tls_version: null\n  cert_expires: null\n  hsts: null\n  note: >-\n    HTTPS 200 confirmed by direct fetch; TLS version, certificate expiry and HSTS were\n    not captured\
-  \ before the origin began timing out this source IP. Re-probe next round.\ndomains:\n- domain: aibank.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: citicaibank.cn\n  note: >-\n    Alternate portal domain (www.citicaibank.cn) discovered from links on the aibank.com\n    homepage; not separately DNS-profiled this round.\nfindings:\n- No DMARC record on aibank.com — a licensed bank's primary domain with SPF but no DMARC\n  policy, so there is no published handling instruction for spoofed mail.\n- No CAA records — any public CA may issue for aibank.com.\n- No DNSSEC.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.aibank.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 21 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: aibank.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ai-bank/security/ai-bank-domain-security.yml
-summary_line: no transport/DNS hardening detected
+summary_line: TLSv1.2
 tags:
 - Company
 - Banking

@@ -63,7 +63,7 @@ summary_line: 5 schemes
 tags:
 - Company
 - Open Source
-- Self Hosting
+- Self-Hosting
 - Cloudflare
 - AI Agents
 - Business Software

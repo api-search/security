@@ -46,7 +46,7 @@ source_yaml_url: https://artifacts.apis.io/spice-data/security/spice-data-domain
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- Restaurants
+- Restaurant
 - Restaurant Data
 - Data
 - Enterprise

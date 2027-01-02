@@ -170,40 +170,72 @@ api_specs:
   url: https://artifacts.apis.io/amberdata/openapi/amberdata-metrics-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-07'
+    checked: '2026-12-17'
     published: false
   dnssec: false
-  domain: amberdata.io
+  dnssec_validated: false
+  domain: kaiko.com
+  mta_sts: true
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: false
+  spf_all: -all
+  tls_rpt: true
+  txt_verifications:
+  - anthropic
+  - apple
+  - google
+  - microsoft
+  - notion
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-07'
+    checked: '2026-12-17'
     published: false
   dnssec: false
-  domain: web3api.io
-  spf: false
+  dnssec_validated: false
+  domain: amberdata.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
+  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - atlassian
+  - google
+  - postman
 hosts:
-- cert_expires: Mar  4 19:45:58 2027 GMT
-  host: www.amberdata.io
+- cert_expires: Jan 31 08:58:39 2027 GMT
+  host: www.kaiko.com
   hsts: true
   hsts_max_age: 0
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Jan 17 13:07:22 2027 GMT
   host: docs.amberdata.io
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Jan 26 23:59:59 2027 GMT
+- cert_expires: Jun 29 00:46:35 2027 GMT
   host: ws.web3api.io
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -218,7 +250,8 @@ slug: amberdata-domain-security
 source_filename: amberdata-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.amberdata.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  4 19:45:58 2027 GMT\n  hsts: true\n  hsts_max_age: 0\n- host: docs.amberdata.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 13:07:22 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: ws.web3api.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: amberdata.io\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: web3api.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.kaiko.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 08:58:39 2027 GMT\n  hsts: true\n  hsts_max_age: 0\n- host: docs.amberdata.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 13:07:22 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: ws.web3api.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 29 00:46:35 2027 GMT\n  hsts: false\ndomains:\n- domain: kaiko.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - google\n  - microsoft\n  - notion\n  mx: 5\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n- domain: amberdata.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - apple\n  - atlassian\n  - google\n  - postman\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/amberdata/security/amberdata-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -1,44 +1,49 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: mplgames.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
-- caa: []
-  dmarc: false
-  dnssec: false
-  domain: mpl.live
-  spf: true
-  spf_record: v=spf1 include:_spf.google.com ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Nov  9 13:57:52 2026 GMT
+- cert_expires: Mar  7 15:24:09 2027 GMT
   host: www.mplgames.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- host: www.mpl.live
-  hsts: false
-  https: true
-- host: api.mpl.live
-  hsts: false
-  https: true
-hosts_probed: 3
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Mobile Premier League Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Mobile Premier League, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+overview: 'Domain security posture for Mobile Premier League, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
 provider_name: Mobile Premier League
 provider_slug: mobile-premier-league
 slug: mobile-premier-league-domain-security
 source_filename: mobile-premier-league-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of the Mobile Premier League consumer + API hosts\nnote: >-\n  www.mplgames.com is the live consumer surface; www.mpl.live is the legacy India surface and\n  api.mpl.live is the app-facing gateway (returns JSON 404s to every unauthenticated path).\n  Both apex domains were probed even though only mplgames.com is wired as a pointer in apis.yml.\nhosts:\n- host: www.mplgames.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  9 13:57:52 2026 GMT\n  hsts: false\n- host: www.mpl.live\n  https: true\n  hsts: false\n- host: api.mpl.live\n  https: true\n  hsts: false\ndomains:\n- domain: mplgames.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n- domain: mpl.live\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: v=spf1 include:_spf.google.com ~all\n  dmarc: false\nfindings:\n- id: no-dmarc\n  severity: medium\n  detail: Neither mplgames.com nor mpl.live publishes a _dmarc TXT\
-  \ record.\n- id: no-spf-mplgames\n  severity: medium\n  detail: mplgames.com publishes no SPF record; mpl.live publishes v=spf1 include:_spf.google.com ~all.\n- id: no-caa\n  severity: low\n  detail: No CAA records on either apex domain.\n- id: no-hsts\n  severity: low\n  detail: No Strict-Transport-Security header on www.mplgames.com, www.mpl.live or api.mpl.live.\n- id: dangling-cname\n  severity: high\n  detail: >-\n    developer.mpl.live is a CNAME to\n    dualstack.prod-developer-dashboard-2060818981.ap-south-1.elb.amazonaws.com, which itself\n    returns NXDOMAIN. The record points at a deleted AWS load balancer — the classic\n    subdomain-takeover shape. Reported here as an observed DNS fact, not as an exploit.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.mplgames.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 15:24:09 2027 GMT\n  hsts: false\ndomains:\n- domain: mplgames.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/mobile-premier-league/security/mobile-premier-league-domain-security.yml
 summary_line: TLSv1.3
 tags:

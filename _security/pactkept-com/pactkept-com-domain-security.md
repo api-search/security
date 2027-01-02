@@ -120,7 +120,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - AI Agents
-- Agent Commerce
+- Agentic Commerce
 - Arbitration
 - Reputation
 - Trust

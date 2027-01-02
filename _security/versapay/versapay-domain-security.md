@@ -135,19 +135,22 @@ api_specs:
 description: ''
 domains:
 - caa:
+  - 0 issuewild "amazon.com"
+  - 0 issuewild "amazontrust.com"
+  - 0 issuewild "awstrust.com"
+  - 0 issuewild "comodoca.com"
   - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
   - 0 issuewild "entrust.net"
-  - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "ssl.com"
-  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-12'
+    published: false
   dnssec: true
   domain: versapay.com
   spf: true
 hosts:
-- cert_expires: Oct 12 18:22:20 2026 GMT
+- cert_expires: Feb  7 21:54:44 2027 GMT
   host: versapay.com
   hsts: true
   hsts_max_age: 2592000
@@ -158,7 +161,7 @@ hosts:
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct 12 18:22:20 2026 GMT
+- cert_expires: Feb  7 21:54:44 2027 GMT
   host: secure.versapay.com
   hsts: true
   hsts_max_age: 63072000
@@ -177,7 +180,7 @@ slug: versapay-domain-security
 source_filename: versapay-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-24'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: versapay.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 12 18:22:20 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: developers.versapay.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 23:59:59 2027 GMT\n  hsts: false\n- host: secure.versapay.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 12 18:22:20 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: versapay.com\n  dnssec: true\n  caa:\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"entrust.net\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: versapay.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 21:54:44 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: developers.versapay.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  1 23:59:59 2027 GMT\n  hsts: false\n- host: secure.versapay.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  7 21:54:44 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: versapay.com\n  dnssec: true\n  caa:\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"amazontrust.com\"\n  - 0 issuewild \"awstrust.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"entrust.net\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/versapay/security/versapay-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

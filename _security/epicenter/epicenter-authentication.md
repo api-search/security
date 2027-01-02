@@ -35,5 +35,5 @@ tags:
 - Open Source
 - TypeScript
 - Developer Framework
-- Speech To Text
+- Speech-to-Text
 ---

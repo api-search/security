@@ -51,6 +51,18 @@ api_specs:
   slug: pdfshift-usage-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/pdfshift/openapi/pdfshift-usage-api-openapi.yml
+- filename: pdfshift-api-keys-api-openapi.yml
+  format: yaml
+  label: PDFShift API Keys API
+  slug: pdfshift-api-keys-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pdfshift/openapi/pdfshift-api-keys-api-openapi.yml
+- filename: pdfshift-pricing-api-openapi.yml
+  format: yaml
+  label: PDFShift Pricing API
+  slug: pdfshift-pricing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/pdfshift/openapi/pdfshift-pricing-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

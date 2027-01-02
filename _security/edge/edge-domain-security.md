@@ -39,5 +39,5 @@ tags:
 - Intellectual Property
 - Patents
 - Trademarks
-- Legal Technology
+- Legal Tech
 ---

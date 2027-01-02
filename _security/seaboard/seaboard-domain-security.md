@@ -1,69 +1,49 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: seaboardcorp.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: quarantine
-  dnssec: true
-  domain: seaboardmarine.com
-  spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: true
-  domain: seaboardfoods.com
-  note: DMARC published via a CNAME delegation to Proofpoint (dmarc.has.pphosted.com).
-  spf: true
-- domain: seaboard.com
-  note: NXDOMAIN as of 2026-09-04. Not a Seaboard Corporation domain; the catalog Website pointer that named it has been corrected to seaboardcorp.com.
-  resolves: false
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - globalsign
+  - microsoft
 hosts:
-- cert_expires: Nov  3 06:36:25 2026 GMT
+- cert_expires: Mar  7 04:38:44 2027 GMT
   host: www.seaboardcorp.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 19 23:59:59 2026 GMT
-  host: www.seaboardmarine.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Sep 19 23:59:59 2026 GMT
-  host: myseaboard.seaboardmarine.com
-  hsts: true
-  hsts_max_age: 2592000
-  https: true
-  note: MySeaboard customer portal; every path probed returns 302 to the login.
-  tls_version: TLSv1.2
-- cert_expires: Nov 17 04:07:23 2026 GMT
-  host: www.seaboardfoods.com
-  hsts: true
-  hsts_max_age: 31536000
-  hsts_preload: true
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 4
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Seaboard Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Seaboard, probed live across 4 host(s) and 4 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Seaboard, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Seaboard
 provider_slug: seaboard
 slug: seaboard-domain-security
 source_filename: seaboard-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + subsidiary operating hosts (seaboardcorp.com by probe-domain-security.py;\n  seaboardmarine.com, myseaboard.seaboardmarine.com and seaboardfoods.com probed by hand in the same pass)\nhosts:\n- host: www.seaboardcorp.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  3 06:36:25 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.seaboardmarine.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 19 23:59:59 2026 GMT\n  hsts: false\n- host: myseaboard.seaboardmarine.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Sep 19 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 2592000\n  note: MySeaboard customer portal; every path probed returns 302 to the login.\n- host: www.seaboardfoods.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 17 04:07:23 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_preload: true\ndomains:\n- domain:\
-  \ seaboardcorp.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: seaboardmarine.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: seaboardfoods.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  note: DMARC published via a CNAME delegation to Proofpoint (dmarc.has.pphosted.com).\n- domain: seaboard.com\n  resolves: false\n  note: NXDOMAIN as of 2026-09-04. Not a Seaboard Corporation domain; the catalog Website pointer that named it\n    has been corrected to seaboardcorp.com.\nnote: Seaboard Corporation operates its subsidiaries on separate registrable domains. The corporate domain is seaboardcorp.com;\n  www.seaboard.com (previously carried as the Website pointer) does not resolve at all. Subsidiary hosts are probed\n  here because they are where any integration surface would live.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.seaboardcorp.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 04:38:44 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: seaboardcorp.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - globalsign\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/seaboard/security/seaboard-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

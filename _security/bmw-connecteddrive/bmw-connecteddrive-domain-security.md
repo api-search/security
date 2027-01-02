@@ -14,39 +14,75 @@ api_specs:
   url: https://artifacts.apis.io/bmw-connecteddrive/openapi/bmw-connecteddrive-vehicles-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-07'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: bmwgroup.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - cisco
+  - google
+  - microsoft
+  - openai
+  - webex
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-07'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: bmw.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - atlassian
+  - cisco
+  - facebook
+  - google
+  - microsoft
+  - webex
 hosts:
 - cert_expires: Feb 21 04:41:22 2027 GMT
   host: www.bmwgroup.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Jan 20 04:14:20 2027 GMT
   host: www.bmw.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Feb 15 03:04:27 2027 GMT
+- cert_expires: Jun 26 10:10:05 2027 GMT
   host: bmw-cardata.bmwgroup.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -61,7 +97,8 @@ slug: bmw-connecteddrive-domain-security
 source_filename: bmw-connecteddrive-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bmwgroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 04:41:22 2027 GMT\n  hsts: null\n- host: www.bmw.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 04:14:20 2027 GMT\n  hsts: null\n- host: bmw-cardata.bmwgroup.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 03:04:27 2027 GMT\n  hsts: null\ndomains:\n- domain: bmwgroup.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n- domain: bmw.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bmwgroup.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 21 04:41:22 2027 GMT\n  hsts: null\n- host: www.bmw.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 04:14:20 2027 GMT\n  hsts: null\n- host: bmw-cardata.bmwgroup.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 26 10:10:05 2027 GMT\n  hsts: null\ndomains:\n- domain: bmwgroup.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - cisco\n  - google\n  - microsoft\n  - openai\n  - webex\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n\
+  \    published: false\n- domain: bmw.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - atlassian\n  - cisco\n  - facebook\n  - google\n  - microsoft\n  - webex\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bmw-connecteddrive/security/bmw-connecteddrive-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -38,7 +38,7 @@ source_yaml_url: https://artifacts.apis.io/soundgen-ai/authentication/soundgen-a
 summary_line: 2 schemes
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - Music Generation
 - Audio
 - Generative AI

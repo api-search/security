@@ -3,12 +3,6 @@ anonymous_access: false
 api_key_in:
 - cookie
 api_specs:
-- filename: websphere-applications-api-openapi.yml
-  format: yaml
-  label: IBM WebSphere Applications API
-  slug: websphere-applications-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/websphere/openapi/websphere-applications-api-openapi.yml
 - filename: websphere-authentication-api-openapi.yml
   format: yaml
   label: IBM WebSphere Authentication API
@@ -27,12 +21,6 @@ api_specs:
   slug: websphere-channels-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/websphere/openapi/websphere-channels-api-openapi.yml
-- filename: websphere-clusters-api-openapi.yml
-  format: yaml
-  label: IBM WebSphere Clusters API
-  slug: websphere-clusters-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/websphere/openapi/websphere-clusters-api-openapi.yml
 - filename: websphere-compliance-api-openapi.yml
   format: yaml
   label: IBM WebSphere Compliance API
@@ -45,12 +33,6 @@ api_specs:
   slug: websphere-config-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/websphere/openapi/websphere-config-api-openapi.yml
-- filename: websphere-configuration-api-openapi.yml
-  format: yaml
-  label: IBM WebSphere Configuration API
-  slug: websphere-configuration-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/websphere/openapi/websphere-configuration-api-openapi.yml
 - filename: websphere-controller-api-openapi.yml
   format: yaml
   label: IBM WebSphere Controller API
@@ -63,24 +45,12 @@ api_specs:
   slug: websphere-features-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/websphere/openapi/websphere-features-api-openapi.yml
-- filename: websphere-file-transfer-api-openapi.yml
-  format: yaml
-  label: IBM WebSphere File Transfer API
-  slug: websphere-file-transfer-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/websphere/openapi/websphere-file-transfer-api-openapi.yml
 - filename: websphere-fixes-api-openapi.yml
   format: yaml
   label: IBM WebSphere Fixes API
   slug: websphere-fixes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/websphere/openapi/websphere-fixes-api-openapi.yml
-- filename: websphere-health-api-openapi.yml
-  format: yaml
-  label: IBM WebSphere Health API
-  slug: websphere-health-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/websphere/openapi/websphere-health-api-openapi.yml
 - filename: websphere-hosts-api-openapi.yml
   format: yaml
   label: IBM WebSphere Hosts API
@@ -117,24 +87,12 @@ api_specs:
   slug: websphere-metrics-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/websphere/openapi/websphere-metrics-api-openapi.yml
-- filename: websphere-monitoring-api-openapi.yml
-  format: yaml
-  label: IBM WebSphere Monitoring API
-  slug: websphere-monitoring-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/websphere/openapi/websphere-monitoring-api-openapi.yml
 - filename: websphere-nodes-api-openapi.yml
   format: yaml
   label: IBM WebSphere Nodes API
   slug: websphere-nodes-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/websphere/openapi/websphere-nodes-api-openapi.yml
-- filename: websphere-notifications-api-openapi.yml
-  format: yaml
-  label: IBM WebSphere Notifications API
-  slug: websphere-notifications-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/websphere/openapi/websphere-notifications-api-openapi.yml
 - filename: websphere-queue-manager-api-openapi.yml
   format: yaml
   label: IBM WebSphere Queue Manager API
@@ -177,12 +135,6 @@ api_specs:
   slug: websphere-server-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/websphere/openapi/websphere-server-api-openapi.yml
-- filename: websphere-servers-api-openapi.yml
-  format: yaml
-  label: IBM WebSphere Servers API
-  slug: websphere-servers-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/websphere/openapi/websphere-servers-api-openapi.yml
 - filename: websphere-subscriptions-api-openapi.yml
   format: yaml
   label: IBM WebSphere Subscriptions API
@@ -201,12 +153,60 @@ api_specs:
   slug: websphere-vulnerabilities-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/websphere/openapi/websphere-vulnerabilities-api-openapi.yml
+- filename: websphere-applications-api-openapi.yml
+  format: yaml
+  label: IBM WebSphere Applications API
+  slug: websphere-applications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/websphere/openapi/websphere-applications-api-openapi.yml
+- filename: websphere-clusters-api-openapi.yml
+  format: yaml
+  label: IBM WebSphere Clusters API
+  slug: websphere-clusters-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/websphere/openapi/websphere-clusters-api-openapi.yml
+- filename: websphere-configuration-api-openapi.yml
+  format: yaml
+  label: IBM WebSphere Configuration API
+  slug: websphere-configuration-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/websphere/openapi/websphere-configuration-api-openapi.yml
+- filename: websphere-file-transfer-api-openapi.yml
+  format: yaml
+  label: IBM WebSphere File Transfer API
+  slug: websphere-file-transfer-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/websphere/openapi/websphere-file-transfer-api-openapi.yml
+- filename: websphere-health-api-openapi.yml
+  format: yaml
+  label: IBM WebSphere Health API
+  slug: websphere-health-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/websphere/openapi/websphere-health-api-openapi.yml
+- filename: websphere-monitoring-api-openapi.yml
+  format: yaml
+  label: IBM WebSphere Monitoring API
+  slug: websphere-monitoring-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/websphere/openapi/websphere-monitoring-api-openapi.yml
+- filename: websphere-notifications-api-openapi.yml
+  format: yaml
+  label: IBM WebSphere Notifications API
+  slug: websphere-notifications-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/websphere/openapi/websphere-notifications-api-openapi.yml
 - filename: websphere-open-api-api-openapi.yml
   format: yaml
   label: IBM WebSphere Open API
   slug: websphere-open-api-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/websphere/openapi/websphere-open-api-api-openapi.yml
+- filename: websphere-servers-api-openapi.yml
+  format: yaml
+  label: IBM WebSphere Servers API
+  slug: websphere-servers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/websphere/openapi/websphere-servers-api-openapi.yml
 auth_types:
 - apiKey
 - http

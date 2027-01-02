@@ -510,52 +510,66 @@ api_specs:
   slug: codat-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/codat/openapi/codat-transactions-api-openapi.yml
-- filename: codat-bank-feeds-api-openapi.yml
-  format: yaml
-  label: Codat Bank Feeds API
-  slug: codat-bank-feeds-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/codat/openapi/codat-bank-feeds-api-openapi.yml
-- filename: codat-lending-api-openapi.yml
-  format: yaml
-  label: Codat Lending API
-  slug: codat-lending-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/codat/openapi/codat-lending-api-openapi.yml
-- filename: codat-platform-api-api-openapi.yml
-  format: yaml
-  label: Codat Platform API
-  slug: codat-platform-api-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/codat/openapi/codat-platform-api-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-17'
     published: false
   dnssec: true
+  dnssec_validated: true
   domain: codat.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: none
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - atlassian
+  - google
+  - microsoft
+  - openai
+  - postman
+  - stripe
 hosts:
-- cert_expires: Jan 14 03:39:21 2027 GMT
-  host: www.codat.io
+- cert_expires: Mar 16 03:39:24 2027 GMT
+  host: codat.io
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb  9 01:10:42 2027 GMT
   host: app.codat.io
   hsts: true
   hsts_max_age: 2592000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - cert_expires: Feb 24 23:17:50 2027 GMT
   host: docs.codat.io
   hsts: true
   hsts_max_age: 2592000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -570,7 +584,8 @@ slug: codat-domain-security
 source_filename: codat-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.codat.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 03:39:21 2027 GMT\n  hsts: false\n- host: app.codat.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 01:10:42 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: docs.codat.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 24 23:17:50 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: codat.io\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: codat.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 16 03:39:24 2027 GMT\n  hsts: false\n- host: app.codat.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 01:10:42 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: docs.codat.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 24 23:17:50 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\ndomains:\n- domain: codat.io\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: none\n  txt_verifications:\n  - anthropic\n  - apple\n  - atlassian\n  - google\n  - microsoft\n  - openai\n  - postman\n  -\
+  \ stripe\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/codat/security/codat-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

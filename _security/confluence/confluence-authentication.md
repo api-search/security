@@ -2,216 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: confluence-content-properties-api-openapi.yml
-  format: yaml
-  label: Confluence Content Properties API
-  slug: confluence-content-properties-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-properties-api-openapi.yml
-- filename: confluence-search-api-openapi.yml
-  format: yaml
-  label: Confluence Search API
-  slug: confluence-search-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-search-api-openapi.yml
-- filename: confluence-content-api-openapi.yml
-  format: yaml
-  label: Confluence Content API
-  slug: confluence-content-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-api-openapi.yml
-- filename: confluence-space-api-openapi.yml
-  format: yaml
-  label: Confluence Space API
-  slug: confluence-space-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-space-api-openapi.yml
-- filename: confluence-content-labels-api-openapi.yml
-  format: yaml
-  label: Confluence Content Labels API
-  slug: confluence-content-labels-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-labels-api-openapi.yml
-- filename: confluence-analytics-api-openapi.yml
-  format: yaml
-  label: Confluence Analytics API
-  slug: confluence-analytics-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-analytics-api-openapi.yml
-- filename: confluence-audit-api-openapi.yml
-  format: yaml
-  label: Confluence Audit API
-  slug: confluence-audit-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-audit-api-openapi.yml
-- filename: confluence-template-api-openapi.yml
-  format: yaml
-  label: Confluence Template API
-  slug: confluence-template-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-template-api-openapi.yml
-- filename: confluence-group-api-openapi.yml
-  format: yaml
-  label: Confluence Group API
-  slug: confluence-group-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-group-api-openapi.yml
-- filename: confluence-users-api-openapi.yml
-  format: yaml
-  label: Confluence Users API
-  slug: confluence-users-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-users-api-openapi.yml
-- filename: confluence-content-states-api-openapi.yml
-  format: yaml
-  label: Confluence Content States API
-  slug: confluence-content-states-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-states-api-openapi.yml
-- filename: confluence-content-restrictions-api-openapi.yml
-  format: yaml
-  label: Confluence Content Restrictions API
-  slug: confluence-content-restrictions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-restrictions-api-openapi.yml
-- filename: confluence-space-permissions-api-openapi.yml
-  format: yaml
-  label: Confluence Space Permissions API
-  slug: confluence-space-permissions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-space-permissions-api-openapi.yml
-- filename: confluence-content-attachments-api-openapi.yml
-  format: yaml
-  label: Confluence Content Attachments API
-  slug: confluence-content-attachments-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-attachments-api-openapi.yml
-- filename: confluence-content-body-api-openapi.yml
-  format: yaml
-  label: Confluence Content Body API
-  slug: confluence-content-body-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-body-api-openapi.yml
-- filename: confluence-content-children-and-descendants-api-openapi.yml
-  format: yaml
-  label: Confluence Content Children and Descendants API
-  slug: confluence-content-children-and-descendants-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-children-and-descendants-api-openapi.yml
-- filename: confluence-content-macro-body-api-openapi.yml
-  format: yaml
-  label: Confluence Content Macro Body API
-  slug: confluence-content-macro-body-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-macro-body-api-openapi.yml
-- filename: confluence-content-permissions-api-openapi.yml
-  format: yaml
-  label: Confluence Content Permissions API
-  slug: confluence-content-permissions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-permissions-api-openapi.yml
-- filename: confluence-content-versions-api-openapi.yml
-  format: yaml
-  label: Confluence Content Versions API
-  slug: confluence-content-versions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-versions-api-openapi.yml
-- filename: confluence-content-watches-api-openapi.yml
-  format: yaml
-  label: Confluence Content Watches API
-  slug: confluence-content-watches-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-content-watches-api-openapi.yml
-- filename: confluence-dynamic-modules-api-openapi.yml
-  format: yaml
-  label: Confluence Dynamic Modules API
-  slug: confluence-dynamic-modules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-dynamic-modules-api-openapi.yml
-- filename: confluence-experimental-api-openapi.yml
-  format: yaml
-  label: Confluence Experimental API
-  slug: confluence-experimental-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-experimental-api-openapi.yml
-- filename: confluence-label-info-api-openapi.yml
-  format: yaml
-  label: Confluence Label Info API
-  slug: confluence-label-info-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-label-info-api-openapi.yml
-- filename: confluence-long-running-task-api-openapi.yml
-  format: yaml
-  label: Confluence Long-Running Task API
-  slug: confluence-long-running-task-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-long-running-task-api-openapi.yml
-- filename: confluence-relation-api-openapi.yml
-  format: yaml
-  label: Confluence Relation API
-  slug: confluence-relation-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-relation-api-openapi.yml
-- filename: confluence-settings-api-openapi.yml
-  format: yaml
-  label: Confluence Settings API
-  slug: confluence-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-settings-api-openapi.yml
-- filename: confluence-space-settings-api-openapi.yml
-  format: yaml
-  label: Confluence Space Settings API
-  slug: confluence-space-settings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-space-settings-api-openapi.yml
-- filename: confluence-themes-api-openapi.yml
-  format: yaml
-  label: Confluence Themes API
-  slug: confluence-themes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-themes-api-openapi.yml
-- filename: confluence-user-properties-api-openapi.yml
-  format: yaml
-  label: Confluence User Properties API
-  slug: confluence-user-properties-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-user-properties-api-openapi.yml
-- filename: confluence-attachment-api-openapi.yml
-  format: yaml
-  label: Confluence Attachment API
-  slug: confluence-attachment-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-attachment-api-openapi.yml
-- filename: confluence-blog-post-api-openapi.yml
-  format: yaml
-  label: Confluence Blog Post API
-  slug: confluence-blog-post-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-blog-post-api-openapi.yml
-- filename: confluence-comment-api-openapi.yml
-  format: yaml
-  label: Confluence Comment API
-  slug: confluence-comment-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-comment-api-openapi.yml
-- filename: confluence-label-api-openapi.yml
-  format: yaml
-  label: Confluence Label API
-  slug: confluence-label-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-label-api-openapi.yml
-- filename: confluence-page-api-openapi.yml
-  format: yaml
-  label: Confluence Page API
-  slug: confluence-page-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-page-api-openapi.yml
-- filename: confluence-space-api-openapi.yml
-  format: yaml
-  label: Confluence Space API
-  slug: confluence-space-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/confluence/openapi/confluence-space-api-openapi.yml
 - filename: confluence-admin-key-api-openapi.yml
   format: yaml
   label: Confluence Admin Key API
@@ -506,6 +296,42 @@ api_specs:
   slug: confluence-whiteboard-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/confluence/openapi/confluence-whiteboard-api-openapi.yml
+- filename: confluence-attachment-api-openapi.yml
+  format: yaml
+  label: Confluence Attachment API
+  slug: confluence-attachment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/confluence/openapi/confluence-attachment-api-openapi.yml
+- filename: confluence-blog-post-api-openapi.yml
+  format: yaml
+  label: Confluence Blog Post API
+  slug: confluence-blog-post-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/confluence/openapi/confluence-blog-post-api-openapi.yml
+- filename: confluence-comment-api-openapi.yml
+  format: yaml
+  label: Confluence Comment API
+  slug: confluence-comment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/confluence/openapi/confluence-comment-api-openapi.yml
+- filename: confluence-label-api-openapi.yml
+  format: yaml
+  label: Confluence Label API
+  slug: confluence-label-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/confluence/openapi/confluence-label-api-openapi.yml
+- filename: confluence-page-api-openapi.yml
+  format: yaml
+  label: Confluence Page API
+  slug: confluence-page-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/confluence/openapi/confluence-page-api-openapi.yml
+- filename: confluence-space-api-openapi.yml
+  format: yaml
+  label: Confluence Space API
+  slug: confluence-space-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/confluence/openapi/confluence-space-api-openapi.yml
 auth_types:
 - http
 - oauth2

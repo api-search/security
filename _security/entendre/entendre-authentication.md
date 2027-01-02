@@ -272,7 +272,7 @@ summary_line: apiKey/oauth2 · 2 schemes
 tags:
 - Company
 - Accounting
-- Crypto
+- Cryptocurrency
 - Finance Operations
 - Bookkeeping
 - Reconciliation

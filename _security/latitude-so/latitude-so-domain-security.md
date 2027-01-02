@@ -152,33 +152,69 @@ api_specs:
   url: https://artifacts.apis.io/latitude-so/openapi/latitude-so-well-known-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    agents: []
+    checked: '2026-12-17'
+    index:
+    - alpn:
+      - mcp
+      - h2
+      target: api.latitude.so
+    published: true
   dnssec: true
+  dnssec_validated: false
   domain: latitude.so
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - hubspot
 hosts:
-- cert_expires: Dec  4 20:13:24 2026 GMT
+- cert_expires: Feb  5 10:45:14 2027 GMT
   host: latitude.so
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: Jan 31 19:50:07 2027 GMT
+  host: docs.latitude.so
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Mar  3 23:59:59 2027 GMT
+  host: api.latitude.so
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Latitude Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Latitude, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Latitude, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=none).'
 provider_name: Latitude
 provider_slug: latitude-so
 slug: latitude-so-domain-security
 source_filename: latitude-so-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-18'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: latitude.so\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  4 20:13:24 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: latitude.so\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: latitude.so\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 10:45:14 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.latitude.so\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 19:50:07 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.latitude.so\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: latitude.so\n  dnssec: true\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - hubspot\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: true\n    index:\n    - target: api.latitude.so\n\
+  \      alpn:\n      - mcp\n      - h2\n    agents: []\n"
 source_yaml_url: https://artifacts.apis.io/latitude-so/security/latitude-so-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

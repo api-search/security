@@ -102,64 +102,86 @@ api_specs:
   slug: upward-financial-payment-cards-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/upward-financial/openapi/upward-financial-payment-cards-api-openapi.yml
-description: Domain and transport security posture probed 2026-07-21. The production API and authorization hosts (api.upwardli.com, auth.upwardli.com) do not answer unauthenticated public HTTPS probes (connection timeouts), so no TLS data is recorded for them. The OpenAPI's servers[] entry is a placeholder (https://host.com) and is excluded; real hosts come from the documented environments page.
+description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: upwardli.com
+  mta_sts: true
+  mx: 5
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:_spf.google.com include:spf.mandrillapp.com include:amazonses.com ~all
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - anthropic
+  - apple
+  - microsoft
+  - slack
 hosts:
-- cert_expires: Aug 26 03:11:50 2026 GMT
+- cert_expires: Jan 24 01:00:22 2027 GMT
   host: upwardli.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.2
-- cert_expires: Oct 18 22:16:46 2026 GMT
-  host: www.upwardli.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 5 01:13:51 2026 GMT
-  host: developers.upwardli.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 63072000
-  hsts_preload: true
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Sep 25 00:50:13 2026 GMT
-  host: status.upwardli.com
   hsts: true
   hsts_max_age: 31536000
-  hsts_preload: true
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- host: api.upwardli.com
-  https: null
-  note: connection timeout - not publicly reachable
-- host: auth.upwardli.com
-  https: null
-  note: connection timeout - not publicly reachable
-hosts_probed: 6
+- cert_expires: Feb 16 17:23:59 2027 GMT
+  host: developers.upwardli.com
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb 14 09:38:00 2027 GMT
+  host: api.upwardli.com
+  hsts: null
+  https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Upward Financial Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Upward Financial, probed live across 6 host(s) and 1 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.2); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Upward Financial, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Upward Financial
 provider_slug: upward-financial
 slug: upward-financial-domain-security
 source_filename: upward-financial-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of the Upwardli web, developer, status, API, and auth hosts\ndescription: >-\n  Domain and transport security posture probed 2026-07-21. The production API\n  and authorization hosts (api.upwardli.com, auth.upwardli.com) do not answer\n  unauthenticated public HTTPS probes (connection timeouts), so no TLS data is\n  recorded for them. The OpenAPI's servers[] entry is a placeholder\n  (https://host.com) and is excluded; real hosts come from the documented\n  environments page.\nhosts:\n- host: upwardli.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Aug 26 03:11:50 2026 GMT\n  hsts: false\n- host: www.upwardli.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 18 22:16:46 2026 GMT\n  hsts: false\n- host: developers.upwardli.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 5 01:13:51 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  hsts_include_subdomains: true\n\
-  \  hsts_preload: true\n- host: status.upwardli.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 00:50:13 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_preload: true\n- host: api.upwardli.com\n  https: null\n  note: connection timeout - not publicly reachable\n- host: auth.upwardli.com\n  https: null\n  note: connection timeout - not publicly reachable\ndomains:\n- domain: upwardli.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: \"v=spf1 include:_spf.google.com include:spf.mandrillapp.com include:amazonses.com ~all\"\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: upwardli.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 24 01:00:22 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developers.upwardli.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 17:23:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.upwardli.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 09:38:00 2027 GMT\n  hsts: null\ndomains:\n- domain: upwardli.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n\
+  \  - anthropic\n  - apple\n  - microsoft\n  - slack\n  mx: 5\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/upward-financial/security/upward-financial-domain-security.yml
-summary_line: TLSv1.2 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Fintech

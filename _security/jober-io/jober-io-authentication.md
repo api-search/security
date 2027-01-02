@@ -58,8 +58,8 @@ source_yaml_url: https://artifacts.apis.io/jober-io/authentication/jober-io-auth
 summary_line: 3 schemes
 tags:
 - Company
-- KakaoTalk
-- AlimTalk
+- Kakao Talk
+- Alim Talk
 - Messaging
 - Email
 - Electronic Contracts

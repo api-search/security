@@ -52,5 +52,4 @@ tags:
 - QR Codes
 - Inventory
 - MCP
-- Model Context Protocol
 ---

@@ -1,90 +1,93 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: true
   domain: bupa.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - atlassian
+  - google
+  - microsoft
+  - miro
+  - openai
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: bupa.com.au
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa:
-  - 0 issue "pki.goog"
-  - 0 issue "globalsign.com"
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: bupa.cl
-  spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: bupa.co.uk
-  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - atlassian
+  - docusign
+  - globalsign
+  - google
+  - stripe
 hosts:
-- cert_expires: Dec 12 13:51:15 2026 GMT
+- cert_expires: May 27 15:20:26 2027 GMT
   host: www.bupa.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec  3 23:59:59 2026 GMT
+- cert_expires: Jun 12 23:59:59 2027 GMT
   host: portal.api.bupa.com.au
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec  3 23:59:59 2026 GMT
+- cert_expires: Jun 12 23:59:59 2027 GMT
   host: api.bupa.com.au
   hsts: null
   https: true
-  note: Imperva-fronted APIM gateway; returns HTTP 502 to anonymous callers, so no HSTS header is observable from an unauthenticated request.
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Jan 28 14:56:29 2027 GMT
-  host: apidoc.bupa.cl
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 15552000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Jan 28 14:56:29 2027 GMT
-  host: api.bupa.cl
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 15552000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Feb  6 09:47:07 2027 GMT
-  host: www.bupa.co.uk
-  hsts: true
-  hsts_max_age: 31536000
-  hsts_preload: true
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 6
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Bupa Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Bupa, probed live across 6 host(s) and 4 registrable domain(s). 6 host(s) serve HTTPS (up to TLSv1.3); 5 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Bupa, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Bupa
 provider_slug: bupa
 slug: bupa-domain-security
 source_filename: bupa-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + market-unit API hosts\nnote: >-\n  Probed with 0-working/probe-domain-security.py for the group and Bupa\n  Australia hosts, then extended by hand for the Bupa Chile and Bupa UK market\n  units (openssl s_client for TLS, curl -I for HSTS, dig for CAA/SPF/DMARC/\n  DNSKEY), which the script does not reach from a baseURL walk. Absence of a\n  record is recorded as absence, not as an error.\nhosts:\n- host: www.bupa.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 12 13:51:15 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: portal.api.bupa.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  3 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.bupa.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  3 23:59:59 2026 GMT\n  hsts: null\n  note: >-\n    Imperva-fronted APIM gateway; returns HTTP 502 to anonymous callers,\
-  \ so no\n    HSTS header is observable from an unauthenticated request.\n- host: apidoc.bupa.cl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 14:56:29 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n  hsts_include_subdomains: true\n- host: api.bupa.cl\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 14:56:29 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n  hsts_include_subdomains: true\n- host: www.bupa.co.uk\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 09:47:07 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_preload: true\ndomains:\n- domain: bupa.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: bupa.com.au\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: bupa.cl\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"globalsign.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: bupa.co.uk\n  dnssec: false\n\
-  \  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\nsummary:\n  hosts_probed: 6\n  https_everywhere: true\n  tls13_everywhere: true\n  hsts_hosts: 5\n  domains_probed: 4\n  dnssec_domains: 0\n  caa_domains: 1\n  spf_domains: 4\n  dmarc_reject_domains: 4\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.bupa.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 27 15:20:26 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: portal.api.bupa.com.au\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 12 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.bupa.com.au\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 12 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: bupa.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - atlassian\n  - google\n  - microsoft\n  - miro\n  - openai\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked:\
+  \ '2026-12-17'\n    published: false\n- domain: bupa.com.au\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - atlassian\n  - docusign\n  - globalsign\n  - google\n  - stripe\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bupa/security/bupa-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:
 - Insurance
 - United Kingdom

@@ -235,7 +235,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Accounting
-- Crypto
+- Cryptocurrency
 - Finance Operations
 - Bookkeeping
 - Reconciliation

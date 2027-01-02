@@ -80,5 +80,5 @@ tags:
 - Platform
 - AI Agents
 - Agent Skills
-- Model Context Protocol
+- MCP
 ---

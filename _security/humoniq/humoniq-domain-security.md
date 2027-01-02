@@ -37,7 +37,7 @@ tags:
 - Company
 - Airlines
 - Travel
-- Customer Support
+- Customer Service
 - Artificial Intelligence
 - Conversational AI
 - Voice AI

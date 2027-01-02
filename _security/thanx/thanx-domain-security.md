@@ -86,30 +86,62 @@ api_specs:
   url: https://artifacts.apis.io/thanx/openapi/thanx-users-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: thanx.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - atlassian
+  - docusign
+  - google
 hosts:
-- cert_expires: Oct 25 11:33:13 2026 GMT
+- cert_expires: Feb 20 14:32:22 2027 GMT
   host: www.thanx.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 11 02:24:18 2026 GMT
+- cert_expires: Feb 13 20:03:35 2027 GMT
   host: docs.thanx.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  7 04:16:41 2026 GMT
-  host: api.thanx.com
+- cert_expires: Mar  7 06:56:44 2027 GMT
+  host: loyalty.thanx.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -124,7 +156,8 @@ slug: thanx-domain-security
 source_filename: thanx-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.thanx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 25 11:33:13 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.thanx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 11 02:24:18 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.thanx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  7 04:16:41 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: thanx.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.thanx.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 14:32:22 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.thanx.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 20:03:35 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: loyalty.thanx.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 06:56:44 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: thanx.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - atlassian\n  - docusign\n\
+  \  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/thanx/security/thanx-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

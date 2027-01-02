@@ -39,7 +39,7 @@ tags:
 - Document Processing
 - Data Extraction
 - OCR
-- Human In The Loop
-- Fraud Detection
+- Human-in-the-loop
+- Fraud Prevention
 - Identity Verification
 ---

@@ -64,6 +64,24 @@ api_specs:
   slug: carsxe-plate-decoder-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/carsxe/openapi/carsxe-plate-decoder-api-openapi.yml
+- filename: carsxe-collateral-score-api-openapi.yml
+  format: yaml
+  label: CarsXE Collateral Score API
+  slug: carsxe-collateral-score-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/carsxe/openapi/carsxe-collateral-score-api-openapi.yml
+- filename: carsxe-vehicle-tco-api-openapi.yml
+  format: yaml
+  label: CarsXE Vehicle TCO API
+  slug: carsxe-vehicle-tco-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/carsxe/openapi/carsxe-vehicle-tco-api-openapi.yml
+- filename: carsxe-vin-watchlist-api-openapi.yml
+  format: yaml
+  label: CarsXE VIN Watchlist API
+  slug: carsxe-vin-watchlist-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/carsxe/openapi/carsxe-vin-watchlist-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

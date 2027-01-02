@@ -96,7 +96,7 @@ domains:
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-12'
     published: false
   dnssec: true
   domain: rollbar.com
@@ -129,7 +129,7 @@ slug: rollbar-domain-security
 source_filename: rollbar-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: rollbar.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 21:30:56 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: explorer.docs.rollbar.com\n  https: false\n- host: docs.rollbar.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 14:29:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: rollbar.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: rollbar.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  4 21:30:56 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: explorer.docs.rollbar.com\n  https: false\n- host: docs.rollbar.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 14:29:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: rollbar.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/rollbar/security/rollbar-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

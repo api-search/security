@@ -1,34 +1,71 @@
 ---
 description: ''
 domains:
-- caa:
-  - digicert.com
-  - letsencrypt.org
-  - pki.goog
-  - ssl.com
-  - comodoca.com
-  - microsoft.com
+- bimi: false
+  caa:
+  - 0 issue "microsoft.com"
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
+  - 0 issue "ssl.com"
+  - 0 issuewild "comodoca.com"
+  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
+  - 0 issuewild "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: start.gg
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:amazonses.com include:servers.mcsv.net include:_spf.google.com -all
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - facebook
+  - google
+  - microsoft
 hosts:
-- host: api.start.gg
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 15724800
-  https: true
-  tls_version: TLSv1.3
-- host: developer.start.gg
-  hsts: true
-  hsts_include_subdomains: false
-  hsts_max_age: 31536000
-  https: true
-- host: www.start.gg
+- cert_expires: Feb 14 18:19:05 2027 GMT
+  host: www.start.gg
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb 14 18:19:05 2027 GMT
+  host: developer.start.gg
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb 14 18:19:05 2027 GMT
+  host: api.start.gg
+  hsts: true
+  hsts_max_age: 15724800
+  https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -42,8 +79,8 @@ slug: smashgg-domain-security
 source_filename: smashgg-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: TLS handshake + HTTP HEAD + dig (probed 2026-07-21)\nhosts:\n  - host: api.start.gg\n    https: true\n    tls_version: TLSv1.3\n    hsts: true\n    hsts_max_age: 15724800\n    hsts_include_subdomains: true\n  - host: developer.start.gg\n    https: true\n    hsts: true\n    hsts_max_age: 31536000\n    hsts_include_subdomains: false\n  - host: www.start.gg\n    https: true\n    hsts: false\ndomains:\n  - domain: start.gg\n    dnssec: false\n    caa:\n      - digicert.com\n      - letsencrypt.org\n      - pki.goog\n      - ssl.com\n      - comodoca.com\n      - microsoft.com\n    spf: true\n    spf_record: 'v=spf1 include:amazonses.com include:servers.mcsv.net include:_spf.google.com -all'\n    dmarc: true\n    dmarc_policy: reject\nnotes: >-\n  start.gg (smash.gg's successor; smash.gg 301-redirects to www.start.gg) is a\n  Microsoft property - the CAA record authorizes microsoft.com as a certificate\n  issuer. DMARC is enforced\
-  \ (p=reject). DNSSEC is not enabled.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.start.gg\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 18:19:05 2027 GMT\n  hsts: false\n- host: developer.start.gg\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 18:19:05 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.start.gg\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 18:19:05 2027 GMT\n  hsts: true\n  hsts_max_age: 15724800\ndomains:\n- domain: start.gg\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"microsoft.com\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\
+  \n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - facebook\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/smashgg/security/smashgg-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

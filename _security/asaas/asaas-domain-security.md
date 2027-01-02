@@ -222,128 +222,52 @@ api_specs:
   slug: asaas-transfer-ncias-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/asaas/openapi/asaas-transfer-ncias-api-openapi.yml
-- filename: asaas-acoes-em-sandbox-api-openapi.yml
-  format: yaml
-  label: Asaas Ações em sandbox API
-  slug: asaas-acoes-em-sandbox-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-acoes-em-sandbox-api-openapi.yml
-- filename: asaas-antecipacoes-api-openapi.yml
-  format: yaml
-  label: Asaas Antecipações API
-  slug: asaas-antecipacoes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-antecipacoes-api-openapi.yml
-- filename: asaas-cartao-de-credito-api-openapi.yml
-  format: yaml
-  label: Asaas Cartão de crédito API
-  slug: asaas-cartao-de-credito-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-cartao-de-credito-api-openapi.yml
-- filename: asaas-cobrancas-api-openapi.yml
-  format: yaml
-  label: Asaas Cobranças API
-  slug: asaas-cobrancas-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-cobrancas-api-openapi.yml
-- filename: asaas-cobrancas-com-dados-resumidos-api-openapi.yml
-  format: yaml
-  label: Asaas Cobranças com dados resumidos API
-  slug: asaas-cobrancas-com-dados-resumidos-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-cobrancas-com-dados-resumidos-api-openapi.yml
-- filename: asaas-configuracoes-de-webhooks-api-openapi.yml
-  format: yaml
-  label: Asaas Configurações de Webhooks API
-  slug: asaas-configuracoes-de-webhooks-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-configuracoes-de-webhooks-api-openapi.yml
-- filename: asaas-documentos-de-cobrancas-api-openapi.yml
-  format: yaml
-  label: Asaas Documentos de cobranças API
-  slug: asaas-documentos-de-cobrancas-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-documentos-de-cobrancas-api-openapi.yml
-- filename: asaas-informacoes-e-personalizacao-da-conta-api-openapi.yml
-  format: yaml
-  label: Asaas Informações e personalização da conta API
-  slug: asaas-informacoes-e-personalizacao-da-conta-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-informacoes-e-personalizacao-da-conta-api-openapi.yml
-- filename: asaas-informacoes-financeiras-api-openapi.yml
-  format: yaml
-  label: Asaas Informações financeiras API
-  slug: asaas-informacoes-financeiras-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-informacoes-financeiras-api-openapi.yml
-- filename: asaas-informacoes-fiscais-api-openapi.yml
-  format: yaml
-  label: Asaas Informações fiscais API
-  slug: asaas-informacoes-fiscais-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-informacoes-fiscais-api-openapi.yml
-- filename: asaas-negativacoes-api-openapi.yml
-  format: yaml
-  label: Asaas Negativações API
-  slug: asaas-negativacoes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-negativacoes-api-openapi.yml
-- filename: asaas-notificacoes-api-openapi.yml
-  format: yaml
-  label: Asaas Notificações API
-  slug: asaas-notificacoes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-notificacoes-api-openapi.yml
-- filename: asaas-pix-automatico-api-openapi.yml
-  format: yaml
-  label: Asaas Pix Automático API
-  slug: asaas-pix-automatico-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-pix-automatico-api-openapi.yml
-- filename: asaas-registro-de-recebiveis-api-openapi.yml
-  format: yaml
-  label: Asaas Registro de Recebíveis API
-  slug: asaas-registro-de-recebiveis-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-registro-de-recebiveis-api-openapi.yml
-- filename: asaas-transacoes-pix-api-openapi.yml
-  format: yaml
-  label: Asaas Transações Pix API
-  slug: asaas-transacoes-pix-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-transacoes-pix-api-openapi.yml
-- filename: asaas-transferencias-api-openapi.yml
-  format: yaml
-  label: Asaas Transferências API
-  slug: asaas-transferencias-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/asaas/openapi/asaas-transferencias-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-07'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: asaas.com
-  spf: true
+  mta_sts: false
+  mx: 7
+  null_mx: false
+  spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
 - cert_expires: Apr  4 23:59:59 2027 GMT
   host: www.asaas.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Jan 26 16:19:31 2027 GMT
   host: docs.asaas.com
-  hsts: null
+  hsts: true
+  hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - cert_expires: Apr  4 23:59:59 2027 GMT
   host: api.asaas.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -351,16 +275,16 @@ layout: security
 method: probed
 name: Asaas Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Asaas, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Asaas, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC present (p=none).'
 provider_name: Asaas
 provider_slug: asaas
 slug: asaas-domain-security
 source_filename: asaas-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.asaas.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  4 23:59:59 2027 GMT\n  hsts: false\n- host: docs.asaas.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 16:19:31 2027 GMT\n  hsts: null\n- host: api.asaas.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  4 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: asaas.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-07'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.asaas.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  4 23:59:59 2027 GMT\n  hsts: false\n- host: docs.asaas.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 16:19:31 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.asaas.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  4 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: asaas.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 7\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/asaas/security/asaas-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Payments
 - Billing

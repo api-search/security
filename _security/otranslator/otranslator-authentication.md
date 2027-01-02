@@ -1,6 +1,13 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: otranslator-openapi-generated.yml
+  format: yaml
+  label: O.Translator Document Translation API
+  slug: otranslator-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/otranslator/openapi/_ae-authored/otranslator-openapi-generated.yml
 auth_types: []
 description: 'Authentication Method Authorization: [yourSecretKey]'
 kind: authentication

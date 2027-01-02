@@ -83,7 +83,7 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - Fintech
-- Digital Wallets
+- Digital Wallet
 - Payments
 - Africa
 - Cryptocurrency

@@ -39,7 +39,7 @@ tags:
 - Commercial Insurance
 - Insurance Brokerage
 - Risk Management
-- Certificates Of Insurance
+- Certificates of Insurance
 - Claims
 - Y Combinator
 ---

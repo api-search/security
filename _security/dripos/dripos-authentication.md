@@ -57,9 +57,9 @@ source_yaml_url: https://artifacts.apis.io/dripos/authentication/dripos-authenti
 summary_line: 1 scheme
 tags:
 - Company
-- Point of Sale
+- Point-of-Sale
 - Coffee Shops
-- Restaurants
+- Restaurant
 - Online Ordering
 - Kitchen Display System
 - Hospitality

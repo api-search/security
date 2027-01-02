@@ -42,7 +42,6 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Employee Benefits
-- HR
 - Human Resources
 - Insurance
 - Payroll

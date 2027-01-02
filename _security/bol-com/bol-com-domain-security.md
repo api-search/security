@@ -92,38 +92,69 @@ api_specs:
   url: https://artifacts.apis.io/bol-com/openapi/bol-com-transports-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "awstrust.com"
-  - 0 issue "geotrust.com"
-  - 0 issuewild "geotrust.com"
+- bimi: true
+  caa:
   - 0 issue "thawte.com"
-  - 0 issuewild "letsencrypt.org"
-  - 0 iodef "mailto:abuse@bol.com"
+  - 0 issue "awstrust.com"
+  - 0 issuewild "thawte.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "digicert.com"
+  - 0 issue "globalsign.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: bol.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - dropbox
+  - facebook
+  - google
+  - microsoft
+  - miro
 hosts:
-- cert_expires: Nov 28 09:56:27 2026 GMT
+- cert_expires: Jan 27 08:59:01 2027 GMT
   host: bol.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: Mar  5 05:08:47 2027 GMT
+  host: api.bol.com
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: Bol Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Bol, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Bol, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Bol
 provider_slug: bol-com
 slug: bol-com-domain-security
 source_filename: bol-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-10-28'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bol.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 28 09:56:27 2026 GMT\n  hsts: null\ndomains:\n- domain: bol.com\n  dnssec: true\n  caa:\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"geotrust.com\"\n  - 0 issuewild \"geotrust.com\"\n  - 0 issue \"thawte.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 iodef \"mailto:abuse@bol.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: bol.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 08:59:01 2027 GMT\n  hsts: null\n- host: api.bol.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  5 05:08:47 2027 GMT\n  hsts: null\ndomains:\n- domain: bol.com\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issue \"thawte.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issuewild \"thawte.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"globalsign.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - dropbox\n  - facebook\n  - google\n  - microsoft\n  - miro\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n\
+  \    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/bol-com/security/bol-com-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

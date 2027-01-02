@@ -30,12 +30,6 @@ api_specs:
   slug: here-aliases-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-aliases-api-openapi.yml
-- filename: here-api-information-api-openapi.yml
-  format: yaml
-  label: HERE API Information API
-  slug: here-api-information-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-api-information-api-openapi.yml
 - filename: here-api-key-management-api-openapi.yml
   format: yaml
   label: HERE API Key Management API
@@ -144,12 +138,6 @@ api_specs:
   slug: here-config-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-config-api-openapi.yml
-- filename: here-cors-api-openapi.yml
-  format: yaml
-  label: HERE CORS API
-  slug: here-cors-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-cors-api-openapi.yml
 - filename: here-cross-realm-trusts-api-openapi.yml
   format: yaml
   label: HERE Cross Realm Trusts API
@@ -252,18 +240,6 @@ api_specs:
   slug: here-index-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-index-api-openapi.yml
-- filename: here-ingestion-api-openapi.yml
-  format: yaml
-  label: HERE Ingestion API
-  slug: here-ingestion-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-ingestion-api-openapi.yml
-- filename: here-isoline-api-openapi.yml
-  format: yaml
-  label: HERE Isoline API
-  slug: here-isoline-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-isoline-api-openapi.yml
 - filename: here-labels-api-openapi.yml
   format: yaml
   label: HERE Labels API
@@ -522,12 +498,6 @@ api_specs:
   slug: here-route-matching-v8-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-route-matching-v8-api-openapi.yml
-- filename: here-routing-api-openapi.yml
-  format: yaml
-  label: HERE Routing API
-  slug: here-routing-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-routing-api-openapi.yml
 - filename: here-rules-api-openapi.yml
   format: yaml
   label: HERE Rules API
@@ -630,12 +600,6 @@ api_specs:
   slug: here-system-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-system-api-openapi.yml
-- filename: here-tiles-api-openapi.yml
-  format: yaml
-  label: HERE Tiles API
-  slug: here-tiles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-tiles-api-openapi.yml
 - filename: here-traces-api-openapi.yml
   format: yaml
   label: HERE Traces API
@@ -684,6 +648,24 @@ api_specs:
   slug: here-waypoints-sequence-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-waypoints-sequence-api-openapi.yml
+- filename: here-write-features-api-openapi.yml
+  format: yaml
+  label: HERE Write Features API
+  slug: here-write-features-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/here/openapi/here-write-features-api-openapi.yml
+- filename: here-isoline-api-openapi.yml
+  format: yaml
+  label: HERE Isoline API
+  slug: here-isoline-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/here/openapi/here-isoline-api-openapi.yml
+- filename: here-routing-api-openapi.yml
+  format: yaml
+  label: HERE Routing API
+  slug: here-routing-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/here/openapi/here-routing-api-openapi.yml
 - filename: here-weather-alerts-api-openapi.yml
   format: yaml
   label: HERE Weather Alerts API
@@ -702,12 +684,24 @@ api_specs:
   slug: here-weather-report-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-weather-report-api-openapi.yml
-- filename: here-write-features-api-openapi.yml
+- filename: here-api-information-api-openapi.yml
   format: yaml
-  label: HERE Write Features API
-  slug: here-write-features-api
+  label: HERE API Information API
+  slug: here-api-information-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/here/openapi/here-write-features-api-openapi.yml
+  url: https://artifacts.apis.io/here/openapi/here-api-information-api-openapi.yml
+- filename: here-cors-api-openapi.yml
+  format: yaml
+  label: HERE CORS API
+  slug: here-cors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/here/openapi/here-cors-api-openapi.yml
+- filename: here-ingestion-api-openapi.yml
+  format: yaml
+  label: HERE Ingestion API
+  slug: here-ingestion-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/here/openapi/here-ingestion-api-openapi.yml
 - filename: here-pipeline-templates-api-openapi.yml
   format: yaml
   label: HERE Pipeline Templates API
@@ -726,51 +720,106 @@ api_specs:
   slug: here-resource-profiles-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/here/openapi/here-resource-profiles-api-openapi.yml
+- filename: here-tiles-api-openapi.yml
+  format: yaml
+  label: HERE Tiles API
+  slug: here-tiles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/here/openapi/here-tiles-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 iodef "mailto:security@here.com"
-  - 0 issue "amazon.com"
-  - 0 issue "globalsign.com"
+- bimi: false
+  caa:
   - 0 issue "digicert.com"
+  - 0 iodef "mailto:security@here.com"
+  - 0 issue "globalsign.com"
+  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: here.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - cisco
+  - docusign
+  - dropbox
+  - google
+- bimi: false
+  caa:
+  - 0 iodef "mailto:security@here.com"
+  - 0 issue "globalsign.com"
+  dmarc: true
+  dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: hereapi.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
+  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
-- cert_expires: Feb 10 12:06:33 2027 GMT
+- cert_expires: May 20 07:56:41 2027 GMT
   host: www.here.com
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Dec  6 02:00:30 2026 GMT
-  host: docs.here.com
-  hsts: true
-  hsts_max_age: 31536000
+- cert_expires: Mar 12 13:06:30 2027 GMT
+  host: geocode.search.hereapi.com
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Mar  2 12:16:18 2027 GMT
-  host: account.api.here.com
-  hsts: true
-  hsts_max_age: 63072000
+- cert_expires: Mar 12 13:06:30 2027 GMT
+  host: autosuggest.search.hereapi.com
+  hsts: null
   https: true
-  tls_version: TLSv1.2
+  https_record:
+    present: false
+  tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: HERE Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for HERE, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for HERE, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: HERE
 provider_slug: here
 slug: here-domain-security
 source_filename: here-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.here.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 12:06:33 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.here.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  6 02:00:30 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: account.api.here.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar  2 12:16:18 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: here.com\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:security@here.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.here.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 20 07:56:41 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: geocode.search.hereapi.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 13:06:30 2027 GMT\n  hsts: null\n- host: autosuggest.search.hereapi.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 13:06:30 2027 GMT\n  hsts: null\ndomains:\n- domain: here.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 iodef \"mailto:security@here.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n\
+  \  - apple\n  - atlassian\n  - cisco\n  - docusign\n  - dropbox\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: hereapi.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 iodef \"mailto:security@here.com\"\n  - 0 issue \"globalsign.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/here/security/here-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

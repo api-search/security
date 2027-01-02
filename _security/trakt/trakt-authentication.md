@@ -128,6 +128,42 @@ api_specs:
   slug: trakt-oauth-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/trakt/openapi/trakt-oauth-api-openapi.yml
+- filename: trakt-awards-api-openapi.yml
+  format: yaml
+  label: Trakt Awards API
+  slug: trakt-awards-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/trakt/openapi/trakt-awards-api-openapi.yml
+- filename: trakt-media-api-openapi.yml
+  format: yaml
+  label: Trakt Media API
+  slug: trakt-media-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/trakt/openapi/trakt-media-api-openapi.yml
+- filename: trakt-smart-lists-api-openapi.yml
+  format: yaml
+  label: Trakt Smart Lists API
+  slug: trakt-smart-lists-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/trakt/openapi/trakt-smart-lists-api-openapi.yml
+- filename: trakt-team-api-openapi.yml
+  format: yaml
+  label: Trakt Team API
+  slug: trakt-team-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/trakt/openapi/trakt-team-api-openapi.yml
+- filename: trakt-watchnow-api-openapi.yml
+  format: yaml
+  label: Trakt Watchnow API
+  slug: trakt-watchnow-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/trakt/openapi/trakt-watchnow-api-openapi.yml
+- filename: trakt-younify-api-openapi.yml
+  format: yaml
+  label: Trakt Younify API
+  slug: trakt-younify-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/trakt/openapi/trakt-younify-api-openapi.yml
 - filename: trakt-check-in-api-openapi.yml
   format: yaml
   label: Trakt Check In API

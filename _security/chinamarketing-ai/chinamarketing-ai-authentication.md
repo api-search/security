@@ -2,12 +2,18 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: chinamarketing-ai-openapi-generated.yml
+- filename: chinamarketing-ai-market-data-research-api-openapi.yml
   format: yaml
-  label: China Marketing AI API
-  slug: chinamarketing-ai-api
+  label: China Marketing AI Market Data and Research API
+  slug: chinamarketing-ai-market-data-research-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/chinamarketing-ai/openapi/_ae-authored/chinamarketing-ai-openapi-generated.yml
+  url: https://artifacts.apis.io/chinamarketing-ai/openapi/chinamarketing-ai-market-data-research-api-openapi.yml
+- filename: chinamarketing-ai-site-search-api-openapi.yml
+  format: yaml
+  label: China Marketing AI Site Search API
+  slug: chinamarketing-ai-site-search-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/chinamarketing-ai/openapi/chinamarketing-ai-site-search-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication
@@ -43,5 +49,6 @@ tags:
 - Market Intelligence
 - MCP
 - AI Agents
-- Brand Visibility
+- Market Data
+- x402
 ---

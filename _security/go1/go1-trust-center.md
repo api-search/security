@@ -38,7 +38,7 @@ slug: go1-trust-center
 source_filename: go1-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: searched\nprobe: true\nurl: https://trust.go1.com/\nplatform: Vanta Trust Center\ncertifications: []\nnote: trust.go1.com is a live Vanta-powered trust center (verified). The specific certification list is\n  rendered client-side / gated by the Vanta trust portal and was not machine-readable at probe time; certifications\n  left empty rather than asserted unverified.\nevidence:\n- source: https://trust.go1.com/\n  keywords:\n  - trust\n  - security\n  - compliance\n  platform: vanta\n"
+source_yaml: "generated: '2026-07-19'\nmethod: searched\nprobe: true\nurl: https://trust.go1.com/\nsource: https://trust.go1.com/\nplatform: vanta\ncertifications: []\nnote: trust.go1.com is a live Vanta-powered trust center (verified). The specific certification list is\n  rendered client-side / gated by the Vanta trust portal and was not machine-readable at probe time; certifications\n  left empty rather than asserted unverified.\nevidence:\n- source: https://trust.go1.com/\n  keywords:\n  - trust\n  - security\n  - compliance\n  platform: vanta\n"
 source_yaml_url: https://artifacts.apis.io/go1/security/go1-trust-center.yml
 summary_line: trust center published
 tags:

@@ -38,7 +38,7 @@ source_yaml_url: https://artifacts.apis.io/darkgrade/authentication/darkgrade-au
 summary_line: 0 schemes
 tags:
 - Company
-- Cameras
+- Camera
 - Camera Control
 - Photography
 - PTP

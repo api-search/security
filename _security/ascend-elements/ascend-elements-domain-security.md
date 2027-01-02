@@ -1,24 +1,37 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: ascendelements.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Oct 28 16:15:29 2026 GMT
-  edge: 'Cloudflare in front of WP Engine (server: cloudflare, x-powered-by: WP Engine)'
+- cert_expires: Feb 23 17:33:34 2027 GMT
   host: ascendelements.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 63072000
-  hsts_note: 'The mechanical probe recorded hsts null because it HEADs the site root, and ascendelements.com answers every front-end HTML path with HTTP 503 (Retry-After: 600) to non-browser clients. HSTS was observed directly on the API host path instead: GET https://ascendelements.com/wp-json/wp/v2/posts returned `strict-transport-security: max-age=63072000; includeSubDomains;` on 2026-08-02.'
+  hsts: null
   https: true
-  other_headers_observed:
-  - 'x-content-type-options: nosniff'
-  - 'x-robots-tag: noindex'
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -26,17 +39,16 @@ layout: security
 method: probed
 name: Ascend Elements Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Ascend Elements, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Ascend Elements, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Ascend Elements
 provider_slug: ascend-elements
 slug: ascend-elements-domain-security
 source_filename: ascend-elements-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ascendelements.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 28 16:15:29 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  hsts_include_subdomains: true\n  hsts_note: >-\n    The mechanical probe recorded hsts null because it HEADs the site root, and\n    ascendelements.com answers every front-end HTML path with HTTP 503 (Retry-After: 600) to\n    non-browser clients. HSTS was observed directly on the API host path instead:\n    GET https://ascendelements.com/wp-json/wp/v2/posts returned\n    `strict-transport-security: max-age=63072000; includeSubDomains;` on 2026-08-02.\n  other_headers_observed:\n  - 'x-content-type-options: nosniff'\n  - 'x-robots-tag: noindex'\n  edge: 'Cloudflare in front of WP Engine (server: cloudflare, x-powered-by: WP Engine)'\ndomains:\n- domain: ascendelements.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc:\
-  \ true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: ascendelements.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 17:33:34 2027 GMT\n  hsts: null\ndomains:\n- domain: ascendelements.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/ascend-elements/security/ascend-elements-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Battery Materials

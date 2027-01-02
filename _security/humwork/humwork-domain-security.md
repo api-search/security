@@ -199,8 +199,8 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - AI Agents
-- Model Context Protocol
-- Human in the Loop
+- MCP
+- Human-in-the-loop
 - Expert Network
 - Developer Tools
 - Y Combinator

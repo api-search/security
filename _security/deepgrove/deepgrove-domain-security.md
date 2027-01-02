@@ -36,7 +36,7 @@ summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Artificial Intelligence
-- Large Language Models
+- LLM
 - On-Device AI
 - Open Weights
 - Ternary Models

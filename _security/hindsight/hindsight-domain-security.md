@@ -72,5 +72,5 @@ tags:
 - Competitive Intelligence
 - AI Agents
 - MCP
-- GTM
+- Go-To-Market
 ---

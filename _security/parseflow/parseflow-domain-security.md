@@ -86,25 +86,56 @@ api_specs:
   url: https://artifacts.apis.io/parseflow/openapi/parseflow-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: parseflow.tech
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
-- caa:
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa:
   - 0 contactemail "caarecordaware@microsoft.com"
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: azurecontainerapps.io
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct  2 03:54:26 2026 GMT
+- cert_expires: Jan 28 15:31:57 2027 GMT
   host: docs.parseflow.tech
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - host: parseflow-api.thankfulisland-fec0f8f2.westus2.azurecontainerapps.io
   https: false
+  https_record:
+    present: false
 hosts_probed: 2
 kind: domain-security
 layout: security
@@ -118,7 +149,8 @@ slug: parseflow-domain-security
 source_filename: parseflow-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: docs.parseflow.tech\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 03:54:26 2026 GMT\n  hsts: false\n- host: parseflow-api.thankfulisland-fec0f8f2.westus2.azurecontainerapps.io\n  https: false\ndomains:\n- domain: parseflow.tech\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: azurecontainerapps.io\n  dnssec: false\n  caa:\n  - 0 contactemail \"caarecordaware@microsoft.com\"\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: docs.parseflow.tech\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 15:31:57 2027 GMT\n  hsts: false\n- host: parseflow-api.thankfulisland-fec0f8f2.westus2.azurecontainerapps.io\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: parseflow.tech\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: azurecontainerapps.io\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 contactemail \"caarecordaware@microsoft.com\"\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts:\
+  \ false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/parseflow/security/parseflow-domain-security.yml
 summary_line: TLSv1.3
 tags:

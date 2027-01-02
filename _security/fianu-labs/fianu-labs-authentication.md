@@ -465,5 +465,9 @@ source_yaml: "generated: '2026-12-01'\nmethod: derived\nsource: openapi/fianu-la
 source_yaml_url: https://artifacts.apis.io/fianu-labs/authentication/fianu-labs-authentication.yml
 summary_line: apiKey · 1 scheme
 tags:
-- Company
+- Software Governance
+- Fintech
+- API Platform
+- Security
+- Compliance
 ---

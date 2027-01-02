@@ -39,6 +39,6 @@ tags:
 - Training Data
 - Robotics
 - Datasets
-- Computer-Use Agents
+- Computer Use Agents
 - Physical AI
 ---

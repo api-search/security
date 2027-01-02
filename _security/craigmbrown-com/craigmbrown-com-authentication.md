@@ -56,6 +56,12 @@ api_specs:
   slug: craigmbrown-com-verify-us-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/craigmbrown-com/openapi/craigmbrown-com-verify-us-api-openapi.yml
+- filename: craigmbrown-com-webhooks-asyncapi.json
+  format: json
+  label: Craig Brown (BlindOracle) Job Webhooks
+  slug: craigmbrown-com-job-webhooks
+  spec_type: AsyncAPI
+  url: https://artifacts.apis.io/craigmbrown-com/asyncapi/craigmbrown-com-webhooks-asyncapi.json
 auth_types:
 - http
 - x402-payment

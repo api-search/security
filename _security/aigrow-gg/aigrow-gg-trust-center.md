@@ -1,11 +1,11 @@
 ---
 api_specs:
-- filename: aigrow-gg-openapi-generated.yml
+- filename: aigrow-gg-openapi.yml
   format: yaml
-  label: AIGROW API
+  label: AIGROW AI API
   slug: aigrow-gg-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/aigrow-gg/openapi/_ae-authored/aigrow-gg-openapi-generated.yml
+  url: https://artifacts.apis.io/aigrow-gg/openapi/aigrow-gg-openapi.yml
 certification_count: 4
 certifications:
 - SOC 2
@@ -29,10 +29,10 @@ source_yaml_url: https://artifacts.apis.io/aigrow-gg/security/aigrow-gg-trust-ce
 summary_line: SOC 2, ISO 27001, PCI DSS, GDPR
 tags:
 - Artificial Intelligence
-- Marketing
-- SEO
-- Automation
-- Growth
+- LLM
+- API Gateway
+- Generative AI
+- Model Routing
 - Company
 trust_url: https://aigrow.gg/security
 ---

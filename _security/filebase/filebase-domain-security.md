@@ -68,32 +68,62 @@ api_specs:
   url: https://artifacts.apis.io/filebase/openapi/filebase-usage-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: filebase.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - ahrefs
+  - google
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: filebase.io
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Aug 27 20:12:52 2026 GMT
+- cert_expires: Feb 23 17:25:26 2027 GMT
   host: filebase.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 27 17:26:41 2026 GMT
+- cert_expires: Jan 25 15:34:49 2027 GMT
   host: s3.filebase.io
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Aug 10 21:13:56 2026 GMT
+- cert_expires: Feb  6 18:18:26 2027 GMT
   host: api.filebase.io
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -108,7 +138,8 @@ slug: filebase-domain-security
 source_filename: filebase-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: filebase.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 27 20:12:52 2026 GMT\n  hsts: false\n- host: s3.filebase.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 17:26:41 2026 GMT\n  hsts: null\n- host: api.filebase.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 10 21:13:56 2026 GMT\n  hsts: null\ndomains:\n- domain: filebase.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: filebase.io\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: filebase.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 17:25:26 2027 GMT\n  hsts: false\n- host: s3.filebase.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 15:34:49 2027 GMT\n  hsts: null\n- host: api.filebase.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 18:18:26 2027 GMT\n  hsts: null\ndomains:\n- domain: filebase.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - ahrefs\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: filebase.io\n  dnssec: false\n  dnssec_validated: false\n\
+  \  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/filebase/security/filebase-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

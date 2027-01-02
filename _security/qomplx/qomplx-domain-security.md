@@ -1,16 +1,29 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
-  dnssec: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: true
+  dnssec_validated: true
   domain: qomplx.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - atlassian
 hosts:
-- cert_expires: Sep 16 07:42:38 2026 GMT
+- cert_expires: Jan 14 02:12:46 2027 GMT
   host: www.qomplx.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -18,18 +31,16 @@ layout: security
 method: probed
 name: Qomplx Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Qomplx, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+overview: 'Domain security posture for Qomplx, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC present, SPF absent, DMARC absent.'
 provider_name: Qomplx
 provider_slug: qomplx
 slug: qomplx-domain-security
 source_filename: qomplx-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.qomplx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 16 07:42:38 2026 GMT\n  hsts: false\ndomains:\n- domain: qomplx.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\nnotes:\n  verified_independently: >-\n    Re-checked with dig on 2026-08-26. qomplx.com carries Google Workspace MX records\n    (aspmx.l.google.com et al.) and two TXT verification records (Atlassian, Box), but publishes\n    NO SPF record, NO _dmarc TXT record, NO CAA record and no DNSSEC. www.qomplx.com serves no\n    Strict-Transport-Security header. All five absences are the observed state, not a probe\n    failure.\n  significance: >-\n    QOMPLX sells identity-threat detection, managed detection and response, and attack-surface\n    monitoring. A mail domain with live MX and no SPF or DMARC is spoofable, and it is the same\n    class of exposure the company's\
-  \ own attack-surface product is sold to find.\n  vulnerability_disclosure:\n    published: advertised-but-unreachable\n    security_txt:\n      url: https://www.qomplx.com/.well-known/security.txt\n      status: 404\n    pages:\n    - url: https://www.qomplx.com/vulnerability-disclosure-policy/\n      status: 301\n      result: self-redirect loop; unreadable\n    - url: https://www.qomplx.com/bug-bounties/\n      status: 301\n      result: self-redirect loop; unreadable\n    note: >-\n      QOMPLX lists both a vulnerability-disclosure policy and a bug-bounties page in its own\n      sitemap, so the program is intended to be public, but neither document can be retrieved. No\n      Security, SecurityTxt or VulnerabilityDisclosure pointer is emitted in apis.yml — pointing\n      at an unreachable page would assert a program a researcher cannot actually read.\n  trust_center:\n    published: false\n    probes:\n    - url: https://trust.qomplx.com/\n      status: 0\n      result: DNS does not\
-  \ resolve\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.qomplx.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 02:12:46 2027 GMT\n  hsts: false\ndomains:\n- domain: qomplx.com\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: false\n  txt_verifications:\n  - atlassian\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/qomplx/security/qomplx-domain-security.yml
-summary_line: TLSv1.3
+summary_line: TLSv1.3 · DNSSEC
 tags:
 - Company
 - Cybersecurity

@@ -108,7 +108,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-14'
     published: false
   dnssec: true
   domain: acko.com
@@ -116,7 +116,7 @@ domains:
 - caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-14'
     published: false
   dnssec: false
   domain: api-setu.in
@@ -151,7 +151,7 @@ slug: acko-domain-security
 source_filename: acko-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.acko.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 15:04:42 2027 GMT\n  hsts: true\n  hsts_max_age: 0\n- host: betadirectory.api-setu.in\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 22 23:59:59 2027 GMT\n  hsts: null\n- host: apisetu.gov.in\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 16 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: acko.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n- domain: api-setu.in\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
+source_yaml: "generated: '2026-12-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.acko.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 15:04:42 2027 GMT\n  hsts: true\n  hsts_max_age: 0\n- host: betadirectory.api-setu.in\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 22 23:59:59 2027 GMT\n  hsts: null\n- host: apisetu.gov.in\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 16 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: acko.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-14'\n    published: false\n- domain: api-setu.in\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-14'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/acko/security/acko-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

@@ -1,21 +1,30 @@
 ---
 description: ''
 domains:
-- caa:
-  - ;; connection timed out; no servers could be reached
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-04'
+    checked: '2026-12-23'
     published: false
   dnssec: false
-  domain: equityzen.com
+  dnssec_validated: false
+  domain: jlandbiotech.com
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Jun 13 23:59:59 2027 GMT
-  host: equityzen.com
-  hsts: null
+- cert_expires: Jun 10 02:02:42 2027 GMT
+  host: jlandbiotech.com
+  hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -30,7 +39,7 @@ slug: jiangsujlandbiotech-domain-security
 source_filename: jiangsujlandbiotech-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-04'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: equityzen.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 13 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: equityzen.com\n  dnssec: false\n  caa:\n  - ;; connection timed out; no servers could be reached\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-04'\n    published: false\n"
+source_yaml: "generated: '2026-12-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: jlandbiotech.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 10 02:02:42 2027 GMT\n  hsts: false\ndomains:\n- domain: jlandbiotech.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications: []\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-23'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/jiangsujlandbiotech/security/jiangsujlandbiotech-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

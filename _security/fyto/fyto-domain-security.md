@@ -1,17 +1,30 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: fyto.us
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Sep  6 18:46:47 2026 GMT
-  host: fyto.us
+- cert_expires: Jan 23 22:09:29 2027 GMT
+  host: www.fyto.us
   hsts: true
   hsts_max_age: 31556952
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -26,7 +39,7 @@ slug: fyto-domain-security
 source_filename: fyto-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: fyto.us\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  6 18:46:47 2026 GMT\n  hsts: true\n  hsts_max_age: 31556952\ndomains:\n- domain: fyto.us\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.fyto.us\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 22:09:29 2027 GMT\n  hsts: true\n  hsts_max_age: 31556952\ndomains:\n- domain: fyto.us\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/fyto/security/fyto-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:

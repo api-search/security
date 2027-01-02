@@ -38,6 +38,6 @@ tags:
 - EdTech
 - Language Learning
 - English
-- Online Learning
+- E-Learning
 - Thailand
 ---

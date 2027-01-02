@@ -1,20 +1,33 @@
 ---
 description: ''
 domains:
-- caa: []
-  caa_note: No CAA record — any public CA may issue for this domain.
+- bimi: false
+  caa: []
   dmarc: true
-  dmarc_note: DMARC is published but the policy is p=none, which monitors without enforcing. Neither quarantine nor reject is applied to unauthenticated mail claiming momatx.com.
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: momatx.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - atlassian
+  - google
 hosts:
-- cert_expires: Nov 10 13:24:53 2026 GMT
+- cert_expires: Jan 17 13:25:18 2027 GMT
   host: momatx.com
   hsts: false
-  hsts_note: No Strict-Transport-Security response header on the apex. HTTP requests redirect to HTTPS, but without HSTS a first request is still downgradeable.
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -29,8 +42,7 @@ slug: moma-therapeutics-domain-security
 source_filename: moma-therapeutics-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-26'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of the momatx.com host on 2026-08-26\nnote: >-\n  Scoped to the one host MOMA Therapeutics controls. The automated probe also resolved\n  developer.wordpress.org and www.advancedcustomfields.com because those appear as humanURL\n  values on the API entries — they are upstream specification references for the WordPress and\n  ACF REST contracts, not MOMA infrastructure, and have been removed so this artifact describes\n  only the provider's own posture.\nhosts:\n- host: momatx.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 10 13:24:53 2026 GMT\n  hsts: false\n  hsts_note: >-\n    No Strict-Transport-Security response header on the apex. HTTP requests redirect to HTTPS,\n    but without HSTS a first request is still downgradeable.\ndomains:\n- domain: momatx.com\n  dnssec: false\n  caa: []\n  caa_note: No CAA record — any public CA may issue for this domain.\n  spf: true\n  dmarc: true\n\
-  \  dmarc_policy: none\n  dmarc_note: >-\n    DMARC is published but the policy is p=none, which monitors without enforcing. Neither\n    quarantine nor reject is applied to unauthenticated mail claiming momatx.com.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: momatx.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 17 13:25:18 2027 GMT\n  hsts: false\ndomains:\n- domain: momatx.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - atlassian\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/moma-therapeutics/security/moma-therapeutics-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

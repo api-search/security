@@ -1,4 +1,11 @@
 ---
+api_specs:
+- filename: captionpro-io-mcp-api-openapi.yml
+  format: yaml
+  label: CaptionPro MCP API
+  slug: captionpro-io-mcp-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/captionpro-io/openapi/captionpro-io-mcp-api-openapi.yml
 description: ''
 domains:
 - bimi: false
@@ -6,7 +13,7 @@ domains:
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-24'
+    checked: '2027-01-01'
     published: false
   dnssec: false
   dnssec_validated: false
@@ -41,7 +48,7 @@ slug: captionpro-io-domain-security
 source_filename: captionpro-io-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-24'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: captionpro.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 16:01:35 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: captionpro.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-24'\n    published: false\n"
+source_yaml: "generated: '2027-01-01'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: captionpro.io\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 16:01:35 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: captionpro.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2027-01-01'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/captionpro-io/security/captionpro-io-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -49,7 +56,7 @@ tags:
 - Captions
 - Subtitles
 - Video
-- Speech To Text
+- Speech-to-Text
 - Transcription
 - MCP
 - AI Agents

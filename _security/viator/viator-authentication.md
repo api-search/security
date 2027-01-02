@@ -64,12 +64,6 @@ api_specs:
   slug: viator-payments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/viator/openapi/viator-payments-api-openapi.yml
-- filename: viator-product-services-api-openapi.yml
-  format: yaml
-  label: Viator Product services API
-  slug: viator-product-services-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/viator/openapi/viator-product-services-api-openapi.yml
 - filename: viator-products-api-openapi.yml
   format: yaml
   label: Viator Products API
@@ -88,12 +82,6 @@ api_specs:
   slug: viator-support-services-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/viator/openapi/viator-support-services-api-openapi.yml
-- filename: viator-taxonomy-services-api-openapi.yml
-  format: yaml
-  label: Viator Taxonomy services API
-  slug: viator-taxonomy-services-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/viator/openapi/viator-taxonomy-services-api-openapi.yml
 - filename: viator-utility-services-api-openapi.yml
   format: yaml
   label: Viator Utility services API
@@ -106,6 +94,18 @@ api_specs:
   slug: viator-viator-apis-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/viator/openapi/viator-viator-apis-api-openapi.yml
+- filename: viator-product-services-api-openapi.yml
+  format: yaml
+  label: Viator Product services API
+  slug: viator-product-services-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/viator/openapi/viator-product-services-api-openapi.yml
+- filename: viator-taxonomy-services-api-openapi.yml
+  format: yaml
+  label: Viator Taxonomy services API
+  slug: viator-taxonomy-services-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/viator/openapi/viator-taxonomy-services-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

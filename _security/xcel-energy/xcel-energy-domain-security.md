@@ -144,12 +144,6 @@ api_specs:
   slug: xcel-energy-time-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xcel-energy/openapi/xcel-energy-time-api-openapi.yml
-- filename: xcel-energy-usagepoint-api-openapi.yml
-  format: yaml
-  label: Xcel Energy UsagePoint API
-  slug: xcel-energy-usagepoint-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/xcel-energy/openapi/xcel-energy-usagepoint-api-openapi.yml
 - filename: xcel-energy-demand-response-api-openapi.yml
   format: yaml
   label: Xcel Energy Demand Response API
@@ -174,44 +168,80 @@ api_specs:
   slug: xcel-energy-service-status-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/xcel-energy/openapi/xcel-energy-service-status-api-openapi.yml
+- filename: xcel-energy-usagepoint-api-openapi.yml
+  format: yaml
+  label: Xcel Energy Usage Point API
+  slug: xcel-energy-usagepoint-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/xcel-energy/openapi/xcel-energy-usagepoint-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "pki.goog"
-  - 0 issue "digicert.com"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "amazon.com"
+- bimi: true
+  caa:
   - 0 issue "oaticerts.com"
+  - 0 issue "digicert.com"
+  - 0 issue "globalsign.com"
+  - 0 issue "letsencrypt.org"
   - 0 issuewild "globalsign.com"
+  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: xcelenergy.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - atlassian
+  - docusign
+  - facebook
+  - google
+  - microsoft
 hosts:
+- cert_expires: Jun 13 16:41:15 2027 GMT
+  host: www.xcelenergy.com
+  hsts: true
+  hsts_max_age: 63072000
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.2
 - cert_expires: Mar 15 23:59:59 2027 GMT
   host: developer-apim.aws.xcelenergy.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 - host: api.xcelenergy.com
   https: false
-hosts_probed: 2
+  https_record:
+    present: false
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Xcel Energy Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Xcel Energy, probed live across 2 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.2); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Xcel Energy, probed live across 3 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.2); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Xcel Energy
 provider_slug: xcel-energy
 slug: xcel-energy-domain-security
 source_filename: xcel-energy-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: developer-apim.aws.xcelenergy.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 15 23:59:59 2027 GMT\n  hsts: null\n- host: api.xcelenergy.com\n  https: false\ndomains:\n- domain: xcelenergy.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"oaticerts.com\"\n  - 0 issuewild \"globalsign.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.xcelenergy.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jun 13 16:41:15 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: developer-apim.aws.xcelenergy.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Mar 15 23:59:59 2027 GMT\n  hsts: null\n- host: api.xcelenergy.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: xcelenergy.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"oaticerts.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issuewild \"globalsign.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - apple\n  - atlassian\n  - docusign\n  - facebook\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n\
+  \  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/xcel-energy/security/xcel-energy-domain-security.yml
-summary_line: TLSv1.2 · DMARC
+summary_line: TLSv1.2 · HSTS · DMARC
 tags:
 - Electric Utility
 - Energy

@@ -1,10 +1,17 @@
 ---
+api_specs:
+- filename: dewu-poizon-openapi-generated.yml
+  format: yaml
+  label: Dewu (POIZON) API
+  slug: dewu-poizon-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/dewu-poizon/openapi/_ae-authored/dewu-poizon-openapi-generated.yml
 description: ''
 domains:
 - caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-13'
     published: false
   dnssec: false
   domain: dewu.com
@@ -13,7 +20,7 @@ domains:
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-13'
     published: false
   dnssec: false
   domain: poizon.com
@@ -42,7 +49,7 @@ slug: dewu-poizon-domain-security
 source_filename: dewu-poizon-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dewu.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 29 23:59:59 2027 GMT\n  hsts: false\n- host: www.poizon.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 22 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: dewu.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: poizon.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
+source_yaml: "generated: '2026-12-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: dewu.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 29 23:59:59 2027 GMT\n  hsts: false\n- host: www.poizon.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 22 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: dewu.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-13'\n    published: false\n- domain: poizon.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-13'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/dewu-poizon/security/dewu-poizon-domain-security.yml
 summary_line: TLSv1.2 · DMARC
 tags:

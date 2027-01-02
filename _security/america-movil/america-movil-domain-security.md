@@ -26,90 +26,87 @@ api_specs:
   url: https://artifacts.apis.io/america-movil/openapi/america-movil-retrieve-sim-swap-date-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: americamovil.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: telcel.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_note: pct=100, fo=1, rua/ruf reporting to OnDMARC and Cisco DMP
-  dmarc_policy: reject
-  dnssec: false
-  domain: claro.com.br
-  spf: true
-- caa: []
-  dmarc: false
-  dmarc_note: No _dmarc record. The domain that hosts the developer marketplace, the registration flow and the login is the one domain in the estate with no DMARC policy — a phishing surface aimed squarely at API customers.
-  dnssec: false
-  domain: claroinsight.com.br
-  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct 19 08:08:32 2026 GMT
+- cert_expires: Feb 14 16:13:34 2027 GMT
   host: www.americamovil.com
   hsts: false
   https: true
-  role: corporate / investor relations
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Aug  8 23:59:59 2026 GMT
+- cert_expires: Jun 10 23:59:59 2027 GMT
   host: www.telcel.com
   hsts: null
   https: true
-  role: Mexico operating company
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Jan  6 23:59:59 2027 GMT
+- cert_expires: Jun  1 10:16:03 2027 GMT
   host: www.claro.com.br
   hsts: true
   hsts_max_age: 31536000
   https: true
-  role: Brazil operating company
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- anonymous_status: 403
-  cert_expires: Jan  6 23:59:59 2027 GMT
-  host: api.claro.com.br
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  role: production API gateway edge (CloudFront)
-  tls_version: TLSv1.3
-- anonymous_status: 404
-  cert_expires: Jan  6 23:59:59 2027 GMT
-  host: api-sandbox.claro.com.br
-  hsts: false
-  https: true
-  role: sandbox API edge
-  tls_version: TLSv1.3
-- anonymous_status: 200
-  cert_expires: Jan 11 23:59:59 2027 GMT
-  host: www.claroinsight.com.br
-  hsts: false
-  https: true
-  role: Claro Insight API marketplace (the group's only developer portal)
-  tls_version: TLSv1.3
-hosts_probed: 6
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: América Móvil Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for América Móvil, probed live across 6 host(s) and 4 registrable domain(s). 6 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for América Móvil, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: América Móvil
 provider_slug: america-movil
 slug: america-movil-domain-security
 source_filename: america-movil-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: probed\nsource: >-\n  live DNS/TLS/HTTP probes of every apis.yml host and every OpenAPI servers[]\n  host, extended by hand to cover the API edge, the sandbox edge, the developer\n  marketplace and the .com.br registrable domains the automated pass skipped.\nhosts:\n- host: www.americamovil.com\n  role: corporate / investor relations\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 19 08:08:32 2026 GMT\n  hsts: false\n- host: www.telcel.com\n  role: Mexico operating company\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug  8 23:59:59 2026 GMT\n  hsts: null\n- host: www.claro.com.br\n  role: Brazil operating company\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.claro.com.br\n  role: production API gateway edge (CloudFront)\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  6 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n\
-  \  hsts_include_subdomains: true\n  anonymous_status: 403\n- host: api-sandbox.claro.com.br\n  role: sandbox API edge\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  6 23:59:59 2027 GMT\n  hsts: false\n  anonymous_status: 404\n- host: www.claroinsight.com.br\n  role: Claro Insight API marketplace (the group's only developer portal)\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 11 23:59:59 2027 GMT\n  hsts: false\n  anonymous_status: 200\ndomains:\n- domain: americamovil.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: telcel.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: claro.com.br\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dmarc_note: 'pct=100, fo=1, rua/ruf reporting to OnDMARC and Cisco DMP'\n- domain: claroinsight.com.br\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n  dmarc_note: >-\n    No _dmarc record. The\
-  \ domain that hosts the developer marketplace, the\n    registration flow and the login is the one domain in the estate with no DMARC\n    policy — a phishing surface aimed squarely at API customers.\nobservations:\n- Strong e-mail authentication on the brand domains (SPF + DMARC p=reject) but none on claroinsight.com.br.\n- No CAA record on any domain — any CA may issue for these names.\n- No DNSSEC anywhere in the estate.\n- HSTS is enforced on the production API edge and the Brazilian consumer site, but not on the sandbox edge or the developer marketplace.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.americamovil.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 14 16:13:34 2027 GMT\n  hsts: false\n- host: www.telcel.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 10 23:59:59 2027 GMT\n  hsts: null\n- host: www.claro.com.br\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  1 10:16:03 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: americamovil.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked:\
+  \ '2026-12-17'\n    published: false\n- domain: telcel.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/america-movil/security/america-movil-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

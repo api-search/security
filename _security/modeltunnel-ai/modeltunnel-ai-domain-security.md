@@ -54,9 +54,9 @@ tags:
 - Company
 - Artificial Intelligence
 - AI Gateway
-- Large Language Models
+- LLM
 - Image Generation
 - Video Generation
 - Chat Completions
-- OpenAI Compatible
+- OpenAI-Compatible
 ---

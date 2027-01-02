@@ -1,58 +1,56 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: games24x7.com
+  mta_sts: false
+  mx: 7
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: rummycircle.com
-  spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: reject
-  dnssec: false
-  domain: my11circle.com
-  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - atlassian
+  - google
+  - microsoft
+  - miro
 hosts:
-- cert_expires: Oct  3 22:27:01 2026 GMT
+- cert_expires: Jan 30 10:27:12 2027 GMT
   host: www.games24x7.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Dec  8 23:59:59 2026 GMT
-  host: www.rummycircle.com
-  hsts: false
-  hsts_max_age: null
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Nov 28 23:59:59 2026 GMT
-  host: www.my11circle.com
-  hsts: false
-  hsts_max_age: null
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 3
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Games24x7 Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Games24x7, probed live across 3 host(s) and 3 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Games24x7, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Games24x7
 provider_slug: games24x7
 slug: games24x7-domain-security
 source_filename: games24x7-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml hosts plus the two consumer brand hosts\n  (rummycircle.com, my11circle.com) Games24x7 operates\nnote: >-\n  Games24x7 publishes no API host, so there is no API-host row here. The corporate\n  site and the two consumer product hosts were probed instead. No CAA record and no\n  DNSSEC on any of the three registrable domains; HSTS is served on the corporate\n  Webflow site but not on either product host.\nhosts:\n- host: www.games24x7.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  3 22:27:01 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.rummycircle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  8 23:59:59 2026 GMT\n  hsts: false\n  hsts_max_age: null\n- host: www.my11circle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 28 23:59:59 2026 GMT\n  hsts: false\n  hsts_max_age: null\ndomains:\n- domain: games24x7.com\n  dnssec: false\n\
-  \  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: rummycircle.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: my11circle.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.games24x7.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 10:27:12 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: games24x7.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - atlassian\n  - google\n  - microsoft\n  - miro\n  mx: 7\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/games24x7/security/games24x7-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
@@ -61,7 +59,7 @@ tags:
 - Online Gaming
 - Skill Gaming
 - Fantasy Sports
-- Real-Money Gaming
+- Real Money Gaming
 - Consumer Applications
 - Entertainment
 - Mobile Games

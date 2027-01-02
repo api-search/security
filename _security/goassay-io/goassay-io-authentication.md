@@ -41,7 +41,7 @@ tags:
 - Company
 - AI Agents
 - Marketplace
-- Model Context Protocol
+- MCP
 - Task Outsourcing
 - Payments
 ---

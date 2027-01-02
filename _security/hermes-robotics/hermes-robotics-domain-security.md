@@ -36,7 +36,7 @@ tags:
 - Company
 - Robotics
 - Autonomous Vehicles
-- Hard Tech
+- Hardtech
 - Street Sweeping
 - Retrofit
 ---

@@ -699,6 +699,6 @@ tags:
 - RF Engineering
 - S-Parameters
 - Data Platform
-- Model Context Protocol
+- MCP
 - Python SDK
 ---

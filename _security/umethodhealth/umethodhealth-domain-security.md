@@ -51,5 +51,5 @@ tags:
 - Precision Medicine
 - Chronic Disease
 - Cognitive Health
-- Alzheimer's Disease
+- Alzheimers Disease
 ---

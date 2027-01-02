@@ -24,7 +24,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-13'
     published: false
   dnssec: true
   domain: zeffy.com
@@ -58,7 +58,7 @@ slug: zeffy-domain-security
 source_filename: zeffy-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.zeffy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 08:32:44 2027 GMT\n  hsts: false\n- host: support.zeffy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 00:27:58 2027 GMT\n  hsts: false\n- host: api.zeffy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 12:07:45 2027 GMT\n  hsts: null\ndomains:\n- domain: zeffy.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.zeffy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 08:32:44 2027 GMT\n  hsts: false\n- host: support.zeffy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 00:27:58 2027 GMT\n  hsts: false\n- host: api.zeffy.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 23 12:07:45 2027 GMT\n  hsts: null\ndomains:\n- domain: zeffy.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-13'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/zeffy/security/zeffy-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

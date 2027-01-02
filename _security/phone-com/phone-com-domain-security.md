@@ -408,35 +408,81 @@ api_specs:
   slug: phone-com-voicemail-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/phone-com/openapi/phone-com-voicemail-api-openapi.yml
-description: Transport and DNS security posture probed for the Phone.com public API host and marketing host. Absence of a record is valid, expected data.
-domains: []
+description: ''
+domains:
+- bimi: false
+  caa: []
+  dmarc: true
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
+  dnssec: false
+  dnssec_validated: false
+  domain: phone.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
+  spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - amazon-ses
+  - anthropic
+  - atlassian
+  - google
+  - microsoft
+  - salesforce
+  - slack
 hosts:
-- host: api.phone.com
-  hsts: false
-  http_version: HTTP/2
-  note: Returns HTTP 401 without a token (all endpoints require OAuth). TLS negotiated successfully.
-  tls: true
-- host: www.phone.com
-  hsts: false
-  http_version: HTTP/2
-  tls: true
-hosts_probed: 2
+- cert_expires: Feb  8 08:24:49 2027 GMT
+  host: phone.com
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+- cert_expires: Mar 13 00:11:07 2027 GMT
+  host: www.phone.com
+  hsts: null
+  https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb 16 23:59:59 2027 GMT
+  host: api.phone.com
+  hsts: null
+  https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Phone Com Domain Security
 name_suffix: Domain Security
-overview: Domain security posture for Phone Com, probed live across 2 host(s) and 0 registrable domain(s).
+overview: 'Domain security posture for Phone Com, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: Phone Com
 provider_slug: phone-com
 slug: phone-com-domain-security
 source_filename: phone-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: manual probe (curl/dig)\ntype: DomainSecurity\ndescription: >-\n  Transport and DNS security posture probed for the Phone.com public API host\n  and marketing host. Absence of a record is valid, expected data.\nhosts:\n- host: api.phone.com\n  tls: true\n  http_version: HTTP/2\n  hsts: false\n  note: Returns HTTP 401 without a token (all endpoints require OAuth). TLS negotiated successfully.\n- host: www.phone.com\n  tls: true\n  http_version: HTTP/2\n  hsts: false\ndns:\n  domain: phone.com\n  dnssec: false\n  caa: false\n  spf: true\n  spf_record: \"v=spf1 ip4:72.1.46.0/23 include:_spf.google.com include:spf.mandrillapp.com include:stspg-customer.com include:spf.smtp2go.com include:_spf.salesforce.com include:amazonses.com include:spf.protection.outlook.com ~all\"\n  dmarc: true\n  dmarc_policy: none\n  dmarc_record: \"v=DMARC1; p=none; sp=none; rua=mailto:dmarc@phone.com\"\nfindings:\n- SPF and DMARC are published (DMARC at\
-  \ monitor-only p=none).\n- No DNSSEC (no DS record) and no CAA record at the apex.\n- HSTS not observed on either the API or marketing host.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: phone.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 08:24:49 2027 GMT\n  hsts: null\n- host: www.phone.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 00:11:07 2027 GMT\n  hsts: null\n- host: api.phone.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: phone.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - amazon-ses\n  - anthropic\n  - atlassian\n  - google\n  - microsoft\n  - salesforce\n  - slack\n  mx: 2\n  null_mx: false\n  mta_sts: false\n\
+  \  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/phone-com/security/phone-com-domain-security.yml
-summary_line: no transport/DNS hardening detected
+summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - VoIP

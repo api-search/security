@@ -157,7 +157,7 @@ tags:
 - Web Scraping
 - Web Crawling
 - Proxies
-- AI Data
+- Ai Data
 - LLM
 - Data Extraction
 - MCP

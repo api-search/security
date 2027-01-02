@@ -1,17 +1,39 @@
 ---
+api_specs:
+- filename: data-zagreb-hr-openapi-generated.yml
+  format: yaml
+  label: data.zagreb.hr Official Open Data Portal API
+  slug: data-zagreb-hr-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/data-zagreb-hr/openapi/_ae-authored/data-zagreb-hr-openapi-generated.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-22'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: zagreb.hr
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
-- cert_expires: Dec 15 23:59:59 2026 GMT
+- cert_expires: Jun  9 23:59:59 2027 GMT
   host: data.zagreb.hr
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -26,7 +48,7 @@ slug: data-zagreb-hr-domain-security
 source_filename: data-zagreb-hr-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: data.zagreb.hr\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 15 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: zagreb.hr\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: data.zagreb.hr\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  9 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: zagreb.hr\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-22'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/data-zagreb-hr/security/data-zagreb-hr-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

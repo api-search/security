@@ -1,56 +1,58 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa:
+  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
+  - 0 issuewild "ssl.com"
+  - 0 issuewild "letsencrypt.org"
+  - 0 issue "ssl.com"
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: handle.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
+  - apple
+  - google
+  - microsoft
+  - slack
+  - stripe
 hosts:
-- cert_expires: Nov 17 13:45:11 2026 GMT
+- cert_expires: Mar 15 12:32:35 2027 GMT
   host: www.handle.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 21 08:46:22 2026 GMT
-  host: api.handle.com
-  hsts: true
-  hsts_max_age: 15552000
-  https: true
-  note: Live API host. Root returns HTTP 404 "Cannot GET /" (Node/Express with Helmet security headers, served via Google Cloud); /api and /api/docs return a JSON route hint naming /api/integrations/{integration_name}/{action}.
-  tls_version: TLSv1.3
-- cert_expires: Nov 25 23:59:59 2026 GMT
-  host: app.handle.com
-  hsts: true
-  hsts_max_age: 31536000
-  hsts_preload: true
-  https: true
-  note: Single-page application; every path returns HTTP 200 with the same 216,948-byte shell (soft-404 catch-all).
-  tls_version: TLSv1.3
-- cert_expires: Sep 25 16:09:59 2026 GMT
-  host: trust.handle.com
-  hsts: true
-  hsts_max_age: 31536000
-  https: true
-  note: Vanta-hosted trust center (assets.vanta.com).
-  tls_version: TLSv1.3
-hosts_probed: 4
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Handle Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Handle, probed live across 4 host(s) and 1 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 4 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Handle, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=reject).'
 provider_name: Handle
 provider_slug: handle
 slug: handle-domain-security
 source_filename: handle-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-22'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml hosts + the handle.com API/app/trust/status hosts\nhosts:\n- host: www.handle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 17 13:45:11 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.handle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 21 08:46:22 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n  note: >-\n    Live API host. Root returns HTTP 404 \"Cannot GET /\" (Node/Express with Helmet security headers,\n    served via Google Cloud); /api and /api/docs return a JSON route hint naming\n    /api/integrations/{integration_name}/{action}.\n- host: app.handle.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov 25 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_preload: true\n  note: Single-page application; every path returns HTTP 200 with the same 216,948-byte shell (soft-404 catch-all).\n- host: trust.handle.com\n\
-  \  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 25 16:09:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  note: Vanta-hosted trust center (assets.vanta.com).\ndomains:\n- domain: handle.com\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.handle.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 15 12:32:35 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: handle.com\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issue \"ssl.com\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - anthropic\n  - apple\n  - google\n  - microsoft\n  - slack\n  - stripe\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/handle/security/handle-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

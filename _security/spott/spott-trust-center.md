@@ -292,12 +292,12 @@ summary_line: ISO 27001, GDPR
 tags:
 - Company
 - Recruiting
-- Applicant Tracking System
+- Applicant Tracking
 - CRM
 - Staffing
 - Artificial Intelligence
-- HR Tech
-- Webhooks
+- Human Resources
+- Webhook
 - MCP
 trust_url: https://spott.io/security
 ---

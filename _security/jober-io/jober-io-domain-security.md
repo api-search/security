@@ -44,8 +44,8 @@ source_yaml_url: https://artifacts.apis.io/jober-io/security/jober-io-domain-sec
 summary_line: TLSv1.3
 tags:
 - Company
-- KakaoTalk
-- AlimTalk
+- Kakao Talk
+- Alim Talk
 - Messaging
 - Email
 - Electronic Contracts

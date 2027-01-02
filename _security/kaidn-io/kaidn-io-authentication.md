@@ -93,7 +93,6 @@ source_yaml_url: https://artifacts.apis.io/kaidn-io/authentication/kaidn-io-auth
 summary_line: apiKey · 2 schemes
 tags:
 - Company
-- Fraud Detection
 - Fraud Prevention
 - Risk Scoring
 - Device Fingerprinting

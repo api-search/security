@@ -36,7 +36,7 @@ tags:
 - Company
 - Education
 - Early Childhood Education
-- Nonprofit
+- Non-Profit
 - EdTech
 - India
 - Parenting

@@ -74,36 +74,18 @@ api_specs:
   slug: prime-intellect-hosted-evaluations-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-hosted-evaluations-api-openapi.yml
-- filename: prime-intellect-images-api-openapi.yml
-  format: yaml
-  label: Prime Intellect Images API
-  slug: prime-intellect-images-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-images-api-openapi.yml
 - filename: prime-intellect-pods-api-openapi.yml
   format: yaml
   label: Prime Intellect Pods API
   slug: prime-intellect-pods-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-pods-api-openapi.yml
-- filename: prime-intellect-secrets-api-openapi.yml
-  format: yaml
-  label: Prime Intellect Secrets API
-  slug: prime-intellect-secrets-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-secrets-api-openapi.yml
 - filename: prime-intellect-ssh-keys-api-openapi.yml
   format: yaml
   label: Prime Intellect SSH Keys API
   slug: prime-intellect-ssh-keys-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-ssh-keys-api-openapi.yml
-- filename: prime-intellect-teams-api-openapi.yml
-  format: yaml
-  label: Prime Intellect Teams API
-  slug: prime-intellect-teams-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-teams-api-openapi.yml
 - filename: prime-intellect-template-api-openapi.yml
   format: yaml
   label: Prime Intellect Template API
@@ -116,12 +98,6 @@ api_specs:
   slug: prime-intellect-tunnel-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-tunnel-api-openapi.yml
-- filename: prime-intellect-user-api-openapi.yml
-  format: yaml
-  label: Prime Intellect User API
-  slug: prime-intellect-user-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-user-api-openapi.yml
 - filename: prime-intellect-api-keys-api-openapi.yml
   format: yaml
   label: Prime Intellect API Keys API
@@ -170,6 +146,30 @@ api_specs:
   slug: prime-intellect-slurm-clusters-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-slurm-clusters-api-openapi.yml
+- filename: prime-intellect-images-api-openapi.yml
+  format: yaml
+  label: Prime Intellect Images API
+  slug: prime-intellect-images-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-images-api-openapi.yml
+- filename: prime-intellect-secrets-api-openapi.yml
+  format: yaml
+  label: Prime Intellect Secrets API
+  slug: prime-intellect-secrets-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-secrets-api-openapi.yml
+- filename: prime-intellect-teams-api-openapi.yml
+  format: yaml
+  label: Prime Intellect Teams API
+  slug: prime-intellect-teams-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-teams-api-openapi.yml
+- filename: prime-intellect-user-api-openapi.yml
+  format: yaml
+  label: Prime Intellect User API
+  slug: prime-intellect-user-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/prime-intellect/openapi/prime-intellect-user-api-openapi.yml
 auth_types:
 - http
 description: ''

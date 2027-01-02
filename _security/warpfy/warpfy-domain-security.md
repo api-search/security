@@ -45,9 +45,9 @@ summary_line: TLSv1.3
 tags:
 - Company
 - Cross-Border Commerce
-- Exports
+- Export
 - E-Commerce
-- Consumer Brands
+- Consumer Brand
 - India
 - Y Combinator
 ---

@@ -249,39 +249,45 @@ api_specs:
   spec_type: OpenAPI
   url: https://artifacts.apis.io/sumsub/openapi/sumsub-websdkdomainapiresource-api-openapi.yml
 auth_types: []
-description: Authentication for Sumsub APIs
+description: All Sumsub API requests require authentication using an app token and a signed request signature.
 kind: authentication
 layout: security
-mechanism_count: 2
+mechanism_count: 3
 method: searched
 name: Sumsub Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Sumsub declares 2 security scheme(s) across its OpenAPI definitions.
+overview: Sumsub declares 3 security scheme(s) across its OpenAPI definitions.
 provider_name: Sumsub
 provider_slug: sumsub
-scheme_count: 2
+scheme_count: 3
 schemes:
 - evidence: All Sumsub API requests require authentication using an app token and a signed request signature.
   header: X-App-Token
-  how_to_obtain: Create an app token in the Sumsub Dashboard (see App Tokens documentation).
+  how_to_obtain: Create an app token in the Sumsub Dashboard (see App Tokens documentation). The secret key for HMAC‑SHA256 is provided together with the token when it is created.
   location: header
-  name: X-App-Token
-  type: apiKey
-- evidence: The X-App-Access-Sig header value is an HMAC-SHA256 signature computed using your secret key.
+  name: App Token + HMAC‑SHA256 signature
+  type: other
+- evidence: All Sumsub API requests require authentication using an app token and a signed request signature.
   header: X-App-Access-Sig
-  how_to_obtain: Generate the signature using your secret key (provided with the app token) and the request data.
+  how_to_obtain: Compute an HMAC‑SHA256 signature using the secret key from the app token over the concatenation of timestamp, HTTP method, request URI, and request body.
   location: header
-  name: X-App-Access-Sig
-  type: hmac
+  name: Request signature
+  type: other
+- evidence: All Sumsub API requests require authentication using an app token and a signed request signature.
+  header: X-App-Access-Ts
+  how_to_obtain: Set to the number of seconds since Unix Epoch (UTC) at the moment of the request; must be within 1 minute of the API server time.
+  location: header
+  name: Timestamp
+  type: other
 slug: sumsub-authentication
 source_filename: sumsub-authentication.yml
 source_heading: Authentication Profile
 source_url: https://docs.sumsub.com/docs/integrate-with-okta.md
-source_yaml: "generated: '2026-12-11'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://docs.sumsub.com/docs/integrate-with-okta.md\nsources:\n- https://docs.sumsub.com/docs/integrate-with-okta.md\n- https://docs.sumsub.com/docs/two-factor-authentication.md\n- https://docs.sumsub.com/reference/authentication.md\n- https://docs.sumsub.com/reference/face-authentication.md\ndescription: Authentication for Sumsub APIs\nschemes:\n- type: apiKey\n  name: X-App-Token\n  evidence: All Sumsub API requests require authentication using an app token and a signed request signature.\n  location: header\n  header: X-App-Token\n  how_to_obtain: Create an app token in the Sumsub Dashboard (see App Tokens documentation).\n- type: hmac\n  name: X-App-Access-Sig\n  evidence: The X-App-Access-Sig header value is an HMAC-SHA256 signature computed using your secret key.\n  location: header\n  header: X-App-Access-Sig\n  how_to_obtain: Generate the signature using your secret key\
-  \ (provided with the app token) and the request data.\ndocs: https://docs.sumsub.com/docs/integrate-with-okta.md\nnote: 1 extracted row(s) were dropped because their quote was not on the page.\n"
+source_yaml: "generated: '2026-12-12'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://docs.sumsub.com/docs/integrate-with-okta.md\nsources:\n- https://docs.sumsub.com/docs/integrate-with-okta.md\n- https://docs.sumsub.com/docs/two-factor-authentication.md\n- https://docs.sumsub.com/reference/authentication.md\n- https://docs.sumsub.com/reference/face-authentication.md\ndescription: All Sumsub API requests require authentication using an app token and a signed request signature.\nschemes:\n- type: other\n  name: App Token + HMAC‑SHA256 signature\n  evidence: All Sumsub API requests require authentication using an app token and a signed request signature.\n  location: header\n  header: X-App-Token\n  how_to_obtain: Create an app token in the Sumsub Dashboard (see App Tokens documentation). The secret key for HMAC‑SHA256 is provided together\n    with the token when it is created.\n- type: other\n  name: Request signature\n  evidence: All Sumsub API requests\
+  \ require authentication using an app token and a signed request signature.\n  location: header\n  header: X-App-Access-Sig\n  how_to_obtain: Compute an HMAC‑SHA256 signature using the secret key from the app token over the concatenation of timestamp, HTTP method, request\n    URI, and request body.\n- type: other\n  name: Timestamp\n  evidence: All Sumsub API requests require authentication using an app token and a signed request signature.\n  location: header\n  header: X-App-Access-Ts\n  how_to_obtain: Set to the number of seconds since Unix Epoch (UTC) at the moment of the request; must be within 1 minute of the API server time.\ndocs: https://docs.sumsub.com/docs/integrate-with-okta.md\n"
 source_yaml_url: https://artifacts.apis.io/sumsub/authentication/sumsub-authentication.yml
-summary_line: 2 schemes
+summary_line: 3 schemes
 tags:
 - AML
 - Compliance

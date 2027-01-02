@@ -5,7 +5,7 @@ domains:
   caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-12-23'
+    checked: '2026-12-21'
     published: false
   dnssec: false
   dnssec_validated: false
@@ -40,15 +40,9 @@ slug: lucible-domain-security
 source_filename: lucible-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-23'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: luciblefi.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 07:13:09 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: luciblefi.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-23'\n    published: false\n"
+source_yaml: "generated: '2026-12-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: luciblefi.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 14 07:13:09 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: luciblefi.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-21'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/lucible/security/lucible-domain-security.yml
 summary_line: TLSv1.3 · HSTS
 tags:
 - Company
-- Fintech
-- Personal Finance
-- Investing
-- Banking
-- Brokerage
-- Y Combinator
 ---

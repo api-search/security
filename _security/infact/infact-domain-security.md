@@ -1,25 +1,50 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: infact.solutions
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: hpzone.nl
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- cert_expires: Oct 25 12:29:26 2026 GMT
+- cert_expires: Feb 22 10:44:38 2027 GMT
   host: infact.solutions
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - host: api.hpzone.nl
   https: false
+  https_record:
+    present: false
 hosts_probed: 2
 kind: domain-security
 layout: security
@@ -33,8 +58,7 @@ slug: infact-domain-security
 source_filename: infact-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-02'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: infact.solutions\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 25 12:29:26 2026 GMT\n  hsts: false\n- host: api.hpzone.nl\n  https: false\ndomains:\n- domain: infact.solutions\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: hpzone.nl\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\nnotes:\n- api.hpzone.nl shows https:false because the probe tests port 443. The HPZone API is served on port 8899,\n  which our network could not reach either (TCP connect timeout on all three A records, single bounded\n  attempt). No conclusion should be drawn about the API host's TLS posture from this row.\n- infact.solutions serves TLS 1.3 but sets no HSTS header. The site sits behind a SiteGround JavaScript\n  bot challenge (HTTP 202 on every path), which is what the HEAD probe reached.\n- DMARC is published at\
-  \ p=none — monitoring only, no enforcement — on a domain belonging to a supplier\n  of national public-health case-management systems.\n- Neither infact.solutions nor hpzone.nl publishes DNSSEC or a CAA record. hpzone.nl publishes no SPF\n  and no DMARC at all; its root is a parked GoDaddy lander, while the operational API lives at api.hpzone.nl:8899.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: infact.solutions\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 10:44:38 2027 GMT\n  hsts: false\n- host: api.hpzone.nl\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: infact.solutions\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications: []\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: hpzone.nl\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/infact/security/infact-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

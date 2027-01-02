@@ -48,10 +48,15 @@ api_specs:
   slug: taskade-com-workspace-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/taskade-com/openapi/taskade-com-workspace-api-openapi.yml
-certification_count: 4
+- filename: taskade-com-action-api-openapi.yml
+  format: yaml
+  label: Taskade Action API (v2, Beta)
+  slug: taskade-com-action-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/taskade-com/openapi/taskade-com-action-api-openapi.yml
+certification_count: 3
 certifications:
 - SOC 2
-- ISO 27001
 - PCI DSS
 - GDPR
 description: ''
@@ -59,16 +64,16 @@ kind: trust-center
 layout: security
 name: Taskade Trust Center
 name_suffix: Trust Center
-overview: Taskade maintains a public trust center documenting SOC 2, ISO 27001, PCI DSS, and GDPR compliance.
+overview: Taskade maintains a public trust center documenting SOC 2, PCI DSS, and GDPR compliance.
 provider_name: Taskade
 provider_slug: taskade-com
 slug: taskade-com-trust-center
 source_filename: taskade-com-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-11-25'\nmethod: searched\nprobe: true\nsource: https://www.taskade.com/security\nurl: https://www.taskade.com/security\ncertifications:\n- SOC 2\n- ISO 27001\n- PCI DSS\n- GDPR\nevidence:\n- source: https://www.taskade.com/security\n  keywords:\n  - soc 2\n  - iso 27001\n  - pci dss\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-17'\nmethod: searched\nprobe: true\nsource: https://www.taskade.com/security\nurl: https://www.taskade.com/security\ncertifications:\n- SOC 2\n- PCI DSS\n- GDPR\ncertifications_not_held:\n- HIPAA\ncertification_quotes:\n  HIPAA: o not sell your data or use it for advertising. | HIPAA | Not supported. We do not\n    offer a Business Associate Agreement, and\nevidence:\n- source: https://www.taskade.com/security\n  keywords:\n  - soc 2\n  - pci dss\n  - hipaa\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/taskade-com/security/taskade-com-trust-center.yml
-summary_line: SOC 2, ISO 27001, PCI DSS, GDPR
+summary_line: SOC 2, PCI DSS, GDPR
 tags:
 - Collaboration
 - Artificial Intelligence

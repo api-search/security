@@ -210,9 +210,16 @@ api_specs:
   slug: render-well-known-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/render/openapi/render-well-known-api-openapi.yml
+- filename: openapi.json
+  format: json
+  label: PageSnap PDF and Screenshot API
+  slug: pagesnap-pdf-and-screenshot-api
+  spec_type: OpenAPI
+  url: https://pagesnap-wo8r.onrender.com/openapi.json
 description: ''
 domains:
-- caa:
+- bimi: true
+  caa:
   - 0 issuewild "letsencrypt.org"
   - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
   - 0 iodef "mailto:security@render.com"
@@ -222,28 +229,54 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: render.com
+  mta_sts: true
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - anthropic
+  - apple
+  - docusign
+  - google
+  - notion
+  - openai
+  - stripe
 hosts:
 - cert_expires: Feb 15 14:12:10 2027 GMT
   host: render.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb  1 14:25:00 2027 GMT
   host: dashboard.render.com
   hsts: true
   hsts_max_age: 315360000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Mar  7 12:47:13 2027 GMT
   host: api.render.com
   hsts: null
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -258,7 +291,8 @@ slug: render-domain-security
 source_filename: render-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: render.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 14:12:10 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: dashboard.render.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 14:25:00 2027 GMT\n  hsts: true\n  hsts_max_age: 315360000\n- host: api.render.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 12:47:13 2027 GMT\n  hsts: null\ndomains:\n- domain: render.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 iodef \"mailto:security@render.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: render.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 14:12:10 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: dashboard.render.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 14:25:00 2027 GMT\n  hsts: true\n  hsts_max_age: 315360000\n- host: api.render.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 12:47:13 2027 GMT\n  hsts: null\ndomains:\n- domain: render.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 iodef \"mailto:security@render.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"letsencrypt.org\"\
+  \n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  - apple\n  - docusign\n  - google\n  - notion\n  - openai\n  - stripe\n  mx: 5\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/render/security/render-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

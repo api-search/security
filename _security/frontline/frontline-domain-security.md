@@ -326,27 +326,47 @@ api_specs:
   url: https://artifacts.apis.io/frontline/openapi/frontline-workspace-connectors-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: getfrontline.ai
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - facebook
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct  6 23:39:15 2026 GMT
+- cert_expires: Feb 16 17:51:40 2027 GMT
   host: getfrontline.ai
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Nov  8 01:03:31 2026 GMT
+- cert_expires: Mar  7 09:39:20 2027 GMT
   host: docs.getfrontline.ai
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 25 23:59:59 2026 GMT
+- cert_expires: Mar 27 23:59:59 2027 GMT
   host: prod-api.getfrontline.ai
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -361,7 +381,7 @@ slug: frontline-domain-security
 source_filename: frontline-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: getfrontline.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  6 23:39:15 2026 GMT\n  hsts: false\n- host: docs.getfrontline.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Nov  8 01:03:31 2026 GMT\n  hsts: false\n- host: prod-api.getfrontline.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 25 23:59:59 2026 GMT\n  hsts: null\ndomains:\n- domain: getfrontline.ai\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: getfrontline.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 17:51:40 2027 GMT\n  hsts: false\n- host: docs.getfrontline.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 09:39:20 2027 GMT\n  hsts: false\n- host: prod-api.getfrontline.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 27 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: getfrontline.ai\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - facebook\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/frontline/security/frontline-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

@@ -1,41 +1,5 @@
 ---
 api_specs:
-- filename: solcast-aggregations-api-openapi.yml
-  format: yaml
-  label: Solcast Aggregations API
-  slug: solcast-aggregations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solcast/openapi/solcast-aggregations-api-openapi.yml
-- filename: solcast-forecast-data-api-openapi.yml
-  format: yaml
-  label: Solcast Forecast Data API
-  slug: solcast-forecast-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solcast/openapi/solcast-forecast-data-api-openapi.yml
-- filename: solcast-historic-data-api-openapi.yml
-  format: yaml
-  label: Solcast Historic Data API
-  slug: solcast-historic-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solcast/openapi/solcast-historic-data-api-openapi.yml
-- filename: solcast-live-data-api-openapi.yml
-  format: yaml
-  label: Solcast Live Data API
-  slug: solcast-live-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solcast/openapi/solcast-live-data-api-openapi.yml
-- filename: solcast-pv-power-sites-api-openapi.yml
-  format: yaml
-  label: Solcast PV Power Sites API
-  slug: solcast-pv-power-sites-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solcast/openapi/solcast-pv-power-sites-api-openapi.yml
-- filename: solcast-tmy-data-api-openapi.yml
-  format: yaml
-  label: Solcast TMY Data API
-  slug: solcast-tmy-data-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/solcast/openapi/solcast-tmy-data-api-openapi.yml
 - filename: solcast-forecast-api-openapi.yml
   format: yaml
   label: Solcast Forecast API
@@ -93,16 +57,16 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "awstrust.com"
-  - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog; cansignhttpexchanges=yes"
   - 0 iodef "mailto:security@solcast.com.au"
   - 0 issue "amazon.com"
   - 0 issue "amazonaws.com"
+  - 0 issue "amazontrust.com"
+  - 0 issue "awstrust.com"
+  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-12'
     published: false
   dnssec: false
   domain: solcast.com
@@ -111,7 +75,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-11'
+    checked: '2026-12-12'
     published: false
   dnssec: false
   domain: solcast.com.au
@@ -147,8 +111,8 @@ slug: solcast-domain-security
 source_filename: solcast-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: solcast.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.solcast.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  9 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.solcast.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  9 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: solcast.com\n  dnssec: false\n  caa:\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 iodef \"mailto:security@solcast.com.au\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n- domain: solcast.com.au\n  dnssec: false\n  caa: []\n  spf: true\n\
-  \  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: solcast.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.solcast.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  9 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.solcast.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr  9 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: solcast.com\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:security@solcast.com.au\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"amazontrust.com\"\n  - 0 issue \"awstrust.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n- domain: solcast.com.au\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy:\
+  \ reject\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/solcast/security/solcast-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

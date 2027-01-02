@@ -218,84 +218,104 @@ api_specs:
   url: https://artifacts.apis.io/sofi-technologies/openapi/sofi-technologies-transfers-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "pki.goog"
-  - 0 issue "amazon.com"
-  - 0 issuewild "amazon.com"
-  - 0 issuewild "globalsign.com"
+- bimi: true
+  caa:
   - 0 issuewild "godaddy.com"
   - 0 issuewild "pki.goog"
+  - 0 issue "amazon.com"
+  - 0 issue "globalsign.com"
+  - 0 issue "godaddy.com"
+  - 0 issue "letsencrypt.org"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: sofi.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - atlassian
+  - docusign
+  - dropbox
+  - facebook
+  - google
+  - microsoft
+  - slack
+  - stripe
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    agents: []
+    checked: '2026-12-17'
+    index:
+    - alpn:
+      - h2
+      target: www.domain.com
+    published: true
   dnssec: false
-  domain: gpsrv.com
-  note: The legacy Galileo processing domain that still hosts every API server template. DMARC is p=none - monitor only, no enforcement - on the domain that carries the platform's entire callable surface, while sofi.com itself is at p=reject. Mail is behind Proofpoint.
+  dnssec_validated: false
+  domain: domain.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
-- cert_expires: Dec  8 23:40:23 2026 GMT
+- cert_expires: Apr 30 21:24:12 2027 GMT
   host: www.sofi.com
-  hsts: null
-  https: true
-  note: Answers 403 to any non-browser client (Cloudflare bot challenge) while serving a real 317 KB page. Live, not dead.
-  tls_version: TLSv1.3
-- cert_expires: Oct  8 22:20:35 2026 GMT
-  host: tech.sofi.com
   hsts: true
-  hsts_include_subdomains: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 13 00:06:15 2026 GMT
+- cert_expires: Feb  8 14:50:25 2027 GMT
   host: docs.tech.sofi.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Dec  8 23:40:23 2026 GMT
-  host: api.sofi.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  note: Live nginx behind Cloudflare; every probed path returns 404. No public contract here.
-  tls_version: TLSv1.3
-- cert_expires: Oct 18 02:13:14 2026 GMT
-  host: sandbox.gpsrv.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 63072000
-  https: true
-  note: The Sandbox dashboard where clients read their Sandbox API connection details.
-  tls_version: TLSv1.3
-- host: sandbox-api.gpsrv.com
-  https: null
-  https_note: unknown - not determinable from probe
-  note: TCP connect times out from an arbitrary source. The Sandbox API host is IP-allowlisted, which is consistent with credentials being bound to a registered requesting IP.
-- host: developer.sofi.com
+- host: client.domain.com
   https: false
-  note: NXDOMAIN. This host was the humanURL on this record before 2026-09-06 and never existed; the pointer has been removed.
-hosts_probed: 7
+  https_record:
+    present: false
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: SoFi Technologies Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for SoFi Technologies, probed live across 7 host(s) and 2 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 4 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for SoFi Technologies, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: SoFi Technologies
 provider_slug: sofi-technologies
 slug: sofi-technologies-domain-security
 source_filename: sofi-technologies-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-06'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of the hosts this record names, run by 0-working/probe-domain-security.py\n  and then hand-corrected to drop two rows the script derived from placeholder server values - see excluded\n  below.\nhosts:\n- host: www.sofi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  8 23:40:23 2026 GMT\n  hsts: null\n  note: Answers 403 to any non-browser client (Cloudflare bot challenge) while serving a real 317 KB page.\n    Live, not dead.\n- host: tech.sofi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  8 22:20:35 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n- host: docs.tech.sofi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 13 00:06:15 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.sofi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec  8 23:40:23 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n\
-  \  hsts_include_subdomains: true\n  note: Live nginx behind Cloudflare; every probed path returns 404. No public contract here.\n- host: sandbox.gpsrv.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 18 02:13:14 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  hsts_include_subdomains: true\n  note: The Sandbox dashboard where clients read their Sandbox API connection details.\n- host: sandbox-api.gpsrv.com\n  https: null\n  note: TCP connect times out from an arbitrary source. The Sandbox API host is IP-allowlisted, which\n    is consistent with credentials being bound to a registered requesting IP.\n  https_note: unknown - not determinable from probe\n- host: developer.sofi.com\n  https: false\n  note: NXDOMAIN. This host was the humanURL on this record before 2026-09-06 and never existed; the pointer\n    has been removed.\ndomains:\n- domain: sofi.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  - 0 issuewild \"amazon.com\"\n  -\
-  \ 0 issuewild \"globalsign.com\"\n  - 0 issuewild \"godaddy.com\"\n  - 0 issuewild \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: gpsrv.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  note: The legacy Galileo processing domain that still hosts every API server template. DMARC is p=none\n    - monitor only, no enforcement - on the domain that carries the platform's entire callable surface,\n    while sofi.com itself is at p=reject. Mail is behind Proofpoint.\nexcluded:\n- value: client.domain.com\n  reason: Not a SoFi host. It is the placeholder server in the Events API and External Trans API contracts,\n    where the CLIENT hosts the endpoint. The automated probe treated it as a real host and would have\n    recorded a third party's SPF and DMARC posture as SoFi's.\n- value: example.client.domain.com\n  reason: Same - the Auth API's client-hosted placeholder server.\nmaintainers:\n- FN: Kin Lane\n  email: kin@apievangelist.com\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sofi.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 30 21:24:12 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.tech.sofi.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 14:50:25 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: client.domain.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: sofi.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issuewild \"godaddy.com\"\n  - 0 issuewild \"pki.goog\"\n  - 0 issue \"amazon.com\"\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - apple\n  - atlassian\n  - docusign\n\
+  \  - dropbox\n  - facebook\n  - google\n  - microsoft\n  - slack\n  - stripe\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: domain.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: true\n    index:\n    - target: www.domain.com\n      alpn:\n      - h2\n    agents: []\n"
 source_yaml_url: https://artifacts.apis.io/sofi-technologies/security/sofi-technologies-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

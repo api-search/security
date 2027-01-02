@@ -30,12 +30,6 @@ api_specs:
   slug: microsoft-azure-private-link-private-endpoints-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-private-link/openapi/microsoft-azure-private-link-private-endpoints-api-openapi.yml
-- filename: microsoft-azure-private-link-operations-api-openapi.yml
-  format: yaml
-  label: Microsoft Azure Private Link Operations API
-  slug: microsoft-azure-private-link-operations-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-private-link/openapi/microsoft-azure-private-link-operations-api-openapi.yml
 certification_count: 1
 certifications:
 - GDPR
@@ -51,7 +45,7 @@ slug: microsoft-azure-private-link-trust-center
 source_filename: microsoft-azure-private-link-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-09-17'\nmethod: searched\nprobe: true\nsource: https://www.microsoft.com/en-us/trust-center\nurl: https://www.microsoft.com/en-us/trust-center\ncertifications:\n- GDPR\nevidence:\n- source: https://www.microsoft.com/en-us/trust-center\n  keywords:\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-11-12'\nmethod: searched\nprobe: true\nsource: https://www.microsoft.com/en-us/trust-center\nurl: https://www.microsoft.com/en-us/trust-center\ncertifications:\n- GDPR\nevidence:\n- source: https://www.microsoft.com/en-us/trust-center\n  keywords:\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/microsoft-azure-private-link/security/microsoft-azure-private-link-trust-center.yml
 summary_line: GDPR
 tags:

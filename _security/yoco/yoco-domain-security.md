@@ -32,73 +32,92 @@ api_specs:
   url: https://artifacts.apis.io/yoco/openapi/yoco-webhooks-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issuewild "comodoca.com"
-  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
-  - 0 issuewild "letsencrypt.org"
+- bimi: false
+  caa:
+  - 0 issue "comodoca.com"
+  - 0 issue "digicert.com; cansignhttpexchanges=yes"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
+  - 0 issue "sectigo.com"
+  - 0 issue "ssl.com"
   dmarc: true
-  dmarc_pct: 100
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: yoco.com
-  spf: not_probed
+  mta_sts: false
+  mx: 5
+  null_mx: false
+  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - atlassian
+  - google
+  - notion
 hosts:
-- cert_expires: Aug 17 22:44:48 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
-  cert_not_before: May 19 21:44:52 2026 GMT
-  host: payments.yoco.com
-  hsts: not observed on 303 response
-  http_version: HTTP/2
+- cert_expires: Feb 10 23:42:18 2027 GMT
+  host: www.yoco.com
+  hsts: true
+  hsts_max_age: 1800
   https: true
-  note: Checkout API and webhooks host. Root path returns 303.
-  tls_versions:
-  - TLSv1.2
-  - TLSv1.3
-- cert_expires: Aug 17 22:44:48 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
-  cert_not_before: May 19 21:44:52 2026 GMT
-  host: api.yoco.com
-  hsts: not observed on 303 response
-  http_version: HTTP/2
-  https: true
-  note: Versioned Yoco API (v1) host. Root path returns 303.
-- cert_expires: Aug 17 22:44:48 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
-  cert_not_before: May 19 21:44:52 2026 GMT
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb  8 10:06:44 2027 GMT
   host: developer.yoco.com
   hsts: true
-  hsts_include_subdomains: true
   hsts_max_age: 63072000
-  hsts_preload: true
-  http_version: HTTP/2
   https: true
-  note: Developer hub (Fern-hosted docs).
-- cert_expires: Aug 17 22:44:48 2026 GMT
-  cert_issuer: Google Trust Services (WE1)
-  cert_not_before: May 19 21:44:52 2026 GMT
-  host: yoco.com
-  hsts: not observed on 301 response
-  http_version: HTTP/2
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb 10 23:42:18 2027 GMT
+  host: payments.yoco.com
+  hsts: true
+  hsts_max_age: 1800
   https: true
-  note: Marketing root; redirects (301).
-hosts_probed: 4
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Yoco Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Yoco, probed live across 4 host(s) and 1 registrable domain(s). 4 host(s) serve HTTPS; 4 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Yoco, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Yoco
 provider_slug: yoco
 slug: yoco-domain-security
 source_filename: yoco-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: payments.yoco.com\n  https: true\n  http_version: HTTP/2\n  tls_versions:\n  - TLSv1.2\n  - TLSv1.3\n  cert_issuer: Google Trust Services (WE1)\n  cert_not_before: May 19 21:44:52 2026 GMT\n  cert_expires: Aug 17 22:44:48 2026 GMT\n  hsts: not observed on 303 response\n  note: Checkout API and webhooks host. Root path returns 303.\n- host: api.yoco.com\n  https: true\n  http_version: HTTP/2\n  cert_issuer: Google Trust Services (WE1)\n  cert_not_before: May 19 21:44:52 2026 GMT\n  cert_expires: Aug 17 22:44:48 2026 GMT\n  hsts: not observed on 303 response\n  note: Versioned Yoco API (v1) host. Root path returns 303.\n- host: developer.yoco.com\n  https: true\n  http_version: HTTP/2\n  cert_issuer: Google Trust Services (WE1)\n  cert_not_before: May 19 21:44:52 2026 GMT\n  cert_expires: Aug 17 22:44:48 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  hsts_include_subdomains:\
-  \ true\n  hsts_preload: true\n  note: Developer hub (Fern-hosted docs).\n- host: yoco.com\n  https: true\n  http_version: HTTP/2\n  cert_issuer: Google Trust Services (WE1)\n  cert_not_before: May 19 21:44:52 2026 GMT\n  cert_expires: Aug 17 22:44:48 2026 GMT\n  hsts: not observed on 301 response\n  note: Marketing root; redirects (301).\ndomains:\n- domain: yoco.com\n  dnssec: false\n  dmarc: true\n  dmarc_policy: reject\n  dmarc_pct: 100\n  caa:\n  - '0 issuewild \"comodoca.com\"'\n  - '0 issuewild \"digicert.com; cansignhttpexchanges=yes\"'\n  - '0 issuewild \"letsencrypt.org\"'\n  spf: not_probed\nnotes: >-\n  All four probed hosts presented the same Google Trust Services (WE1)\n  certificate (consistent with a wildcard *.yoco.com), TLS 1.2 and 1.3, over\n  HTTP/2. HSTS with a two-year max-age, includeSubDomains, and preload was\n  observed on developer.yoco.com; it was not present on the redirect responses\n  from the API hosts at probe time. yoco.com publishes a strict DMARC policy\n\
-  \  (p=reject, pct=100) and a CAA record limiting issuance. _dmarc / CAA lookups\n  on the API subdomains returned no records at probe time (they inherit the\n  organizational domain policy). Probes run 2026-07-12.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.yoco.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 23:42:18 2027 GMT\n  hsts: true\n  hsts_max_age: 1800\n- host: developer.yoco.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  8 10:06:44 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: payments.yoco.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 23:42:18 2027 GMT\n  hsts: true\n  hsts_max_age: 1800\ndomains:\n- domain: yoco.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"comodoca.com\"\
+  \n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"ssl.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - atlassian\n  - google\n  - notion\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/yoco/security/yoco-domain-security.yml
-summary_line: HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Payments
 - Fintech

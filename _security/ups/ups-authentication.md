@@ -91,6 +91,7 @@ summary_line: http/oauth2 · 2 schemes
 tags:
 - Logistics
 - Shipping
-- Fortune 500
 - Supply Chain
+- Package Delivery
+- Freight
 ---

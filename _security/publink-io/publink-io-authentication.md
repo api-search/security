@@ -50,7 +50,7 @@ summary_line: 2 schemes
 tags:
 - Company
 - Advertising
-- Ad Tech
+- AdTech
 - AI Agents
 - AdCP
 - MCP

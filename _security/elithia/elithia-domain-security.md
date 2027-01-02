@@ -37,7 +37,7 @@ tags:
 - Company
 - Healthcare
 - Medical Records
-- Legal Technology
+- Legal Tech
 - Artificial Intelligence
 - Document Management
 - Clinical Chronology

@@ -1,23 +1,32 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
-  dmarc_record: v=DMARC1; p=reject; pct=100; rua=mailto:a.yoylfgnf@sdmarc.net
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: zetagen.com
-  note: DMARC is at full enforcement (p=reject, pct=100) and both SPF and DMARC are delegated to a managed service (sdmarc.net) — the strongest single signal in this profile. No CAA records and no DNSSEC.
+  mta_sts: true
+  mx: 2
+  null_mx: false
   spf: true
-  spf_record: v=spf1 redirect=_syoylfgnf.sdmarc.net
+  spf_all: none
+  tls_rpt: true
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
-- cert_expires: Oct 26 08:36:11 2026 GMT
+- cert_expires: Feb 25 09:34:26 2027 GMT
   host: zetagen.com
   hsts: false
-  http3: true
   https: true
-  note: alt-svc advertises h3, h3-29 and several draft QUIC versions. No Strict-Transport-Security header on the site root or on /wp-json responses. API responses carry x-content-type-options nosniff and x-robots-tag noindex.
-  server: LiteSpeed
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -32,9 +41,7 @@ slug: zetagen-therapeutics-domain-security
 source_filename: zetagen-therapeutics-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-05'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of the zetagen.com host on 2026-08-05\nnote: >-\n  Only zetagen.com is Zetagen Therapeutics' own host. The mechanical probe also walked\n  developer.wordpress.org because that URL is the API's humanURL — the upstream WordPress REST\n  handbook that defines the wp/v2 contract — but that domain belongs to the WordPress Foundation and\n  its posture says nothing about this provider, so it is recorded separately below and excluded from\n  the provider assessment. No api./developer./docs./status./trust. subdomain of zetagen.com resolves.\nhosts:\n- host: zetagen.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 26 08:36:11 2026 GMT\n  hsts: false\n  server: LiteSpeed\n  http3: true\n  note: >-\n    alt-svc advertises h3, h3-29 and several draft QUIC versions. No Strict-Transport-Security\n    header on the site root or on /wp-json responses. API responses carry x-content-type-options\n    nosniff\
-  \ and x-robots-tag noindex.\ndomains:\n- domain: zetagen.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: v=spf1 redirect=_syoylfgnf.sdmarc.net\n  dmarc: true\n  dmarc_policy: reject\n  dmarc_record: 'v=DMARC1; p=reject; pct=100; rua=mailto:a.yoylfgnf@sdmarc.net'\n  note: >-\n    DMARC is at full enforcement (p=reject, pct=100) and both SPF and DMARC are delegated to a\n    managed service (sdmarc.net) — the strongest single signal in this profile. No CAA records and\n    no DNSSEC.\nnon_provider_hosts:\n- host: developer.wordpress.org\n  domain: wordpress.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 23 19:43:55 2026 GMT\n  hsts: false\n  dnssec: false\n  caa:\n  - 0 issue \"letsencrypt.org;validationmethods=dns-01;accounturi=https://acme-v02.api.letsencrypt.org/acme/acct/53691143\"\n  - 0 iodef \"mailto:caa@wordpress.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  note: >-\n    WordPress Foundation infrastructure, reached only because it is the\
-  \ API's humanURL. Not\n    operated by Zetagen Therapeutics; recorded for transparency, not scored against this provider.\nsubdomains_probed:\n- {host: api.zetagen.com, resolves: false}\n- {host: developer.zetagen.com, resolves: false}\n- {host: docs.zetagen.com, resolves: false}\n- {host: status.zetagen.com, resolves: false}\n- {host: trust.zetagen.com, resolves: false}\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: zetagen.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 25 09:34:26 2027 GMT\n  hsts: false\ndomains:\n- domain: zetagen.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: none\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/zetagen-therapeutics/security/zetagen-therapeutics-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

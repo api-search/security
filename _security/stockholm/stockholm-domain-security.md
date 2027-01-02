@@ -1,34 +1,65 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: su.se
+  mta_sts: false
+  mx: 4
+  null_mx: false
   spf: true
-- caa:
-  - ;; connection timed out; no servers could be reached
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - atlassian
+  - google
+  - microsoft
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: diva-portal.org
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Oct 27 15:22:29 2026 GMT
+- cert_expires: May 12 13:58:49 2027 GMT
   host: www.su.se
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep  2 03:19:57 2026 GMT
+- cert_expires: Jun 17 22:51:36 2027 GMT
+  host: idp.it.su.se
+  hsts: null
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.2
+- cert_expires: Jan 30 04:22:09 2027 GMT
   host: su.diva-portal.org
   hsts: false
   https: true
-  tls_version: TLSv1.3
-- cert_expires: Dec 25 23:59:59 2026 GMT
-  host: su.figshare.com
-  hsts: false
-  https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -43,7 +74,8 @@ slug: stockholm-domain-security
 source_filename: stockholm-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.su.se\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 27 15:22:29 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: su.diva-portal.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  2 03:19:57 2026 GMT\n  hsts: false\n- host: su.figshare.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 25 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: su.se\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: diva-portal.org\n  dnssec: false\n  caa:\n  - ;; connection timed out; no servers could be reached\n  spf: false\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.su.se\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 12 13:58:49 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: idp.it.su.se\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jun 17 22:51:36 2027 GMT\n  hsts: null\n- host: su.diva-portal.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 04:22:09 2027 GMT\n  hsts: false\ndomains:\n- domain: su.se\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - adobe\n  - atlassian\n  - google\n  - microsoft\n  mx: 4\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: diva-portal.org\n\
+  \  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/stockholm/security/stockholm-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

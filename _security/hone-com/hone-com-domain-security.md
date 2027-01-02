@@ -40,5 +40,5 @@ tags:
 - Autonomous Agents
 - Enterprise Software
 - Agent Orchestration
-- Model Context Protocol
+- MCP
 ---

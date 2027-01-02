@@ -130,15 +130,18 @@ provider_name: apidirect-io
 provider_slug: apidirect-io
 scheme_count: 1
 schemes:
-- description: API key required for all requests.
+- description: API key required for all requests. Keys follow the format ak_live_ followed by a random string.
   in: header
+  key_prefix: ak_live_
   name: X-API-Key
   type: apiKey
 slug: apidirect-io-authentication
 source_filename: apidirect-io-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-10-30'\nmethod: searched\nsource: https://apidirect.io/docs/authentication\nschemes:\n  - type: apiKey\n    name: X-API-Key\n    in: header\n    description: API key required for all requests.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: searched\nsource: https://apidirect.io/docs/authentication\ndocs: https://apidirect.io/docs/api-keys\nsee_also:\n  - https://apidirect.io/docs/authentication\n  - https://apidirect.io/docs/spending-limits\nschemes:\n  - type: apiKey\n    name: X-API-Key\n    in: header\n    description: API key required for all requests. Keys follow the format ak_live_ followed by a random string.\n    key_prefix: ak_live_\nkey_management:\n  channel: dashboard\n  management_api: false\n  management_api_note: The docs direct all key management to the dashboard API Keys page, and the published contract has no key-management operation (the Account API exposes only /v1/time). Owner-confirmed 2026-12-17.\n  max_active_keys: 64\n  max_keys_text: Each account can have up to 64 API keys.\n  shown_once: true\n  expiry: none-documented\n  expiry_note: The docs state no expiry and no developer-chosen expiry option. The owner (2026-12-17) says keys are valid until revoked;\
+  \ that statement is not on a published page, so it is recorded here as owner-attested only.\n  rotation:\n    mode: manual\n    text: Rotate keys periodically - Create a new key, update your application, then delete the old key.\n    source: https://apidirect.io/docs/api-keys\n  disable:\n    text: Revoking a key disables it immediately. Revoked keys can be re-enabled later from the dashboard.\n    reversible: true\n  delete:\n    text: Deleting a key permanently removes it. This cannot be undone.\n    reversible: false\n  shared_account_controls:\n    text: All keys share the same account balance, usage limits, and spending limits.\n    source: https://apidirect.io/docs/api-keys\n  scoping:\n    endpoint_scoping: none-documented\n    ip_allowlisting: none-documented\n    note: No per-key scope or IP restriction is documented; every key draws on the shared account.\nerrors:\n  - status: 401\n    code: missing_api_key\n  - status: 401\n    code: invalid_api_key\n  - status: 403\n    code:\
+  \ account_blocked\nalternate_access:\n  - name: x402\n    description: Pay per request in USDC with x402, no account or API key.\n    docs: https://x402.apidirect.io/llms.txt\n"
 source_yaml_url: https://artifacts.apis.io/apidirect-io/authentication/apidirect-io-authentication.yml
 summary_line: 1 scheme
 tags:

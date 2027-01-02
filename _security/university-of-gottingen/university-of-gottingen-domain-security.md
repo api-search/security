@@ -14,7 +14,7 @@ api_specs:
   url: https://artifacts.apis.io/university-of-gottingen/openapi/university-of-gottingen-iiif-presentation-api-openapi.yml
 - filename: university-of-gottingen-oai-pmh-api-openapi.yml
   format: yaml
-  label: University of Göttingen OAI PMH API
+  label: University of Göttingen oai pmh API
   slug: university-of-gottingen-oai-pmh-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/university-of-gottingen/openapi/university-of-gottingen-oai-pmh-api-openapi.yml
@@ -23,13 +23,20 @@ domains:
 - caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-12'
+    published: false
   dnssec: false
   domain: uni-goettingen.de
   spf: true
 - caa: []
-  dmarc: false
+  dmarc: true
+  dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-12'
+    published: false
   dnssec: false
-  domain: goettingen-research-online.de
+  domain: gwdg.de
   spf: true
 hosts:
 - cert_expires: Dec 23 10:32:54 2026 GMT
@@ -37,31 +44,32 @@ hosts:
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 15 13:27:42 2026 GMT
-  host: data.goettingen-research-online.de
+- cert_expires: May 10 07:01:48 2027 GMT
+  host: www-portal.gwdg.de
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Jul 30 23:59:59 2026 GMT
-  host: guides.dataverse.org
-  hsts: false
+- cert_expires: Jan 23 03:06:54 2027 GMT
+  host: shibboleth-idp.uni-goettingen.de
+  hsts: true
+  hsts_max_age: 63072000
   https: true
-  tls_version: TLSv1.3
+  tls_version: TLSv1.2
 hosts_probed: 3
 kind: domain-security
 layout: security
-method: generated
+method: probed
 name: University of Göttingen Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for University of Göttingen, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for University of Göttingen, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: University of Göttingen
 provider_slug: university-of-gottingen
 slug: university-of-gottingen-domain-security
 source_filename: university-of-gottingen-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: generated\nx-evidence-method: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.uni-goettingen.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 23 10:32:54 2026 GMT\n  hsts: false\n- host: data.goettingen-research-online.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 15 13:27:42 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: guides.dataverse.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jul 30 23:59:59 2026 GMT\n  hsts: false\ndomains:\n- domain: uni-goettingen.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n- domain: goettingen-research-online.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n"
+source_yaml: "generated: '2026-12-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.uni-goettingen.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 23 10:32:54 2026 GMT\n  hsts: false\n- host: www-portal.gwdg.de\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 10 07:01:48 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: shibboleth-idp.uni-goettingen.de\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Jan 23 03:06:54 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\ndomains:\n- domain: uni-goettingen.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n- domain: gwdg.de\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-12'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/university-of-gottingen/security/university-of-gottingen-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

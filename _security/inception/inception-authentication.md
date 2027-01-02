@@ -20,6 +20,12 @@ api_specs:
   slug: inception-models-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/inception/openapi/inception-models-api-openapi.yml
+- filename: inception-decisions-api-openapi.yml
+  format: yaml
+  label: Inception Decisions API
+  slug: inception-decisions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/inception/openapi/inception-decisions-api-openapi.yml
 - filename: inception-chat-completions-api-openapi.yml
   format: yaml
   label: Inception Chat Completions API

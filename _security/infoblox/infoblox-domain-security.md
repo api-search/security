@@ -38,36 +38,60 @@ api_specs:
   url: https://artifacts.apis.io/infoblox/openapi/infoblox-networks-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
+  - 0 issue "starfieldtech.org"
+  - 0 issue "sectigo.com"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "godaddy.com"
   - 0 issue "digicert.com"
   - 0 issue "comodoca.com"
-  - 0 issue "amazon.com"
-  - 0 issuevmc "digicert.com"
-  - 0 issuemail "digicert.com"
-  - 128 issue "digicert.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: infoblox.com
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - adobe
+  - apple
+  - atlassian
+  - docusign
+  - google
+  - microsoft
+  - openai
 hosts:
-- cert_expires: Aug 13 06:17:47 2026 GMT
+- cert_expires: Feb  9 03:33:32 2027 GMT
   host: www.infoblox.com
   hsts: true
   hsts_max_age: 31622400
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Aug 14 23:59:59 2026 GMT
+- cert_expires: Feb 11 23:59:59 2027 GMT
   host: csp.infoblox.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 11 21:29:52 2026 GMT
+- cert_expires: Mar  7 20:40:33 2027 GMT
   host: docs.infoblox.com
   hsts: true
   hsts_max_age: 34560000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -82,7 +106,8 @@ slug: infoblox-domain-security
 source_filename: infoblox-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.infoblox.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 13 06:17:47 2026 GMT\n  hsts: true\n  hsts_max_age: 31622400\n- host: csp.infoblox.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 14 23:59:59 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.infoblox.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 11 21:29:52 2026 GMT\n  hsts: true\n  hsts_max_age: 34560000\ndomains:\n- domain: infoblox.com\n  dnssec: true\n  caa:\n  - 0 issue \"digicert.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"amazon.com\"\n  - 0 issuevmc \"digicert.com\"\n  - 0 issuemail \"digicert.com\"\n  - 128 issue \"digicert.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.infoblox.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 03:33:32 2027 GMT\n  hsts: true\n  hsts_max_age: 31622400\n- host: csp.infoblox.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.infoblox.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  7 20:40:33 2027 GMT\n  hsts: true\n  hsts_max_age: 34560000\ndomains:\n- domain: infoblox.com\n  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issue \"starfieldtech.org\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"godaddy.com\"\n  - 0 issue \"digicert.com\"\n  - 0 issue \"comodoca.com\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n \
+  \ - adobe\n  - apple\n  - atlassian\n  - docusign\n  - google\n  - microsoft\n  - openai\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/infoblox/security/infoblox-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

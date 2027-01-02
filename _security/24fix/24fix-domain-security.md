@@ -1,77 +1,52 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: 24x.co.th
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
-- caa: []
-  dmarc: true
-  dmarc_policy: quarantine
-  dnssec: false
-  domain: 24fix.co
-  note: DMARC record is GoDaddy parking infrastructure (rua=dmarc_rua@onsecureserver.net), not a policy the company publishes for its operating domain.
-  spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Oct 20 00:30:12 2026 GMT
+- cert_expires: Feb 15 10:29:27 2027 GMT
   host: 24x.co.th
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 20 00:30:12 2026 GMT
-  host: www.24x.co.th
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 20 00:30:12 2026 GMT
-  host: fix.24x.co.th
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 20 00:30:12 2026 GMT
-  host: business.24x.co.th
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 20 00:30:12 2026 GMT
-  host: housesolution.24x.co.th
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 20 00:30:12 2026 GMT
-  host: projects.24x.co.th
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Oct 20 00:30:12 2026 GMT
-  host: careers.24x.co.th
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Mar 12 11:47:00 2027 GMT
-  host: 24fix.co
-  hsts: false
-  https: true
-  note: parked domain (GoDaddy), not an operated site
-  tls_version: TLSv1.3
-hosts_probed: 8
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: 24 FIX Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for 24 FIX, probed live across 8 host(s) and 2 registrable domain(s). 8 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+overview: 'Domain security posture for 24 FIX, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
 provider_name: 24 FIX
 provider_slug: 24fix
 slug: 24fix-domain-security
 source_filename: 24fix-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-05'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of every 24X / 24 FIX host reachable from apis.yml\nnote: >-\n  All 24x.co.th hosts sit behind Cloudflare and share one wildcard certificate. The legacy\n  24fix.co brand domain is no longer operated as a site — it resolves to GoDaddy parking\n  (ns07/ns08.domaincontrol.com, /lander redirect stub) and is recorded here only because it\n  is the brand's historic domain and is still linked from 24x.co.th.\nhosts:\n- host: 24x.co.th\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 20 00:30:12 2026 GMT\n  hsts: false\n- host: www.24x.co.th\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 20 00:30:12 2026 GMT\n  hsts: false\n- host: fix.24x.co.th\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 20 00:30:12 2026 GMT\n  hsts: false\n- host: business.24x.co.th\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 20 00:30:12 2026 GMT\n  hsts: false\n- host: housesolution.24x.co.th\n\
-  \  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 20 00:30:12 2026 GMT\n  hsts: false\n- host: projects.24x.co.th\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 20 00:30:12 2026 GMT\n  hsts: false\n- host: careers.24x.co.th\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 20 00:30:12 2026 GMT\n  hsts: false\n- host: 24fix.co\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 12 11:47:00 2027 GMT\n  hsts: false\n  note: parked domain (GoDaddy), not an operated site\ndomains:\n- domain: 24x.co.th\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n- domain: 24fix.co\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: quarantine\n  note: >-\n    DMARC record is GoDaddy parking infrastructure (rua=dmarc_rua@onsecureserver.net), not a\n    policy the company publishes for its operating domain.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: 24x.co.th\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 10:29:27 2027 GMT\n  hsts: false\ndomains:\n- domain: 24x.co.th\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/24fix/security/24fix-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3
 tags:
 - Company
 - Home Services

@@ -83,8 +83,8 @@ tags:
 - Company
 - Automotive
 - Vehicle Commerce
-- Dealerships
-- Powersports
+- Dealership
+- Power-Sports
 - AI Sales Agents
 - Checkout
 - Financing

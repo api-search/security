@@ -25,10 +25,10 @@ summary_line: 0 schemes
 tags:
 - Company
 - GovTech
-- Regulation
+- Regulations
 - Licensing
 - Compliance
 - Public Sector
-- SaaS
+- Software-as-a-Service
 - Low-Code
 ---

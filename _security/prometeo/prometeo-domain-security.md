@@ -36,7 +36,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-11'
     published: false
   dnssec: false
   domain: prometeoapi.com
@@ -44,7 +44,7 @@ domains:
 - caa: []
   dmarc: false
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-11'
     published: false
   dnssec: false
   domain: prometeoapi.net
@@ -80,7 +80,7 @@ slug: prometeo-domain-security
 source_filename: prometeo-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: prometeoapi.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr 18 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.prometeoapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 00:06:15 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: fiscal.prometeoapi.net\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 27 06:46:38 2027 GMT\n  hsts: null\ndomains:\n- domain: prometeoapi.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n- domain: prometeoapi.net\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: prometeoapi.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Apr 18 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: docs.prometeoapi.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 00:06:15 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: fiscal.prometeoapi.net\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May 27 06:46:38 2027 GMT\n  hsts: null\ndomains:\n- domain: prometeoapi.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n- domain: prometeoapi.net\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/prometeo/security/prometeo-domain-security.yml
 summary_line: TLSv1.2 · HSTS · DMARC
 tags:

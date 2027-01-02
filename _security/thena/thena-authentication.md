@@ -391,7 +391,7 @@ source_yaml_url: https://artifacts.apis.io/thena/authentication/thena-authentica
 summary_line: apiKey/http · 3 schemes
 tags:
 - Company
-- Customer Support
+- Customer Service
 - Help Desk
 - Ticketing
 - Slack

@@ -122,18 +122,18 @@ api_specs:
   slug: fopost-com-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fopost-com/openapi/fopost-com-workspaces-api-openapi.yml
-- filename: fopost-com-openapi-json-api-openapi.yml
-  format: yaml
-  label: FoPost Openapi.json API
-  slug: fopost-com-openapi-json-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/fopost-com/openapi/fopost-com-openapi-json-api-openapi.yml
 - filename: fopost-com-designs-api-openapi.yml
   format: yaml
   label: FoPost Designs API
   slug: fopost-com-designs-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/fopost-com/openapi/fopost-com-designs-api-openapi.yml
+- filename: fopost-com-openapi-json-api-openapi.yml
+  format: yaml
+  label: FoPost Openapi.json API
+  slug: fopost-com-openapi-json-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/fopost-com/openapi/fopost-com-openapi-json-api-openapi.yml
 - filename: fopost-com-video-api-openapi.yml
   format: yaml
   label: FoPost Video API

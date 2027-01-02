@@ -146,4 +146,8 @@ tags:
 - MySQL
 - PostgreSQL
 - Serverless
+- Vitess
+- Cloud Hosting
+- Developer Tools
+- CLI
 ---

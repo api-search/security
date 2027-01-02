@@ -132,5 +132,5 @@ tags:
 - E-Commerce
 - Shipping
 - Unified API
-- Integrations
+- Integration
 ---

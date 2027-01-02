@@ -1,72 +1,108 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa:
+  - 0 issuewild "ssl.com"
+  - 0 issue "comodoca.com"
+  - 0 issue "digicert.com; cansignhttpexchanges=yes"
+  - 0 issue "letsencrypt.org"
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
+  - 0 issue "sectigo.com"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: greatwestlifeco.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - google
+  - microsoft
+- bimi: true
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: empower.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_note: _dmarc.canadalife.com CNAMEs to _dmarc.reject.canadalife.com; policy v=DMARC1; p=reject with Proofpoint rua/ruf reporting.
-  dmarc_policy: reject
-  dnssec: false
-  domain: canadalife.com
-  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - atlassian
+  - docusign
+  - globalsign
+  - google
+  - microsoft
+  - openai
+  - stripe
 hosts:
-- cert_expires: Jan 26 23:59:59 2027 GMT
+- cert_expires: Apr 24 23:59:59 2027 GMT
   host: www.greatwestlifeco.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Sep 29 09:47:12 2026 GMT
+- cert_expires: Jan 25 16:30:12 2027 GMT
   host: developer.empower.com
   hsts: true
   hsts_max_age: 15552000
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct  1 06:21:50 2026 GMT
+- cert_expires: Jan 27 12:18:10 2027 GMT
   host: api.empower.com
   hsts: null
   https: true
-  note: AWS API Gateway. Every anonymous request returns {"message":"Forbidden"}, so no HSTS header is observable.
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Jan 26 23:59:59 2027 GMT
-  host: www.canadalife.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 31536000
-  https: true
-  tls_version: TLSv1.3
-- cert_expires: Feb 10 23:59:59 2027 GMT
-  host: api.canadalife.com
-  hsts: null
-  https: true
-  note: Apigee behind a Google Cloud load balancer. Anonymous requests to undocumented paths return HTTP 403 at the edge, so no HSTS header is observable; /.well-known/openid-configuration and /oauth2/v1/jwks do answer 200.
-  tls_version: TLSv1.3
-hosts_probed: 5
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Great-West Lifeco Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Great-West Lifeco, probed live across 5 host(s) and 3 registrable domain(s). 5 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Great-West Lifeco, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Great-West Lifeco
 provider_slug: great-west-lifeco
 slug: great-west-lifeco-domain-security
 source_filename: great-west-lifeco-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.greatwestlifeco.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.empower.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 29 09:47:12 2026 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.empower.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  1 06:21:50 2026 GMT\n  hsts: null\n  note: >-\n    AWS API Gateway. Every anonymous request returns {\"message\":\"Forbidden\"},\n    so no HSTS header is observable.\n- host: www.canadalife.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 26 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n- host: api.canadalife.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 10 23:59:59 2027 GMT\n  hsts: null\n  note: >-\n\
-  \    Apigee behind a Google Cloud load balancer. Anonymous requests to\n    undocumented paths return HTTP 403 at the edge, so no HSTS header is\n    observable; /.well-known/openid-configuration and /oauth2/v1/jwks do\n    answer 200.\ndomains:\n- domain: greatwestlifeco.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: empower.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n- domain: canadalife.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dmarc_note: >-\n    _dmarc.canadalife.com CNAMEs to _dmarc.reject.canadalife.com; policy\n    v=DMARC1; p=reject with Proofpoint rua/ruf reporting.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.greatwestlifeco.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 24 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: developer.empower.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 16:30:12 2027 GMT\n  hsts: true\n  hsts_max_age: 15552000\n- host: api.empower.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 12:18:10 2027 GMT\n  hsts: null\ndomains:\n- domain: greatwestlifeco.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issuewild \"ssl.com\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\
+  \n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"sectigo.com\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - apple\n  - google\n  - microsoft\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: empower.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - atlassian\n  - docusign\n  - globalsign\n  - google\n  - microsoft\n  - openai\n  - stripe\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/great-west-lifeco/security/great-west-lifeco-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

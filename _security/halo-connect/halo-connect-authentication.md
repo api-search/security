@@ -3,6 +3,18 @@ anonymous_access: false
 api_key_in:
 - header
 api_specs:
+- filename: halo-connect-sites-api-openapi.yml
+  format: yaml
+  label: Halo Connect Sites API
+  slug: halo-connect-sites-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/halo-connect/openapi/halo-connect-sites-api-openapi.yml
+- filename: halo-connect-tokens-api-openapi.yml
+  format: yaml
+  label: Halo Connect Tokens API
+  slug: halo-connect-tokens-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/halo-connect/openapi/halo-connect-tokens-api-openapi.yml
 - filename: halo-connect-fhir-api-openapi.yml
   format: yaml
   label: Halo Connect FHIR API
@@ -15,24 +27,12 @@ api_specs:
   slug: halo-connect-registered-queries-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/halo-connect/openapi/halo-connect-registered-queries-api-openapi.yml
-- filename: halo-connect-sites-api-openapi.yml
-  format: yaml
-  label: Halo Connect Sites API
-  slug: halo-connect-sites-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/halo-connect/openapi/halo-connect-sites-api-openapi.yml
 - filename: halo-connect-sql-passthrough-api-openapi.yml
   format: yaml
   label: Halo Connect SQL Passthrough API
   slug: halo-connect-sql-passthrough-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/halo-connect/openapi/halo-connect-sql-passthrough-api-openapi.yml
-- filename: halo-connect-tokens-api-openapi.yml
-  format: yaml
-  label: Halo Connect Tokens API
-  slug: halo-connect-tokens-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/halo-connect/openapi/halo-connect-tokens-api-openapi.yml
 auth_types:
 - apiKey
 - http

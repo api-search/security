@@ -35,8 +35,8 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Commerce
-- Ecommerce
+- E-Commerce
 - Retail
-- SaaS
+- Software-as-a-Service
 - Acquired
 ---

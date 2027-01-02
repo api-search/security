@@ -187,4 +187,7 @@ tags:
 - WebRTC
 - Creative Tools
 - Real-Time
+- AI Video
+- Image-to-Video
+- Video-to-Video
 ---

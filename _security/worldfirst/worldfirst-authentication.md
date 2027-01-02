@@ -2,6 +2,13 @@
 anonymous_access: false
 api_key_in:
 - header
+api_specs:
+- filename: worldfirst-openapi-generated.yml
+  format: yaml
+  label: WorldFirst API
+  slug: worldfirst-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/worldfirst/openapi/_ae-authored/worldfirst-openapi-generated.yml
 auth_types:
 - signature
 - oauth2

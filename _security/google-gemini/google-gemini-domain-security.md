@@ -48,70 +48,106 @@ api_specs:
   slug: google-gemini-models-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-gemini/openapi/google-gemini-models-api-openapi.yml
-- filename: google-gemini-cachedcontents-api-openapi.yml
+- filename: google-gemini-cached-contents-api-openapi.yml
   format: yaml
-  label: Google Gemini Cached Contents API
-  slug: google-gemini-cachedcontents-api
+  label: Google Gemini Gemini Cached Contents API
+  slug: google-gemini-cached-contents-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-gemini/openapi/google-gemini-cachedcontents-api-openapi.yml
-- filename: google-gemini-filesearchstores-api-openapi.yml
+  url: https://artifacts.apis.io/google-gemini/openapi/google-gemini-cached-contents-api-openapi.yml
+- filename: google-gemini-file-search-stores-api-openapi.yml
   format: yaml
-  label: Google Gemini File Search Stores API
-  slug: google-gemini-filesearchstores-api
+  label: Google Gemini Gemini File Search Stores API
+  slug: google-gemini-file-search-stores-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-gemini/openapi/google-gemini-filesearchstores-api-openapi.yml
-- filename: google-gemini-generatedfiles-api-openapi.yml
+  url: https://artifacts.apis.io/google-gemini/openapi/google-gemini-file-search-stores-api-openapi.yml
+- filename: google-gemini-generated-files-api-openapi.yml
   format: yaml
-  label: Google Gemini Generated Files API
-  slug: google-gemini-generatedfiles-api
+  label: Google Gemini Gemini Generated Files API
+  slug: google-gemini-generated-files-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-gemini/openapi/google-gemini-generatedfiles-api-openapi.yml
-- filename: google-gemini-tunedmodels-api-openapi.yml
+  url: https://artifacts.apis.io/google-gemini/openapi/google-gemini-generated-files-api-openapi.yml
+- filename: google-gemini-interactions-api-openapi.yml
   format: yaml
-  label: Google Gemini Tuned Models API
-  slug: google-gemini-tunedmodels-api
+  label: Google Gemini Gemini Interactions API
+  slug: google-gemini-interactions-api
   spec_type: OpenAPI
-  url: https://artifacts.apis.io/google-gemini/openapi/google-gemini-tunedmodels-api-openapi.yml
+  url: https://artifacts.apis.io/google-gemini/openapi/google-gemini-interactions-api-openapi.yml
+- filename: google-gemini-tuned-models-api-openapi.yml
+  format: yaml
+  label: Google Gemini Gemini Tuned Models API
+  slug: google-gemini-tuned-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-gemini/openapi/google-gemini-tuned-models-api-openapi.yml
+- filename: google-gemini-interactions-core-api-openapi.yml
+  format: yaml
+  label: Google Gemini Gemini Interactions Core API
+  slug: google-gemini-interactions-core-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-gemini/openapi/google-gemini-interactions-core-api-openapi.yml
 description: ''
 domains:
-- caa:
-  - 0 issue "pki.goog"
+- bimi: false
+  caa:
   - 0 issue "amazonaws.com"
+  - 0 issue "pki.goog"
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-16'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: google.dev
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: true
-- caa:
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - google
+- bimi: false
+  caa:
   - 0 issue "pki.goog"
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-16'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: googleapis.com
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
 - cert_expires: Feb 22 08:34:09 2027 GMT
   host: google.dev
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb 22 08:34:09 2027 GMT
   host: ai.google.dev
   hsts: true
   hsts_max_age: 2592000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb 22 08:36:04 2027 GMT
   host: generativelanguage.googleapis.com
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -126,7 +162,8 @@ slug: google-gemini-domain-security
 source_filename: google-gemini-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-16'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: google.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:34:09 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: ai.google.dev\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:34:09 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: generativelanguage.googleapis.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:36:04 2027 GMT\n  hsts: null\ndomains:\n- domain: google.dev\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"amazonaws.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-16'\n    published: false\n- domain: googleapis.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-16'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: google.dev\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:34:09 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: ai.google.dev\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:34:09 2027 GMT\n  hsts: true\n  hsts_max_age: 2592000\n- host: generativelanguage.googleapis.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 22 08:36:04 2027 GMT\n  hsts: null\ndomains:\n- domain: google.dev\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"amazonaws.com\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked:\
+  \ '2026-12-17'\n    published: false\n- domain: googleapis.com\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"pki.goog\"\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - microsoft\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/google-gemini/security/google-gemini-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

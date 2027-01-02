@@ -57,12 +57,6 @@ api_specs:
   slug: isbndb-thema-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/isbndb/openapi/isbndb-thema-api-openapi.yml
-- filename: isbndb-key-api-openapi.yml
-  format: yaml
-  label: ISBNdb Key API
-  slug: isbndb-key-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/isbndb/openapi/isbndb-key-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

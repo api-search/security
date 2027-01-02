@@ -55,7 +55,7 @@ tags:
 - Company
 - Artificial Intelligence
 - Automotive
-- Dealerships
+- Dealership
 - Voice AI
 - Conversational AI
 - SMS

@@ -66,7 +66,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-13'
     published: false
   dnssec: true
   domain: cdc.gov
@@ -79,8 +79,8 @@ hosts:
   tls_version: TLSv1.3
 - host: open.cdc.gov
   https: false
-- cert_expires: Jan 27 19:49:29 2027 GMT
-  host: wonder.cdc.gov
+- cert_expires: Jan 28 16:45:34 2027 GMT
+  host: api.cdc.gov
   hsts: null
   https: true
   tls_version: TLSv1.3
@@ -97,7 +97,7 @@ slug: cdc-gov-domain-security
 source_filename: cdc-gov-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cdc.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  5 23:59:59 2027 GMT\n  hsts: null\n- host: open.cdc.gov\n  https: false\n- host: wonder.cdc.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 27 19:49:29 2027 GMT\n  hsts: null\ndomains:\n- domain: cdc.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
+source_yaml: "generated: '2026-12-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.cdc.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun  5 23:59:59 2027 GMT\n  hsts: null\n- host: open.cdc.gov\n  https: false\n- host: api.cdc.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 16:45:34 2027 GMT\n  hsts: null\ndomains:\n- domain: cdc.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-13'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/cdc-gov/security/cdc-gov-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

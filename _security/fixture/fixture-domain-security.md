@@ -93,15 +93,29 @@ api_specs:
 description: ''
 domains:
 - caa: []
+  dmarc: false
+  dns_aid:
+    checked: '2026-12-19'
+    published: false
+  dnssec: false
+  domain: fixture.ai
+  spf: false
+- caa: []
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-19'
     published: false
   dnssec: false
   domain: fixture.app
   spf: true
 hosts:
+- cert_expires: Mar  3 19:06:51 2027 GMT
+  host: www.fixture.ai
+  hsts: true
+  hsts_max_age: 31536000
+  https: true
+  tls_version: TLSv1.3
 - cert_expires: Feb 23 21:20:25 2027 GMT
   host: fixture.app
   hsts: true
@@ -113,20 +127,20 @@ hosts:
   hsts: null
   https: true
   tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Fixture Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Fixture, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for Fixture, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
 provider_name: Fixture
 provider_slug: fixture
 slug: fixture-domain-security
 source_filename: fixture-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: fixture.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 21:20:25 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: beta-api.fixture.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 18:13:35 2027 GMT\n  hsts: null\ndomains:\n- domain: fixture.app\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
+source_yaml: "generated: '2026-12-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.fixture.ai\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 19:06:51 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: fixture.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 21:20:25 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: beta-api.fixture.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  6 18:13:35 2027 GMT\n  hsts: null\ndomains:\n- domain: fixture.ai\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-19'\n    published: false\n- domain: fixture.app\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-19'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/fixture/security/fixture-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

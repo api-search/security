@@ -1,50 +1,48 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: maternamedical.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
-- caa: []
-  dmarc: true
-  dmarc_policy: none
-  dnssec: false
-  domain: hellomilli.com
-  spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - microsoft
 hosts:
-- cert_expires: Sep 27 11:33:17 2026 GMT
+- cert_expires: Mar 13 16:21:41 2027 GMT
   host: www.maternamedical.com
   hsts: true
-  hsts_max_age: 63072000
+  hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cdn: cloudflare
-  cert_expires: Oct 28 17:51:22 2026 GMT
-  host: www.hellomilli.com
-  hsts: true
-  hsts_include_subdomains: true
-  hsts_max_age: 63072000
-  hsts_preload: true
-  https: true
-  tls_version: TLSv1.3
-hosts_probed: 2
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Materna Medical Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Materna Medical, probed live across 2 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
+overview: 'Domain security posture for Materna Medical, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC absent.'
 provider_name: Materna Medical
 provider_slug: materna-medical
 slug: materna-medical-domain-security
 source_filename: materna-medical-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-08-25'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml hosts (www.maternamedical.com corporate site, www.hellomilli.com Milli storefront)\nnote: >-\n  Materna Medical publishes no API host, so there is no API surface to probe here; these are the\n  two public web properties named in apis.yml. www.maternamedical.com is WordPress on WP Engine;\n  www.hellomilli.com is WooCommerce behind Cloudflare. Neither domain publishes DMARC enforcement\n  (hellomilli.com is p=none, maternamedical.com has no _dmarc record at all), neither publishes a\n  CAA record, and neither is DNSSEC-signed.\nhosts:\n- host: www.maternamedical.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 27 11:33:17 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: www.hellomilli.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 28 17:51:22 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n  hsts_include_subdomains: true\n  hsts_preload: true\n  cdn:\
-  \ cloudflare\ndomains:\n- domain: maternamedical.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\n- domain: hellomilli.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.maternamedical.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 13 16:21:41 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: maternamedical.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - microsoft\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/materna-medical/security/materna-medical-domain-security.yml
-summary_line: TLSv1.3 · HSTS · DMARC
+summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - Healthcare

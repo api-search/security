@@ -142,7 +142,7 @@ tags:
 - Computer Use Agents
 - Desktop Automation
 - Artificial Intelligence
-- Robotic Process Automation
+- RPA
 - Windows
 - Workflow Automation
 ---

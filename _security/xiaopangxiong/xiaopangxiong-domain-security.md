@@ -1,37 +1,45 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: 51xpx.com.cn
-  mx: false
-  note: DNS queries resolved successfully (A records present for apex and www); TXT/SPF, _dmarc TXT, DNSKEY, CAA, and MX answers were all empty — these absences are genuine DNS data, not probe failures.
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications: []
 hosts:
-- host: www.51xpx.com.cn
-  https: false
-  note: TCP 443 connection refused / timed out from US egress (150.158.238.197, China-hosted). Site is live for Chinese visitors (indexed by search engines; Wayback snapshot 2025-02-24 returns 200). TLS/HSTS could not be observed from this vantage point.
-- host: mobile.51xpx.com
-  https: false
-  note: TCP 443 connection refused from US egress (1.116.90.233, Tencent Cloud). Not reachable from this vantage point.
-hosts_probed: 2
+- cert_expires: Jan  3 23:59:59 2027 GMT
+  host: www.51xpx.com.cn
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 1
 kind: domain-security
 layout: security
 method: probed
 name: Xiaopangxiong Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Xiaopangxiong, probed live across 2 host(s) and 1 registrable domain(s). Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
+overview: 'Domain security posture for Xiaopangxiong, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF absent, DMARC absent.'
 provider_name: Xiaopangxiong
 provider_slug: xiaopangxiong
 slug: xiaopangxiong-domain-security
 source_filename: xiaopangxiong-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-21'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml hosts (probed from US egress)\nhosts:\n- host: www.51xpx.com.cn\n  https: false\n  note: >-\n    TCP 443 connection refused / timed out from US egress (150.158.238.197,\n    China-hosted). Site is live for Chinese visitors (indexed by search\n    engines; Wayback snapshot 2025-02-24 returns 200). TLS/HSTS could not be\n    observed from this vantage point.\n- host: mobile.51xpx.com\n  https: false\n  note: >-\n    TCP 443 connection refused from US egress (1.116.90.233, Tencent Cloud).\n    Not reachable from this vantage point.\ndomains:\n- domain: 51xpx.com.cn\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: false\n  mx: false\n  note: >-\n    DNS queries resolved successfully (A records present for apex and www);\n    TXT/SPF, _dmarc TXT, DNSKEY, CAA, and MX answers were all empty — these\n    absences are genuine DNS data, not probe failures.\nnotes: >-\n  Xiaopangxiong's web properties\
-  \ are hosted in mainland China and refuse\n  connections from US networks, so HTTPS-layer posture (TLS version, cert,\n  HSTS) is unobservable from this pipeline. DNS-layer posture was fully\n  probed: no DNSSEC, no CAA, no SPF, no DMARC, and no MX on 51xpx.com.cn.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.51xpx.com.cn\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan  3 23:59:59 2027 GMT\n  hsts: false\ndomains:\n- domain: 51xpx.com.cn\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications: []\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/xiaopangxiong/security/xiaopangxiong-domain-security.yml
-summary_line: no transport/DNS hardening detected
+summary_line: TLSv1.3
 tags:
 - Company
 - Consumer

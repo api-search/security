@@ -39,5 +39,5 @@ tags:
 - Call Recording
 - Artificial Intelligence
 - CRM Integration
-- Recruitment
+- Recruiting
 ---

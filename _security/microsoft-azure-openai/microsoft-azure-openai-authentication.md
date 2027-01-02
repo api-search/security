@@ -45,36 +45,6 @@ api_specs:
   slug: microsoft-azure-openai-uploadfile-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-uploadfile-api-openapi.yml
-- filename: microsoft-azure-openai-audio-api-openapi.yml
-  format: yaml
-  label: Azure OpenAI Service Audio API
-  slug: microsoft-azure-openai-audio-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-audio-api-openapi.yml
-- filename: microsoft-azure-openai-chat-completions-api-openapi.yml
-  format: yaml
-  label: Azure OpenAI Service Chat Completions API
-  slug: microsoft-azure-openai-chat-completions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-chat-completions-api-openapi.yml
-- filename: microsoft-azure-openai-completions-api-openapi.yml
-  format: yaml
-  label: Azure OpenAI Service Completions API
-  slug: microsoft-azure-openai-completions-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-completions-api-openapi.yml
-- filename: microsoft-azure-openai-embeddings-api-openapi.yml
-  format: yaml
-  label: Azure OpenAI Service Embeddings API
-  slug: microsoft-azure-openai-embeddings-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-embeddings-api-openapi.yml
-- filename: microsoft-azure-openai-images-api-openapi.yml
-  format: yaml
-  label: Azure OpenAI Service Images API
-  slug: microsoft-azure-openai-images-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-openai/openapi/microsoft-azure-openai-images-api-openapi.yml
 auth_types:
 - apiKey
 - oauth2

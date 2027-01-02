@@ -40,5 +40,5 @@ tags:
 - Pre-IPO Investing
 - Artificial Intelligence
 - Fintech
-- Model Context Protocol
+- MCP
 ---

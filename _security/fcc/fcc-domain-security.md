@@ -98,28 +98,47 @@ api_specs:
   url: https://artifacts.apis.io/fcc/openapi/fcc-proceedings-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-17'
     published: false
   dnssec: true
+  dnssec_validated: true
   domain: fcc.gov
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - adobe
+  - anthropic
+  - apple
+  - google
+  - openai
 hosts:
 - cert_expires: Feb 20 23:59:59 2027 GMT
   host: www.fcc.gov
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Dec 22 00:06:12 2026 GMT
+- cert_expires: Mar 14 23:28:44 2027 GMT
   host: data.fcc.gov
   hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - host: ecfs.fcc.gov
   https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -133,7 +152,7 @@ slug: fcc-domain-security
 source_filename: fcc-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.fcc.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 23:59:59 2027 GMT\n  hsts: null\n- host: data.fcc.gov\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 22 00:06:12 2026 GMT\n  hsts: null\n- host: ecfs.fcc.gov\n  https: false\ndomains:\n- domain: fcc.gov\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.fcc.gov\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 20 23:59:59 2027 GMT\n  hsts: null\n- host: data.fcc.gov\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 14 23:28:44 2027 GMT\n  hsts: null\n- host: ecfs.fcc.gov\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: fcc.gov\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - adobe\n  - anthropic\n  - apple\n  - google\n  - openai\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/fcc/security/fcc-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

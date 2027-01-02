@@ -258,6 +258,6 @@ tags:
 - Conversational AI
 - Contact Center
 - AI Agents
-- Model Context Protocol
+- MCP
 - Customer Service
 ---

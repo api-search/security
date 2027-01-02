@@ -41,11 +41,11 @@ source_yaml_url: https://artifacts.apis.io/spinach-ai/authentication/spinach-ai-
 summary_line: 3 schemes
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - Meeting Assistant
 - Meeting Notes
 - Transcription
 - Productivity
-- Model Context Protocol
+- MCP
 - Collaboration
 ---

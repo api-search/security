@@ -43,5 +43,5 @@ tags:
 - Workflow Automation
 - Back Office
 - Construction
-- Integrations
+- Integration
 ---

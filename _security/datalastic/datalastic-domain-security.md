@@ -38,22 +38,38 @@ api_specs:
   url: https://artifacts.apis.io/datalastic/openapi/datalastic-zone-traffic-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: datalastic.com
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - anthropic
 hosts:
-- cert_expires: Aug 23 18:02:35 2026 GMT
+- cert_expires: Feb 19 15:19:50 2027 GMT
   host: datalastic.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct  2 18:50:43 2026 GMT
+- cert_expires: Jan 31 18:49:58 2027 GMT
   host: api.datalastic.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 2
 kind: domain-security
@@ -68,7 +84,7 @@ slug: datalastic-domain-security
 source_filename: datalastic-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: datalastic.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 23 18:02:35 2026 GMT\n  hsts: false\n- host: api.datalastic.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 18:50:43 2026 GMT\n  hsts: false\ndomains:\n- domain: datalastic.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: datalastic.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 19 15:19:50 2027 GMT\n  hsts: false\n- host: api.datalastic.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 18:49:58 2027 GMT\n  hsts: false\ndomains:\n- domain: datalastic.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - anthropic\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/datalastic/security/datalastic-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

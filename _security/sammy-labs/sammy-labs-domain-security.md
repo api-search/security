@@ -47,8 +47,8 @@ tags:
 - Company
 - Artificial Intelligence
 - Compliance
-- Legal Technology
-- Regulatory Technology
+- Legal Tech
+- RegTech
 - AI Agents
 - SDK
 ---

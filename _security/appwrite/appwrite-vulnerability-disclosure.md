@@ -258,6 +258,42 @@ api_specs:
   slug: appwrite-oauth2-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/appwrite/openapi/appwrite-oauth2-api-openapi.yml
+- filename: appwrite-analytics-api-openapi.yml
+  format: yaml
+  label: Appwrite Analytics API
+  slug: appwrite-analytics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appwrite/openapi/appwrite-analytics-api-openapi.yml
+- filename: appwrite-monitors-api-openapi.yml
+  format: yaml
+  label: Appwrite Monitors API
+  slug: appwrite-monitors-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appwrite/openapi/appwrite-monitors-api-openapi.yml
+- filename: appwrite-sandboxes-api-openapi.yml
+  format: yaml
+  label: Appwrite Sandboxes API
+  slug: appwrite-sandboxes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appwrite/openapi/appwrite-sandboxes-api-openapi.yml
+- filename: appwrite-videos-api-openapi.yml
+  format: yaml
+  label: Appwrite Videos API
+  slug: appwrite-videos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appwrite/openapi/appwrite-videos-api-openapi.yml
+- filename: appwrite-alerts-api-openapi.yml
+  format: yaml
+  label: Appwrite Alerts API
+  slug: appwrite-alerts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appwrite/openapi/appwrite-alerts-api-openapi.yml
+- filename: appwrite-logs-api-openapi.yml
+  format: yaml
+  label: Appwrite Logs API
+  slug: appwrite-logs-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/appwrite/openapi/appwrite-logs-api-openapi.yml
 - filename: appwrite-graph-ql-api-openapi.yml
   format: yaml
   label: Appwrite Graph QL API

@@ -1,20 +1,33 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: normalyze.ai
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:dc-aa8e722993._spfm.normalyze.ai include:mktomail.com include:_spf.salesforce.com ~all
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - microsoft
 hosts:
-- cert_issuer: Sectigo Public Server Authentication CA OV R36
-  cert_not_after: '2026-12-24'
+- cert_expires: May 12 23:59:59 2027 GMT
   host: www.normalyze.ai
-  hsts: false
+  hsts: true
+  hsts_max_age: 31536000
   https: true
-  redirects_to: https://www.proofpoint.com/us/normalyze-is-now-proofpoint
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -22,16 +35,16 @@ layout: security
 method: probed
 name: Normalyze Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Normalyze, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Normalyze, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: Normalyze
 provider_slug: normalyze
 slug: normalyze-domain-security
 source_filename: normalyze-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-20'\nmethod: probed\nsource: dig + openssl TLS/HTTP probe of normalyze.ai (2026-07-20)\nnote: >-\n  normalyze.ai (www) now issues a 301 redirect to\n  https://www.proofpoint.com/us/normalyze-is-now-proofpoint — Normalyze was\n  acquired by Proofpoint and its standalone site is a redirect/marketing\n  property. DNS-level records below are genuine for the normalyze.ai domain;\n  host-level HTTP/TLS reflects the redirect endpoint.\nhosts:\n  - host: www.normalyze.ai\n    https: true\n    tls_version: TLSv1.3\n    cert_issuer: Sectigo Public Server Authentication CA OV R36\n    cert_not_after: '2026-12-24'\n    hsts: false\n    redirects_to: https://www.proofpoint.com/us/normalyze-is-now-proofpoint\ndomains:\n  - domain: normalyze.ai\n    dnssec: false\n    caa: []\n    spf: true\n    spf_record: \"v=spf1 include:dc-aa8e722993._spfm.normalyze.ai include:mktomail.com include:_spf.salesforce.com ~all\"\n    dmarc: true\n    dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.normalyze.ai\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May 12 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: normalyze.ai\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - microsoft\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/normalyze/security/normalyze-domain-security.yml
-summary_line: TLSv1.3 · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Company
 - Security

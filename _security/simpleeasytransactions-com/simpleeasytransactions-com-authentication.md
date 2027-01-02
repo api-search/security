@@ -2,12 +2,6 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
-- filename: simpleeasytransactions-com-accounting-api-openapi.yml
-  format: yaml
-  label: Simple Easy Transactions Accounting API
-  slug: simpleeasytransactions-com-accounting-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-accounting-api-openapi.yml
 - filename: simpleeasytransactions-com-analytics-api-openapi.yml
   format: yaml
   label: Simple Easy Transactions Analytics API
@@ -38,12 +32,6 @@ api_specs:
   slug: simpleeasytransactions-com-card-payments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-card-payments-api-openapi.yml
-- filename: simpleeasytransactions-com-cards-api-openapi.yml
-  format: yaml
-  label: Simple Easy Transactions Cards API
-  slug: simpleeasytransactions-com-cards-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-cards-api-openapi.yml
 - filename: simpleeasytransactions-com-cash-out-addresses-api-openapi.yml
   format: yaml
   label: Simple Easy Transactions Cash-Out Addresses API
@@ -62,24 +50,12 @@ api_specs:
   slug: simpleeasytransactions-com-conversion-addresses-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-conversion-addresses-api-openapi.yml
-- filename: simpleeasytransactions-com-cop-api-openapi.yml
-  format: yaml
-  label: Simple Easy Transactions COP API
-  slug: simpleeasytransactions-com-cop-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-cop-api-openapi.yml
 - filename: simpleeasytransactions-com-customers-api-openapi.yml
   format: yaml
   label: Simple Easy Transactions Customers API
   slug: simpleeasytransactions-com-customers-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-customers-api-openapi.yml
-- filename: simpleeasytransactions-com-escrow-api-openapi.yml
-  format: yaml
-  label: Simple Easy Transactions Escrow API
-  slug: simpleeasytransactions-com-escrow-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-escrow-api-openapi.yml
 - filename: simpleeasytransactions-com-events-api-openapi.yml
   format: yaml
   label: Simple Easy Transactions Events API
@@ -128,12 +104,6 @@ api_specs:
   slug: simpleeasytransactions-com-payouts-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-payouts-api-openapi.yml
-- filename: simpleeasytransactions-com-prefunding-api-openapi.yml
-  format: yaml
-  label: Simple Easy Transactions Prefunding API
-  slug: simpleeasytransactions-com-prefunding-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-prefunding-api-openapi.yml
 - filename: simpleeasytransactions-com-reports-api-openapi.yml
   format: yaml
   label: Simple Easy Transactions Reports API
@@ -146,12 +116,6 @@ api_specs:
   slug: simpleeasytransactions-com-returns-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-returns-api-openapi.yml
-- filename: simpleeasytransactions-com-rewards-api-openapi.yml
-  format: yaml
-  label: Simple Easy Transactions Rewards API
-  slug: simpleeasytransactions-com-rewards-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-rewards-api-openapi.yml
 - filename: simpleeasytransactions-com-sandbox-api-openapi.yml
   format: yaml
   label: Simple Easy Transactions Sandbox API
@@ -170,18 +134,6 @@ api_specs:
   slug: simpleeasytransactions-com-statements-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-statements-api-openapi.yml
-- filename: simpleeasytransactions-com-static-memos-api-openapi.yml
-  format: yaml
-  label: Simple Easy Transactions Static memos API
-  slug: simpleeasytransactions-com-static-memos-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-static-memos-api-openapi.yml
-- filename: simpleeasytransactions-com-static-templates-api-openapi.yml
-  format: yaml
-  label: Simple Easy Transactions Static templates API
-  slug: simpleeasytransactions-com-static-templates-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-static-templates-api-openapi.yml
 - filename: simpleeasytransactions-com-transfers-api-openapi.yml
   format: yaml
   label: Simple Easy Transactions Transfers API
@@ -206,6 +158,60 @@ api_specs:
   slug: simpleeasytransactions-com-ways-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-ways-api-openapi.yml
+- filename: simpleeasytransactions-com-account-api-openapi.yml
+  format: yaml
+  label: Simple Easy Transactions Account API
+  slug: simpleeasytransactions-com-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-account-api-openapi.yml
+- filename: simpleeasytransactions-com-tax-api-openapi.yml
+  format: yaml
+  label: Simple Easy Transactions Tax API
+  slug: simpleeasytransactions-com-tax-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-tax-api-openapi.yml
+- filename: simpleeasytransactions-com-webhooks-api-openapi.yml
+  format: yaml
+  label: Simple Easy Transactions Webhooks API
+  slug: simpleeasytransactions-com-webhooks-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-webhooks-api-openapi.yml
+- filename: simpleeasytransactions-com-accounting-api-openapi.yml
+  format: yaml
+  label: Simple Easy Transactions Accounting API
+  slug: simpleeasytransactions-com-accounting-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-accounting-api-openapi.yml
+- filename: simpleeasytransactions-com-cop-api-openapi.yml
+  format: yaml
+  label: Simple Easy Transactions COP API
+  slug: simpleeasytransactions-com-cop-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-cop-api-openapi.yml
+- filename: simpleeasytransactions-com-escrow-api-openapi.yml
+  format: yaml
+  label: Simple Easy Transactions Escrow API
+  slug: simpleeasytransactions-com-escrow-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-escrow-api-openapi.yml
+- filename: simpleeasytransactions-com-prefunding-api-openapi.yml
+  format: yaml
+  label: Simple Easy Transactions Prefunding API
+  slug: simpleeasytransactions-com-prefunding-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-prefunding-api-openapi.yml
+- filename: simpleeasytransactions-com-static-memos-api-openapi.yml
+  format: yaml
+  label: Simple Easy Transactions Static memos API
+  slug: simpleeasytransactions-com-static-memos-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-static-memos-api-openapi.yml
+- filename: simpleeasytransactions-com-static-templates-api-openapi.yml
+  format: yaml
+  label: Simple Easy Transactions Static templates API
+  slug: simpleeasytransactions-com-static-templates-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/simpleeasytransactions-com/openapi/simpleeasytransactions-com-static-templates-api-openapi.yml
 auth_types:
 - http
 description: ''
@@ -239,4 +245,5 @@ tags:
 - Stablecoins
 - Cryptocurrency
 - Direct Deposit
+- Crypto Wallet
 ---

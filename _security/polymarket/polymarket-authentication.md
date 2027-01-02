@@ -33,12 +33,6 @@ api_specs:
   slug: polymarket-gamma-markets-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/polymarket/openapi/polymarket-gamma-markets-api-openapi.yml
-- filename: polymarket-account-api-openapi.yml
-  format: yaml
-  label: Polymarket Account API
-  slug: polymarket-account-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/polymarket/openapi/polymarket-account-api-openapi.yml
 - filename: polymarket-blp-api-openapi.yml
   format: yaml
   label: Polymarket Blp API
@@ -87,6 +81,12 @@ api_specs:
   slug: polymarket-rewards-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/polymarket/openapi/polymarket-rewards-api-openapi.yml
+- filename: polymarket-account-api-openapi.yml
+  format: yaml
+  label: Polymarket Account API
+  slug: polymarket-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/polymarket/openapi/polymarket-account-api-openapi.yml
 - filename: polymarket-trade-api-openapi.yml
   format: yaml
   label: Polymarket Trade API

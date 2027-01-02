@@ -120,7 +120,7 @@ domains:
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-11'
     published: false
   dnssec: false
   domain: pricefinder.com.au
@@ -149,7 +149,7 @@ slug: pricefinder-domain-security
 source_filename: pricefinder-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.pricefinder.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 21:04:43 2027 GMT\n  hsts: null\n- host: api.pricefinder.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 20:53:52 2027 GMT\n  hsts: null\ndomains:\n- domain: pricefinder.com.au\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.pricefinder.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 21:04:43 2027 GMT\n  hsts: null\n- host: api.pricefinder.com.au\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 13 20:53:52 2027 GMT\n  hsts: null\ndomains:\n- domain: pricefinder.com.au\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/pricefinder/security/pricefinder-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

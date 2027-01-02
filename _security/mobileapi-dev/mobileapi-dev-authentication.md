@@ -58,42 +58,50 @@ api_specs:
   slug: mobileapi-dev-firewall-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/mobileapi-dev/openapi/mobileapi-dev-firewall-api-openapi.yml
+- filename: mobileapi-dev-demo-sz2zkovbxftxfaruqovjvt5wtez7vd-api-openapi.yml
+  format: yaml
+  label: MobileAPI.dev Demo Sz2 ZK Ov Bxf TXF Ar UQOV Jvt5 W Te Z7Vd API
+  slug: mobileapi-dev-demo-sz2zkovbxftxfaruqovjvt5wtez7vd-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/mobileapi-dev/openapi/mobileapi-dev-demo-sz2zkovbxftxfaruqovjvt5wtez7vd-api-openapi.yml
 auth_types:
 - apiKey
 description: ''
 kind: authentication
 layout: security
-mechanism_count: 2
-method: derived
+mechanism_count: 3
+method: searched
 name: MobileAPI.dev Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: MobileAPI.dev secures its APIs with apiKey across 2 declared security schemes, as derived from its OpenAPI definitions.
+overview: MobileAPI.dev secures its APIs with apiKey across 3 declared security schemes, as derived from its OpenAPI definitions.
 provider_name: MobileAPI.dev
 provider_slug: mobileapi-dev
-scheme_count: 2
+scheme_count: 3
 schemes:
-- description: Provide your API key in the Authorization header using either 'Token YOUR_API_KEY' or 'Bearer [example key]'. Both formats are equivalent.
+- description: 'Docs: "Include your key in the Authorization header (recommended) using either Token or Bearer format" — Authorization: Token YOUR_API_KEY or Authorization: Bearer YOUR_API_KEY; "Both Token and Bearer formats are fully equivalent."'
   in: header
   name: ApiKeyHeader
   parameter: Authorization
-  sources:
-  - openapi/mobileapi-openapi.yml
   type: apiKey
-- description: Fallback - supply your API key as the 'key' query parameter.
+- description: Query parameter fallback, e.g. ?key=YOUR_API_KEY
   in: query
   name: ApiKeyQuery
   parameter: key
-  sources:
-  - openapi/mobileapi-openapi.yml
+  type: apiKey
+- description: llms-full.txt states "All API requests require an API key passed in the header - X-API-Key"; this header is not declared in the OpenAPI and conflicts with the main docs page, which documents Authorization and key only.
+  in: header
+  name: XApiKeyHeader
+  parameter: X-API-Key
   type: apiKey
 slug: mobileapi-dev-authentication
 source_filename: mobileapi-dev-authentication.yml
 source_heading: Authentication Profile
-source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: derived\nsource: openapi/mobileapi-openapi.yml\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\n  - query\nschemes:\n- name: ApiKeyHeader\n  type: apiKey\n  in: header\n  parameter: Authorization\n  description: Provide your API key in the Authorization header using either 'Token YOUR_API_KEY'\n    or 'Bearer [example key]'. Both formats are equivalent.\n  sources:\n  - openapi/mobileapi-openapi.yml\n- name: ApiKeyQuery\n  type: apiKey\n  in: query\n  parameter: key\n  description: Fallback - supply your API key as the 'key' query parameter.\n  sources:\n  - openapi/mobileapi-openapi.yml\n"
+source_url: https://mobileapi.dev/docs/
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nsource: https://mobileapi.dev/docs/\ndocs: https://mobileapi.dev/docs/\nsources:\n- https://mobileapi.dev/docs/\n- https://mobileapi.dev/llms-full.txt\n- openapi/_original/mobileapi-openapi.yml\nsummary:\n  types:\n  - apiKey\n  api_key_in:\n  - header\n  - query\n  key_issuance: API key from the profile page after self-serve signup (https://mobileapi.dev/signup/)\nschemes:\n- name: ApiKeyHeader\n  type: apiKey\n  in: header\n  parameter: Authorization\n  description: 'Docs: \"Include your key in the Authorization header (recommended) using either Token or Bearer format\" — Authorization:\n    Token YOUR_API_KEY or Authorization: Bearer YOUR_API_KEY; \"Both Token and Bearer formats are fully equivalent.\"'\n- name: ApiKeyQuery\n  type: apiKey\n  in: query\n  parameter: key\n  description: Query parameter fallback, e.g. ?key=YOUR_API_KEY\n- name: XApiKeyHeader\n  type: apiKey\n  in: header\n  parameter: X-API-Key\n  description: llms-full.txt\
+  \ states \"All API requests require an API key passed in the header - X-API-Key\"; this header is not\n    declared in the OpenAPI and conflicts with the main docs page, which documents Authorization and key only.\nnotes: The Bearer form carries the static API key (\"OAuth2-style\"); there is no OAuth flow, so no scopes artifact. The OpenAPI\n  also contains POST /api-token-auth/ (username/password -> token); it was not called.\n"
 source_yaml_url: https://artifacts.apis.io/mobileapi-dev/authentication/mobileapi-dev-authentication.yml
-summary_line: apiKey · 2 schemes
+summary_line: apiKey · 3 schemes
 tags:
 - Data API
 - Developer Tools

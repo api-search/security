@@ -242,42 +242,76 @@ api_specs:
   url: https://artifacts.apis.io/hevn-inc/openapi/hevn-inc-transactions-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: gethevn.com
+  mta_sts: false
+  mx: 1
+  null_mx: false
   spf: false
-- caa:
+  tls_rpt: false
+  txt_verifications:
+  - google
+- bimi: false
+  caa:
+  - 0 issue "pki.goog"
   - 0 issue "sectigo.com"
   - 0 issue "letsencrypt.org"
-  - 0 issue "pki.goog"
   dmarc: false
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-17'
     published: false
   dnssec: false
+  dnssec_validated: false
   domain: mintlify.app
+  mta_sts: false
+  mx: 0
+  null_mx: false
   spf: false
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
 - cert_expires: Feb 11 18:53:22 2027 GMT
   host: gethevn.com
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - cert_expires: Mar  2 16:31:06 2027 GMT
   host: hevninc.mintlify.app
   hsts: true
   hsts_max_age: 63072000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 - cert_expires: Feb 23 11:51:04 2027 GMT
   host: api.hevn.finance
   hsts: null
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -292,7 +326,8 @@ slug: hevn-inc-domain-security
 source_filename: hevn-inc-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: gethevn.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 18:53:22 2027 GMT\n  hsts: false\n- host: hevninc.mintlify.app\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 16:31:06 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.hevn.finance\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 11:51:04 2027 GMT\n  hsts: null\ndomains:\n- domain: gethevn.com\n  dnssec: false\n  caa: []\n  spf: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n- domain: mintlify.app\n  dnssec: false\n  caa:\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  spf: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: gethevn.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 11 18:53:22 2027 GMT\n  hsts: false\n- host: hevninc.mintlify.app\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 16:31:06 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.hevn.finance\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 23 11:51:04 2027 GMT\n  hsts: null\ndomains:\n- domain: gethevn.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: false\n  txt_verifications:\n  - google\n  mx: 1\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc:\
+  \ true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: mintlify.app\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issue \"sectigo.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: false\n  txt_verifications:\n  - google\n  mx: 0\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/hevn-inc/security/hevn-inc-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

@@ -402,7 +402,7 @@ tags:
 - Company
 - Identity
 - Passwordless Authentication
-- Single Sign-On
+- SSO
 - OpenID Connect
 - WebRTC
 - Self-Hosted

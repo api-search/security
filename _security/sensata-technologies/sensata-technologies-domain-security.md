@@ -1,22 +1,48 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: sensata.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: -all
+  tls_rpt: false
+  txt_verifications:
+  - apple
+  - atlassian
+  - cisco
+  - docusign
+  - google
+  - webex
 hosts:
-- cert_expires: Oct  5 04:18:04 2026 GMT
+- cert_expires: Jan 31 09:33:07 2027 GMT
   host: www.sensata.com
   hsts: null
   https: true
+  https_record:
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - host: developer.sensata.com
   https: false
+  https_record:
+    present: false
 - host: api.sensata.com
   https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
@@ -30,7 +56,7 @@ slug: sensata-technologies-domain-security
 source_filename: sensata-technologies-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sensata.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  5 04:18:04 2026 GMT\n  hsts: null\n- host: developer.sensata.com\n  https: false\n- host: api.sensata.com\n  https: false\ndomains:\n- domain: sensata.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.sensata.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 31 09:33:07 2027 GMT\n  hsts: null\n- host: developer.sensata.com\n  https_record:\n    present: false\n  https: false\n- host: api.sensata.com\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: sensata.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - apple\n  - atlassian\n  - cisco\n  - docusign\n  - google\n  - webex\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/sensata-technologies/security/sensata-technologies-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

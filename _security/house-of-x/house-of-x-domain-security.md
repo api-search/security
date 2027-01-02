@@ -35,8 +35,8 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Creator Economy
-- D2C
+- Consumer
 - E-Commerce
-- Consumer Brands
+- Consumer Brand
 - India
 ---

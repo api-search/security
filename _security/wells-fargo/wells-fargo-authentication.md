@@ -8,12 +8,6 @@ api_specs:
   slug: ach-payments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wells-fargo/openapi/wells-fargo-ach-payments-api-openapi.yml
-- filename: wells-fargo-accounts-api-openapi.yml
-  format: yaml
-  label: wells-fargo Accounts API
-  slug: wells-fargo-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wells-fargo/openapi/wells-fargo-accounts-api-openapi.yml
 - filename: wells-fargo-payment-batches-api-openapi.yml
   format: yaml
   label: wells-fargo Payment Batches API
@@ -32,9 +26,15 @@ api_specs:
   slug: wells-fargo-payments-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wells-fargo/openapi/wells-fargo-payments-api-openapi.yml
+- filename: wells-fargo-accounts-api-openapi.yml
+  format: yaml
+  label: Wells Fargo Accounts API
+  slug: wells-fargo-accounts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wells-fargo/openapi/wells-fargo-accounts-api-openapi.yml
 - filename: wells-fargo-transactions-api-openapi.yml
   format: yaml
-  label: wells-fargo Transactions API
+  label: Wells Fargo Transactions API
   slug: wells-fargo-transactions-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wells-fargo/openapi/wells-fargo-transactions-api-openapi.yml
@@ -90,4 +90,7 @@ tags:
 - Fortune 100
 - Banking
 - Consumer Banking
+- Finance
+- Open Banking
+- Payments
 ---

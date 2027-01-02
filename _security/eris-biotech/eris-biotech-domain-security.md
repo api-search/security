@@ -37,7 +37,7 @@ tags:
 - Biotechnology
 - Oncology
 - Immunotherapy
-- Small Molecules
+- Small Molecule
 - Drug Discovery
 - Y Combinator
 ---

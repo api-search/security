@@ -1,12 +1,109 @@
 ---
 anonymous_access: false
 api_key_in: []
+api_specs:
+- filename: nagoya-activities-api-openapi.yml
+  format: yaml
+  label: Nagoya University Activities API
+  slug: nagoya-activities-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-activities-api-openapi.yml
+- filename: nagoya-client-prefixes-api-openapi.yml
+  format: yaml
+  label: Nagoya University Client Prefixes API
+  slug: nagoya-client-prefixes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-client-prefixes-api-openapi.yml
+- filename: nagoya-clients-api-openapi.yml
+  format: yaml
+  label: Nagoya University Clients API
+  slug: nagoya-clients-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-clients-api-openapi.yml
+- filename: nagoya-credentials-api-openapi.yml
+  format: yaml
+  label: Nagoya University Credentials API
+  slug: nagoya-credentials-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-credentials-api-openapi.yml
+- filename: nagoya-doi-api-openapi.yml
+  format: yaml
+  label: Nagoya University Doi API
+  slug: nagoya-doi-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-doi-api-openapi.yml
+- filename: nagoya-dois-api-openapi.yml
+  format: yaml
+  label: Nagoya University Dois API
+  slug: nagoya-dois-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-dois-api-openapi.yml
+- filename: nagoya-events-api-openapi.yml
+  format: yaml
+  label: Nagoya University Events API
+  slug: nagoya-events-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-events-api-openapi.yml
+- filename: nagoya-heartbeat-api-openapi.yml
+  format: yaml
+  label: Nagoya University Heartbeat API
+  slug: nagoya-heartbeat-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-heartbeat-api-openapi.yml
+- filename: nagoya-media-api-openapi.yml
+  format: yaml
+  label: Nagoya University Media API
+  slug: nagoya-media-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-media-api-openapi.yml
+- filename: nagoya-metadata-api-openapi.yml
+  format: yaml
+  label: Nagoya University Metadata API
+  slug: nagoya-metadata-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-metadata-api-openapi.yml
+- filename: nagoya-prefixes-api-openapi.yml
+  format: yaml
+  label: Nagoya University Prefixes API
+  slug: nagoya-prefixes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-prefixes-api-openapi.yml
+- filename: nagoya-provider-prefixes-api-openapi.yml
+  format: yaml
+  label: Nagoya University Provider Prefixes API
+  slug: nagoya-provider-prefixes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-provider-prefixes-api-openapi.yml
+- filename: nagoya-providers-api-openapi.yml
+  format: yaml
+  label: Nagoya University Providers API
+  slug: nagoya-providers-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-providers-api-openapi.yml
+- filename: nagoya-reports-api-openapi.yml
+  format: yaml
+  label: Nagoya University Reports API
+  slug: nagoya-reports-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-reports-api-openapi.yml
+- filename: nagoya-repositories-api-openapi.yml
+  format: yaml
+  label: Nagoya University Repositories API
+  slug: nagoya-repositories-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-repositories-api-openapi.yml
+- filename: nagoya-usage-tracker-api-openapi.yml
+  format: yaml
+  label: Nagoya University Usage Tracker API
+  slug: nagoya-usage-tracker-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/nagoya/openapi/nagoya-usage-tracker-api-openapi.yml
 auth_types: []
 description: ''
 kind: authentication
 layout: security
 mechanism_count: 0
-method: probed
+method: none
 name: Nagoya University Authentication
 name_suffix: Authentication
 oauth_flows: []
@@ -19,11 +116,7 @@ slug: nagoya-authentication
 source_filename: nagoya-authentication.yml
 source_heading: Authentication Profile
 source_url: ''
-source_yaml: "generated: '2026-09-01'\nmethod: probed\nsource: >-\n  Live probes of Nagoya University identity hosts and service pages on 2026-09-01, plus the GakuNin\n  SAML metadata aggregate at https://metadata.gakunin.nii.ac.jp/gakunin-metadata.xml.\nnote: >-\n  Nagoya University publishes no API key, OAuth client registration or token endpoint of any kind.\n  This file records the authentication surfaces it DOES operate — a federated SAML identity provider\n  and a campus SSO — and states plainly which surfaces are open and which are closed. Nothing here\n  is a developer credential path; do not read it as one.\nsummary: >-\n  The only machine-readable authentication artifact Nagoya University publishes is its Shibboleth\n  SAML 2.0 identity provider metadata, distributed through the GakuNin federation aggregate. The one\n  institution-operated data surface that is programmatically reachable — the ERG Science Center\n  archive — requires no authentication at all for its open directories.\
-  \ The one repository surface —\n  OAI-PMH on the NII WEKO3 tenant — is keyless and open by protocol.\nmechanisms:\n- id: shibboleth-saml\n  type: saml2\n  operator: institution\n  public: true\n  description: >-\n    Institution-operated Shibboleth IdP. entityID https://shib.nagoya-u.ac.jp/idp/shibboleth,\n    scope nagoya-u.ac.jp, registered with GakuNin on 2014-04-30. SingleSignOnService endpoints:\n    /idp/profile/Shibboleth/SSO (Shibboleth 1.0), /idp/profile/SAML2/POST/SSO and\n    /idp/profile/SAML2/Redirect/SSO. An AttributeAuthorityDescriptor role is present. Metadata is\n    obtained from the federation aggregate, not from a per-entity MDQ service — GakuNin publishes a\n    single signed aggregate rather than an mdq endpoint.\n  metadata: https://metadata.gakunin.nii.ac.jp/gakunin-metadata.xml\n  endpoint: https://shib.nagoya-u.ac.jp/idp/profile/SAML2/Redirect/SSO\n  evidence:\n  - url: https://metadata.gakunin.nii.ac.jp/gakunin-metadata.xml\n    status: 200\n  - url: https://shib.nagoya-u.ac.jp/idp/profile/SAML2/Redirect/SSO\n\
-  \    status: 500\n  - url: https://icts.nagoya-u.ac.jp/ja/services/gakunin/\n    status: 200\n- id: thers-account-cas\n  type: sso\n  operator: institution\n  public: false\n  description: >-\n    THERS 機構アカウント (Tokai National Higher Education and Research System integrated account) and\n    NU ID, fronted by a CAS single sign-on with multi-factor authentication that the major campus\n    information systems were migrated onto. Human login only; no documented programmatic interface,\n    no client registration, no token endpoint.\n  evidence:\n  - url: https://icts.nagoya-u.ac.jp/en/services/nuid/\n    status: 200\n  - url: https://icts.nagoya-u.ac.jp/ja/services/nuid/CAS/\n    status: 200\n  - url: https://portal.nagoya-u.ac.jp/\n    status: 200\n- id: anonymous-oai\n  type: none\n  operator: tenant\n  public: true\n  description: >-\n    The NAGOYA Repository OAI-PMH interface is keyless and unauthenticated, as the protocol requires.\n    It does content-negotiate on User-Agent at the\
-  \ nginx layer: a browser User-Agent gets 406 Not\n    Acceptable, a default client gets 200 XML.\n  endpoint: https://nagoya.repo.nii.ac.jp/oai\n  evidence:\n  - url: https://nagoya.repo.nii.ac.jp/oai?verb=Identify\n    status: 200\n- id: anonymous-ergsc\n  type: none\n  operator: institution\n  public: true\n  description: >-\n    The ERG Science Center open data directories under /data/ergsc/ are served without\n    authentication. Adjacent paths are closed and that boundary was probed, not assumed:\n    /erg_socware/bleeding_edge/ returns 401 (Basic auth for working-group software), /data/ returns\n    403, and the ERG Web Analysis Tool at /ergwat4/login.cgi is a login.\n  endpoint: https://ergsc.isee.nagoya-u.ac.jp/data/ergsc/\n  evidence:\n  - url: https://ergsc.isee.nagoya-u.ac.jp/data/ergsc/\n    status: 200\n  - url: https://ergsc.isee.nagoya-u.ac.jp/data/\n    status: 403\n  - url: https://ergsc.isee.nagoya-u.ac.jp/erg_socware/bleeding_edge/\n    status: 401\nabsent:\n- api-keys\n\
-  - oauth2\n- openid-connect\n- client-credentials\n- personal-access-tokens\n- dynamic-client-registration\n- protected-resource-metadata\nabsent_evidence:\n- url: https://www.nagoya-u.ac.jp/.well-known/security.txt\n  status: 404\n- url: https://www.nagoya-u.ac.jp/llms.txt\n  status: 404\n- url: https://developer.nagoya-u.ac.jp/\n  status: 0\n- url: https://api.nagoya-u.ac.jp/\n  status: 0\n"
+source_yaml: "generated: '2026-09-01'\nmethod: none\nsource: >-\n  No authentication mechanisms are programmatically available for Nagoya University APIs.\nnote: >-\n  Nagoya University publishes no API key, OAuth, OpenID Connect, or other programmatic authentication surfaces.\n  The only available interfaces are SAML IdP metadata and open OAI-PMH, which do not require authentication.\nschemes: []\n"
 source_yaml_url: https://artifacts.apis.io/nagoya/authentication/nagoya-authentication.yml
 summary_line: 0 schemes
 tags:

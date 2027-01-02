@@ -41,5 +41,5 @@ tags:
 - Employee Benefits
 - Insurtech
 - Philippines
-- SME
+- Small Business
 ---

@@ -35,7 +35,7 @@ summary_line: TLSv1.3 · DMARC
 tags:
 - Company
 - Robotics
-- Data Centers
+- Data Center
 - Artificial Intelligence
 - Automation
 - Infrastructure

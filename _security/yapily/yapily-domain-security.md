@@ -96,29 +96,38 @@ api_specs:
   slug: yapily-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/yapily/openapi/yapily-webhooks-api-openapi.yml
+- filename: yapily-hosted-vrp-pages-api-openapi.yml
+  format: yaml
+  label: Yapily Hosted VRP Pages API
+  slug: yapily-hosted-vrp-pages-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/yapily/openapi/yapily-hosted-vrp-pages-api-openapi.yml
 description: ''
 domains:
 - caa:
-  - 0 issue "globalsign.com"
   - 0 issue "letsencrypt.org"
+  - 0 issue "globalsign.com"
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-13'
+    published: false
   dnssec: true
   domain: yapily.com
   spf: true
 hosts:
-- cert_expires: Oct  5 17:45:25 2026 GMT
+- cert_expires: Apr 16 12:30:38 2027 GMT
   host: www.yapily.com
   hsts: false
   https: true
   tls_version: TLSv1.3
-- cert_expires: Sep 24 06:08:50 2026 GMT
+- cert_expires: Jan 20 07:56:46 2027 GMT
   host: docs.yapily.com
   hsts: true
   hsts_max_age: 63072000
   https: true
   tls_version: TLSv1.3
-- cert_expires: Oct  5 17:45:25 2026 GMT
+- cert_expires: Apr 16 12:30:38 2027 GMT
   host: api.yapily.com
   hsts: null
   https: true
@@ -136,7 +145,7 @@ slug: yapily-domain-security
 source_filename: yapily-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.yapily.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  5 17:45:25 2026 GMT\n  hsts: false\n- host: docs.yapily.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 24 06:08:50 2026 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.yapily.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  5 17:45:25 2026 GMT\n  hsts: null\ndomains:\n- domain: yapily.com\n  dnssec: true\n  caa:\n  - 0 issue \"globalsign.com\"\n  - 0 issue \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.yapily.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 16 12:30:38 2027 GMT\n  hsts: false\n- host: docs.yapily.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 07:56:46 2027 GMT\n  hsts: true\n  hsts_max_age: 63072000\n- host: api.yapily.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Apr 16 12:30:38 2027 GMT\n  hsts: null\ndomains:\n- domain: yapily.com\n  dnssec: true\n  caa:\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"globalsign.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-13'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/yapily/security/yapily-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

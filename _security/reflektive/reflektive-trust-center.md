@@ -24,26 +24,25 @@ api_specs:
   slug: reflektive-tasks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/reflektive/openapi/reflektive-tasks-api-openapi.yml
-certification_count: 3
+certification_count: 2
 certifications:
 - SOC 2
 - ISO 27001
-- GDPR
 description: ''
 kind: trust-center
 layout: security
 name: Reflektive Trust Center
 name_suffix: Trust Center
-overview: Reflektive maintains a public trust center documenting SOC 2, ISO 27001, and GDPR compliance.
+overview: Reflektive maintains a public trust center documenting SOC 2 and ISO 27001 compliance.
 provider_name: Reflektive
 provider_slug: reflektive
 slug: reflektive-trust-center
 source_filename: reflektive-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: searched\nprobe: true\nsource: https://ltgplc.com/trust-center/\nurl: https://ltgplc.com/trust-center/\ncertifications:\n- SOC 2\n- ISO 27001\n- GDPR\nevidence:\n- source: https://ltgplc.com/trust-center/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nprobe: true\nsource: https://ltgplc.com/trust-center/\nurl: https://ltgplc.com/trust-center/\ncertifications:\n- SOC 2\n- ISO 27001\nevidence:\n- source: https://ltgplc.com/trust-center/\n  keywords:\n  - soc 2\n  - soc2\n  - iso 27001\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/reflektive/security/reflektive-trust-center.yml
-summary_line: SOC 2, ISO 27001, GDPR
+summary_line: SOC 2, ISO 27001
 tags:
 - Performance Management
 - Human Resources

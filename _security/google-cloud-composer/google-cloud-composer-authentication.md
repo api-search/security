@@ -8,6 +8,24 @@ api_specs:
   slug: google-cloud-composer-projects-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/google-cloud-composer/openapi/google-cloud-composer-projects-api-openapi.yml
+- filename: google-cloud-composer-environments-api-openapi.yml
+  format: yaml
+  label: Google Cloud Composer Environments API
+  slug: google-cloud-composer-environments-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-composer/openapi/google-cloud-composer-environments-api-openapi.yml
+- filename: google-cloud-composer-operations-api-openapi.yml
+  format: yaml
+  label: Google Cloud Composer Operations API
+  slug: google-cloud-composer-operations-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-composer/openapi/google-cloud-composer-operations-api-openapi.yml
+- filename: google-cloud-composer-image-versions-api-openapi.yml
+  format: yaml
+  label: Google Cloud Composer image versions API
+  slug: google-cloud-composer-image-versions-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/google-cloud-composer/openapi/google-cloud-composer-image-versions-api-openapi.yml
 auth_types:
 - oauth2
 description: ''

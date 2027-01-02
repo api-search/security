@@ -1,16 +1,31 @@
 ---
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: false
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: adelpharm.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
+  - openai
 hosts:
-- cert_expires: Nov 15 15:15:19 2026 GMT
+- cert_expires: Feb  9 23:41:57 2027 GMT
   host: adelpharm.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.2
 hosts_probed: 1
 kind: domain-security
@@ -25,7 +40,7 @@ slug: adel97fd-domain-security
 source_filename: adel97fd-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-07'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: adelpharm.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Nov 15 15:15:19 2026 GMT\n  hsts: false\ndomains:\n- domain: adelpharm.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: false\nnote: >-\n  probe-domain-security.py probed only adelpharm.com because that is the sole host in apis.yml.\n  The company's other first-party hosts (www.adelpharm.com, adelbio.com, www.adelbio.com,\n  adelbio.co.kr, www.adelbio.co.kr) all resolve to the same Cafe24 origin 183.111.183.82 and\n  share the same nameservers, so the same posture applies. Findings: TLS 1.2 only (no TLS 1.3\n  negotiated), no HSTS, no DNSSEC, no CAA record, SPF present, no DMARC record. Absence of a\n  record is observed data, not an inference.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: adelpharm.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: Feb  9 23:41:57 2027 GMT\n  hsts: false\ndomains:\n- domain: adelpharm.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  - openai\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: false\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/adel97fd/security/adel97fd-domain-security.yml
 summary_line: TLSv1.2
 tags:

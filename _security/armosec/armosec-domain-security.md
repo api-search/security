@@ -164,45 +164,81 @@ api_specs:
   url: https://artifacts.apis.io/armosec/openapi/armosec-network-policy-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: armosec.io
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:spf.protection.outlook.com include:_spf.google.com include:5882526.spf04.hubspotemail.net ~all
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - atlassian
+  - google
 hosts:
-- host: www.armosec.io
+- cert_expires: Feb  1 19:55:02 2027 GMT
+  host: www.armosec.io
   hsts: false
   https: true
-- host: armosec.io
-  hsts: false
-  https: true
-- host: api.armosec.io
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb 16 16:38:13 2027 GMT
+  host: hub.armosec.io
   hsts: true
-  hsts_include_subdomains: true
   hsts_max_age: 31536000
   https: true
-- host: hub.armosec.io
-  hsts: true
-  hsts_max_age: 31536000
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+- cert_expires: Feb 15 23:29:55 2027 GMT
+  host: api.armosec.io
+  hsts: null
   https: true
-hosts_probed: 4
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
+  tls_version: TLSv1.3
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: ARMO Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for ARMO, probed live across 4 host(s) and 1 registrable domain(s). 4 host(s) serve HTTPS; 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for ARMO, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=quarantine).'
 provider_name: ARMO
 provider_slug: armosec
 slug: armosec-domain-security
 source_filename: armosec-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + API hosts\nhosts:\n- host: www.armosec.io\n  https: true\n  hsts: false\n- host: armosec.io\n  https: true\n  hsts: false\n- host: api.armosec.io\n  https: true\n  hsts: true\n  hsts_max_age: 31536000\n  hsts_include_subdomains: true\n- host: hub.armosec.io\n  https: true\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: armosec.io\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: 'v=spf1 include:spf.protection.outlook.com include:_spf.google.com include:5882526.spf04.hubspotemail.net ~all'\n  dmarc: true\n  dmarc_policy: quarantine\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.armosec.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  1 19:55:02 2027 GMT\n  hsts: false\n- host: hub.armosec.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 16:38:13 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: api.armosec.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 15 23:29:55 2027 GMT\n  hsts: null\ndomains:\n- domain: armosec.io\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - atlassian\n  - google\n \
+  \ mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/armosec/security/armosec-domain-security.yml
-summary_line: HSTS · DMARC
+summary_line: TLSv1.3 · HSTS · DMARC
 tags:
 - Kubernetes Security
 - Cloud Native Security

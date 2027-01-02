@@ -45,9 +45,9 @@ source_yaml_url: https://artifacts.apis.io/samenew/security/samenew-domain-secur
 summary_line: TLSv1.3 · DMARC
 tags:
 - Company
-- AI
+- Artificial Intelligence
 - AI App Builder
-- No Code
+- No-Code
 - Web Development
 - Developer Tools
 - Agents

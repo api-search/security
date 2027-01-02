@@ -24,6 +24,13 @@ source_yaml: "generated: '2026-12-02'\nmethod: searched\nprobe: true\nsource: ht
 source_yaml_url: https://artifacts.apis.io/fispanservicesinc/security/fispanservicesinc-trust-center.yml
 summary_line: SOC 2, ISO 27001, ISO 27017, ISO 27018, HIPAA, FedRAMP, GDPR
 tags:
-- Company
+- Embedded Banking
+- Accounts Payable
+- Cash Management
+- Bank Feeds
+- ERP Integration
+- Fintech
+- Payments
+- Banking Solutions
 trust_url: https://trust.fispan.com/
 ---

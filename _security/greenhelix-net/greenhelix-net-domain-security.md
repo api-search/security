@@ -134,27 +134,63 @@ api_specs:
   url: https://artifacts.apis.io/greenhelix-net/openapi/greenhelix-net-ws-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: greenhelix.net
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Oct 21 02:25:35 2026 GMT
+- cert_expires: Feb 16 02:23:07 2027 GMT
   host: greenhelix.net
   hsts: false
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 21 02:25:35 2026 GMT
+- cert_expires: Feb 16 02:23:07 2027 GMT
   host: api.greenhelix.net
   hsts: null
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Oct 21 02:25:35 2026 GMT
+- cert_expires: Feb 16 02:23:07 2027 GMT
   host: sandbox.greenhelix.net
   hsts: null
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 hosts_probed: 3
 kind: domain-security
@@ -169,7 +205,8 @@ slug: greenhelix-net-domain-security
 source_filename: greenhelix-net-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-09-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: greenhelix.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 21 02:25:35 2026 GMT\n  hsts: false\n- host: api.greenhelix.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 21 02:25:35 2026 GMT\n  hsts: null\n- host: sandbox.greenhelix.net\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 21 02:25:35 2026 GMT\n  hsts: null\ndomains:\n- domain: greenhelix.net\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: greenhelix.net\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 02:23:07 2027 GMT\n  hsts: false\n- host: api.greenhelix.net\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 02:23:07 2027 GMT\n  hsts: null\n- host: sandbox.greenhelix.net\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 02:23:07 2027 GMT\n  hsts: null\ndomains:\n- domain: greenhelix.net\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 3\n  null_mx:\
+  \ false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/greenhelix-net/security/greenhelix-net-domain-security.yml
 summary_line: TLSv1.3 · DNSSEC · DMARC
 tags:

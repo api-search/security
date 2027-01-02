@@ -51,13 +51,13 @@ api_specs:
 description: ''
 domains:
 - caa:
-  - 0 issue "amazon.com"
   - 0 issue "pki.goog"
   - 0 issuewild "amazon.com"
+  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-10'
+    checked: '2026-12-11'
     published: false
   dnssec: false
   domain: reloadly.com
@@ -70,12 +70,12 @@ hosts:
   https: true
   tls_version: TLSv1.3
 - cert_expires: May  8 23:59:59 2027 GMT
-  host: topups.reloadly.com
+  host: giftcards.reloadly.com
   hsts: null
   https: true
   tls_version: TLSv1.2
 - cert_expires: May  8 23:59:59 2027 GMT
-  host: giftcards.reloadly.com
+  host: topups.reloadly.com
   hsts: null
   https: true
   tls_version: TLSv1.2
@@ -92,7 +92,7 @@ slug: reloadly-domain-security
 source_filename: reloadly-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.reloadly.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May  8 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: topups.reloadly.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May  8 23:59:59 2027 GMT\n  hsts: null\n- host: giftcards.reloadly.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May  8 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: reloadly.com\n  dnssec: false\n  caa:\n  - 0 issue \"amazon.com\"\n  - 0 issue \"pki.goog\"\n  - 0 issuewild \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-10'\n    published: false\n"
+source_yaml: "generated: '2026-12-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.reloadly.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: May  8 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: giftcards.reloadly.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May  8 23:59:59 2027 GMT\n  hsts: null\n- host: topups.reloadly.com\n  https: true\n  tls_version: TLSv1.2\n  cert_expires: May  8 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: reloadly.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-11'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/reloadly/security/reloadly-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

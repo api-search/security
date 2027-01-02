@@ -288,12 +288,6 @@ api_specs:
   slug: microsoft-azure-automation-source-control-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/microsoft-azure-automation/openapi/microsoft-azure-automation-source-control-api-openapi.yml
-- filename: microsoft-azure-automation-automation-accounts-api-openapi.yml
-  format: yaml
-  label: Azure Automation Automation Accounts API
-  slug: microsoft-azure-automation-automation-accounts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/microsoft-azure-automation/openapi/microsoft-azure-automation-automation-accounts-api-openapi.yml
 certification_count: 1
 certifications:
 - GDPR
@@ -309,7 +303,7 @@ slug: microsoft-azure-automation-trust-center
 source_filename: microsoft-azure-automation-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-11-05'\nmethod: searched\nprobe: true\nsource: https://www.microsoft.com/en-us/trust-center\nurl: https://www.microsoft.com/en-us/trust-center\ncertifications:\n- GDPR\nevidence:\n- source: https://www.microsoft.com/en-us/trust-center\n  keywords:\n  - trust center\n  - gdpr\n"
+source_yaml: "generated: '2026-11-12'\nmethod: searched\nprobe: true\nsource: https://www.microsoft.com/en-us/trust-center\nurl: https://www.microsoft.com/en-us/trust-center\ncertifications:\n- GDPR\nevidence:\n- source: https://www.microsoft.com/en-us/trust-center\n  keywords:\n  - trust center\n  - gdpr\n"
 source_yaml_url: https://artifacts.apis.io/microsoft-azure-automation/security/microsoft-azure-automation-trust-center.yml
 summary_line: GDPR
 tags:

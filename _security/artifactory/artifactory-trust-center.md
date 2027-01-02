@@ -102,30 +102,25 @@ api_specs:
   slug: artifactory-tags-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/artifactory/openapi/artifactory-tags-api-openapi.yml
-certification_count: 6
+certification_count: 2
 certifications:
-- SOC 2 Type II
-- ISO/IEC 27001:2013
-- ISO/IEC 27017:2014
-- ISO/IEC 27701:2019
+- HIPAA
 - FedRAMP
-- CSA STAR
-description: JFrog's security & compliance posture, captured from the JFrog Trust center (jfrog.com/trust) and its Certificate Program pages. The automated trust-center probe did not clear its keyword threshold on the corporate host, so this is the searched, human-verified fill. JFrog engages Ernst & Young for its annually- validated SOC 2 Type II report and holds a family of ISO/IEC certifications plus FedRAMP and CSA STAR.
+description: ''
 kind: trust-center
 layout: security
 name: JFrog Artifactory Trust Center
 name_suffix: Trust Center
-overview: JFrog Artifactory maintains a public trust center documenting SOC 2 Type II, ISO/IEC 27001:2013, ISO/IEC 27017:2014, ISO/IEC 27701:2019, FedRAMP, and CSA STAR compliance.
+overview: JFrog Artifactory maintains a public trust center documenting HIPAA and FedRAMP compliance.
 provider_name: JFrog Artifactory
 provider_slug: artifactory
 slug: artifactory-trust-center
 source_filename: artifactory-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-06-20'\nmethod: searched\nprobe: true\nsource: https://jfrog.com/trust/certificate-program/\nurl: https://jfrog.com/trust/\ndescription: >-\n  JFrog's security & compliance posture, captured from the JFrog Trust center\n  (jfrog.com/trust) and its Certificate Program pages. The automated trust-center\n  probe did not clear its keyword threshold on the corporate host, so this is the\n  searched, human-verified fill. JFrog engages Ernst & Young for its annually-\n  validated SOC 2 Type II report and holds a family of ISO/IEC certifications\n  plus FedRAMP and CSA STAR.\ncertifications:\n  - {name: SOC 2 Type II, auditor: Ernst & Young, cadence: annual, url: https://jfrog.com/trust/certificate-program/soc-2-report/}\n  - {name: ISO/IEC 27001:2013, note: Information security management, url: https://jfrog.com/trust/certificate-program/certificate-iso-27001/}\n  - {name: ISO/IEC 27017:2014, note: Cloud services security controls}\n  - {name: ISO/IEC 27701:2019,\
-  \ note: Privacy information management, url: https://jfrog.com/trust/certificate-program/certificate-iso-27701/}\n  - {name: FedRAMP, note: FedRAMP Compliant}\n  - {name: CSA STAR, level: Level 1}\nresources:\n  - {name: Trust Center, url: https://jfrog.com/trust/}\n  - {name: Certificate Program, url: https://jfrog.com/trust/certificate-program/}\n  - {name: Trust FAQ, url: https://jfrog.com/trust/faq/}\n  - {name: Cloud Data Security Addendum / TOMs, url: https://jfrog.com/jfrog-toms/}\nevidence:\n  - {source: https://jfrog.com/trust/certificate-program/, keywords: [soc 2, iso 27001, iso 27701, fedramp, csa star]}\n"
+source_yaml: "generated: '2026-12-24'\nmethod: searched\nprobe: true\nsource: https://jfrog.com/trust/\nurl: https://jfrog.com/trust/\ncertifications:\n- HIPAA\n- FedRAMP\nevidence:\n- source: https://jfrog.com/trust/\n  keywords:\n  - hipaa\n  - fedramp\n"
 source_yaml_url: https://artifacts.apis.io/artifactory/security/artifactory-trust-center.yml
-summary_line: SOC 2 Type II, ISO/IEC 27001:2013, ISO/IEC 27017:2014, ISO/IEC 27701:2019, FedRAMP, CSA STAR
+summary_line: HIPAA, FedRAMP
 tags:
 - Artifacts
 - DevOps

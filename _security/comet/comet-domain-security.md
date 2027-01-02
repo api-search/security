@@ -252,19 +252,67 @@ api_specs:
   slug: comet-workspaces-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/comet/openapi/comet-workspaces-api-openapi.yml
+- filename: comet-agent-insights-enrollment-api-openapi.yml
+  format: yaml
+  label: Comet Agent Insights enrollment API
+  slug: comet-agent-insights-enrollment-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-agent-insights-enrollment-api-openapi.yml
+- filename: comet-analytics-queries-api-openapi.yml
+  format: yaml
+  label: Comet Analytics queries API
+  slug: comet-analytics-queries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-analytics-queries-api-openapi.yml
+- filename: comet-dashboard-saved-queries-api-openapi.yml
+  format: yaml
+  label: Comet Dashboard saved queries API
+  slug: comet-dashboard-saved-queries-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-dashboard-saved-queries-api-openapi.yml
+- filename: comet-guardrail-models-api-openapi.yml
+  format: yaml
+  label: Comet Guardrail models API
+  slug: comet-guardrail-models-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-guardrail-models-api-openapi.yml
+- filename: comet-guardrail-policies-api-openapi.yml
+  format: yaml
+  label: Comet Guardrail policies API
+  slug: comet-guardrail-policies-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-guardrail-policies-api-openapi.yml
+- filename: comet-model-prices-api-openapi.yml
+  format: yaml
+  label: Comet Model Prices API
+  slug: comet-model-prices-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-model-prices-api-openapi.yml
+- filename: comet-topics-api-openapi.yml
+  format: yaml
+  label: Comet Topics API
+  slug: comet-topics-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-topics-api-openapi.yml
+- filename: comet-views-api-openapi.yml
+  format: yaml
+  label: Comet Views API
+  slug: comet-views-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/comet/openapi/comet-views-api-openapi.yml
 description: ''
 domains:
 - caa: []
   dmarc: true
   dmarc_policy: reject
   dns_aid:
-    checked: '2026-12-08'
+    checked: '2026-12-14'
     published: false
   dnssec: false
   domain: comet.com
   spf: true
 hosts:
-- cert_expires: Jan 25 23:59:59 2027 GMT
+- cert_expires: Jun 28 06:55:44 2027 GMT
   host: www.comet.com
   hsts: true
   hsts_max_age: 31536000
@@ -283,7 +331,7 @@ slug: comet-domain-security
 source_filename: comet-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-08'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.comet.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 25 23:59:59 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: comet.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-08'\n    published: false\n"
+source_yaml: "generated: '2026-12-14'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: www.comet.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jun 28 06:55:44 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: comet.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-14'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/comet/security/comet-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

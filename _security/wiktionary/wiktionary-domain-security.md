@@ -30,12 +30,6 @@ api_specs:
   slug: wiktionary-page-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-page-api-openapi.yml
-- filename: wiktionary-page-content-api-openapi.yml
-  format: yaml
-  label: Wiktionary Page Content API
-  slug: wiktionary-page-content-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-page-content-api-openapi.yml
 - filename: wiktionary-parse-api-openapi.yml
   format: yaml
   label: Wiktionary Parse API
@@ -60,29 +54,85 @@ api_specs:
   slug: wiktionary-transform-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-transform-api-openapi.yml
+- filename: wiktionary-citation-api-openapi.yml
+  format: yaml
+  label: Wiktionary Citation API
+  slug: wiktionary-citation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-citation-api-openapi.yml
+- filename: wiktionary-math-api-openapi.yml
+  format: yaml
+  label: Wiktionary Math API
+  slug: wiktionary-math-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-math-api-openapi.yml
+- filename: wiktionary-mobile-api-openapi.yml
+  format: yaml
+  label: Wiktionary Mobile API
+  slug: wiktionary-mobile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-mobile-api-openapi.yml
+- filename: wiktionary-offline-api-openapi.yml
+  format: yaml
+  label: Wiktionary Offline API
+  slug: wiktionary-offline-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-offline-api-openapi.yml
+- filename: wiktionary-reading-lists-api-openapi.yml
+  format: yaml
+  label: Wiktionary Reading lists API
+  slug: wiktionary-reading-lists-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-reading-lists-api-openapi.yml
+- filename: wiktionary-transforms-api-openapi.yml
+  format: yaml
+  label: Wiktionary Transforms API
+  slug: wiktionary-transforms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-transforms-api-openapi.yml
 - filename: wiktionary-open-search-api-openapi.yml
   format: yaml
   label: Wiktionary Open Search API
   slug: wiktionary-open-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-open-search-api-openapi.yml
+- filename: wiktionary-page-content-api-openapi.yml
+  format: yaml
+  label: Wiktionary Page Content API
+  slug: wiktionary-page-content-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-page-content-api-openapi.yml
 description: ''
 domains:
-- caa:
+- bimi: false
+  caa:
   - 0 iodef "mailto:dns-admin@wikimedia.org"
   - 0 issue "letsencrypt.org"
   - 0 issue "pki.goog"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: wiktionary.org
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Sep  4 20:06:43 2026 GMT
+- cert_expires: Mar  3 18:11:15 2027 GMT
   host: en.wiktionary.org
   hsts: true
   hsts_max_age: 106384710
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
 hosts_probed: 1
 kind: domain-security
@@ -97,7 +147,7 @@ slug: wiktionary-domain-security
 source_filename: wiktionary-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-11'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: en.wiktionary.org\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep  4 20:06:43 2026 GMT\n  hsts: true\n  hsts_max_age: 106384710\ndomains:\n- domain: wiktionary.org\n  dnssec: false\n  caa:\n  - 0 iodef \"mailto:dns-admin@wikimedia.org\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: en.wiktionary.org\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  3 18:11:15 2027 GMT\n  hsts: true\n  hsts_max_age: 106384710\ndomains:\n- domain: wiktionary.org\n  dnssec: false\n  dnssec_validated: false\n  caa:\n  - 0 iodef \"mailto:dns-admin@wikimedia.org\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/wiktionary/security/wiktionary-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

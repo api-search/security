@@ -2,6 +2,36 @@
 anonymous_access: false
 api_key_in: []
 api_specs:
+- filename: aghanim-article-collections-api-openapi.yml
+  format: yaml
+  label: Aghanim Article Collections API
+  slug: aghanim-article-collections-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/aghanim/openapi/aghanim-article-collections-api-openapi.yml
+- filename: aghanim-articles-api-openapi.yml
+  format: yaml
+  label: Aghanim Articles API
+  slug: aghanim-articles-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/aghanim/openapi/aghanim-articles-api-openapi.yml
+- filename: aghanim-disputes-api-openapi.yml
+  format: yaml
+  label: Aghanim Disputes API
+  slug: aghanim-disputes-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/aghanim/openapi/aghanim-disputes-api-openapi.yml
+- filename: aghanim-fraud-alerts-api-openapi.yml
+  format: yaml
+  label: Aghanim Fraud Alerts API
+  slug: aghanim-fraud-alerts-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/aghanim/openapi/aghanim-fraud-alerts-api-openapi.yml
+- filename: aghanim-store-rules-api-openapi.yml
+  format: yaml
+  label: Aghanim Store Rules API
+  slug: aghanim-store-rules-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/aghanim/openapi/aghanim-store-rules-api-openapi.yml
 - filename: aghanim-achievements-api-openapi.yml
   format: yaml
   label: Aghanim Achievements API
@@ -52,7 +82,7 @@ api_specs:
   url: https://artifacts.apis.io/aghanim/openapi/aghanim-leaderboards-api-openapi.yml
 - filename: aghanim-liveops-api-openapi.yml
   format: yaml
-  label: Aghanim LiveOps API
+  label: Aghanim Live Ops API
   slug: aghanim-liveops-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/aghanim/openapi/aghanim-liveops-api-openapi.yml
@@ -164,36 +194,6 @@ api_specs:
   slug: aghanim-webhooks-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/aghanim/openapi/aghanim-webhooks-api-openapi.yml
-- filename: aghanim-article-collections-api-openapi.yml
-  format: yaml
-  label: Aghanim Article Collections API
-  slug: aghanim-article-collections-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/aghanim/openapi/aghanim-article-collections-api-openapi.yml
-- filename: aghanim-articles-api-openapi.yml
-  format: yaml
-  label: Aghanim Articles API
-  slug: aghanim-articles-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/aghanim/openapi/aghanim-articles-api-openapi.yml
-- filename: aghanim-disputes-api-openapi.yml
-  format: yaml
-  label: Aghanim Disputes API
-  slug: aghanim-disputes-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/aghanim/openapi/aghanim-disputes-api-openapi.yml
-- filename: aghanim-fraud-alerts-api-openapi.yml
-  format: yaml
-  label: Aghanim Fraud Alerts API
-  slug: aghanim-fraud-alerts-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/aghanim/openapi/aghanim-fraud-alerts-api-openapi.yml
-- filename: aghanim-store-rules-api-openapi.yml
-  format: yaml
-  label: Aghanim Store Rules API
-  slug: aghanim-store-rules-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/aghanim/openapi/aghanim-store-rules-api-openapi.yml
 auth_types:
 - http
 description: ''

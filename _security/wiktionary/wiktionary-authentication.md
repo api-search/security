@@ -32,12 +32,6 @@ api_specs:
   slug: wiktionary-page-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-page-api-openapi.yml
-- filename: wiktionary-page-content-api-openapi.yml
-  format: yaml
-  label: Wiktionary Page Content API
-  slug: wiktionary-page-content-api
-  spec_type: OpenAPI
-  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-page-content-api-openapi.yml
 - filename: wiktionary-parse-api-openapi.yml
   format: yaml
   label: Wiktionary Parse API
@@ -62,12 +56,54 @@ api_specs:
   slug: wiktionary-transform-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-transform-api-openapi.yml
+- filename: wiktionary-citation-api-openapi.yml
+  format: yaml
+  label: Wiktionary Citation API
+  slug: wiktionary-citation-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-citation-api-openapi.yml
+- filename: wiktionary-math-api-openapi.yml
+  format: yaml
+  label: Wiktionary Math API
+  slug: wiktionary-math-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-math-api-openapi.yml
+- filename: wiktionary-mobile-api-openapi.yml
+  format: yaml
+  label: Wiktionary Mobile API
+  slug: wiktionary-mobile-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-mobile-api-openapi.yml
+- filename: wiktionary-offline-api-openapi.yml
+  format: yaml
+  label: Wiktionary Offline API
+  slug: wiktionary-offline-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-offline-api-openapi.yml
+- filename: wiktionary-reading-lists-api-openapi.yml
+  format: yaml
+  label: Wiktionary Reading lists API
+  slug: wiktionary-reading-lists-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-reading-lists-api-openapi.yml
+- filename: wiktionary-transforms-api-openapi.yml
+  format: yaml
+  label: Wiktionary Transforms API
+  slug: wiktionary-transforms-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-transforms-api-openapi.yml
 - filename: wiktionary-open-search-api-openapi.yml
   format: yaml
   label: Wiktionary Open Search API
   slug: wiktionary-open-search-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-open-search-api-openapi.yml
+- filename: wiktionary-page-content-api-openapi.yml
+  format: yaml
+  label: Wiktionary Page Content API
+  slug: wiktionary-page-content-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/wiktionary/openapi/wiktionary-page-content-api-openapi.yml
 auth_types:
 - http
 - oauth2

@@ -48,19 +48,25 @@ api_specs:
   slug: taskade-com-workspace-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/taskade-com/openapi/taskade-com-workspace-api-openapi.yml
+- filename: taskade-com-action-api-openapi.yml
+  format: yaml
+  label: Taskade Action API (v2, Beta)
+  slug: taskade-com-action-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/taskade-com/openapi/taskade-com-action-api-openapi.yml
 description: ''
 domains:
 - caa:
+  - 0 issue "pki.goog; cansignhttpexchanges=yes"
+  - 0 issue "ssl.com"
+  - 0 issuewild "amazon.com"
+  - 0 issuewild "comodoca.com"
   - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
   - 0 issuewild "letsencrypt.org"
-  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
-  - 0 issuewild "ssl.com"
-  - 0 iodef "mailto:security@taskade.com"
-  - 0 issue "amazon.com"
   dmarc: true
   dmarc_policy: quarantine
   dns_aid:
-    checked: '2026-12-09'
+    checked: '2026-12-19'
     published: false
   dnssec: false
   domain: taskade.com
@@ -91,7 +97,7 @@ slug: taskade-com-domain-security
 source_filename: taskade-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-12-09'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: taskade.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 13:00:19 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.taskade.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 05:01:30 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: taskade.com\n  dnssec: false\n  caa:\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issuewild \"ssl.com\"\n  - 0 iodef \"mailto:security@taskade.com\"\n  - 0 issue \"amazon.com\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-09'\n    published: false\n"
+source_yaml: "generated: '2026-12-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: taskade.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 20 13:00:19 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: www.taskade.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 18 05:01:30 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: taskade.com\n  dnssec: false\n  caa:\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"amazon.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-19'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/taskade-com/security/taskade-com-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:

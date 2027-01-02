@@ -128,55 +128,88 @@ api_specs:
   url: https://artifacts.apis.io/kusama/openapi/kusama-transaction-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: quarantine
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: kusama.network
+  mta_sts: true
+  mx: 5
+  null_mx: false
   spf: true
-- caa:
-  - 0 issuewild "ssl.com"
-  - 0 iodef "security@parity.io"
-  - 0 issue "comodoca.com"
-  - 0 issue "digicert.com; cansignhttpexchanges=yes"
-  - 0 issue "letsencrypt.org"
+  spf_all: -all
+  tls_rpt: true
+  txt_verifications:
+  - google
+- bimi: false
+  caa:
   - 0 issue "pki.goog; cansignhttpexchanges=yes"
+  - 0 issue "ssl.com"
+  - 0 issuewild "comodoca.com"
+  - 0 issuewild "digicert.com; cansignhttpexchanges=yes"
+  - 0 issuewild "letsencrypt.org"
+  - 0 issuewild "pki.goog; cansignhttpexchanges=yes"
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: true
+  dnssec_validated: true
   domain: polkadot.io
+  mta_sts: false
+  mx: 3
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: true
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Oct  2 11:13:48 2026 GMT
+- cert_expires: Jan 30 09:33:48 2027 GMT
   host: kusama.network
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Oct 10 03:34:54 2026 GMT
+- cert_expires: Feb  5 04:32:42 2027 GMT
   host: kusama-rpc.polkadot.io
   hsts: null
   https: true
+  https_record:
+    alpn:
+    - h2
+    ech: false
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
-- cert_expires: Sep 28 14:06:46 2026 GMT
-  host: docs.polkadot.com
-  hsts: false
-  https: true
-  tls_version: TLSv1.3
+- host: polkadot-public-sidecar.parity-chains.parity.io
+  https: false
+  https_record:
+    present: false
 hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Kusama Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Kusama, probed live across 3 host(s) and 2 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
+overview: 'Domain security posture for Kusama, probed live across 3 host(s) and 2 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 1 advertise HSTS. Email/DNS controls: DNSSEC present, SPF present, DMARC present (p=quarantine).'
 provider_name: Kusama
 provider_slug: kusama
 slug: kusama-domain-security
 source_filename: kusama-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-19'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: kusama.network\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 11:13:48 2026 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: kusama-rpc.polkadot.io\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct 10 03:34:54 2026 GMT\n  hsts: null\n- host: docs.polkadot.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Sep 28 14:06:46 2026 GMT\n  hsts: false\ndomains:\n- domain: kusama.network\n  dnssec: true\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: quarantine\n- domain: polkadot.io\n  dnssec: true\n  caa:\n  - 0 issuewild \"ssl.com\"\n  - 0 iodef \"security@parity.io\"\n  - 0 issue \"comodoca.com\"\n  - 0 issue \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issue \"letsencrypt.org\"\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  dmarc: true\n  dmarc_policy: reject\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: kusama.network\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 30 09:33:48 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: kusama-rpc.polkadot.io\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h2\n    ech: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  5 04:32:42 2027 GMT\n  hsts: null\n- host: polkadot-public-sidecar.parity-chains.parity.io\n  https_record:\n    present: false\n  https: false\ndomains:\n- domain: kusama.network\n  dnssec: true\n  dnssec_validated: true\n  caa: []\n  spf: true\n  spf_all: -all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: true\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: quarantine\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n- domain: polkadot.io\n\
+  \  dnssec: true\n  dnssec_validated: true\n  caa:\n  - 0 issue \"pki.goog; cansignhttpexchanges=yes\"\n  - 0 issue \"ssl.com\"\n  - 0 issuewild \"comodoca.com\"\n  - 0 issuewild \"digicert.com; cansignhttpexchanges=yes\"\n  - 0 issuewild \"letsencrypt.org\"\n  - 0 issuewild \"pki.goog; cansignhttpexchanges=yes\"\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 3\n  null_mx: false\n  mta_sts: false\n  tls_rpt: true\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/kusama/security/kusama-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DNSSEC · DMARC
 tags:

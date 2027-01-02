@@ -37,7 +37,7 @@ tags:
 - Smart Metering
 - Utilities
 - IoT
-- LoRa
+- LoRA
 - Energy
 - Water
 - Waste Management

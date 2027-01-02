@@ -31,6 +31,6 @@ tags:
 - Yield Trading
 - Interest Rates
 - Blockchain
-- Crypto
+- Cryptocurrency
 - Market Data
 ---

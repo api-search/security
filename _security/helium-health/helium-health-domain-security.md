@@ -36,7 +36,7 @@ tags:
 - Company
 - Healthcare
 - Health Tech
-- Electronic Medical Records
+- Electronic Health Records
 - Hospital Management
 - Healthcare Financing
 - Africa

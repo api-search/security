@@ -49,7 +49,7 @@ source_yaml_url: https://artifacts.apis.io/jobstarling/security/jobstarling-trus
 summary_line: trust center published
 tags:
 - Company
-- Jobs
+- Job
 - Job Board
 - Hiring
 - Pay Transparency

@@ -21,7 +21,7 @@ slug: contra-trust-center
 source_filename: contra-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-08'\nmethod: searched\nprobe: true\nsource: https://contra.com/security/work\nurl: https://contra.com/security/work\ncertifications:\n- SOC 2\nevidence:\n- source: https://contra.com/security/work\n  keywords:\n  - soc 2\n  - trust center\n"
+source_yaml: "generated: '2026-12-13'\nmethod: searched\nprobe: true\nsource: https://contra.com/security/work\nurl: https://contra.com/security/work\ncertifications:\n- SOC 2\nevidence:\n- source: https://contra.com/security/work\n  keywords:\n  - soc 2\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/contra/security/contra-trust-center.yml
 summary_line: SOC 2
 tags:

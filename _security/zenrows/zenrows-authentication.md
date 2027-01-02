@@ -9,6 +9,42 @@ api_specs:
   slug: zenrows-universal-scraper-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/zenrows/openapi/zenrows-universal-scraper-api-openapi.yml
+- filename: zenrows-account-api-openapi.yml
+  format: yaml
+  label: ZenRows Account API
+  slug: zenrows-account-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zenrows/openapi/zenrows-account-api-openapi.yml
+- filename: zenrows-batch-api-openapi.yml
+  format: yaml
+  label: ZenRows Batch API
+  slug: zenrows-batch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zenrows/openapi/zenrows-batch-api-openapi.yml
+- filename: zenrows-crawl-api-openapi.yml
+  format: yaml
+  label: ZenRows Crawl API
+  slug: zenrows-crawl-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zenrows/openapi/zenrows-crawl-api-openapi.yml
+- filename: zenrows-extract-api-openapi.yml
+  format: yaml
+  label: ZenRows Extract API
+  slug: zenrows-extract-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zenrows/openapi/zenrows-extract-api-openapi.yml
+- filename: zenrows-fetch-api-openapi.yml
+  format: yaml
+  label: ZenRows Fetch API
+  slug: zenrows-fetch-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zenrows/openapi/zenrows-fetch-api-openapi.yml
+- filename: zenrows-onboarding-api-openapi.yml
+  format: yaml
+  label: ZenRows Onboarding API
+  slug: zenrows-onboarding-api
+  spec_type: OpenAPI
+  url: https://artifacts.apis.io/zenrows/openapi/zenrows-onboarding-api-openapi.yml
 auth_types:
 - apiKey
 description: ''

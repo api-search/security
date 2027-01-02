@@ -182,32 +182,53 @@ api_specs:
   url: https://artifacts.apis.io/recurringstack-com/openapi/recurringstack-com-product-group-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: none
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: recurringstack.com
+  mta_sts: false
+  mx: 2
+  null_mx: false
   spf: true
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Dec 17 17:57:32 2026 GMT
+- cert_expires: Feb 16 12:49:40 2027 GMT
   host: recurringstack.com
   hsts: false
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 1
+- cert_expires: Mar  2 20:32:19 2027 GMT
+  host: api.recurringstack.com
+  hsts: false
+  https: true
+  https_record:
+    present: false
+  tls_version: TLSv1.3
+hosts_probed: 2
 kind: domain-security
 layout: security
 method: probed
 name: RecurringStack Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for RecurringStack, probed live across 1 host(s) and 1 registrable domain(s). 1 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
+overview: 'Domain security posture for RecurringStack, probed live across 2 host(s) and 1 registrable domain(s). 2 host(s) serve HTTPS (up to TLSv1.3); 0 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=none).'
 provider_name: RecurringStack
 provider_slug: recurringstack-com
 slug: recurringstack-com-domain-security
 source_filename: recurringstack-com-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-11-13'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: recurringstack.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Dec 17 17:57:32 2026 GMT\n  hsts: false\ndomains:\n- domain: recurringstack.com\n  dnssec: false\n  caa: []\n  spf: true\n  dmarc: true\n  dmarc_policy: none\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: recurringstack.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb 16 12:49:40 2027 GMT\n  hsts: false\n- host: api.recurringstack.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar  2 20:32:19 2027 GMT\n  hsts: false\ndomains:\n- domain: recurringstack.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 2\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: none\n  dns_aid:\n    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/recurringstack-com/security/recurringstack-com-domain-security.yml
 summary_line: TLSv1.3 · DMARC
 tags:

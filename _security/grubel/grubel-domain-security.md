@@ -35,7 +35,7 @@ summary_line: TLSv1.3 · HSTS
 tags:
 - Company
 - Artificial Intelligence
-- Legal Technology
+- Legal Tech
 - Machine Learning
 - Research Lab
 - Model Specialization

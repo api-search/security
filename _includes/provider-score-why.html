@@ -1,0 +1,35 @@
+{%- comment -%}
+  roadmap#1365 -- WHY THIS NUMBER, in one line, beside the number.
+
+  A developer looking at a 93 wanted to know why, and the breakdown below answers it only for someone who
+  reads every bar. This names the facet that contributes most and the facet losing the most points, using
+  the SAME arithmetic as the composite rows under it (facet score x weight x the conditional damping), so
+  the sentence can never disagree with the bars. It also says whose score it is: the Kin Score belongs to
+  the provider's whole developer surface, and each API page shows that API's own operations (#1231).
+
+  Reads the variables provider.html assigns before the panel: facet_order, rubric, reg_scale, and the
+  reg/os/up conditional facets. Renders nothing for an unscored provider.
+{%- endcomment -%}
+{%- if page.score and page.score.composite -%}
+{%- assign _wy_hi = -1 -%}{%- assign _wy_lo = 0 -%}{%- assign _wy_hi_k = nil -%}{%- assign _wy_lo_k = nil -%}
+{%- for fkey in facet_order -%}
+  {%- assign _f = rubric.facets[fkey] -%}
+  {%- assign _s = page.score.facets[fkey] -%}{%- if _s == nil and fkey == "contract_governance" -%}{%- assign _s = page.score.facets.governance -%}{%- endif -%}{%- if _s == nil and fkey == "access_clarity" -%}{%- assign _s = page.score.facets.commercial_clarity -%}{%- endif -%}{%- assign _s = _s | default: 0 -%}
+  {%- assign _poss = _f.weight | times: 100 | times: reg_scale -%}
+  {%- assign _got = _s | times: _f.weight | times: reg_scale -%}
+  {%- assign _gap = _poss | minus: _got -%}
+  {%- if _got > _wy_hi -%}{%- assign _wy_hi = _got -%}{%- assign _wy_hi_k = fkey -%}{%- assign _wy_hi_l = _f.label -%}{%- assign _wy_hi_p = _poss -%}{%- endif -%}
+  {%- if _gap > _wy_lo -%}{%- assign _wy_lo = _gap -%}{%- assign _wy_lo_k = fkey -%}{%- assign _wy_lo_l = _f.label -%}{%- assign _wy_lo_p = _poss -%}{%- endif -%}
+{%- endfor -%}
+{%- if reg_applies -%}{%- assign _poss = reg_weight | times: 100 -%}{%- assign _got = reg.score | times: reg_weight -%}{%- assign _gap = _poss | minus: _got -%}
+  {%- if _gap > _wy_lo -%}{%- assign _wy_lo = _gap -%}{%- assign _wy_lo_k = "regulatory" -%}{%- assign _wy_lo_l = rubric.facets.regulatory.label -%}{%- assign _wy_lo_p = _poss -%}{%- endif -%}{%- endif -%}
+{%- if os_applies -%}{%- assign _poss = os_weight | times: 100 -%}{%- assign _got = os.score | times: os_weight -%}{%- assign _gap = _poss | minus: _got -%}
+  {%- if _gap > _wy_lo -%}{%- assign _wy_lo = _gap -%}{%- assign _wy_lo_k = "open_source" -%}{%- assign _wy_lo_l = rubric.facets.open_source.label -%}{%- assign _wy_lo_p = _poss -%}{%- endif -%}{%- endif -%}
+{%- if up_applies -%}{%- assign _poss = up_weight | times: 100 -%}{%- assign _got = up.score | times: up_weight -%}{%- assign _gap = _poss | minus: _got -%}
+  {%- if _gap > _wy_lo -%}{%- assign _wy_lo = _gap -%}{%- assign _wy_lo_k = "upsert" -%}{%- assign _wy_lo_l = rubric.facets.upsert.label -%}{%- assign _wy_lo_p = _poss -%}{%- endif -%}{%- endif -%}
+<p class="rp-why" style="margin:.5rem 0 .75rem;font-size:.9rem;color:#374151"><strong>Why {{ page.score.composite }}:</strong>
+{%- if _wy_hi_k %} the most points come from <a href="https://apis.io/rating/facets/{{ _wy_hi_k | replace: '_', '-' }}/">{{ _wy_hi_l }}</a> ({{ _wy_hi | round: 1 }} of {{ _wy_hi_p | round }}){% endif -%}
+{%- if _wy_lo_k and _wy_lo >= 0.5 %}{% if _wy_hi_k %};{% endif %} the most are lost on <a href="https://apis.io/rating/facets/{{ _wy_lo_k | replace: '_', '-' }}/">{{ _wy_lo_l }}</a> ({{ _wy_lo | round: 1 }} of {{ _wy_lo_p | round }} missing){% endif -%}
+. Every facet is broken down below{% if _wy_lo_k and _wy_lo >= 0.5 %}, with <a href="#raise-your-score">what would raise it</a>{% endif %}.
+The score is {{ page.name | escape }}'s, for its whole developer surface, not one API; each API page lists that API's own operations.</p>
+{%- endif -%}

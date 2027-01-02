@@ -154,7 +154,7 @@ slug: notion-trust-center
 source_filename: notion-trust-center.yml
 source_heading: Trust Center
 source_url: ''
-source_yaml: "generated: '2026-12-10'\nmethod: searched\nprobe: true\nsource: https://trust.notion.com/\nurl: https://trust.notion.com/\ncertifications:\n- SOC 2\n- ISO 27001\nevidence:\n- source: https://trust.notion.com/\n  keywords:\n  - soc 2\n  - iso 27001\n  - trust center\n"
+source_yaml: "generated: '2026-12-11'\nmethod: searched\nprobe: true\nsource: https://trust.notion.com/\nurl: https://trust.notion.com/\ncertifications:\n- SOC 2\n- ISO 27001\nevidence:\n- source: https://trust.notion.com/\n  keywords:\n  - soc 2\n  - iso 27001\n  - trust center\n"
 source_yaml_url: https://artifacts.apis.io/notion/security/notion-trust-center.yml
 summary_line: SOC 2, ISO 27001
 tags:

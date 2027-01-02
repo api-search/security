@@ -158,38 +158,47 @@ api_specs:
   slug: trusteed-xyz-well-known-api
   spec_type: OpenAPI
   url: https://artifacts.apis.io/trusteed-xyz/openapi/trusteed-xyz-well-known-api-openapi.yml
-auth_types: []
+auth_types:
+- apiKey
+- http-bearer
+- oauth2
 description: Authentication methods for Trusteed
 kind: authentication
 layout: security
-mechanism_count: 2
+mechanism_count: 3
 method: searched
 name: Trusteed Authentication
 name_suffix: Authentication
 oauth_flows: []
-overview: Trusteed declares 2 security scheme(s) across its OpenAPI definitions.
+overview: Trusteed secures its APIs with apiKey, http-bearer, and oauth2 across 3 declared security schemes, as derived from its OpenAPI definitions.
 provider_name: Trusteed
 provider_slug: trusteed-xyz
-scheme_count: 2
+scheme_count: 3
 schemes:
-- evidence: 'Agent API Key (demo-store and sandbox) X-Agent-Api-Key: agnt_xxx For autonomous AI agents on demo-store and the REST agent API (/api/v1/agent/*).'
+- evidence: 'Agent API Key (demo-store and sandbox) X-Agent-Api-Key: agnt_xxx'
   header: X-Agent-Api-Key
+  how_to_obtain: Create a key once via the Trusteed portal or API and use it without a session.
   location: header
-  name: Agent API Key
+  name: X-Agent-Api-Key
   type: apiKey
 - evidence: 'JWT Bearer Authorization: Bearer <token> For authenticated users. Obtain via POST /api/v1/auth/login.'
   header: Authorization
-  how_to_obtain: POST https://trusteed.xyz/api/v1/auth/login with JSON body {"email":"you@example.com","password":"..."} returns a token.
+  how_to_obtain: POST https://trusteed.xyz/api/v1/auth/login with email and password to receive a JWT token.
   location: header
-  name: JWT Bearer
+  name: Bearer
   type: http-bearer
+- evidence: 'OAuth 2.1 + PKCE (MCP spec 2025-11-25) Authorization server : Auth0 Discovery : https://auth.trusteed.xyz/.well-known/oauth-authorization-server'
+  how_to_obtain: Use the Auth0 authorization server at https://auth.trusteed.xyz/.well-known/oauth-authorization-server for OAuth 2.1 flows.
+  name: OAuth 2.1
+  type: oauth2
 slug: trusteed-xyz-authentication
 source_filename: trusteed-xyz-authentication.yml
 source_heading: Authentication Profile
 source_url: https://trusteed.xyz/en/developers
-source_yaml: "generated: '2026-12-05'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://trusteed.xyz/en/developers\nsources:\n- https://trusteed.xyz/en/developers\ndescription: Authentication methods for Trusteed\nschemes:\n- type: apiKey\n  name: Agent API Key\n  evidence: 'Agent API Key (demo-store and sandbox) X-Agent-Api-Key: agnt_xxx For autonomous AI agents on demo-store and the REST agent API (/api/v1/agent/*).'\n  location: header\n  header: X-Agent-Api-Key\n- type: http-bearer\n  name: JWT Bearer\n  evidence: 'JWT Bearer Authorization: Bearer <token> For authenticated users. Obtain via POST /api/v1/auth/login.'\n  location: header\n  header: Authorization\n  how_to_obtain: POST https://trusteed.xyz/api/v1/auth/login with JSON body {\"email\":\"you@example.com\",\"password\":\"...\"} returns a token.\nnote: OAuth 2.1 + PKCE is mentioned but no concrete token or authorize URLs are provided on the page, so no OAuth2 scheme is recorded.\ndocs: https://trusteed.xyz/en/developers\n"
+source_yaml: "generated: '2026-12-29'\nmethod: searched\ngenerator: extract-docs-artifacts.py (local)\nsource: https://trusteed.xyz/en/developers\nsources:\n- https://trusteed.xyz/en/developers\ndescription: Authentication methods for Trusteed\nschemes:\n- type: apiKey\n  name: X-Agent-Api-Key\n  evidence: 'Agent API Key (demo-store and sandbox) X-Agent-Api-Key: agnt_xxx'\n  location: header\n  header: X-Agent-Api-Key\n  how_to_obtain: Create a key once via the Trusteed portal or API and use it without a session.\n- type: http-bearer\n  name: Bearer\n  evidence: 'JWT Bearer Authorization: Bearer <token> For authenticated users. Obtain via POST /api/v1/auth/login.'\n  location: header\n  header: Authorization\n  how_to_obtain: POST https://trusteed.xyz/api/v1/auth/login with email and password to receive a JWT token.\n- type: oauth2\n  name: OAuth 2.1\n  evidence: 'OAuth 2.1 + PKCE (MCP spec 2025-11-25) Authorization server : Auth0 Discovery : https://auth.trusteed.xyz/.well-known/oauth-authorization-server'\n\
+  \  how_to_obtain: Use the Auth0 authorization server at https://auth.trusteed.xyz/.well-known/oauth-authorization-server for OAuth 2.1 flows.\ndocs: https://trusteed.xyz/en/developers\n"
 source_yaml_url: https://artifacts.apis.io/trusteed-xyz/authentication/trusteed-xyz-authentication.yml
-summary_line: 2 schemes
+summary_line: apiKey/http-bearer/oauth2 · 3 schemes
 tags:
 - Agentic Commerce
 - Store Audit

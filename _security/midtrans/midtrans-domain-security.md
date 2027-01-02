@@ -44,60 +44,69 @@ api_specs:
   url: https://artifacts.apis.io/midtrans/openapi/midtrans-subscription-api-openapi.yml
 description: ''
 domains:
-- caa: []
+- bimi: false
+  caa: []
   dmarc: true
   dmarc_policy: reject
+  dns_aid:
+    checked: '2026-12-17'
+    published: false
   dnssec: false
+  dnssec_validated: false
   domain: midtrans.com
+  mta_sts: false
+  mx: 5
+  null_mx: false
   spf: true
-  spf_record: v=spf1 include:_spf.google.com include:mailgun.org include:10122944f.ppspf.net include:2528720.spf02.hubspotemail.net ~all
-- caa: []
-  dnssec: false
-  domain: api.midtrans.com
-  notes: Resolves via CNAME to Alibaba Cloud WAF; no CAA record served at this name.
+  spf_all: ~all
+  tls_rpt: false
+  txt_verifications:
+  - google
 hosts:
-- cert_expires: Aug 13 20:13:32 2026 GMT
-  cert_issuer: Google Trust Services
+- cert_expires: Mar 10 04:27:52 2027 GMT
   host: midtrans.com
-  hsts: false
+  hsts: true
+  hsts_max_age: 31536000
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-- cert_expires: Feb  9 23:59:59 2027 GMT
-  cert_issuer: ZeroSSL
-  host: api.midtrans.com
-  hsts: unknown
-  https: true
-  notes: Fronted by Alibaba Cloud WAF (CNAME to *.aliyunwaf2.com); HEAD probe blocked, so the HSTS header could not be read.
-  tls_version: TLSv1.3
-- cert_expires: Oct  2 15:29:11 2026 GMT
-  cert_issuer: Google Trust Services
+- cert_expires: Jan 28 17:49:13 2027 GMT
   host: docs.midtrans.com
   hsts: true
   hsts_max_age: 31536000
   https: true
+  https_record:
+    alpn:
+    - h3
+    - h2
+    ech: true
+    present: true
+    priority: 1
+    target: .
   tls_version: TLSv1.3
 - cert_expires: Feb  9 23:59:59 2027 GMT
-  cert_issuer: ZeroSSL
   host: app.midtrans.com
-  hsts: true
-  hsts_max_age: 31536000
+  hsts: null
   https: true
+  https_record:
+    present: false
   tls_version: TLSv1.3
-hosts_probed: 4
+hosts_probed: 3
 kind: domain-security
 layout: security
 method: probed
 name: Midtrans Domain Security
 name_suffix: Domain Security
-overview: 'Domain security posture for Midtrans, probed live across 4 host(s) and 2 registrable domain(s). 4 host(s) serve HTTPS (up to TLSv1.3); 3 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
+overview: 'Domain security posture for Midtrans, probed live across 3 host(s) and 1 registrable domain(s). 3 host(s) serve HTTPS (up to TLSv1.3); 2 advertise HSTS. Email/DNS controls: DNSSEC absent, SPF present, DMARC present (p=reject).'
 provider_name: Midtrans
 provider_slug: midtrans
 slug: midtrans-domain-security
 source_filename: midtrans-domain-security.yml
 source_heading: Domain Security
 source_url: ''
-source_yaml: "generated: '2026-07-12'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: midtrans.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Aug 13 20:13:32 2026 GMT\n  cert_issuer: Google Trust Services\n  hsts: false\n- host: api.midtrans.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 23:59:59 2027 GMT\n  cert_issuer: ZeroSSL\n  hsts: unknown\n  notes: Fronted by Alibaba Cloud WAF (CNAME to *.aliyunwaf2.com); HEAD probe blocked, so the HSTS header could not be read.\n- host: docs.midtrans.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Oct  2 15:29:11 2026 GMT\n  cert_issuer: Google Trust Services\n  hsts: true\n  hsts_max_age: 31536000\n- host: app.midtrans.com\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 23:59:59 2027 GMT\n  cert_issuer: ZeroSSL\n  hsts: true\n  hsts_max_age: 31536000\ndomains:\n- domain: midtrans.com\n  dnssec: false\n  caa: []\n  spf: true\n  spf_record: v=spf1\
-  \ include:_spf.google.com include:mailgun.org include:10122944f.ppspf.net include:2528720.spf02.hubspotemail.net ~all\n  dmarc: true\n  dmarc_policy: reject\n- domain: api.midtrans.com\n  dnssec: false\n  caa: []\n  notes: Resolves via CNAME to Alibaba Cloud WAF; no CAA record served at this name.\n"
+source_yaml: "generated: '2026-12-17'\nmethod: probed\nsource: live DNS/TLS/HTTP probes of apis.yml + OpenAPI hosts\nhosts:\n- host: midtrans.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Mar 10 04:27:52 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: docs.midtrans.com\n  https_record:\n    present: true\n    priority: 1\n    target: .\n    alpn:\n    - h3\n    - h2\n    ech: true\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Jan 28 17:49:13 2027 GMT\n  hsts: true\n  hsts_max_age: 31536000\n- host: app.midtrans.com\n  https_record:\n    present: false\n  https: true\n  tls_version: TLSv1.3\n  cert_expires: Feb  9 23:59:59 2027 GMT\n  hsts: null\ndomains:\n- domain: midtrans.com\n  dnssec: false\n  dnssec_validated: false\n  caa: []\n  spf: true\n  spf_all: ~all\n  txt_verifications:\n  - google\n  mx: 5\n  null_mx: false\n  mta_sts: false\n  tls_rpt: false\n  bimi: false\n  dmarc: true\n  dmarc_policy: reject\n  dns_aid:\n\
+  \    checked: '2026-12-17'\n    published: false\n"
 source_yaml_url: https://artifacts.apis.io/midtrans/security/midtrans-domain-security.yml
 summary_line: TLSv1.3 · HSTS · DMARC
 tags:
